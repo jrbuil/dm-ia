@@ -1,6 +1,5 @@
 # Secretos y entorno
 .env
-*.env*
 venv/
 __pycache__/
 *.pyc
