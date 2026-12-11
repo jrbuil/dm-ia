@@ -1,0 +1,4 @@
+# Criatura de la campaña => criatura cuyas estadísticas se usan
+Enano zombi del vidrio => Zombi
+Pájaro carroñero => Buitre zombi
+Serpiente de acero => Lobo semigólem de piedra

@@ -1,0 +1,36 @@
+{
+  "id": "id_humano_guerrero",
+  "nombre": "Garrick Vael",
+  "raza": "Humano",
+  "clase": "Guerrero",
+  "nivel": 3,
+  "alineamiento": "Legal bueno",
+  "tamano": "Mediano",
+  "caracteristicas": {"FUE": 17, "DES": 12, "CON": 16, "INT": 10, "SAB": 10, "CAR": 8},
+  "pg": {"max": 34, "actual": 34},
+  "ca": {"total": 18, "toque": 11, "desprevenido": 17},
+  "iniciativa": 1,
+  "salvaciones": {"fortaleza": 6, "reflejos": 2, "voluntad": 1},
+  "bab": 3,
+  "velocidad": 20,
+  "penal_armadura": -7,
+  "ataques": [
+    {"nombre": "Espada larga", "bono": 7, "daño": "1d8+3", "critico": "19-20/x2"},
+    {"nombre": "Golpe de escudo", "bono": 6, "daño": "1d4+3", "critico": "20/x2"},
+    {"nombre": "Jabalina", "bono": 4, "daño": "1d6+3", "critico": "20/x2", "alcance": 30}
+  ],
+  "habilidades": {"Intimidar": 5, "Trepar": 7, "Saltar": 7, "Nadar": 7},
+  "dotes": ["Dureza", "Ataque poderoso", "Hendedura", "Soltura con un arma (espada larga)", "Ataque con escudo mejorado"],
+  "aptitudes": [
+    "Ataque poderoso: resta hasta 3 al ataque y suma lo mismo al daño (arma a una mano)",
+    "Hendedura: un ataque adicional si derriba a un enemigo (una vez por asalto)",
+    "Ataque con escudo mejorado: conserva la bonificación del escudo a la CA al golpear con él"
+  ],
+  "conjuros": null,
+  "equipo": ["Espada larga", "Escudo pesado de acero", "Cota de mallas", "3 jabalinas", "Mochila", "Cuerda de cáñamo (50')", "2 pociones de curar heridas leves"],
+  "dinero": {"po": 140},
+  "estados": [],
+  "marca_dragon": null,
+  "trasfondo": "Antiguo soldado de Cyre que perdió su patria el Día del Luto. Disciplinado y protector, se pone siempre entre sus compañeros y el peligro.",
+  "controlado_por": "jugador"
+}

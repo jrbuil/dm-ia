@@ -1,0 +1,42 @@
+{
+  "id": "pj_explorador_varis",
+  "nombre": "Varis Sombragris",
+  "raza": "Elfo",
+  "clase": "Explorador",
+  "nivel": 3,
+  "alineamiento": "Neutral bueno",
+  "tamano": "Mediano",
+  "caracteristicas": {"FUE": 10, "DES": 18, "CON": 10, "INT": 14, "SAB": 14, "CAR": 8},
+  "pg": {"max": 18, "actual": 18},
+  "ca": {"total": 17, "toque": 14, "desprevenido": 13},
+  "iniciativa": 4,
+  "salvaciones": {"fortaleza": 3, "reflejos": 7, "voluntad": 3},
+  "bab": 3,
+  "velocidad": 30,
+  "penal_armadura": -1,
+  "ataques": [
+    {"nombre": "Arco largo", "bono": 7, "daño": "1d8", "critico": "20/x3", "alcance": 100},
+    {"nombre": "Arco largo (disparo rápido, 2 ataques)", "bono": 5, "daño": "1d8", "critico": "20/x3", "alcance": 100},
+    {"nombre": "Espada corta", "bono": 3, "daño": "1d6", "critico": "19-20/x2"}
+  ],
+  "habilidades": {
+    "Avistar": 10, "Escuchar": 10, "Buscar": 10, "Esconderse": 10, "Moverse sigilosamente": 10,
+    "Supervivencia": 8, "Conocimiento (naturaleza)": 8, "Sanar": 8
+  },
+  "dotes": ["Rastrear", "Disparo a bocajarro", "Disparo preciso", "Disparo rápido", "Aguante"],
+  "aptitudes": [
+    "Enemigo predilecto: goblinoides (+2 al daño y a Engañar, Escuchar, Averiguar intenciones, Avistar y Supervivencia contra ellos)",
+    "Estilo de combate: arquería (Disparo rápido, solo con armadura ligera o sin armadura)",
+    "Disparo rápido: un ataque adicional a distancia en ataque completo, con -2 a todos los ataques",
+    "Disparo a bocajarro: +1 al ataque y al daño contra objetivos a 30' o menos (no incluido en los bonos de la lista)",
+    "Empatía salvaje",
+    "Elfo: visión en la penumbra, inmune a conjuros de sueño, +2 a salvaciones contra encantamientos, detecta puertas secretas a 5' con una prueba de Buscar automática"
+  ],
+  "conjuros": null,
+  "equipo": ["Arco largo", "Carcaj con 40 flechas", "Espada corta", "Cuero tachonado", "Mochila", "Cuerda de cáñamo (50')", "Yesquero y raciones de viaje", "2 pociones de curar heridas leves"],
+  "dinero": {"po": 110},
+  "estados": [],
+  "marca_dragon": null,
+  "trasfondo": "Batidor elfo que sirvió de explorador en la Última Guerra. Habla poco, observa mucho y prefiere resolver los problemas desde lejos.",
+  "controlado_por": "jugador"
+}

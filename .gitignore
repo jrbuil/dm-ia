@@ -1,0 +1,30 @@
+# Secretos y entorno
+.env
+*.env*
+venv/
+__pycache__/
+*.pyc
+*.bak
+
+# Material con derechos de autor y contenido derivado
+data/pdfs/
+data/texto/
+data/reglas_clave/
+data/indice.db
+data/monstruos/
+data/imagenes/
+data/campana*.md
+data/campana_notas/
+data/aventura/pasos/
+data/aventura/zonas/
+data/aventura/premisa.md
+data/aventura/ambientacion_p*.md
+data/aventura/reglas_p*.md
+data/aventura/indice.json
+data/aventura/titulos_libro.txt
+
+# Partidas guardadas
+saves/partida*.json
+
+# Sí se suben: data/personajes.json, data/sustituciones.txt,
+# data/aventura/estructura.json y los retratos .png

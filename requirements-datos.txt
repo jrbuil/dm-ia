@@ -1,0 +1,5 @@
+# Solo para preparar la base de conocimiento desde los PDF
+pymupdf
+pytesseract
+pillow
+numpy

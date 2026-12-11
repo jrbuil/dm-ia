@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dungeon Master IA · Eberron</title>
+<style>
+  :root{
+    --bg:#f2f4f9; --panel:#ffffff; --borde:#e1e6ef; --texto:#1f2937; --tenue:#6b7280;
+    --azul:#2c4a7c; --azul-claro:#e8eef8; --oro:#b8902f; --oro-claro:#f7e7a8;
+    --rojo:#c0392b; --verde:#2e8b57; --ambar:#d98e04;
+    --sombra:0 1px 3px rgba(31,41,55,.08), 0 4px 14px rgba(31,41,55,.06);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--texto);height:100vh;display:flex;flex-direction:column;
+       font:15px/1.5 "Segoe UI",Inter,system-ui,-apple-system,Roboto,sans-serif}
+  button,select,textarea,input{font:inherit;color:inherit}
+  small{color:var(--tenue)}
+  .tenue{color:var(--tenue)}
+
+  /* ---------- cabecera ---------- */
+  header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 20px;background:var(--panel);
+         border-bottom:1px solid var(--borde);box-shadow:var(--sombra);position:relative;z-index:5}
+  header h1{font-size:19px;margin:0 auto 0 0;color:var(--azul);font-weight:700;letter-spacing:.2px;
+            display:flex;align-items:center;gap:10px}
+  header h1 em{font-style:normal;color:var(--oro);font-weight:600;font-size:14px;
+               border:1px solid var(--oro-claro);background:#fffaf0;border-radius:20px;padding:1px 10px}
+  .logo{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;color:#fff;
+        background:linear-gradient(135deg,var(--azul),#4b6fa8);font-size:17px}
+  button{background:#fff;border:1px solid var(--borde);border-radius:8px;padding:6px 13px;cursor:pointer;
+         transition:.15s;color:var(--texto)}
+  button:hover:not(:disabled){border-color:var(--azul);color:var(--azul);background:var(--azul-claro)}
+  button:disabled{opacity:.45;cursor:default}
+  button.primario{background:var(--azul);border-color:var(--azul);color:#fff;font-weight:600}
+  button.primario:hover:not(:disabled){background:#223a63;color:#fff}
+  select{background:#fff;border:1px solid var(--borde);border-radius:8px;padding:6px 9px}
+  .grupo{display:flex}
+  .grupo button{border-radius:0;margin-left:-1px}
+  .grupo button:first-child{border-radius:8px 0 0 8px;margin-left:0}
+  .grupo button:last-child{border-radius:0 8px 8px 0}
+  .grupo button.activo{background:var(--azul);border-color:var(--azul);color:#fff;position:relative}
+  #escena{background:var(--azul-claro);color:var(--azul);font-weight:600;border-radius:20px;padding:3px 12px;font-size:13px}
+
+  /* ---------- pantalla de inicio ---------- */
+  #inicio{overflow-y:auto;padding:24px 16px}
+  .inicio-caja{max-width:860px;margin:0 auto;background:var(--panel);border:1px solid var(--borde);
+               border-radius:16px;padding:26px 30px;box-shadow:var(--sombra)}
+  .inicio-caja h2{margin:0 0 4px;color:var(--azul);font-size:24px}
+  .inicio-caja .sub{margin:0 0 18px;color:var(--tenue)}
+  #contador{display:inline-block;min-width:44px;text-align:center;border-radius:20px;padding:1px 10px;
+            background:var(--azul-claro);color:var(--azul)}
+  #contador.completo{background:#dff3e8;color:var(--verde)}
+  .cartas{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .carta{position:relative;display:flex;align-items:center;gap:12px;padding:10px 12px;cursor:pointer;
+         background:#fafbfd;border:2px solid var(--borde);border-radius:12px;transition:.15s}
+  .carta:hover{border-color:#b9c6df}
+  .carta.sel{border-color:var(--oro);background:#fffaf0;box-shadow:0 0 0 3px var(--oro-claro)}
+  .carta.bloq{opacity:.45;cursor:not-allowed}
+  .carta input{position:absolute;top:8px;right:10px;width:18px;height:18px;accent-color:var(--oro)}
+  .carta b{display:block;line-height:1.2;padding-right:22px}
+  .carta span.meta{color:var(--tenue);font-size:13px}
+  .inicio-pie{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px;
+              padding-top:18px;border-top:1px solid var(--borde)}
+  .inicio-pie .esp{flex:1}
+
+  /* ---------- retratos ---------- */
+  .av{position:relative;flex:none;width:48px;height:48px;border-radius:10px;overflow:hidden;
+      border:2px solid var(--oro);background:linear-gradient(135deg,var(--azul),#4b6fa8);
+      display:grid;place-items:center;color:#fff;font-weight:700;font-size:20px}
+  .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+  .av.grande{width:64px;height:64px;font-size:26px;border-radius:12px}
+
+  /* ---------- zona de juego ---------- */
+  main{flex:1;display:grid;grid-template-columns:1fr 350px;gap:16px;padding:16px 20px;min-height:0}
+  .col{display:flex;flex-direction:column;min-height:0;gap:12px}
+
+  /* imagen de escena: ventana pequeña (~1/3) con marco dorado, siempre completa */
+  .fila-img{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+  #imagen{flex:0 0 34%;min-width:250px;max-width:400px}
+  .marco{padding:5px;border-radius:13px;
+         background:linear-gradient(135deg,#8c6a1c 0%,#f6df8a 22%,#b8902f 48%,#fbe9a0 74%,#8c6a1c 100%);
+         box-shadow:0 6px 18px rgba(120,90,20,.28)}
+  .marco-in{background:#fffdf5;border-radius:8px;padding:2px;aspect-ratio:16/9;display:flex;
+            align-items:center;justify-content:center;color:var(--tenue);font-size:13px;
+            text-align:center;overflow:hidden}
+  .marco-in img{width:100%;height:100%;object-fit:contain;display:block;border-radius:6px;cursor:zoom-in}
+
+  #panelDados{flex:1;min-width:240px;background:var(--panel);border:1px solid var(--borde);
+              border-radius:12px;padding:12px 16px;box-shadow:var(--sombra);align-self:stretch}
+  #panelDados.activo{background:#fffaf0;border-color:var(--oro)}
+  #dados{display:none}
+  #dados .fila{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+  #dados input{width:80px;background:#fff;border:1px solid var(--borde);border-radius:6px;padding:5px 8px}
+  #sinDados{font-size:14px}
+
+  #log{flex:1;overflow-y:auto;background:var(--panel);border:1px solid var(--borde);border-radius:14px;
+       padding:18px 22px;box-shadow:var(--sombra)}
+  #log p{margin:0 0 .85em}
+  .dm{font:17px/1.7 Georgia,"Times New Roman",serif;color:#26303f}
+  .jugador{background:var(--azul-claro);color:var(--azul);border-radius:10px;padding:8px 14px;margin:12px 0;
+           border-left:4px solid var(--azul)}
+  .dado{display:inline-block;background:#fff8e1;color:#7a5a05;border:1px solid var(--oro-claro);
+        border-radius:6px;padding:1px 9px;font:13px Consolas,monospace;margin:2px 0}
+  .sistema{color:var(--tenue);font-style:italic;text-align:center;margin:14px 0}
+  .aviso{color:var(--rojo);font-size:14px}
+
+  #entrada{display:flex;gap:10px}
+  #entrada textarea{flex:1;resize:none;background:#fff;border:1px solid var(--borde);border-radius:10px;
+                    padding:10px 14px;height:68px;box-shadow:var(--sombra)}
+  #entrada textarea:focus{outline:2px solid var(--azul-claro);border-color:var(--azul)}
+  #entrada button{padding:0 24px}
+  #pensando{display:none;color:var(--azul);font-style:italic}
+  #pensando::after{content:"";animation:pts 1.2s steps(4,end) infinite}
+  @keyframes pts{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+  #error{display:none;color:#fff;background:var(--rojo);border-radius:8px;padding:8px 14px}
+
+  /* ---------- panel lateral ---------- */
+  aside{overflow-y:auto;padding-right:2px}
+  #combate{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:10px 14px;
+           margin-bottom:10px;box-shadow:var(--sombra)}
+  #combate ol{margin:6px 0 0;padding-left:20px}
+  #combate li{color:var(--tenue)}
+  #combate li.actual{color:var(--azul);font-weight:700}
+
+  details.pj{background:var(--panel);border:1px solid var(--borde);border-radius:12px;margin-bottom:10px;
+             box-shadow:var(--sombra);overflow:hidden}
+  details.pj[open]{border-color:#c9d4e8}
+  details.pj>summary{list-style:none;cursor:pointer;display:flex;gap:11px;align-items:center;padding:10px 12px}
+  details.pj>summary::-webkit-details-marker{display:none}
+  details.pj>summary::after{content:"▾";margin-left:auto;color:var(--tenue);transition:.2s}
+  details.pj[open]>summary::after{transform:rotate(180deg)}
+  .pj-info{flex:1;min-width:0}
+  .pj-info b{display:block;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pj-info .meta{display:block;color:var(--tenue);font-size:12.5px}
+  .pj-info .stats{display:block;font-size:12.5px;font-weight:600;color:var(--texto)}
+  .barra{background:#e9edf4;border-radius:5px;height:7px;margin:4px 0;overflow:hidden}
+  .barra i{display:block;height:100%}
+  .ok{background:var(--verde)}.med{background:var(--ambar)}.bajo{background:var(--rojo)}
+  .estado{display:inline-block;background:#fdecea;color:var(--rojo);border-radius:10px;padding:0 8px;
+          font-size:11.5px;margin-left:4px}
+  .pj-cuerpo{padding:2px 14px 14px;border-top:1px solid var(--borde);font-size:13.5px}
+  .pj-cuerpo h5{margin:12px 0 4px;color:var(--oro);font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+  .pj-cuerpo ul{margin:0;padding-left:17px}
+  .pj-cuerpo li{margin:2px 0}
+  .pj-cuerpo b{color:var(--azul)}
+  .pj-cuerpo button{margin-top:12px;width:100%}
+  details.memo{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:8px 14px;
+               box-shadow:var(--sombra)}
+  details.memo summary{cursor:pointer;color:var(--azul);font-weight:600}
+
+  .md h4{color:var(--azul);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;
+         border-bottom:1px solid var(--borde);padding-bottom:3px;margin:14px 0 6px}
+  .md h4:first-child{margin-top:6px}
+  .md ul{margin:0 0 4px;padding-left:18px}
+  .md li{margin:3px 0;font-size:14px;line-height:1.45}
+  .md p{margin:4px 0;font-size:14px}
+  .md b{color:var(--azul)}
+
+  /* ---------- ventana emergente (ficha e imagen ampliada) ---------- */
+  .modal{position:fixed;inset:0;background:rgba(20,28,45,.55);display:none;align-items:center;
+         justify-content:center;padding:20px;z-index:50}
+  .modal-caja{position:relative;background:#fff;border-radius:16px;max-width:860px;width:100%;
+              max-height:92vh;overflow-y:auto;padding:24px 28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .modal-caja .cerrar{position:absolute;top:14px;right:14px;padding:3px 10px;z-index:2}
+  .f-cab{display:flex;gap:16px;align-items:center;padding-bottom:14px;border-bottom:2px solid var(--oro-claro)}
+  .f-cab h2{margin:0;color:var(--azul);font-size:24px;line-height:1.15}
+  .f-cab p{margin:2px 0 0;color:var(--tenue)}
+  .f-sec{margin-top:18px}
+  .f-sec h3{margin:0 0 8px;color:var(--oro);font-size:12px;text-transform:uppercase;letter-spacing:.09em;
+            border-bottom:1px solid var(--borde);padding-bottom:4px}
+  .f-sec ul{margin:0;padding-left:20px}
+  .f-sec li{margin:3px 0}
+  .attrs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+  .attr{background:var(--azul-claro);border-radius:10px;padding:8px 4px;text-align:center}
+  .attr span{display:block;font-size:11px;color:var(--tenue);font-weight:700;letter-spacing:.05em}
+  .attr b{display:block;font-size:22px;color:var(--azul);line-height:1.15}
+  .attr small{font-weight:600}
+  table.tab{width:100%;border-collapse:collapse;font-size:14px}
+  table.tab th{text-align:left;color:var(--tenue);font-weight:600;font-size:12px;
+               border-bottom:1px solid var(--borde);padding:4px 6px}
+  table.tab td{padding:6px;border-bottom:1px solid #f0f2f7}
+  .hab{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 18px}
+  .hab div{display:flex;justify-content:space-between;border-bottom:1px dotted var(--borde);padding:2px 0}
+  .hab b{color:var(--azul)}
+  .nivel-cj{margin-bottom:8px}
+  .pill{display:inline-block;background:var(--oro-claro);color:#6b4e0a;border-radius:10px;padding:0 9px;
+        font-size:12px;font-weight:600;margin-left:6px}
+
+  #progreso{color:var(--tenue);font-size:13px}
+  #lPruebas{font-size:13px;color:var(--tenue);display:flex;align-items:center;gap:4px}
+
+  #entrada #bMic{padding:0 15px;font-size:18px}
+  #bMic.grabando{background:var(--rojo);border-color:var(--rojo);color:#fff;animation:pulso 1.2s infinite}
+  @keyframes pulso{0%{box-shadow:0 0 0 0 rgba(192,57,43,.5)}70%{box-shadow:0 0 0 10px rgba(192,57,43,0)}100%{box-shadow:0 0 0 0 rgba(192,57,43,0)}}
+
+  #lVoz{font-size:13px;color:var(--tenue);display:flex;align-items:center;gap:4px}
+  #vozSel{max-width:170px;font-size:13px;padding:4px 6px}
+  #bLeer.leyendo{background:var(--oro-claro);border-color:var(--oro)}
+
+  @media(max-width:900px){
+    main{grid-template-columns:1fr;overflow-y:auto}
+    aside{max-height:none}
+    .attrs{grid-template-columns:repeat(3,1fr)}
+    #imagen{flex:1 1 100%;max-width:420px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="logo">⚔</span> Dungeon Master IA <em>Eberron</em></h1>
+  <div class="grupo" id="detalle">
+    <button data-d="breve">Breve</button><button data-d="normal">Normal</button><button data-d="detallada">Detallada</button>
+  </div>
+  <select id="modoImg" title="Cuándo generar imagen">
+    <option value="escena">Imagen: al abrir escena</option>
+    <option value="turno">Imagen: cada narración</option>
+    <option value="manual">Imagen: manual</option>
+  </select>
+  <button id="bImg" onclick="generarImagen()">🖼 Imagen</button>
+  <label id="lVoz"><input type="checkbox" id="vozDM" onchange="cambiarVozAuto()"> 🔊 Voz del DM</label>
+  <select id="vozSel" style="display:none" onchange="elegirVoz()" title="Voz del DM"></select>
+  <button id="bLeer" onclick="leerUltimo()" title="Leer o parar la última narración">▶ Leer</button>
+  <label id="lPruebas"><input type="checkbox" id="pruebas" onchange="render()"> Pruebas</label>
+  <select id="irPaso" style="display:none" title="Ir a un paso"></select>
+  <button id="bIr" style="display:none" onclick="irPaso()">Ir</button>
+  <button id="bCerrar" onclick="cerrarEscena()">Completar paso</button>  
+  <button id="bSig" onclick="siguienteEscena()">Siguiente escena</button>
+  <button id="bNueva" onclick="reiniciar()">Nueva partida</button>
+  <span id="escena"></span><span id="progreso"></span>
+</header>
+
+<div id="inicio" style="display:none">
+  <div class="inicio-caja">
+    <h2>Forma tu grupo</h2>
+    <p class="sub">Elige exactamente 4 aventureros para esta partida. Seleccionados: <b id="contador">0/4</b></p>
+    <div id="iPJ" class="cartas"></div>
+    <div class="inicio-pie">
+      <label>Descripciones:
+        <select id="iDetalle"><option>breve</option><option selected>normal</option><option>detallada</option></select>
+      </label>
+      <span class="esp"></span>
+      <button onclick="cargar()">Cargar partida guardada</button>
+      <button id="bEmpezar" class="primario" onclick="empezar()" disabled>Empezar partida</button>
+    </div>
+  </div>
+</div>
+
+<main id="juego" style="display:none">
+  <div class="col">
+    <div class="fila-img">
+      <div id="imagen" class="marco" title="Clic en la imagen para ampliarla">
+        <div id="imagenIn" class="marco-in">La imagen de la escena aparecerá aquí</div>
+      </div>
+      <div id="panelDados">
+        <div id="dados"></div>
+        <div id="sinDados" class="tenue">🎲 Sin tiradas pendientes. Aquí aparecerán las que pida el Dungeon Master.</div>
+      </div>
+    </div>
+    <div id="log"></div>
+    <div id="pensando">El Dungeon Master está pensando</div>
+    <div id="error"></div>
+    <div id="entrada">
+      <textarea id="texto" placeholder="¿Qué hacen los aventureros? (Intro envía, Mayús+Intro salto de línea)"></textarea>
+      <button id="bMic" type="button" onclick="alternarVoz()" title="Dictar por voz (clic para empezar y para parar)">🎤</button>      
+      <button id="bEnviar" class="primario" onclick="enviar()">Enviar</button>
+    </div>
+  </div>
+  <aside>
+    <div id="combate" style="display:none"></div>
+    <div id="party"></div>
+    <details class="memo"><summary>📜 Diario de campaña</summary><div id="memoria" class="md"></div></details>
+  </aside>
+</main>
+
+<div id="modal" class="modal" onclick="if(event.target===this)cerrarFicha()">
+  <div class="modal-caja">
+    <button class="cerrar" onclick="cerrarFicha()">✕</button>
+    <div id="ficha"></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let V = null, ocupado = false, imgOcupada = false;
+const abiertos = new Set();           // personajes desplegados en el panel lateral
+const PREDET = ['pj_guerrero', 'pj_picara', 'pj_clerigo', 'pj_maga'];
+const GRUPO = 4;
+
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = t => esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>')
+  .split(/\n{2,}/).map(p => `<p>${p.replace(/\n/g,'<br>')}</p>`).join('');
+
+function md(t) {
+  let html = '', lista = false;
+  const inline = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+  const cerrar = () => { if (lista) { html += '</ul>'; lista = false; } };
+  for (const l of esc(t).split('\n')) {
+    let m;
+    if ((m = l.match(/^#{1,4}\s+(.*)/))) { cerrar(); html += `<h4>${inline(m[1])}</h4>`; }
+    else if ((m = l.match(/^\s*[-*]\s+(.*)/))) {
+      if (!lista) { html += '<ul>'; lista = true; }
+      html += `<li>${inline(m[1])}</li>`;
+    }
+    else if (l.trim() === '' || /^-{3,}$/.test(l.trim())) cerrar();
+    else { cerrar(); html += `<p>${inline(l)}</p>`; }
+  }
+  cerrar();
+  return html;
+}
+
+const sg = n => (n >= 0 ? '+' : '') + n;
+const modAt = v => Math.floor((Number(v) - 10) / 2);
+const esDistancia = a => a.alcance || /ballesta|arco|honda|jabalina|dardo|arrojadiza/i.test(a.nombre);
+
+function avatar(id, nombre, cls = '') {
+  const ini = esc((nombre || '?').trim().charAt(0).toUpperCase());
+  return `<div class="av ${cls}"><span>${ini}</span><img src="/api/retrato/${esc(encodeURIComponent(id))}" alt="" onerror="this.remove()"></div>`;
+}
+
+function armas(p) {
+  const fila = a => `<li>${esc(a.nombre)}: <b>1d20${sg(a.bono)}</b> · daño <b>${esc(a.daño)}</b>
+    · crít. ${esc(a.critico || '20/x2')}${a.alcance ? ` · alc. ${a.alcance}'` : ''}</li>`;
+  const cuerpo = p.ataques.filter(a => !esDistancia(a));
+  const dist = p.ataques.filter(esDistancia);
+  return (cuerpo.length ? `<h5>Cuerpo a cuerpo</h5><ul>${cuerpo.map(fila).join('')}</ul>` : '') +
+         (dist.length ? `<h5>A distancia</h5><ul>${dist.map(fila).join('')}</ul>` : '');
+}
+
+async function api(url, metodo='GET', cuerpo) {
+  const r = await fetch(url, {method: metodo, headers: {'Content-Type':'application/json'},
+                              body: cuerpo ? JSON.stringify(cuerpo) : undefined});
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.detail || r.statusText);
+  return d;
+}
+
+async function llamar(fn, esEscena = false, leer = true) {
+  if (ocupado) return;
+  const antes = ultimoDM();
+  setOcupado(true); $('#error').style.display = 'none';
+  try {
+    V = await fn(); render();
+    if (leer && TTS && $('#vozDM').checked && !escuchando) {
+      const d = ultimoDM();
+      if (d && d !== antes) hablar(d);
+    }
+    if (V.activa && V.imagen_pendiente) {
+      const m = $('#modoImg').value;
+      if (m === 'turno' || (m === 'escena' && esEscena)) generarImagen();
+    }
+  } catch (e) { $('#error').textContent = 'Error: ' + e.message; $('#error').style.display = 'block'; }
+  setOcupado(false);
+}
+
+function setOcupado(v) {
+  ocupado = v;
+  $('#pensando').style.display = v ? 'block' : 'none';
+  document.querySelectorAll('button, #texto').forEach(b => b.disabled = v);
+  if (!v) actualizarSeleccion();
+}
+
+async function generarImagen() {
+  if (imgOcupada || !V || !V.activa) return;
+  imgOcupada = true; render();
+  try {
+    const r = await api('/api/imagen', 'POST');
+    V.imagen = r.imagen; V.imagen_pendiente = r.imagen_pendiente;
+  } catch (e) {
+    $('#error').textContent = e.message; $('#error').style.display = 'block';
+  }
+  imgOcupada = false; render();
+}
+
+function ampliarImagen() {
+  if (!V || !V.imagen) return;
+  $('#ficha').innerHTML = `<img src="${esc(V.imagen)}" alt="Escena" style="width:100%;display:block;border-radius:10px">`;
+  $('#modal').style.display = 'flex';
+}
+
+/* ---------- panel lateral ---------- */
+function alternar(id, abierto) { abierto ? abiertos.add(id) : abiertos.delete(id); }
+
+function tarjetaPJ(p) {
+  const pc = Math.max(0, Math.min(100, 100 * p.pg.actual / p.pg.max));
+  const cl = pc > 60 ? 'ok' : pc > 30 ? 'med' : 'bajo';
+  const eq = (p.equipo || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>—</li>';
+  const estados = p.estados.map(e => `<span class="estado">${esc(e)}</span>`).join('');
+  return `<details class="pj" ${abiertos.has(p.id) ? 'open' : ''} ontoggle="alternar('${esc(p.id)}', this.open)">
+    <summary>
+      ${avatar(p.id, p.nombre)}
+      <div class="pj-info">
+        <b>${esc(p.nombre)}</b>
+        <span class="meta">Nivel ${p.nivel} · ${esc(p.clase)}</span>
+        <div class="barra"><i class="${cl}" style="width:${pc}%"></i></div>
+        <span class="stats">❤ ${p.pg.actual}/${p.pg.max} PG · 🛡 CA ${p.ca}${estados}</span>
+      </div>
+    </summary>
+    <div class="pj-cuerpo">
+      ${armas(p)}
+      <h5>Equipo</h5><ul>${eq}</ul>
+      <h5>Monedas</h5><div>💰 <b>${(p.dinero && p.dinero.po) || 0}</b> po</div>
+      <button onclick="verFicha('${esc(p.id)}')">📋 Ver ficha completa</button>
+    </div>
+  </details>`;
+}
+
+/* ---------- ficha completa ---------- */
+function lista(items) {
+  return items && items.length ? `<ul>${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="tenue">—</span>';
+}
+
+function conjurosHTML(p) {
+  const cj = p.conjuros;
+  if (!cj) return '<span class="tenue">Este personaje no lanza conjuros.</span>';
+  const dia = cj.por_dia || {}, prep = cj.preparados || {};
+  let h = Object.keys(dia).sort((a, b) => a - b).map(n => {
+    const nombres = Array.isArray(prep) ? [] : (prep[n] || []);
+    const cuenta = {};
+    nombres.forEach(s => cuenta[s] = (cuenta[s] || 0) + 1);
+    const txt = Object.entries(cuenta).map(([s, k]) => k > 1 ? `${esc(s)} ×${k}` : esc(s)).join(', ') || '—';
+    const titulo = Number(n) === 0 ? 'Nivel 0 (trucos)' : `Nivel ${esc(n)}`;
+    return `<div class="nivel-cj"><b>${titulo}</b><span class="pill">${esc(dia[n])} por día</span><div>${txt}</div></div>`;
+  }).join('');
+  if (Array.isArray(prep) && prep.length) h += `<div><b>Preparados:</b> ${prep.map(esc).join(', ')}</div>`;
+  if (cj.libro) h += `<p class="tenue">${esc(Array.isArray(cj.libro) ? cj.libro.join(', ') : cj.libro)}</p>`;
+  return h;
+}
+
+function fichaHTML(p) {
+  const c = p.caracteristicas || {};
+  const attrs = ['FUE','DES','CON','INT','SAB','CAR'].map(k =>
+    `<div class="attr"><span>${k}</span><b>${esc(c[k] ?? '—')}</b><small>${c[k] != null ? sg(modAt(c[k])) : ''}</small></div>`).join('');
+  const filas = (p.ataques || []).map(a => `<tr><td><b>${esc(a.nombre)}</b></td><td>1d20${sg(a.bono)}</td>
+    <td>${esc(a.daño)}</td><td>${esc(a.critico || '20/x2')}</td><td>${a.alcance ? a.alcance + "'" : '—'}</td></tr>`).join('');
+  const hab = Object.entries(p.habilidades || {}).map(([k, v]) =>
+    `<div><span>${esc(k)}</span><b>${typeof v === 'number' ? sg(v) : esc(v)}</b></div>`).join('');
+  return `
+    <div class="f-cab">${avatar(p.id, p.nombre, 'grande')}
+      <div><h2>${esc(p.nombre)}</h2>
+        <p>${esc(p.clase)} · nivel ${p.nivel} · ${esc(p.raza)}${p.alineamiento ? ' · ' + esc(p.alineamiento) : ''}</p></div></div>
+    <div class="f-sec"><h3>Trasfondo</h3><p style="margin:0">${esc(p.trasfondo || '—')}</p></div>
+    <div class="f-sec"><h3>Atributos</h3><div class="attrs">${attrs}</div></div>
+    <div class="f-sec"><h3>Armas</h3>${filas ? `<table class="tab"><thead><tr><th>Arma</th><th>Ataque</th><th>Daño</th>
+      <th>Crítico</th><th>Alcance</th></tr></thead><tbody>${filas}</tbody></table>` : '<span class="tenue">—</span>'}</div>
+    <div class="f-sec"><h3>Equipo</h3>${lista(p.equipo)}
+      <p style="margin:8px 0 0">💰 <b>${(p.dinero && p.dinero.po) || 0}</b> po</p></div>
+    <div class="f-sec"><h3>Habilidades</h3>${hab ? `<div class="hab">${hab}</div>` : '<span class="tenue">—</span>'}</div>
+    <div class="f-sec"><h3>Dotes</h3>${lista(p.dotes)}</div>
+    <div class="f-sec"><h3>Aptitudes</h3>${lista(p.aptitudes)}</div>
+    <div class="f-sec"><h3>Conjuros</h3>${conjurosHTML(p)}</div>`;
+}
+
+async function verFicha(id) {
+  try {
+    const p = await api('/api/personaje/' + encodeURIComponent(id));
+    $('#ficha').innerHTML = fichaHTML(p);
+    $('#modal').style.display = 'flex';
+    $('.modal-caja').scrollTop = 0;
+  } catch (e) { $('#error').textContent = e.message; $('#error').style.display = 'block'; }
+}
+const cerrarFicha = () => { $('#modal').style.display = 'none'; };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarFicha(); });
+
+const pruebasOn = () => $('#pruebas').checked;
+
+function pintarSelectorPasos() {
+  const sel = $('#irPaso');
+  const clave = V.pasos.map(p => p.id + (p.hecho ? '1' : '0')).join() + '|' + (V.paso ? V.paso.id : '');
+  if (sel.dataset.clave === clave) return;
+  sel.dataset.clave = clave;
+  sel.innerHTML = V.pasos.map(p => `<option value="${esc(p.id)}" ${V.paso && p.id === V.paso.id ? 'selected' : ''}>${p.hecho ? '✔ ' : ''}${esc(p.id)} ${esc(p.titulo)}</option>`).join('');
+}
+
+function irPaso() {
+  const id = $('#irPaso').value;
+  if (!id || !confirm('¿Saltar al paso ' + id + '? Se cerrará la escena actual y se generará su resumen.')) return;
+  llamar(() => api('/api/paso/ir', 'POST', {id}));
+}
+
+/* ---------- render principal ---------- */
+function render() {
+  const activa = V && V.activa;
+  $('#inicio').style.display = activa ? 'none' : 'block';
+  $('#juego').style.display = activa ? 'grid' : 'none';
+  ['#bCerrar','#bSig','#bNueva','#bImg','#modoImg','#lVoz','#vozSel','#bLeer','#escena','#detalle','#progreso','#lPruebas'].forEach(s =>
+    $(s).style.visibility = activa ? 'visible' : 'hidden');
+  if (!activa) return;
+  $('#escena').textContent = 'Escena ' + V.escena;
+    const pr = V.paso;
+  $('#progreso').textContent = pr ? (pruebasOn() ? `Parte ${pr.parte} · ${pr.titulo_parte} · ${pr.id} ${pr.titulo}`
+                                                 : `Parte ${pr.parte} · paso ${pr.n}/${pr.total}`) : '';
+  $('#irPaso').style.display = $('#bIr').style.display = pruebasOn() ? '' : 'none';
+  pintarSelectorPasos();
+
+  document.querySelectorAll('#detalle button').forEach(b =>
+    b.classList.toggle('activo', b.dataset.d === V.detalle));
+
+  if (V.imagen) $('#imagenIn').innerHTML = `<img src="${esc(V.imagen)}" alt="Escena" onclick="ampliarImagen()">`;
+  else $('#imagenIn').textContent = imgOcupada ? 'Generando imagen… (puede tardar hasta un minuto)'
+                                               : 'La imagen de la escena aparecerá aquí';
+  $('#imagen').style.opacity = imgOcupada ? .6 : 1;
+
+  const log = $('#log');
+  log.innerHTML = V.log.map(m => {
+    if (m.tipo === 'dm') return `<div class="dm">${fmt(m.texto)}</div>`;
+    if (m.tipo === 'jugador') return `<div class="jugador">${esc(m.texto)}</div>`;
+    if (m.tipo === 'dado') return `<div class="dado">${esc(m.texto)}</div>`;
+    if (m.tipo === 'aviso') return `<div class="aviso">⚠ ${esc(m.texto)}</div>`;
+    return `<div class="sistema">${esc(m.texto)}</div>`;
+  }).join('');
+  log.scrollTop = log.scrollHeight;
+
+  $('#party').innerHTML = V.personajes.map(tarjetaPJ).join('');
+
+  const c = V.combate;
+  $('#combate').style.display = c.activo ? 'block' : 'none';
+  if (c.activo) $('#combate').innerHTML = `<b>⚔ Combate · asalto ${c.asalto}</b><ol>` +
+    c.orden.map((n, i) => `<li class="${i === c.turno ? 'actual' : ''}">${esc(n)}</li>`).join('') + '</ol>';
+
+  $('#memoria').innerHTML = V.memoria ? md(V.memoria)
+    : '<small>Aún no hay escenas completadas.</small>';
+
+  const hay = V.tiradas.length > 0;
+  $('#panelDados').classList.toggle('activo', hay);
+  $('#sinDados').style.display = hay ? 'none' : 'block';
+  const d = $('#dados');
+  d.style.display = hay ? 'block' : 'none';
+  d.innerHTML = hay
+    ? '<b>🎲 Tiradas pedidas</b> <small>(introduce el resultado del dado, sin bonificador)</small>' +
+      V.tiradas.map((t, i) => `<div class="fila"><span>${esc(t.personaje)} · ${esc(t.motivo)} · <b>${esc(t.dado)} ${t.bonus >= 0 ? '+' : ''}${t.bonus}</b>${t.cd ? ' · CD ' + t.cd : ''}</span>
+        <input type="number" id="t${i}" placeholder="dado"></div>`).join('') +
+      '<button class="primario" onclick="enviarTiradas()">Enviar tiradas</button>'
+    : '';
+}
+
+/* ---------- acciones ---------- */
+function enviar() {
+  const t = $('#texto').value.trim();
+  if (!t) return;
+  if (t.startsWith('/')) { $('#texto').value = ''; comandoWeb(t.toLowerCase()); return; }
+  if (TTS) pararVoz();
+  if (escuchando) { reco.onresult = null; reco.abort(); }
+  $('#texto').value = '';
+  llamar(() => api('/api/accion', 'POST', {texto: t}));
+}
+
+function comandoWeb(c) {
+  if (c === '/salir') reiniciar();
+  else if (c === '/escena') cerrarEscena();
+  else if (c === '/siguiente') siguienteEscena();
+  else if (c === '/guardar') avisoVoz('La partida se guarda sola tras cada turno.');
+  else avisoVoz('Comandos: /salir (abandonar la partida), /escena (completar el paso), /siguiente (abrir el siguiente paso)');
+}
+
+/* ---------- dictado por voz ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let reco = null, escuchando = false, baseTexto = '';
+if (!SR) $('#bMic').style.display = 'none';
+
+function avisoVoz(msg) {
+  $('#error').textContent = msg; $('#error').style.display = 'block';
+}
+
+function alternarVoz() {
+  if (!SR) return;
+  if (TTS) pararVoz();  
+  if (escuchando) { reco.stop(); return; }
+  $('#error').style.display = 'none';
+  reco = new SR();
+  reco.lang = 'es-ES';
+  reco.continuous = true;
+  reco.interimResults = true;
+  baseTexto = $('#texto').value.trim();
+  reco.onstart = () => { escuchando = true; $('#bMic').classList.add('grabando'); };
+  reco.onresult = ev => {
+    let t = '';
+    for (let i = 0; i < ev.results.length; i++) t += ev.results[i][0].transcript;
+    $('#texto').value = (baseTexto ? baseTexto + ' ' : '') + t.trim();
+  };
+  reco.onerror = ev => {
+    const m = {
+      'not-allowed': 'Permiso de micrófono denegado. Pulsa el candado de la barra de direcciones y permite el micrófono.',
+      'service-not-allowed': 'El navegador no permite el reconocimiento de voz en esta página.',
+      'audio-capture': 'No se detecta ningún micrófono.',
+      'network': 'El reconocimiento de voz necesita conexión a internet.'
+    }[ev.error];
+    if (m) avisoVoz(m); else if (ev.error !== 'no-speech' && ev.error !== 'aborted') avisoVoz('Error de voz: ' + ev.error);
+  };
+  reco.onend = () => { escuchando = false; $('#bMic').classList.remove('grabando'); };
+  try { reco.start(); } catch (e) { avisoVoz('No se pudo iniciar el micrófono: ' + e.message); }
+}
+
+function enviarTiradas() {
+  const partes = [];
+  for (let i = 0; i < V.tiradas.length; i++) {
+    const v = $('#t' + i).value;
+    if (v === '') { alert('Falta el resultado de la tirada ' + (i + 1)); return; }
+    const t = V.tiradas[i], total = Number(v) + Number(t.bonus);
+    partes.push(`${t.personaje} (${t.motivo}): dado ${v}, bonificador ${t.bonus >= 0 ? '+' : ''}${t.bonus}, total ${total}`);
+  }
+  llamar(() => api('/api/accion', 'POST', {texto: 'Resultados de las tiradas → ' + partes.join(' | ')}));
+}
+
+/* ---------- selección de grupo ---------- */
+function actualizarSeleccion() {
+  const marcados = [...document.querySelectorAll('#iPJ input')];
+  const n = marcados.filter(i => i.checked).length;
+  marcados.forEach(i => {
+    const carta = i.closest('.carta');
+    carta.classList.toggle('sel', i.checked);
+    const bloq = !i.checked && n >= GRUPO;
+    i.disabled = bloq;
+    carta.classList.toggle('bloq', bloq);
+  });
+  $('#contador').textContent = `${n}/${GRUPO}`;
+  $('#contador').classList.toggle('completo', n === GRUPO);
+  $('#bEmpezar').disabled = ocupado || n !== GRUPO;
+}
+
+function empezar() {
+  const ids = [...document.querySelectorAll('#iPJ input:checked')].map(i => i.value);
+  if (ids.length !== GRUPO) { alert(`Elige exactamente ${GRUPO} personajes`); return; }
+  llamar(() => api('/api/nueva', 'POST', {detalle: $('#iDetalle').value, ids}), true);
+}
+const cargar = () => llamar(() => api('/api/cargar', 'POST'), false, false);
+const cerrarEscena = () => confirm('¿Completar este paso y generar el resumen?') &&
+  llamar(() => api('/api/escena/cerrar', 'POST'));
+const siguienteEscena = () => llamar(() => api('/api/escena/siguiente', 'POST'), true);
+
+document.querySelectorAll('#detalle button').forEach(b =>
+  b.onclick = () => llamar(() => api('/api/detalle', 'POST', {detalle: b.dataset.d})));
+$('#texto').addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); enviar(); }
+});
+
+/* ---------- voz del DM (síntesis de voz) ---------- */
+const TTS = 'speechSynthesis' in window;
+let vozes = [], hablando = false, tokenVoz = 0;
+const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+const ultimoDM = () => {
+  if (!V || !V.log) return '';
+  for (let i = V.log.length - 1; i >= 0; i--) if (V.log[i].tipo === 'dm') return V.log[i].texto;
+  return '';
+};
+
+function cargarVoces() {
+  vozes = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith('es'));
+  const sel = $('#vozSel'), guardada = lsGet('vozNombre');
+  sel.style.display = vozes.length ? '' : 'none';
+  sel.innerHTML = vozes.map(v => `<option value="${esc(v.name)}">${esc(v.name)}</option>`).join('');
+  if (guardada && vozes.some(v => v.name === guardada)) sel.value = guardada;
+  else {
+    const d = vozes.find(v => /natural/i.test(v.name)) || vozes.find(v => v.lang.toLowerCase() === 'es-es') || vozes[0];
+    if (d) sel.value = d.name;
+  }
+}
+
+function vozElegida() { return vozes.find(v => v.name === $('#vozSel').value) || vozes[0] || null; }
+
+function marcarLeyendo(v) {
+  hablando = v;
+  $('#bLeer').textContent = v ? '⏹ Parar' : '▶ Leer';
+  $('#bLeer').classList.toggle('leyendo', v);
+}
+
+function pararVoz() {
+  tokenVoz++;
+  speechSynthesis.cancel();
+  marcarLeyendo(false);
+}
+
+function trozosVoz(t) {
+  const res = [];
+  for (const parr of t.replace(/[*#_`>]/g, '').split(/\n+/)) {
+    const frases = parr.match(/[^.!?…]+[.!?…]*\s*/g) || [];
+    let acc = '';
+    for (const f of frases) {
+      if ((acc + f).length > 180 && acc) { res.push(acc.trim()); acc = ''; }
+      acc += f;
+    }
+    if (acc.trim()) res.push(acc.trim());
+  }
+  return res;
+}
+
+function hablar(texto) {
+  if (!TTS || !texto) return;
+  pararVoz();
+  const tok = tokenVoz, voz = vozElegida(), cola = trozosVoz(texto);
+  cola.forEach((t, i) => {
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = voz ? voz.lang : 'es-ES';
+    if (voz) u.voice = voz;
+    if (i === 0) u.onstart = () => { if (tok === tokenVoz) marcarLeyendo(true); };
+    if (i === cola.length - 1) u.onend = u.onerror = () => { if (tok === tokenVoz) marcarLeyendo(false); };
+    speechSynthesis.speak(u);
+  });
+}
+
+function leerUltimo() { hablando ? pararVoz() : hablar(ultimoDM()); }
+function cambiarVozAuto() { lsSet('vozAuto', $('#vozDM').checked ? '1' : '0'); if (!$('#vozDM').checked) pararVoz(); }
+function elegirVoz() { lsSet('vozNombre', $('#vozSel').value); hablar('Así sonará la voz del Dungeon Master.'); }
+
+if (TTS) {
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+  $('#vozDM').checked = lsGet('vozAuto') === '1';
+} else {
+  ['#lVoz', '#vozSel', '#bLeer'].forEach(s => $(s).style.display = 'none');
+}
+
+async function cargarInicio() {
+  const pjs = await api('/api/personajes');
+  const hayPredet = PREDET.every(id => pjs.some(p => p.id === id));
+  $('#iPJ').innerHTML = pjs.map(p => `<label class="carta">
+      <input type="checkbox" value="${esc(p.id)}" ${hayPredet && PREDET.includes(p.id) ? 'checked' : ''}
+             onchange="actualizarSeleccion()">
+      ${avatar(p.id, p.nombre)}
+      <div><b>${esc(p.nombre)}</b><span class="meta">${esc(p.raza)} ${esc(p.clase)} · nivel ${p.nivel}</span></div>
+    </label>`).join('');
+  actualizarSeleccion();
+}
+
+async function reiniciar() {
+  if (!confirm('¿Abandonar esta partida y empezar una nueva? (la partida guardada se sobrescribirá al empezar)')) return;
+  await llamar(() => api('/api/reiniciar', 'POST'));
+  cargarInicio();
+}
+
+(async () => {
+  V = await api('/api/estado');
+  if (!V.activa) await cargarInicio();
+  render();
+})();
+</script>
+</body>
+</html>

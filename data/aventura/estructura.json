@@ -1,0 +1,319 @@
+{
+  "partes": [
+    {
+      "id": 1,
+      "titulo": "Sharn",
+      "modo": "lineal",
+      "items": [
+        {
+          "id": "1.1",
+          "titulo": "La estación de mensajería"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Una llamada de auxilio"
+        },
+        {
+          "id": "1.3",
+          "titulo": "El yunque roto"
+        },
+        {
+          "id": "1.4",
+          "titulo": "En la mochila"
+        },
+        {
+          "id": "1.5",
+          "titulo": "Investigación"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Darguun",
+      "modo": "lineal",
+      "items": [
+        {
+          "id": "2.1",
+          "titulo": "Encuentro en el viaje marítimo"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Encuentro en el viaje terrestre"
+        },
+        {
+          "id": "2.3",
+          "titulo": "El mercado sangriento"
+        },
+        {
+          "id": "2.4",
+          "titulo": "El puño apretado"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Reyerta con los osgos"
+        },
+        {
+          "id": "2.6",
+          "titulo": "La carreta impulsada por un elemental"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Cantera Carmesí",
+      "modo": "lineal",
+      "items": [
+        {
+          "id": "3.1",
+          "titulo": "Llegada"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Encuentros en la villa de cantera carmesí"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Leyenda del mapa de cantera carmesí"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Campamento de la garra esmeralda",
+          "buscar": "R1. CAMPAMENTO DE LA GARRA ESMERALDA (NE 8)",
+          "codigo": "R1"
+        },
+        {
+          "id": "3.5",
+          "titulo": "Ruinas de vidrio fundido",
+          "buscar": "R2. RUINAS DE VIDRIO FUNDIDO (NE 2)",
+          "codigo": "R2"
+        },
+        {
+          "id": "3.6",
+          "titulo": "Refinería de los Cannith",
+          "buscar": "R3. REFINERÍA DE LOS CANNITH (NE 3)",
+          "codigo": "R3"
+        },
+        {
+          "id": "3.7",
+          "titulo": "Iglesia en ruinas",
+          "buscar": "R4. IGLESIA EN RUINAS",
+          "codigo": "R4"
+        },
+        {
+          "id": "3.8",
+          "titulo": "El hermano Garrow"
+        },
+        {
+          "id": "3.9",
+          "titulo": "Huida de cantera carmesí"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Las tierras enlutadas",
+      "modo": "lineal",
+      "items": [
+        {
+          "id": "4.1",
+          "titulo": "La niebla grisácea"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Esqueletos deformes"
+        },
+        {
+          "id": "4.3",
+          "titulo": "El pozo de los cadáveres"
+        },
+        {
+          "id": "4.4",
+          "titulo": "La boca de la mina"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Albohogar",
+      "modo": "libre",
+      "items": [
+        {
+          "id": "5.r1",
+          "tipo": "reglas",
+          "titulo": "Las salas rotatorias",
+          "extra": [
+            "Moverse por el mapa"
+          ]
+        },
+        {
+          "id": "5.r2",
+          "tipo": "reglas",
+          "titulo": "La exploración de Albohogar"
+        },
+        {
+          "id": "5.1",
+          "titulo": "Pozo de la mina",
+          "buscar": "W1. POZO DE LA MINA (NE 3)",
+          "codigo": "W1"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Sala rotatoria A",
+          "buscar": "W2. SALA ROTATORIA A",
+          "codigo": "W2"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Lavandería",
+          "buscar": "W3. LAVANDERÍA",
+          "codigo": "W3"
+        },
+        {
+          "id": "5.z1",
+          "tipo": "zona",
+          "titulo": "Ala de los investigadores",
+          "buscar": "W4. ALA DE LOS INVESTIGADORES",
+          "codigo": "W4"
+        },
+        {
+          "id": "5.4",
+          "titulo": "Acuartelamientos abrasados",
+          "zona": "5.z1",
+          "buscar": "W5. ACUARTELAMIENTOS ABRASADOS",
+          "codigo": "W5"
+        },
+        {
+          "id": "5.5",
+          "titulo": "Baños",
+          "zona": "5.z1",
+          "buscar": "W6. BAÑOS",
+          "codigo": "W6"
+        },
+        {
+          "id": "5.6",
+          "titulo": "Almacenes de emergencia",
+          "zona": "5.z1",
+          "buscar": "W7. ALMACENES DE EMERGENCIA",
+          "codigo": "W7"
+        },
+        {
+          "id": "5.z2",
+          "tipo": "zona",
+          "titulo": "Ala del personal auxiliar",
+          "buscar": "W8. ALA DEL PERSONAL AUXILIAR",
+          "codigo": "W8"
+        },
+        {
+          "id": "5.7",
+          "titulo": "Acuartelamientos del personal auxiliar",
+          "zona": "5.z2",
+          "buscar": "W9. ACUARTELAMIENTOS DEL PERSONAL AUXILIAR",
+          "codigo": "W9"
+        },
+        {
+          "id": "5.8",
+          "titulo": "Baños",
+          "zona": "5.z2",
+          "nombre_mostrado": "Baños (NE1)",
+          "buscar": "W10. BAÑOS (NE 1)",
+          "codigo": "W10"
+        },
+        {
+          "id": "5.9",
+          "titulo": "Capitán de la guardia",
+          "zona": "5.z2",
+          "buscar": "W11. CAPITÁN DE LA GUARDIA (NE 2)",
+          "codigo": "W11"
+        },
+        {
+          "id": "5.10",
+          "titulo": "Oficina",
+          "zona": "5.z2",
+          "buscar": "W12. OFICINA",
+          "codigo": "W12"
+        },
+        {
+          "id": "5.11",
+          "titulo": "Comedor",
+          "zona": "5.z2",
+          "buscar": "W13. COMEDOR",
+          "codigo": "W13"
+        },
+        {
+          "id": "5.12",
+          "titulo": "Sala rotatoria B",
+          "buscar": "W14. SALA ROTATORIA B",
+          "codigo": "W14"
+        },
+        {
+          "id": "5.z3",
+          "tipo": "zona",
+          "titulo": "Ala de la perrera",
+          "buscar": "W15. ALA DE LA PERRERA",
+          "codigo": "W15"
+        },
+        {
+          "id": "5.13",
+          "titulo": "Perrera",
+          "zona": "5.z3",
+          "buscar": "W16. PERRERA (NE 4)",
+          "codigo": "W16"
+        },
+        {
+          "id": "5.14",
+          "titulo": "Sala vacía",
+          "zona": "5.z3",
+          "buscar": "W17. SALA VACÍA",
+          "codigo": "W17"
+        },
+        {
+          "id": "5.15",
+          "titulo": "Sala rotatoria C",
+          "buscar": "W18. SALA ROTATORIA C (NE 2)",
+          "codigo": "W18"
+        },
+        {
+          "id": "5.16",
+          "titulo": "Sala de la luz quebrada",
+          "buscar": "W19. SALA DE LA LUZ QUEBRADA (NE 2)",
+          "codigo": "W19"
+        },
+        {
+          "id": "5.17",
+          "titulo": "Sala de escudriñamiento",
+          "buscar": "W20. SALA DE ESCUDRIÑAMIENTO",
+          "codigo": "W20"
+        },
+        {
+          "id": "5.18",
+          "titulo": "Entrada",
+          "buscar": "W21. ENTRADA",
+          "codigo": "W21"
+        },
+        {
+          "id": "5.19",
+          "titulo": "Cámara de la maquinaria",
+          "final": true,
+          "buscar": "W22. CÁMARA DE LA MAQUINARIA (NE 5)",
+          "codigo": "W22"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "El enfrentamiento final",
+      "modo": "lineal",
+      "items": [
+        {
+          "id": "6.1",
+          "titulo": "Emboscada!"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Conclusión",
+          "fin_pagina": 33
+        }
+      ]
+    }
+  ]
+}
