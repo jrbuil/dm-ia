@@ -1,0 +1,125 @@
+Cualidades especiales: sentido de la vibración hasta 60'
+Salvaciones: Fort +17, Ref +8, Vol +4
+Características: Fue 35, Des 6, Con 25, Int 1, Sab 8, Car 8
+Habilidades: Escuchar +18, Nadar +20
+Dotes: Ataque poderoso, Embestida poderosa, Golpe demoledor,
+Soltura con un arma (aguijón), Soltura con un arma (mordisco
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 12
+Tesoro: monedas no, bienes 50% (sólo piedra), objetos no
+Alineamiento: neutral (siempre)
+Avance: 16-32 (Gargantuesco); 33-45 DG (Colosal)
+Ajuste de nivel: —
+Esta criatura tiene la apariencia de un gusano gigantesco
+cubierto por una armadura quitinosa de placas de
+color púrpura oscuro. Sus fauces llenas de dientes son tan amplias como la altura de un ser
+humano.
+Estos excavadores gigantescos intentan consumir cualquier materia orgánica que encuentran.
+Los gusanos púrpuras son temidos por engullir a
+sus presas: grupos enteros de aventureros han desaparecido en sus gargantas, un individuo tras otro.
+El cuerpo de un gusano púrpura adulto mide 5' de diámetro y 80 de largo, y pesa unas 40.000 lb. Esta criatura tiene
+aguijón venenoso en la cola.
+Un gusano púrpura consume una gran
+cantidad de fango y roca cuando
+excava, y su estómago puede albergar gemas y otros objetos resistentes al ácido. En áreas ricas en
+minerales, sus desechos pueden
+contener minerales sin refinar.
+COMBATE
+En combate, el gusano púrpura
+se enrosca en una espiral de 20' de
+diámetro, mordiendo y golpeando
+con su aguijón a todo lo que se ponga
+asu alcance.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el gusano púrpura debe acertar con su ataque de mordisc:
+puede intentar efectuar una presa como acción gratuita sin pro
+de oportunidad. Si tiene éxito en la prueba de presa resultante i
+oponente y podrá intentar engullirlo en el asalto siguiente.
+Engullir (Ex): un gusano púrpura puede intentar engulli
+de un tamaño menor que él, al que haya agarrado con una p
+de presa. Una vez esté en el interior del monstruo, el oponent
+puntos de daño por aplastamiento y 8 puntos de daño por á
+infligidos por el aparato digestivo del gusano. La criatura €
+abrirse camino hasta el exterior utilizando un arma ligera corta
+para infligir 25 puntos de daño al tracto digestivo del gusano (
+la criatura se encuentre en el exterior, la acción muscular cier
+lo tanto, cualquier otro oponente engullido deberá volvera cox
+En el estómago de un gusano púrpura pueden llegara
+tes Grandes, 8 Medianos, 32 Pequeños, 128 Menudos, o 5
+más pequeños.
+Veneno (Ex): herida, salvación Fortaleza (CD 25); d
+Fuerza; daño secundario 2d6 Fuerza. La CD de la salvaciós
+ficador de Constitución.
+Habilidades: un gusano púrpura posee un bonificad
+cualquier prueba de Nadar para efectuar cualquier acción
+un peligro. Siempre puede elegir 10 en una prueba de 2
+está distraído o en peligro. Puede utilizar la acción de con
+nadando, siempre que lo haga en línea recta.
+Esta bestia parece alguna clase de gran reptil con un verdadero bosque de cabe-.
+Hendedura, zas sobre cuellos largos y delgados.
+Las hidras son monstruos reptilianos con múltiples cabezas; pueden despedazar con rapidez a cualquier enemigo excepto a los mejor acorazados.
+Su color va del marrón grisáceo al marrón oscuro, con el vientre ama-,
+rillo pálido o marrón claro. Sus ojos son de color ámbar y.
+los dientes, blancos amarillentos. Miden unos 20' de.
+largo y pesan 4.000 lb. aproximadamente.
+Las hidras no hablan.
+COMBATE |
+Una hidra puede atacar con todas sus cabezas
+sin ningún penalizador, incluso si se mueve 0
+carga durante el asalto.
+Se puede acabar con ella cortándole todas las cabe-.
+zas o matando su cuerpo. Para cercenarle una cabeza, el
+oponente debe tener éxito en un intento de Romper arma
+un arma cortante (el jugador debe decir dónde dirige.
+el ataque justo antes de hacer la tirada). Efectuar
+un intento de Romper arma provoca un ataque
+de oportunidad salvo que el que lo intente
+posea la dote Romper arma mejorado. Un
+oponente puede golpear a las cabezas de.
+una hidra desde cualquier posición desde.
+la cual pueda golpear a la hidra, ya que,
+las cabezas de la criatura se retuercen y,
+mueven en todas direcciones mientras.
+combate. Un oponente puede preparar.
+una acción de intentar Romper arma contra,
+la cabeza de una hidra cuando la criatura
+intente morderle.
+Cada una de las cabezas de una hidra
+tiene tantos puntos de golpe comoiguales a el total de los puntos de golpe
+normales de la criatura, dividido entre
+su número original de cabezas. Por
+ejemplo, si una hidra de cinco cabezas tiene 52 puntos; 10 o más puntos
+de daño cercenarán una cabeza (52 + 5=
+10,4; 10 al redondear hacia abajo).
+vocar un ataque La pérdida de una cabeza inflige un daño al cuerpo igual a la mitad del
+nmovilizará a su total de los puntos de golpe normales de esa cabeza. Un reflejo natural
+sella el cuello cortado para evitar una mayor pérdida de sangre. Una hidra
+ya no puede atacar con la cabeza que se le ha cercenado pero no recibe
+). Entonces
+a un oponente,
+rueba con éxito otros penalizadores.
+e sufrirá 2d8+12 Cada vez que se cercena una cabeza, dos nuevas brotan del cuello
+ido cada asalto, cercenado en 1d4 asaltos. Una hidra nunca puede tener más del doble
+ngullida puede de su cantidad original de cabezas a la vez, y cualquier cabeza adicional
+por encima de esa cantidad se agostará y morirá en el plazo de 1 día.
+Para evitar que crezcan dos cabezas de una cercenada, se deben infligi
+al menos 5 puntos de daño por ácido o fuego al cuello cercenado (es
+nte o perforante
+CA 17). Una vez
+“a el agujero; por
+tar para salir.
+aber 2 oponen- ] A ee .
+12 Diminutos o )
+TRAS LA PANTALLA: HIDRAS |
+Hemos intentado que las hidras sean monstruos difíciles de derrotar!
+mediante métodos convencionales. Los personajes que no tengan la dote,
+Romper arma mejorado encontrarán difícil y peligroso atacar cortando las,
+cabezas del monstruo, y la aptitud de curación rápida de la hidra implica que.
+el daño dirigido a su cuerpo se recupera con rapidez. La hidra recompensa a
+los personajes que tengan la dote Romper arma mejorado y a los grupos que
+aprendan a coordinar sus ataques de una forma eficaz.
+año inicial 1d6
+1 utiliza el bonior racial de +8 a
+especial o evitar
+Jadar, incluso si
+er mientras esté

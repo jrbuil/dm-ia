@@ -1,0 +1,110 @@
+como un hechicero no podrá tener un familiar. Una criatura
+con acceso a sortilegios de clérigo deberá prepararlos de forma
+normal y recibirá conjuros de dominio si así se especifica, pero
+no recibirá los poderes concedidos por los dominios al menos
+que tenga como poco un nivel de clérigo.
+Constreñir (Ex): tras una prueba de presa con éxito, la criatura
+con esta aptitud puede estrujar a su rival causándole daño contundente. La cantidad de daño aparecerá indicada en la ficha
+de la criatura. Si el monstruo dispone también de Agarrón
+mejorado (consulta en este mismo glosario), causará el daño de
+la constricción además del que cause con el arma o miembro
+empleado para agarrar.
+Consunción de energía (Sb): este ataque mina la energía
+vital de un oponente vivo y tiene lugar de forma automática
+en cuanto el ataque de la criatura golpee a su rival en cuerpo
+a cuerpo o a distancia. Cada consunción de energía con éxito
+infligirá uno o más niveles negativos (la descripción indicará
+exactamente cuántos). Cuando un ataque que produzca consunción de energía resulte en un golpe crítico, consumirá el doble
+de la cantidad indicada. Salvo que se especifique lo contrario,
+por cada nivel negativo que inflija a un rival, la criatura con esta
+aptitud recuperará 5 pg (10 pg mediante un crítico). Estos pg
+temporales duran 1 hora.
+Por cada nivel negativo, el rival afectado sufrirá un -1 en todas
+sus pruebas de habilidad y característica, ataques, TS y perderá 1
+nivel efectivo o DG (cuando se emplee para una tirada de dado
+o cálculo). Si es un lanzador de conjuros, también perderá un
+espacio de conjuro del nivel más alto que pueda lanzar y, si ha
+lugar, un conjuro preparado de ese mismo nivel; esta pérdida
+persistirá hasta que se elimine el nivel negativo.
+Los niveles negativos permanecen en efecto hasta haber
+transcurrido 24 horas o hasta ser eliminados por medio de un
+conjuro, como restablecimiento. En ese momento, la víctima
+debe intentar un TS de Fortaleza contra CD 10 + 1/2 de los DG:
+de su atacante + el modif. de Car del atacante (la CD exacta se
+indicará en la descripción de la aptitud). Si tiene éxito, el nivel
+negativo desaparecerá sin causar daño alguno permanente. Si
+falla, el nivel negativo desaparece, pero el nivel de la criatura se
+verá reducido en 1 de forma permanente. Debe realizarse un TS
+independiente para cada nivel negativo que se sufra.
+Convocar (Ex): una criatura con la aptitud de convocar puede
+llamar a otras criaturas específicas de su raza, de una manera
+muy similar al conjuro convocar monstruo, pero por lo general
+sólo tiene una posibilidad limitada de éxito (tal y como especifica su descripción). Tira un d%; si falla, ninguna criatura
+responderá a su llamada. Las criaturas convocadas regresarán de
+forma automática a su lugar de origen tras 1 hora. Una criatura
+que acabe de ser convocada no podrá emplear su propia aptitud
+de convocación durante 1 hora.
+La mayoría de las criaturas con esta aptitud no la utilizan a la
+ligera, ya que las deja en deuda con la criatura llamada. Por regla
+general, sólo la usarán cuando sea imprescindible para salvar la
+vida.
+A cada aptitud de convocar se le asigna un nivel de conjuro,
+adecuado para los cálculos referentes a las pruebas de Concentración eintentos de disipar a la criatura convocada. Tal y como
+se menciona en la página 37 de la Guía del Dungeon Master, no se
+conceden recompensas en PX por las criaturas convocadas.
+Curación rápida (Ex): una criatura con la aptitud especial de
+curación rápida recupera pg a un rito excepcionalmente veloz, a
+menudo 1 o más puntos por asalto, según se indique en su ficha
+(por ejemplo, un cieno de sangre y fuego tiene curación rápida
+8). Excepto por lo que se indica en estas líneas, la curación rápida
+se considera igual que la natural (Mdj, pag. 146). Esta aptitud no
+sirve para recuperar los pg perdidos a causa de inanición, sed o
+asfixia, ni permite, salvo que se especifique lo contrario, que la
+criatura regenere o se reimplante miembros que haya perdido.
+Dado de golpe racial: este es el tipo de DG que posee un monstruo en virtud del tipo de criatura que es. Los DG obtenidos
+mediante la adquisición de niveles de clase no son DG raciales.
+Por ejemplo, el asesino corruptor del destino descrito en este
+libro es una criatura de 12 DG gracias a sus cinco niveles de
+asesino, pero posee 7 DG raciales (el mismo número que un
+corruptor del destino sin niveles de clase).
+Desgarramiento (Ex): una criatura con este ataque especial
+obtiene ataques naturales adicionales cuando efectúa una presa
+sobre sus enemigos. Normalmente, un monstruo solo puede
+atacar con una de sus armas naturales mientras está efectuando
+una presa, pero aquellos que tengan la aptitud de desgarramiento
+obtendrán dos ataques de garra adicionales (que sólo podrán usar
+contra el enemigo apresado). Los ataques de desgarramiento
+no sufren el penalizador habitual de -4 por atacar con un arma
+natural mientras se efectúa una presa.
+Un monstruo con la aptitud de desgarramiento debe comenzar su turno apresando a un rival para usar este ataque especial,
+no empezar una presa y desgarrar el mismo turno.
+Engullir (Ex): si la criatura que posee esta aptitud especial
+comienza su turno con un rival inmovilizado en su boca
+(consulta 'Agarrón mejorado, en este mismo glosario), podrá
+intentar una prueba de presa de igual forma que si pretendiese
+inmovilizarlo. Si tiene éxito, la criatura se tragará a su víctima
+y le infligirá el daño de mordisco normal. Salvo que se diga
+lo contrario, la víctima engullida podrá tener, como máximo,
+una categoría de tamaño menor que la de la criatura que se la
+trague.
+Ser engullido tiene varias consecuencias, que dependen de
+la criatura que engulla. La víctima tragada se considerará inmovilizada, mientras que su devorador no lo estará. La criatura
+engullida podrá tratar de abrirse paso cortando con cualquier
+arma ligera cortante o perforante (la cantidad de daño necesaria
+para liberarse figurará en la descripción de la criatura), o sencillamente tratar de escapar de la presa. La CA del interior de la
+criatura engullidora suele ser 10 + 1/2 de su armadura natural,
+sin modificadores por tamaño o Destreza. Si la criatura engullida
+se libera de la presa, logrará ascender de nuevo a la boca de su
+agresor, donde podrá ser mordida o tragada de nuevo.
+Entorno: este dato de la descripción de un monstruo indica
+el clima y terreno (tal y como se definen en el Capítulo 3 de la
+Guía del Dungeon Master) donde suele habitar. Ten en cuenta que
+estos entornos también pueden existir en algunas secciones de
+dungeon, debido a efectos mágicos o intervención sobrenatural, o como rasgos especiales de un dungeon u otros entornos
+distintos.
+Golpe alineado: los ataques realizados por una criatura con
+esta aptitud se consideran alineados a efectos de superar las
+reducciones de daño. Cuando sea aplicable, aparecerá indicado
+en la línea de “Opciones de ataque” del bloque de estadísticas
+de la criatura, seguido por los alineamientos en cuestión entre
+paréntesis (bueno, caótico, legal o maligno).

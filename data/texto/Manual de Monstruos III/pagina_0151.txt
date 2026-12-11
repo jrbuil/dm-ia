@@ -1,0 +1,113 @@
+Sabandija Diminuta (plaga)
+Dado de golpe: 9d8 (40 pg)
+Iniciativa: +9
+Velocidad: 50' (10 casillas)
+CA: 19 (Destreza +5, tamaño +4), toque 19,
+desprevenido 14
+Ataque base/Presa: +6/-
+Ataque: enjambre (2d6)
+Ataque completo: enjambre
+Frente/Alcance: 10/0'
+Ataques especiales:
+distracción, herir
+Cualidades especiales:
+caminar sobre las aguas,
+inmune al daño de las
+armas, rasgos de plaga,
+rasgos de sabandija, sentido
+de las ondas, visión en la
+oscuridad 60,
+Tiros de salvación: Fort +6,
+Características: Fue 1, Des 20,
+Habilidades: Avistar +4,
+Esconderse +17*
+Dotes: Iniciativa mejorada?
+Entorno: pantanos cálidos
+Organización: solitario, flota (2-4
+plagas) o flotilla (11-20 plagas)
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Una plaga de insectos del tamaño de escarabajos, ar
+largas ventosas puntiagudas, se desliza hacia ti sobre ||
+del agua salobre.
+Los zancudos son insectos depredadores cuya fisiolo,
+mite “caminar” sobre la superficie del agua con la misn
+que sobre la tierra. Acosan a criaturas grandes, perforá
+sus largos y peligrosos aguijones para consumir la «
+gotea en el agua. A pesar de la naturaleza peligrosa de
+las razas humanoides a veces cazan plagas de zancuc
+fritos los consideran una delicia. Un zancudo individ
+de largo y pesa 1/2 libra.
+COMBATE
+Como cualquier plaga, la plaga de zancudos rodea
+cualquier criatura de sangre caliente que se encuentr
+inflige 2d6 puntos de daño (más el daño de su aptitu:
+ver a continuación) a cualquier criatura cuyo espacic
+final de su movimiento.
+Distracción (Ex): cualquier criatura viva, que sea y
+al daño del ataque de enjambre infligido por la plaga de
+y comience su turno con una plaga en su casilla est:
+durante 1 asalto; un TS de Fortaleza CD 14 niega e:
+Incluso después de haber realizado con éxito la salvaci
+JDOS O concentrarse en conjuros dentro del área requiere una prueba
+de Concentración (CD 20 +nivel del conjuro). Utilizar habilidades que requieran paciencia o concentración requiere una prueba
+de Concentración CD 20. La CD de la salvación se basa en la
+Constitución. ,
+Herir (Ex): cualquier criatura viva dañada por
+TO +1 “im, una plaga de zancudos continua sangrando, perdiendo 1 punto de golpe cada asalto
+posterior. Heridas múltiples no
+ocasionan una pérdida acumulativa
+de sangre. La hemorragia puede
+detenerse con una prueba de Sanar
+CD 100 la aplicación de un conjuro
+de curar o cualquier otró tipo de
+magia sanadora.
+Caminar sobre las aguas (Ex): las
+plagas de zancudos se pueden mover por
+el agua con la misma facilidad que sobre
+la tierra. Esta aptitud funciona igual
+que el conjuro caminar sobre las
+aguas, excepto que es una aptitud
+extraordinaria y que el zancudo
+toca el agua en lugar de flotar
+sobre ella. Una plaga de zancudos
+que este sumergida subirá a la superficie (igual que el efecto del conjuro),
+pero si es obligada a permanecer bajo el
+agua durante 5 o más asaltos, debe realizar una
+prueba de Fortaleza CD 15 cada asalto o perecer
+ahogada.
+Sentido de las ondas (Ex): una plaga de
+zancudos se da cuenta de la presencia (y localiza)
+a cualquier criatura que se encuentre a menos de 30,
+Plaga de zancudos siempre que este en la misma masa de agua que el
+zancudo.
+Habilidades: los zancudos tienen un bonificador
++4 a las pruebas de Avistar. *Los zancudos ganan un bonificador
+racial +4 a las pruebas de Esconderse cuando se encuentran en
+pantanos o en terrenos húmedos.
+LAS PLAGAS DE ZANCUDOS
+vía les per EN EBERRON
+mados con
+superficie
+a facilidad Las plagas de zancudos son una molestia mortal en el pantano
+ndolas con Reptante (en la Marca sombría) y en la marisma Vil (en Droaam
+angre que occidental). Docenas de plagas de zancudos rodean la fortaleza
+esta plaga, en ruinas situada en lo alto de Karthoon Tor, ubicada en la
+los, ya que marisma Vil, atraídos por la presencia del señor de las sabandijas
+¡al mide 7”
+que tiene establecida allí su guarida (consulta el apartado de los
+Los señores de las sabandijas en Eberron', en este mismo libro,
+para obtener más información).
+y ataca a LAS PLAGAS DE ZANCUDOS
+>. La plaga EN FAERUN
+| de herir; Las plagas de zancudos molestan a los viajeros que pasan a través
+ocupe al del pantano de la Culebra, al este de Luzhkheq en Khessenta y
+aterrorizan con frecuencia a los habitantes del Gran pantano,
+ulnerable al este de Cormyr. Plagas de zancudos ciegos albinos habitan
+zancudos, el mar Sin luz y otros lagos y mares de la Infraoscuridad; estas
+¡ mareada plagas de la Infraoscuridad tienen vista ciega en lugar de visión
+tte efecto. en la oscuridad.
+ón, lanzar

@@ -1,0 +1,89 @@
+(2-2: EL ACECHADOR AZOTE DE SOMBRAS
+Ataque S.de S.de S. de
+Nivel base Fort Ref Vol Especial
+E +0 +0 +2 +2  Detectarelmal, sigilo sacro
++1 +0 +3 +3  Descubrirsubterfugio +2
++2 +1 +3 +3  Ataquefurtivo+Id6
+43 + +4 +4  Descubrirsubterfugio +4
++6 +2 +6 +6  Descubrirsubterfugio +6
+M4 +3 +7 +7  Golpesagrado
+“afectaal siguiente ataque que realice en el mismo asalto en
+“elquela utilice.
+Utilizar esta aptitud es una acción rápida que no provoca
+“ataques de oportunidad.
+JEMPLO DE ACECHADOR AZOTE DE
+OMBRAS
+Farsithumana Per 3/Clr 2/Aaz 3; VD 8; humanoide Mediano;
+1 desprevenida 18; Atq base +5; Pre +7; Atq o Atq compl +9
+0Jel1d8+3, maza pesada +1); AE ataque furtivo +3d6, expulsar
+"muertos vivientes 3/día (+0, 2d6+2, 2); CE aura buena, aura
+legal descubrir subterfugio +2, detectar el mal, encontrar
+rampas, evasión, sentido de las trampas +1, sigilo sacro; AL
+Hibilidades y dotes: Averiguar intenciones +8, Avistar
+43, Buscar +6, Engañar +4, Esconderse +13, Escuchar +13,
+Noverse sigilosamente +13, Reunir información +8, Saber
+(rdigión) +4; Esquiva, Iniciativa mejorada, Movilidad, Soltura
+tonunarma (maza pesada).
+lliomas: común.
+Ataque furtivo (Ex): Farsi inflige 3d6 puntos de daño
+alicional cuando flanquea a un oponente o siempre que su
+úijetivo no puede beneficiarse de su bonificador de Desreza. Este daño adicional se aplica a los ataques a distancia
+sidlobjetivo se encuentra a 30' o menos. Las criaturas con
+wcultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+noson vulnerables a éste. Farsi puede elegir causar daño no
+Lal con su ataque furtivo, pero sólo con un arma diseñada
+pareste propósito, como una cachiporra.
+Detectar el mal (St): Farsi puede utilizar detectar el mal
+a voluntad. Consulta el conjuro, pág. 230 del Manual del
+gador.
+Encontrar trampas (Ex): Farsi puede encontrar, desarmar
+udesactivar trampas con una CD de 20 o superior. Puede
+tilizarla habilidad de Buscar para localizar trampas mágicas
+'ylade Inutilizar mecanismo para desactivarlas (CD de 25 +
+eInivel del conjuro utilizado para crearlas). Si su resultado
+Conjuros diarios/conocidos
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+o desarmarla.
+Evasión (Ex): de verse sometida a un ataque que normalmente permite un TS de Reflejos para medio daño, Farsi no
+sufre ninguno si realiza la salvación con éxito.
+Sigilo sacro (Sb): Farsi puede perder un conjuro divino
+que tuviera preparado en memoria para obtener un bonificador sagrado de +4 a las pruebas de Esconderse y Moverse
+sigilosamente durante tantos minutos como nivel tenga el
+conjuro así sacrificado.
+: crear
+Conjuros de clérigo preparados (5* nivel de lanzado
+agua, detectar magia, luz, remendax, resistencia; 1%: bendecir,
+detectar el caos, escudo de la fe, fatalidad (CD 13), protección contra
+el caos*!; 2: alinear arma, estallar? (CD 13), inmovilizar persona
+(CD 13), silencio (CD 13); 3:: círculo mágico contra el caos”,
+convocar monstruo TIL.
+D: conjuro de dominio. Dominios: Destrucción (castigo
+1/día, +4 al ataque, 2 puntos de daño adicional), Ley (lanza
+conjuros legales [*] a 6* nivel de lanzador).
+Posesiones: coraza de mithril +1, escudo ligero +1, maza pesada +1,
+soporte para cápsulas de armas triplef, cápsula arrasafantasmasf,
+cápsula chisparrápidat.
+Y Nuevo equipo detallado en el Capítulo 5.
+ACECHADOR
+DELAS TIERRAS ALTAS (Am)
+Las montañas son inclementes y la capacidad de encontrar
+comida a gran altitud supone a menudo la diferencia entre
+la supervivencia o la inanición. Para los que viven en estas
+regiones, los cazadores proveen no sólo de comida, sino
+también de ropa, refugio y herramientas cuando traen pieles
+y huesos de animales. Los mejores cazadores a gran altitud,
+los acechadores de las tierras altas son rastreadores consumados, con un conocimiento instintivo de sus montañosos
+territorios.
+Los batidores (ver pág. 5) son los candidatos con más
+inclinación a convertirse en acechadores de las tierras altas,
+si bien también encontramos bastantes pícaros, y la clase de

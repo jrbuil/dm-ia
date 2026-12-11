@@ -1,0 +1,105 @@
+TABLA 7-6: APTITUDES ESPECIALES DE LOS ESCUDOS.
+Menor Intermedia Mayor — Aptitud especial Modif. al precio de mercado
+== 68-71 32-34 Resistente ala electricidad +18.000 po
+- 86-95 47-56 Fortificante moderado Bonif. +31
+pu - 60-64 Resistente al ácido, mejorado +42.000 po +
+ES > 65-69 Resistente al frio, mejorado +42.000 po,
+- - 70-74 Resistente a la electricidad, mejorado +42.000 po |
+- - 75-79 Resistente al fuego, mejorado +42.000 po
+- - 80-84 Resistente al sonido, mejorado +42.000 po
+- - 85-86 Resistente a conjuros (17) Bonif. +41
+- - 87 De controlar muertos vivientes +49.000 po
+- > 88-91  Fortificante intenso Bonif. +51
+- 92-93  Reflectante Bonif. +51
+- - 95 Resistente al ácido, mayor +66.000 po
+LEA - 97 Resistente a la electricidad, mayor  +66.000 po
+- - 98 Resistente al fuego, mayor ——.—+66.000 po
+- - 99 Resistente al sonido, mayor +66.000 po
+1 Añádelo al precio. de mercado. por el bonificador de mejora dela tabla 7-2:
+armadura. y escudos, para determinar el precio total de mercado.
+2 Si sale una aptitud especial dos veces, sólo.cuenta una. Si salen. dos.
+versiones de la misma aptitud especial, utiliza la mejor. ; 4
+Además, cualquier proyectil o arma arrojadiza destinado a un objetivosi-j,
+tuado a S' o menos del pan del escudo abandonará su objetivo ori-4
+ginal para golpear a éste (si el portador tiene cobertura total con respecto al atacante, el proyectil o el arma arrojadiza no se desvían). Es más, los
+que ataquen al portador con armas a distancia ignorarán cualquier posibilidad de fallo que pudiera aplicarse normalmente. Los proyectiles y armas arrojadizas que tengan un bonificador de mejora más alto que el bonificador a la CA base del escudo no son desviados hacia el portador
+¿(pero el bonificador de CA incrementado del escudo sigue aplicándose
+| contra estas armas). El portador activa esta aptitud con una palabra de
+mando y puede desactivarla repitiendo la misma palabra.
+Abjuración moderada..NL.8. Fabricar armas y armaduras mágicas, escudo de entropía. Precio: bonificador +1.
+Cegador: un. escudo con este encantamiento centellea con una luz
+brillante hasta dos veces por día si se lo. ordena el portador. Todos aquellos
+que estén a menos de 20”, excepto el portador, deben conseguir un TS de
+Reflejos (CD 14) o quedarán cegados durante 1d4 asaltos.
+Evocación moderada. NL.Z. Fabricar.armas y armaduras mágicas, ceguera/sordera, luz abrasadora. Precio: honificador+1._———
+Controlar muertos vivientes; el portador de una armada o.escudo
+¿con este encantamiento puede controlar hasta 26 DG-de muertos vivien-
+¡tes por día, como un conjuro. de controlar muertos vivientes. Alamanecer de
+«cada día, el portador pierde. el control de cualquier muerto viviente que
+estuviera aún bajo su dominio, La armadura o escudo con este poder parece estar hecha de hueso; esta característica es completamente decorati- |
+¡ya y no tiene efecto alguno sobre la armadura. '
+Nigromancia fuerte. NL 13. Fabricar armas y armaduras mágicas,.con=;
+trolarmuertos vivientes. Precio + 49.000 po. +
+_Desviaflechas: este escudo protege al portador como si tuviera la do-,
+te Desviar flechas. Una vez por asalto, cuando normalmente hubiera sido|
+golpeado por un arma de ataque a distancia, puede hacer un TS
+jos (CD 20). Si el arma de ataque a distancia tiene un bonificador de me-|
+ljora, la CD se incrementa en esa. cantidad. Si tiene éxito, el escudo desvía:
+_ el arma. El portador debe saber que lo van a atacar y no estar despreveni-
+¡do. El intento de desviar un arma de ataque a distancia no cuenta como
+una acción. Las armas de ataque a distancia excepcionales, como las rocas,
+lanzadas por los gigantes o.las flechas ácidas de Melf; no se pueden desviar.
+, Abjuración débil NL 5. Fabricar armas y armaduras mágicas,-esc |
+| Precio: bonificador +2 EA m1]
+Etereidad (de): a una orden, este encantamiento permite al portador,
+de la armadura convertirse en etéreo (consulta el conjuro excursión etérea)
+una vezal día. El personaje puede permanecer etéreo tanto tiempo.como.
+quiera pero.una vez vuelva a su estado normal no puede convertirse otra;
+vez en etéreo durante el resto del día. Lats le
+__Transmutación fuerte. NL 15. Fabricar armas y armaduras mágicas, ex-
+Lcursión etérea. Precio: bonificador +3. /
++—Eantasmal: esta armadura o escudo parecen casi translúcidos, Tanto.
+Lsus bonificadores de mejora como los de armadura cuentan contra el ata-
+| que de criaturas incorporales. Más aún, pueden serrecogidos, movidos y.;
+llevados por criaturas de este tipo en cualquier momento. Las criaturas,
+incorporales ganan los bonificadores de mejora de la armadura o.el escu-!
+do tanto contra los.ataques de criaturas corporales.como incorporales y
+pueden seguir pasando libremente a través de objetos sólidos...
+Transmutación fuerte. NL15. Fabricar armas y armaduras mágicas, ele-,
+reidad. Precio: bonificador +3 ATEO 4
+)- Fortificante: esta armadura o escudo pro ági
+¡protege las zonas vitales del portador de una manera más efectiva. Cuandose produce un golpe crítico o un ataque furtivo sobre el portador, exis-|
+te una posibilidad de que el golpe crítico o el ataque furtivo sean negados)
+y el daño se tire de la forma normal (en lugar de la modificada). E.
+Tipo de fortificamiento — Posibilidad de daño normal Precio.de mercado
+Moderado 75% —Bonif.+3
+Intenso 100% Bonif. +5
+Abjuración fuerte. NL 13. Eabricar armas y. armaduras mágicas, deseo li-
+¿mitado o milagro. Precio variable (consulta arriba).
+-  Golpeador: este escudo está hecho para realizar un ataque de golpear con
+el escudo. Un escudo grande golpeador inflige daño como si fuera un arma de
+dos categorías de tamaño más grande (por tanto un escudo ligero Intermedio
+infligirá 1d6 puntos de daño y-un escudo pesado Intermedio infligirá 1d8
+puntos de daño). El escudo actúa como.un arma +1 cuando es utilizado para
+golpear (este encantamiento sólo lo tienen los escudos pesados y ligeros).
+Transmutación moderada. NL 8. Fabricar armas y armaduras mágicas,
+fuerza de toro. Precio: bonificador +1._—
+Tlusoria: una armadura con esta capacidad parece normal. Auna orden,
+la armadura cambia de forma y. adopta la apariencia de unos ropajes nor-,
+males, pero conserva todas sus propiedades (incluyendo el peso) cuando se!
+transforma. Sólo un conjuro de visión verdadera o magia similar revela la
+verdadera naturaleza de la armadura cuando tiene la apariencia cambiada.
+Ilusión moderada. NL 10. Fabricar armas y armaduras mágicas, alterar
+el propio.aspecto. Precio: bonificador +1... =l
+Invulnerabilidad (de): la armadura otorga al portador unareducción.,
+del daño de 5/magia. e dll
+Abjuración y tal vez evocación (si se usa milagro), fuerte. NL 18. Fabricar +
+armas y armaduras mágicas, piel pétrea, deseo o milagro. Precio: bonifi |
+Reflectante: este escudo parece un espejo. Su superfici
+mente reflectante. Una vez al día, como acción gratuita, sele pued:
+_que refleje un conjuro y lo devuelva a su lanzador exactamente
+¡haría el conjuro relorno de conjuros.. AA IA z
+| Abjuración fuerte.NL 14, Fabricar armas y armaduras mágicas, retorno!
+pde conjums Precio: bonificador +5,
+, iza: ura resbaladiza parece estar siempre impregna-
+'da conuna capa de aceite grasiento. Añade un bonificador de capacidad

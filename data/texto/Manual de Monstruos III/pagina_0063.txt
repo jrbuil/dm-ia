@@ -1,0 +1,86 @@
+Dracotauro
+Dragón Grande
+Iniciativa: +1
+Velocidad: 50' (10 casillas)
+CA: 17 (natural +5, tamaño -1, Destreza +1,
+armadura de cuero +2), toque 10,
+desprevenido 16
+Ataque base/Presa: +3/+11
+Ataque completo: lanza +6 c/c (2d6+6/x3)
+Frente/Alcance: 10/5
+Ataques especiales:  escupirfuego
+Cualidades especiales: inmunidad a los efectos mágicos de sueñ
+y parálisis, visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +6, Ref +4, Vol +5
+Características: Fue 18, Des 12, Con 16,
+Habilidades: Averiguar intenciones +6, Avistar +6,
+Conocimiento de conjuros +4, Equilibric
+Escuchar +6, Intimidar +7, Nadar +8,
+Saber (arcano) +4, Saltar +16, Superviven:
+Usar objeto mágico +7
+Dotes: Ataque poderoso, Voluntad de hierro
+Entorno: pantanos templados
+Organización: grupo (2-3), banda (6-10 más 50% de
+no combatientes más 1 bárbaro
+de no combatientes más 2 bárbaros
+de 3.:"-6' nivel y 1 líder
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: +5
+— +8 Fuerza, +2 Destreza, +6 Constitución, +2 Inteligencia, +2
+Carisma.
+— Tamaño Grande: penalización -1 a la CA,-1 al ataque, -4 a las
+pruebas de Esconderse, bonificador +4 a las pruebas de presa, los
+límites de carga y levantamiento son el doble de los personajes
+Medianos.
+— Frente/Alcance: 10/5'
+— Visión en la oscuridad 60' visión en la penumbra.
+— DG raciales: un dracotauro comienza con tres niveles de
+dragón, los cuales le proporcionan 3d12 DG, un ataque base de
++3 y unos bonificadores a los TS de Fort +3, Ref +3 y Vol +3.
+— Habilidades raciales: los niveles de dragón de un dracotauro
+le proporcionan puntos de habilidad igual a 6 x(6 +modificador
+Int). Sus habilidades cláseas son Averiguar intenciones, Avistar,
+Conocimiento de conjuros, Escuchar, Intimidar, Nadar, Saltar,
+Saber (arcano), Supervivencia y Usar objeto mágico. Gracias a su
+Dracotauro Bbr 4 nivel
+Dragón Grande
+60' (12 casillas) ES
+20 (tamaño 1, natural +5, Destreza +2, camisote de mallas
+de gran calidad +4), toque 11, desprevenido 20
+hacha de batalla +13 c/c (2d6+7/x3) al
+hacha de batalla +11/+6 c/c (2d6+7/x3) y hacha de mano
+escupir fuego, furia
+o inmunidad a los efectos mágicos de sueño y parálisis,
+visión en la oscuridad 60, visión en la penumbra
+Averiguar intenciones +7, Avistar +7, Conocimiento
++5, — de conjuros +6, Equilibrio +5, Escuchar +10,
+Intimidar +11, Nadar +9, Saber (arcano) +6, Saltar +28,
+ia +6, Supervivencia +10, Usar objeto mágico +7
+Ataque poderoso, Combate con dos armas,
+Voluntad de hierro
+pantanos templados
+grupo (2-3), banda (6-10 dracotauros más 50% de no
+combatientes) o tribu (2 más 30-60 dracotauros más 50%
+de no combatientes y 1 líder de 4-10 “nivel)
+estándar
+normalmente neutral maligno
+según clase de personaje
+cola, los dracotauros tienen un bonificador racial +4 a las pruebas
+de Equilibrio, Saltar y Nadar.
+— Dotes raciales: los DG de un dracotauro le conceden 2
+dotes.
+— Competencia con armas y armaduras: competencia con
+todas las armas naturales y todas las armas simples. Competencia
+con armadura ligera.
+— Bonificador +5 de armadura natural.
+— Armas naturales: mordisco (1d8) y coletazo (1d8).
+— Ataques especiales (ver anteriormente): escupir fuego.
+— Cualidades especiales (ver anteriormente): inmunidad a los
+efectos de sueño mágico y parálisis.
+— Idiomas automáticos: dracónico. Idiomas adicionales: cualquiera.
+— Clase predilecta: hechicero.
+— Ajuste de nivel: +5.

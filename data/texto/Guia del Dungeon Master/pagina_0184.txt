@@ -1,0 +1,113 @@
+Rasgos de clase
+Estos son los rasgos de la clase de prestigio caminante del horizonte. un bc
+Competencia con armas y armaduras: los caminantes del horizon- unbe
+te no adquieren ninguna competencia con armas ni armaduras. criatt
+Familiaridad con el terreno: a medida que viajan, los caminantes desarro- ¿De
+llanuna conexión mística con el mismo suelo sobre el que pisan. En cadanivel, ; la rese
+añaden un nuevo entorno de terreno a su repertorio, de entre los que se des- | ¡Eres :
+criben más adelante. La familiaridad con el terreno otorga a un caminante. ¿o hau
+¡un bonificador en las pruebas que impliquen habilidades relevantes en 45
+ese entorno, o algún otro beneficio apropiado. El caminante también sa-. 4 A, EE
+be cómo enfrentarse a peligrosas criaturas que suelen forma parte de la LES ANS Í
+'fauna de ese terreno, obteniendo un bonificador introspectivo de +1 en IES SA
+las tiradas de ataque y daño contra seres en cuya descripción aparezca
+ese tipo de terreno mencionado en el apartado de Entorno
+(consulta el Manual de monstruos), El caminante únicamente obtiene el bonificador si la descripción del Manual de
+monstruos menciona específicamente el tipo de terreno.
+Los caminantes del horizonte llevan consigo su faimiliaridad con el terreno allí donde van, y retienen
+llos bonificadores en las pruebas de habilidad, y tiradas de ataque y daño, tanto si están realmente en el
+terreno apropiado, como si no. Por ejemplo, un caminante que haya escogido familiaridad con el terreno del desierto será inmune a la fatiga, aunque se encuentre
+en una zona subterránea, montañosa, o en una ciudad. H
+Familiaridad con el terreno planario: tarde o tem- ,
+¿prano, el conocimiento del terreno que posee un cami- Y 9
+Inante del horizonte se extiende a los viajes que le llevan ;
+hasta otros planos de existencia. La familiaridad con elte-<h
+¿rreno planario funciona exactamente igual quela. , - $
+' familiaridad con el terreno, salvo en que el ca- 4 ZA
+¡minante puede escoger una de las categorías bl
+¡planarias en cada nivel. Si lo desea, en su a. de
+lugar, el caminante puede seleccionar un
+tipo de terreno que no sea planario.
+Beneficios de la familiaridad
+con el terreno
+Acuático: en este tipo de entorno
+te sientes como pez en el agua (nunca mejor dicho), obteniendo un bonificador de capacidad de +4 en las
+pruebas de Nadar, o un bonificador de
++10' en tu velocidad de nado (si tienes)... 44 42
+Obtienes un bonificador introspectivo de 3%
++1 en las. tiradas de ataque y daño contra
+seres acuáticos.
+Bosque: posees un sentido instintivo para el ca-
+|muflaje, debido al tiempo que has pasado rodeado
+¡de árboles, lo cual te garantiza un bonificador de
+¡capacidad de +4 en las pruebas. de Esconderse. Obtienes un bonificador introspectivo de +1 en las tiradas de
+ataque y daño contra seres de los bosques.
+Caminante del
+horizonte
+enla
+TABLA 6—7: EL CAMINANTE DEL HORIZONTE |
+Ataque Salv.  Salv.  Salv. natu
+Nivel base Fort Ref Vol Especial de la
+de +1 +2 +0 +0 Familiaridad con el terreno caml
+22 +2 +3 +0 +0 Familiaridad con.el terreno lo qu
+MES +3 +3 +1 +1 Familiaridad con el terreno fuese
+40 +4 +4 +1 +1 Familiaridad con el terreno asalti
+vis? +5 +4 +1 +1 Familiaridad con el terreno ques
+6 EE +2 +2 Familiaridad con el terreno planario cami
+1572 +7 +5 +2 +2 Familiaridad con el terreno planario A
+8: +8 +6 +2 +2 Familiaridad con el terreno planario ¡mier
+92 +9 +6 +3 +3 Familiaridad con el terreno planario | ¡deris
+102 +10 +7 +3 +3 Familiaridad con el terreno planario.; los c
+linas: rus oídos captan incluso los ecos más débiles, garantizándote
+mificador de capacidad de +4 en las pruebas de Escuchar. Obtienes
+mificador introspectivo de +1 en las tiradas de ataque y daño contra
+ras propias de las colinas,
+sierto: has resistido lo que mata a otros, y eso te ha hecho aprender
+rvar los recursos de tu cuerpo, Aguantas los efectos del cansancio.
+inmune a la fatiga, y cualquier cosa que pudiera hacerte quedar exsto, te deja, en cambio, fatigado. Obtienes un bonificador introspecivo de +1 en las tiradas de ataque y daño contra seres del desierto. .,
+¿ —Llanuras: los espacios abiertos han agudizado tus
+ojos, garantizándote un bonificador de capacidad de ,
+" +4. en las pruebas de Avistar. Obtienes un bonificador
+_introspectivo de +1 en las tiradas de ataque y daño contra seres propios de las llanuras. '
+Marjal: has aprendido a sermás silencioso que el sur ;
+surro de la brisa, y tu conexión mística con el marjal te garantiza un bonificador de capacidad de +4 en las pruebas de
+Moverse sigilosamente. Obtienes un bonificador introspectivo de +1 en las tiradas de ataque y daño contra seres de
+los marjales.
+Montañas: trepas.con soltura por superficies en las que los demás se caen. Obtienes,
+un bonificador de capacidad de +4 en las prue-
+% bas de Trepar, o un bonificador de +10 en tu ve-
+' Jocidad de trepado (si tienes). Obtienes un bo-
+'_nificador introspectivo de +1 en las tiradas de
+ataque y daño contra seres. de las montañas.
+Subterráneo: te has adaptado mágicamente a;
+los momentos de oscuridad. Posees.una visión en,
+la oscuridad de 60', o de 120' si ya contabas con esteti- |
+a. pode visión por alguna otra causa. Obtienes un,
+A umiboós: introspectivo de +1 en las tiradas de |
+ataque y daño contra criaturas subterráneas...
+Llameante (planario): este tipo de familiaridad con el terreno planario te otorga resistencia al fuego 20. Obtienes un bonificador introspectivo de +1 en las tiradas de ataque y daño
+contra ajenos y elementales del subtipo fuego.
+Ingrávido (planario): obtienes un bonificador de +30' en tu velocidad de vuelo, en
+«aquellos planos que carezcan de grave-
+«dad o donde ésta sea subjetiva, como el plano Astral o el Elemental del aire (con-
+*_sulta el capítulo 5). Obtienes un
+bonificador introspectivo de +1 en las tiradas de ataque y daño contra criaturas nativas de los planos: Astral, Elemental del aire
+¿4 y Etéreo, como los githyanki y los elementales
+del aire (cuando un ser es nativo de un plano en
+-. particular, se ve reflejado en su apartado
+> “Entorno, en el Manual de monstruos).
+Gélido (planario): este tipo. de familiaridad con el terreno planario
+orga resistencia al frío 20. Obtienes un bonificador introspectivo de +1
+; tiradas de ataque y daño contra ajenos y elementales del subtipo frío.
+ambiante (planario): posees la aptitud sobrenatural de modificar la
+raleza permanentemente cambiante de planos como el Limbo y el
+Sombra, para viajar a mayor velocidad. Predices intuitivamente los ,
+ios. enla realidad de plano que te acercan más a tu punto de destino, |
+e te otorga la aptitud sortílega de usar puerta dimensional (como: si,
+un conjuro lanzado con el nivel de tu personaje) una vez cada 1d4 |
+35. Obtienes un bonificador introspectivo de +1 en las tiradas de ata-,
+, daño contra ajenos y elementales que sean nativos de algún plano!
+iante, como los slaad y los mastines sombríos.
+lineado (planario): posees la aptitud intuitiva de imitar el alineato dominante en un plano. No sufres ninguno de los penalizadores
+ados. de pertenecer a un alineamiento enfrentado al de un plano, y
+onjuros y aptitudes que dañan a quienes tienen un alineamiento

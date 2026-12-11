@@ -1,0 +1,101 @@
+Muchas aptitudes raciales, rasgos de clase, conjuros y objetos mágicos ofrecen
+un bonificador a las tiradas de ataque, a las tiradas de daño, a los TS, ala CA, a las
+puntuaciones de características. o a las pruebas de habilidad, Estos bonificadores
+están clasificados por tipo, y. cada tipo se describe brevemente a continuación...
+| Los bonificadores de distinto tipo siempre se apilan. Así una capa de resistenía+1 (añade un bonificador de resistencia alos TS) funciona con el bonificador |
+del paladín a los TS del rasgo de clase gracia divina. Idénticos tipos de bonifica: 1
+¿dores no se apilan, así una espada larga +3 (bonificador de mejora de +3, que da /.
+pun al ataque y al daño) no sería afectado por un conjuro de arma mágica que |
+|otorgaa un arma un bonificador de mejora de +1 al ataque y al daño.
+-.—Lostipos de bonificador de distinto nombre siempre se apilan, pero usualmente un tipo de bonificador no se apila con otro del mismo tipo (excepto
+para los bonificadores de esquiva y algunos bonificadores de circunstancia).
+Alquímico: un bonificador alquímico representa el beneficio de un
+¡componente químico, normalmente uno ingerido antes de recibir el bo-.
+¡nificador, El contraveneno, por ejemplo, proporciona un bonificador al-
+¡químico en los TS de Fortaleza contra veneno. El
+¡- Armadura: éste es el mismo tipo de bonificador que una armadura mun-/dana da a un personaje, Un conjuro que da un bonificador de armadura crea |.
+un campo de fuerza invisible pero tangible alrededor del personaje afectado.
+Armadura natural: un bonificador de armadura natural es un tipo de
+bonificador que tienen muchos monstruos por la dureza de su piel o escamas. Un bonificador de armadura natural otorgado por un conjuro (co-
+¿no piel robliza) indica que la piel del sujeto se ha hecho más dura.
+Capacidad: cuando un personaje obtiene un bonificador de capacid, hace de una manera mejor lo que esté haciendo en ese momento, co- ;
+|mo.con el conjuro orientación divina, A e
+| Circunstancia: un bonificador o penalizador basado en factores que de- |
+¡penden de la situación, los cuales se pueden aplicar tanto auna prueba como
+lala CD para esa prueba. Los modificadores de capacidad se apilan unos con
+otros, a menos que se produzcan por circunstancias esencialmente idénticas.
+Desvío; un bonificador de desvío incrementa la CA del personaje al ha-
+[cer que los ataques contra él se desvíen, como con el conjuro escudo de la fe.
+Escudo; muy similar al de armadura, el bonificador de escudo ala CA.
+representa la protección que concede un escudo mundano, Un conjuro .
+que da un bonificador de escudo crea un escudo invisible pero tangible, que se mueve para proteger al personaje, Aa
+Esquiva: una mejora de la aptitud del personaje para salirse de enmediorá- |.
+pidamente, Los bonificadores de esquiva sí se apilan con otros bonificadores ¿.
+de esquiva. Sin embargo, los conjuros y objetos mágicos nunca otorgan boni- |
+ficadores de esquiva. Sólo las dotes o las aptitudes especiales pueden hacerlo.
+Inherente: un bonificador inherente es un bonificador que se aplica
+auna puntuación de característica y es el resultado de una magia muy poderosa, como un deseo, Un personaje está limitado a un bonificador inherente total de +5 para cada puntuación de característica.
+Introspectivo: un bonificador introspectivo hace que el personaje
+¿sea mejor enlo que está haciendo porque tiene un conocimiento casi pre-
+¡cognitivo de los factores relacionados con la actividad, como con el con-
+¡juro.impacto verdadero.
+TRAS EL TELON: BONIFICADORES APILABLES
+Hacer un seguimiento de los distintos tipos de bonificadores que un personaje obtiene de diferentes orígenes puede parecer una gran complicación.
+Sin embargo, hay buenas razones para hacerlo,
+Equilibrio: la principal razón para hacer un seguimiento de qué se apila y qué
+no se apila es evitar que los bonificadores totales se nos vayan de las manos. Si
+un personaje lleva un cinturón de fuerza de gigante, es desequilibrante permitir a un
+clérigo que también lance fuerza de toro sobre él y permitir que ambos bonificadores se sumen. De la misma manera, un personaje con armadura de mago,
+armadura completa mágica, un anillo de protección, y un conjuro de favor divino
+podría ser desequilibrante si todos sus bonificadores se apilaran. Las restricciones
+al apilamiento mantienen el juego dentro de unos límites manejables, al mismo
+tiempo que permiten a los personajes beneficiarse de múltiples objetos mágicos.
+Mejora; un bonificador de mejora representa un incremento en la,
+fuerza o efectividad de la armadura o arma de un personaje, igual que en |
+los conjuros vestidura mágica y arma mágica, o un bonificador general a!
+¿Una puntuación de característica, como con el conjuro gracia felina,
+4 Moral: un bonificador de moral representa los efectos de una gran es-
+_¿peranza, el coraje y la determinación, como con el conjuro bendecir.
+¡.. Profano: un bonificador profano representa el poder del mal, como el
+lotorgado por el conjuro profanar..
+Racial: las criaturas ganan bonificadores raciales (generalmente para,
+pruebas de habilidad) según en el tipo de criatura, Las águilas obtienen,
+lun bonificador racial +8 a las pruebas de Avistar, por ejemplo, ]
+Resistencia: un bonificador de resistencia es un bonif, general contra la .
+magia o el daño. Los bonificadores de resistencia casi siempre afectan alos TS,
+Sacro: el opuesto al bonificador profano, un bonificador sacro se rela- ;
+ciona con el poder del bien, tal como el otorgado por el conjuro consagrar. |
+Suerte: un bonificador de suerte es un bonificador general que repreq la buena fortuna, como la del conjuro favor divino,
+— Tamaño: cuando un personaje se hace más grande (como mediante el,
+ecto del conjuro agrandar persona), su Fuerza se incrementa (como también...
+Toda ser el caso de su Constitución). Esto es un bonificador de tamaño.
+El valeroso grupo de aventureros irrumpe en una sala derribando la puerta
+de madera y cae en una emboscada preparada por grandes trasgos sedientos de sangre armados con lanzas y herrumbrosas espadas. El trío de caba- .
+lleros carga bosque a través sobre elegantes corceles, apuntando sus lanzas |
+hacia la escamosa carne de la horrible hidra que les aguarda cerca de la ori- |
+¿la del río. El dragón alza el vuelo a la caza del noble elfo y su séquito, chas- |
+queando las mandíbulas tras ellos mientras huyen en desesperada carrera. .
+Una de las partes más apasionantes del D8zD es el combate. Una de las ¡
+mejores formas de probar tu valía ante tus enemigos es en el campo de |
+batalla. Tu misión más importante como DM es dirigir los. combates, haciendo que las acciones fluyan con soltura y rapidez, narrando lo que ocu- |
+rre durante cada asalto de la acción.
+LÍNEA DE VISIÓN E
+La línea de visión establece si un personaje en concreto puede ver otra cosa
+representada en el tablero. Al usar un tablero, traza líneas imaginarias (o utiliza una regla o un cordel) desde la casilla en que se encuentra el personaje
+¿hacia el objeto en cuestión. Sino hay nada que bloquee esta línea, el personaje tiene línea de visión (y, por tanto, puede verlo para lanzar un conjuro,
+apuntar con un arco y cosas por el estilo). Si el objeto en cuestión es otra criatura, mide la línea de visión de la casilla del personaje hasta la casilla que ocupa la criatura. Si un personaje puede ver una parte de una criatura grande
+que ocupa más de una casilla, puede apuntar a la criatura con un conjuro o
+cualquier otro ataque.
+Si la línea de visión está completamente bloqueada, un personaje no puede
+lanzar conjuros o usar armas a distancia contra ese objetivo. Si está parcialmente bloqueada, como por ejemplo por la esquina de un edificio, los conjuros funcionan de forma normal pero la CA del objetivo aumenta por la cobertura.
+Por ejemplo, date cuenta que la mitad de los objetos del ejemplo anterior (la armadura completa mágica, el anillo y el conjuro de favor divino, por citar algunos)
+podrían funcionar todos juntos, porque otorgan bonificadores de distintos tipos,
+Coherencia y lógica: el sistema de tipos de bonificadores nos proporciona una
+lógica interna con la que podemos saber qué puede trabajar de manera conjunta y
+qué no. En algún punto, al añadir tipos de protección, un jugador razonable se da
+cuenta de que algunas de las protecciones son redundantes. Este sistema conlleva
+un sentido lógico que explica cómo puede funcionar todo de manera conjunta.
+Fomentar el buen juego: categorizar los bonificadores por tipos permite a los
+jugadores reunir variedades de efectos que funcionan conjuntamente de manera
+consistente, favoreciendo el juego inteligente más que el juego de ir acumulando
+objetos sobre uno mismo.

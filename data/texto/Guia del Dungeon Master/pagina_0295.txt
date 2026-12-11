@@ -1,0 +1,110 @@
+re a efectos de fuerza mágica, como un proyectil mágico, o. el daño que produce un arma fantasmal.
+Los seres incorporales son inmunes a los golpes críticos, al daño adicional por ser enemigo predilecto y al de los ataques furtivos. Se pueden
+mover en cualquier dirección (incluyendo hacia arriba y hacia abajo) sin,
+ningún problema, No necesitan estar en contacto con el suelo para des-;
+: plazarse. Pueden pasar a través de los objetos sólidos sin ningún proble- |
+| ma, aunque no ven nada cuando atraviesan esos objetos. |
+| Lascriaturas incorporales que se esconden dentro de objetos sólidos ganan |
+“un bonificador de circunstancia de +2. en las pruebas de Escuchar, ya que los |
+objetos sólidos transmiten bien el sonido, Para determinar la localización de
+| un oponente desde el interior de un objeto sólido se usan las mismas reglas
+que en el caso de un enemigo invisible (consulta Invisibilidad, más adelante).
+Las criaturas incorporales son inaudibles, a menos que decidan hacer
+ruido.
+Los ataques físicos de las criaturas incorporales ignoran las armaduras
+¿materiales, incluidas las mágicas, a menos que estén hechas de fuerza
+¿mágica (como armadura de mago o los brazales de armadura) o tengan la |
+Laptitud de fantasmal, 4
+Las criaturas incorporales pasan a través del agua y se desenvuelven en ,
+ella tan fácilmente como en el aire.
+Las criaturas incorporales no están sujetas a caídas ni, por tanto, pueden sufrir daño por dicha causa.
+Las criaturas corporales no pueden hacer ataques de presa o derribo a
+las criaturas incorporales.
+Las criaturas incorporales no tienen peso y, por lo tanto, no disparan
+¿las trampas que se activan con el peso.
+| Las criaturas incorporales no dejan huellas de pisadas, no desprenden
+¿olor y no hacen ruido, a no ser que se manifiesten, eincluso entonces, só-
+'lo hacen ruido si tienen la intención de hacerlo.
+INMUNIDAD AL FRIO
+'Una criatura inmune al frío, como un gigante de la escarcha, jamás sufre
+| daño de este elemento. Es vulnerable al fuego, lo cual implica que sufre la
+mitad más del daño normal (+50%) por fuego, independientemente de si
+se le permite un TS, o de si lo supera o lo falla,
+INMUNIDAD AL FUEGO |
+Una criatura inmune al fuego, como un gigante del fuego, jamás sufre da- |
+ño de este elemento. Es vulnerable al frío, lo cual implica que sufre la mi- |
+tad más del daño normal (+50%) por frío, independientemente de si se le ;
+permite un TS, o de si lo supera o lo falla.
+INVISIBILIDAD
+Un quásit invisible está espiando alos aventureros cuando Lidda nota algo extraño. “Aquí hay algo”, susurra y hace un gesto para que sus compañeros guarden silencio mientras intenta localizarlo con el oído.
+La capacidad de moverse sin ser visto es maravillosa, pero no efectiva
+Lal cien por cien. Aunque no pueden ser vistas, las criaturas invisibles pue-
+¿den ser oídas, olidas o sentidas.
+La invisibilidad hace que una criatura no pueda ser detectada por la visión, incluyendo visión en la oscuridad.
+Por sí misma, la invisibilidad no ororga a una criatura inmunidad contra los golpes críticos, pero sí la hace inmune al daño extra por ser enemigo predilecto de un explorador, y. al de los ataques furtivos.
+Por regla general, se puede detectar la presencia de una criatura invisible
+que esté llevando a cabo una acción en un radio de 30' con una prueba de
+Avistar de CD 20. El observador tiene la sensación de que “hay algo" pero
+no puede verlo ni atacarlo con precisión, Una criatura que está totalmente
+¿quieta es muy difícil de detectar (CD 30)..Un objeto inanimado, una cria-
+¡tura que no esté viva, que está quieta, o que es de por sí inmóvil, es aún más
+| difícil de detectar (CD 40). Es prácticamente imposible (CD +20) determi-
+L nar el sitio exacto que ocupa una críatura invisible con una prueba de Avis-
+| tar, e incluso si un personaje supera esta prueba, la criatura invisible aún
+tiene el beneficio de ocultación total (50% de posibilidades de fallar).
+Una criatura puede usar el oído para localizar a alguien invisible, Cada |
+asalto y. como acción gratuita, un personaje puede hacer una prueba de.
+Escuchar con este fin, Un resultado en la prueba de Escuchar igual o su-,
+perior.a la prueba de Moverse sigilosamente de la criatura invisible reye- |
+la su presencia (una criatura sin rangos en Moverse sigilosamente hace :
+esta prueba como si de una prueba de Destreza se tratara, con las corres- |
+¿pondientes penalizaciones por armadura). Una prueba con éxito permite
+Laun personaje oír auna criatura invisible “en algún lugar de por allí”. Aun
+Lasí, es prácticamente imposible determinar la ubicación exacta de una
+criatura invisible. Una prueba de Escuchar que supere en 20 la CD revela la posición de la criatura invisible. 4
+CD DE LAS PRUEBAS DE ESCUCHAR PARA DETECTAR
+CRIATURAS INVISIBLES
+La criatura invisible está CD
+En combate o hablando 0 /
+Moviéndose a la mitad de velocidad Resultado de la prueba de Moverse |
+sigilosamente
+| Moviéndose al máximo de velocidad Resultado de la prueba de Moverse
+sigilosamente 4
+¡Corriendo o cargando Resultado de la prueba de Moverse .,
+¿ sigilosamente -20
+Un poco alejada +1 por cada 10'
+Tras un obstáculo (puerta) +5
+Tras un obstáculo (muro de piedra) +15
+Se puede buscar a tientas en una zona para encontrar a una criatura invisible. Un personaje puede hacer un ataque de toque con. sus manos o con
+su arma en las dos casillas adyacentes de 5”, utilizando una acción están- |
+¿dar. Si hay una criatura invisible en ese área, existe un 50% de posibilidad |
+de fallo en el ataque de toque, Si lo consigue, no causa daño, pero ha sido,
+capaz de dar con el paradero exacto de la criatura invisible (si la criatura,
+se mueve, su ubicación vuelve a ser, obviamente, desconocida). j
+Si una criatura invisible golpea a un personaje, el personaje que recibe |
+el golpe sabe dónde se encuentra la criatura (hasta que se. mueva, claro)...
+La única excepción la encontramos cuando la criatura invisible tiene un
+alcance para golpear superior alos 5”. En este caso, la criatura golpeada conoce la situación de su atacante de forma aproximada , pero no es capaz
+de dar con la situación exacta.
+Si un personaje quiere atacar a una criatura invisible cuya situación
+exacta ya ha localizado, la puede atacar normalmente, pero la criatura invisible aún se beneficia de ocultación total (hay, pues, un 50% de posibiligrande o lenta puede tener un posibilidad de fallo menor. Si un mago
+proyecta un rayo de desintegrar al centro de un pudin negro Enorme invisible puedes reducir o simplemente ignorar la posibilidad de fallo: es
+prácticamente imposible no darle a algo tan grande.
+Si un personaje intenta atacar a una criatura invisible cuya situación
+exacta le es desconocida, haz que el jugador decida la casilla donde el personaje dirigirá el ataque. Si la criatura invisible está allí, sigue los pasos
+normales para el ataque. Si la criatura no está allí, realiza igualmente la tirada de probabilidad de fallo como si estuviera; no dejes que el jugador
+vea el resultado y dile que el personaje ha fallado. Así, el jugador no sabrá
+si ha fallado el ataque porque el enemigo no está allí o porque no ha tenido éxito en la posibilidad de fallo. F
+Si un personaje invisible coge un objeto visible, el objeto sigue siendo visible, Se podría cubrir un objeto invisible con harina para poder saber cuál
+es su posición (por lo menos hasta que cayera o se limpiara). Una criatura in-,
+visible puede recoger un objeto visible pequeño y esconderlo en su persona,
+(ponérselo en el bolsillo o bajo su túnica) y convertirlo en invisible,
+Las criaturas invisibles dejan huellas. Se les puede seguir el rastro nor-,
+malmente, Las huellas en la arena, el barro u otras superficies blandas |
+¡pueden servir de indicio a los enemigos que quieren conocer la situación,
+de una criatura invisible. ' j 1 me |
+Una criatura invisible que está en el agua hace que ésta se mueva, cosa,
+| que revela su situación. Sin embargo, la criatura invisible es difícil de ver
+ly aún dispone de la ocultación. |
+| Una criatura con la aptitud de olfato (página 295) puede detectar a una |
+criatura invisible del mismo modo que lo haría con una visible.

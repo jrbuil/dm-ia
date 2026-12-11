@@ -1,0 +1,114 @@
+Elixir de visión: el bebedor de este elixir consigue la aptitud de observar pequeños detalles con gran precisión (bonificador +10 de capacidad a las pruebas de Buscar durante 1 hora).
+Adivinación débil. NL 2. Fabricar objeto llos; visión verdadera.
+Precio 250 po.
+Escarabeo azote de gólem: este prendedor en forma de escarabajo
+¡permite a su portador detectar cualquier gólem que esté a menos de 60,
+launque debe concentrarse (una acción estándar) para que la detección
+¡tenga lugar, Más aún, el escarabeo permite a su poseedor combatir un gó-
+¿lem.con ataques con o sin armas como si el gólem no tuviera reducción
+¡del daño.
+¡—Adivinación moderada. NL8. Fabricar objeto maravilloso, detectar ma-
+«gia, el creador debe ser al menos de 10* nivel. Precio 2.500 po.
+Escarabeo de protección: este objeto aparenta ser un
+medallón de plata en forma de escarabajo. Si es sujetado
+durante 1 asalto, aparece una inscripción en su super-
+¿ficie que indica al portador que es un objeto de pro-
+¡tección.
+¡ —El poseedor del escarabeo consi-
+¡gue RC 20. El escarabeo puede también
+absorber ataques de consunción de
+energía (como el golpetazo de un engendro vampírico), efectos de muerte
+(como dedo de la muerte) y. efectos de energía negativa (como el causado por un conjuro
+de infligir heridas críticas). Una vez ha absor-
+¡bido 12 de estos ataques, el escarabeo se
+¡convierte en polvo y es destruido.
+Nigromancia y abjuración fuerte. NL
+118. Fabricar objeto maravilloso, custodia
+¿contra la muerte, resistencia a conjuros. Precio
+_Escoba voladora: esta escoba es ca-
+[paz de volar por el aire como si estuviera afectada por: un conjuro
+de viaje en vuelo (maniobrabilidad regular) hasta un máximo de 9 horas
+al día (divididas como desee el dueño). La escoba puede transportar 200
+lb. y volar a una velocidad de 40', o transportar 400 1b, auna velocidad de
+30”. Además, la escoba puede viajar sola a cualquier destino nombrado
+por el dueño mientras éste tenga una idea clara de la localización y apariencia del destino. Retorna al dueño desde una distancia de hasta 300 yd.
+cuando pronuncia una palabra de mando. La escoba voladora tiene una yelocidad de 40' cuando no lleya a nadie encima.
+Transmutación moderada. NL 9, Fabricar objeto maravilloso, viaje en
+vuelo, permanencia. Precio 17.000 po. Peso 3 ]b,
+Espejo atrapavidas: este objeto de cristal suele tener la forma de un
+cuadrado de unos 4' de lado y está fabricado en metal o madera. Puede ser
+fijado a una superficie y activado diciéndole la palabra de mando. La mis-
+¿ma palabra de mando desactiva el espejo, Un espejo atrapavidas posee 15
+¡compartimentos adimensionales no espaciales dentro de él. Cualquier
+¡criatura que se acerque a menos de 30' del objeto y observe su reflejo en
+¡él debe hacer unTS de Voluntad (CD 23). o será atrapado dentro de una de
+las celdas del espejo. Una criatura que no esté prevenida sobre la naturaleza del objeto siempre ve su reflejo. La probabilidad de que una criatura
+vea su reflejo, y por tanto tenga que hacer el TS, baja a un 50% si la criatura sabe que el espejo atrapa las vidas e intenta evitar mirarlo (considéralo
+un ataque de mirada; consulta la pág, 290).
+Cuando una criatura es atrapada, es llevada corporalmente al interior del
+espejo. El tamaño no es un factor, pero los constructos y-los muertos vivientes no son atrapados, ni tampoco los objetos inanimados ni cualquier
+¡Otra materia no viva. El equipo de la víctima (incluyendo sus.ropas y cual-
+¡quier cosa que porte) queda atrás, Si el dueño del espejo conoce la palabra
+¡de mando adecuada, puede hacer que se refleje en su superficie la imagen
+¿de cualquier criatura atrapada en él y comenzar una conversación con el
+limpotente prisionero, Otra palabra de mando libera a la criatura atrapada.
+Cada par de palabras de mando es específica para cada prisionero.
+Sise excede la capacidad del espejo, una víctima (determinada al azar)
+queda libre para poder acomodar a la última. Si el espejo se rompe, todas
+las víctimas atrapadas quedan libres y normalmente atacan con celeridad ,
+al poseedor del objeto como venganza por su aprisionamiento. j
+Abjuración fuerte. NL 17. Fabricar objeto maravilloso, cautiverio, Pre- ,
+4 ¿ Espejo de oposición: este objeto parece un espejo normal de 4 de
+llargo por 3' de ancho. Puede ser fijado sobre una superficie y activado
+1. ¿diciendole la palabra de mando. La misma palabra de mando desactiva
+) el espejo. Si una criatura se ve reflejada en la superficie del espejo, el rej flejo cobra vida siendo un duplicado exacto de ella. Este ser “opuesto” ,
+¿ataca inmediatamente al original. El duplicado tiene todas las posesio-,
+nes y poderes del original (aptitudes mágicas incluidas). Si cualquiera
+de los dos es derrotado o destruido, el duplicado y sus objetos. desapare-
+Escarabeod? cen completamente. El espejo funciona hasta
+cuatro veces por día. j
+Nigromancia fuerte. NL 15, Fabricar objeto mara-;
+villoso, clonar. Precio 92.000 po. Peso 45 lb.
+Espejo de poder mental: este espejo pa-
+, Trece un cristal ordinario de 5' de alto por 2'
+"de ancho. El poseedor que conozca las órde-,
+nes adecuadas puede conseguir que haga lo siguiente:
++ Leer los pensamientos de cualquier criatura,
+que se refleje en él, mientras el dueño esté a
+menos de 25' del espejo, incluso si esos
+y pensamientos están.en un idioma desconocido. ;
++ Verotros lugares.como si se usara cla- |
+rividencia, siendo capaz de ver incluso en;
+otros planos si el observador: está sufi-,
+; cientemente familiarizado con ellos...
++ Usarlo como portal para visitar,
+otros sitios. El usuario primero mira el lugar con la fun- |
+ción de clarividencia y luego pasa a través del espejo al sitio observado. Si quieren, otros personajes pueden seguirle a
+través del espejo. Un portal invisible permanece enel otro lado
+cuando llega y puede volver a través de él. Una vez que vuelve, el portal
+se cierra. El portal se cierra por sí mismo después de 24 horas (atrapando al usuario si todavía está en el otro sitio) y el usuario también puede
+L cerrarlo con una palabra de mando. Las criaturas que tengan una pun-
+4 tuación de Inteligencia de 12.0 más podrían darse cuenta de que existe
+el portal así como de que están bajo el efecto de un conjuro de escudriñamiento. Cualquier criatura que pase a través del portal aparece frente
+al espejo.
+Una vez por semana el espejo responde lo más fielmente posible a una
+pregunta corta sobre una criatura cuya imagen se muestre en su superficie
+(que dará respuestas similares a las del conjuro conocimiento de leyendas).
+Conjuración y adivinación fuerte. NL 17. Fabricar objeto maravilloso,
+detectar pensamientos, clariaudiencia/clarividencia, umbral, conocimiento de leyendas. Precio 175.000 po. Peso 40 1b.
+Fetiche de plumas de Quaal: cada uno de estos pequeños objetos es
+una pluma de dimensiones reducidas, que tiene el poder de satisfacer
+una necesidad especial. Los tipos de fetiche están descritos más abajo. Cada fetiche sólo se puede utilizar una vez,
+Abanico: el fetiche se convierte en un enorme abanico que produce
+una brisa con la fuerza suficiente para propulsar un barco (aproximadamente a unas 25 millas/h). La velocidad de este viento no es acumulativa con la velocidad del viento existente (si en ese momento ya estuvie- ,
+ra soplando un viento fuerte, ese viento no se puede añadir para crear ;
+un vendaval). El feriche puede, sin embargo, ser usado para aplacar los.;
+vientos existentes, creando un área de calma relativa o. de vientos flojos,
+¡(pero el tamaño de las olas en una tormenta no se ve afectado), El aba-.
+nico puede ser utilizado durante un máximo de 8-horas. No funciona!
+en tierra.
+Ancla: un fetiche útil para paralizar un navío en el agua y conseguir
+¡que permanezca inmóvil durante un máximo de un día.
+¡ Árbol: un fetiche. que crea un roble grande (tronco de 6' de diámetro,
+60' de altura, 40' de diámetro en la copa). Éste es un efecto instantáneo.
+protección.

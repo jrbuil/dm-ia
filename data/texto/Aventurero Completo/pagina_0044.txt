@@ -1,0 +1,85 @@
+TABLA 2-9: EL INFILTRADOR DE LA CANCIÓN NOCTURNA
+Ataque  S.de  S.de S. de
+Nivel — base Fort Ref Vol Especial
+ás +2 ña] 3 +1 Pisada sin
+equipo +2
+deniegue su bonificador de Destreza. Asimismo, cualquier
+aliado del infiltrador que también flanquee a este mismo
+adversario causa también este daño adicional. Éste se aplica
+a los ataques a distancia si el objetivo se encuentra a 30' o
+menos y se incrementa a 2d6 puntos en el 8” nivel. Consulta
+el rasgo de la clase de pícaro, pág. 57 del Manual del jugador. Si
+un infiltrador de la canción nocturna o su aliado consiguen un
+bonificador de ataque furtivo de otra fuente (como teniendo
+niveles de pícaro), los bonificadores al daño se apilan.
+Detectar magia (St): desde el 4* nivel, un infiltrador de
+la canción nocturna puede utilizar detectar magia a voluntad.
+Consulta el conjuro, pág. 230 del Manual del jugador.
+Conceder acción de movimiento (Ex): a partir del 52
+nivel, un infiltrador de la canción nocturna puede dirigir y
+motivar a sus aliados para que actúen de manera inmediata.
+Una vez al día, como una acción estándar, puede conceder
+una acción de movimiento adicional a cualquiera o todos
+los aliados que se encuentren a 30' o menos (pero no a sí
+mismo). Cada uno de los aliados afectados realiza esta acción
+inmediatamente, actuando en su actual orden de iniciativa.
+Esta acción adicional no afecta a la cuenta de iniciativa de
+los aliados; el asalto continúa de la forma habitual una vez
+se acaba el turno del infiltrador.
+A partir del 91 nivel, puede utilizar esta aptitud dos veces
+al día.
+Rodar a la defensiva (Ex): comenzando a 5? nivel, un
+infiltrador de la canción nocturna puede echar a rodar para
+intentarapartarse de un golpe potencialmente mortal y hacer Í
+que éste le inflija menos daño. Consulta el rasgo de clase del |
+pícaro, pág. 58 del Manual del jugador.
+Evasión mejorada (Ex): de verse sometido a un ataque que
+normalmente permite un TS de Reflejos para medio daño,
+un infiltrador de la canción nocturna no sufre ninguno si
+realiza la salvación con éxito, y tan sólo la mitad si la falla.
+Herramientas especializadas (Ex): después de estudiar
+una zona (ver infiltración en equipo, anteriormente), un
+infiltrador de la canción nocturna de 62 nivel o superior
+puede preparar una herramienta especial para un trabajo.
+Esto requiere 1 hora, una prueba a CD 15 (la especialidad de
+trampas, sentido de las trampas en equipo +1
+1 en equipo +2, postura estable
+rastro (a sí mismo), replegarse
+tivo en equipo +1d6, detectar magia, sentido de las trampas en
+acción de movimiento 1/día, rodar a la defensiva
+ejorada, herramientas especializadas, maestría en habilidades
+rastro (aliados), sentido de las trampas en equipo +3
+ttivo en equipo +26, infiltración en equipo +4
+acción de movimiento 2/día
+e a plena vista, sentido de las trampas en equipo +4
+Artesanía concreta se deja a elección del DM; herrería, curtido
+de pieles o carpintería son candidatas probables) y un juego
+de herramientas de artesano para la Artesanía en cuestión.
+La herramienta preparada por el infiltrador confiere
+un bonificador de circunstancia de +4 a todas las pruebas!
+realizadas con una de las siguientes habilidades: Abrir
+cerraduras, Buscar, Disfrazarse, Escapismo, Esconderse,
+Inutilizar mecanismo, Juego de manos, Moverse sigilosimente o Trepar. Éste no se apila con los de circunstancia
+proporcionados por cualquier otro juego de herramientas
+(como material de disfraz o herramientas de ladrón de gran
+calidad). La herramienta sólo funciona en la zona estudiada,
+y únicamente durante 24 horas (si bien un infiltrador puede.
+crearla de nuevo siguiendo el mismo proceso).
+Maestría en habilidades (Ex): en el 6? nivel, un infil
+trador de la canción nocturna tiene tanta seguridad en ú
+mismo en lo que respecta a algunas habilidades que puede
+utilizarlas de forma eficaz incluso en circunstancias adversas.
+Cuandorealice pruebas de Abrir cerraduras, Buscar; Inutilizar
+mecanismos o Trepar, puede elegir 10 incluso si la presióno
+las distracciones normalmente se lo impedirían.
+Esconderse a plena vista (Ex): un infiltrador de la
+canción nocturna de 10? nivel puede utilizar la habilidad
+de Esconderse en terrenos naturales incluso mientras está
+siendo observado. Consulta el rasgo de clase del explorador,
+pág, 40 del Manual del jugador.
+EMPLO DE INFILTRADOR
+JE LA CANCIÓN NOCTURNA
+Raelia Jaessin: elfa Pcr 7/Icn 3; VD 10; humanoide Mediano;
+1d4+1/19-20, daga de plata +1); AE ataque furtivo +4d6; CE
+encontrar trampas, esquiva asombrosa, evasión, infiltración
+en equipo +2, pisada sin rastro, postura estable, rasgos de elfo,

@@ -1,0 +1,106 @@
+== DEFENSOR ROBLIZO
+La maleza parece cobrar vida a vuestro alrededor, a medida que una
+gigantesca forma vegetal emerge de la tierra. Está cubierta de púas
+de aspecto cruel, y muchos tentáculos parecidos a ramas animadas
+fustigan el aire en torno a vosotros.
+DEFENSOR ROBLIZO VD 12
+Planta Enorme normalmente NB
+Inic +0; Sentidos sentido de la vibración 60”, visión en la
+oscuridad 60”, visión en la penumbra; Avistar +1, Escuchar +1
+Idiomas comprende silvano; vínculo de empatía 900'
+CA 23, toque 8, desprevenido 23 (-2 tamaño, +15 natural)
+Inmune inmunidades de planta
+Vel 20' (4 casillas), Ec 10' (tierra blanda)
+Espacio 15'; Alcance 10'
+Opciones de ataque Ataque de torbellino, Ataque poderoso, Gran
+hendedura, Hendedura, impacto mágico
+Características Fue 35, Des 10, Con 24, Int 8, Sab 13, Car 13
+CE encontrar defensor roblizo, rasgos de planta
+Dotes Ataque de torbellino*, Ataque múltiple, Ataque poderoso,
+Duro de pelar, Gran hendedura, Hendedura, Rastrear
+Habilidades Avistar +1, Esconderse -8*, Escuchar +1, Intimidar +22
+*Un defensor roblizo obtiene un bonificador +15 racial a las
+pruebas de Esconderse cuando esté quieto en su arboleda.
+Avance 19-30 (Enorme); 31-54 DG (Gargantuesco)
+Vínculo de empatía (Sb): un defensor roblizo posee un vínculo
+de empatía con las dríadas de su arboleda, mediante el cual
+puede percibir sus necesidades y sentimientos. Este vínculo
+se extiende a 900".
+Encontrar defensor roblizo (Sb): igual que el conjuro discernir
+ubicación; siempre activo; NL 18. Un defensor roblizo puede
+emplear esta aptitud sólo para encontrar a otro defensor
+roblizo que esté en el mismo plano. Se considera que todos
+ellos se han visto unos a otros a efectos de usar esta aptitud.
+Los defensores roblizos son los feroces protectores de las arboledas sagradas en las que habitan las dríadas. Son criaturas raras,
+que sólo suelen aparecer cuando se ataca directamente el roble
+de una dríada. Cuando despierta, un defensor roblizo sólo permanece activo el tiempo suficiente para aniquilar a los enemigos
+de la fata.
+ESTRATEGIAS Y TÁCTICAS
+Como guardianes de sus arboledas, los defensores roblizos atacan
+de inmediato a cualquier intruso hostil, a menos que haya una
+dríada u otra fata presente para calmarlos. Un defensor roblizo
+acecha parcialmente enterrado bajo el suelo de su hogar elegido,
+oculto entre la maleza. Su táctica favorita es la de alzarse de golpe
+entre un grupo de intrusos, cuando todos o la mayoría de ellos ya
+se encuentren dentro del alcance de sus golpes.
+Un defensor roblizo aprovechará bien su tamaño y fuerza
+abrumadora, usando Ataque poderoso para causar el mayor daño
+posible. Sus múltiples miembros pueden servir como armas o
+patas, según sea la necesidad. Contra uno o dos enemigos, se
+desplazará con cuatro de sus apéndices y atacará con los otros
+dos. Cuando se enfrente a un grupo mayor de rivales, preferirá
+quedarse quieto y fustigarlos a todos con su Ataque de torbellino.
+Es bastante frecuente que combine el Ataque de torbellino con el
+Ataque poderoso, sobre todo cuando tenga a más de cuatro enemigos al alcance; en tales casos, su cornada tendrá un bonificador
++12 al ataque y causará 2d6+23 puntos de daño.
+ENCUENTROS DE EJEMPLO
+Enfrentarse a un defensor roblizo es haberse enemistado con una
+dríada y su árbol. Las dríadas de una arboleda prestarán apoyo al
+defensor, igual que cualquier ent u otro defensor forestal que haya
+por la zona. A veces las dríadas adoptan una actitud belicosa y provocan activamente a los viajeros, incluso a aquellos sinintenciones
+aviesas. Incluso en tales casos, el defensor roblizo se despertará
+para ponerse de parte de las fatas del bosque.
+Guardián (NE 12): las raíces del árbol de una dríada han crecido mucho y han rodeado por completo un artefacto sagrado,
+que es la única esperanza contra una invasión de infernales. La
+dríada no está dispuesta a arriesgarse a herir de muerte a suárbol,
+ni siquiera por un tema tan urgente, y el defensor de la arboleda
+se alzará ante sus mudos llantos de desesperación.
+Pareja (NE 14): un ejército que marcha a la guerra ha acampado
+en las lindes de un antiguo bosque, y un escuadrón de soldados
+ha acudido a talar algunos árboles para hacer fuego y refugios sin
+preocuparse por las dríadas que habitan el lugar. Hay demasiados soldados acampados para que las fatas los dominen con sus
+aptitudes sortílegas, e incluso el defensor de la arboleda se siente
+incapaz de enfrentarse a todos. Un segundo defensor roblizo se
+presenta para ayudar en la defensa del bosque.
+ECOLOGÍA
+Los defensores roblizos son enormes y longevas criaturas que
+personifican la furia de la Naturaleza. Se parecen a gigantescas
+masas de vegetación.
+Un defensor roblizo se muestra bastante sedentario a lo largo
+de toda su vida, dedicándose a descansar justo bajo la superficie
+de alguna arboleda feérica. Puede dormir durante siglos, mientras
+hierba, maleza y pequeños arbustos crecen sobre su corteza y ocultan sus temibles espinas. No obstante, siempre estará en contacto
+empático con las dríadas de la arboleda, y cuando éstas den muestras de alarma, se alzará como una montaña para protegerlas. Una
+vez eliminada la amenaza, se hundirá de nuevo en su sueño.
+Mientras duerme, un defensor roblizo no come. Las puntas de sus
+extremidades tentaculares cuentan con partes de tejido poroso, que
+excavan en la tierra de la arboleda para absorber la lluvia de agua y
+otros nutrientes. Las dríadas también lo mantienen con alimentos
+CONOCIMIENTO SOBRE LOS DEFENSORES ROBLIZOS
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los defensores roblizos. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+15 Este es un defensor roblizo, una criatura tipo planta
+salvaje e inteligente. Este resultado revela todos sus
+rasgos de planta.
+22 Los defensores roblizos son seres extraños que protegen
+las arboledas de las dríadas y pasan la mayor parte del
+tiempo dormidos. Pueden vivir durante más de 1.000 años.
+27 Los defensores roblizos son resistentes al daño de las
+armas mundanas.
+32 Los defensores roblizos pueden sentir la presencia de otro
+de su especie a cualquier distancia, lo cual les permite
+acudir en ayuda de sus tocayos cuando haga falta.

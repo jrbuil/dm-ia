@@ -1,0 +1,124 @@
+TaABLa 9-5: TERREMO Y MOVIMIENTO TERRESTRE
+Terrenú Carretera Camino o sendero Sin sendas
+Bosque 1] xl xi
+Calinás 5] ja 1/2
+Deslerto Xx 1 12
+Jungla 1 fo 114 L
+¡Mortañas ad A 3
+Monte bajo 1 x=] 904
+Pantano 1] ENE) 215 j
+Tundra, helada 1 ENE 314
+TABLA 9-6: MONTURAS Y VEHÍCULOS
+Montura Vebriculo Par hora Par día
+Montura [carga Iransportabde]
+Caballo ligero e caballo de guerra ligero 6 millas 48 millas
+Caballo ligero (151450 lb)! 4 millas 32 millas
+Caballo de guerra ligero (231-690 lb] di millas 32mmillas |
+Cabúllo pesado o caballo de guerra pesado 5 millas 40 millas,
+| Caballo pesado (201-600 1b]' 312 millas 28 millas]
+Caballo de guerra pesado (301-200 lb]! 31/Emilles 28 mitas
+Ponlo poni de guerrá 4 millas 32 millas
+Poni de guerra (191-300 lby' 3 millas Hornillos
+Burro 6 mulo 3 millas 4eomillas
+Burro (57-150 lb] ¿millas 16 millas
+Perro de monta deormillas 32 millas
+Perro de monta (101-300 lb]! 3 millas 4 millas
+¿Carro o carreta ¿miles 6 miles
+Embarcación
+¿Balsa o gabarra (pértega o remolque)! 1 mile. Sima
+Chalupa remos)" Y milla 10 rrillas
+Bate de remos! 112 millas 15 frillas
+Webero: (vela) ¿millas 43 rrúllas
+Navió de guerra (vela.o remos] 214millas £0 millas
+Have larga jeela o remos] Fmillas T2 rrllas
+Galera (remos 6 vela] 4 millas S6 millas
+llos cuadrúpedos, comodos caballos, pueden llevar cargas más posadas que |
+las personajes. Consulte Capacidad de carga!, más arriba, para mas L
+oración.
+l Las balsas, gabarras. chalipas y botes de remos se utilizan en lagos y los. 51
+seva río abajo, hay que añadir la velecidad de la corriente [normalmente 3
+millas hora) a la del vehículo, Adernás de ir impulsado por los renos durante
+10 horas el wehiculo puede flotar ctras 14 horas adicionales [sempre y
+cuando hy algulen capaz de dirigirlo), añadiendo 42 millas adicionales a la
+distancia recorrida, Estos vehículos so pueden ser impulsados por remos
+contra una corriente importante, pero si pueden set llevados rio arriba por
+animales de tiro situados en las orlas
+MOVIMIENTO TERRESTRE
+Los personajes que recortan grindes distancias a compo ttavés lisardín el
+mévimiento de wlaje por tietry que se mide en millas por hora o en mi
+ls por día Ub déu represents 8 horas de visje. En el caso de lis embarca:
+ciones de remos, un dia representará 10 horas remando. En las. embarca:
+ciones de vela, representará 24 horas
+Caminar: puedes caminar durmnte 9 horas por día de viaje sin tener
+ninpún problema. Hiicerlo durante más tempo puede dejarte rendido
+consulta Marcha forzada, mas adelante).
+Aligerar: un personaje puede aligerúr durante 1 hora sin proble
+más. Hacerlo durante una segunda hora entre ciclos de sueño te infli-
+Lgirá 1 punto de daño nodetal, y coda hora subsiguiente te infligini el
+doble del daño no letal sufrido durante la hora anterior
+Un personaje que subracuilquier contidad de daño no letal poralegerar queda fatigado (no puede correr ni cargar, y sufre un penalizado:
+23 Fuera y Destesón), Eliminar el daño no letal tombién elimina la |
+Hitiga /
+Correr un personaje no puede correr durante un periodo prolongado.
+de tiempo, Los intentos de correr y descansar de forma ciclica harán -que
+tu personaje esté en realidad aligerando, Ie.
+Terreno; el tenreno por el que viajas afecta a la distancia que puedes;
+Lrscorrer en una hora. ocn un día iconsulta la tabla 9-5: terreno y movi:
+miento terrestre). La forma más rápida de viajar es usar uno carretera, Ste
+¡guida de ussron camino losendeoo) y por último, viajar por terenó sin
+caminos Lina carretera gs un camino pavimentado, sin curvas e impor
+taras, Un comino suele ser una senda de tierra. Lin sendero es coto un,
+_ comino, pero sólo permite viajar en fila de a ano y no benicficiará au
+| grupo que viafe con wel hiculos Los terrenos sin sendas son 2099 salvajes!
+gue no surda miel mis leve rastro de senderos ==
+Murcha forzada: cada día que camine de formi ni: mal un personaje.
+puede mantener el rirmo dur94te 8 horas El testo del día será aprove;
+chado pu montar y desmontar el campamento, descansar y comer
+Sinvembargo; un personaje puede caminar duransemás de 8 horas si fue
+220 la marcha Forcada hom de marcha forzado por encima de £, dehe teallis-
+Le una prueba de Constitución (CD 10+2 por hor adicional). Si falla, el per,
+sonaje sufre 1d6 puntos de daño no leral. Un personaje que stefra cualquier.
+¡cantidad de daño no detal por una marcha forzada queda fotigado. Eliminar el
+daño no letal también elimina la fiiga Es posible que un personaje lleguen,
+quedar inconsciente por Imigase demasiodo durante una marcha fora.
+Movimiento sobre una montura: un caballo que lleve a un jinete!
+puede moverse como soligerara. Sin.embargo, el daño que sufra será letal
+enlugar de no detal También se puede foriar la marcha de un animal, pe.
+rdste fallará agtomáticamentesus pruebas de Constitución y el daño que,
+subra será lecal,
+Consulta la tabla 6: monturas y vehículos, para encontrar las veloc
+dades de las monturas y de los vehículos impulsados poranimales de tiro]
+Movimiento acuático; consulta la tabla 9-5: monturas y vehículos !
+para encontrar las velocidades delos vehiculos acuáticos; -
+—— EXPLORACIÓN
+Los 1wentureros dedican tiempo a explorar oscuras cavernas Tulnas mal.
+ditas, coracumbas y demás lugares prohibidos y peligrosos, Ln poco de
+previsión puede ayudara los personajes en sus oye pruras.
+PREPARATIVOS Alo
+Los personajes deberian llevar el equipo que necesiten para $us avenruras
+Hechas, comida. agua, ontarchos pertes o squello que pueda hacerles fale
+para los imprevistos que surjan, Cuerda, cadenas, palanquetas y otras herra
+mientas también pueden resultar de utilidad. -$i fuera posible, los persona:
+jes deberian levar prmas de ataque a distancia, para aquellos combates en
+que no puedan (o n9 quienin) acercarse lo suficiente al enemigo, Los caba
+lesson les para los viajes por tierra, pero los burros y mulas, de paso más
+fieme, pueden resulte mucho más útiles para explorar ruinas y dungeons
+VISIÓN Y LUZ
+Los persanajes necesitan levar liz les itics oscuros y peligrosos en que
+viven. sus aventuras. Los entnos ysemiorcos poseen visión en la oscuridad.
+pero los defnás personajes necesitarán luz para poder ver. Normalmente,
+los aventureros llevan antorchas y linternas, y los lanzadores de conjuros
+poseen sortilepios capaces de alumbrar, Consulta la tabla 9-7: fuentes de
+luz, paco encontrar el redio de iluminación y la duración de cadauna,
+En una sona con luz dellcots, todos los personajes pueden ver con cla
+ridad Una criprera no puede esconderse en una zona con buz brillante 4.
+no ser queses invisible o cuente con cobertura
+En una zona en sombras, un personaje puede yer débilmente. Cant] J
+der es situación como ocultición (ver pag. 152), Una costura en lena]
+¿zona en sombras puede realizar una prueba de Esconderse para. ocultar,
+LCrer pag TEL ——)
+En tna sona de oscuridad las criaturas sin visión en lnoscuridad están
+[ciegas atodos los efecros Además de los resultados evidentes, una criar
+[raciega tiene un de posibilidades de fallo en combare [todos dos opo-
+Enentes tenen cocultación voral), pierde cualquier bonificador de Destreza
+ala CA, recibe un peralizador—2 a la CA, se mueve “media velocidady

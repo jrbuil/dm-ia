@@ -1,0 +1,26 @@
+Fue Des Con DG mínimos
+HUMANOIDE
+HUMANOIDE MONSTRUOSO
+MUERTO VIVIENTE
+PLANTA
+SABANDIJA
+pe Adicional” (DGA). Para determinar los DGA de un monstruo,
+hay que restar los DG minimos para el tipo y tamaño de ese
+monstruo (indicado en la tabla Estadísticas típicas de una criatu
+ra según su tipo) de sus DG reales (indicados en su entrada).
+Si una fórmula especifica “bonificador Int”, sólo hay que usar el
+modificador por Inteligencia de la criatura si es un número positi
+vo; sino, hay que usar +0. Si una fórmula especifica "modificador
+Int”, hay que usar el modificador de Inteligencia de la criatura, tanto si éste es un bonificador como si se trata de un penalizador
+Cada monstruo es competente con todas las armas, armaduras
+(4) escudos indica dos en su entrada, asi como con cualquier armá-
+DG máximos Golpetazo  Mordisco Garra  Cormada
+dura más ligera que la que lleva, Cuando no se especifica si la
+criatura lleva armadura o escudo, no es competente con estos objetos. No obstante algunas criaturas según su tipo, tienen com
+petencias con armas adicionales, como se indica más abajo.
+Aberración: las aberraciones se caracterizan por sus cualidades extrañas, ya sean su anatomía, sus aptitudes, su mentalidad, o
+cualquier combinación de estas tres.
+Dado de Golpe: ds.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo)
+Fivos de salvación buenos: Voluntad.
+Puntos de habilidad: (2:x puntuación de Int) + (2 < DGA)

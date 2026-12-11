@@ -1,0 +1,91 @@
+número de puntos de habilidad que posee (ver Descripciones según tipo, en la pág. +).
+Para mayor claridad, el apartado 'Habilidades' de la descripción de la criatura va incluye sus modificadores, tanto raciales
+como de otro tipo: es decir, estos modificadores no deben añaditse-a las puntuaciones de habilidad de la criatura (salvo que se
+indique lo contrario). Un asterisco (*) junto a una habilidad releyante indica un ajuste condicional,
+DOTES
+Esta línea indica las dotes que posee la criarura. La descripción
+de la criatura puede contener información adicional si una de
+sus dotes funciona de forma diferente a la descrita en este libro o
+enel capítulo 5 del Manual del jugador. Algunas criaturas reciben
+dotes adicionales. Esto se indica con la nota “(A)” tras el nombre
+de la dote, en el bloque de estadisticas. Una criatura no necesita
+cumplir los prerrequisitos para una dote adicional.
+La mayoría de las criaturas utilizan las mismas dotes que están
+disponibles para los personajes, pero algunas tienen acceso a dotes especiales. Consulta el recuadro Dotes de las criaturas' para
+verla descripción de estas dotes.
+BLOQUE SECUNDARIO
+Estasección incluye información que el DM puede necesitar durante la cam paña, pero no durante un encuentro (normalmente)
+En muchos casos, cuando el bloque principal de estadísticas incluye información para varias criaturas relacionadas, y la información secundaria para todas estas criaturas es idéntica, el bloque secundario de estadísticas sólo aparece una vez.
+TERRENO/CLIMA
+Esta entrada describe los lugares en los que es más frecuente encontrar a la criatura.
+Acuático: agua dulce o salada.
+Bosque: cualquier superficie arbolada,
+Colina: cualquier terreno con elevaciones, pero ho montañoso
+Desterto: cualquier terreno seco con escasa Vegetación,
+Llanura: cualquier terreno llano que no sea un desierto, pan
+tano o bosque.
+Marjal: tierras bajas, llanas e inundadas, incluidos los pantanos.
+Montaña: terreno con elevaciones, más alto que las colinas.
+Subterráneo: zonas bajo tierra.
+Erio: cl
+zona que tenga condiciones invernales la mayor parte del año,
+imas árticos y subárticos. Se considera fria cualquier
+Templado: se considera templada cualquier zona en la que se
+alternen estaciones cálidas y frias,
+Cálido: climas tropicales y subtropicales. Se considera cálida cual
+quierzona que tenga condiciones estivales la mayor parte del año.
+ORGANIZACION
+Esta linea describe el tipo de grupo que forma la criatura. Un número entre paréntesis indica cuántos adultos capaces de comba
+tir hay en cada tipo de grupo.
+Muchos grupos tienen también una parte de población no
+combariente, expresada como porcentaje de la población combatiente. La población no combatiente puede incluir a los muy
+jóvenes, los enfermos, los esclavos, u otros individuos que no
+se sienten inclinados a luchar. El epigrafe 'Sociedad' de una
+criatura puede proporcionar más datos sobre la población no
+combatiente,
+VALOR DE DESAFIO
+medio de un grupo de cuatro aventure-
+Este valor indica el nive
+ros para los cuales una sola criatura supondría un encuentro de
+dificultad moderada. Se supone que el grupo está fresco, es decir,
+po adecuado para su nivel. Con
+con todos sus pg, conjuros, ye
+un poco de suerte, el grupo debería ser capaz de vencer sufrien
+do heridas, pero sin bajas. Para obtener más información acerca
+de los Valores de Desafio (VD), consulta los capitulos 4 y 7 de la
+Guía del DUNGEON MASTER.
+TESORO
+Esta entrada indica cuántas riquezas posee
+la Tabla 7-1: Tesoro, de la Guía del Duscron Master. En la mayor
+ad COatura Y remite a
+etos de valor en su
+ara $us 08
+parte de los casos, la criatura guar
+hogar o guarida, y no llevará ningún tesoro consigo cuando viaje. Las triaturas inteligentes que posean tesoros úriles y transportab es (como objetos Maáglcos]) tenderán ál llevarlos y usarlos
+dej ando los más voluminosos en casa
+Nota:
+ulo 4 de la Guía del DuxGEON MASTER proporcionan su propia in
+ón aleatoria de dungeons del capi
+as tablas de generaci
+formación referente a tesoros. Usa esa información en lugar de la
+de el epigrafe del monstruo cuando estés utilizando dichas tablas.
+Los tesoros pueden incluir monedas, bienes y objetos. Las
+criaturas pueden poseer diferentes cantidades de cada cosa, co:
+mo se indica a continuación.
+Estándar: haz una tirada en cada columna de tipo de tesoro
+de la fila correspondiente al VD de la criarura (para grupos de
+criaturas, usa el Nivel de Encuentro [NE] en su lugar).
+Algunas criaturas tienen doble, triple, o cuádruple tesoro es
+tándar, en ese caso, haz dos, tres, o cuatro tiradas en cada columna de tipo de tesoro.
+Ninguno: la criatura no posee tesoros propios
+No estándar: algunas criaturas tienen peculiaridades o hábitos que afectan al tipo de tesoro que poseen, Estas criaturas usan
+las mismas tablas de tesoros, pero con ajustes especiales,
+Pracción de las monedas: haz una tirada en la columna 'Monedas'
+de la fila correspondiente al VD de la criatura, pero divide el re
+sultado como se indique,
+So de bienes u objetos: esta criatura púste bienes ú objetos solo algunas veces. Ántes de comprobar los bienes u objetos, lanza 1d%
+contra el resultado indicado. Si la tirada tiene éxito, haz una tirada normal en las columnas 'Bienes' u 'Objetos (que aun así podría dar como resultado ningún bien u objeto),
+Doble de hrenes u objetos: tira dos veces en las columnas 'Bienes'
+u Objetos.
+Notas entre paréntesis: algunos epígrafes de bienes u objetos in
+cluyen notas que limitan los tipos de tesoro,

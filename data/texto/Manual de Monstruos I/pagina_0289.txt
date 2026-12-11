@@ -1,0 +1,104 @@
+ESCORPIÓN MONSTRUOSO
+Es probable que los escorpiones monstruosos ataquen a toda criatura
+se les aproxime; normalmente, suelen cargar contra sus presas.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el escorpión mc
+truoso debe acertar con su ataque de garra. Un escorpión monstru
+puede utilizar tanto su modificador de Fuerza como el de Destreza par:
+pruebas de Presa, el que sea mejor de los dos.
+Estrujamiento (Ex): un escorpión monstruoso inflige daño auto!
+tico con las garras si tiene éxito en una prueba de presa.
+Veneno (Ex): los escorpiones monstruosos poseen un aguijón ve
+noso, Los detalles varían de acuerdo con el tamaño del escorpión, t
+como os mostramos en la tabla siguiente. La CD de la salvación utiliz
+bonificador de Constitución. La cantidad indicada es tanto daño princi
+como secundario.
+Tamaño CD de Fort Daño Tamaño CD de Fort Daño
+Menudo 12 1 Con Enorme 13 1d6 Con
+Pequeño 12 142 Con  Gargantuesco 23 1d3 Con
+Escorpión monstruoso Menudo
+Sabandija menuda
+Iniciativa: +0
+Velocidad: 20' (4 casillas)
+desprevenido 14
+Ataque base/presa:  +0/-8
+Ataque: garra +2 c/c (1d2-4)
+Ataque completo: 2 garras +2 c/c (1d2-4) y aguijón 3 c/c
+(1d2-4 más veneno)
+Espacio/Alcance: 21/2/0
+Ataques especiales:  agarrón mejorado, estrujamiento 1d2-4,
+veneno
+Cualidades especiales: visión en la oscuridad hasta a 60', rasgos
+de sabandija, sentido de la vibración a 60'
+Salvaciones: Fort +4, Ref +0, Vol +0
+Características: Fue 3, Des 10, Con 14,
+Habilidades: Avistar +4, Esconderse +12, Trepar +0
+Dotes: Sutileza con las armas?
+Entorno: desiertos cálidos
+Organización: colonia (8-16)
+Valor de desafío: 1/4
+Avance: aa
+Ajuste de nivel: —
+Escorpión monstruoso Grande
+Sabandija Grande
+Dados de golpe: 5d8+10 (32 pg)
+Iniciativa: +0
+Velocidad: SO0' (10 casillas)
+CA: 16 (1 tamaño, +7 natural), toque 9, despre:
+Ataque base/presa: — +3/+11
+Ataque: garra +6 c/c (1d6+4)
+Ataque completo: 2 garras +6 c/c (1d6+4) y aguijón +1 c/c (16
+Espacio/Alcance: 10/5'
+Ataques especiales:  agarrón mejorado, estrujamiento 1d6+4, ve
+Cualidades especiales: visión en la oscuridad hasta a 60', rasgos de
+sentido de la vibración a 60'
+Salvaciones: Fort +6, Ref +1, Vol +1
+Características: Fue 19, Des 10, Con 14, Int—, Sab 10, Car 2
+Habilidades: Avistar +4, Esconderse +0, Trepar +8
+Dotes: o
+Entorno: desiertos cálidos
+Organización: solitario o colonia (2-5)
+Valor de desafío: 3
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Ayance: 6-9 DG (Grande)
+Ajuste de nivel: o
+Mediano 13 1d3 Con  Colosal 33 1d10 Con ,
+que Grande 14 1d4 Con
+Habilidades: los escorpiones monstruosos poseen un bonificador
+ns- racial +4 a las pruebas de Avistar, Esconderse y Trepar.
+las, HORMIGA GIGANTE
+Las hormigas gigantes se encuentran entre las sabandijas más duras y que |
+ná- mejor se adaptan. Las soldados y las obreras miden unas 6' de largo, mientras que las reinas pueden llegar a una longitud de 9.
+ne- Agarrón mejorado (Ex): para utilizar esta aptitud, la hormiga sal
+Ú y debe acertar con su ataque de mordisco. Si una hormiga gigante soldado |
+a el tiene éxito en la prueba de presa resultante, inmoviliza a su oponentey.
+pal puede clavarle el aguijón.
+Aguijón de ácido (Ex): la hormiga soldado gigante tiene un aguijón,
+y una glándula dentro de su abdomen que produce ácido. Si tiene éxito al:
+agarrar a su oponente, podrá intentar clavar el aguijón cada asalto con un
+bonificador de ataque de +3. Un acierto con el ataque de aguijón inflige
+1d4+1 puntos de daño perforante y 1d4 puntos de daño por ácido. |
+Escorpión monstruoso Pequeño Escorpión monstruoso Mediano
+Sabandija Pequeña Sabandija Mediana
+14-(+1 tamaño, +3 natural), toque 11, 14 (+4 natural), toque 10, desprevenido 14
+desprevenido 14
+(1d3-1 más veneno) (1d4 más veneno) | Ñ
+agarrón mejorado, estrujamiento 1d3-1,  agarrón mejorado, estrujamiento 1d4+,
+veneno veneno
+visión en la oscuridad hasta a 60', rasgos visión en la oscuridad hasta a 60, rasgos
+de sabandija, sentido de la vibración a 60” de sabandija, sentido de la vibración a 60'
+Avistar +4, Esconderse +8, Trepar +3 Avistar +4, Esconderse +4, Trepar +5
+Sutileza con las armas? —
+desiertos cálidos desiertos cálidos
+colonia (2-5) o plaga (6-11) solitario o colonia (2-5)
+ES 3-4 DG (Mediano)
+Escorpión monstruoso Enorme
+Sabandija Enorme
+enido 16 20 (-2 tamaño, +12 natural), toque 8, desprevenido 20
+6+2 más veneno) 2 garras +11 c/c (1d8+6) y aguijón +6 c/c (2d4+3 más veneno)
+neno agarrón mejorado, estrujamiento 1d8+6, veneno
+sabandija, visión en la oscuridad hasta a 60', rasgos de sabandija, sentido |
+de la vibración a 60”. |
+Avistar +4, Esconderse -4, Trepar +10 |
+desiertos cálidos
+solitario-o colonia (2-5)
+monedas 1/10; bienes 50%; objetos 50%

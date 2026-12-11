@@ -1,0 +1,99 @@
+———————INTRODI
+En este libro tenes las caracteristicas de má
+tanto hostiles como benévolas, para que pues
+aventuras de DUNGEONS 67 DRAGONS*, que rep
+plia variedad de desafíos para los P]s.
+Esta introducción explica cómo leer el epig
+diente a cada criatura. Toda la información neces
+a la criatura se presenta en un formato de facil
+Las entradas de las criaturas están ordenada
+mente según su nombre: Algunas criaturas, comi
+monios, están ordenadas por grupos. Dentro dl
+grupo se presentan las «
+rentes var ed á des tmdividuales, de la más débil a la más fuerte. ¿
+El apéndice describe una serie de criaturas
+diferentes que se crean añadiendo una plantilla
+(NE smónimo de tasgo genérico) a una cria
+va existente, Por ejemplo tenemos al
+RIUTICo, :5e Crea añadiendo la plantilla
+“taurico” a una serie de criaturas posibles.
+dos los monstruos, ordebro hay una lista
+de t
+su Valor de Desafio
+la tarea de adaptar los encuentros al nivel
+dos sem
+lita al Dungeon Master
+L Esto tac
+(ver Valor de Desabio),
+del grupo de los E
+Todas las entradas de monstruos están organi:
+según el mismo formato general, como se descril
+más adelante. La información está resumida y pe
+Tmiación mas detallada de las carac
+obtener i1
+rísticas de los monstruos, consulta el Manual
+SN MAS
+Jel jugador o la Guia del Dv
+BLOQUE PRI
+Este texto contiene la información básica de [
+tura, organizada del siguiente modo:
+NOMBRE
+Este es el nombre cor
+| que se conoce genera
+ra. En la descripción (después de los bloques :
+dario de estadísticas) pueden aparecer otros ne
+TAMANO DE LAS CRIATURAS
+CAJ
+Tamaño Ejemplos ala
+Minúsculo Mosca común +8
+Diminuto Sapo +4
+Menudo Bogun, jermién 42
+Pequeño Murciélago de fuego +1
+Mediano Hurnano, agujoso +0
+Grande Desmodu, immoth 3
+Enorme » Bestia lunar 2
+Largantuesco Megalodón dá
+Colosal Roc del caos -8
+*Altura en los bipedos:; longitud del cuerpo en los
+Se supone que la criatura posee la densidad apr
+faseosa pesaria mucho menos
+JCCION TAMAÑO Y TIPO
+de 250 criaruras, Este apartado empieza con el tamaño de la criatura (por ejemplo,
+las usarlas en tus Gigante), Las nueve caregorías de tamaño están descritas breve
+resentan una am- mente en la tabla "Tamaño de las criaturas.
+Los modificadores por tamaño se aplican a la Clase de Armadu
+Tate correspon- raiCA) de la ¿2nab.ra, q su bonil icador dle ataque ya las pruebas de
+aria para manejar Esconderse y de presa. El tamaño de una criatura también deter
+comprensión. mina el alcance de sus ataques cuerpo a cuerpo, asi como
+s alfabética- cuánto espacio ocupa en un combate (ver Frente/Alcan
+os de- ce! más adelante, y tambien Criaturas grandes y pequeñas en
+combate, en el capitulo 8 del Manual del jugador)
+El apartado “Tamaño y tipo' continúa con el tipo
+de criatura (gigante, por ejemplo), el cual
+derermina cómo afecta la magia a esa criatura. Por ejemplo, el conjuro inmovilizar
+animal sólo afecta a criaturas de tipo animal. El tipo también determina muchas
+de las aptitudes y habilidades de la criatura,
+tal y como se describe a continuación
+Caracteristicas segun tipa
+La tabla “Estadisticas típicas de
+una criarura según su tipo incluye
+se estadísticas que varían según el tamaño y
+tipo de una criarura. Las tres primeras cólumnas
+proporcionan valores sugeridos para las caracteristi
+cas fisicas (Fuerza, Destreza y Constitución). Las dos columnas siguientes indican el número mínimo y máximo de DG
+que puede tener la criatura, Cuando aparece "—” en la columna
+| máximo, significa que no hay límite máximo para los DG que
+la criatura puede tener en ese tamaño dado. Las ultimas cuatro co
+lumnas indican el daño base sugerido para cuatro formas de ata-
+N CI PA L que naturales (golperazo, mordisco, garra y cornada). Esta imformación puede servir como guía para crear tus propios monstruos.
+El tipo de criatura también determina sus DG, su ataque base,
+puntos de habi
+tego sobre la cria- sus tiros de salvación buenos (ver más adelante),
+lidades, dotes, y otras caracteristicas que se detallarán en las descripciones de cada tipo.
+lmente a la criatu- Descripciones según tipo
+principal y secun- A menudo, en las fórmulas para calcular las dotes y los puntos de
+mbres, habilidades de un monstruo se utiliza el término "Dado de Gol
+Modif. Modif. a Modif. de tamaño
+aque Esconderse especial (presa) Dimensión* Peso
+.cuadrúpedos [desde el hocico hasta la base de la cola).
+oximada de un animal corriente. Una criatura hecha de piedra pesarla bastante más. Una criatura

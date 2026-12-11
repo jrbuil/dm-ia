@@ -1,0 +1,93 @@
+chara CD 25. Si tienes éxito, puedes localizar la ubicación de
+todos los enemigos que se hallen en un radio de 30) siempre
+y cuando los tengas en tu línea de efecto. Este beneficio no
+elimina la posibilidad de fallo habitual por luchar contra
+adversarios con ocultación, pero garantiza que puedas fijar
+como objetivo de tus ataques la casilla correcta.
+Si estás ensordecido o dentro del área de un silencio, no
+puedes utilizar esta dote. En caso de que un oponente invisible
+uescondido intente moverse sin hacer ruido, tu prueba de
+Escuchar se enfrenta a la de Moverse sigilosamente de éste,
+pero tu adversario gana un bonificador de +15 2 la suya. Esta
+dote no funciona contra oponentes que sean silenciosos por
+completo, como las criaturas incorporales.
+EXPERTO TÁCTICO
+Tus habilidades tácticas te proporcionan ventaja.
+Prerrequisitos: Des 13, Reflejos de combate, ataque
+base +2.
+Beneficio: si impactas a una criatura con un ataque de
+oportunidad, tú y tus aliados ganáis un bonificador de circunstancia de +2 a las tiradas de ataque y de daño contra ella
+durante 1 asalto.
+FUERZA DE PERSONALIDAD
+Bas cultivado una fe inquebrantable en tu propia valía, Tu
+noción del yo y de tu rumbo en la vida son tan fuertes que
+refuerzan tu fuerza de voluntad.
+Prerrequisitos: Car 13.
+Beneficio: sumas tu modificador de Carisma (en vez del
+de Sabiduría) a las salvaciones de Voluntad contra conjuros
+yefectos enajenadores.
+GOLPE HABIL
+Puedes dirigir ataques contra los puntos débiles de las defensas de tu adversario.
+Prerrequisitos: Int 13, Avistar 10 rangos, Pericia en
+combate, ataque furtivo.
+Beneficio: como una acción estándar, puedes encontrar
+un punto débil en la armadura de un objetivo visible. Esto
+requiere una prueba de Avistar contra una CD igual a la CA
+deéste. Si tienes éxito, tu siguiente ataque contra él (el cual
+debe realizarse en tu siguiente turno a más tardar) ignora el
+bonificador de armadura, natural o no, a la CA (incluyendo
+cualquier bonificador de mejora a ésta). El resto de bonificadores a la CA se aplican normalmente.
+Si utilizas un arma a distancia para llevar a cabo el ataque,
+tuoponente debe encontrarse a 30' o menos de ti para que el
+beneficio de esta dote se te aplique.
+GOLPE MORTAL
+No pierdes el tiempo con enemigos abatidos.
+Prerrequisitos: Iniciativa mejorada, ataque base +2.
+Beneficio: puedes asestar un golpe de gracia a un enemigo
+indefenso como una acción estándar. Sin embargo, hacerlo
+provoca ataques de oportunidad de la forma habitual.
+HOMBRE DE MUNDO
+Tienes algunas nociones incluso de las habilidades menos
+conocidas.
+Prerrequisitos: Int 13.
+Beneficio: puedes utilizar cualquier habilidad como si
+tuvieras 1/2 rango en ella.
+Este beneficio te permite intentar pruebas con habilidades
+que normalmente sólo las permiten si se tiene entrenamiento
+en ellas (como las de Descifrar escritura y Saber). Si una no
+proporciona pruebas (como la de Hablar un idioma), esta dote
+no tiene efecto.
+Normal: sin esta dote no puedes intentar pruebas en
+algunas habilidades (Abrir cerraduras, Conocimiento de
+conjuros, Descifrar escritura, Hablar un idioma, Inutilizar
+mecanismo, Juego de manos, Oficio, Piruetas, Saber, Trato
+con animales y Usar objeto mágico) a menos que tengas
+rangos en ellas.
+IMPACTO ARRASADOR
+Dominas el arte de asestar golpes precisos contra criaturas
+no vivas mientras canalizas energía de conjuros a través de
+tus ataques cuerpo a cuerpo.
+Prerrequisitos: ataque furtivo, 5* nivel de lanzador.
+Beneficio: para activar esta dote, debes sacrificar uno
+de los conjuros de tu asignación diaria (nivel 1? de conjuro
+mínimo). Esto es una acción rápida que no provoca ataques
+de oportunidad.
+Acambio, ganas un bonificador introspectivo a tus tiradas
+de ataque y alas de daño cuerpo a cuerpo durante 1 asalto. El
+bonificadora las tiradas de ataque es igual al nivel del conjuro
+sacrificado. El que se aplica a las de daño es de 1d6 puntos por
+nivel del conjuro sacrificado, más cualquier daño adicional
+basado en tu aptitud de ataque furtivo.
+Estos bonificadores se aplican solamente contra una clase
+de criatura, dependiendo del tipo de conjuro sacrificado. Si
+renuncias a uno arcano, se aplican contra constructos; si es
+uno divino, contra muertos vivientes.
+Ejemplo: una maga de S*nivel/pícara de 1: nivel activa esta
+dote, sacrificando un conjuro preparado de telaraña. Gana un
+bonificador introspectivo de +2 a sus tiradas de ataque cuerpo
+a cuerpo contra constructos durante 1 asalto, y también suma
+3d6 puntos de daño a los ataques con éxito contra este tipo
+de criaturas durante ese asalto (2d6 por el conjuro de nivel
+22, más 1d6 por su daño de ataque furtivo).
+Esta dote no te permite asestar golpes críticos o ataques
+furtivos a constructos o muertos vivientes.

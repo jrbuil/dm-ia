@@ -1,0 +1,100 @@
+HABILIDADES DE CLASE
+Las habilidades de clase del fisgón de dungec
+terística clave de cada una) son Abrir cer
+Artesanía (Int), Avistar (Sab), Buscar (Ing), Ec
+Esconderse (Des), Escuchar (Sab), Inutiliz
+(Int), Moverse sigilosamente (Des), Nadar |
+(Des), Saber (dungeons) (Ino), Saltar (Fue),
+(Sab), Tasación (Int), Trepar (Fue), Usar objet
+y Uso de cuerdas (Des).
+Puntos de habilidad en cada
+nivel: 8 + modificador de Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de
+la clase de prestigio fisgón de
+dungeons:
+Competencia con armas
+y armaduras: los fisgones de
+dungeons no adquieren ninguna
+competencia con armas niarmaduras.
+E Sentido de las trampas (Ex):
+3 un fisgón de dungeons es experto
+S  emevitarlos efectos de las tram-
+3 pas. Consulta el rasgo de clase
+3 del bárbaro, pág. 26 del Manual
+3 del jugador. Los bonificadores
+S aumentan en +1 por cada tres
+niveles posteriores de esta clase
+y se apilan con otros similares proporcionados por otras
+clases. 17
+Supervivencia en las P/E
+profundidades (Ex): la E
+experiencia que tiene un
+fisgón de dungeons en lo que
+respecta a lugares profundos y
+oscuros le proporciona una gran
+familiaridad con ese mundo. Suma
+su nivel de clase a las pruebas de
+Supervivencia realizadas en entor-
+Morzs
+un fi
+nos subterráneos.
+Visión en la oscuridad (Ex): la prolonga
+un fisgón de dungeons a entornos subterrán
+le permite desarrollar visión en la oscurida
+personaje ya tiene esta aptitud, el alcance al
+Afinidad con la piedra (Ex): a 22 niv
+dungeons obtiene la aptitud afinidad con
+funciona exactamente como el rasgo racial
+nombre (ver pág, 16 del Manual del jugador)
+modificadores a las pruebas son bonificadores de capacidad
+ns (y la carac- en vez de raciales. Si ya posee esta aptitud a causa de su raza,
+raduras (Des), — seaplican los bonificadores de ambas.
+uilibrio (Des), Reducir (St): con frecuencia un fisgón de dungeons
+yr mecanismo debe escurrirse por entre grietas estrechas, túneles medio
+Fue), Piruetas — derrumbados, barrotes de cárceles y otros espacios reducidos
+Supervivencia que normalmente no permitirían el paso de un personaje de
+mágico (Car) — sutamaño y masa. A partir del 2*nivel, puede utilizar reducir
+persona sobre sí mismo tres veces al día (sin importar su tipo
+de criatura). Su nivel de lanzador es igual al de su clase.
+Augurio (St): a partir del 3" nivel, un fisgón de dungeons
+puede predecir si un acto en particular le reportará buenos
+o malos resultados en el futuro inmediato. Una vez al día,
+puede utilizar augurio como una acción gratuita; su nivel de
+lanzador es igual al de su clase. Puede usar esta aptitud una
+vez adicional al día por cada tres niveles de clase posteriores
+Maestría en habilidades (Ex): en el 3%
+nivel, un fisgón de dungeons tiene tanta segu:
+ridad en sí mismo en lo que respecta al uso
+de algunas habilidades que puede utilizarlas
+de forma eficaz incluso en circunstancias
+adversas. El personaje elige una cantidad
+de habilidades igual a 3 + su modificador
+de Inteligencia. Consulta el rasgo de clase
+pícaro, pág. 57 del Manual del jugador.
+Evasión (Ex): comenzando a 4*nivel, un
+fisgón de dungeons puede evitar el daño
+infligido por ciertos ataques superando
+un TS de Reflejos. Consulta el rasgo de
+clase del monje, pág. 51 del Manual del
+jugador.
+Siya tiene evasión, gana en vez
+deello evasión mejorada, lo quele
+permite evitar el daño infligido
+por ciertos ataques superando un.
+TS de Reflejos y solo sufrir la
+mitad si lo falla. Consulta el rasgo
+de clase monje, pág. 51 del Manual
+A o, del jugador.
+l Cazadoroscuro, Y
+, peas A PS Sentido ciego (Ex): a 52 nivel, un
+22 fisgón de dungeons obtiene la capacidad de
+activar una aguda sensibilidad a sonidos, olores,
+la exposición de movimiento y otras perturbaciones en un radio de 30! Esto
+sos muy oscuros funciona tal como se describe en pág. 310 del Manual de
+d hasta 60. Siel — monstruos y tiene una duración de 1 minuto por nivel de
+imenta en 30”. clase. Puede utilizar sentido ciego una vez al día a 5? nivel y
+ol, un fisgón de — dosal día enel 102.
+la piedra. Esto Pasamiento (St): a partir del 6? nivel, un fisgón de
+>nano de mismo dungeons puede utilizar pasamiento una vez al día como us
+“excepto que los — lanzador de su mismo nivel de clase, Esta aptitud result

@@ -1,0 +1,101 @@
+DOTES DE LOS MONSTRUOS
+A continuación se describen varias dotes empleadas típicamente
+por los monstruos, Algunas de ellas (como Fabricar constructo)
+también pueden ser útiles para los PNJs y personajes jugadores.
+ALIENTO PEGAJOSO
+Esta dote permite que el arma de aliento de una criatura se aferre
+a sus enemigos y siga afectándolos tras su emisión.
+Prerrequisitos: Con 13, arma de aliento con un tiempo de
+recarga expresado en asaltos.
+Beneficio: cuando una criatura con esta dote emplee su arma
+de aliento, podrá elegir causar daño adicional a todas las criaturas
+y objetos afectados por él al siguiente asalto. Este daño adicional
+será igual a la mitad del daño inicial causado por el aliento. No se
+permite un segundo TS contra este daño, pero cualquier criatura
+u objeto que evitase el daño completo del arma de aliento en el
+primer asalto (gracias a evasión, por ejemplo), tampoco sufrirá
+daño adicional en este segundo asalto.
+Una criatura afectada podrá intentar, como acción de asalto
+completo, un TS de Reflejos (empleando la CD original del arma
+de aliento) para eliminar los restos del arma de aliento y evitar
+cualquier daño posterior. Rodar por el suelo concede un bonificador +2 a este TS.
+Esta dote sólo funciona con armas de aliento que sean de duración instantánea y causen algún tipo de daño.
+Cuando una criatura emplee esta dote, suma 1 al número de
+asaltos que tarde en “recargar” su aliento antes de poder volver a
+emplearlo.
+Especial: esta dote apareció por vez primera en el Draconomicón; esta versión ha sido revisada. Si posees el Draconomicón,
+Aliento pegajoso se considera dote de metaaliento.
+ALIENTO PERSISTENTE
+El arma de aliento de una criatura con esta dote forma una nube
+perdurable.
+Prerrequisitos: Con 15, arma de aliento con un tiempo de
+recarga expresado en asaltos, Aliento pegajoso.
+Beneficio: cuando una criatura con esta dote emplee su arma
+de aliento, podrá hacer que siga en efecto como una nube de la
+forma y tamaño de su aliento original.
+Cualquiera que entre en dicha nube sufrirá la mitad de los
+efectos normales del aliento; cualquier TS que permita el arma
+de aliento seguirá aplicándose. Los alientos que causen daño lo
+harán a la mitad, y las que posean efectos duraderos se agotarán
+en la mitad de tiempo. Si una criatura es afectada dos veces por
+la misma arma de aliento no dañina, sus efectos no se apilarán
+(emplea la duración más larga).
+Cualquier criatura que permanezca en el área de efecto del
+aliento original no sufrirá más daño a causa de la nube, siempre
+que salga de ella antes del final de su siguiente turno.
+Cuando una criatura emplee esta dote, suma 2 al número de
+asaltos que tarde en “recargar” su aliento antes de poder volver
+a emplearlo.
+Especial: esta dote apareció por vez primera en el Draconomicón; esta versión ha sido revisada. Si posees el Draconomicón,
+Aliento persistente se considera dote de metaaliento.
+APRESURAR APTITUD SORTÍLEGA
+Una criatura con esta dote puede emplear una aptitud sortílega
+en un abrir y cerrar de ojos.
+Prerrequisito: aptitud sortílega con NL 10 o superior.
+Beneficio: la criatura puede emplear una de sus aptitudes
+sortílegas como aptitud sortílega apresurada, hasta tres veces al
+día (o menos, si la aptitud se puede emplear normalmente una o
+dos veces diarias).
+Emplear una aptitud sortílega apresurada es una acción rápida
+(consulta la página 205) que no provoca ataques de oportunidad.
+La criatura puede llevara cabo otra acción (incluido el uso de otra
+aptitud sortílega normal) en el mismo asalto, aunque sólo podrá
+emplear una aptitud sortílega apresurada por asalto.
+La criatura sólo puede elegir una aptitud sortílega que imite el
+efecto de un conjuro de nivel inferior o igual a la mitad de su NL
+(redondeando hacia abajo) -4. Consulta la tabla adjunta para ver
+un resumen, Por ejemplo, una criatura con aptitudes sortílegas
+de NL 15 sólo podría apresurar las que imitasen conjuros de 3.*
+nivel o inferior. Además, no se puede apresurar ninguna aptitud
+sortílega que imite los efectos de un conjuro con un tiempo de
+lanzamiento superior a 1 asalto completo.
+Normal: normalmente, el uso de una aptitud sortílega requiere
+una acción estándar y provoca ataques de oportunidad (a menos
+que se indique lo contrario).
+Especial: una criatura puede obtener esta dote varias veces.
+Cada vez que una criatura elija esta dote, deberá aplicarla a una
+aptitud sortílega distinta.
+APRESURAR APTITUD SORTÍLEGA
+Nivel NL para
+de conjuro  apresurarla
+ATAQUE EN VUELO
+Una criatura con esta dote puede atacar de pasada.
+Prerrequisito: velocidad de vuelo.
+Beneficio: mientras vuele, una criatura con esta dote puede
+gastar una acción de movimiento (incluso bajar) y otra acción
+estándar en cualquier momento de su movimiento. La criatura
+no puede realizar una segunda acción de movimiento el mismo
+asalto en el que realice un ataque en vuelo.
+Normal: sin esta dote, la criatura realizaría su acción estándar
+antes o después de su movimiento, pero no en medio.
+ATAQUE MÚLTIPLE
+Una criatura con esta dote es muy hábil empleando todas sus
+armas naturales a la vez.
+Prerrequisitos: tres o más ataques naturales.
+Beneficio: los ataques secundarios de la criatura con sus armas
+naturales sólo sufren un penalizador 2.
+Normal: sin esta dote, los ataques secundarios de una criatura
+con sus armas naturales sufren un penalizador -S.
+ATAQUE NATURAL MEJORADO
+Los ataques naturales de una criatura con esta dote son más peligrosos de lo que su tamaño o tipo podría dar a entender.
+Prerrequisitos: arma natural, ataque base +4.

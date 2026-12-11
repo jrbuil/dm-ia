@@ -1,0 +1,90 @@
+Los rávidos son criaturas del plano de Energía positiva. Estas extrañas entidades infunden energía a las criaturas con su toque y animan los objetos
+sin vida que los rodean.
+Los rávidos que se dirigen al plano Material deambulan sin rumbo fijo,
+seguidos por los objetos a los que han dado vida.
+Un rávido mide unos 7 de largo y pesa aproximadamente 75 lb.
+COMBATE
+Esta criatura solamente lucha en defensa propia. Aunque no es muy poderosa, siempre está acompañada, como mínimo, por un objeto animado que
+la defienda.
+Azote de energía positiva (Sb): el rávido puede efectuar un ataque
+de toque o golpear con un ataque de garra o coletazo para infundir energía
+positiva a un objetivo. Esta energía produce un hormigueo desagradable a
+las criaturas vivas e inflige 2d10 puntos de daño a los enemigos muertos
+vivientes (incluso a los incorporales).
+Animar objetos (Sb): una vez por asalto, un objeto al azar en un radio
+de 20' pies del rávido se anima, igual que con el conjuro animar los objetos
+lanzado por un lanzador de 202 nivel. Estos objetos defenderán lo mejor
+que puedan a la criatura, pero el rávido no es tan inteligente como para
+darles órdenes concretas.
+Volar (Sb): un rávido puede cesar o reanudar su vuelo como acción
+gratuita. Cualquier rávido que pierda esta aptitud caerá y sólo podrá realizar
+acciones parciales (ya sea una acción de ataque o de movimiento) cada asalto.
+Dotes: un rávido posee la dote de Ataque múltiple incluso aunque no
+cumpla el prerrequisito de tres armas naturales.
+o — RkiEMORHAZ
+Bestia mágica Enorme
+Iniciativa: +1
+Velocidad: 30' (6 casillas), Ec 20'
+CA: 20 (-2 tamaño, +1 Des, +11 natural), toque 9, desprevenida 19
+Ataque base/Presa: +7/+23
+Ataque: mordisco +13 c/c (2d8+12)
+Ataque completo: mordisco +13 c/c (2d8+12)
+Espacio/Alcance: 15/10'
+Ataques especiales: agarrón mejorado, engullir
+Remorhaz Se E
+Cualidades especiales: calor, sentido de la vibración hasta 60, visión y
+en la oscuridad hasta 60', visión en la penumbra - ]
+Salvaciones: Fort +10, Ref +6, Vol +3 ”
+Características: Fue 26, Des 13, Con 21, Int 5, Sab 12, Car 10
+Habilidades: Avistar +8, Escuchar +8
+Dotes: Ataque poderoso, Embestida mejorada, Golpe demoledor
+Entorno: desiertos fríos
+Organización: solitaria
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: neutral (normalmente) Y
+Avance: 8-10 DG (Enorme) 11-21 DG (Gargantuesca) 3 i
+Ajuste de nivel: — '
+La bestia tiene la apariencia de un enorme gusano con docenas de patas insectoides, ojos facetados y una boca ancha, repleta de dientes irregulares, La pare: b
+posterior de la cabeza se eriza con un par de aletas similares a alas.
+La remorhaz es un monstruo ártico, un agresivo depredador que excavaa.
+través del hielo y la tierra.
+Aunque estas criaturas se alimentan de gigantes de la escarcha, además, ¿
+de osos polares, alces y venados, hay veces en que éstos las doman o per.
+suaden para que protejan sus guaridas. z
+Una remorhaz es de color azul blancuzco, pero late con un brillo val
+por el calor que su cuerpo produce. La criatura mide un poco menos de 20'de
+largo, con un ancho de cuerpo de unos 5', y pesa aproximadamente 10.0001b..
+La remorhaz no puede hablar. ]
+COMBATE $
+La remorhaz se esconde bajo la nieve y el hielo hasta que escucha Do)
+sobre ella, momento en que ataca desde abajo, sorprendiendo a su presa.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la remorhaz debe acera]
+con su ataque de mordisco, Entonces puede intentar efectuar una presa como)
+acción gratuita sin provocar un ataque de oportunidad. Si tiene éxito enla.
+prueba de presa resultante la remorhaz conseguirá inmovilizar a su oponente
+con la boca y podrá intentar engullir a su oponente en el asalto siguiente.
+Calor (Ex): una remorhaz enfurecida genera un calor tan intenso que
+todo lo que toque su cuerpo sufrirá 8dé puntos de daño por fuego. Las criaturas que golpeen a una remorhaz con armas naturales o ataques sin armasuft- Cc
+rán este daño, pero las criaturas que la golpeen con armas cuerpo a cuerpo
+no sufrirán ese daño de calor. Esto suele bastar para derretir o quemar
+las armas: , cualquier arma que golpee a una remorhaz tiene derecho
+=-—a una salvación de Fortaleza (CD 18) para evitar ser destruida. La CD dela
+salvación utiliza el bonificador de Constitución.
+Engullir (Ex): la remorhaz puede intentar engullir a un oponente, al que
+tenga agarrado en su boca al comienzo de su turno, con una prueba con éxito
+de Presa. Una vez esté en el interior del monstruo, el oponente sufrirá 2d8+2
+puntos de daño contundente y 8dé6 puntos de daño por fuego cada asalto,
+infligidos por el estómago de la remorhaz. La criatura engullida puede abrirse +
+camino hasta el exterior utilizando un arma ligera cortante o perforante par. ¿
+infligir 25 puntos de daño al estómago de la remorhaz (CA 15). Una vezk: L
+criatura se encuentre en el exterior, la acción muscular cierra el agujero; porlo
+tanto, cualquier otro oponente engullido deberá volver a cortar para salir ] i
+En el estómago de una remorhaz pueden llegar a caber 2 oponentes Grandes, 4 Medianos, 8 Pequeños, 32 Menudos, 128 Diminutos o 512 Minúsculos
+o más pequeños. y
+Habilidades: la remorhaz posee un bonificador racial de +4 alo 7
+pruebas de Escuchar. E
+Animal Gargantuesco A
+Iniciativa: +2 1 UL
+Velocidad: 20' (4 casillas), Vl 80' (regular)
+desprevenido 15 s

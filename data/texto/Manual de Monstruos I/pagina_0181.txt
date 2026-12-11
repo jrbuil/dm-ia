@@ -1,0 +1,121 @@
+la sombra de la muerte no les acecha, suelen conceb
+años, décadas o incluso siglos en llevar a cabo.
+Un liche es un humanoide esquelético y demacrac
+marchita cubre unos huesos horriblemente visibles, S
+hace mucho tiempo, pero en sus cuencas vacías arden :
+carmesí. Hasta la más débil de estas criaturas fue una ;
+vida; por tanto, todas ellas suelen vestir lo que antaño fue
+das. Los guerreros o clérigos multiclase aún podrán llev:
+de un combatiente. Sin embargo, la indumentaria de e:
+trará el paso del tiempo tan claramente como sus propios
+que la podredumbre y la corrupción son compañeras co!
+Los liches hablan común, además de cualquie
+idioma que conocieran en vida.
+EJEMPLO DE LICHE
+Esta criatura esquelética lleva los ricos ropajes podridos de
+mago poderoso muerto hace mucho. Una luz carmesí ll
+de odio baila en sus cuencas vacías.
+Este ejemplo utiliza un mago humano de 11% ni
+como personaje.
+Liche, mago humano de 11." nivel.
+Muerto viviente Mediano (humanoide agranda:
+Iniciativa: +3
+Velocidad: 30' (6 casillas)
+CA: 23 (+3 Des, +5 natural, +4 brazales de
+armadura +4, +1 anillo de protección +1),
+toque 14, desprevenido 20
+Ataque base/Presa: +5/+5
+Ataque: toque +5 c/c (1d8+5 de energía
+negativa más parálisis) o bastón +5
+o ballesta ligera de gran calidad +9 a
+Ataque completo: toque +5 c/c
+(1d8+5 de energía negativa más
+parálisis) o bastón +5 c/c (1d6) Y
+ballesta ligera de gran calidad
+Espacio/Alcance: 5'/5'
+Ataques especiales: aura de miedo,
+conjuros, toque hiriente, toque
+paralizante ' cn
+Cualidades especiales: Ml WAS os
+inmunidad al frío, electricidad, polimorfar y efeci
+rasgos de muerto viviente, RD 15/contundente y
+a la expulsión +4, visión en la oscuridad hasta 60
+Salvaciones: Fort +4, Ref +7, Vol +10 (capa de resister
+Características: Fue 10, Des 16, Con -, Int 19, Sab 1
+Habilidades: Averiguar intenciones +10, Ávistar +1
+Concentración +15, Conocimiento de conjuros +
+escritura +14, Esconderse +15, Escuchar +12, Mo
+Dotes: Apresurar conjuro, Conjurar en combate, Cc
+Conjurar sin moverse, Dureza, Fabricar objeto mi
+rollo de pergamino, Soltura con una escuela de n
+Entorno: llanuras templadas
+Organización: solitario
+Valor de desafío: 13
+Tesoro: monedas estándar; bienes doble; objetos do
+Alineamiento: neutral maligno
+Avance: según la clase de personaje
+Ajuste de nivel: +4
+ir planes que tardan Combate |
+Las armas naturales de un liche se consideran como armas mágicas en lo!
+lo, cuya estirada piel referente a sobreponerse a la RD. |
+us ojos se pudrieron Las salvaciones de Voluntad contra el aura de miedo y el toque hiriente:
+sendos puntos de luz del liche, y la salvación de Fortaleza contra su toque paralizante tienen una
+)ersona poderosa en CD de 16.
+ron magníficas pren- Conjuros de mago preparados habituales (4, 5, 5, 5, 4, 2, 1; CD de la salvación
+wr puesta la armadura 14 + nivel de conjuro): 0: detectar magia, rayo de escarcha”, salpicadura de ácido,
+stas Criaturas Mmos- toque de fatiga; 12: proyectil mágico (3), rayo de debilitamiento, retirada
+dueños, de los expeditiva; 2.; imagen múltiple, mano espectral, protección contra las,
+istantes. flechas, rayo abrasador", telaraña; 3: acelerar, bola de fuego”,
+r otro disipar magia, rayo relampagueante”, toque vampírico; 4%
+Liche alarido, enervación, miedo, tormenta de hielo; 5%: cono de hielo”,
+teleportar; 6*: desintegrar.
+Debido a la dote Soltura con una escuela)
+1777) de magia (Evocación), la CD de la salvación
+ena de estos conjuros es de 15 + nivel de
+A conjuro. /
+Posesiones: brazales de armadura 2,
+vel capa de resistencia +1, poción de forma
+gaseosa, anillo de protección +1, rollo de
+pergamino de convocar monstimo,
+IV (82 nivel), varita. de proyectil
+mágico (SO cargas, 92 nivel).
+CÓMO CREAR UN LICHE
+“Liche” es una plantilla adquirida que puede aña-|
+dirse a cualquier criatura humanoide, a la ques.
+llamaremos “criatura base” a partir de ahora, que
+sea capaz de crear la filacteria necesaria (consulta,
+más adelante 'La filacteria del liche”), Existen:
+liches de otras especies, tales como de dragones!
+pero utilizan plantillas diferentes. |
+Tipo y tamaño: el tipo de la criatura cambia
+a “muerto viviente”. No debes volver a calcular
+el ataque base, las salvaciones, o os puntos de
+golpe. El tamaño no cambia.
+Dados de golpe: incrementa todos los DG
+actuales y futuros a d12.
+CA: un liche posee un bonificador de armadura natural de +5 o la armadura natural de la
+criatura base, la que sea mejor.
+Ataques: un liche posee un ataque de toque
+que puede utilizar 1 vez por asalto. Si la criatura
+base puede utilizar armas manufacturadas, el
+liche conservará esa aptitud. Una criatura con
+armas naturales las conservará. Un liche luchando sin
+os enajenadores, armas manufacturadas utiliza o bien su ataque de toque o su arma natural
+mágica, resistencia principal (si tiene alguna). Un liche con un arma manufacturada puede
+utilizar su ataque de toque o un arma manufacturada, como desee.
+cia +1) Ataque completo: un liche luchando sin armas manufacturadas utiliza o
+4, Car 13 bien su ataque de toque (ver más arriba) o su arma natural principal (si tiene
+2, Buscar +16, alguna). Si está armado con un arma manufacturada, por regla general utilizará
+20, Descifrar el arma como ataque principal con un toque como ataque secundario, supoverse sigilosamente niendo que tenga medios para efectuar ese segundo ataque (o bien tenga un
+mano libre o un arma natural que pueda utilizar para ese ataque secundario)
+jurar en silencio, Daño: un liche sin armas naturales posee un ataque de toque, que:
+wavilloso, Inscribir utiliza energía negativa para infligir 1d8+5 puntos de daño a las criaturas
+agia (Evyocación) vivas; una salvación de Voluntad (CD 10 + 1/2 DG del liche + el modifica-,
+dor de Carisma del liche) reducirá el daño sufrido a la mitad. Las criaturas!
+con armas naturales podrán utilizar éstas o bien el ataque de toque, según,
+prefieran. Si escoge utilizar las primeras, infligirá 1d8+5 puntos de dañ
+ble adicionales en uno de sus ataques con armas naturales. |
+Ataques especiales: los liches conservan todos los ataques especiales
+de la criatura base y, además, obtienen los indicados a continuación. Sino
+se indica lo contrario, todas las CD de las salvaciones serán iguales a (CD
+10 + 1/2 DG del liche + el modificador de Carisma del liche).

@@ -1,0 +1,104 @@
+Ciempiés monstruoso Grande
+Sabandija Grande
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas), Tr 40'
+CA: 14 (4 tamaño, +2 Des, +3 natural), toque 11, despreve
+' Ataque base/presa:  +2/+7
+Ataque: mordisco +3 c/c (1d8+1 más veneno)
+Ataque completo: mordisco +3 c/c (1d8+1 más veneno)
+Espacio/Alcance: 10/5
+Ataques especiales: veneno
+Cualidades especiales: visión en la oscuridad hasta a 60”, rasgos de sabandija
+"Salvaciones: Fort +3, Ref +3, Vol +1
+' Características: Fue 13, Des 15, Con 10, Int—, Sab 10, Car 2
+Habilidades: Avistar +4, Esconderse +6, Trepar +10
+Dotes: Sutileza con las armasA
+Entorno: subterráneo
+Organización: solitario o colonia (2-5)
+Valor de desafío: dí
+Avance: 4-5 DG (Grande)
+Ajuste de nivel: o.
+Ciempiés monstruoso Gargantuesco
+Sabandija Gargantuesca
+Iniciativa: +2
+Velocidad: 40' (8 casillas), Tr 40'
+CA: 18 (4 tamaño, +2 Des, +10 natural), toque 8, desprev
+Ataque base/presa:  +9/+27
+| Ataque: mordisco +11 c/c (2d8+9 más veneno)
+Ataque completo: mordisco +11 c/c (2d8+9 más veneno)
+Espacio/Alcance: 20/15
+Ataques especiales: veneno
+Cualidades especiales: visión en la oscuridad hasta a 60”, rasgos de sabandija
+Salvaciones: Fort +9, Ref +6, Vol +4
+Características: Fue 23, Des 15, Con 12, Int, Sab 10, Car 2
+Habilidades: Avistar +4, Esconderse —2, Trepar +14
+Dotes: —=
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 6
+Avance: 17-23 DG (Gargantuesco)
+Ajuste de nivel: —
+Salvaciones: Fort +5, Ref +0, Vol +0
+Características: Fue 13, Des 10, Con 14, Int—, Sab 10, Car 9
+Habilidades: —
+Dotes: —
+Entorno: bosques cálidos
+Organización: agrupamiento (2-5) o caterva (6-11)
+Valor de desafío: 2
+Avance: 3-4 DG (Mediano); 5-6 DG (Grande)
+Ajuste de nivel: —
+Estas criaturas se alimentan sobre todo de carroña y despojos, reuniendo
+montones de tal material en el que construyen sus nidos y ponen huevos. El
+escarabajo bombardero gigante mide unos 6' de largo. Por regla general, solamente atacan para defenderse a sí mismos o proteger sus nidos o huevos.
+Rociada de ácido (Ex): cuando son atacadas o molestadas, estas criaturas pueden lanzar una vez por asalto un cono de 10' de vapor ácido. Aquellos que se encuentren dentro del cono deben tener éxito en una salvación
+de Fortaleza (CD 13) o sufrirán 1d4+2 puntos de daño por ácido. La CD de
+la salvación utiliza el bonificador de Constitución.
+ESCARABAJO DE FUEGO GIGANTE
+Sabandija Pequeña
+Dados de golpe: 1d8 (4 pg)
+Iniciativa: +0
+Ciempiés monstruoso Enorme
+Sabandija Enorme
+mido 12 16 (2 tamaño, +2 Des, +6 natural), toque 10, desprevenido 14
+mordisco +5 c/c (2d6+4 más veneno)
+mordisco +5 c/c (2d6+4 más veneno)
+veneno
+visión en la oscuridad hasta a 60', rasgos de sabandija.
+Avistar +4, Esconderse +2, Trepar +11
+subterráneo
+solitario o colonia (2-5)
+7-11 DG (Enorme)
+Ciempiés monstruoso Colosal
+Sabandija Colosal
+nido 16 20 (8 tamaño, +2 Des, +16 natural), toque 4, desprevenido 18
+mordisco +18 c/c (4d6+12 más veneno)
+mordisco +18 c/c (4d6+12 más veneno)
+veneno
+visión en la oscuridad hasta a 60', rasgos de sabandija.
+Avistar +4, Esconderse -7, Trepar +16
+subterráneo
+solitario
+25-48 DG (Colosal)
+Velocidad: 30' (6 casillas)
+CA: 16 (+1 tamaño, +5 natural), toque 11, desprevenido 16
+Ataque base/presa: +0/--4
+Ataque: mordisco +1 c/c (2d4)
+Ataque completo: mordisco +1 c/c (2d4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: -
+Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabandija.
+Salvaciones: Fort +2, Ref +0, Vol +0
+Características: Fue 10, Des 11, Con 11, Int-, Sab 10, Car 7
+Habilidades: —
+Dotes: —
+Entorno: llanuras templadas
+Organización: agrupamiento (2-5) o colonia (6-11)
+Valor de desafío: 1/3
+Avance: 2-3 DG (Pequeño)
+Ajuste de nivel: —
+Estos luminosos insectos nocturnos son muy apreciados por los mineros y
+aventureros. Tienen dos glándulas, una sobre cada ojo, que producen una luz
+roja. La luminosidad de las glándulas permanece durante 1d6 días después de
+ser extraídas tras la muerte del escarabajo, iluminando un área, más o menos
+circular, de 10' de radio. Estas criaturas miden unos 2 de largo.

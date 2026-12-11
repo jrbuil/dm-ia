@@ -1,0 +1,88 @@
+—_TROLL DE LAS CAVERNAS
+Gigante Grande
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 21 (Destreza +1, armadura natural +11, tamaño -1), toque
+10, desprevenido 20
+Ataque base/Presa: +6/+19
+Ataque completo: 2 garras +11 c/c (2d6+12)* y mordisco +6 c/c (1d8+7)*
+Frente/Alcance: 10/10'
+Ataques especiales: abalanzarse, agarrón mejorado,
+desgarramiento, golpe atontador, rasgadura 4d6+13
+Cualidades especiales: curación rápida 8, olfato, visión en la
+oscuridad 90' visión en la penumbra
+Tiros de salvación: Fort +14, Ref +4, Vol +6
+Características: Fue 29, Des 13, Con 27, Int 3, Sab 13, Car 6
+Habilidades: Avistar +6, Escuchar +6, Saltar +16, Supervivencia +4*
+Dotes: Alerta, Ataque poderoso, Rastrear, Voluntad de hierro
+Entorno: subterráneo
+Organización: solitario o pareja
+Valor de desafío: 8
+Tesoro: estándar
+Alineamiento: normalmente caótico maligno
+Avance: 10-14 DG (Grande); 15-27 DG (Enorme)
+Ajuste de nivel: +6
+*Incluye los ajustes por la dote Ataque poderoso.
+Esta criatura corpulenta mide casi el doble que un humano. Sus
+S piernas terminan en dedos de tres pies rematados con garras y sus
+N gigantescos antebrazos terminan en unas anchas y fuertes manos
+E con garras afiladas. Su piel tiene un aspecto correoso y su pelo
+enmarañado es espeso y sucio.
+Solamente el instinto guía a los poderosos carnívoros conocidos
+cómo trolls de las cavernas. Como sus parientes más inteligentes,
+estas criaturas no tienen miedo a la muerte y atacan sin cesar
+cuando están hambrientas.
+Los trolls de las cavernas pueden vivir en casi cualquier lugar,
+aunque prefieren establecer sus guaridas bajo tierra siempre que
+es posible. Cuando un grupo de trolls de las cavernas cazadores
+merodea cerca de un asentamiento civilizado, los trolls atacan
+sin cesar, impulsados por su casi insaciable apetito, hasta que han
+muerto o todo el asentamiento ha sido destruido. Un troll de las
+cavernas mide 10'de alto y pesa 400 lb.
+Los trolls de las cavernas tienen una comprensión rudimentaria del idioma gigante.
+COMBATE
+Los trolls de las cavernas son cazadores brutales e instintivos.
+Cargan al cuerpo a cuerpo, utilizando sus aptitudes de abalanzarse y rasgadura sobre el objetivo que tengan más próximo.
+Un troll de las cavernas normalmente ataca utilizando su
+dote Ataque poderoso, sufriendo una penalización -3 al ataque y
+ganando un bonificador +3 al daño.
+Golpe atontador (Ex): la fuerza de las dos garras de un troll
+de las cavernas puede ser abrumadora. Si un troll que las cavernas
+impacta con sus dos garras, el oponente debe realizar un TS de
+Fortaleza CD 22 o quedará atontado durante 1 asalto. La CD de la
+salvación se basa en la Constitución.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un troll
+de las cavernas debe impactar con su ataque de mordisco. A
+Troll de las cavernas
+continuación puede intentar comenzar una presa como acción
+gratuita sin provocar ataques de oportunidad.
+Abalanzarse (Ex): si un troll de las cavernas carga contra un
+enemigo, puede realizar un ataque completo, incluyendo dos
+desgarramientos.
+Desgarramiento (Ex): bonificador de ataque +11, daño 2d6+7.
+Un troll de las cavernas que consiga un agarre puede realizar dos
+ataques de desgarramiento con sus patas traseras, incluyendo el
+ajuste por la dote Ataque poderoso.
+Rasgadura (Ex): si un troll de las cavernas golpea con sus dos
+garras, se agarra al cuerpo del enemigo y desgarra su carne. Este
+ataque inflige automáticamente 4d6+13 puntos de daño adicional.
+Habilidades: *los trolls de las cavernas ganan un bonif. racial +4
+a las pruebas de Supervivencia cuando rastrean con su olfato.
+LOS TROLLS DE LAS CAVERNAS
+EN EBERRON
+Los trolls de las cavernas suelen servira monstruos más inteligentes
+como los elfos oscuros de Xen'drik, los caudillos grandes trasgos de
+Darguun y los gobernantes sagas de Droaam. Los trolls de las cavernas habitan pequeños laberintos subterráneos en el interior de las
+faldas de las montañas Byeshk que separan los confines de Eldeen y
+Droaam, los picos Aullantes al norte de Zilargo, las montañas Dique
+entre Zilargo y Darguun y las montañas Raizférrea que enmarcan
+los baluartes Mror. Numerosos trolls de las cavernas, de tamaño
+Enorme, pueblan las montañas centrales de Argonnessen.
+LOS TROLLS DE LAS CAVERNAS
+EN FAERUN
+Se puede encontrar trolls de las cavernas dondequiera que exista
+una cueva, aunque es más habitual encontrarlos en las montañas
+Galena al sur de Veisa, las montañas del Espolón del mundo al
+oeste de Ímpiltur y en las faldas de las montañas Orsron al oeste de
+Turmish. También se les puede encontrar en la Infraoscuridad, a
+menudo sirviendo a criaturas más inteligentes como contempladores, duergar, derros, fhaerimm y dragones de las profundidades.

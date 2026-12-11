@@ -1,0 +1,71 @@
+Tapia 4-11: RAZA O ESPECIE DE PN] MALIGNO
+Bbr Brd Clr Drd Exp Gue Hcr
+Y Vuelve a tirar para determinar la raza o especie base del PN). (al volver a tirar, ignora
+2 Si la criatura es excepcionalmente poderosa, reduce el nivel de clase afin de que qu
+y los tipos habituales de equipo mágico que cada PNJ pc posee. e. Puedes, esco-¿
+ger cualquier arma simple o marcial apropiada (pero no un arma exótica). L.
+Si el arma a distancia que eliges es un arco compuesto, no tiene un índice].
+de fuerza alto (ver el arco largo. compuesto en el Manual del jugador). Para
+que la columna sea breve, “dgc” es la abreviatura de “de gran calidad” y los
+términos “Cuerpo a cuerpo” y “a distancia” corresponden a “arma cuerpo a
+cuerpo” y. “arma a distancia”. Además,.el nombre de un objeto mágico específico se ha abreviado a una sola palabra en todas las referencias que siguen a la primera (por ejemplo, anillo. de protección se convierte en anillo).
+La riqueza poseída por un PNJ más allá del valor de su equipo está in-
+¿dicada al final de su apartado y puede utilizarse para comprar el equipo
+Ladicional que se desee. El coste de equipar a un personaje con un arma
+¡exótica o arma de alcance con un índice de fuerza tendrá que salir de es-
+| ta riqueza extra. Para mayor claridad, estos.cálculos se redondean hacia
+las 50 po más cercanas, y_no hay problema en pasarse de unas cuantas po.
+Conjuros conocidos por nivel: para los bardos y hechiceros hay una
+tabla adicional que señala el número de hechizos de cada nivel que conocen, desde 12202 nivel.
+PNJ BÁRBARO
+Puntuaciones de característica iniciales: Fue 15, Des 14, Con 13,
+Puntuaciones de característica a incrementadas: 4%, Fue 16; 8,
+1 Ejemplo de PNJ bárbaro de 5: nivel: semiorco Bbr 5; VD 5; huma-!
+¡noide Mediano (orco); DG 5d12+5; pg 43; Inic +2; Vel 30; CA 18, toque
+12, desprevenido 18; Atq base +5; Prs +9: Atq +11 cuerpo a cuerpo].
+(1d12+6/X3, gran hacha de gran calidad) o +7 a distancia (1d8+4/X3, arco;
+Mag Mnj Per... Raza/especie Nivel?
+— = 01 Enano de las profundidades Normal .
+== = =-__—-——-Enano de las colinas Normal
+01-10 = 02 Elfo, alto Normal
+o RÁ Elfo salvaje Normal
+n - 03 Elfo del bosque Normal
+27 = 19-38 Mediano piesligeros Normal ;
+= — 39 Mediano de las profundidades Normal,
+28 — 40 Mediano grandullón Normal.
+= — = Hombre lagarto. NO
+— = 71-85 Trasgo Normal,
+= = 87 Kóbold Normal .
+- — = ¡AECI Normal ;
+81 94 88-89 Tiflin (planodeudo) Normal
+— se — Saurión E!
+= = = Minotauro Ade
+94 =— 94 Azotamentes WM
+98-— — 97 Hombre-lobo (licántropo)? -1
+los resultados con 1). =
+de más equilibrada. Si su nivel de clase resulta 0 o menor, suele a tirar.
+largo compuesto [bonificador de Fuerza +4]); Atg completo +11 cuerpoa
+cuerpo (1d12+6/X3, gran hacha de gran calidad) o +7 a distancia
+(1d8+4/X3, arco largo compuesto [bonificador de Fuerza +4)); AE +; CE
+¿esquiva asombrosa, esquiva asombrosa mejorada, furia 2/día, sentido de
+las trampas. +1, visión en la oscuridad 60; AL.CM; TS Fort +5, Ref +3, Vol
+Habilidades y dotes: Escuchar +7, Saltar +7, Superviviencia +7, Trepar +7;
+Esquiva, Soltura con un arma (gran hacha).
+Esquiva asombrosa mejorada (Ex): no.se puede flanquear al bárbaro, salvo
+en el caso de un pícaro que tenga, como mínimo, cuatro niveles más que él
+Furia (Ex): +4 a Fue, +4 a Con, +2.en las salvaciones de Voluntad, -2 en
+la CA durante un máximo de 6 asaltos...
+Sentido de las trampas (Ex): el bárbaro posee un sentido intuitivo que le alerta
+de la amenaza de trampas, otorgándole un bonificador de +1 en las salvaciones,
+de Reflejos. y otro. de +1 de esquiva en la CA contra los ataques de trampas.
+Esquiva asombrosa (Ex): el bárbaro es capaz de reaccionar ante el peligro
+antes de lo que sus sentidos le permitirían hacerlo normalmente. Mantiene su bonificador de Des en la CA incluso cuando está desprevenido.
+Pertenencias: coraza +1, gran hacha de gran calidad, arco largo compuesto (bo-,
+nificador de Fue +4), 20 lechas, 5 flechas de hierro frío, 5 flechas argentadas, 2:
+pociones de curar heridas moderadas, poción de restablecimiento menor, poción de neu,
+tralizar veneno, 3 frascos de fuego de alquimista, material de escalada, daga.
+) Ejemplo de PNJ bárbaro de 10” nivel: semierco Ble: 10; VD 10;
+manoide Mediano (orco); DG 10d12+30; gon Inie so VEA CA IR O
+¡que 12, desprevenido 18;.Atq base +10; Prs +14; Atg +16 cuerpo a cuerpol
+| compuesto +1 [bonificador de Fue +4]); Atq completo +16/+11 cuerpo a
+arco largo compuesto +1 [bonificador de Fue +4); AE +; CE esquiva asom-

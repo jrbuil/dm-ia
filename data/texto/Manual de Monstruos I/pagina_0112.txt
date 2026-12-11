@@ -1,0 +1,118 @@
+COMBATE Espacio/Alcance: 11
+El engendro vampírico utiliza su fuerza sobrehumana cuando entabla com- Ataques especiales:
+bate con un mortal, golpeando enérgicamente a sus enemigos y lanzándolos Cualidades especial
+contra las rocas o las paredes. También utiliza su forma gaseosa y sus aptitudes de planta, resisten
+de vuelo para golpear al enemigo allá donde sea más vulnerable. vista ciega hasta 3(
+Absorción de sangre (Ex): el engendro vampírico puede usar sus Salvaciones: Fort +7
+¿colmillos para chupar la sangre a las víctimas vivientes por medio de una Características: Fue
+¡prueba con éxito de presa. Si logra sujetar a su enemigo, le absorberá la Entorno: bosques te:
+isangre, infligiéndole un daño de 1d4 puntos de Constitución' cada asalto Organización: solita
+que lo mantenga sujeto. Por cada uno de esos ataques de absorción de sangre Valor de desafío: 3
+¡con éxito, el engendro vampírico obtiene 5 puntos de golpe temporales. Tesoro: monedas 1/1
+Consunción de energía (Ex): las criaturas vivas alcanzadas por el ataque Alineamiento: neut
+de golpetazo del engendro reciben un nivel negativo. La salvación de Fortaleza Avance: 5-16 DG (En
+para eliminar cada nivel negativo tiene CD 14. La CD de la salvación utiliza el Ajuste de nivel: —
+bonificador de Carisma. Por cada uno de esos niveles negativos que reciban sus
+oponentes, el engendro vampírico obtiene 5 puntos de golpe temporales. Esta enredadera posee
+- Curación rápida (Ex): un engendro vampírico recupera 2 puntos de llena de hebras, que es:
+¡golpe por asalto, siempre y cuando le quede 1 como mínimo. Si queda redu- tienen una forma pared
+¡cido a O puntos de golpe, el engendro adoptará automáticamente la forma
+¡gaseosa e intentará huir. La criatura deberá alcanzar su ataúd antes de transcu- La enredadera asesin
+rrir 2 horas o será destruido para siempre (puede recorrer hasta 9 millas en 2 truculento, fertilizant
+horas). Una vez esté descansando en su ataúd, estará indefenso. Al cabo de 1 muertos deja a contin
+hora descansando en su féretro, volverá a tener 1 pg, ya no estará indefenso y, La planta madura c
+desde ese momento, continuará recuperando 2 puntos de golpe por asalto. mente unos 20' de larg
+Dominación (Sb): un engendro vampírico puede doblegar la voluntad de de longitud, surgen de
+¿un oponente con sólo mirarlo a los ojos. Esta aptitud es parecida a un ataque de enredadera pequeñas ti
+¿mirada, excepto en que la criatura debe utilizar una acción estándar y en que no las manos humanas, y a
+¡tiene efecto sobre aquellos que sencillamente lo estén mirando, Quien sea obje- parecidas a uvas. La fru
+¡tivo del engendro vampírico deberá tener éxito en una salvación de Voluntad las bayas de la enredade
+¡(CD 14) o quedará de forma instantánea bajo la influencia del atacante, como La enredadera ase
+jun conjuro de dominar persona lanzado por un lanzador de 52 nivel Esta aptitud pero por regla gener
+tiene un alcance de 30”. La CD de la salvación
+¡utiliza el bonificador de Carisma.
+| Forma gaseosa (Sb): como acción están-
+¡dar, el engendro vampírico puede adoptar
+forma gaseosa a voluntad, igual que el conjuro,
+lanzado por un lanzador de 62 nivel, pero
+puede continuar con ella indefinidamente
+y tiene una velocidad de vuelo de 20', con
+maniobrabilidad perfecta. %
+Trepar cual arácnido (Ex): un engendro (E:
+vampírico puede escalar superficies verticales Y
+igual que con el conjuro trepar cual arácnido.
+Habilidades: el engendro vampírico posee.
+un bonificador racial de +4 a las pruebas, TA
+de Averiguar intenciones, Avistar,
+Buscar, Engañar, Esconderse, Escu- [4
+_char y Moverse sigilosamente. ]
+DEBILIDADES DE UN A)
+ENGENDRO VAMPÍRICO 4 427
+Los engendros vampíricos son vulnerables mA
+atodos los ataques que pueden repeler o
+matar a los vampiros. Para obtener más
+detalles, consulta la ficha del vampiro.
+ENREDADERA
+Planta Grande
+Iniciativa: +0
+Velocidad: 5' (1 casilla) Enredadera
+CA: 15 (1 tamaño, +6 natural), toque 9, desprevenida 15 asesina Co
+¡Ataque base/Presa: +3/+12 punt
+Ataque: golpetazo +7 c/c (1d6+7) Enmarañar (Sb):
+Ataque completo: golpetazo +7 c/c (1d6+7) radio de 30' como ac
+'/10' (20' con rama de enredadera)
+agarrón mejorado, constreñir 1d6+7, enmarañar
+es: camuflaje, inmunidad a la electricidad, rasgos
+sia al frío 10 y al fuego 10, visión en la penumbra,
+nplados
+rio o recubrimiento (2-4)
+0; bienes 50%; objetos 50%
+ral (siempre)
+orme); 17-32 DG (Gargantuesca); 33+ DG (Colosal)
+un tronco fibroso, cubierto por una corteza marrón y
+tan grueso como el antebrazo de un humano. Sus hojas
+ida a la de las manos humanas.
+1 es una planta semimóvil, que recoge su propio, y
+e agarrando y aplastando a animales, cuyos cuerpos
+uación cerca de sus raíces,
+onsiste en una enredadera principal, de aproximadao. Otras ramas de enredadera más pequeñas, de hasta 5”
+la principal aproximadamente a cada 6', Estas ramas de
+enen conjuntos de hojas que se parecen curiosamente a
+finales del verano producen racimos de pequeñas frutas
+ta es dura y tiene un sabor nutritivo, pero amargo. Con
+ra asesina se obtiene un vino fuerte y embriagador.
+sina puede desplazarse, aunque muy poco a poco,
+al permanece enraizada salvo que necesite buscar
+resas en un nuevo lugar.
+> - — Unaversión subterránea de la enredadera
+D asesina crece cerca de los manantiales
+h cálidos, grietas volcánicas y otras fuentes
+, de energía térmica. Estas plantas tienen
+%, tallos nervudos y delgados, y hojas
+grises con vetas de color plata,
+marrón y blanco de tal forma
+que parecen filones de mineral.
+Una enredadera asesina que
+crezca en un lugar subterráneo
+suele generar sustento suficiente
+para una próspera colonia de setas
+y otros hongos, para que crezcan a su
+alrededor y ayuden a ocultarla.
+COMBATE
+._ Las enredaderas asesinas utilizan
+tácticas simples: esperan
+quietas hasta que la presa entra
+dentro de su alcance, atacándola
+a continuación. Utilizan su aptitud
+de enmarañar tanto para cogera la presa
+como para detener los contraataques.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la enredadera asesina
+debe acertar con su ataque de golpetazo.
+Entonces puede intentar efectuar una
+presa como acción gratuita sin provocar
+un ataque de oportunidad. Si tiene éxito
+en la prueba de presa resultante inmovilizará a su oponente y podrá constreñir.
+nstreñir (Ex): una enredadera asesina inflige 1d6+7
+os de daño con una prueba con éxito de presa.
+la enredadera asesina puede animar plantas en un
+ción gratuita (CD de Reflejos 13 parcial). El efecto

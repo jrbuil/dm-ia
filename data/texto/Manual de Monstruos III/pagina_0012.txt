@@ -1,0 +1,107 @@
+Antes del combate: utiliza purgar la invisibilidad para mostrara los |
+enemigos ocultos. |
+Asalto 1: utiliza ancla dimensional sobre su objetivo.
+Asalto 2: si el objetivo tiene aliados, utiliza orden
+imperiosa mayor para que los aliados huyan. Si
+el objetivo está solo, utiliza bendecir y se
+acerca a su objetivo.
+Asalto 3: ataque completo.
+Asalto 4: continua atacando
+cuerpo a cuerpo contra el
+adversario o utiliza silencio
+sobre los lanzadores de conjuros molestos.
+Asalto S:repite desde elasalto
+3 o utiliza desplazamiento de
+plano para ponerse a salvo
+si está en peligro.
+LOS
+AJUSTICIADORES
+EN EBERRON
+Los ajusticiadores combaten
+alas fuerzas del caos en Shavarath, un plano de interminables
+campos de batalla y torbellinos
+de hojas afiladas. Sin embargo,
+son nativos del plano de Daanvi,
+el Orden perfecto.
+Una criatura del tamaño de un
+caballo grande se abalanza sobre
+ti. Parece una araña, excepto que
+posee 10 patas en lugar de 8 y su
+cuerpo está cubierto de afiladas
+espinas. Sus ocho ojos se parecen
+más a los de un humano que a los de un
+arácnido. Dos gigantescas mandíbulas
+se mueven lentamente mientras te mira ferozmente.
+La araña arpón, una criatura subterránea, es un veloz depredador
+temido por otros habitantes de su territorio.
+Un examen más detallado revela que la araña arpón no es una
+verdadera araña, sino algo más siniestro. A primera vista parece
+una enorme viuda negra, excepto que su cuerpo está cubierto por
+cientos de espinas afiladas. Cada una de sus diez patas termina
+en una pequeña mano con garras y sus ocho ojos son de aspecto
+humanoide. Puede extender cualquiera de sus largas mandíbulas
+mediante un correoso tentáculo con una fuerza sorprendente.
+Una araña arpón mide unos 8' de largo y pesa casi 1.400 lb.
+Las arañas arpón son bastante inteligentes y a menudo se las
+puede encontrar junto con arañas monstruosas y trácnidos. Las
+arañas arpón utilizan a estas criaturas para mejorar las defensas
+de su guarida. Tienen un sentido del humor mórbido y disfrutan
+jugando con su comida mientras la desgarra con sus espinas.
+Las arañas arpón hablan común e infracomún con voces susurrantes.
+COMBATE
+Una araña arpón es un cazador y suele acechar a sus víctimas en
+un gran territorio que rodea a su guarida. En combate utiliza sus
+colmillos arpón y la dote Derribo mejorado (ver más abajo) para
+capturar a sus presas, entonces muerde a su oponente una vez que
+lo ha acercado hasta su posición. Si el terreno lo permite, la araña
+prefiere atacar a las víctimas desde lugares altos para
+tener ventaja (como cornisas).
+Arponear (Ex): como un ataque
+distancia, una araña arpón puede
+disparar uno o dos de sus
+colmillos hasta 20' de
+distancia (sin incrementos de alcance).
+La araña puede disparar a dos objetivos
+diferentes si lo desea.
+Un impacto con éxito
+inflige 1d4+1 puntos
+de daño conforme el
+arpón se engancha en
+la carne del objetivo
+e ¡inmediatamente
+exuda un pegamento
+viscoso. La araña puede
+recoger el arpón como
+una acción gratuita; considera esto un ataque
+de derribo (bonificador +11) contra cualquier criatura pegada al
+colmillo. Un fallo
+indica que el arpón
+desgarra carne y
+queda libre (e inflige
+otros 1d4+1 puntos
+de daño a la víctima).
+Un éxito indica que la
+víctima es arrastrada hacia la
+araña, la cual puede realizar inmea arpón diatamente un ataque gratuito de mordisco contra la
+víctima. Una araña arpón sólo puede arrastrar a una
+criatura más pequeña que ella misma de esta manera.
+Losintentos de arrastrar a una víctima de su propio tamaño o mayor
+causan que el colmillo desgarre la carne y quede libre, como si
+hubiera fallado el ataque de derribo. El pegamento exudado por los
+colmillos de la araña se evapora rápidamente y al final del turno de
+la araña el colmillo se despega automáticamente.
+Veneno (Ex): herida, Fortaleza CD 16, daño inicial 1d6 Des, daño
+secundario 2d6 Des. La CD de la salvación se basa en la Constitución.
+Púas (Ex): cualquier criatura que golpee a una araña arpón con su
+cuerpo o con un arma esgrimida, debe realizar un TS de Reflejos CD
+16 o sufrirá 1d6 puntos de daño perforante por las púas de la araña
+(las criaturas que tengan armas de alcance, como una lanza larga,
+no están sujetas a este daño). Las púas también infligen 1dé puntos
+de daño adicional en una prueba de presa con éxito (igual que las
+armaduras armadas). La CD de la salvación se basa en la Destreza.
+Como una acción de asalto completo, una araña arpón puede
+coger a criaturas de tamaño Mediano o menores con sus patas y
+empalarlas contra sus púas, infligiéndolas 2d6 puntos de daño
+perforante. La araña puede llevar 2 criaturas Medianas, 8 Pequeñas, 32 Menudas o 128 Diminutas o menores empaladas de esta
+manera. Una araña arpón a menudo utiliza este método para
+transportar sus próximas comidas.

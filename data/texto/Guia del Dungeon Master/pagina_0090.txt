@@ -1,0 +1,105 @@
+1 La maleza y las ciénagas profundas proporcionan ocultación complea, por lo que es fácil esconderse en un marjal.
+Un marjal no impone penalizadores a las pruebas de Escuchar, y usar
+la habilidad de Moverse sigilosamente es: más difícil tanto en la maleza
+como en las ciénagas. Z ql
+ERRENO DE COLINA " Y
+eden existir colinas en la mayor parte de los otros tipos de sesenazal]
+10las colinas también pueden dominar el paisaje. El terreno de colina es- +
+¡¡á dividido en dos categorías; colinas suaves y colinas escarpadas, Los te-¿
+rrenos de colina suelen servir como zona de transición entre el terreno |
+do como las montañas, y.el rerreno liso como las llanuras.
+El terreno de colina requiere más previsión de tu parte ya que los jugadores
+querrán saber por dónde se sube la colina, La tabla siguiente indica los porcentajes típicos de las pendientes graduales y empinadas en el terreno de colina, pero tendrás que dibujar: tu mapa con cuidado para que la subida y la baja-
+¡da sean claras y lógicas. Los porcentajes siguientes no incluyen la posibilidad
+deterreno liso, pero puede que quieras incluir cimas en tus colinas y enel fonde tus valles para tener al menos unas cuantas casillas de terreno llano. |.
+ARACTERÍSTICAS DEL TERRENO DE COLINA
+———— Categoría de colina————-
+Colina suave Colina escarpada
+Pendiente gradual 75% 40%
+Pendiente empinada 20% 50%
+pudes rala 15% 15%
+lara dibujar rápidamente el terreno de colina, decide dónde quieres que
+¡estén las.cimas de Jas colinas y los valles, y después rodéalos con casillas
+¡de pendiente gradual y pendiente empinada. Si usas riscos, ponlos cerca
+¡o.dentro de casillas de pendiente empinada. Por último, dibuja flechas
+¡que apunten colina abajo. US ts
++- Pendiente gradual: esta inclinación no es lo bastante empinada como
+¡para afectar al movimiento, pero los personajes ganan un bonificador +1 en
+losataques.cuerpo a cuerpo contra enemigos que estén por debajo de ellos.
+Pendiente empinada: los personajes que suben por la colina (hasta una .
+casilla adyacente de mayor altura) deben dedicar 2 casillas de movimiento pa-/
+maentrar en cada casilla de pendiente empinada. Los Personajes que coran. 4.
+carguen colina abajo (moviéndose a una casilla adyacente de menor altura) |.
+deben tener éxito en una prueba de Equilibrio (CD 10) al entrar en la prime-¿
+ra casilla de pendiente empinada. Los personajes con montura realizan en |
+vez de eso una prueba de Montar (CD 10), Los que fallen esta prueba tropiezan y deben terminar su movimiento 1d2x5' después. Los personajes que fallen por 5.0. más.caen al suelo en la casilla donde terminaron su movimiento.
+Una pendiente empinada incrementa 2.el CD de las pruebas de Piruetas,
+Risco; un risco suele requerir una prueba de Trepar (CD 15) para es-
+¿calarlo y tiene una altura de 1d4X10', aunque las necesidades de tu mapa
+¿podrían obligar a que fuera aún mayor. Un risco no es completamente
+¡vertical, ocupando casillas de 5' si tiene menos de 30' de altura, y casillas
+Maleza rala: en las colinas crecen arbustos salvajes y otros arbustos
+achaparrados, aunque rara vez cubren el paisaje como lo hacen en los
+marjales y los bosques. La maleza rala proporciona ocultación y aumenta
+2 la CD de las pruebas de Piruetas y Moverse sigilosamente,
+Otros elementos de terreno de colina: los árboles no están fuera de
+lugar en el terreno de colina, y los valles suelen tener corrientes activas
+(de 5'ó 10' de'ancho y no más de 5' de profundidad). Si añades una cotriente o riachuelo, recuerda que el agua siempre fluye colina abajo.
+Sigilo y detección en una colina: en una colina suave, la distancia
+¡máxima a la que una prueba de Avistar para detectar la presencia cercana
+ple puras criaturas puede tener éxito es 2d10X10', En una colina escarpada,
+la distancia es de 2d6x10,,
+| Esconderse en terreno de colina puede ser difícil si no hay maleza cer-
+¡ca. La.cima.o la cresta de una colina proporcionan suficiente cobertura
+para esconderse de cualquiera que esté debajo. al
+Las colinas no afectan a las pruebas de Escuchar o Moverse sigilosamente,
+TABLA DE ENCUENTROS DE EJEMPLO EN UNA COLINA
+TEMPLADA (NE 5)
+d% Encuentro NE medio .,
+01-02 1 dragón de cobre joven 2)
+06-09 1 gigante de las colinas 7
+¿10-17  1d3 bestias trémulas 6
++ 35-44  PNJ humano, bardo de 5? nivel 9
+1 45-58 1 ogro y 1d4+2 grandes trasgos combatientes 5)
+78-85 1d3 tumularios 5
+96-100 1 doppelgánguer 3
+TERRENO DE MONTAÑA
+Las tres categorías de terreno de montaña son praderas alpinas, montañas .
+¿escarpadas y montañas inhóspitas. A medida que un personaje asciende
+por una zona montañosa, lo más probable es que se encuentre con cada
+categoría de terreno en orden, comenzando con las praderas alpinas, si- |
+guiendo por las montañas escarpadas, y llegando alas montañas inhóspitas cerca de la cumbre. rn
+Para dibujar el mapa de un terreno de montaña, usa los porcentajes de
+la tabla siguiente para decidir los elementos de terreno, Al igual que el terreno de colina, tendrás que prestar atención a dónde sube y. dónde baja, !
+¿identificando las direcciones de descenso en las. pendientes. Las pen-|
+dientes suaves, las pendientes escarpadas, y las grietas son mutuamente.
+excluyentes, Todos los tipos de pendiente pueden tener maleza, pedrega-.
+les, o escombros densos, J
+Las montañas tienen un elemento de terreno importante, la pared de |
+roca, que está marcada en el borde entre las casillas en vez de ocupar casi- |
+llas por sí misma. Después de que dibújes los otros elementos de terreno
+en el mapa, añade paredes de roca, colocándolas dentro o.al lado de las
+pendientes empinadas y los riscos.
+CARACTERÍSTICAS DEL TERRENO DE MONTAÑA
+——————tegoría de montaña
+Pradera alpina Escarpada Inhóspita
+Pendiente gradual 50% 25% 15%
+Pendiente empinada 40% 29% 55%
+Grieta = E IL 10%
+Escombros densos - 20% 30%
+Pendientes gradual y empinada; funcionan como se describe en el
+Terreno de colina, ya visto. 4
+Risco: estos elementos también funcionan como sus equivalentes de
+terreno de colina, pero suelen tener 2d6x10' de altura. Los riscos que superan los.80' ocupan 20' de espacio horizontal.
+Grieta: formadas normalmente mediante procesos geológicos naturales, las grietas funcionan como los fosos en un dungeon. No están escondidas, por lo que los personajes no caerán por ellas por accidente (aunque
+las embestidas son otra historia). Una grieta típica tiene 2d4x10' de pro-;
+fundidad, al menos 20' de largo, y entre 5' y 20' de ancho. Se necesita una |
+prueba de Trepar (CD 15) para trepar por una grieta. /
+En terreno de montaña inhóspito, las grietas suelen tener 2d8x10' de |
+¿profundidad, )
+Maleza rala; funciona como se describió en terreno de bosque'. ya!
+visto, 4
++ —Pedregal: el pedregal es.un campo de gravilla movediza que no afecta
+¿ala velocidad, pero. puede ser traicionero en una pendiente. La CD de las
+¿pruebas de Equilibrio y Piruetas aumenta 2 si hay un pedregal en una
+pendiente gradual y.en 5 si se encuentra en una pendiente empinada. La

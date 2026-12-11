@@ -1,0 +1,122 @@
+Dotes: Alerta, Dureza, Soltura con una habilidad (Esconderse)
+Entorno: acuático cálido
+Organización: solitario
+Valor de desafío: 8
+Ayance: 9-12 DG (Grande; 13-24 DG (Enorme)
+Ajuste de nivel: —
+Estas criaturas son cazadores agresivos y territoriales, con tentáculos que
+alcanzan los 10' o más de largo. Sus extremidades están salpicadas de púas
+y ventosas afiladas.
+Combate
+Un oponente puede atacar los tentáculos de un pulpo gigante con un
+intento de Romper arma, como si se tratara de un arma cualquiera. Cada
+uno de sus ocho tentáculos tiene 10 pg. Si un pulpo gigante está apresando
+a un objetivo con el tentáculo que está siendo atacado en ese momento,
+por regla general utilizará otro apéndice para efectuar un ataque de
+oportunidad contra el oponente que realiza el intento de Romper arma.
+Cuando se corta uno de los tentáculos de un pulpo gigante, se inflige 5 pg
+de daño a la criatura. La mayoría de las veces, un pulpo gigante se retirará
+del combate si pierde cuatro tentáculos. Los apéndices cortados de la criatura volverán a crecer en 1d10+10 días.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el pulpo gigante
+debe acertar con su ataque de tentáculos a un oponente de cualquier
+tamaño. Entonces puede intentar efectuar una presa como acción gratuita
+sin provocar un ataque de oportunidad. Si tiene éxito en la prueba de presa
+resultante inmovilizará a su oponente y podrá constreñir,
+Constreñir (Ex): esta criatura inflige 2d8+6 puntos de daño con una
+prueba con éxito de presa.
+Nube de tinta (Ex): un pulpo gigante puede expulsar una nube de
+tinta negra ( de 20' x 20' x 20') una vez por minuto, como acción gratuita.
+La nube proporciona ocultación total, que el pulpo utiliza normalmente
+para escapar de una lucha que esté perdiendo. Toda visión dentro de la
+nube queda obscurecida y las criaturas que se encuentren dentro de la
+nube sufrirán los efectos de la oscuridad total,
+Propulsión (Ex): un pulpo gigante puede propulsarse hacia atrás una
+vez por asalto como una acción de asalto completo, a una velocidad de
+200”. Debe moverse en línea recta, pero hacer esto no provoca ataques de
+oportunidad mientras se propulsa.
+Habilidades: un pulpo gigante puede cambiar de color, obteniendo
+un bonificador racial de +4 a las pruebas de Esconderse.
+También puede comprimir y retorcer su cuerpo, obteniendo un bonificador racial de +10 a las pruebas de Escapismo.
+Un pulpo gigante posee un bonificador racial de +8 a cualquier prueba
+de Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraído o en
+peligro.
+Puede utilizar la acción de correr mientras esté nadando, siempre que
+lo haga en línea recta.
+RATA
+Animal Menudo
+Dados de golpe: 1/4 d8 (1 pg)
+Iniciativa: +2
+Velocidad: 15' (3 casillas), Nd 15, Tr 15'
+CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenida 12
+Ataque base/presa: +0/-12
+Ataque: mordisco +4 c/c (1d3-4)
+Ataque completo: mordisco +4 c/c (1d3-4)
+Espacio/Alcance: 2 1/2/0'
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +2, Ref +4, Vol +1
+Características: Fue 2, Des 15, Con 10, Int 12, Sab, Car 2
+Habilidades: Equilibrio +10, Esconderse +14, Mov. sigilos. +10, Nadar
+Dotes: Sutileza con las armas
+Entorno: cualquiera 4
+Organización: plaga (10-100) |
+Valor de desafío: 1/8 4
+Avance: — /
+Ajuste de nivel: —
+Estos roedores omnívoros proliferan casi en cualquier parte. '
+Habilidades: las ratas poseen un bonif. racial de +4 a las pruebas de
+Esconderse y Moverse sigilosamente, y un bonif. racial de +8 a las de Equi-.
+librio, Nadar y Trepar. 3
+Una rata siempre puede elegir 10 en las pruebas de Trepar, incluso si,
+está apresurada o amenazada.
+Utilizan su modificador de Destreza en vez del de Fuerza en las sruela)
+de Nadar y Trepar.
+Una rata posee un bonificador racial de +8 a cualquier prueba de Nadar]
+para efectuar cualquier acción especial o evitar un peligro, Siempre puede
+elegir 10 en una prueba de Nadar, incluso si está distraída o en peligro. '
+Puede utilizar la acción de correr mientras esté nadando, siempre que lo;
+¿haga en línea recta. )-
+RINOCERONTE | E
+Animal Grande /
+Dados de golpe: 8d8+40 (76 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas) |
+CA: 16 (1 tamaño, +7 natural), toque 9, desprevenido 16
+Ataque base/presa: +6/+18 |
+Ataque: cornada +13 c/c (2d6+12) Dl:
+Ataque completo: cornada +13 c/c (2d6+12) ] E
+Espacio/Alcance: 10'/5' y
+Ataques especiales: Carga poderosa BL
+Cualidades especiales: visión en la penumbra J
+Salvaciones: Fort +11, Ref +6, Vol +3 +
+Características: Fue 26, Des 20, Con 21, Int 2, Sab 13, Car 2 '
+Habilidades: Avistar +3, Escuchar +14
+Dotes: Aguante, Alerta, Ataque natural mejorado (cornada)
+Entorno: llanuras cálidas
+Organización: solitario o rebaño (2-12) Í
+Valor de desafío: 4
+Avance: 9-12 DG (Grande); 13-24 (Enorme)
+Ajuste de nivel: —
+Los rinocerontes son famosos por su mal carácter y buena disposición
+para cargar contra los intrusos.
+Las estadísticas que te presentamos aquí están basadas en el rinoceronte
+negro africano, que mide de 6 a 14' de largo, de 3 a 6' de alto hasta la cruz y
+llega a pesar hasta 6.000 lb. Estos valores pueden describir a cualquier her- |
+bívoro de tamaño parecido y armas naturales similares (astas, colmillos,
+Cuernos, etc... ).
+Combate
+Cuando se le persigue o molesta, un rinoceronte baja la cabeza y carga.
+Carga poderosa (Ex): un rinoceronte inflige 4d6+24 puntos de daño
+cuando efectúa una carga,
+SAPO ¡3
+Animal Diminuto +
+Dados de golpe: 1/4 d8 (1 pg)
+Iniciativa: +1 e.
+Velocidad: 5' (1 casilla) /
+CA: 15 (+4 tamaño, +1 Des), toque 15, desprevenido 14 ,
+Ataque base/presa: +0/-17 de
+Ataque: — |
+Ataque completo: —
+¡Espacio/Alcance: 1'/0'
+¡Ataques especiales: -
+Cualidades especiales: anfibio, visión en la penumbra

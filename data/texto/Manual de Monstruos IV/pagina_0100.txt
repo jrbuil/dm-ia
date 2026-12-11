@@ -1,0 +1,109 @@
+Empatía con las sabandijas (Ex): puede emplear su empatía
+salvaje con las sabandijas. La Infraoscuridad, página 35.
+Forma de sabandija (Sb): gasta un uso de forma salvaje para
+adoptar la forma de una sabandija Menuda, Pequeña o
+Mediana. La Infraoscuridad, página 35.
+Trato con sabandijas (Ex): puede aplicar Trato con animales a las
+sabandijas. La Infraoscuridad, página 35.
+COMPAÑERO ANIMAL ESCARABAJO ASTADO GIGANTE VD —
+Sabandija Grande N
+Inic +0; Sentidos visión en la oscuridad 60”; Avistar +9, Escuchar +9
+CA 21, toque 9, desprevenido 21 (-1 tamaño, +12 natural)
+Vel 20' (4 casillas)
+Atq base +6; Prs +17
+Opciones de ataque pisotear 2d8+3
+Espacio 10'; Alcance 5'
+Características Fue 24, Des 11, Con 17, Int 2, Sab 12, Car 10
+Dotes Alerta, Ataque poderoso, Embestida mejorada, Hendedura
+Habilidades Avistar +9, Escuchar +9
+Pisotear (Ex): Reflejos CD 21 mitad. La CD del TS se basa en
+Fuerza.
+Yarshag, un guerrero en potencia que terminó encontrando su
+lugar como druida de la tribu, interpreta el papel del señor de la
+guerra tribal que siempre quiso ser. Se viste con la piel del dragón
+negro que antaño dominó a su clan, y siempre se rodea de protectores muy expertos. Yarshag, no muy inclinado a liderar los
+ataques desde primera fila, apoya a sus tropas desde una posición
+segura, desde la cual lanzar sus conjuros y contemplar el desarrollo general del combate. Cuando una batalla está ganada, se acerca
+con gran ceremonia, montado sobre su compañero sabandija, para
+reclamar el triunfo y los mejores botines.
+Yarshag posee las siguientes puntuaciones de característica,
+antes de los ajustes raciales, los incrementos de característica por
+DG y los bonificadores por equipo: Fue 8, Des 10, Con 12, Int 13,
+Estrategias y tácticas
+Yarshag nunca está solo. Su escolta personal consiste en dos gólem
+de colmillos (consulta la página 94), una broza movediza (bajo el
+efecto de un conjuro de comandar plantas), media docena de campeones de la Garra oscura, dos chamanes de la Garra oscura y su
+compañero escarabajo.
+Cuando Yarshag lucha, confía en sus conjuros. Egocéntrico
+hasta el tuétano, empleará todos sus conjuros de mejora sobre sí
+mismo y su compañero, si tiene tiempo. En el primer asalto, hará
+que sus gólem de colmillos se traben con el enemigo y lanzará
+una tormenta de hielo al medio del combate. Después lanzará
+llamar al relámpago, para tener siempre la oportunidad de atacar
+con un rayo relampagueante en su turno. Si tiene necesidad de
+ello, empleará un muro de viento para desviar los ataques a distancia.
+Para asegurarse de que sus atacantes tengan pocas posibilidades de acercársele sin ayuda mágica, Yarshag lanzará crecimiento
+animal en cuanto pueda sobre los dos lagartos gigantes que acompañan a sus chamanes. El rey de la Garra oscura continuará con
+un conjuro de sabandijas gigantes, lanzado sobre las tres arañas
+que lleva en un frasco de cerámica. Si el combate se prolonga,
+podría emplear convocar aliado natural para conjurar reptiles o
+elementales, siempre para bloquear cualquier ataque directo
+contra él.
+Si el enfrentamiento se volviese desfavorable, Yarshag lanzaría
+enmarañar, seguido de nube brumosa. Hará uso de este último conjuro de inmediato, si algún guerrero de cuerpo a cuerpo se traba
+con él. Después adoptará la forma de una avispa gigante, para obtener mayor movilidad y una vía de escape rápido, y empleará Lucha
+a ciegas (o fuego feérico) para obtener ventaja sobre su atacante. Si
+se ve obligado a luchar en cuerpo a cuerpo, Yarshag empleará su
+cimitarra (con veneno) o sus garras. También podría lanzar veneno
+sobre alguno de sus asaltantes, si pudiera permitirse el riesgo. Pero
+siempre hará uso de nube brumosa y su forma de avispa gigante si
+las cosas se tuercen.
+Si la derrota parece inminente, Yarshag espera que sus seguidores luchen a muerte; está más que dispuesto a sacrificarlos
+por su supervivencia. El rey de los Garras oscuras prefiere morir
+antes que rendirse, pero puede fingir una capitulación para ganar
+tiempo si tiene algún plan en mente. En cualquier caso, la forma
+de una sabandija Menuda siempre ofrece la posibilidad de una
+huída a tiempo.
+Otras criaturas y aliados
+Además de las tácticas descritas, un ejército de la Garra oscura
+marcha a la guerra con otros aliados monstruosos. Las brozas
+movedizas emplean sus poderosos zarcillos para destruir las
+fortificaciones de los pueblos. Las estirges se arremolinan sobre
+el campo de batalla, descendiendo sobre los soldados enemigos
+un instante antes del ataque de los hombres lagarto soldados. Los
+ankheg excavan túneles bajo los muros, creando brechas para los
+soldados de la Garra oscura, y atacando a las tropas enemigas desde
+abajo o detrás. La aparición de hombres lagarto montados sobre
+avispas gigantes y un banco de niebla suele marcar el comienzo
+del fin para los enemigos de la Garra oscura, la mayoría de los
+cuales esperan un simple ataque frontal.
+Ankheg (MM, pag. 18): los Garras oscuras lograron capturar
+varias nidadas de huevos de ankheg. Ahora estas bestias actúan
+como excavadoras de túneles, tanto en los asedios como para
+construir guaridas, y guardianes.
+Brozas movedizas (MM, pag. 36): las brozas movedizas actúan
+como armas de asedio vivientes en la maquinaria bélica de la Garra
+oscura. Los chamanes más poderosos pueden montara veces sobre
+estas peligrosas plantas en combate.
+Enredaderas asesinas (MM, pag. 111): los druidas de la tribu
+plantan estas criaturas a lo largo de las sendas menos transitadas,
+y en lugares recónditos de los asentamientos de la tribu.
+Estirges (MM, pag 118): los druidas de la Garra oscura
+cuidan varias bandadas de estirges, que a cambio les sirven en la
+guerra.
+Gólem de colmillos (página 94): Yarshag ha compartido las
+técnicas de creación de estas criaturas con sus subordinados.
+Algunos de los chamanes de la Garra oscura más poderosos han
+creado gólem de colmillos para sí mismos.
+Hombres lagarto (MM, pag. 155): muchos de los combatientes
+de la tribu son hombres lagarto normales.
+Hombres lagarto Escama negra (MM III, pag. 120): estos
+enormes brutos se cuentan entre los miembros más fanáticos de
+la tribu de la Garra oscura.
+Hombres lagarto Ocaso venenoso (MM III, pag. 118): la
+Garra oscura incluye varios clanes de estos hombres lagarto.
+Actúan como batidores y herreros.
+Sabandijas gigantes y monstruosas (MM, pag. 284): los
+druidas de la Garra oscura cuentan con un buen número de cuidadores de sabandijas, que entrenan a las avispas gigantes para
+que acepten un jinete, y a otras sabandijas monstruosas para servir
+como bestias de guerra.

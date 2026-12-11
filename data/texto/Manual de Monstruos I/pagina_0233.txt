@@ -1,0 +1,102 @@
+Flámico, salamandra
+Ajeno Pequeño (extraplanario, fuego)
+Dados de golpe: 4d8+3 (26 pg)
+Iniciativa: +1
+Velocidad: 20' (4 casillas)
+toque 12, desprevenido 18
+Ataque base/Presa: +4/4+1
+Ataque: lanza +6 c/c (1d6+1/x3 más 1d6 fuego)
+Ataque completo: lanza +6 c/c (1d6+1/x3 más 1d6 fuego)
+y coletazo +4 c/c (1d4 más 1d6 fuego)
+Espacio/Alcance: 5/5
+Ataques especiales:  agarrón mejorado, calor, constreñir 1d4
+y 1dó fuego
+Cualidades especiales: inmunidad al fuego, visión en la
+oscuridad hasta 60', vulnerabilidad al frío
+Salvaciones: Fort +6, Ref +5, Vol +6
+Características: Fue 12, Des 13, Con 14,
+Habilidades: Artesanía (herrería) +8, Avistar +11,
+Esconderse +12, Escuchar +11, Moverse
+sigilosamente +6
+Dotes: Alerta, Ataque múltiple
+Entorno: plano Elemental del fuego
+Organización: solitario, pareja o agrupamiento (3-5)
+Valor de desafío: 3
+Tesoro: estándar (sólo incombustibles)
+Alineamiento: cualquiera maligno (normalmente)
+Avance: 4-6 DG (Pequeño)
+Ajuste de nivel: +4
+La reproducción de las salamandras es asexual, produciendo
+única larva cada una cada diez años, e incubándola en pozos de fu
+hasta que alcanza la madurez. Los flámicos son, en realidad, espe
+diferentes de las salamandras medias, mientras que las salaman:
+nobles salen de entre estas últimas mediante promoción social.
+Estas criaturas hablan ígnaro. Algunas salamandras medias y tc
+las nobles también hablan común.
+COMBATE
+Las salamandras utilizan lanzas de metal calentadas al rojo vivo
+sus propios cuerpos, cuya temperatura es similar a la de un ho:
+Sedientas de sangre y sádicas, están más que dispuestas para el ata
+Prefieren encargarse en primer lugar de los que parecen más fue:
+reservando a los enemigos más débiles para un tratamiento más le
+y agonizante.
+Si una salamandra posee reducción del daño, sus armas naturale
+consideran como armas mágicas para los efectos de sobreponerse
+reducción del daño.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la salamar
+debe acertar con su ataque de coletazo a una criatura que sea, cc
+máximo, una categoría de tamaño mayor que ella. Entonces pu
+intentar efectuar una presa como acción gratuita sin provocar
+ataque de oportunidad. Si tiene éxito en la prueba de presa result:
+inmovilizará a su oponente y podrá constreñir.
+Aptitudes sortílegas: (solamente salamandras nobles) 3 al día:
+de fuego (CD 15), esfera flamígera (CD 14), manos ardientes (CD 13) y n
+Salamandra media Salamandra noble
+Ajeno Mediano (extraplanario, fuego) Ajeno Grande (extraplanario, fuego)
+desprevenido 17 toque 10, desprevenido 17
+1d8 fuego)
+1d6 fuego) y coletazo +9 c/c (2d6+1 (1d8+9/x3 más 1d8 fuego) y coletazo
+agarrón mejorado, calor, constreñir 1d4  agarrón mejorado, aptitudes sortilegas,
+y 1d6 fuego calor, constreñir 1d4 y 1d6 fuego
+inmunidad al fuego, reducción del daño inmunidad al fuego, reducción del daño
+10/mágica, visión en la oscuridad 15/mágica, visión en la oscuridad hasta
+hasta 60', vulnerabilidad al frío 60', vulnerabilidad al frío
+Artesanía (herrería) +19, Avistar +8, Artesanía (herrería) +25, Avistar +13,
+Buscar +12, Diplomacia +3, Diplomacia +4, Esconderse +15,
+Disfrazarse +1 (+3 a actuar), Engañar +11, Escuchar +13, Intimidar +4, Moverse
+Esconderse +11, Escuchar +8, sigilosamente +17
+Intimidar +3, Moverse sigilosamente +11
+Alerta, Ataque múltiple, Ataque poderoso Alerta, Ataque múltiple, Ataque
+poderoso, Gran hendedura, Hendedura,
+Soltura con una habilidad (Artesanía
+[herrería))
+plano Elemental del fuego plano Elemental del fuego
+solitario, pareja o agrupamiento (3-5) solitario, pareja o grupo de nobles (9-14)
+estándar (sólo incombustibles) doble estándar (sólo incombustibles) y
+lanza larga +3
+cualquiera maligno (normalmente) cualquiera maligno (normalmente)
+una de fuego; 1 al día: convocar monstruo VII (elemental de fuego Enorme) y
+ego disipar magia. Estas aptitudes son como los conjuros lanzados por un
+cies lanzador de 15. nivel. La CD de la salvación utiliza el bonificador de
+Lras Carisma.
+Calor (Ex): una salamandra genera tanto calor que su mero toque
+das inflige daño adicional por fuego. Sus armas metálicas también son
+conductoras del calor.
+Constreñir (Ex): esta criatura inflige daño automático por coletazo
+(incluyendo daño por fuego) con una prueba con éxito de presa. Una
+por salamandra noble puede constreñir a varias criaturas a la vez, siempre
+no. que todas sean, al menos, dos tamaños menores que ella.
+que, Habilidades: las salamandras poseen un bonificador racial de +42
+“tes, las pruebas de Artesanía (herrería).
+nto Dotes: las salamandras tienen la dote de Ataque múltiple aunque
+no cumplan con el prerrequisito de tener tres armas naturales.
+al LA SOCIEDAD DE LAS SALAMANDRAS
+Los flámicos, las salamandras más pequeñas, son bárbaros y tribales,
+dra A menudo, las salamandras más sofisticadas impulsan su civilización:
+mo a costa de sus familiares más pequeños. El propósito de la nobleza es,
+ede viajar a través de los planos y aprender secretos para llevar más lejos!
+un su poder. Con el tiempo, estas experimentadas criaturas vuelven para :
+nte dominar a su propia clase y levantar grandiosos reinos.
+En una sociedad mixta, la situación es determinada por el tamaño
+bola y el poder: los flámicos son la clase más baja y las filas de vanguardia
+muro de los ejércitos de salamandras. Las salamandras medias son la clase

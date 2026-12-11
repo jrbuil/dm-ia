@@ -1,0 +1,80 @@
+CÓMO CREAR UNA CRIATURA
+DEFORMADA MAGICAMENTE
+La plantilla “criatura deformada mágicamente” s
+aplicar a cualquier aberración, animal, bestia m
+dragón, fata, gigante, humanoide monstruoso, hu
+noide, planta o sabandija (a partir de ahora llamac
+criatura base).
+Una criatura deformada mágicamente tiene toda
+estadísticas y aptitudes de la criatura base excepto
+los cambios que se detallan a continuación.
+Tamaño y tipo: el tipo de la criatura cambia
+al de aberración. No vuelvas a calcularlos DG *
+de la criatura, ni sus ataques o salvaciones
+base ni los puntos de habilidades si su tipo
+cambia. La criatura gana el subtipo aumentado
+si es necesario. El tamaño no cambia.
+Clase de armadura: el bonificador de armadura natural se incrementa en 2 (se suma con
+cualquier bonificador de armadura natural que
+tuviese la criatura).
+Cualidades especiales: una criatura deformada mágicamente tiene todas las cualidades especiales de la criatura base, además de las siguientes.
+Resistencia a conjuros (Sb): una criatura deformada mágicamente gana una RC igual a 11+sus D(
+Si la criatura ya tenía RC, utiliza el mayor de los de
+valores.
+Absorción de conjuros (Sb): cuando un conjuro no pe
+tre la RC de la criatura deformada mágicamente,
+criatura obtienen uno de los beneficios siguientes, €
+gidos en el momento en el que se resuelve el conjur
+Poder: la criatura deformada mágicamente g:
+un bonificador de mejora +4 a la Fuerza durante
+minuto.
+Agilidad: la criatura deformada mágicamente ;
+bonificador de mejora +4 a la Destreza durante 1 n
+Resistencia: la criatura deformada mágicamente
+bonificador de mejora +4 a la Constitución durant
+Vida: la criatura deformada mágicamente ga
+golpe temporales igual a 5 x el nivel del conjuro fa
+Velocidad: la velocidad base de la criatura defor
+mente se incrementa en un número de pies igual
+del conjuro fallado.
+Resistencia: la criatura deformada mágicamente
+un tipo de energía (ácido, frío, electricidad, fuego.
+Características: se incrementan las de la criat
+Valor de desafío: 3 DG o menos, como la criatu:
+10, como la criatura base +1; DG 11 o más, como la cr
+Alineamiento: normalmente maligno (cualqu
+turas deformadas mágicamente suelen ser egoísta:
+Ajuste de nivel: +3.
+LAS CRIATURAS DEFORMADAS
+MAGICAMENTE EN EBERRON
+Mucho antes de que los humanos caminaran po
+hechiceros dragón experimentaron con varias cria
+en un vano intento de mejorarlas. Los dragones
+criaturas deformadas unas contra otras para que
+sobre todo para su propio divertimento. Después de :
+rimentación, comenzaron a aburrirse con este ejerc
+SNA)
+rana un ál
+1inuto. Ettin deformado mágicamente
+gana un
+e 1 minuto. envueltos cada vez más en las Profecías dracónicas.
+na puntos de Muchasdesus creaciones deformadas mágicamente sobrevivieron
+llado. al paso del tiempo y continúan habitando Eberron hasta el día de
+mada mágica- hoy, aunque pocos guardan recuerdo de sus verdaderos orígenes.
+La 5 x el nivel Los gigantes de Xen'drik aprendieron los secretos de la creación de criaturas deformadas mágicamente de los dragones y
+gana RE 10a revitalizaron esta práctica arcana, creando elfos, orcos y ettins
+o sonido). deformados mágicamente, asi como criaturas aún más monswa base como truosas. Muchas criaturas deformadas mágicamente que antaño
+sirvieron como esclavos a los gigantes acechan ahora las ruinas
+“abase; DG4a dela destruida civilización de estos.
+iatura base +2.
+iera). Las cri» LAS CRIATURAS DEFORMADAS
+; y crueles. MAGICAMENTE EN FAERUN
+El origen de las criaturas deformadas mágicamente se puede datar
+: hasta Nezheril, posiblemente incluso hasta los mismos pergami-
+) nos de Nezher. Los magos nezherinos pusieron sus criaturas deformadas mágicamente al servicio de los ejércitos de aquel entonces,
+r Eberron, los incluso los pusieron al servicio de las ciudades defensoras contra
+turas menores la avalancha fhaerimm. Las exploraciones en las antiguas ruinas
+lanzaron a las de Nezheril han permitido a los Magos rojos de Zhay desentrañar
+-combatieran, los secretos de la creación de criaturas deformadas mágicamente,
+siglos de expe- permitiendo que nuevas variaciones emerjan del monte Zhay para
+cio y se vieron llevar a cabo los deseos de los Magos rojos.

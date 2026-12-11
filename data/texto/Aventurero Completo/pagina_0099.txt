@@ -1,0 +1,78 @@
+Cuando estés discutiendo la venta de un objeto o servicio,
+puedes intentar rebajar el precio inicial con una prueba de
+Diplomacia realizada para influir en la actitud de los PNJs
+(consulta el cuadro de texto en pág. 71 del Manual del jugador). Si consigues cambiar la actitud del vendedor a solícita
+(la mayoría de ellos comienzan como indiferentes), éste
+reduce el precio inicial en un 10%. Suma el modificador de
+laprueba de Diplomacia del vendedor a la CD necesaria para
+conseguir el resultado. Por ejemplo, para cambiar la actitud
+de uno indiferente con un modificador de Diplomacia de E
+8 amistosa, debes conseguir un resultado de 33 0 más en
+tuprueba de Diplomacia (una posibilidad base de 30, +3 por
+«modificador de Diplomacia del objetivo). Si empeoras la
+actitud del vendedor, éste se niega a suministrarte nada en
+ese momento. El DM tiene la última palabra en lo referente
+¿cualquier venta de bienes y debería oponerse al abuso de
+esta opción si ralentiza demasiado el juego.
+Acción: regatear requiere al menos 1 minuto completo, como
+una prueba normal de Diplomacia.
+Nuevos intentos: no.
+Mediar: para mediar en un desacuerdo, debes tener éxito
+encambiar la actitud de cada grupo a amistosa o mejor hacia
+¿lotro bando de la negociación. Realiza una prueba de Diplomacia de la forma habitual para influir en las actitudes de los
+PNJs, pero sumando el modificador de esta prueba del líder
+del grupo a la CD necesaria para conseguir el resultado. Por
+ejemplo, para cambiar la actitud de un grupo malintencionado
+dirigido por un individuo con un modificador de Diplomacia
+de+7a amistosa, necesitarías sacar un resultado de 32 0 mejor
+entuprueba de Diplomacia (una posibilidad
+base de 25, +7 por el modificador de
+Diplomacia del objetivo). Si el resultado de tu prueba esinferior a 12
+(una posibilidad base inferior
+15,+7 por el modificador de
+Diplomacia del objetivo), la
+actitud de éste empeora a
+hostil. La CD aumenta
+en 5 si los dos grupos
+pertenecen a distintas
+culturas o razas.
+Acción: la mediación
+es un proceso largo y a
+menudo no es posible apresurarla. Cada prueba requiere
+un día completo de tiempo de
+juego. Puedes aceptar un
+penalizador de —10 a la
+prueba si deseas intentar
+una mediación en una
+hora en vez de en un día (como por ejemplo para evitar una
+batalla inminente).
+Nuevos intentos: siempre y cuando ambos bandos no sean
+hostiles (es decir, mientras al menos uno de ellos se mantenga
+malintencionado o mejor) puedes intentar de nuevo una
+prueba de Diplomacia para mediar en un desacuerdo. Siambos
+grupos pasan a ser hostiles en cualquier momento después
+de la primera prueba, no puedes intentarlo de nuevo.
+QUILIBRIO (DES)
+Puedes correr por superficies estrechas o resistirte a ser
+derribado.
+Resistir derribo: si tienes 100 más rangos en Equilibrio,
+puedes realizar una prueba de esta habilidad en vez de una
+de Fuerza o Destreza para evitar que un oponente te derribe,
+pero sufres un penalizador de -40 a ésta. Si tienes éxito, no
+te tumban, aunque tú no puedes a tu vez intentar derribar a
+tu adversario.
+Equilibrio a la carrera: puedes intentar correr por una
+superficie estrecha aceptando un penalizador de -20 a tus
+pruebas de Equilibrio.
+SCAPISMO (DES)
+Puedes escaparte de los efectos de conjuros aprisionadores,
+ataduras o presas con más rapidez de la habitual, pero debes
+aceptar un penalizador a tu prueba de habilidad.
+Escapismo rápido: realizar una prueba de escapismo
+rápido aumenta la CD necesaria en 10. Evadirse de ligaduras
+de cuerdas, grilletes u otras formas de sujeción (excepto de
+una presa) requiere sólo 5 asaltos. Librarse de
+una red o de un conjuro de animar una
+inguna atadura
+puede retener a
+un escapista habilidoso

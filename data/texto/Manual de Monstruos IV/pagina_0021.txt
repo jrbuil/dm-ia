@@ -1,0 +1,114 @@
+Esta criatura se asemeja a un infernal alto y de piel escarlata, con un
+par de alas de plumas negruzcas. Su holgada túnica está decorada con
+trozos pulidos de las armas de sus enemigos caídos. De lo alto de su
+cabeza sale un vapor gris azulado.
+ASESINO CONCORDANTE VD 19
+Ajeno Grande (extraplanario) siempre N
+Inic +7; Sentidos visión en la oscuridad 60”, visión en la
+penumbra, visión verdadera; Avistar +28, Escuchar +28
+Idiomas abisal, celestial, común; telepatía 100'
+CA 39, toque 12, desprevenido 36 (-1 tamaño, +3 Des, +4
+armadura, +4 escudo, +19 natural)
+Inmune ácido, electricidad, frío, petrificación, veneno
+Vel 40' (3 casillas), VI 90' (buena)
+C/C 2 golpetazos +26 cada uno (2d8+8)
+Espacio 10'; Alcance 10'
+Opciones de ataque Apresurar aptitud sortílega (disipar magia
+mayor), Apresurar aptitud sortílega (muro de fuerza), Ataque
+poderoso, Hendedura, espadón concordante
+Aptitudes sortílegas (NL 19):
+A voluntad: analizar esencia mágica (CD 23), armadura de
+mago!, disipar magia mayor, escudo!, esfera elástica de
+Otiluke (CD 21), proyectil mágico, teleportar mayor (a sí
+mismo más 50 lb. de objetos)
+3/día: desplazamiento de plano (sólo a sí mismo), esfera
+telecinética de Otiluke (CD 25), espada de Mordenkainen,
+invisibilidad mayor, jaula de fuerza, muro de fuerza
+1/día: blasfemia (CD 24), máxima (CD 24), mente en blanco,
+palabra del caos (CD 24), palabra sagrada (CD 24)
+Ya lanzado
+Características Fue 27, Des 17, Con 23, Int 16, Sab 22, Car 24
+CD defensas alineadas, conocer alineamiento
+Dotes Apresurar aptitud sortílega (disipar magia mayor),
+Apresurar aptitud sortílega (muro de fuerza), Ataque
+poderoso, Crítico mejorado (espadón), Hendedura, Iniciativa
+mejorada, Soltura con un arma (espadón)
+Habilidades Averiguar intenciones +28, Avistar +28,
+Concentración +28, Conocimiento de conjuros +27 (+29 con
+pergaminos), Diplomacia +9, Esconderse +21, Escuchar +28,
+Intimidar +29, Moverse sigilosamente +25, Saber (arcano)
++25, Saber (los Planos) +25, Saltar +12, Supervivencia +6
+(+9 en otros planos), Usar objeto mágico +29 (+31 con
+pergaminos)
+Avance 20-40 DG (Grande)
+Posesiones espadón concordante +2
+Visión verdadera (Sb): igual que el conjuro del mismo nombre;
+continuo; NL 19.
+Espadón concordante (Sb): empuñadas por todos los asesinos
+concordantes, estas armas son una extensión de la voluntad
+de su dueño. Se considera que estos espadones poseen las
+aptitudes anárquica, axiomática, sacrílega y sagrada a la vez.
+La espada puede romperse (dureza 14 y 30 pg), pero si el
+asesino concordante suelta su empuñadura, desaparecerá.
+El asesino concordante podrá crear un nuevo espadón de la
+nada como acción de movimiento.
+Si el asesino concordante resulta destruido, la espada
+desaparece con él.
+Defensas alineadas (Sb): un asesino concordante puede aumentar
+sus defensas contra criaturas con un componente de
+alineamiento concreto (bien, mal, ley o caos). Contra ataques
+realizados o efectos creados por criaturas del alineamiento
+elegido, esta aptitud concederá al asesino un bonificador +4
+de desvío a la CA y un bonificador +4 de resistencia a sus TS.
+A voluntad, como acción estándar, el asesino concordante
+podrá cambiar el componente de alineamiento afectado por
+esta aptitud.
+Esta aptitud también bloquea los conjuros de hasta 3." nivel
+lanzador por las criaturas del alineamiento especificado, igual
+que un globo de invulnerabilidad menor (NL 19). Ninguno de estos
+beneficios defensivos está incluido en las estadísticas anteriores.
+Conocer alineamiento (Sb): igual que los conjuros detectar el bien,
+detectar el caos, detectar el mal y detectar la ley; continuo; NL
+19. Un asesino concordante puede suprimir o reanudar parte
+o toda esta aptitud como acción gratuita.
+Con su herencia celestial e infernal simultánea, estas poderosas
+entidades son frías asesinas que suelen actuar como mensajeras
+de la ira de los dioses. Los asesinos concordantes siempre desean
+perfeccionar sus habilidades marciales y, cuando no están al
+servicio de un poder superior, cazan a aquellos que juzgan como
+una presa digna.
+ESTRATEGIAS Y TÁCTICAS
+Un asesino concordante prefiere estudiara surival antes de entrar
+en combate, para discernir su alineamiento y preparar mejor
+sus defensas. Si es posible, lanzará primero armadura de mago,
+escudo, mente en blanco e invisibilidad mayor sobre sí mismo (por
+ese orden).
+Una vez empiece el combate el asesino concordante lanzará
+disipar magia mayor apresurado contra su objetivo, o a quien presente la mayor amenaza si lucha contra varios rivales. Seguirá con
+blasfemia, máxima, palabra sagrada o palabra del caos, según sea adecuado para el alineamiento de su enemigo, aptitudes que también
+CONOCIMIENTO SOBRE LOS ASESINOS
+CONCORDANTES
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los asesinos concordantes. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+20 Esta criatura no es totalmente infernal ni celestial, sino
+que posee ambas naturalezas. Posee rasgos
+característicos de ambos tipos de ajeno. Este resultado
+revela todos los rasgos de ajeno.
+29  Unasesino concordante está rodeado por un campo
+defensivo mutable, que cambia para repeler los
+ataques de las criaturas de un alineamiento concreto.
+Otras aptitudes, incluida su espada, son aún más
+letales contra todos aquellos cuyo alineamiento se
+aleje de la neutralidad.
+34 Muchas de las aptitudes sortílegas de un asesino
+concordante manipulan la energía de fuerza. La criatura
+también es resistente a todos los tipos de daño.
+39 Los asesinos concordantes creen que fueron creados
+para mantener el equilibrio cósmico. Desde entonces
+se han convertido en asesinos que persiguen a sus
+presas por todos los Planos, con facilidad metódica e
+implacable.

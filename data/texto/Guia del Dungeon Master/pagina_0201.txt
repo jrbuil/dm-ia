@@ -1,0 +1,108 @@
+contiene las estadísticas de posibles allegados, así como otros detalles. Para calcular el NEP suma el ajuste de nivel a los DG.
+Valiéndonos de las cifras que se muestran.en el Manual de monstruos, descubrimos que un ettin, que.es una criatura con 10 DG y un ajuste de nivel de
+45, es equiparable a un personaje o allegado de 15 nivel. Si añades una planti- |
+lla, suma también el ajuste de nivel que tenga. Por ejemplo, la plantilla de cria- ,
+¡tura infernal (consulta el Manual de monstruos) cuenta con un ajuste de nivel |
+¡de +2. Un ettin infernal sería un allegado de 17; nivel (10+5+2=17). Eo)
+Deberías sopesar con detenimiento los ataques o cualidades especiales |
+¿que posee un posible allegado y, quizás, .optes por prohibirlo o. realizar
+¡ajustes paralelos para que encaje en tu campaña, |
+Sialguna criatura del Manual de monstruos carece de ajuste de nivel, se
+¿debe a que no es recomendable utilizarla como personaje jugador o allegado. Un buen ejemplo es la dríada: está unida a su árbol y, por tanto, su
+movilidad se ve muy limitada, Las criaturas sin juicio o con una Inteligencia muy reducida tampoco son aptas como allegados.
+LIDERAZGO Y MONTURAS
+¡Un personaje puede hacer uso de la dote Liderazgo para atraer a un alle-|
+¡gado que pueda servirle como montura. Mediante este proceso no puede |
+adquirirse una montura con una Inteligencia inferior a 4. Si este perso- |
+naje cuenta ya con una montura, un familiar o un compañero animal, sufrirá un penalizador de —2 en su puntuación de liderazgo.
+ALLEGADOS COMO MONTURAS DE PALADÍN
+A discreción del DM, se puede permitira un paladín, o a otro personaje que
+¿tenga la aptitud de clase montura especial, combinar su montura especial y
+lla dote Liderazgo. Las cualidades especiales, como el vínculo de empatía y
+| compartir conjuros, hacen que la montura allegada tenga un poder consi-
+¿derable y. merezca un ajuste de nivel de +2, como mínimo,.a su NEP.
+ALLEGADOS OCASIONALES
+¡¿Qué puede hacer un DM si la cantidad de jugadores.de su grupo es irre-
+¡gular? En ocasiones, un aliado puede ser una adición muy necesaria para
+algunos grupos, mientras que otras puede resultar excesivo. Un.DM puede trabajar con los jugadores para permitir allegados ocasionales.
+Por ejemplo, alas partidas de un DM suelen asistir entre tres y siete jugadores. Imagina que le gusta tener un grupo de entre cinco y siete. Cabe la posibilidad de que establezcas que la dote Liderazgo no siempre funciona, El
+jugador que la escoja también seleccionará otra dote alternativa (aunque es- |
+ta última no podrá servir como prerrequisito para ninguna otra dote; Inicia- +
+tiva mejorada es una buena elección como dote alternativa). El DM puede
+declarar que cuando el número de jugadores sea inferior a cinco, los personajes que hayan escogido la dote Liderazgo pueden hacerse acompañar por
+sus allegados, Cuando la cantidad de jugadores sea cinco o más, aquellos que
+posean la dote mencionada no podrán contar. con sus allegados, pero en su
+lugar disfrutarán de los beneficios de su dote alternativa, durante esa sesión.
+Este procedimiento puede dar grandes resultados si las condiciones
+¿ del allegado ocasional se especifican antes de que el DM permita al per-
+¡sonaje escoger la dote Liderazgo.
+A ARES
+Pocas inversiones resultan más provechosas que el tiempo y el dinero
+que se utilizan en adquirir un familiar. Un compañero, guardián, espía y
+sirviente de por vida es el mejor amigo que puede tener un lanzador de
+conjuros y su confidente más fiel, Las modificaciones introducidas en las
+reglas sobre familiares del Manual del jugador están totalmente sometidas
+al control del DM. Aquí te. ofrecemos diversas opciones, comenzando
+¿con la dote variante Familiar mejorado.
+Familiar mejorado [general]
+J Esta dote permite que un lanzador de conjuros adquiera un nuevo fami-
+Jliar de una lista distinta a la normal, pero sólo cuando pueda adoptar nor-
+¡malmente otro familiar (consulta el Manual del jugador).
+Prerrequisitos: aptitud para adquirir un nuevo familiar, alineamiento |
+compatible, nivel lo suficientemente alto (consultar más adelante). J
+Beneficios; cuando escoja un familiar, las criaturas listadas a continuación,
+también estarán disponibles para el lanzador de conjuros. El personaje podrá |
+elegir un familiar que posea un alineamiento que diste, como máximo, un pa-/
+so del suyo en cada uno de los ejes (de legal a caótico y de bueno a maligno). Por;
+Lejemplo, un lanzador de conjuros caótico bueno podría adoptar un familiar
+neutral, y otro de alineamiento legal neutral podría adquirir uno neutral bueno.
+y tous ,
+| E EA Nivel del lanzador de
+Familiar _—— Alineamiento conjuros arcanos
+_¿Estirge Neutral Ey Ml
+| Lagarto electrizante Neutral E 4
+Diablillo Legal maligno ES
+Formícida obrera Legal neutral A
+Pseudodragón Neutral bueno 7 4
+QUE LES Caótico maligno DAA |
+lo demás, los familiares mejorados usan las reglas del Manual del jugador,
+¡con dos salvedades: si el tipo de la criatura es distinto al de animal, no cam-,
+jbiará, y los familiares mejorados no adquieren la aptitud de hablar con otros
+¿seres de su especie (aunque muchos de ellos son capaces de comunicarse),
+La lista de la tabla anterior tan sólo muestra algunas de las posibilidades;
+de familiares mejorados. Casi cualquier criatura que tenga un tamaño y un ;
+poder similares a los de la lista, puede convertirse en un familiar adecuado. |
+Además, el alineamiento del amo no es la única clasificación posible. Por,
+ejemplo, los familiares mejorados podrían asignarse según el tipo o subtipo |
+de criatura que posea el amo, tal y como se muestra a continuación.
+] 2. Nivel del lanzador de |.
+. Familiar : Tipo/Subtipo conjuros arcanos 4
+Halcón celestial! Bueno 3% "
+Serpiente víbora infernal Menuda? Maligno ill
+Elemental de agua, Pequeño Agua 5 4
+Elemental de aire, Pequeño. Aire 128 el
+Elemental de fuego, Pequeño Fuego 58
+Elemental de tierra, Pequeño Tierra ds
+Lagarto electrizante Electricidad SA
+Homúnculo? Muerto viviente 7£ "
+Méfit de hielo Frío 78
+1 O un animal celestial distinto, escogido de la lista normal de familiares.
+2/0 un animal infernal distinto, escogido de la lista normal de familiares.
+otra parte del cuerpo del amo por sangre, si es necesario.
+Las estadísticas que se muestran a continuación suponen que el amo tiene el nivel mínimo requerido, sin bonificadores adicionales de clase ni
+raza en las tiradas de ataque o las salvaciones.
+Aptitudes concedidas: además de sus propias cualidades especiales, todos
+los familiares otorgan a sus amos la dote Alerta, el beneficio de un vínculo de empatía y la aptitud de compartir conjuros con el familiar. Consulta el Manual del jugador para más detalles,
+Evasión mejorada (Ex): si se ve afectado por un ataque que normalmente permite un TS de Reflejos para reducir el daño a la mitad, un familiar |
+no sufrirá daño alguno si supera la salvación y la mitad si falla.
+Diablillo (familiar) VD = ajeno Diminuto (legal, maligno, extraplanario); DG7; pg 1/2 de los del amo; Inic+3; Vel 20, VI 50 (perfecta); CA 24, toque
+15, desprevenido 21); Atq base +3; Prs-S; Atq +8 cuerpo a cuerpo (1d4 más ve- .
+neno, aguijón); Atq completo +3; Prs -5; Atq +8 cuerpo a cuerpo (1d4 más ve- ;
+neno, aguijón); Espacio/Alcance 2 1/2'/0 AE aptitudes sortilegas, veneno; CE |
+aptitudes concedidas, comunicarse con su amo, curación rápida 2, evasión
+mejorada, forma alternativa, inmunidad al veneno, RD 5/bien.o plata, resis-|
+¡tencia al fuego 5, transmitir ataques de toque, visión.en la oscuridad 60; AL!
++ Habilidades y dotes: Avistar +7, Buscar +6, Conocimiento de conjuros +6,...
+| Diplomacia +8, Esconderse +17, Escuchar +7, Moverse sigilosamente +9,
+¡Saber (uno cualquiera) +6, Supervivencia +1; Esquiva, Sutileza con un arma.
+| — Aptitudes sortílegas; a voluntad: detectar el bien, detectar magia e invisibilidad (sólo sobre sí mismo); 1/día: sugestión. Lanzador de 6; nivel; salvación

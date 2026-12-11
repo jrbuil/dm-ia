@@ -1,0 +1,105 @@
+b Can trasguero
+J Ajeno Mediano
+! (cambiaformas, extraplanario, legal, maligno)
+Dados de golpe: 6d8+6 (33 pg)
+Iniciativa: +6
+Velocidad: 30' (6 casillas)
+¡ CA: 18 (+2 Des, +6 natural), toque 12, desprevenido 16
+Ataque base/Presa: +6/49
+Ataque: mordisco 4-9 c/c (1d6+3)
+Ataque completo: mordisco +9 c/c (1d6+3) y 2 garras +4 c/c (1d4+1)
+Espacio/Alcance: 5/5
+Ataques Especiales: aptitudes sortílegas, devorar
+Cualidades especiales: — cambiar forma, olfato, RD 5/mágica, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +6, Ref +7, Vol +7
+Características: Fue 17, Des 15, Con 13,
+Habilidades: Averiguar intenciones +11, Avistar +11, Buscar +11
+Diplomacia +6, Disfrazarse +2 (+4 a actuar), Engañ:
+Esconderse +11*, Escuchar +11, Intimidar +13, Mc
+sigilosamente +10, Saltar +12, Supervivencia +11
+(+13 a seguir rastros)
+Dotes: Iniciativa mejorada, Rastrear, Reflejos de combate
+la eternidad desolada de Gehenna
+solitario o jauría (3-6)
+doble estándar
+legal maligno (siempre
+especial (consulta texto)
+Excepto en lo que se indique, los perros de guerra nessianos son parecialos canes del infierno.
+Arma de aliento (Sb): cono de 10', una vez cada 2d4 asaltos, daño 3d6
+de fuego, CD de Reflejos 21 para mitad de daño. La CD de la salvación
+utiliza el bonificador de Constitución.
+Mordisco ardiente (Sb): un perro de guerra nessiano inflige 1d8
+puntos de daño de fuego adicionales cada vez que muerde a un oponente,
+comosi su mordisco fuera un arma flamígera.
+Un monstruo horrendo de aspecto lobuno con el pelaje teñido de azul, largas garras
+afladas y un destello infernal de inteligencia en sus ojos brillantes llenos de odio,
+sale rápidamente de entre las sombras.
+Los canes trasgueros (también conocidos como barghest) son infernales
+Iupinos que pueden adquirir la forma de un lobo o la de un trasgo. En su
+ora natural, se parecen a un híbrido de lobo y trasgo con fauces terribles
+y garras afiladas. Vienen al mundo para alimentarse de sangre y almas y, de
+este modo, volverse más fuertes.
+Cuando son cachorros, los canes trasgueros no se distinguen apenas de los
+trasgos, excepto en el tamaño y sus garras. A medida que crecen
+yse hacen más fuertes, su piel se oscurece hacia el rojo azulado
+y finalmente, se vuelve completamente azul. Un can
+trsguero adulto, como el que describimos aquí,
+mide 6' de alto y pesa 180 lb. Los ojos de un
+can trasguero brillan con un tono
+aranja cuando se excita.
+Los canes trasguehablan  trasgo,
+Jhuargo e infernal.
+Los canes  trasgueros
+pueden arañar y morder,
+Can trasguero mayor
+Ajeno Grande
+(cambiaformas, extraplanario, legal, maligno)
+40' (8 casillas)
+20 (1 tamaño, +2 Des, +9 natural), toque 11, desprevenido 18
+aptitudes sortílegas, devorar
+cambiar forma, olfato, RD 5/mágica, visión en la oscuridad
+hasta 60'
+4 Averiguar intenciones +16, Avistar +16, Diplomacia +8,
++11,  Disfrazarse +4 (+6 a actuar), Esconderse +10*, Escuchar +16,
+verse Intimidar +18, Moverse sigilosamente +14, Piruetas +16, Saltar
++21, Supervivencia +16 (+18 a seguir rastros)
+Conjurar en combate, Iniciativa mejorada, Rastrear, Reflejos de
+combate
+la eternidad desolada de Gehenna
+solitario o jauría (3-6)
+doble estándar
+legal maligno (siempre)
+especial (consulta texto)
+sin importar cuál sea su forma, y habitualmente desdeñan el uso de armas.
+Aunque adoran la matanza, tienen pocos redaños para el combate directo
+y siempre que pueden atacan mediante emboscadas. Los canes trasgueros
+empiezan un combate utilizando desesperación aplastante y hechizar monstruo
+para desequilibrar a sus oponentes e intentan mantenerse apartados de la
+fuerza principal del enemigo.
+Las armas naturales de un can trasguero, así como cualquier arma que
+esgriman, se consideran de alineamiento legal y maligno a efectos de sobreponerse a la RD. Sus armas naturales se consideran armas mágicas a efectos
+de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: desorientar (CD 14), intermitencia, levitar
+y mbia (CD15); 1/día: desesperación aplastante (CD 16), hechizar monstruo (CD
+16), y puerta dimensional. El nivel de lanzador es igual a los DG del can trasguero. La CD de la salvación utiliza el bonificador de Carisma.
+Cambiar forma (Sb): un can
+trasguero puede adoptar la
+forma de un trasgo o un
+lobo como una acción
+5 estándar. En forma
+ON de trasgo, un can
+MÍ)  trasguero no puede
+Ne utilizar sus armas
+naturales, pero puede
+llevar armadura y
+utilizar armas, En forma
+de lobo, un can trasguero pierde sus
+ataques de garra pero conserva su
+ataque de mordisco,
+Devorar (Sb): cuando un can
+trasguero mata a un oponente humanoide, puede comerse su cadáver,
+devorando tanto la carne
+como la fuerza vital,
+como acción de
+asalto completo. Al

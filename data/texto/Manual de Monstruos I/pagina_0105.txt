@@ -1,0 +1,92 @@
+Los elementales de fuego hablan ígnaro, aunque rara vez deci
+zarlo. Cuando se deciden a hacerlo, su voz suena como el crepitar
+de un gran fuego.
+Combate
+Un elemental de fuego es un fiero oponente que ataca a sus enemig
+manera directa y salvaje. Disfruta reduciendo a cenizas a las criaturas
+del plano Material.
+Elemental de tierra Pequeño
+Elemental Pequeño (extraplanario, ties
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: e!
+Velocidad: 20' (4 casillas)
+toque 10, desprevenido 17
+Ataque base/Presa:  +1/+0
+Ataque: golpetazo +5 c/c (1d6+4)
+Ataque completo: golpetazo +5 c/c (1d6+4)
+Espacio/Alcance: 5/5
+Ataques especiales: empujón, maestría de la tierra
+Cualidades especiales: atravesar tierra, rasgos de elemental,
+visión en la oscuridad hasta 60'
+Salvaciones: Fort +4, Ref:1, Vol +0
+Características: Fue 17, Des 8, Con 13,
+Habilidades: Avistar +3, Escuchar +2
+Dotes: Ataque poderoso
+Entorno: plano Elemental de la tierra
+Organización: solitario
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (normalmente)
+Avance: 3 DG (Pequeño)
+Ajuste de nivel: —
+Elemental de tierra Enorme
+Elemental Enorme (extraplanario, tierr
+Iniciativa: A
+Velocidad: 30' (6 casillas)
+toque 7, desprevenido 18
+Ataque base/Presa:  +12/+29
+Ataque: golpetazo +19 c/c (2d+10+9)
+Ataque completo: 2 golpetazos +19 c/c (2d+10+9)
+Espacio/Alcance: 15/15
+Ataques especiales: empujón, maestría de la tierra
+Cualidades especiales: atravesar tierra, rasgos de elemental,
+RD 5/-, visión en la oscuridad hasta 60'
+Salvaciones: Fort +15, Ref +4, Vol +7
+Características: Fue 29, Des 8, Con 21,
+Habilidades: Avistar +9, Escuchar +10
+Dotes: Ataque poderoso, Embestida mejorada,
+Golpe demoledor, Gran hendedura,
+Hendedura, Voluntad de hierro
+Entorno: plano Elemental de la tierra
+Organización: solitario
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: neutral (normalmente)
+Avance: 17-20 (Enorme)
+Ajuste de nivel: —
+den utili- Quemadura (Ex): el ataque de golpetazo de un elemental de fuego inflige
+y el siseo daño por fuego además daño contundente, debido al cuerpo llameante del elemental. Aquellos que sean alcanzados por el ataque de golpetazo del elemental.
+de fuego deben tener éxito en una salvación de Reflejos o empezarán a arder La
+llamas durarán 1d4 asaltos. La CD de la salvación variará dependiendo del tamaño
+os de una del elemental (consulta la tabla que te adjuntamos para obtener más detalles), La
+y objetos criatura que esté ardiendo podrá emplear una acción equivalente a moverse para
+apagar las llamas. La CD de la salvación utiliza el bonif de Constitución.
+Elemental de tierra Mediano Elemental de tierra Grande |
+ra) Elemental Mediano (extraplanario, tierra) Elemental Crande (extraplanario, tierra)
+desprevenido 18 8, desprevenido 18
+empujón, maestría de la tierra empujón, maestría de la tierra
+atravesar tierra, rasgos de elemental, visión atravesar tierra, rasgos de elemental, RD
+en la oscuridad hasta 60' 5/-, visión en la oscuridad hasta 60'
+Avistar +4, Escuchar +3 Avistar +6, Escuchar +5
+Ataque poderoso, Hendedura Ataque poderoso, Gran hendedura,
+Hendedura
+plano Elemental de la tierra plano Elemental de la tierra
+solitario solitario
+ninguno ninguno
+neutral (normalmente) neutral (normalmente)
+5-7 DG (Mediano) 9-15 DG (Grande)
+Elemental de tierra mayor Elemental de tierra anciano
+a) Elemental Enorme (extraplanario, tierra) Elemental Enorme (extraplanario, tierra)
+toque 7, desprevenido 20 toque 7, desprevenido 22 |
+empujón, maestría de la tierra empujón, maestría de la tierra
+atravesar tierra, rasgos de elemental, atravesar tierra, rasgos de elemental,
+RD 10/-, visión en la oscuridad hasta 60 RD10/> visión en la oscuridad hasta 60'
+Ayistar +14, Escuchar +14 Avistar +29, Escuchar +29
+Alerta, Ataque poderoso, Embestida Alerta, Ataque poderoso, Crítico mejorado
+mejorada, Golpe demoledor, Gran (golperazo), Embestida mejorada, Golpe
+hendedura, Hendedura, Romper arma demoledor, Gran hendedura, Hendedura,
+mejorado, Voluntad de hierro Romper arma mejorado, Voluntad de hierro
+plano Elemental de la tierra plano Elemental de la tierra
+solitario solitario
+ninguno ninguno
+neutral (normalmente) neutral (normalmente)

@@ -1,0 +1,121 @@
+Los méfit son criaturas menores de los planos Elementales, Estos seres
+son más curiosos que malvados, aunque su naturaleza varía dependiendo
+dela esencia del elemento del que estén creados.
+Todos los méfit parecen criaturas pequeñas y aladas, con rasgos más o.
+¿menos humanoides. Aunque a menudo se les describa como parecidos a
+diablillo, su naturaleza elemental se percibe a simple vista.
+IMBATE
+'Todos los méfit luchan mordiendo y arañando o utilizando un arma de
+¡aliento, cuya naturaleza y efectos varían de una criatura a otra.
+Las armas naturales de un méfit se consideran como armas mágicas en lo
+referente a sobreponerse a la RD.
+Arma de aliento (Sb): un méfit puede utilizar su arma de aliento 1 vez
+cada 1d4 asaltos como acción estándar. Consulta las descripciones indivi-
+¡duales para obtener más detalles al respecto.
+Aptitudes sortílegas: todos los méfit tienen una o más aptitudes
+sortílegas (CD de la salvación 12 + nivel del conjuro). Consulta las descrip-
+¡ciones individuales para obtener más detalles al respecto.
+Convocar méfit (St): una vez al día, un méfit puede convocar a otro méfit de
+la misma variedad, de forma muy parecida al lanzamiento del conjuro convocar
+monstruo, pero solamente con un 25% de posibilidades de éxito. Lanza 1d%: con
+un fallo, ningún méfit responderá ese día a la convocación. Un méfit que acabe
+de ser convocado no puede emplear su propia aptitud de convocación hasta
+¿haber transcurrido 1 hora. Esta aptitud es equivalente a un conjuro de 2" nivel.
+Curación rápida (Ex): los méfit recuperan 2 puntos de golpe por
+asalto, siempre y cuando sigan vivos y se cumplan otras condiciones con-
+¡cretas. Consulta las descripciones individuales para obtener más detalles
+sal respecto.
+BANDAS Y TURBAS DE MÉFITS
+¡Aveces, grupos de méfit similares (por ejemplo, de agua, cieno y hielo) se
+'congregan en algún lugar que todos consideren confortable.
+MÉFIT DE AGUA
+Ajeno Pequeño (agua, extraplanario)
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas), Vl 40' (regular), Nd 30'
+CA: 16 (+1 tamaño, +5 natural), toque 11, desprevenido 16
+Ataque base/Presa: +3/+1
+Ataque: garra +6 c/c (1d3+2)
+Ataque completo: 2 garras +6 c/c (1d3+2)
+Espacio/Alcance: S'/5'
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfil
+Cualidades especiales: curación rápida 2, RD 5/mágica, visión en la
+¿oscuridad hasta 60'
+¡Salvaciones: Fort +4, Ref +3, Vol +3
+¡Características: Fue 14, Des 10, Con 13, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +6, Esconderse +10, Escuchar +6, Moverse
+sigilosamente +6, Nadar +10, Uso de cuerdas +0 (+2 con ataduras)
+Dotes: Ataque poderoso, Dureza
+Entorno: plano Elemental del agua
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+¡Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+¡Ajuste de nivel: +3 (allegado)
+¿Esta criatura alada tiene el aspecto de un hombre-pez en miniatura. Está cubierto
+.de escamas y contempla el mundo a través de unos ojos negros y bulbosos.
+Los méfit de agua provienen del plano Elemental del agua.
+El méfit de agua es una criatura garbosa, con un constante sentido del
+humor, que acaba rápidamente con los nervios de todo el que esté a su
+lado. Miden unos 4' de alto y pesan aproximadamente 30 lb.
+Los méfit de agua hablan común y acuano.
+Combate
+Aptitudes sortílegas: una vez por hora, el méfit de agua puede lanzar una gota
+ácida, de funcionamiento similar al del conjuro flecha ácida de Melf lanzado por
+un lanzador de 3." nivel. Una vez al día, puede crear una masa de niebla pestilente que reproduzca el efecto de una nube apestosa (CD 15), como el conjuro
+lanzado por un lanzador de 6 nivel. La CD de la salvación utiliza el bonificador
+de Carisma.
+Arma de aliento (Sb): cono de líquido cáustico de 15', daño 1d8 por
+ácido, CD de Reflejos 13 para mitad de daño. La CD de la salvación utiliza
+el bonificador de Constitución e incluye un bonificador racial de +1.
+Curación rápida (Ex): el méfit de agua sólo se cura cuando está bajo la
+lluvia o sumergido en agua hasta la cintura.
+Habilidades: un méfit de agua posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si
+está distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en una línea recta.
+MÉFIT DE AIRE
+Ajeno Pequeño (aíre, extraplanario)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +7
+Velocidad: 30' (6 casillas), Vl 60 (perfecta)
+CA: 17 (+1 tamaño, +3 Des, +3 natural), toque 14, desprevenido 14
+Ataque base/Presa: +3/—1
+Ataque: garra 44 c/c (1d3)
+Ataque completo: 2 garras +4 c/c (1d3)
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+Cualidades especiales: curación rápida 2, RD 5/mágica, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +6, Vol +3
+Características: Fue 10, Des 17, Con 10, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +9, Esconderse +13, Escuchar +6, Intimidar
++4, Moverse sigilosamente +9, Uso de cuerdas +3 (+5 con ataduras)
+Dotes; Esquiva, Iniciativa mejorada
+Entorno: plano Elemental del aire
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+Esta criatura alada tiene la apariencia de un humano pequeño tan blanco
+como las nubes, con un remolino en lugar de piernas.
+Los méfit de aire provienen del plano Elemental del aire.
+Estas criaturas miden unos 4' de alto y pesan 1 lb. aproximadamente.
+Los méfit de aire hablan común y aurano.
+Combate
+Aptitudes sortílegas: una vez por hora, un méfit de aire puede
+rodearse de vapor, reproduciendo los efectos de un conjuro de contorno
+borroso lanzado por un lanzador de 3** nivel. Una vez al día, puede utilizar
+ráfaga de viento (CD 14), como el conjuro lanzado por un lanzador de 62
+nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Arma de aliento (Sb): cono de polvo y arena de 15', daño 1d8, CD de
+Reflejos 12 para mitad de daño. La CD de la salvación utiliza el bonificador
+de Constitución e incluye un bonificador racial de +1.

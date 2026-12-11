@@ -1,0 +1,104 @@
+ENJAMBRE
+Fata Minúscula (enjambre)
+Iniciativa: +6
+Velocidad: S' (1 casilla); VÍ 50' (perfecta)
+CA: 24 (Destreza +6, tamaño +8), toque 24,
+desprevenido 18
+Ataque base/Presa: +5/-
+Ataque: enjambre (3d6)
+Ataque completo: enjambre (3d6)
+Frente/Alcance: 10/0'
+Ataques especiales: distracción, iluminación
+deslumbrante
+Cualidades especiales: inmunidad al daño de
+las armas, mente colectiva, rasgos de enjambre,
+visión en la penumbra
+Tiros de salvación: Fort +5, Ref +15, Vol +11
+Características: Fue 1, Des 22, Con 11, Int 7, Sab 15,
+Car 18
+Habilidades: Averiguar intenciones +9, Avistar +16,
+Diplomacia +6, Esconderse +36, Escuchar +16, Moverse
+sigilosamente +13
+Dotes: Dureza, Gran fortaleza, Reflejos rápidos,
+Voluntad de hierro
+Entorno: bosques templados
+Organización: solitario,
+Valor de desafío: 8
+Tesoro: no
+Alineamiento: siempre
+caótico neutral
+Avance: —
+Ajuste de nivel: —
+Espías a una criatura élfica
+desnuda que brilla y sólo
+mide 4” de altura. Está
+balanceándose sobre una
+hoja y, mientras la estás
+contemplando, extiende
+unas alas como las de las libé- Enjambre
+lulas. De repente, miles de esas fatas brillantes
+salen volando de sus escondites cercanos, llenando el aire con
+un gran zumbido y una cacofonía de agudas vocecillas. Forman
+una nube de luz multicolor que avanza en tropel hacia ti.
+Los resplandecientes son fatas minúsculas, casi carentes de
+mente, que se alimentan de polen. Aunque individualmente
+inofensivos, los resplandecientes no suponen más problema que
+unos gorriones.
+Los resplandecientes forman enjambres cuando están sometidos a una gran tensión. Las causas más habituales son la falta
+de fuentes de comida, la pérdida de su hábitat o ser cazados en
+exceso por los depredadores. Los resplandecientes se reúnen en
+enjambres sobre todo para mover toda la población a otra localización, pero un enjambre también desarrolla una inteligencia de
+grupo agresiva que a veces busca vengarse de aquello que haya
+provocado su tensión.
+Unresplandeciente se asemeja a un elfo de 4” de altura con alas
+de libélula. Su piel y su pelo son del mismo color que el brillo que
+emite, que puede ser de cualquier color del arco iris. Un resplandeciente pesa 1 0z.
+Los resplandecientes hablan silvano.
+COMBATE
+Un enjambre resplandeciente suele volar alrededor de un enemigo, fuera de su alcance, para hipnotizarle antes de aislarlo y
+atacarlo. Una plaga resplandeciente inflige 3dé puntos de daño
+a cualquier criatura cuyo espacio ocupe al final de su movimiento.
+Iluminación deslumbrante (Sb): cada resplandeciente
+dentro de un enjambre brilla con alguno de los colores del arco
+iris. Cuando los miembros de un enjambre concentran este brillo,
+el enjambre emite una luz equivalente a la de un conjuro luz del
+día. Estailuminación deslumbra a cualquier criatura que utilice la
+visión, tenga los ojos abiertos (esté o no esté mirando al enjambre
+resplandeciente) y se encuentre dentro de un radio de 60”.
+Más aún, la pauta lumínica y el movimiento del enjambre son
+hipnóticos. Con la simple visión de un enjambre resplandeciente
+iluminado, una criatura que se encuentre a menos de 300' debe
+realizar un TS de Voluntad CD 19 o quedará fascinada mientras
+el enjambre esté a la vista. Cualquier amenaza potencial permite
+realizar otro TS contra el efecto y una amenaza obvia libera automáticamente a la criatura de este efecto,
+como si fuese sacudida >
+con fuerza. Cualquier cria- 5
+tura que realice con éxito 3.
+su salvación es inmune Pa la forma hipnótica del ho
+enjambre resplandeciente A]
+durante 1 minuto. Esta es 2
+una aptitud enajenadora. 5
+La CD de la salvación se z
+basa en el Carisma.
+Un enjambre resplandeciente puede activar
+o desactivar su iluminación deslumbrante como
+una acción estándar. No
+puede esconderse (automáticamente falla las pruebas de Esconderse) mientras
+muestra la iluminación deslumbrante.
+Distracción (Ex): cualquier criatura viva vulnerable al daño
+de un enjambre resplandeciente que comience su turno con un
+enjambre en su casilla, queda mareada durante 1 asalto; un TS de
+Fortaleza CD 15 anula el efecto. Incluso después de realizar una
+salvación con éxito, lanzar o concentrarse en conjuros dentro del
+área de un enjambre requiere una prueba de Concentración (CD
+20 +nivel del conjuro). Utilizar habilidades que requieran paciencia o concentración requiere una prueba de Concentración CD
+20. La CD de la salvación se basa en la Constitución.
+Mente colectiva (Ex): un enjambre resplandeciente que
+tenga al menos 1 punto de golpe por DG (11 puntos de golpe para
+un enjambre resplandeciente normal) forma una mente colectiva, obteniendo una puntuación de Inteligencia de 7. Cuando
+un enjambre resplandeciente queda reducido a menos de este
+umbral de puntos de golpe, su Inteligencia se reduce a 1. Este
+cambio reduce sus modificadores de habilidad a los siguientes
+valores: Averiguar intenciones +2, Avistar +2, Diplomacia +4,
+Esconderse +36, Escuchar +2, Moverse sigilosamente +6.
+resplandeciente

@@ -1,0 +1,96 @@
+guidores inteligentes, los animales no pueden seguir instrucciones complejas tales como “ataca al gnoll de la varita”. Un personaje puede dar una orden verbal simple, semejante a “ataca” o “ven” como acción gratuita, suponiendo que tal orden esté entre los trucos que haya aprendido. el animal.
+Una instrucción más compleja, como decirle que ataque y señalar a un,
+blanco concreto, es una acción estándar. Los animales no están preparados y
+¡para enfrentarse a ciertas situaciones inesperadas, como combatir contra.)
+l enemigos invisibles, y normalmente dudan al atacar a enemigos extraños y.
+lantinaturales como los contempladores y.los cienos. 4
+Dejado a sualbedrío, un animal sigue. aun personaje y ataca a criaturas,
+¡que lo atacan (o que atacan al animal mismo). Para hacer algo más que es-.
+[to, el animal debe aprender trucos, tal y.como.se describe en la habilidad
+de Trato con animales, en el Manual del jugador.
+¡Independientemente del método utilizado para llegar hasta 21” nivel,
+¡cuando un personaje ha alcanzado ese punto se le considera un persona-4
+lje épico. Los personajes de este tipo (los que poseen un nivel de persona-4
+lje de 21? o superior).se rigen por unas pautas distintas a los normales..A
+pesar de que continúan obteniendo casi todas las ventajas habituales por,
+subir de nivel, algunas son reemplazadas por beneficios alternativos.
+Aunque en el Manual del jugador se establece un límite de 20 niveles, es
+posible que una clase avance más allá, utilizando las reglas de esta sección.
+También es factible elevar el nivel de clase de una clase de prestigio más allá
+de 10*nivel, pero sólo si el nivel de personaje de quien pretende hacerlo es
+Lya 20% o superior. No es posible elevar el nivel de clase de una clase con me-
+¿nos de 10 niveles másallá del máximo estipulado, independientemente del
+Lnivel de personaje que posea quien tenga intención de hacerlo.
+| Bonificador épico de salvación: la salvación base de un personaje no au-
+| menta tras haber alcanzado un nivel de personaje de 20. Sin embargo, recibe
+¡un bonificador épico acumulativo de +1 en todos losTS cada nivel par por en-
+¡cima de 207, como muestra la tabla 6-18: bonificadores.de salvación y ataque
+l épicos, En otras palabras, un personaje épico tendrá un bonificador épico de
++1. en todos los TS en 22? nivel, uno de +2 en nivel 24, y.así sucesivamente.
+Bonificador épico de ataque: del mismo modo, el ataque base de un
+personaje no aumenta tras haber alcanzado un nivel de personaje de 20%,
+Sin embargo, recibe un bonificador épico acumulativo de +1 entodas las ,
+tiradas de ataque cada nivel impar por encima de 20, como muestra la ta- |.
+bla 6-18: bonificadores de salvación y ataque épicos. 0 E
+Puntos de experiencia: esta columna de la tabla 6-19: experiencia y 4
+beneficios épicos según el nivel, muestra los PX totales que son necesarios para obtener un nivel de personaje en particular. Para personajes
+multiclase, los puntos de experiencia determinan el nivel total del personaje, no los niveles de clase individuales,
+Aunquela tabla 6-19 sólo muestra los puntos de experiencia totales hasta
+el 30 nivel, puedes calcular los puntos de experiencia necesarios para alcan-
+¿zar el 31% nivel y superiores. Simplemente añade el nivel actual multiplicado
+| por 1.000 PX a los puntos de experiencia que hacían falta para alcanzar el ni-
+| vel que le personaje tiene ahora. Por ejemplo, alcanzar el 31: nivel requeriría
+Rangos máximos en una habilidad de clase: el número máximo
+de rangos que un personaje puede tener en una habilidad de clase es
+igual a su nivel de personaje +3.
+Rangos máximos en una habilidad transclásea: en el caso de las
+habilidades transcláseas, el número máximo de rangos es la mitad del
+máximo para las habilidades cláseas.
+Dotes: cada personaje gana una dote en cada nivel divisible por tres
+(21:, 242, 272, etc.). Ten presente que estas dotes se añaden a cualquier do-
+¡te adicional que se otorguen. en las descripciones de las clases que hay
+¡más adelante.
+| Incrementos de característica: al ganar cualquier nivel divisible por
+cuatro (207, 24;, 28%, etc), un personaje incrementa su puntuación en una
+¡de sus características en 1 punto. El jugador elige qué puntuación de ca-.|
+racterística incrementa.
+Para los personajes multiclase, los incrementos de característica y las] j
+dotes se ganan de acuerdo con el nivel total de personaje, no el nivel de |
+clase. Así, un.mago de 13. nivel/guerrero de 11, es un personaje de 242,
+nivel y puede elegir tanto una dote como un incremento en la puntua-]
+ción de característica. 38
+RASGOS DE CLASE ÉPICOS
+Debido a que el Manual del jugador sólo contiene información sobre el
+lavance hasta el 20? nivel en cualquiera de las clases, esta sección expande
+la progresión de los rasgos de clase para cada clase mas allá de dicho límite. Muchos, pero no todos, los rasgos de clase continúan acumulándose ,
+¿después del 20? nivel. Las siguientes directrices. describen cómo funcio-|
+Lnan las progresiones de las clases épicas de esta sección. y
++ Como dijimos anteriormente, los bonificadores de. salvación base y.
+ataque base no aumentan después de 20 nivel. Esa es la razón de que
+no haya tablas para esas clases. En su lugar, dirígete a la tabla 618; bo-+
+nificadores de salvación y ataque épicos para.calcular los bonificadores épicos con que cuenta el personaje en los TS y los ataques...
++ Másallá de 20? nivel, un personaje continúa ganando DG y puntos de
+1 — habilidad de la forma habitual. /
+-)- En general, cualquier rasgo de clase que se base en el nivel que un per-,.
+sonaje posee en dicha clase como parte de una fórmula matemática
+(comola aptitud de imposición de manos del paladín, la CD para tesistir el puñetazo aturdidor de un monje.o una prueba de conoci-,
+miento de bardo realizada por un miembro de esta clase), continúa incrementándose usando el nivel de clase que.tenga el personaje en la |
+fórmula. Un paladín de 22? nivel con Carisma 20 (bonificador +5)
+puede realizar una imposición de manos de (22X 5) 110 puntos de.
+golpe al día. La CD para resistir el puñetazo aturdidor de un-monje de|
+24? nivel será de 10 + 12 (la mitad del nivel del monje) + el modifica-/dor de Sab del monje. Un bardo de 30* nivel añadirá su modificador
+de Int +30 en las pruebas de conocimiento de bardo. ——————y
++ Cualquier rasgo de una clase de prestigio que calcule una CD para salya-,
+ción usando el nivel de clase (como el ataque mortal del asesino) debería
+añadir solamente la mitad de los niveles de clase del personaje por encima.
+del 10? nivel. De esta manera, el ataque mortal de un asesino de 24: nivel |
+TABLA 6-18: BONIFICADORES DE SALVACIÓN Y ATAQUE ÉPICOS
+Bonificador _——Bonificador
+Nivel épico épico
+de personaje de salvación de ataque
+TABLA 6-19: EXPERIENCIA Y BENEFICIOS ÉPICOS SEGÚN
+EL NIVEL
+Rangos máx. Rangos máx. Incrementos
+Nivel en habs. en habs. en puntua.
+de personaje PX de clase  transcláseas Dotes de caract.
+X nivel actual

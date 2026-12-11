@@ -1,0 +1,114 @@
+Tiros de salvación buenos: Fortaleza y Reflejos (algunos animales tienen
+TS buenos diferentes).
+— Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: un animal posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+— Puntuación de Inteligencia 1 0 2 (ninguna criatura con Inteligencia 3 o
+mayor puede ser un animal).
+—- Visión en la penumbra.
+— Alineamiento: siempre neutral.
+— Tesoro: ninguno.
+— Competencia solamente con sus armas naturales. Un herbívoro no
+combatiente utiliza sus armas naturales como ataques secundarios. Tales ataques se realizan con un penalizador de =S a las tiradas de ataque de la criatura,
+y el animal obtiene solamente 1/2 de su bonificador de Fuerza como ajuste al
+daño.
+—-Notienen competencia con ninguna armadura salvo que estén entrenados para la guerra.
+—-Los animales comen, duermen y respiran.
+Tipo bestia mágica: una bestia mágica es parecida a un animal, pero
+puede tener una puntuación de Inteligencia superior a 2. Normalmente, las
+bestias mágicas poseen aptitudes sobrenaturales o extraordinarias, pero algunas veces sencillamente tienen una apariencia o costumbres extrañas.
+Aspectos: una bestia mágica posee los aspectos siguientes.
+— Ataque base igual al total de sus DG (como el guerrero).
+—Tiros de salvación buenos: Fortaleza y Reflejos.
+—- Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: una bestia mágica posee los rasgos siguientes (salvo que se indique
+lo contrario en la ficha de una criatura).
+—Visión en la oscuridad hasta a 60 y visión en la penumbra.
+— Competencia solamente con sus propias armas naturales,
+—-No poseen competencia con ninguna armadura.
+— Las bestias mágicas comen, duermen y respiran.
+Tipo cieno: un cieno es una criatura amorfa o mutante, por lo general
+descerebrada.
+Aspectos: un cieno posee los aspectos siguientes.
+—DGdi0.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— No posee TS buenos.
+— Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG, si el cieno
+tiene puntuación de Inteligencia. Sin embargo, la mayoría de cienos son descerebrados y no obtienen ni puntos de habilidades ni dotes.
+Rasgos: un cieno posee los rasgos siguientes (salvo que se indique lo contrario
+en la ficha de una criatura).
+— Descerebrado: no tiene puntuación de Inteligencia y posee inmunidad
+a todos los efectos enajenadores (compulsiones, fantasmagorías, hechizos,
+pautas y efectos de moral).
+— Ciego (pero posee la cualidad especial de vista ciega), con inmunidad a
+los ataques de mirada, efectos visuales, y otras forma de ataque que impliquen
+la vista.
+—— Inmunidad al veneno, la parálisis, el aturdimiento, la enfermedad y alos
+efectos de dormir.
+— Algunos cienos poseen la aptitud de infligir daño por ácido a objetos.
+En tales casos, la cantidad de daño es igual a 10 +1/2 de los DG del cieno + el
+modificador de Con del cieno por asalto completo de contacto.
+— Noresultan afectados por los golpes críticos, ni pueden ser flanqueados.
+— Competencia solamente con sus armas naturales.
+—-No poseen competencia con ninguna armadura.
+-—Los cienos comen y respiran, pero no duermen.
+Tipo constructo: un constructo es un objeto animado o una criatura construida de manera artificial.
+Aspectos: un constructo posee los aspectos siguientes.
+—DGdho.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+—-No posee TS buenos.
+—- Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG, si el constructo tiene puntuación de Inteligencia. Sin embargo, la mayoría de constructos son descerebrados y no obtienen ni puntos de habilidades ni dotes.
+Rasgos: un constructo posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+—-No tiene puntuación de Constitución.
+—Visión en la penumbra.
+— Visión en la oscuridad hasta a 60.
+— Inmunidad a todos los efectos enajenadores (compulsiones, fantasmagorías, hechizos, pautas y efectos de moral).
+-— Inmunidad al veneno, la parálisis, el arurdimiento, la enfermedad y a los
+efectos de muerte, dormir, y necrománticos.
+—- No pueden recuperarse del daño por sí mismos, aunque a menudo sí
+pueden ser sanados, mediante la exposición a ciertos tipos de efectos (consulta la descripción de la criatura para más detalles), o mediante la utilización
+de la dote de Fabricar constructo (consulta la página 304). Un constructo que
+posea la cualidad especial de Curación rápida seguirá beneficiándose de tal
+facultad.
+—Noresultan afectados por los golpes críticos, el daño no letal, el daño de
+característica, la fatiga, el agotamiento o las consunciones de característica O
+energía.
+—— Inmunidad a todo efecto que requiera una salvación de Fortaleza (a no
+ser que tal efecto funcione en los objetos o que sea inofensivo).
+—-No corren peligro de muerte como consecuencia del daño masivo (consulta el Manual del jugador), pero resultan destruidos de manera inmediata en
+cuanto sus puntos de golpe quedan reducidos a 0 0 menos.
+— Al no haber estado vivo jamás, un constructo no puede ser revivido ni
+resucitado.
+— Debido a que su cuerpo es una masa de materia inerte, un CONSErUCtO
+es difícil de destruir. Obtiene puntos de golpe adicionales según su tamaño,
+como te mostramos en la tabla siguiente.
+Tamaño Puntos de golpe Tamaño de Puntos de golpe
+de constructo adicionales constructo adicionales
+Minúsculo = Grande 30
+Diminuto = Enorme 40
+Menudo — Gargantuesco 60
+Pequeño 10 Colosal 80
+Mediano 20
+— Competencia solamente con sus armas naturales, salvo que tenga una
+forma más bien humanoide, en cuyo caso tendrá competencia con cualquier
+arma que se mencione en su ficha.
+—-No poseen competencia con ninguna armadura.
+—-Los constructos no comen, hi duermen ni respiran.
+Tipo dragón: un dragón es una criatura reptiliana, habitualmente alada,
+con aptitudes mágicas o insólitas.
+Aspectos: un dragón posee los aspectos siguientes.
+— Ataque base igual al total de sus DG (como el guerrero).
+Tiros de salvación buenos: Fortaleza, Reflejos y Voluntad.
+— Puntos de habilidad iguales a (6 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: un dragón posee los rasgos siguientes (salvo que se indique lo contrario
+en la ficha de una especie en concreto).
+— Visión en la oscuridad hasta a 60 y visión en la penumbra.
+— Inmunidad a los efectos mágicos de dormir y a la parálisis,
+— Competencia solamente con sus armas naturales salvo en forma
+humanoide (o capaz de asumir forma humanoide), en cuyo caso posee
+competencia con todas las armas sencillas y cualquier arma mencionada
+en su ficha.

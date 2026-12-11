@@ -1,0 +1,86 @@
+JAMIA
+Bestia mágica Grande
+Dados de golpe: 9410+9 (58 pg) Lamia
+Iniciativa: +2 :
+Velocidad: 60' (12 casillas)
+CA: 18 (1 tamaño, +2 Des, +7 natural), toque
+11, desprevenida 16
+Ataque base/Presa: +9/+17
+Ataque: toque +12 c/c (consunción 1d4
+Ataque completo: toque +12 c/c (consunción
+Espacio/Alcance: 10'/5'
+Ataques especiales: aptitudes sortílegas,
+consunción de Sabiduría
+Salvaciones: Fort +7, Ref +8, Vol +7
+Características; Fue 18, Des 15, Con 12, Int 13,
+Habilidades: Avistar +11, Concentración +10,
+Diplomacia +3, Disfrazarse +1 (+3 a actuar),
+Esconderse +11, Engañar +14, Intimidar +3
+Dotes: Ataque elástico, Esquiva, Movilidad, Voluntad
+de hierro
+Entorno: desiertos templados
+Organización: solitaria, pareja o banda (2-4)
+Valor de desafío: 6
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Ayance: 10-13 DG (Grande); 14-27 DG (Enorme)
+Ajuste de nivel: +4 22
+León marino
+Esta criatura parece un cruce entre una mujer sorprendentemente atractiva y.
+un elegante león. Parece humana de la cintura para arriba, con el cuerpo de un.
+león por debajo de ella. L
+Las lamias son criaturas crueles y malvadas, que sienten gran placer causando
+sufrimiento. Su objetivo en particular son aquellos que sirven a la causa del bien,
+Una lamia típica mide unos 8' de altura y pesa aproximadamente
+COMBATE
+Aunque una lamia es poderosa y peligrosa en combate cuerpo2.
+cuerpo, no tiene agallas para una lucha igualada. Utiliza sus aptitudes de
+ilusión para atraer a los héroes hacia situaciones difíciles, y entonces emplea su,
+dote de Ataque elfsti salir de entre las sombras de un salto y drenar
+la Sabiduría de sus oponentes. Cuando ha mermadola
+voluntad de su víctima, ute.
+liza sus aptitudes de encan:
+tamiento para embaucarla y
+atraparla, Una lamia obligada a
+presentar combate físico ataca con um.
+daga en una de sus manos humanas y un par.
+1 de garras parecidas a las del león.
+Aptitudes sortílegas: a voluntad: dishwzarse, ventrloquia; 3 al día: hechizar monstruo (CD 15), imagen mayor.
+(CD 14), imagen múltiple y sugestión (CD 14):1.
+al día sueño profundo (CD 14). Estas aptitudes.
+son como los conjuros lanzados por un.
+lanzador de 92 nivel. La CD dela,
+salvación utiliza el bonificador,
+de Carisma. ]
+Consunción de Sabiduría (Sb)..
+una lamia consume 1d4
+ál puntos de Sabiduría con un ataque de toque con éxito
+/- (al contrario que con otros ataques de consunción, la lamia no
+secura ningún daño cuando utiliza su consunción de Sabiduría)
+Las lamias intentan utilizar este poderlo antes posible en sus encuentros
+con enemigos para volverlos más susceptibles a hechizar monstruo y sugestión.
+Habilidades: las lamias poseen un bonificador racial de +4a las pruebas de
+Engañar y Esconderse.
+o  [FON MARINO
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 10' (2 casillas), Nd 40'
+CA: 18 (1 tamaño, +1 Des, +8 natural), toque 10, desprevenido 17
+Ataque base/Presa: +6/+14
+Ataque: garra +9 c/c (1d6+4)
+Ataque completo: 2 garra +9 c/c (1d6+4) y mordisco +4 c/c (1d8+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: rasgadura 2d6+6
+Cualidades especiales: contener la respiración, olfato, visión en la
+oscuridad hasta 60', visión en la penumbra
+Salvaciones: Fort +8, Ref +6, Vol +5
+Características: Fue 19, Des 12, Con 17, Int 2, Sab 13, Car 10 !
+Habilidades: Ayistar +7, Escuchar +8, Nadar +12 )
+Dotes: Aguante, Alerta, Voluntad de hierro ]
+Entorno: acuático templado ,
+Organización: solitario, pareja o manada sedentaria (5-12) h:
+Valor de desafío: 4 )
+Tesoro; ninguno
+Alineamiento: neutral (siempre)
+Avance: 7-9 DG (Grande); 10-18 DG (Enorme)
+Ajuste de nivel: —

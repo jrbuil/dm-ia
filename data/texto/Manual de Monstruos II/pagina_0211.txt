@@ -1,0 +1,87 @@
+Ataques especiales: in monstruo de leyenda conserva las apo
+tudes extraordinarias, sobrenaturales y sortilegas de la criarura base
+Además, gana uno de los siguientes ataques especiales
+Arma de aliento (Sb): cada 1d4 asaltos el monstruo de leyenda
+puede hacer uso de un arma de aliento (cono de 15', 3dé daño
+Se elige uno de los siguientes tipos de energía: ácido, fuego, relimpago o frío. Un objetivo puede realizar una salvación de Releios (CD 10+1/2 DG del monstruo de leyenda + modificador
+de Constitución del monstruo de leyenda) para sufrir la mitad
+del daño.
+Presencia espantosa (Ex): cuando un monstruo de leyenda produceun sonido atronador (un rugido, gruñido u otro sonido característico de su forma), inspira un enopne terror, en todas las criaturas
+que se encuentren en un radio de 20' y que posean menos niveles
+de DG que él. Cada oponente potencialmente afectado, debe conseguir una salvación de Voluntad (CD 10+1/2 DG del monstruo de
+leyenda + modificador de Carisma del monstruo de leyenda) o resultará estremecido. Esta condición perdura hasta que el oponente
+se halle fuera de dicha distancia. Una salvación con éxito vuelve al
+oponente inmune a la presencia espantosa del monstruo de leyenda, durante 24 horas.
+Vener 10 (Ex) un monstruo de leyenda inocula su veneno con cada
+ataque de mordisco que logra. Un objetivo que logra una salvación de
+ortaleza (CD 10+1/2 DG del monstruo de leyenda + modificador de
+Constitución del monstruo de leyenda) no recibe daño de veneno de
+ese araque en particular. El daño inicial y el secundario es el mismo:
+1dó puntos de daño de Fuerza.
+Sangre enfurecida (Sh): se elige si el monstruo de leyenda tiene
+ácido, fuego o electricidad en la sangre. Cada vez que se daña a la
+criatura con un ataque perforante o cortante, su sangre sale a bor
+botones en forma de cono de s', infligiendo 1d4 puntos de daño
+del tipo de energía seleccionado a todo lo que se encuentre a su alcance (no hay tiro de salvación). Un monstruo de leyenda no re
+súlta herido por su propia sangre.
+Conjuros: el monstruo de leyenda lanza conjuros divinos de la lista de clérigo y de los dominios Protección, Fuerza y Guerra como
+un clérigo de nivel 5: (salvación CD 10+ nivel del conjuro + modif
+cador de Sabiduria del monstruo de leyenda). No obtiene espacios
+de conjuro de dominio adicionales para dichos dominios, algo que
+sile resultaría posible a un clérigo
+Cualidades especiales: un monstruo de leyenda conserva las
+aptitudes extraordinarias, sobrenaturales y sortilegas de la criaruta base. Además, gana dos de las siguientes cualidades especiales.
+Reducción de daño (Sb): 10/+1
+Atributos mejorados (Ex): la salvación CD para cada ataque especial, conjuro y aptitud sortilega del monstruo de leyenda sube +4.
+Curación rápida (Ex): un monstruo de leyenda recupera los puntos
+de golpe perdidos, a un rirmo de 5 por asalto. La curación rápida no
+restablece los puntos de golpe perdidos a causa de la inanición, la sed
+ola asfixia, ni tampoco permite que el monstruo regenere ni ensamble los miembros perdidos. +
+Daño mayor (Ex): los dados de daño para los ataques naturales de
+la criatura aumentan en un tipo de dado de golpe, tal y como indi:
+cala tabla siguiente,
+Daño anterior Daño nuevo
+Acelerar (5D): la criatura es rápida de forma sobrenatural, Puede
+realizar acciones parciales adicionales en cada asalto, como si estuviera bajo el influjo del conjuro acelerar
+Inmunidades (Ex): la criatura es inmune a dos de los siguientes
+electos: ácido, electricidad, miedo, veneno, polimorlismo 0 etectos enajenadores.
+Piel tante (Sb): la piel de la criatura, con un brillo plateado, está permanentemente protegida por um efecto de retorno de conjuros.
+Regeneración de miembros (Ex): si la criatura pierde un miembro,
+la cabeza o una parte del cuerpo, nace una nueva, tras l asalto. Un
+monstruo de leyenda con dicha aptitud no puede ser aniquilado
+con una aprit ud de arma vorpalin 7]
+Ver en la oscuridad (Sb): la criatura puede ver perfectamente en
+la por los conjuros
+incluso en la cre;
+E ualquier tipo de oscuridad
+de las profundidades más oscuras
+Resistencia a conjuros (Sb): la criatura posee una resistencia a con
+juros equivalente a 10+1/2 DG del monstruo de leyenda,
+Subtipo (Ex): la criatura tiene uno de los siguientes subtipos
+frio o fuego.
+Salvaciones: cada una de las salvaciones de la criatura base au
+menta en +3.
+de la criatura ba
+Caracteristicas: aumentan con respecto a
+Heb
+Habilidades: un monstruo de leyenda tiene puntos de habilidad como la criatura base, ajustados a su puntuación de Inteligen
+cia aumentada. Sus habilidades de clase son las de la criatura base
+Dotes: un monstruo de leyenda gana Iniciativa mejorada y
+Araque múltiple como dotes adicionales
+Terreno/Clima: idéntico al de la criatura base.
+Organización: idéntica a la de la criatura base.
+Valor de desafio: idéntico al de la enatura base +2.
+Tesoro: idéntico al de la criatura base
+Alineamiento: idéntico al de la criatura base
+Avance: identico al de la criatura base.
+Ejemlo de monstruo de leyenda
+He aquí un ejemplo de monstruo de leyenda que utiliza como
+criatura base un minotauro.
+Minotauro de leyenda
+Ajeno Grande
+Dados de golpe: 68:42 (69pg
+Iniciativa: +7
+Velocidad: 40', Vl 30' (mala)
+CA: 22 (1 tamaño, +3 Des, +10 natural), toque 12, desprevenido 22
+Ataques: cornada +14 c/c, o gran hacha Enorme +14/+49 a/ey
+cornada +12 c/c

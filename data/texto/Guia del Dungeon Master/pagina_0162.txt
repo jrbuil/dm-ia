@@ -1,0 +1,110 @@
+Capas aleatorias del Abismo
+¿Qué vas a hacer si tus personajes van a parar al Abismo cc como resultado
+de un accidente en una aventura? ¿Y si huyen de unos demonios poderosos que los persiguen saltando a través del portal más cercano?
+Para determinar el tipo de terreno general de una capa desconocida,
+puedes usar esta tabla, Si quieres, puedes tirar dos.o más veces y combinar. +
+llos resultados. E +
+d% Tipo de capa 0
+01-05 Predominio de aire 4
+06-10. Campo de batalla de la Guerra de la sangre (demonios contra!
+mE diablos) ES
+11-15 Paisaje infernal en llamas
+16-20 Ciudad demoníaca _
+21-25 Desierto de arena, hielo, sal o cenizas
+26-30... Predominio de tierra
+¿31-35  Predominio de fuego
+¡36-40 Pantano fétido (lleno de depredadores) +
+y 41-45. Predominio elemental mixto (como el Limbo) +
+46-50  Montañoso nd
+51-55. Predominio negativo (menor o mayor)
+56-60 Normal (como en el plano Material)
+61-65 Océano de agua
+66-70 Reino de un poderoso ser abismal
+71-75 Mar de ácido
+76-80 Mar de insectos
+, 81-85  Marde sangre
+1386-90 Subterráneo
+91-95 Reino de muertos vivientes
+96-100  Predominio de agua
+Ejemplo de lugar en el Abismo: el Laberinto de los demonios
+¿En la capa número 66 del Abismo tiene su hogar la Reina araña. El plano
+Ise dobla sobre sí mismo de manera que parece una gran telaraña y en él
+hay una inmensa telaraña de túneles interconectados, de una.complejidad
+fractal, Cada hebra enlaza con portales a los planos en los que Lolth tiene
+seguidores. Se dice que el palacio de Lolth es una fortaleza móvil en forma .
+de araña, que se mueve de forma constante por su telaraña planaria.. A:
+Para dibujar un mapa de encuentro del Laberinto de los demonios, di- |.
+seña una red entrecruzada de pasarelas de 20' de ancho suspendidas mági-.
+camente en una descomunal nube de bruma sólida (igual que el conjuro)..¿
+La bruma se encuentra a 1d4X10' de distancia de las pasarelas, por lo que
+los personajes podrán vislumbrar a yeces otras partes de la telaraña que se
+encuentra encima, debajo y a los lados de la ruta que están siguiendo.
+La telaraña gira y se revuelve sobre sí misma, pero siempre está perfectamente nivelada, incluso cuando sube o baja en espiral. Es posible girar cuatro veces y terminar debajo del punto en el que empezaste, sin en-
+¿contrar ninguna pendiente ni escalera. Los personajes que se caigan de la
+¡pasarela (o sean empujados) caerán sólo 60' por asalto (igual que el conju-
+¡ro.de caída de pluma), y no sufrirán daño cuando aterricen en otra pasarella (que podría estar varias millas por debajo).
+ia UNDI DAD ES TARTERIANAS
+A primera vista parece como si el plano prisión de Cárceri fuera el plano
+menos peligroso de los planos Inferiores, pero esta primera impresión
+pronto desaparece. Puede que en este plano los mares de ácido sean raros
+y no haya zonas de frío glacial ni infiernos de fuego, pero.el peligro de
+Cárceri es mucho más refinado...
+Es el plano de la oscuridad y la desesperación, delas pasiones y los vene-
+¿nos, de las traiciones que destruyen reinos, En Cárceri el odio. se mueve como.un río lento; no hay nada que te avise cuando se desborda y la traición te
+Aupa.se dice que un prisionero de Cárceri sólo es libre cuando es más fuer-
+L1e que aquél que lo encerró, aunque es muy difícil conseguirlo en un plano :
+¡cuya naturaleza gesta la desesperación, la traición y el autodesprecio.
+Cárceri consiste en seis capas: Orthrys, Cathrys, Minethys, Colothys,...
+Porphratys y Agathys. Cada capa consiste en una serie de orbes parecidos. !
+a planetas pequeños en fila, y cada orbe está separado de los otros por un ,
+golfo de aire, En una capa en concreto casi no se distingue un orbe del si- |
+guiente, y.es posible que el número de orbes de cada capa sea casi infinito...
+Cárceri tiene los siguientes rasgos. Hl
+¿*. Gravedad normal: en los.orbes es. como en el plano Material, y entre
+1 ellos no hay gravedad,.lo que facilita el viaje a los que pueden volar.
+¡+ Divinamente mórfico: Nerull y los seres con un nivel de poder mínimo parecido a las deidades menores pueden alterar Cárceri. Las criaturas más normales no.encontrarán diferencia alguna entre Cárceri y.
++ el plano Material. Se puede afectar al plano. con conjuros y con es-;
+| fuerzo físico.
++ Alineamiento leyemente maligno. A /
+Encuentros aleatorios: Para encuentros en Cárceri usala tabla de encuentros abismales (pág 167). /
+Ejemplo de lugar en Cárceri: las tumbas de arena
+de Payratheon
+¿Payratheon es el nombre de una ciudad desaparecida que se construyó hace
+jeones en uno de los orbes de Minethys. La ciudad quedó enterrada bajo las.,
+¿dunas, pero sus avenidas anegadas de arena, sus torres derrumbadas y sus
+pórticos obstruidos aún se conservan muy por debajo de la cambiante superficie de la capa. Algunas veces la arena en movimiento revela durante
+unas horas lo que fue la ciudad de Payratheon, aunque al final acaba siendo
+engullida de nuevo por la arena, ahogando a muchas criaturas que han sentido la tentación de visitarla y han entrado en la ciudad asolada por la arena.
+Algunos aventureros particularmente despiertos han excavado hasta en- .
+contrar los suburbios de la periferia de la ciudad durante los períodos en que |
+¡ésta se encuentra enterrada. La gente cuenta fábulas de terror en la que se habla de “gorgones de arena” con aspecto dragontino que nadan por la arena ;
+como si fuera agua. También se habla de los restos de los habitantes de la ciu- |
+dad que se encuentran en las calles en forma de muertos vivientes petrifica- |
+dos. Estos muertos vivientes están tan erosionados que casi nose puede dis- |
+cernir su tamaño original ni su raza. ad
+Para crear el mapa de encuentro de las tumbas de arena, comienza con
+una ciudad, después reduce la mitad de los edificios a escombros pesados y.
+daña los demás de forma considerable. Las riquezas de Payratheon están a
+disposición de cualquiera, pues la ciudad quedó enterrada de forma súbita,
+pero los personajes deberán enfrentarse a gorgones de arena (gorgones de
+24 DG con una velocidad de cavar de 30”). señores de las momias (ver el Manual de monstruos) y otros muertos vivientes ansiosos de matar y consumir a
+os vivos. Y también se encuentran en una carrera contra el tiempo: una tormenta de arena titánica (ver Capítulo 3) está a sólo 1d4 horas de distancia.
+LOS YERMOS GRISES DEL HADES
+El Hades está en el nadir de los planos inferiores, a medio camino entre las dos
+razas de criaturas infernales que luchan para aniquilarse. A menudo se pueden ver las planicies grises oscurecidas por grandes ejércitos de demonios luchando contra ejércitos de diablos sin darse cuartel alguno. Si hay algún plano
+que defina la naturaleza de lo maligno, éste es sin duda los Yermos grises,
+En los Yermos grises del Hades el mal en estado puro actúa como una
+fuerza espiritual que arrastra a las criaturas. En este plano tanto la rabia
+del Abismo como las conspiraciones retorcidas de los Nueve infiernos se
+doblegan ante la desesperación. En el extremo del mal, la apatía y la desesperación se infiltran en todo. El Hades destruye lentamente los sueños.y los deseos de los visitantes, transformando espíritus ardientes en
+cascarones vacíos. Los que pasan mucho tiempo en el Hades, al final acaban rindiéndose a la apatía. ¿
+El Hades tiene tres capas a las que se conoce con el nombre genérico
+de “oscuridades”: Oinos, Niflheim y Plutón. Cada oscuridad está invadida |
+de una malignidad tal que, poco a poco, acaba con el espíritu. pa.
+¡El Hades tiene los siguientes rasgos. E
+»  Divinamente mórfico: los. seres con un nivel de poder» mínimo pare-¿
+cido a las deidades menores pueden alterar el Hades aunque pocas |
+deidades quieren reinar aquí. Los que no pueden alterarlo no distin-
+| —guirán nada diferente al plano Material de manera que se puede cam-
+¡¿—biar el plano a través de conjuros y de esfuerzo físico.
++» Alineamiento fuertemente maligno.

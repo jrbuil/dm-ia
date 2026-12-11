@@ -1,0 +1,80 @@
+Nivel Ataque  Salwde  Salvde  Salvide
+base Fort Ref Vol Bo
+cializado de un único mentor, quizá incluso un aventurero
+' retirado que desea traspasar sus habilidades. Otros se adiestran
+junto con monjes y otros ascetas en un pacífico monasterio.
+En algunos lugares, nobles de amplias miras establecen sus
+propios centros de entrenamiento ninja. Uno de éstos podría
+consistir meramente en un único profesor con un puñado de
+estudiantes; otro podría ser una auténtica escuela ninja que
+educa los estudiantes a través de una rígida serie de pruebas,
+rangos y duras experiencias.
+Razas: los humanos, medianos, semielfos y semiorcos a
+menudo poseen la combinación de adaptabilidad y ambición
+necesarias para dominarlas técnicas del ninja. Los elfos, aunque
+gráciles y mortíferos, rara vez se convierten en miembros de
+estaclase, pero aquellos que lo hacen suelen adquirir gran fama
+onotoriedad y a menudo alcanzan la cúspide de la destreza
+ninja, dando forma a la historia de muchas generaciones humanasa través de sus audaces hazañas. Los enanos y los gnomos
+raramente se entrenan como ninja. No sólo su estructura social
+esdemasiado abierta como para albergar clanes ocultos de ninja,
+sino que además sus instintos marciales están más orientados
+hacia formas más directas de combate.
+Otras clases: los ninja trabajan mejor con pícaros, batidores o exploradores. Aunque aprecian los poderes sanadores
+delos clérigos y la potencia ofensiva de los guerreros y los
+bárbaros, confían demasiado en el sigilo como para abrazar
+por completo la idea de ir de aventuras con otras clases. Por
+el contrario, cuando viajan o no están activos, los que desean
+pasar desapercibidos se benefician mucho de la presencia de
+otras clases. Cuanto menos sutiles y más visibles sean sus
+compañeros de aventura, más fácil le esa un ninja permanecer
+ensegundo plano y camuflar sus propias capacidades.
+sificador CA Especial
++0 Encontrar trampas, golpe súbito +1d6,
+poder del ki
++0 Paso fantasmal (invisible)
++0 Empleo de venenos, golpe súbito +2d6
++0 Gran salto
++1 Golpe súbito +3d6
++1 Acrobacias +2, esquiva mediante ki
++1 Carrera vertical, golpe súbito +4d6
+A Golpe fantasmal
++1 Empleo de venenos mejorado, golpe súbito +5d6
++2 Paso fantasmal (etéreo)
++2 Golpe súbito +6d6
++2 Acrobacias +4, evasión
++2 Golpe súbito +7d6
++2 Mente fantasmal
++ Golpe súbito +8d6
++3 Visión fantasmal
++3 Golpe súbito +9d6
+3 Acrobacias +6, esquiva mediante ki mayor
++3 Golpe súbito +10d6
++4 Paseo fantasmal
+Papel en el juego: dependiendo de la selección de
+habilidades de un ninja y de la misión que su grupo esté
+llevando a cabo, el papel de un personaje en éste puede variar
+drásticamente. Un ninja hábil en el disfraz y la diplomacia
+podría asumir una identidad falsa y actuar como líder y
+representante del grupo. Uno sigiloso que haya perfeccionado las artes de la infiltración podría actuar como batidor
+o avanzadilla, mientras que otro más cauto podría quedarse
+atrás, cubriendo la retaguardia del grupo. Sea cuál sea el papel
+del ninja durante una exploración de rutina de un dungeon
+uotra aventura, es un combatiente peligroso e impredecible
+que puede neutralizar a sus enemigos mediante veneno,
+asestar golpes que en apariencia proceden de ningún sitio y
+escapar de casi cualquier situación utilizando sus aptitudes
+sobrenaturales.
+INFORMACIÓN SOBRE REGLAS
+DE JUEGO
+Los ninja tienen las siguientes estadísticas.
+Características: los ninja se benefician de una alta puntuación en Destreza, ya que tiene efecto sobre sus habilidades
+más importantes, y muchas de ellas requieren que no lleve
+armadura. Una Destreza alta también le ayuda a actuar
+primero en la iniciativa y obtener ventaja de su aptitud de
+golpe súbito. Un ninja también aprecia una puntuación alta
+GOLPE SUBITO Y ATAQUE FURTIVO
+A efectos de cualificarse para dotes, clases de prestigio y opciones
+similares que requieran un número mínimo de dados adicionales
+de daño de ataque furtivo, considera la aptitud del ninja de golpe
+súbito como el equivalente de ataque furtivo.

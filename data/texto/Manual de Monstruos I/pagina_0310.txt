@@ -1,0 +1,117 @@
+que sea menor), realizando una sola prueba de habilidad con un penalizador
+de -S. Estas criaturas no pueden usar la acción de correr a la vez que trepan.
+Una criatura conserva su bonificador de Destreza a la CA (si lo tiene) mientras
+trepa, y los oponentes no obtienen ningún bonificador especial a sus ataques
+contra una criatura que trepe.
+Volar (VI): una criatura con una velocidad de vuelo (o voladora) podrá desplazarse a través del aire a la velocidad indicada, siempre que no lleve más de una
+.carga ligera; consulta Carga transportable, en el Manual del jugador (ten en cuenta
+que llevar una armadura intermedia no constituye de forma necesaria una carga
+mediana). Todas las velocidades de vuelo incluyen una nota entre paréntesis indicando el tipo de maniobrabilidad que describimos a continuación:
+— Perfecta: la criatura puede llevar a cabo prácticamente cualquier maniobra aérea que desee. Se moverá por el aire igual de bien que un humano haría
+sobre terreno llano.
+— Buena: la criatura es muy ágil en el aire (como una mosca doméstica o
+un colibrí), pero no puede cambiar de dirección tan fácilmente como las que
+poseen maniobrabilidad perfecta.
+—Regular: la criatura puede volar tan hábilmente como un pájaro pequeño.
+— Mala: la criatura vuela igual de bien que un pájaro de gran tamaño.
+—Torpe: la criatura apenas puede maniobrar.
+Una criatura voladora puede realizar ataques en picado. Funcionan igual
+que una carga, pero la criatura en picado ha de desplazarse un mínimo de 30.
+Sólo podrá atacar con las garras o zarpas, pero éstas infligirán el doble de daño.
+Estas criaturas pueden usar la acción de correr mientras vuelan, siempre y
+cuando se desplacen en línea recta.
+Para obtener más información al respecto, consulta Movimiento aéreo
+táctico, en la Guía del Dungeon Master.
+Nivel efectivo de personaje (NEP): esta cantidad representa el poder global
+de una criatura comparado al de un personaje del Manual del jugador. Una criatura con un NEP de 10 es equivalente de una forma aproximada a un personaje
+de 10" nivel El NEP de una criatura esigual a la suma de sus DG (incluyendo sus
+niveles de clase) y su ajuste de nivel. Por ejemplo, un minotauro tiene 6 DG y un
+ajuste de nivel de +2. Es equivalente a un personaje de 8 nivel.
+Olfato (Ex): esta aptitud permite a la criatura detectar a individuos que se
+estén aproximando, descubrir husmeando a enemigos escondidos y rastrear
+utilizando el sentido del olfato. Las criaturas con esta aptitud pueden identificar olores familiares igual que los humanos hacen con los lugares conocidos.
+La criatura podrá detectar a sus oponentes por medio del olfato en un radio
+de 30" Con el viento a favor; el alcance se incrementará hasta 60; con el viento
+en contra, quedará reducido a 15”. Los olores fuertes, como el humo o los
+desperdicios putrefactos, podrán detectarse al doble de las distancias indicadas
+anteriormente. Los olores abrumadores, como el olor fétido de la mofeta o el
+hedor de saurión, podrán detectarse al triple del alcance normal.
+Cuando una criatura detecta un olor, no se revela la posición exacta de
+donde emana: sólo queda patente su presencia en algún punto dentro del
+alcance. La criatura puede emplear una acción de moyimiento para averiguar
+de qué dirección procede. Si se mueve a 5' o menos de la fuente del olor, la
+criatura podrá precisar su posición.
+Una criatura con esta aptitud y la dote de Rastrear puede seguir rastros por
+medio del olfato, realizando una prueba de Sabiduría (o Supervivencia) para
+localizar o seguir un rastro. La CD típica de un rastro reciente es 10 (sin importar
+el tipo de superficie impregnada por el olor). La CD aumentará o disminuirá
+dependiendo de lo fuerte que sea el olor de la presa, la cantidad de criaturas
+perseguidas y la antigitedad del rastro, La CD aumentará en 2 por cada hora que
+el rastro se haya enfriado. Por lo demás, la aptitud seguirá las mismas reglas que
+la dote de Rastrear. Las criaturas que rastreen mediante el olfato ignorarán los
+efectos producidos por las condiciones de la superficie y la mala visibilidad.
+Parálisis (Ex o Sb): este ataque especial inmoviliza a la víctima. Las criaturas paralizadas no pueden moverse, hablar, o realizar ninguna acción física.
+La víctima permanece donde esté, inmóvil e indefensa. La parálisis afecta al
+cuerpo, y por regla general un personaje puede resistirse mediante una tirada
+de salvación de Fortaleza (la CD figurará en la descripción de la criatura). Al
+contrario que inmovilizar persona y otros efectos parecidos, un efecto de paralización no permite una nueva salvación cada asalto. Una criatura alada que esté
+volando por el aire cuando resulte paralizada no podrá batir sus alas y caerá.
+Una criatura nadadora no podrá nadar y podría ahogarse.
+Pérdida de puntuación de característica (Sb): algunos ataques reducen
+la puntuación del oponente en una o más características. Esta pérdida puede ser
+permanente (consunción de característica) o temporal (daño de característica).
+Consunción de característica: este efecto reduce de forma permanente una
+puntuación de característica de un oponente vivo cuando la criatura lo alcanza
+con un ataque cuerpo a cuerpo. El texto descriptivo de la criatura indicará la
+característica concreta y la cantidad consumida. Cuando un ataque que cause
+consunción permanente de característica resulte en un golpe crítico, consumirá
+el doble de la cantidad indicada (si el daño está expresado en forma de tirada,
+lanza dos dados). Salvo que se indique lo contrario, la criatura atacante ganará 5
+puntos de golpe (10 con un golpe crítico) siempre que consuma una puntuación
+de característica, sin importar cuántos puntos haya consumido. Los puntos de
+golpe temporales adquiridos de esta manera duran un máximo de 1 hora.
+Algunos ataques de consunción de característica permiten una salvación
+de Fortaleza con una CD de 10 + 1/2 de los DG raciales de la criatura consumidora + el modificador de Carisma de la criatura consumidora (la CD exacta se
+indicará en la descripción de la criatura). Si no se menciona ningúnTS, éste no
+estará permitido.
+Daño de característica: este ataque inflige daño temporal a una puntuación
+de característica del oponente. El texto descriptivo de la criatura indicará la
+característica y la cantidad de daño. Cuando un ataque que produzca daño de
+característica resulte en un golpe crítico, infligirá el doble del indicado (si el
+daño está expresado en forma de tirada, lanza dos dados). La característica
+dañada se recupera a razón de 1 punto por día por cada característica afectada.
+Pisotear (Ex): como acción de asalto completo, la criatura que posea este
+ataque especial puede moverse hasta al doble de su velocidad y, literalmente, atropellar a cualquier oponente que tenga, como mínimo, una categoría de tamaño
+menos que ella. Lo único que debe hacer la criatura es pasar sobre los oponentes
+que encuentre en su camino; cualquier criatura cuyo espacio sea completamente
+cubierto por el espacio de la criatura que pisotea sufre dicho ataque.
+Si el espacio de un objetivo es mayor de 5, solamente se considerará pisoteado
+si la criatura que efectúa el ataque pasa por encima de todas las casillas que él ocupe.
+Si la criatura que pisotea pasa solamente sobre parte del espacio del objetivo, éste
+puede efectuar un ataque de oportunidad contra la criatura que pisotea con un
+penalizador de 4. Una criatura que esté pisoteando y termine su movimiento de
+forma accidental en un espacio ilegal volverá a la última posición legal que haya
+ocupado, o a la posición legal más cercana, si existiera una que fuera más cercana.
+Un ataque de pisoteo inflige daño contundente (el daño de golpetazo de
+la criatura + 1 1/2 veces su modificador de Fuerza). El texto descriptivo de la
+criatura indicará la cantidad exacta.
+Los oponentes pisoteados pueden realizar ataques de oportunidad, pero éstos
+sufrirán un penalizador de 4. Si no llevan a cabo tales ataques, los oponentes
+pisoteados podrán intentar una salvación de Reflejos para sufrir solamente la
+mitad del daño. La CD de la salvación será 10 + 1/2 DG de la criatura pisoteadora
++el modificador de Fuerza de la criatura que pisotea (la CD exacta figurará en el
+texto descriptivo de la criatura). Una criatura pisoteadora solamente puede infligir daño por pisoteo a cada objetivo una vez por asalto, sin que importe cuántas
+veces su movimiento le lleva a pasar por encima de una criatura objetivo.
+Poderes psiónicos (St): se trata de aptitudes que las criaturas generan con
+el poder de su mente. Las aptitudes psiónicas siempre se utilizan a voluntad
+(carecen de límite de uso).
+Presencia pavorosa (Ex): esta aptitud especial hace que la mera presencia
+de la criatura resulte inquietante para sus enemigos. Tiene lugar de forma
+inmediata cuando la criatura lleva a cabo algún tipo de acción dramática
+(como cargar, atacar o gruñir). Los oponentes situados dentro del alcance que
+presencien la acción pueden quedar asustados o estremecidos.
+Las acciones necesarias para desencadenar la aptitud aparecerán indicadas
+en el texto descriptivo de la criatura. Por regla general, el alcance es de 30, y la
+duración habitualmente es 5d6 asaltos.
+Esta aptitud solamente afecta a los oponentes que tengan menos DG o
+niveles que la criatura. Todo oponente puede resistir los efectos mediante una

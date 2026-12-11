@@ -1,0 +1,115 @@
+miembros de base de esta secta realizarán donaciones mensuales,
+o pagarán algún tipo de cuota, y a cambio el gremio les garantizará
+unas condiciones de trabajo seguras. Los miembros más ambiciosos o hábiles ascenderán en las filas de la organización, y aquellos
+de más confianza serán iniciados en la secta. Los clérigos podrían
+erigir un templo en la zona más profunda de las minas, una base
+de operaciones segura cercana a alguna villa o ciudad. Esto les proporcionará una buena base de lacayos involuntarios, que verán alos
+aventureros que acudan a enfrentarse a los clérigos como intrusos
+que quieren desarticular el gremio. Los clérigos emplearán sus
+poderes curativos para ganarse la gratitud de los trabajadores; no es
+probable que un minero se vuelva contra un maestro gremial que
+haya empleado quitar enfermedad para salvarle la vida a un pariente.
+A medida que el gremio aumente su poder, será una fachada legal
+excelente contra cualquier tipo de investigación o sospecha.
+NODOS ELEMENTALES
+El Ojo elemental arcano exige a sus seguidores que busquen y
+reclamen lugares sagrados por todo el mundo. Los príncipes elementales creen que el Ojo emplea estos sitios como canalizadores
+de su gran poder. Al santificar y armonizar de forma adecuada
+estos lugares, la secta los puede transformar en nodos elementales. Cuando haya listos suficientes nodos, la energía canalizada
+por ellos será suficiente como para permitir que el Ojo elemental
+arcano regrese al mundo. Los clérigos del Ojo erigen templos en los
+nodos o en sus cercanías, y reclutan bestias, ajenos y elementales
+para protegerlos contra los intrusos.
+Cada nodo requiere un complejo ritual específico para activar
+sus poderes. Estos ritos pueden requerir meses, o incluso años, para
+ser investigados y aprendidos. Una vez activo, un nodo elemental
+suele albergar edificios, artefactos y portentos extraños. Un nodo
+de fuego puede consistir en una esfera de rugiente energía, flotando
+en medio de un lago de lava en lo más profundo de un volcán. Un
+nodo de aire podría serun torbellino de potentes corrientes de aire,
+que sopla a intervalos regulares sobre las nubes, con un enrejado
+de plata flotando en su centro, sobre un gran altar de piedra. Sin
+importar cual sea su naturaleza exacta, estos lugares siempre serán
+hostiles a las criaturas buenas.
+AVATARES ELEMENTALES
+Los avatares del Mal elemental sólo han aparecido en el mundo
+en épocas recientes. Cada avatar representa la voluntad viviente
+de uno de los príncipes: contiene un pequeño fragmento de su
+esencia y sólo existe para cumplir la voluntad de su señor en el
+plano Material. Los avatares se reúnen en lugares importantes,
+como nodos elementales recién descubiertos o sitios que puedan
+estar ligados al regreso del Ojo al mundo. A veces también actúan
+como poderosas máquinas de guerra en las filas de los clérigos del
+Ojo elemental arcano.
+La guerra latente entre las diversas facciones de los sacerdotes del Ojo también atrae a los avatares. Estas criaturas son tan
+propensas a atacarse entre sí como a aliarse contra una amenaza
+poderosa.
+ASESINO VELIAGUADO
+(AVATAR DE AGUA)
+Los muros a vuestro alrededor gimen y se abomban hacia vosotros, a
+medida que un torrente de agua se precipita a través de docenas de
+grietas. El agua fluye hasta unirse en un punto, formando una silueta
+monstruosa. Trozos de piedra, polvo y huesos flotan en su interior, así
+como los carcomidos restos de armas, armaduras y ropa. La criatura se
+abalanza sobre vosotros como un tsunami, lista para atacar.
+ASESINO VELIAGUADO VD 15
+Elemental Grande (agua, extraplanario) siempre NM
+Inic +10; Sentidos visión en la oscuridad 60', visión ciega 60";
+Avistar +20, Escuchar +20
+Idiomas acuano, común
+CA 25, toque 15, desprevenido 19 (+6 Des, -1 tamaño, +10
+natural)
+Inmune inmunidades de elemental
+Resistencia cuerpo líquido; RC 23
+Vel 30' (6 casillas), Nd 60”; forma maleable
+Espacio 10; Alcance 10'
+Opciones de ataque Reflejos de combate
+Acciones especiales agitar, envolver
+Características Fue 25, Des 23, Con 15, Int 10, Sab 16, Car 12
+CE rasgos de elemental, uno con el agua
+Dotes Alerta, Ataque natural mejorado (golpetazo), Iniciativa
+mejorada, Reflejos de combate, Reflejos rápidos, Soltura con
+un arma (golpetazo), Soltura con una habilidad (Esconderse),
+Soltura con una habilidad (Moverse sigilosamente), Voluntad
+de hierro
+Habilidades Avistar +20, Esconderse +19, Escuchar +20, Moverse
+sigilosamente +23, Nadar +15
+Avance 27-40 DG (Grande)
+Cuerpo líquido (Ex): un asesino veliaguado ejercita un control
+absoluto sobre su forma acuosa, lo que le permite fluir con
+rapidez para evitar un ataque, aplastarse contra el suelo para
+evitar la detonación de un conjuro, etc. Cualquier efecto o
+conjuro que permita un TS de Reflejos para sufrir mitad de
+daño, sufrirá un 50% de probabilidades de no causar ningún
+efecto al asesino veliaguado.
+Forma maleable (Ex): el control de su forma de un asesino
+veliaguado le permite pasar por las grietas más pequeñas
+y atravesar la tierra, muros y demás obstáculos. El asesino
+se moverá a su velocidad normal a través del terreno que
+ralentice el movimiento. Podrá atravesar objetos permeables
+a mitad de movimiento, pero no cruzar barreras sólidas.
+Por ejemplo, un asesino podría fluir a través de un muro de
+madera o ladrillo escurriéndose entre las grietas y junturas,
+pero no a través de una plancha de hierro o roca sólida, como
+las producidas por un muro de hierro o piedra.
+Si el asesino termina su movimiento metido por completo
+dentro de un obstáculo permeable, sus rivales no dispondrán
+de línea de visión ni efecto hacia él. Su alcance quedará
+reducido a 0”. Cualquier criatura envuelta por un asesino
+(consulta Envolver, más adelante) quedará libre, tumbada en
+el suelo junto al obstáculo. Si sólo una parte del asesino está
+dentro del obstáculo y la parte de su cuerpo que queda fuera
+no puede albergar a todas las criaturas envueltas, el asesino
+elegirá cuáles soltar.
+Agitar (Ex): como acción rápida, un asesino veliaguado puede
+crear poderosas corrientes en el interior de su cuerpo que
+castiguen a las criaturas envueltas en su interior, causándoles
+5d6 puntos de daño contundente. Una criatura envuelta que
+supere un TS de Fortaleza contra CD 30 sufrirá la mitad del
+daño. La CD del TS se basa en Fuerza.
+Envolver (Ex): como acción estándar, un asesino veliaguado
+puede fluir sobre criaturas Medianas o menores, atrapándolas
+dentro de su forma líquida. El asesino no tiene más que
+moverse sobre el espacio ocupado por la víctima; cualquier
+criatura cuyo espacio quede cubierto por completo será
+vulnerable a un ataque de envoltura. El asesino no podrá

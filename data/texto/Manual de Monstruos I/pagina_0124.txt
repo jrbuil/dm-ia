@@ -1,0 +1,101 @@
+CAPATAZ
+Esta criatura es casi tan grande como un poni. Se parece a una hormiga, pero
+mantiene su cabeza y tórax erguidos, y no parece que tenga boca. La criatura
+posee hombros parecidos a los de los humanos y brazos que terminan en manos
+potentes con garras afiladas y tiene un aguijón en su abdomen.
+¡Las formícidas capataces son similares a las soldado sin mandíbulas; de
+¿hecho, ni siquiera parecen tener boca. Estas formícidas solamente se
+¡comunican telepáticamente y obtienen su sustento de las energías menta-
+¿les de aquellos a los que dominan.
+Su deber es reunir y controlar a las criaturas no formícidas para su
+¡integración en el hormiguero. Para decirlo con sencillez, las capataces
+.esclayizan a otras criaturas. No les divierte controlar a Otros, pero creen
+que es la única forma eficaz de extender el hormiguero a todos los lugares,
+un fin deseable para todas las criaturas racionales. Cuando una capataz
+pueda arreglárselas para “reclutar” a un trabajador sin tener que utilizar su
+¡aptitud de dominar monstruo, lo hará sin dudarlo.
+y Los pocos que han logrado escapar hablan las ciudades-hormiguero de
+las formícidas calificándolas de “campos de trabajo”. Aunque estos ajenos no
+¡son crueles, sí son impasibles y carecen de compasión.
+Combate
+Siempre que pueden, las formícidas capataces cuentan con sus esclavos
+dominados para que luchen por ellas, aunque, si resultara necesario,
+podrían defenderse a sí mismas con sus peligrosas garras y un aguijón
+venenoso.
+Formícida obrera Form
+Ajeno Pequeño (extraplanario, legal) Ajeno
+Iniciativa: +2 +3
+toque 13, desprevenida 15 despre
+Ataque base/Presa: +1/2 +4/+7
+Ataque: mordisco +3 c/c (1d4+1) aguijó:
+Ataque completo: mordisco +3 c/c (1d4+1) aguijó:
+y 2 gar
+Espacio/Alcance: 5/5 s/5
+Ataques especiales:  — venen
+Cualidades especiales: curar heridas graves, inmunidad al frío, inmun
+petrificación y veneno, Inlegrar, mente veneni
+colectiva, resistencia a la electricidad 10, — resiste
+al fuego 10 y al sonido 10 al fueg
+Salvaciones: Fort+3, Ref +4, Vol +2 Fort +6
+Características: Fue 13, Des 14, Con 13, Fue 17
+Habilidades: Artesanía (una cualquiera) +5, Avistar +4, — Avistar
+[ Buscar +2, Esconderse +6, Escuchar +4, Escuct
+Trepar +10 Pirueta
+Dotes: Soltura con una habilidad (Artesanía Ataque
+[la escogida])
+Entorno: el nirvana de los mecanismos el nirv:
+de Mechanus de Mec
+Organización: equipo (2-4) o cuadrilla de trabajo (7-18) solitari
+Valor de desafío: 1/2 3
+. Tesoro: ninguno ningun
+- Alineamiento: legal neutral (siempre) legal ne
+Avance: 2-3 DG (Mediano) 5-8 (Me
+Ajuste de nivel: — —
+Las armas naturales de una formicida capataz, así como cualquier arma
+que esgrima, se consideran como de alineamiento legal para los efectos de
+sobreponerse a la RD.
+Dominar monstruo (Sb): una formícida capataz puede utilizar su aptitud de dominar monstruo sobre cualquier criatura, como si fuera el conjuro
+lanzado por un lanzador de 102 nivel (salvación de Voluntad CD 19 niega),
+aunque el receptor puede ser de cualquier tipo y tener tamaño Grande como
+máximo. Toda criatura que tenga éxito en su salvación no resultará afectada
+por la aptitud de dominar monstruo de esa misma formícida capataz durante
+24 horas. Una sola capataz puede dominar hasta cuatro sujetos a la vez. La CD
+de la salvación utiliza el bonificador de Carisma.
+Criatura dominada (Ex): ninguna formícida capataz se encuentra
+nunca sola: una criatura dominada (no formícida), la acompaña en todo
+momento (elegir o determinar al azar cualquier criatura con VD 4).
+Veneno (Ex): herida, salvación Fortaleza (CD 15); daño inicial y secundario
+1d6 Fuerza. La CD de la salvación utiliza el bonificador de Constitución.
+MYRMARCA
+Esta criatura es casi tan grande como un caballo ligero. Se parece a una hormiga, pero mantiene su cabeza y tórax erguidos. Su boca tiene mandíbulas de
+apariencia poderosa, y lleva un casco de bronce elaborado. La criatura posee
+hombros parecidos a los de los humanos y brazos que terminan en manos
+potentes con garras afiladas y tiene un aguijón en su abdomen.
+Las myrmarcas son la elite de la sociedad formícida. Estas criaturas, superiores en gran medida a las que se encuentran por debajo de ellas, son
+ícida soldado Formícida capataz
+Mediano (extraplanario, legal) Ajeno Mediano (extraplanario, legal)
+asillas) 40' (8 casillas)
+venida 15 desprevenida 16
+n +7 c/c (2d4+3 más veneno) aguijón +10 c/c (2d4+4 más veneno)
+) criatura dominada, dominar monstruo,
+veneno
+idad al frío, petrificación y inmunidad al frío, petrificación y
+), mente colectiva, RC 18, veneno, mente colectiva, RC 21,
+acia a la electricidad 10, resistencia a la electricidad 10, al fuego
+o 10 y al sonido 10 10 y al sonido 10, telepatía hasta 100'
++8, Buscar +7,Esconderse +10, Averiguar intenciones +12, Avistar +12,
+ar +8, Moverse sigilosamente +10, Buscar +9, Esconderse +12, Escuchar
+s +12, Saltar +14, Supervivencia +1 +12, Intimidar +13, Moverse
+guir rastros), Trepar +10 sigilosamente +12, Supervivencia +3
+(+5 a seguir rastros)
+múltiple, Esquiva Ataque múltiple, Esquiva, Iniciativa
+mejorada
+ma de los mecanismos el nirvana de los mecanismos de
+hanus Mechanus
+1 equipo (2-4) o tropel (6-11) solitaria (1 más 1 criatura dominada) o
+bandera de reclutamiento (2-4 más 1
+criatura dominada por cada capataz)
+o estándar
+'utral (siempre) legal neutral (siempre)
+diano); 7-9 DG (Mediano);
+(Grande) 10-12 DG (Grande)

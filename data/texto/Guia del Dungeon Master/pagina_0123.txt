@@ -1,0 +1,74 @@
+TABLA 4-19: PN] MAGO
+Cuerpo Pts. habilidad/
+Nivel Pg CA a cuerpo A distancia F/R/V Dotes
+Inscribir rollo de perga:
+Libro de conjuros: O: atontar, detectar magia, detectar veneno, leer magia, llamarada, rayo de escarcha, sonido fantasma; 1; arma mágica, armadura de.mago, escudo, hechizar persona, identificar, impacto verdadero, protección. contra: el,
+bien, proyectil mágico; 2:: contorno borroso, esfera flamígera, flecha ácida de Melf..
+fuerza de toro, gracia felina, invisibilidad, partículas rutilantes, rayo abrasador,.,
+resistencia de oso, resistir energía, telaraña; 3;: acelerar, bola. de fuego, disipar
+magia, esfera de invisibilidad, inmovilizar persona, rayo relampagueante, sugestión, volar, 4:: alarido, confusión, enervación, escudriñamiento, esfera elástica de
+Otiluke, hechizar monstruo, piel pétrea, puerta dimensional, tormenta de hielo;
+52: cono de frío, dominar persona, muro de fuerza, telecinesis, teleportar.
+Pertenencias: brazaletes de armadura +2,.anillo de protección +1, amuleto de
+armadura natural +1, capa de resistencia +1, estoque de gran calidad, ballesta
+de mano de gran calidad, 10 virotes, 3 dosis. de veneno drow de incons-
+L ciencia, libro de conjuros.
+PNJ MONJE
+Puntuaciones de característica iniciales: Fue 14, Des 13, Con 12,
+Puntuaciones de característica incrementadas: 4*, Des 14; 8”, Sab
+Ejemplo de PNJ monje de nivel 5: humano Mnj 5; VD 5; humanoide
+Mediano; DG 5d8+5; pg 31; Inic +2; Vel 40; CA.16, toque 15, desprevenido
+14; Atq base +3; Prs +5; Atq +5. Ó +7 cuerpo a cuerpo (1d8+2, impacto sin armao 1d6+3, kama +1) o+6 a distancia(1d6, honda de gran calidad); Atq com-
+¡pleto +5.Ó +7 cuerpo a cuerpo (1d8+2, impacto sin arma o 1d6+3,kama+1) o
+lo+6a distancia (1d6, honda de gran calidad); AEimpacto ki +1, ráfaga de gol-
+| pes; CE caída ralentizada 20, evasión, mente en. calma, pureza corporal; AL
+Babilidades y dotes: Equilibrio +12, Esconderse +10, Piruetas +12, Saltar |
++12, Trepar +10; Desviar flechas, Esquiva, Movilidad, Puñetazo aturdidor,
+Conjuros por día Equipo
+3/2 cuerpo a cuerpo normal, a distancia normal, 800 po
+nino
+4/3 cuerpo a cuerpo normal, a. distancia dgc, 1.650 po
+4/3/2 como en 2? nivel, excepto 2.150 po
+4/4/3 brazaletes de armadura +1, cuerpo.a cuerpo normal, a
+distancia dgc, 950 po
+4/5/4/3/1 brazaletes +1, anillo de protección +1, cuerpo a cuer
+normal, a distancia dgc, 3.900 po )
+4/5/5/4/2/1 brazaletes +2, anillo +1, cuerpo a cuerpo normal, a,
+distancia dgc, 5.700 po !
+4/5/5/5/3/2/1 amuleto de armadura natural +1, brazaletes +2, anillo...
++1, cuerpo a cuerpo normal, a distancia dgc, 12.700 po...
+4/6/5/5/4/4/2 amuleto +1, brazaletes +3, anillo +1, cuerpo a cuerpo
+normal, a distancia dec, diadema del intelecto +2, 9.700 po
+4/6/5/5/5/4/2/1 amuleto +1, brazaletes +3, anillo +2, cuerpo a cuerpo
++1, a distancia dec, diadema +2, 9.300 po
+4/6/5/5/5/4/3/2 amuleto +1, brazaletes +3, anillo +2, cuerpo a cuerpo
++1, a distancia dgc, guantes de destreza +2, diadema
+4/6/6/5/5/5/4/2/1 amuleto +2, brazaletes +3, anillo +2, cuerpo a cuerpo
++1, a distancia dec, guantes +2, diadema +4, 11.000 po...
++1, a distancia dgc, guantes +2, diadema +6, 26.000 po
+Soltura con un arma (kama). :
+Impacto ki (Sb): el impacto sin arma de este monje puede causar dañoa
+una criatura con reducción de daño, como si el golpe se hubiese dadocon
+un arma legal con un bonificador de mejora de +1.
+Ráfaga de golpes (Ex): este monje puede utilizar una acción de ataque
+completo para ejecutar un ataque adicional por asalto con un impacto sin
+arma o.un arma especial de monje, empleando su ataque base más alto,
+pero este ataque y todos los realizados durante dicho asalto sufren un penalizador de -1 cada uno, Este penalizador se aplica durante 1 asalto, de
+modo que afecta a los ataques de oportunidad que el monje pueda realizar antes de su siguiente acción. Si está armado con una kama, nunchaku
+o siangham, el monje ejecuta el ataque adicional con el arma o desarma:
+do. Si está armado con dos de estas armas, utiliza una para su(s) ataques)
+normal(es) y la otra para el adicional. De cualquier modo, su bonificador
+de daño no se ve reducido en el ataque. con. su mano torpe.
+Caída ralentizada (Ex): un monje que tenga una pared al alcance de su,
+mano puede emplearla para frenar su descenso al caer. Este monje sufre
+daño como si la caída tuviese 20' menos de los que tiene en realidad,
+Evasión (Ex): este monje no sufre daño alguno si supera un TS de Reflejos contra un ataque que normalmente causa la mitad de daño cuando
+se logra la salvación. )
+Mente en calma (Ex); este monje obtiene un bonificador de +2.en los TS.con-)
+tra conjuros y efectos que provengan de la escuela de encantamiento. me
+Pureza corporal (Ex): este monje es inmune a todas las enfermedades, except
+a las que son de naturaleza mágica, como la putridez de momia y_la licantropía,
+| Pertenencias: kama +1, honda de gran calidad, capa de resistencia +1, poción
+curar heridas moderadas, poción de gracia felina.. da e
+Ejemplo de PNJ monje de nivel 1.5: humano Mnj15; VD 15; huma:
+¡prevenido 22; Atg base +11; Prs +13; Atq +13 6 +17 cuerpo a cuerpo

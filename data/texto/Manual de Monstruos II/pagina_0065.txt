@@ -1,0 +1,86 @@
+or: Bestia Grande
+Iniciativa: +2
+Velocidad: s0'
+CA: 23 (1 tamaño, +2 Des, +12 narural ), toque 11, despreveni:
+151 Ataques: 2 garras +14 c/c y mordisco +9 c/c
+gi Daño: garra 1d6+5 más 1d6 ácido, mordisco 2d6+2 más ver
+án Frente/Alcance: 5 x 10/85
+an Ataques especiales: ácido, daño a armaduras, aura de miedo, ve
+los
+Cualidades especiales: visión en la oscuridad 60', visión e
+1n- penumbra, olfato
+jue Salvaciones: Fort +14, Ref +11, Vol +6
+Características: Fue 20, Des 15, Con 21, Int 2, Sab 15, Car
+145 Habilidades: Avistar +12
+on Terreno/Clima: desiertos templados y cálidos, llanuras y
+Zu colinas
+> la Organización: solitario
+Valor de desafío: 12
+ye Tesoro: ninguno
+do Alineamiento: caótico maligno
+105 (siempre)
+len, 35DG (Enorme)
+Mat
+ro: Alos desbocados a veces se les cobje- noce como “so-ut”, su nombre en
+LLO. trasgo. Son unos arroces depredales, dores nocturnos que sólo viven pade mmarar y destruir. Curiosamente
+pre “saña, fiereza y agresividad van
+más alli de lo estrictamente nece-
+Aga sario para cazar el alimento, De heral. cho, los desbocados disfrutan matando y normalmente matan más
+1tar presas de las que se pueden comer.
+5%. Asi que, mientras cuente con una
+dor presa, un desbocado no deja de mamue- lráunque tenga más que suficienle para comer.
+Sa Un desbocado es más alto que un
+hombre (de 8 4 10' de alto). Su cuerpo es una
+sólida unión musculosa, recubierta de una
+piel extremadamente dura y escamada. El
+nte monstruo no tiene cabeza como tal y su rossal tosurge directamente de la parte delanteré- nde su cuerpo. Sus ojos, de un blanco óseo,
+:n 4 sbresalen en la masa escamosa que se sirúa encima de su boca ab
+de- lena de colmillos afilados. Tras su cara emergen dos brazos mus
+¡pli- ss cada uno de los cuales termina en dos afiladas garras. Posee €
+nar, putas grandes y gruesas como troncos, parecidas a las de un elefa
+wmacola triangular y musculosa que cuelga en su retaguardia.
+1Eas Un desbocado oye muy mal, pero su aptitud olfativa comp
+dicha carencia.
+20 COMBATE
+Hay algo en el metal, que hace que el desbocado pierda el control
+Ataca a las criaturas que llevan armaduras de metal, antes que a
+nada-o nadie. Una vez que ha acabado con todos esos objetivos, se
+centra en los que blanden armas de metal. Una vez que todo el
+lo 21 metal cercano ha sido destruido, el desbocado se enseña con las
+estructuras más grandes de la zona, pasando por alto hasta a las
+reno criaturas que le atacan, para dedicarse a demoler una construcción (aunque sí se defiende, una vez que ha perdido más de la mi-
+-neno tad de sus puntos de ataque originales). Sólo tras haber arrasado
+n la todas las estructuras cercanas, finalmente se enfrenta a los héroes
+sin armaduras y los aldeanos.
+Acido (Ex): el ácido que baña las garras de un desbocado no só
+10 lo inflige daño adicional cuando ataca con éxito, también disuelve la armadura de un oponente y sus ropas, volviéndolas inútiles
+durante 1 asalto, a menos que su portador consiga una salvación
+de Reflejos (CD 22). El éxito supone que el equipo afectado se
+puede salvar, lavándolo durante 1 minuto. Esto precisa de una acción de ataque completo y de al menos 1 pinta de agua.
+Daño a armaduras (Ex): los
+dientes de un desbocado pueden en
+ganchar y romper la armadura de un
+oponente. Si el oponente tiene armadura y escudo, se tira 1dé6: Un tiro
+de 1-4 afecta a la armadura y un tiro
+de 5-6 afecta al escudo. Hay que realizar una prueba de presa (bonificador
+de presa +19) siempre que el desbocado ataque con un ataque de mordisco, y se añade cualquier bonificador al tiro del oponente, a la
+armadura o el escudo debido a la
+magia. Si gana el desbocado, la armadura o el escudo afectados, se
+rompen y quedan inutilizables
+Aura de miedo (Ex): toda criatura que sea el objetivo del ataque de
+un desbocado, o que se encuentre a
+30' de dicho objetivo, debe conseguir
+un tiro de salvación de Voluntad (CD
+17) o resultará estremecido. Una cria:
+tura estremecida que aún se encuentre
+a30' del desbocado en su siguiente turno, debe conseguir un segundo tiro
+de salvación de Voluntad (CD 17) pa
+ra evitar resultar asustado (se usa el
+mismo penalizador que estremecido, Debe
+escapar hasta hallarse a más de 30' del radio de este efecto
+Veneno (Ex): la saliva ácida de un desbocado actúa como un
+1atro veneno suave (Fortaleza CD 22) con cada ataque de mordisco que
+nte y consigue. El daño inicial es de 1 punto de daño a la Fuerza, y el
+daño secundario de 1d4 puntos de daño a la Fuerza
+ensa Olfato (Ex): un desbocado puede detectar a los enemigos que
+5e aproxim ¿n.05se esconden, rastreándolos con el olfato

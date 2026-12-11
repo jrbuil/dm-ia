@@ -1,0 +1,87 @@
+Pulverizador
+Constructo Mediano
+Dados de golpe: 3d10 (16 pg
+Iniciativa: +0
+Velocidad: 40
+CA: 21 (+11 natural), toque 10, desprevenido 2:
+Ataques: 2 golpetazos +7 c/c
+Daño: golpetazo 1d6+5
+Frente/Alcance: SxXS/5
+Ataques especiales: — chillido sónico
+Cualidades espec.: rasgos de constructo, vista ciega 40', poco É
+Salvaciones: Fort+1, Ref +1, Vol +0
+Caracteristicas: Fue 21, Des 11, Con-, Int-, Sab 9, Car 4
+Terreno/Clima: subterráneo/cualquiera
+Organización: solitario, pareja, o equipo (3-5)
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 48 DG (Mediano), 9 DG (Grande)
+malmente, el creador da una serie simple de instrucciones al autómata (del tipo de "Quédate en esta zona y ataca a todas las criaturas
+que entren”, "Ataca arodas las
+Criaturas biped as que veas”
+o Tocsel gong y ataca”
+para dirigir su activi:
+dad en su ausencia. ]
+Rasgos de constructo: los autóma-
++ tasson inmunes a
+los efectos enajenadores, de dormir, de muerle y nigrománticos, así como a los vemenos la parálisis, el aturdimiento
+ylaenfermedad, y a cualquier
+. electo que requiera una salva
+tión de Fortaleza, a menos que
+elefecto también funcione en
+objetos No pueden resultar afectados por golpes criticos, daño atenuado,
+dañode característica, ni consunciones de caracteristica o
+energía, ni morir a causa del
+daño masivo. Los autómatas
+nopueden curarse por si mismos, si
+bien pueden ser sanados mediantelareparación. No pueden ser red vividos o resucitados. Poseen visión
+end oscuridad hasta 60.
+Poco fiable (Ex): la consciencia sombría del
+autómata es sólo cuasi real, como la de la creación de un si- SE
+milacro. Debido a esto, a veces el autómata es lento reacsionando ante el entorno que le rodea. Al principio de cada asalto
+enel que el autómata intente actuar, tira 1d20. Con un resultado de
+tomas, actuara nor malmente; de DITO modo, no actuara.
+Martilleador
+Constructo Mediano
+21 (+11 natural), toque 10, desprevenido 21
+golpetazo +10c/c
+golpetazo 2d8+10
+SAS
+able rasgos de constructo, poco fable
+subrerráneo/cualquiera
+solitario, pareja, o equipo (3-5)
+mnguno
+neutral (siempre)
+6-8 DG (Mediano), 9-15 DG (Grande)
+PULVERIZADOR
+Originalmente, los autómatas pulverizadores fueron creados para
+trabaja ren las minas. 5$u chilkido sónico fue diseñado para debilitar la
+piedra, y sus cuñas, para terminarel trabajo de romperla, Gracias a $u
+vista ciega, este constructo es particularmente efectivo bajo tierra.
+Un pulverizador parece una langosta de metal con cuatro patas y
+cuñas afiladas en lugar de pinzas. En vez de cabeza, tiene una abertura redonda en la parte superior del cuerpo, desde la que
+emite sus ataques SONICOS.
+Combate
+Cuando ataca, un pulverizador solitario suele lanzar su
+chillido sónico. Después se
+mueve para utilizar sus
+golpetazos contra cua | a
+quier enemigo que siga
+moviéndose. Los grupos de
+estas criaturas constituyen
+una amenaza formidable so
+bre el campo de batalla, ya
+qué una puede quedarse
+atrás y lanzar su chillido sónico
+cada turno, mientras las
+- Otras se acercan a los
+enemigos.
+Chillido sónico
+(Ex): una vez por asalto
+y como acción estándar, un pulverizado:
+puede lanzar un cono de
+energía sónica de 30' de
+largo. Cualquier cosa a su
+alcance sufre 1d8 puntos de
+daño sónico. Además, cualquier

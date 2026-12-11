@@ -1,0 +1,114 @@
+flechas plateadas, 10 flechas de hierro frío (diferentes paladines semicelestiales pueden tener posesiones distintas).
+CÓMO CREAR UN SEMICELESTIAL
+"Semicelestial” es una plantilla heredada que puede añadirse a cualquier criatura corporal viva con una puntuación mínima de 4 en
+Inteligencia y alineamiento no maligno a la que llamaremos a partir
+de ahora “criatura base”. Ésta utilizará todas las estadísticas y aptitudes
+especiales de la criatura base, con las siguientes excepciones.
+Tipo y tamaño: el tipo de la criatura cambia a “ajeno. No debes
+volver a calcular los DG, el ataque base, las salvaciones, o los puntos
+de golpe de la criatura. El tamaño no cambia. Los semicelestiales son
+normalmente ajenos nativos.
+Velocidad: un semicelestial posee alas emplumadas y podrá volar
+al doble de la velocidad normal de la criatura base (maniobrabilidad
+buena). Si la criatura posee una velocidad voladora, utiliza ésa en su
+lugar.
+CA: la armadura natural mejora en +1. Esto se apila con cualquier
+bonificador a la armadura natural que tenga la criatura base.
+Ataques especiales: los semicelestiales conservan todos los ataques especiales de la criatura base y, además, obtienen las aptitudes
+especiales siguientes:
+Castigar al mal (Sb): 1 vez al día, los semicelestiales pueden efectuar
+un ataque normal cuerpo a cuerpo que inflige tantos puntos de daño
+adicionales como sus DG (para un máximo de 20) a un oponente
+maligno.
+Luz del día (Sb): los semicelestiales pueden utilizar luz del día (como
+el conjuro) como una acción estándar.
+Aptitudes sortílegas: los semicelestiales con una puntuación de 8
+o más en Inteligencia o Sabiduría poseerán dos o más aptitudes sortílegas dependiendo de sus DG, de la siguiente tabla. Las aptitudes son
+acumulativas; un dragón de bronce cría semicelestial (4 DG) puede
+utilizar protección contra el mal y bendecir así como también auxilio divino
+y detectar el mal. Si no se indica lo contrario, cada aptitud podrá ser
+utilizada una vez al día. El nivel de lanzador es igual a los DG de la
+criatura y la CD de la salvación utiliza el bonificador de Carisma.
+Nivel Aptitudes
+1-2 Protección contra el mal 3 al día, bendecir
+3-4 Auxilio divino, detectar el mal
+5-6 Curar heridas graves, neutralizar veneno
+7-8 Castigo divino, quitar enfermedad
+9-10 Disipar el mal
+11-12 Palabra sagrada
+13-14 Aura sagrada 3 al día, sacralizar
+15-16 Hechizar monstruo en grupo
+17-18 Convocar monstruo IX (sólo celestiales)
+19-20 Resurrección
+Cualidades especiales: un semicelestial posee las mismas cualidades especiales que la criatura base, además de las cualidades especiales
+siguientes:
+— Visión en la oscuridad hasta 60.
+— Inmunidad a las enfermedades.
+— Resistencia al ácido 10, a la electricidad 10 y al frío 10.
+— Reducción del daño 5/mágica (si tiene 11 DG o menos) o 10/
+mágica (si tienen 12 DG o más).
+— Las armas naturales de un semicelestial se consideran como
+armas mágicas en lo referente a sobreponerse a la reducción del daño.
+— Resistencia a conjuros igual a los DG de la criatura + 10 (máximo
+— Bonificador racial de +4 a las salvaciones de Fortaleza contra
+veneno.
+Características: incrementa de este modo las poseídas por la cria-
+Habilidades: los semicelestiales obtienen puntos de habilidad
+como ajenos y tiene unos puntos de habilidad igual a (8 + modificador
+de Inteligencia) x (DG + 3). No incluyas los DG por niveles de clase en,
+este cálculo, el semicelestial solamente obtiene puntos de habilidad de,
+ajeno por sus DG raciales, y obtiene la cantidad normal por sus niveles.
+de clase. Trata como habilidades de clase o cláseas las habilidades dela!
+lista de la criatura base y como transcláseas las demás.
+Valor de desafío: 5 DG o menos, igual que la criatura base +1; de
+6 DGa 10 DG, igual que la criatura base +2; 11 DG o más, igual que la
+criatura base +3.
+Alineamiento: cualquiera bueno (siempre) J
+Avance: igual que la criatura base +4. á (
+PERSONAJES SEMICELESTIALES
+Los semicelestiales humanoides suelen poseer una clase de personaje,
+prefiriendo las de bardo, clérigo, guerrero o paladín. A veces, los no!
+humanoides son también clérigos o paladines. Los clérigos semicelestiales sirven a deidades buenas, como Ehlonna, Heironeous, Kord.
+o Pelor.
+La naturaleza mágica de los dragones les permite cruzarse práctica» (
+mente con cualquier criatura. Por regla general, la concepción tiene.
+lugar mientras el dragón ha cambiado su forma, abandonando a conti
+nuación al joven híbrido.
+Los semidragones siempre son más formidables que sus semejantes,
+y su aspecto suele traicionar su naturaleza: escamas, rasgos alargados.
+ojos reptilianos y garras y dientes exagerados. A yeces, incluso poseen:
+alas.
+EJEMPLO DE SEMIDRAGÓN ]
+Este poderoso humanoide tiene la piel negra, cubierta de escamas, garras!
+afiladas y colmillos, y un par de cuernos que se curvan hacia delante por:
+encima de sus ojos. |
+Aquí está un ejemplo de semidragón utilizando a un guerrero humano
+de 42 nivel como criatura base y a un dragón negro como parte no
+humana de la pareja procreadora.
+Semidragón (negro), guerrero humano de 4.* nivel
+Dragón Mediano (humanoide agrandado)
+Iniciativa: +1
+Velocidad: 20' con armadura completa (4 casillas); velocidad base 30
+CA: 24 (+1 Des, +4 natural, +9 armadura completa +1), toque 11,
+desprevenido 23
+Ataque base/Presa: +4/+10
+Ataque: espada de dos hojas de gran calidad +12 c/c (1d8+11/19-20)
+o jabalina +5 a distancia (1d6+6)
+Ataque completo: espada de dos hojas de gran calidad +10 c/c/+10
+distancia (1d6+6)
+Espacio/Alcance; 5/5
+Ataques especiales: arma de aliento
+Cualidades especiales: inmunidad al ácido, dormir y parálisis, visión
+en la oscuridad hasta 60', visión en la penumbra
+Salvaciones: Fort +8, Ref +2, Vol +4
+Características: Fue 22, Des 13, Con 18, Int 10, Sab 12, Car 12
+Habilidades: Avistar +4, Escuchar +3, Intimidar +4, Saltar 4,
+Trepar +5
+Dotes: Ataque poderoso, Combate con dos armas, Competencia con
+arma exótica (espada con dos hojas), Especialización con un arma |
+(espada de dos hojas), Soltura con un arma (espada de dos hojas)
+Voluntad de hierro
+Entorno: llanuras templadas |
+Organización: solitario
+Valor de desafío: 6
+hd a

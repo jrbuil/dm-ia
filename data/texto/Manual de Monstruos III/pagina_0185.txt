@@ -1,0 +1,96 @@
+TRITURAMENTES SOLDADO
+Aberración Grande
+Iniciativa: +4
+Velocidad: 30' (6 casillas)
+CA: 19 (tamaño —1, natural +10) toque 9, desprevenido 19
+Ataque base/Presa: +5/+14
+Ataque: garra +10 c/c (1d8+5 más 1d2 Sab) o garra +10 c/c
+toque (1d2 Sab)
+Ataque completo: 2 garras +10 c/c (1d8+5 más 1d2 Sab) o 2
+garras +10 c/c toque (1d2 Sab)
+Frente/Alcance: 10/10"
+Ataques especiales: daño a la Sabiduría
+Cualidades especiales: gran salto, percibir pensamientos 40,
+transformación, visión en la oscuridad 60'
+Tiros de salvación: Fort +5, Ref +2, Vol +6
+Características: Fue 21, Des 11, Con 17, Int 6,
+Habilidades: Saltar +35
+Dotes: Ataque natural mejorado (garra), Iniciativa mejorada,
+Soltura con un arma (garra)
+Entorno: subterráneo
+Organización: solitario o grupo (2-5)
+Valor de desafío: 4
+Tesoro: no
+Alineamiento: habitualmente legal maligno
+Avance: 8-14 DG (Grande)
+Ajuste de nivel: -
+Protegida por un grueso escudo quitinoso, esta criatura que se
+encuentra ante ti es similar a un cangrejo y posee cuatro patas
+además de dos garras poderosas similares a cuchillas.
+Los soldados trituramentes son el segundo estadio vital de
+la extraña especie de aberraciones llamada trituramentes.
+Poseen cuerpos muy fuertes, parecidos al de un cangrejo y
+poderosas garras afiladas hechas con el residuo quitinoso que
+segregan.
+Los soldados trituramentes comparten la misma estructura
+corporal básica con las larvas. Tienen cuatro gruesas y fuertes
+patas que surgen de su torso achatado, parecidas a las de las
+arañas. Cada criatura posee también 2 garras fuertes que sobresalen de su torso justo detrás de su cuello.
+El contacto con las garras de un soldado trituramentes inflige
+daño a la Sabiduría a las criaturas vivas. El soldado se alimenta
+de esta energía mental y una vez que ha acumulado la suficiente,
+puede construir una crisálida y transformarse en una forma más
+pequeña, pero hábil con la magia, llamada zenzal (ver a continuación). Los soldados trituramentes miden unos 8 de longitud y
+Los soldados trituramentes no hablan, pero comprenden el
+común y el infracomún.
+Combate
+Los soldado trituramentes se lanzan directamente al combate
+cuerpo a cuerpo. Habitualmente se abalanzan contra el enemigo
+más cercano y comienzan a atacarle con sus garras.
+Gran salto (Ex): como una acción de movimiento, un soldado trituramentes puede realizar un gran salto. La criatura
+puede cubrir cualquier distancia hasta la distancia máxima
+indicada por el resultado de su prueba de Saltar, incluso si esa
+distancia excede su velocidad. Cuando utiliza esta aptitud, un
+soldado trituramentes calcula las distancias para realizar saltos
+de longitud y saltos de altura como si estuviera haciendo con
+carrera un salto de longitud o un salto de altura (un soldado
+trituramentes típico cubre una distancia media de unos 45' con
+exactitud).
+Percibir pensamientos (Sb): al igual que las larvas, un soldado trituramentes es sensible a los pensamientos que emanan
+de las criaturas vivientes. La aptitud de percibir pensamientos
+de un guerrero trituramentes tiene un alcance de 40,”
+Daño a la Sabiduría (Sb): cada vez que un soldado trituramentes impacta a una criatura viva con su ataque de tentáculo
+inflige puntos de daño así como 1d2 puntos de Sabiduría. Un
+soldado trituramentes también puede utilizar el tentáculo para
+hacer un ataque de toque. Si tiene éxito, el ataque de toque no
+inflige puntos de daño pero sigue infligiendo 1d2 puntos de
+daño a la Sabiduría.
+Si un guerrero trituramentes apresa a un oponente, ese oponente sufre 1d2 puntos adicionales de daño a la Sabiduría al
+comienzo de cada turno del soldado.
+Por cada punto de daño a la Sabiduría que inflija, el soldado
+trituramentes cura 2 puntos de golpe. Si un soldado ya tiene el
+máximo de sus puntos de golpe totales, obtiene 2 puntos de golpe
+temporales por cada punto de daño a la Sabiduría que inflija.
+Estos puntos de golpe temporales tienen una duración máxima
+de 1 hora.
+Transformación (Ex): una vez que un soldado trituramentes se ha alimentado con suficiente energía mental, puede construir un capullo y transformarse en un zenzal trituramentes.
+Un soldado debe infligir 80 puntos de daño a la Sabiduría antes
+de que pueda construir su crisálida. Construir una crisálida
+requiere una semana de trabajo. Una vez que la crisálida está
+completa, un soldado debe permanecer dentro de ella durante
+un mes. Al final del mes, emerge de la crisálida como un zenzal
+trituramentes.
+La crisálida de un soldado trituramentes tiene una dureza
+5 y 90 puntos de golpe (cada crisálida tiene 6” de grosor y 15
+puntos de golpe por cada pulgada de grosor). La resina endurecida de una crisálida es de un color rosa pálido. Un soldado
+dentro de la crisálida está indefenso y muere si la crisálida es
+destruida.
+Habilidades: un soldado trituramentes tiene un bonificador
+racial +20 a las pruebas de Saltar.
+LOS TRITURAMENTES
+EN EBERRON
+Las larvas, soldados y zenzal trituramentes cazan a las comunidades humanoides en las cavernas de Khyber. Si una comunidad de
+trituramentes está suficientemente cerca de la superficie, soldados trituramentes (acompañados por un zenzal) se aventurarán
+de vez en cuando a la superficie en busca de presas, guardando
+suficiente de lo que hayan conseguido para las hambrientas
+larvas de trituramentes que han dejado.

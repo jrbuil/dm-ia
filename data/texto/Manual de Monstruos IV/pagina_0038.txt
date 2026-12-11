@@ -1,0 +1,111 @@
+Esta criatura parece ser una planta con forma humanoide, del tamaño
+aproximado de un ogro. Reluciente a causa de la pegajosa resina que la
+cubre, su cuerpo presenta retorcidas púas portoda su superficie, asícomo
+un par de retorcidas lianas tentaculares que sobresalen de sus caderas.
+BREZVEX VD 6
+Planta Grande normalmente NM
+Inic +0; Sentidos visión en la penumbra; Avistar +7, Escuchar +7
+Idiomas común, silvano
+CA 19, toque 9, desprevenido 19 (-1 tamaño, +10 natural)
+pg 68 (8 DG); RD 5/cortante
+Inmune inmunidades de planta
+Debilidades vulnerabilidad al fuego
+Vel 30' (6 casillas); zancada forestal mejorada
+C/C 2 puños espinosos +12 cada uno (2d6+7 más clavar espinas)
+Espacio 10'; Alcance 10'
+Atq base +6; Prs +17
+Opciones de ataque Ataque poderoso, clavar espinas
+Acciones especiales enmarañar
+Características Fue 25, Des 10, Con 19, Int 11, Sab 12, Car 11
+CE rasgos de planta
+Dotes Ataque natural mejorado (puño espinoso), Ataque
+poderoso, Voluntad de hierro
+Habilidades Avistar +7, Esconderse +1, Escuchar +7,
+Supervivencia +6
+*Un brezvex dispone de un bonificador +16 racial a las
+pruebas de Esconderse realizadas en zonas boscosas.
+Avance 9-12 (Grande); 13-25 DG (Enorme) o por clase de
+personaje; Clase predilecta: druida; ver texto
+Zancada forestal mejorada (Ex): un brezvex puede moverse por
+cualquier tipo de maleza (como espinos naturales, zarzas,
+sotobosque y zonas similares) a su velocidad normal y sin
+sufrir daño ni ningún otro impedimento. Además, los espinos,
+zarzas y maleza que hayan sido manipulados mágicamente no
+impedirán su movimiento ni le afectarán de ninguna forma.
+Clavar espinas (Sb): el puño espinoso de un brezvex causa daño
+perforante, además de contundente.
+Cada vez que un brezvex golpee con su puño espinoso,
+algunas de las púas se partirán y quedarán clavadas en su
+rival. Como acción rápida, el brezvex puede hacer que las
+espinas clavadas se retuerzan y hundan más en la carne de su
+víctima, causándole 3d6 puntos de daño perforante; se puede
+aplicar la reducción de daño de la criatura, si es relevante.
+El objetivo de esta aptitud debe estar a 100” o menos del
+brezvex, que a su vez debe disponer de una línea de efecto
+despejada hacia él. Una criatura puede sacarse las espinas
+mediante una acción estándar.
+Enmarañar (Sb): igual que el conjuro homónimo; a voluntad; CD
+Esta aptitud afecta a un área de 60' de radio alrededor del
+brezvex y dura 1 asalto. La CD del TS se basa en Constitución.
+Un brezvex es una criatura vegetal muy agresiva, que acecha en
+bosques antiguos, densos pantanos y demás zonas de abundante
+vida vegetal. Los brezvex son capaces de controlar a las plantas,
+pudiendo enmarañar a sus rivales en ellas, o atravesarlos con afiladas espinas que cobran vida para perforar su carne. Estas criaturas
+| suelen recibir el nombre de “ogros verdes”.
+ESTRATEGIAS Y TÁCTICAS
+Dado que existen muy pocas de estas criaturas, los brezvex están
+muy preocupados por su propia supervivencia y bienestar. Desean
+repoblar las densas zonas de bosques con su descendencia, para
+después mudarse a otras regiones para seguir expandiendo sus
+zonas de influencia.
+Cuando se encuentren con otros seres, los brezvex tratarán
+de evaluar el nivel de amenaza que representan desde un escondite seguro. Se mostrarán especialmente cautos con cualquier
+extraño que disponga de alguna fuente obvia para crear fuego.
+Lo normal es que sólo ataquen abiertamente a aquellas criaturas
+que parezcan más débiles que ellos, siempre por sorpresa. Un
+brezvex empieza el combate enmarañando a sus rivales, para después acercarse a distancia de cuerpo a cuerpo (ya que no resulta
+afectado por su propia aptitud de enmarañar). Cuando se enfrente
+a un enemigo poderoso, el brezvex tratará de ganar tiempo para
+que lleguen otros en su ayuda; primero intentará amedrentarlo
+(normalmente, mintiendo sobre el número de sus aliados) y si
+eso falla, pasará a las lisonjas zalameras. El combate abierto será
+su último recurso.
+Los brezvex odian a los ents (un sentimiento mutuo, por otra
+parte) y los atacarán nada más verlos. Consideran que los ents son
+su mayor enemigo en su lucha por controlar las zonas boscosas, y
+tratarán de exterminar a sus parientes vegetales siempre que les
+sea posible. Como siempre, lo harán desde una posición de fuerza,
+reuniéndose en gran número antes de realizar el asalto.
+ENCUENTROS DE EJEMPLO
+Los brezvex prefieren la compañía de los suyos, moviéndose en
+grupos de entre dos y cuatro criaturas que migran de una zona
+boscosa a otra, extendiendo sus simientes allá donde vayan. Los
+especímenes más poderosos pueden viajar solos, sobre todo si
+se dedican a las artes druídicas. Los druidas brezvex malignos
+patrullan sus territorios de forma agresiva, expulsando o matando
+a cualquier criatura no vegetal.
+Individuo (NE 6): un brezvex solitario se oculta en un bosquecillo cercano a un lugar de acampada frecuentado por los viajeros.
+Esperará pacientemente a que la compañía de aventureros se
+prepare para pasar la noche. Después se acercará al campamento
+y atacará al personaje dormido más cercano, empleando su apti-
+CONOCIMIENTO SOBRE LOS BREZVEX
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los brezvex. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores.
+Una prueba de Saber (Naturaleza) contra CD 26 identificará a un
+brezvex en su etapa inmadura.
+Debido al origen extraplanario de estos seres también se pueden
+emplear pruebas de Saber (los Planos), pero todas las CD aumentarán en 5 puntos.
+Saber (Naturaleza)
+CD Resultado
+16 Esta criatura es un brezvex, un malévolo ser vegetal. Este
+resultado revela todos los rasgos de planta.
+21 Un brezvex es capaz de controlar las plantas cercanas,
+haciendo que apresen e inmovilicen a sus enemigos.
+26 Los golpes de un brezvex clavan espinas en su víctima.
+Estas púas pueden cobrar vida y clavarse aún más en la
+carne, causando heridas terribles.
+31 Un brezvex pasa los dos primeros años de su vida en
+estado inerte, similar a una planta normal. En ese tiempo,
+puede ser arrancado y quemado con total facilidad.

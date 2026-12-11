@@ -1,0 +1,127 @@
+TABLA 3-19: TRAMPAS ALEATORIAS VD 1-3
+de Trampa , vD
+01-02 Alambre de púas cruzando el corredor EE
+03-05 Descarga de dardos 1
+06-07 Pomo de puerta embadurnado con veneno de contacto 1 l
+08-10 Trampa de aguja envenenada 1 4
+11-12 Trampa de bloque oscilante 1 ¿
+13-14 Trampa de dardo envenenado 1 j
+15-17 Trampa de flecha simple 1 le
+18-20 Trampa de foso oculto 1 pl
+21-23 Trampa de foso profundo. .... 1
+24-26 Trampa de hoja en el muro 1
+27-29 Trampa de hoja segadora 1
+30-32 Trampa de lanza 1
+33-35 Trampa de rastrillo 1
+36-38 Trampa de roca rodante 1
+¡39-40 Cadena de derribo 2
++ 41-43 Caja de moho marrón 2 4
+44-46 Ladrillos desde el techo PT,
+47-49 Trampa de aguja envenenada 2 j
+50-52 Trampa de foso 2 ,
+53-55 Trampa de foso con estacas 2
+56-58 Trampa de foso muy oculto 2
+59-61 Trampa de foso oculto 2
+62-64 Trampa de infligir heridas leves 2
+65-67 Trampa de jabalina 2
+68-70 Trampa de manos ardientes 2
+71-72 Trampa de red grande 2
+73-74 Bloques de roca desde el techo 3
+75-76 Péndulo en el techo 3
+77-19 Salva de agujas , 3
+80-81 Trampa de flecha ácida de Melf 3
+82-83 Trampa de flecha envenenada ,
+84 Trampa de foso 3
+85:37 Trampa de foso.con estacas ; iS
+88-90 Trampa de foso oculto 3
+91-93 Trampa de fuego ; <p
+94-96 Trampa de manos ardientes 3 ¿
+97-98 Trampa de perdición prolongado E Ll
+99-100 Trampa de toque de necrófago 3 4
+TABLA 3—20: TRAMPAS ALEATORIAS VD 4-6
+d%e Trampa , vD
+01-02 Desplome de columna 4
+03-05 Glifo. custodio (explosión) 4
+06-08 Habitación inundable 4
+09-11 Trampa de dardo envenado 4
+12-14 Trampa de foso 4
+CEISAZ Trampa de foso con estacas. 4
+¿ 18-20 Trampa de foso de boca ancha con estacas 4
+21-23 Trampa de foso. oculto 4
+24-25 Trampa de guadaña en el muro 4
+26-28 Trampa de impronta de la serpiente sepia 4
+29-30 Trampa de lanzar maldición 4
+31-32 Trampa de. rayo relampagueante 4
+33-35 Descarga de dardos 5
+36-37 Estatua móvil asesina_____ 5
+on y los recortables que hay al final de este libro para jugar.una aventura
+¿con miniaturas, a
+Cuando crees una aventura, identifica cada área de encuentro.con un nú-
+Lmero (y márcalo en el mapa donde corresponda). Estos números no se co-
++rresponden necesariamente con el orden en el que los personajes visitarán
+llas áreas de encuentro, sino que te servirán para saber dónde están los per-
+¿sonajes y hacia dónde se dirigen. Cada una de las áreas de encuentro en esta
+ayentura de ejemplo puede simularse usando una parte del dungeon de |
+ejemplo que hay al dorso del tablero de batalla que viene en este libro, ¿
+Muro con estacas envenenadas |
+41-42.._Pomo de puerta embadurnado con veneno de contacto 5. |
+43-44 Trampa de asesino fantasmal AA
+45-47 Trampa de hola de fuego 54
++ 48-50 Trampa de desplome 5
+4 54-56 Trampa de foso con estacas 5
+57-59 Trampa de foso.con estacas (80' de profundidad) 5
+60-62 Trampa de foso oculto a
+4 63-65 Trampa de fuego OR A
+1 66-67 Trampa de inundación EN
+68-69 Trampa de vapor de polvo de ungol ri ES
+70-72 Bloques con estacas desde el techo 6
+73-75 _Cuchillas giratorias envenenadas _______£_4
+76-78 Descarga de lanzas 0
+79-81 Glifo custodio (explosión) 6
++ 82-84 Habitación comprimidora 6
+85-86 Muro desplomable 6
+2 87-89 Trampa de descarga flamíigera 6H!
+4 90-92 Trampa de flecha de draco 6
+| 93-95 Trampa de foso con estacas (100' de profundidad) 6
+96-98 Trampa de foso de boca ancha OE.
+99-100 Trampa de rayo relampagueante 61
+d% Trampa a
+01-03 Cerradura cubierta con bilis de dragón E]
+04-06 Descarga de dardos de sangreverde____________Lk
+07-10 Habitación llena de agua FO]
+11-13 Trampa de barrera de cuchillas AA
+14-17 Trampa de bruma ácida A
+18-20 Trampa de convocar monstruo VI E 7
+21-23 Trampa de efluvios somarreros MEA
+24-26 Trampa de foso muy oculto A
+27-30 Trampa de relámpago zigzagueante 7
+31-33 Trampa de tentáculos negros de Evard LL d%
+34-36 Muro con guadañas con hoja mortal 8
+37-39 Trampa de destrucción 8
+40-42 Trampa de flecha ácida de Melf 3
+43-45 Trampa de foso muy. oculto. 8
+46-49 Trampa de invertir gravedad 8
+50-52... Trampa de palabra.del.caos. 8
+53-55 Trampa de palabra de poder aturdidor 8
+56-58... Trampa de rociada prismática...—. 3
+59-61 Trampa de terremoto 8
+62-65____._ Trampa de vapor de bruma de la demencia 8
+66-68 Techo aplastante 9
+69-71... Tirador untado con veneno de contacto 9
+72-74 Trampa de foso de boca ancha 9
+75-17 Trampa de foso de boca ancha con estacas envenenadas 9
+78-80 Trampa de nube incendiaria 9
+81-84. Habitación aplastante——— 10
+85-88 Trampa de paredes aplastantes 10
+89-91 Trampa. de consumir energía 10
+92-94 Trampa de jaula de fuerza y convocar monstruo VI! 10
+95-97 Trampa de foso con estacas envenenadas 10
+98-100 Trampa de lamento de la banshee TO
+Texto sombreado; los ejemplos incluyen textos sombreados, que
+los que debes leera los jugadores. El texto sombreado indica todo aquello
+¡que los P]s ven a primera vista al entrar en una zona (y. poro tanto, para]
+el que hace el mapa. es muy práctico). No incluye todo aquello que está.es-/
+¿condido, como las trampas, los monstruos o los objetos que están fuera de].
+La línea de visión de los. PJs,. ———— A
+| Notienes por qué poner estos textos sombreados en tus notas, pero ase-
+|gúrate de tenera mano lo que necesites para describir el área de forma rápida e interesante. Asegúrate de no incluir descripciones de cosas que los

@@ -1,0 +1,112 @@
+Prolongar convocación: a partir de 3;' nivel, todos los conjuros pertenecientes a la subescuela de convocación que sean ejecutados por el taumaturgo,
+verán doblada su duración, como si se les hubiera aplicado la dote. Prolongar
+conjuro, aunque el nivel de dichos sortilegios no cambiará. Esta aptitud se apila con el efecto de la dote mencionada (que sí modifica el nivel de los conjuros)...
+Conjuración contingente: un taumaturgo de 4” nivel es capaz de pre- ]
+| parar conjuros de convocación o llamada con antelación, para que tengan 1
+¿efecto en un momento determinado, Esto funciona tal y como se describe |
+Len el conjuro de contingencia, incluyendo el hecho de que el personaje. de- 1
+¿be lanzar el sortilegio de antemano. El conjuro se ejecutará instantánea- |
+¡mente cuando tenga lugar la situación desencadenante. Por ejemplo, un |
+¿faumaturgo podría valerse de esta aptitud para convocar a un diablo pun-
+¿zante, la próxima vez que seaatacado, o llamara un eladrín ghaele para que
+actúe como mensajero en caso de que el rey caiga enfermo.
+Las condiciones requeridas para desatar el efecto del sortilegio deben
+ser precisas, aunque pueden ser generales. La conjuración contingente
+puede Jlegar a fallar al desencadenarse si se formulan unas condiciones
+¡complicadas o enrevesadas. El sortilegio de conjuración tendrá lugar ba-1
+¡sándose solamente en las condiciones estipuladas, independientemente |.
+¿de si el taumaturgo quiere o no, aunque la mayor parte de las conjuracio-,
+nes pueden deshacerse de la forma habitual. Un taumaturgo no puede te- |
+ner activa más de una conjuración contingente al mismo tiempo.
+Allegado planario: un taumaturgo de S* nivel puede utilizar cualquiera de los conjuros de aliado de los planos para llamar a un ser que actuará como allegado suyo. La criatura llamada servirá con lealtad y diligencia,
+siempre y cuando el personaje siga actuando en pro de una causa que sea
+¡importante para ella. Por ejemplo, un taumaturgo de 5; nivel podría valer-
+¡se de aliado de los planos para llamar a un eladrín bralani y que actúe como
+¿su allegado. Mientras el personaje emprenda misiones y búsquedas para
+¿combatir el mal y apoyar la causa del bien, el eladrín le servirá con lealtad,
+¡Para llamar a un allegado planario, el taumaturgo debe ejecutar el conjuro
+¡adecuado, pagando el coste en PX con normalidad, Para convencer a una
+¡criatura con el fin de que sirva como allegado, hace falta una ofrenda de
+11.000 poX los DG de dicha criatura, y no puede emplearse la aptitud de
+aliado mejorado, que posee esta clase, para reducir o eliminar este coste. El
+allegado planario no puede tener más DG que el personaje, y. su NEP tampoco puede ser más elevado que el nivel de personaje del taumaturgo —2.
+Un eladrín bralani tiene un NEP de 11 (6 DG y un ajuste de nivel de +5),.,
+de modo que podría servir como allegado planario de un clérigo de 8! ni-|
+vel /taumaturgo de 5* (nivel de personaje de 13;). J
+Un taumaturgo no puede tener más de un allegado planario al mismo;
+tiempo, pero podrá seguir realizando tratos. con normalidad con otros seres
+convocados, Un allegado planario reemplazará a otro normal que ya posea el
+taumaturgo, si es que tiene alguno gracias.a la dote Liderazgo (página 106).
+TEÚRGO MÍSTICO
+Desdibujándose entre los límites de lo arcano y lo divino, el poder de los teúrgos
+¿Iísticos proviene en igual medida de fuentes divinas y de viejos libros, Aunque
+Lla mayor parte de los lanzadores de conjuros escoge una senda de poder mágico,
+¿los miembros de esta clase recorren los. dos caminos al mismo tiempo, dominando simultáneamente los conjuros típicos de los clérigos y los magos.
+Los teúrgos místicos tienen asu disposición un incomparable abanico de
+conjuros y, con tiempo, pueden ejecutar casi cualquier sortilegio del Manual
+TABLA 6-17: EL TEÚRGO MÍSTICO
+Ataque Salv. Salv.  Salv.
+Nivel base Fort Ref Vol  Conjuros- diarios
+Te +0 +0 +0 +2 +l nivel en una clase lanzadora de conjl
+2 +1 +0 +0 +3 +1 nivelen una clase lanzadora de conjl
+3 +1 +1 +1 +3 +] nivel en una clase lanzadora de conjt
+4; +2 +1 +1 +4.—+1-nivel en-una clase lanzadora de conju
+33 +2 +1 +1 +4 +l nivel en una clase lanzadora de conjl
+62 +3 +2 +2 +5-—+I-nivel.en-una-clase lanzadora de conji
+de +3 +2 +2 +5 +l nivel en una clase lanzadora de conjl
+32 +4 +2 +2 +6. +1-nivel.en una clase lanzadora de conju
+95 +4 +3 +3 +6 +1l nivel en una clase lanzadora de conjt
+102 +5 +3 +3 +7 +1 nivelen una-claselanzadora de conjur
+del jugador. Apesar de que un teúrgo no cuenta con el avance inintermmpi]
+do de conjuros del que dispone un clérigo, un mago o un hechicero, com-|
+pensa esta carencia con la versatilidad. A menudo, los teúrgos místicos se ob-|.
+sesionan con el conocimiento mágico, y viajarían hasta el fin del mundo con. |
+¿tal de aprender algún secreto arcano nuevo o elevar su comprensión divina.
+4. Dado que un teúrgo es.capaz de ejecutar tanto conjuros arcanos como divinos, todos los miembros de esta clase son personajes multiclase, siendo las op-
+| ciones más comunes los clérigos/hechiceros y los clérigos/magos. Los más raros son los druidas/hechiceros, y apenas se ha oído hablar de druidas/magos. .
+Los teúrgos místicos suelen estar fascinados por la magia, indepen-|
+¿dientemente de la forma que ésta adopte. Siempre yan tras la pista de algún objeto mágico de gran poder o de nuevos conjuros arcanos..Los.te-.
+úrgos que adoran a algún dios, emplean el poder de sus sortilegios para
+fomentar la causa de su deidad.
+id A
+Dado de golpe: d4. a
+Prerrequisitos smlee
+lara convertirse en teúrgo místico, un personaje ha de reunir las siguien- +
+g p j gu
+¿tes características: A 0
+y Habilidades: Saber (arcano) 6 rangos, Saber (religión) 6 rangos.
+Conjuros: aptitud para lanzar conjuros divinos. y arcanos de 2: nivel. ,
+Habilidades de clase Eu
+Las habilidades de clase del teúrgo místico (y la característica. clave de ca,
+da una).son; Artesanía (Int), Averiguar intenciones (Sab), Concentración :
+(Con), Conocimiento de conjuros (Int), Descifrar escritura (Int) Oficio,
+(Sab), Saber (arcano). (Int) y Saber (religión) (Int). Consulta el capítulo 4,
+¿del Manual del jugador para las descripciones delas habilidades. — +.
+Puntos de habilidad en cada nivel: 2 + modificador de Int.
+Rasgos de clase .3 a
+Estos son los rasgos de la clase de prestigio teúrgo místico, |
+Competencia con.armas y armaduras: los teúrgos místicos no ad-,
+quieren ninguna competencia con armas ni armaduras. e 4
+Conjuros diarios: cuando adquiere un nuevo nivel de teúrgo místico, el personaje gana nuevos conjuros diarios, como si también hubiese
+adquirido un nivel en una clase lanzadora de conjuros arcanos, a la que
+perteneciese antes de adoptar esta clase de prestigio, y en una clase lanzadora de conjuros divinos, de la que también hubiese formado parte an-
+.tes de adoptar esta clase. No obstante, no obtendrá ningún otro de los be-
+¿neficios que habría ganado un personaje de estas clases (dotes
+metamáticas o de creación de objetos adicionales, aptitudes de bardo o de
+asesino, etc.). Básicamente, esto significa que sumará su nivel de teúrgo
+místico alos niveles de otras dos clases lanzadoras de conjuros (una de arcanos y otra de divinos) a las que perteneciese antes de convertirse en teúrgo, a la hora de calcular sus conjuros diarios y su nivel de lanzador.
+Por ejemplo, un clérigo de 3: nivel/mago de 3:" nivel que adopte un nivel como teúrgo místico, tendrá acceso a los mismos conjuros que un clérigo y un mago de 4” nivel, pero seguirá expulsando muertos vivientes como
+un clérigo de 3." nivel, y su familiar de mago no ganará nuevas aptitudes,
+Siun personaje ha pertenecido a más de una clase lanzadora de conjuros ar- |
+canos o diyinos, antes de convertirse en teúrgo, tiene que decidir a cuál de ellas
+añade cada nivel de teúrgo místico a efectos de calcular sus conjuros diarios.
+ros arcanos existente/+1 nivel en una clase lanzadora de conjuros divinos existente
+¡ros arcanos existente/+1-nivel.en-una-clase lanzadora de conjuros divinos existente
+iros arcanos existente/+1 nivel en una clase lanzadora de conjuros divinos existente '
+ros arcanos existente/+1 nivel en-una claselanzadora de conjuros divinos existente
+ros arcanos existente/+1 nivel:en una clase lanzadora de conjuros divinos existente |
+ros arcanos existente/+1 nivel en-una-clase lanzadora-de conjuros divinos existente,
+ros arcanos existente/+1 nivel en una clase lanzadora de conjuros divinos existente +
+ros arcanos existente/+1 nivel en-una clase lanzadora de conjuros divinos- existente
+ros arcanos existente/+1 nivel en una clase lanzadora de conjuros divinos existente.
+os arcanos existente/+1 nivel en- una clase lanzadora-de conjuros divinos-existente.

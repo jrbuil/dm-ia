@@ -1,0 +1,94 @@
+Casos individuales
+Incluso en algunos casos en los que varios personajes intentan
+llevara cabo la misma acción, cada uno de ellos teniendo éxito o
+fallando pruebas distintas, éstos pueden ayudarse mutuamente,
+Ofreciendo consejo, guía o simplemente dando ejemplo, un personaje puede compartir de manera eficaz parte de su propia pericia
+con sus compañeros. No obstante, esto tiene un precio, ya quesu
+concentración se divide entre varias tareas (y por lo tanto no es
+tan competente en el trabajo como lo sería de manera habitual).
+Un personaje con 5 o más rangos en una habilidad y que lleve
+a cabo una tarea utilizando ésta puede aceptar voluntariamente
+un penalizador de —4 a la prueba para conceder un bonificador
+de circunstancia de +2 a las de esa misma habilidad que realicen
+los aliados que se hallen cerca y se dediquen al mismo quehacer.
+Por ejemplo, Liddala pícara de 2." nivel puede ayudara sus aliados
+a deslizarse a través de un dungeon. Aceptando un penalizador
+de -4 a sus pruebas de Esconderse y Moverse en silencio, Lidda
+proporciona un bonificador de circunstancia de +2 a Jozan,
+Tordek y Mialee en esas mismas pruebas. Aunque la pícara no es
+tan silenciosa ni se esconde tan bien como es habitual en ella, el
+grupo en conjunto es más sigiloso de lo que sería sin su ayuda.
+Aniveles superiores, un personaje puede brindar más ayuda,
+pero a un coste aún mayor. Uno con 15 o más rangos en una
+habilidad puede aceptar un penalizador de-10 ala prueba para
+proporcionar un bonificador de circunstancia de +5 a las de esa
+misma habilidad que realicen los aliados que se dediquen a la
+misma tarea y se hallen cerca.
+Para obtener el bonificador, un aliado debe estara 30'0 menos
+deti, y debéis poder veros y oíros mutuamente. Siguiendo con el
+ejemplo anterior, si Lidda fuera invisible, no podría conceder el
+bonificadora ningún personaje que no pudiera verla; si Mialee
+fuera la que estuviese invisible, Lidda no podría proporcionárselo a menos que fuera capaz de ver criaturas invisibles (si bien
+aún podría ofrecerlo a los otros personajes).
+Por regla general, únicamente las siguientes habilidades son
+susceptibles de recibir ayuda de esta manera: Artesanía, Buscar,
+Diplomacia, Engañar, Equilibrio, Escapismo, Esconderse, Montar,
+Moverse sigilosamente, Nadar, Supervivencia, Trato conanimales
+y Trepar. En circunstancias especiales, el DM podría decidir que
+otras habilidades pueden beneficiarse de esta ayuda, o que, por
+el contrario, los personajes no pueden hacerla servir ni siquiera
+cuando utilicen las anteriormente indicadas.
+Cooperación
+El Manual del jugador describe cómo un personaje puede ayudar
+a0tro atener éxito contribuyendo con una prueba de habilidad
+del mismo tipo; si el primero de ellos supera una prueba a CD 10,
+proporciona un bonificador de circunstancia de +2 a la prueba
+de esa misma habilidad del segundo (ver páginas 65 y 66 del
+Manual del jugador). Este apartado amplía esa regla permitiendo
+que personajes más habilidosos concedan una mayor ayuda.
+Cuando un personaje con 5 o más rangos en una habilidal
+utiliza la acción de cooperación para ayudar en la pruebad
+habilidad de otro personaje, puede proporcionar un bonificadi
+mayoral descrito en el Manual del jugador. Por cada 10 puntos
+encima de 10 que obtenga en su prueba el ayudante, el bonil
+de circunstancia aumenta en 1. De esta manera, un resultado
+10-19 proporcionaría un bonificador de +2 (de la forma habit
+uno de 20-29, un bonificador de +3; uno de 30-39, un boni
+dor de +4; etc (para calcular de manera rápida el bonificadord
+circunstancia, simplemente divide el resultado de la pruebadé
+ayudante entre 10, redondeando hacia abajo, y súmale 1).
+Este bonif superiorsóloestá disponible para aquelloscol
+resque tengan 50 másrangosenla habilidad utilizada. Únicam
+los personajes experimentados poseenla suficiente capacidadpas
+proporcionar la ayuda adicional que esta regla ofrece.
+A decisión del DM, estaregla también podría ampliarseautilza
+la acción de cooperación en combate para mejorar la tirad
+ataque o la CA de un aliado. Cualquier personaje con un ata
+base de +5 o mayor puede proporcionar un mayor bonificadoré
+la tirada de ataque oa la CA de un aliado, tal y como se ha desc
+anteriormente. Esta regla recompensa la táctica utilizada pa
+los combatientes experimentados de ayudarse mutuamente:
+una lucha (a menudo la mejor opción cuando se enfrentanaW
+monstruo con una CA o un ataque base extremadamente altos)
+Sinergia de habilidades
+Además de ayudar a las pruebas de habilidad propia deu
+personaje, las sinergias de habilidades también pueden utili
+paraasistira las delos aliados. Un personaje con 50 másra
+enuna habilidad que proporcione un bonificadoraotradel
+ayudar en la habilidad que normalmente recibiría ete
+cador. Por ejemplo, Soveliss el explorador de 22 nivel
+realizar una prueba de Trato con animales para ayudara
++2 a las pruebas de Montar por sinergia. Consulta la tabla4$
+sinergia de habilidades, pág. 66 del Manual del jugador.
+Las reglas habituales de cooperación se siguen aplicando.
+ejemplo, incluso si Krusk el bárbaro tuviera 5 rangos en Tri
+con animales, no podría utilizarla para ayudar en la prueba
+empatía salvaje de Vadania la druida, ya que éste no puederea
+pruebas de esta aptitud. Algunas combinaciones pueden result
+difíciles de imaginar, pero el DM debería permitir cualquis
+cooperación sinérgica que parezca razonable. Por ejemplo,
+parecer extraño a primera vista que Mialee usara Conocimient
+de conjuros para ayudar a Lidda en su prueba de Usar obj
+mágico para leer un pergamino, hasta que te imaginasalan
+asomándose por encima del hombro de la pícara, ayudánd
+tratar de comprender las palabras más difíciles.

@@ -1,0 +1,113 @@
+— Herir
+— Miedo
+— Mirada
+— Parálisis
+— Pisotear
+— Psiónicos
+— Rasgadura
+— Rayo
+— Rugido
+— Veneno
+La mayoría de estos ataques especiales te los describimos de forma detallada en
+el Capítulo 7: glosario. Una serie de monstruos poseen ataques especiales insólitos
+que son menos frecuentes (por ejemplo, los ataques de explosión mental y extracción
+del azotamentes). Por lo general, bastan uno o dos ataques especiales para cada
+monstruo, habitualmente los monstruos no tienen la oportunidad de utilizar más
+de un par de aptitudes especiales en un único encuentro, por lo que crear una gran
+cantidad de ataques especiales sencillamente hace al monstruo más difícil de jugar.
+Cada ataque especial debería incluir el tipo de TS que permite el ataque (si
+es posible uno) y la CD de la salvación. El tipo de TS depende de la naturaleza
+del ataque, de la manera siguiente:
+—LosTS de Fortaleza se aplican a los ataques contra la vitalidad del defensor: veneno, magia que causa la muerte instantánea, consunción de niveles, o
+magia que causa una transformación fisica.
+— Los TS de Reflejos se aplican a los ataques en masa tales como la bola de
+fuego de un mago o el daño que produce un arma de aliento.
+— Los TS de Voluntad se aplican a la influencia y dominación mental así
+como a cualquier efecto mágico que no entre en ninguna de las dos categorías
+anteriores.
+Cómo calcular las CD de los TS
+La fórmula para las CD es: 10 + 1/2 de los DG de la criatura + el modificador
+de la puntuación de característica relevante, La puntuación de característica
+releyante depende del tipo de ataque, según explicamos a continuación:
+Fuerza: cualquier aplicación de fuerza, aplastamiento, ligadura, o constricción. Ejemplo: pisotear.
+Destreza: movimiento, restricciones al movimiento, ser alcanzado por
+un proyectil, enmarañamiento. Ejemplo: enmarañar,
+Constitución: casi cualquier cosa que provenga del cuerpo de la criatura,
+como veneno o armas de aliento. Ejemplos: armas de aliento, veneno.
+Inteligencia: habitualmente no se utiliza para calcular CD para los ataques especiales de monstruos. Usos posibles: efectos de ilusión.
+Sabiduría: habitualmente no se utiliza para calcular CD para los ataques
+especiales de monstruos. Usos posibles: efectos mentales o de percepción
+(excepto hechizos y compulsiones; consulta Carisma).
+Carisma: utiliza el Carisma para cualquier cosa que enfrente la voluntad de
+la criatura contra un oponente: ataques de mirada, hechizos, compulsiones, o
+TRAS LA PANTALLA: RESISTENCIA A CONJUROS
+(RC) Y REDUCCIÓN DEL DAÑO (RD)
+Demasiada RC o RD pueden hacer que un monstruo sea virtualmente
+invencible para el VD que tienes como objetivo. Demasiado poco, y daría lo
+mismo que el monstruo no tuviera nada de nada, ya que cualquier personaje
+tendrá el nivel de lanzador o el armamento mágico necesario para penetrar
+las defensas de la criatura.
+RC: si escoges proporcionarle esta aptitud a tu monstruo, probablemente
+querrás fijar la cifra de la resistencia de forma que sea igual al VD de la criatura + 11. Eso significa que un personaje de un nivel igual al de la criatura
+tendrá un 50% de oportunidades de superar la RC del monstruo (sin contar
+con la dote de Conjuros penetrantes). Por ejemplo, un personaje de 12. nivel
+tiene una probabilidad del 50% de superar una RC 23, por lo que 23 es una
+buena cifra de RC para una criatura de VD 12.
+Puedes necesitar ajustar la cifra de la RC de una criatura una vez hayas
+fijado el VD de un monstruo.
+Si quieres una criatura con una mayor resistencia a la magia, eleva la RC del
+monstruo por encima de VD + 11. Para una resistencia menor, rebaja la RC. Por
+consunción de energía. El modificador de Carisma de la criatura afecta la CD de
+la salvación para cualquier aptitud sortílega que tenga (sin importar la forma).
+Utiliza también el Carisma para cualquier CD que normalmente debería basarse en una puntuación de característica que no tenga la criatura,
+Por ejemplo, los muertos vivientes no tienen puntuación de Constitución,
+así que cualquier ataque de veneno que tengan debería utilizar su Carisma
+para determinar la CD de la salvación.
+CUALIDADES ESPECIALES
+Una cualidad especial es cualquier aptitud que pueda utilizar una criatura para
+protegerse a sí misma. El apartado de Cualidades especiales también es el cajón
+de sastre para cualquier cosa que la criatura pudiera tenero hacer y que no pertenece lógicamente a otra parte. Las cualidades especiales habituales incluyen.
+— Curación rápida
+— Inmunidad a conjuros
+— Inmunidad a la energía o a alguna forma de ataque
+— Olfato
+— Presencia pavorosa
+— Rasgos de subtipo (por ejemplo, subtipo frío)
+— Rasgos de tipo (por ejemplo, rasgos de constructo)
+— Reducción del daño
+— Regeneración
+— Resistencia a conjuros
+— Resistencia a la energía
+— Resistencia a la expulsión
+— Sentido ciego
+— Sentido de la vibración
+— Vista ciega
+Estas aptitudes están descritas en el Capítulo 7: glosario. Una serie de
+monstruos tienen cualidades especiales menos habituales que no están
+listadas aquí. Como con los ataques especiales, procura limitar la cantidad ,
+de cualidades especiales que le proporcionas a un monstruo, porque hará
+que te sea más fácil utilizarlo en el juego.
+TIROS DE SALVACIÓN
+Determina los bonificadores a los TS de la criatura. Los bonificadores a la
+salvación base de la criatura dependen de su tipo y de sus DG. Incluye todos
+los ajustes aplicables a cada salvación, siempre que se apliquen todo el tiempo
+(tales como los modificadores por puntuación de característica y bonificadores
+raciales). Deberías anotar los bonificadores a los TS condicionales en el apartado de Cualidades especiales y explicarlos en la descripción de la criatura.
+TS y VD objetivo: por regla general, los bonificadores a los TS buenos
+de una criatura deberían estar sobre (YD objetivo x 1'5), mientras que sus TS
+malos deberían ser aproximadamente iguales a su VD objetivo. Por ejemplo,
+si estás diseñando un monstruo de VD 6, un bonificador de salvación bueno
+de +9 y un bonificador de salvación malo de +6 deberían proporcionar al
+cada punto de diferencia, cambiarás la posibilidad de superar con éxito la RC en
+un 5%. Por ejemplo, un lanzador de conjuros de 122 nivel tiene una probabilidad
+del 459 de superar RC 24, y no tiene ninguna posibilidad de superar RC 33.
+RD: asignar un valor de RD puede ser algo delicado. Fijar el valor demasiado
+alto puede hacer que una criatura sea prácticamente inmune a los ataques fisicos. Por otro lado, muchos personajes jugadores llevan alguna arma mágica, por
+lo que fijar el valor demasiado bajo puede convertirla en una aptitud ineficaz.
+VD objetivo RD recomendada
+0-2 Ninguna
+Recuerda, incluso si los personajes jugadores pueden dañar al monstruo,
+a menudo las criaturas menores en el mundo del juego no pueden dañar a
+la criatura, ni pueden hacerlo los allegados de los personajes jugadores ni
+cualquier criatura a la que convoquen.
+SAR A AAA ERES AAA = a

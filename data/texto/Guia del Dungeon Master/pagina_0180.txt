@@ -1,0 +1,93 @@
+ASESINO
+Elasesino es un maestro en asestar golpes rápidos y letales. También sobresaleenel arte del disfraz y la infiltración. Los asesinos trabajanamenudo como Ri
+espías, informadores, asesinos de alquiler o medios de venganza. Su entrenamiento en anatomía, sigilo, venenos y en las artes siniestras, les permite lle- |
+vara cabo misiones mortíferas con precisión espeluznante y terrorífica, |
+La mayoría de los pícaros, monjes y bardos que escogen esta clase se |
+¡convierten en ejemplos del clásico asesino que acecha en las sombras con |
+una hoja que huele a muerte. Los guerreros, ex paladines, exploradores,
+druidas y bárbaros operan como guerreros asesinos, con tanta habilidad :
+para matar en combate como desde las sombras. Los hechiceros, magos y
+¡clérigos puede que sean los asesinos más terroríficos de todos, pues con
+sus conjuros pueden infiltrarse y asesinar con la mayor impunidad.
+Como PNJs, los asesinos se organizan en gremios y sociedades secretas, las cuales se ocultan en las ciudades o se asientan en remotas fortalezas en zonas no civilizadas. Algunas veces sirven en solitario o
+en grupo a personajes malignos mucho más poderosos. h
+¡Ocasionalmente, un asesino trabaja en solitario, pero Í N
+sólo los mejores son capaces de operar sin ningún y
+tipo de apoyo o respaldo. Asesino
+Dado de golpe: d6,
+Prerrequisitos
+Para convertirse en asesino, un personaje
+ha de reunir las siguientes características:
+Alineamiento: cualquiera maligno.
+Habilidades: disfrazarse 4 ran- £
+gos, Esconderse 8 rangos, Mo- Le
+lyerse sigilosamente 8 rangos. *
+Especial: el personaje debe “yy
+matar a alguien sin otra razón que la P
+¡de unirse a los asesinos.
+Habilidades de clase
+Las habilidades de clase del asesino (y
+la característica clave de cada una) son:
+Abrir cerraduras (Des), Artesanía *
+(Int), Averiguar intenciones (Sab), Avistar (Sab), Buscar (Int), Descifrar escritura
+(Int), Diplomacia (Car), Disfrazarse (Car),
+Engañar (Car), Equilibrio (Des), Escapismo
+(Des), Esconderse (Des), Escuchar (Sab),
+Ealsificar (Int), Intimidar (Car), Inutilizar mecanismo (Int) Juego
+de manos (Des), Moverse sigilosamente (Des), Nadar. (Des),
+Piruetas (Des), Reunirinformación (Car), Saltar (Des), Trepar
+(Des), Usar objeto mágico
+(Car) y Uso de cuerdas (Des).
+Consulta el capítulo 4 del Manual del jugador para las descripciones de las habilidades. *
+TABLA 6-3: EL ASESINO
+Ataque Salv, Salv. Salv.
+Nivel base Fort Ref Vol Especial
+jes +0 +0 +2 +0 Ataque furtivo +1d6, ataque m
+42 +3 +1 +4 +1 +2 salvación contra veneno
+Se +3 +1 +4 +1 Esquiva asombrosa mejorada,
+6: +4 +2 +5 +2 +3 salvación contra veneno
+102 +7 +3 +5 salvación contra veneno
+Puntos de habilidad en cada nivel: 4 + modificador de Inteligencia,
+asgos de clase
+Estos son los rasgos de la clase de prestigio asesino: |
+Competencia con armas y armaduras: el entrenamiento de combate de un asesino se centra en armas apropiadas para el sigilo y los ataques
+furtivos. Los asesinos son competentes con ballesta (de mano, ligera y pesada), daga (cualquiera), dardo, estoque, cachiporra, arco corto (normal y
+compuesto) y espada corta. En armaduras, son competentes con armadura ligera, pero no con escudos.
+Ataque furtivo: es exactamente igual a la aptitud de pícaro que lleva
+el mismo nombre. El daño adicional que se inflige aumenta en +1d6 en
+los niveles posteriores (3:, 5:, 7; y 9;). Sin asesino cuenta con un bonificador de ataque furtivo por alguna otra causa (como niveles de pícaro),
+los bonificadores de daño se apilan.
+Ataque mortal: si el asesino estudia a su víctima durante 3 asaltos, y
+después hace un ataque furtivo con éxito con un arma
+cuerpo a cuerpo y provoca daño, el ataque furtivo tiene
+el efecto adicional de poder paralizar o matar a la víctima (a elección del asesino). Mientras estudia a la
+víctima, el asesino puede emprender otras acciones que no le hagan perder la atención en ella,
+que le delaten, o que le hagan reconocible como enemigo. Si la víctima no supera una salvación
+de Fortaleza (CD 10 + el nivel de la clase asesino + modificador de Inteligencia del asesino)
+contra el efecto mortal, muere. Si la
+víctima falla el TS contra el efecto de
+parálisis, su cuerpo y mente quedan.
+debilitados, dejándola indefensa y. sin:
+posibilidad de actuar durante 1d6 asal- ,
+tos más 1 asalto por nivel del asesino, Si
+la víctima tiene éxito en la salvación, el ataque
+pasa a ser un ataque furtivo normal. Una vez
+que el asesino ha estudiado a su víctima los tres
+asaltos, el ataque mortal debe ejecutarse en
+los tres asaltos siguientes. Si la víctima tie-
+2 ne éxito en su salvación, o el asesino no
+ejeguta el ataque, el asesino debe estudiar de nuevo durante 3 asaltos a
+su víctima antes de intentarlo de nuevo,
+s EN Bonificador al
+TS contra venenos: los asesinos entrenan con venenos
+de todo tipo y por
+ello se van haciendo
+más y más inmunes a
+ellos. Esto se refleja
+con un bonificador al
+————onjuros diarios———
+des 2 o Aa
+ortal, empleo de venenos, conjuros 0 - = =
+quiva asombrosa 1
+ataque furtivo +3d6 3 2 0 -
+:conderse a simple vista 3 3 3 1

@@ -1,0 +1,115 @@
+Como se detalla en el Manual de monstruos, los letales yuan-ti son
+maestros de la intriga y el engaño, y siempre están tramando algo para
+obtener poder. Para los yuan-+i, la guerra abierta es un desperdicio de
+recursos. Una daga en la espalda, un vial de veneno derramado en una
+copa, una insurrección fomentada entre seguidores leales... esas son
+lasarmas de los yuan-ti. Confiados por completo en su efectividad, los
+yuan-ti emplean estos métodos contra su propia raza u otras.
+Esta sección ofrece tres agentes yuan-ti de ejemplo. El asesino
+puracasta es un espía y sicario que se infiltra en la sociedad humana.
+El embaucador híbrido lleva a cabo un papel similar entre los humanoides salvajes. Allí donde el asesino se encarga de combatientes,
+políticos y lanzadores de conjuros poderosos, el embaucador se hace
+con el control de una tribu y la convierte en un arma involuntaria
+de los yuan-ti. La abominación líder de secta es un ejemplo de un
+yuan-ti poderoso con una amplia red de lacayos, conspiraciones y
+planesasu disposición. Manipula los acontecimientos para adecuarlos a sus necesidades, enfrenta a sus enemigos entre sí y emplea su
+habilidad diplomática para obtener aliados y aislar a sus rivales.
+Los rasgos raciales de los yuan-ti se resumen en la página 264
+del Manual de monstruos.
+ABOMINACIÓN LÍDER DE SECTA
+Un repulsivo cruce entre una serpiente y un humanoide se alza ante vosotros. Viste un camisote de mallas y lleva en suszarpas un alfanjón flamígero.
+Una horda de humanoides serpentinos, ogros y otras criaturas lo rodean.
+Con una siseante amenaza, transforma a la chusma de su alrededor en un
+fanático muro de soldados que se mueve con precisión absoluta.
+ABOMINACIÓN LÍDER DE CULTO VD 9
+Abominación yuan-ti Ofi* 4
+*Clase descrita en el Manual de miniaturas
+Humanoide monstruoso Grande CM
+Inic +4; Sentidos olfato, visión en la oscuridad 60'; Avistar +21,
+Escuchar +21
+Idiomas común, dracónico, gigante, gnoll, infracomún, orco,
+trasgo, yuan-ti
+CA 24, toque 9, desprevenido 24 (-1 Des, +5 armadura, +10 natural)
+fuego) y mordisco +15 (2d6+2 más veneno)
+A distancia arco largo +11/+6/+1 (2d6/x3)
+Espacio 10”; Alcance 10'
+Opciones de ataque Lucha a ciegas, agarrón mejorado, auras,
+constreñir 1d6+7, producir ácido, veneno (CD 19, 1d6 Con/1d6 Con)
+Acciones especiales aversión, conceder acción de movimiento 1 /día
+Aptitudes sortílegas (NL 13):
+A voluntad: detectar veneno (NL 6), enmarañar (CD 18), trance
+animal (CD 19)
+3/día: neutralizar veneno (CD 21), oscuridad profunda, sugestión (CD 20)
+1/día: miedo (CD 21), polimorfar funesto (CD 22; sólo forma de
+serpiente)
+Características Fue 21, Des 10, Con 20, Int 22, Sab 20, Car 24
+CE camaleónico, forma alternativa
+Dotes Alerta”, Ataque múltiple, Conjurar en combate, Crítico
+mejorado (alfanjón), Iniciativa mejorada, Lucha a ciegas”, Soltura
+con un arma (mordisco), Soltura con una habilidad (Diplomacia)*
+Habilidades Averiguar intenciones +19, Avistar +21,
+Concentración +21, Diplomacia +22, Engañar +19, Escuchar
++21, Intimidar +21, Nadar +25, Saber (historia) +18, Trepar +13
+Posesiones camisote de mithril +1, alfanjón +1 flamígero, arco
+largo con 20 flechas, broche de escudo
+Auras (Ex): afecta a todos los aliados en un radio de 60' que puedan
+escuchar a la abominación líder de secta, que tengan Int 3 o
+más y que comprendan su lenguaje. El aura de la abominación
+quedará anulada si queda atontada, aturdida, inconsciente,
+paralizada o en algún otro estado que le impida hacerse oír o |
+comprender por sus aliados. Manual de miniaturas, página 11. |
+Esta abominación puede proyectar una de las siguientes
+auras menores y cambiar de una a otra como acción rápida:
+Alentar Destreza: bonificador +7 a las pruebas basadas en
+Destreza, incluidas las iniciativas.
+Maestro táctico: +7 a las tiradas de daño al flanquear.
+Esta abominación puede proyectar la siguiente aura mayor,
+además de cualquiera de las menores que desee usar:
+Alentar ataque: bonificador +1 a las tiradas de ataque en
+cuerpo a cuerpo.
+Constreñir (Ex): la abominación líder de secta causa 1d6+7
+puntos de daño mediante una prueba de presa con éxito.
+Agarrón mejorado (Ex): para usar esta aptitud, la abominación debe
+impactar a un rival de tamaño Grande o menor con su mordisco.
+Entonces podrá iniciar una presa como acción gratuita, sin
+provocar ataques de oportunidad, Si vence en la prueba de presa,
+inmovilizará a su enemigo y podrá constreñirlo.
+Aversión (St): como el conjuro antipatía; a voluntad; NL 16. Se
+trata de un efecto psiónico de compulsión que tiene como
+objetivo a una criatura a 30' o menos. El objetivo deberá
+superar un TS de Voluntad contra CD 25, o sufrir aversión por
+los yuan-ti y las serpientes durante 10 minutos. Las criaturas
+afectadas deben permanecer al menos a 20' de cualquier
+serpiente o yuan-ti, vivos o muertos; si ya están a 20', se
+alejarán aún más. Una víctima incapaz de alejarse, o atacada
+por un yuan-ti u ofidio, quedará invadida por la repulsión.
+Esta repulsión reducirá su Destreza en 4 puntos, hasta que
+termine el efecto de esta aptitud o pueda alejarse a 20' o más
+de la serpiente o yuan-ti causante de ella.
+Conceder acción de movimiento (Ex): como acción estándar, la
+abominación puede conceder una acción de movimiento
+adicional a todos los aliados (excepto ella) en un radio de 30”.
+Cada uno de los aliados afectados realizará esta acción de
+movimiento de inmediato. Manual de miniaturas, página 12.
+Producir ácido (St): como el embaucador híbrido (ver más adelante).
+Camaleónico (St): como el embaucador híbrido (ver más adelante)
+Habilidades: una abominación yuan-ti posee un bonificador +8
+racial a sus pruebas de Trepar y siempre puede elegir 10 en ellas,
+incluso aunque esté apresurada o amenazada. También dispone
+de un bonificador +3 racial a cualquier prueba de Nadar realizada
+para llevar a cabo una acción especial o evitar un peligro.
+CONOCIMIENTO SOBRE LOS YUAN-TI
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los yuan-ti. Cuando un personaje realice una prueba
+con éxito descubrirá estos datos, incluyendo los de las CD inferiores.
+Saber (Naturaleza)
+D Resultado
+13 Este es un yuan-ti, un ser serpentino de gran maldad.
+Este resultado revela todos sus rasgos de humanoide
+monstruoso.
+18 Los yuan-ti tienen mordiscos venenosos y algunos
+también pueden quemar a sus enemigos con ácido.
+23 Algunos yuan-ti puede disfrazarse para infiltrarse en |
+las sociedades humanoides y sembrar la discordia.
+28 Los yuan-ti se consideran los favoritos de sus dioses
+malignos y desean mejorar su propio estatus.

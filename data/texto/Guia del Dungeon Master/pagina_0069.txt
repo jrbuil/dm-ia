@@ -1,0 +1,113 @@
++ Las trampas mágicas permiten un TS para poder evitar sus efectos
+(CD 10 + nivel del conjuro x1'5).
++  Unpícaro (y sólo un pícaro) puede desarmar trampas mágicas superando una prueba de Inutilizar mecanismo (CD 25 + nivel del conjuro).
+ELEMENTOS DE UNA TRAMPA j
+¡Todas las trampas, mecánicas o mágicas, deben tener las siguientes caracte- 1. |
+lrísticas: disparador, rearme, CD de Buscar, CD de Inutilizar mecanismo, ;
+| bonificador de ataque (o TS, o activación retardada), daño/efecto y VD. AL]
+¿gunas trampas pueden incluir también características opcionales, como ve- |
+¡neno o desactivación. Estas características se describen a continuación. |
+Dis parador
+El disparador determina cómo se activa la trampa.
+Localización: un disparador de localización activa una trampa cuando alguien se sitúa en una casilla determinada. Por ejemplo, una trampa de foso
+¿oculto normalmente se activa cuando una criatura camina por cierta zona.
+Proximidad: este disparador activa la trampa cuando una criatura se |
+aproxima a una cierta distancia de él. Un disparador de proximidad se dife- +
+¿rencia de uno de localización en que la criatura no tiene por qué estar pisan:
+tds una casilla determinada. Las criaturas voladoras pueden activar una tram- |
+pa con un disparador de proximidad, pero no una con un disparador de
+localización. Los disparadores mecánicos de proximidad son extremadamente sensibles a los más ligeros cambios en el aire. Esto hace que sólo sean
+útiles en lugares como criptas, donde el aire está completamente quieto.
+El disparador de proximidad que se usa más a menudo para trampas de
+| dispositivo mágico es el conjuro de alarma. A diferencia de cuando se lan-
+Iza el conjuro, un sortilegio de alarma usado. como disparador no puede te-
+| ner un área mayor que la que se supone que protege la trampa.
+| Algunas trampas de dispositivo mágico tienen disparadores de proximidad
+| especiales que se activan solamente cuando ciertos tipos de criaturas se apro-
+| ximan. Por ejemplo, un conjuro de detectar el bien puede servir como un dispa-
+¿rador de proximidad en un altar maligno, activando la trampa implantada en
+| él sólo cuando alguien de alineamiento bueno se acerque lo suficiente.
+Sónico: este disparador activa la trampa mágica cuando detecta cualquier sonido. Un disparador sónico funciona como un oído, y tiene un
+bonificador +15 a las pruebas de Escuchar, Una prueba con éxito de Moverse sigilosamente, el silencio mágico y otros efectos que anulen la posi-;
+bilidad de escuchar pueden evitarlo, Para construir un disparador sónico, |
+añade clariaudiencia a la trampa que estés construyendo. 0
+Visual: este disparador mágico funciona como un ojo real, activando;
+la trampa siempre que “vea” algo. Una trampa con un disparador visual
+requiere que se lance ojo arcano, clarividencia u visión verdadera durante su
+construcción. El campo visual y el bonificador a Avistar conferidos dependen del conjuro elegido, tal y como se muestra.
+Conjuro Campo visual Bonif. Avistar
+¿Ojo arcano Línea de visión (alcance ilimitado) +20
+| Clarividencia Localización predeterminada +15
+¿Visión verdadera Línea de visión (hasta 120') +30
+Si quieres que la trampa “vea” en la oscuridad, debes elegir la opción de visión
+verdadera o añadirle también visión en la oscuridad (eso limita el campo de visión de la trampa 2:60). Sila invisibilidad, los disfraces o las ilusiones pueden
+engañar al conjuro utilizado, también pueden engañar al disparador visual.
+Contacto: un disparador de contacto activa la trampa cuando es tocado, y es generalmente el tipo más sencillo de construir. Este disparador
+puede estar unido físicamente a la parte del mecanismo que causa el daño (como una aguja que sale de una cerradura), o.no estarlo. Puedes hacer
+¿un disparador de contacto mágico añadiendo alarma a la trampa y redu-
+¡ciendo el área del conjuro para cubrir sólo la zona del disparador.
+| Temporal: este disparador activa periódicamente la trampa cada cier-
+Lro tiempo. Un péndulo afilado que oscila a través de un pasillo cada 4 asal-
+| tos es un ejemplo de disparador temporal. . ce
+Conjuro: todas las trampas de conjuro tienen este tipo de disparador.
+La descripción del conjuro apropiado en el Man ual del jugador explica las |
+condiciones de activación para cada una de estas trampas. ¿
+Rearme_ y
+El rearme es el conjunto de condiciones bajo las que la trampa vuelve a]
+estar lista para dispararse de nuevo. —E
+Sin rearme: carece completamente de posibilidades de reconstruc-!
+| ción, por lo que no hay posibilidades de que se dispare más de una vez!
+1 Porreparación: para hacer que la trampa funcione de nuevo, debe ser
+jreparada. ll >
+Manual: rearmar la trampa requiere que alguien sitúe las partes de nueyo,
+en su lugar. Este es el rearme estándar de la mayoría de las trampas mecánica
+| Automático: la trampa se rearma ella misma, bien inmediatamenteo
+| después de un intervalo de tiempo. E ]
+Cómo reparar y rearmar trampas mecánicas
+Reparar una trampa requiere una prueba de Arte (fabricación de tram:,
+pas) contra una CD igual a la necesaria para construirla inicialmente. El!
+coste de los materiales es 1/5 del precio de mercado original de la tram:!
+pa. Para calcular cuánto tiempo se necesita para arreglar una trampa utilijza los mismos cálculos que para construirla, pero sustituye el precio de,
+¿mercado por el de los materiales necesarios para la reparación. A
+1 Rearmar una trampa requiere normalmente sólo un minuto (más o,
+| menos), ya que simplemente tienes que situar la trampilla de nuevo ensu,
+sitio, recargar la ballesta que está tras el muro-o empujar la aguja envene:,
+nada de nuevo al interior de la cerradura. Para una trampa.con un rearme!
+más difícil, deberías fijar el tiempo y.mano de obra requeridos... '
+Desactivación (característica opcional),
+Si el constructor tiene pensado desplazarse a través de una trampa propia, es)
+una buena idea construirun mecanismo de desactivación, es decir algo quede
+,sarme la trampa temporalmente, La característica de desactivación normal,
+mente se utiliza tan sólo con trampas mecánicas; las de conjuro suelen tene
+elementos incorporados para que los lanzadores puedan atrayesarlas,
+Cerradura: una desactivación por cerradura requiere una prueb;
+Abrir cerraduras (CD 30) para abrirla. pre
+Interruptor oculto: un interruptor oculto requiere una prueba de |
+Buscar (CD 25) para ser localizado. J
+Cerradura oculta: una cerradura oculta combina los rasgos anterio:
+res, requiriendo una prueba de Buscar (CD 25) para 1localizarla y una
+prueba de Abrir cerraduras (CD 30) para abrirla.
+CD de Buscar e Inutilizar mecanismo
+¿El constructor define las CD de Buscar e Inutilizar mecanismo para una
+trampa mecánica. Para una trampa mágica, los valores dependen del conjuro de mayor nivel utilizado.
+Trampa mecánica: la CD base de las pruebas tanto de Buscar como
+de Inutilizar mecanismo es de 20. Aumentar o disminuir cualquiera de
+las dos afecta al coste básico (tabla 3-15) y posiblemente al VD (tabla 3-13).
+Trampa mágica: la CD de las pruebas tanto de Buscar como de Inutili
+zar mecanismo es igual a 25 + el nivel del conjuro de nivel más alto utiliza.
+do. Sólo los personajes con el rasgo de clase sentido de las trampas pueden
+intentar estas tiradas. Estos valores no afectan al coste o al VD de la trampa.,
+Bonificador de ataque/CD de los TS
+Una trampa normalmente realiza una tirada de ataque o permite un TS
+para evitarla, Ocasionalmente una trampa utiliza ambas opciones o ninguna de ellas (ver Inevitable, página 70). =
+Fosos: los fosos son agujeros (ocultos o no) en los que los personajes pue,
+den caer, sufriendo daño, Un foso no necesita tirada de ataque, pero un TS del
+Reflejos (CD determinado por el constructor) con éxito lo evita. Otras trampas
+mecánicas que dependen de un TS también entran dentro de esta categoría
+Los fosos en los dungeons aparecen de tres maneras: tapados, al de
+¡cubierto o en forma de grietas. Al igual que un acantilado o una pared, un
+foso o.una grieta.obligan a los personajes a dar un rodeo, o a que se la
+compongan para pasar por encima, habiendo de invertir tiempo y es-
+| fuerzo. Fosos y grietas pueden ser superados utilizando con prudencia las
+¿habilidades Trepar o Saltar, o varios medios mágicos.
+1 —Los.fosos al descubierto sirven bastante bien para desanimar a los intrwsos a que sigan en una dirección, aunque causan más problemas a los perso-

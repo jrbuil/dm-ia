@@ -1,0 +1,95 @@
+Mordisco: el dragón también puede usar su mordisco para engarrar a su oponente (ver la descripción de la dote de Engarro, en
+la introducción).
+Garra: el dragón también puede usar sus garras para engarrara
+su oponente (ver la descripción de la dote de Engarro, en la introducción).
+Aletazo: el dragón puede golpear a sus oponentes con las alas,
+incluso siesta volan
+Coletazo: el dragón puede golpear con la cola a un oponente
+cada asalto
+Aplastamiento: como acción estándar, un dragón de tamaño
+Enorme o mayor que esté saltando o volando puede aterrizar sobre
+oponentes que sean, al menos, tres categorias de tamaño menores
+que él, usando todo el cuerpo para aplastarlos. Por supuesto, sigue
+pudiendo efectuar ataques de arrollar o presa contra eponentes
+mayores, El ataque de aplastamiento afecta a tantas criaturas como
+quepan bajo el cuerpo del dragón (ver Frente y alcance de los dra
+gones, más arriba). Toda criatura que esté en la zona afecrada debe-
+10n del dragón) 10] quedara
+la Tener eto en una salvación de Rellejos
+del dragón + modificador de Constitu
+sujeto y sufrirá automáticamente la cantidad de daño contundente
+indicada. A partir de entonces, si el dragón opta por mantener su
+jeto al oponente, trátalo como un ataque de presa normal. Mientras
+siga sujeto, el oponente recibe daño por aplastamiento cada asalto.
+Barrido (con la cola): como acción estándar, un dragón de tamaño Gargantuesco o mayor puede realizar un barrido con la cola.
+El barrido sólo afecta a criaturas que sean al menos cuatro categorias de tamaño menores que el dragón. El barrido se efectúa en un
+semicirculo(de 30'de diámetro para un dragón Gargantmuesco, o 40'
+para uno Colosal) centrado en la parte posterior del dragón. Toda
+criatura afectada que falle una salvación de Reflejos (CD 10 + 1/2
+de los DG del dragón +el modificador de Constitución del dragón)
+sufrirá el daño indicado; un tiro con éxito reduce el daño ala mitad.
+Presa: los dragones no suelen efectuar ataques de presa, aunque su ataque de aplastamiento y la dote de Engarro (ver introducción) usan reglas normales de presa.
+Si se ve apresado por una criatura de su misma categoría de tamano o MaYoOr, el dragón puede devolver el ataque con su mordisco y sus cuatro patas (las traseras infligen daño de garra). Si un
+dragón mayor lo engarra o aplasta, el dragón sólo puede contraatacar con ataques de presa para intentar liberarse, o con ataques
+de mordisco ¡El de su arma de aliento. Si se ve apresado por una
+criatura menor que él, el dragón puede contraatacar con cualquiera de sus ataques fisicos, excepto con un barrido.
+Un dragón siempre puede usar su arma de aliento mientras está
+efectuando una presa, así como sus aptitudes sortilegas o sobrenaturales, siempre que tenga éxito en una prueba de Concentración.
+Arma de aliento (Sb): usar un arma de aliento requiere una
+acción estándar, Una vez que el dragón la usa, debe esperar 1d4
+asaltos para volver a hacerlo. La explosión de un arma de aliento
+siempre empieza en la boca del dragón y se extiende en la direc
+ción que éste elija, abarcando la extensión indicada más abajo. Si
+el arma de aliento inflige daño, toda criatura dentro del alcance
+puede intentar un tiro de salvación de Reflejos (CD 10 + 4/2 de
+los DG del dragón + modificador de € lel dragón; ver entradas individuales para las CD concretas) para sutrir sólo la m
+tad del daño. Las salvaciones contra las armas de aliento y
+infligen daño tienen la misma CD, pero los tipos variarán según
+se indique en cada descripción.
+Las armas de aliento tienen dos formas básicas: linea y cono. Él
+alcance varia según el tamaño del dragón, como se indica en lan
+bla a continuación
+ÁRMAS DE ALIENTO DE LOS DRAGONES
+Tamaño del dragón Línea” (longitud) Cono** (longitud|
+Menudo 30 15
+Pequeño 40 20
+Gargantuesco 120" 60'
+“Una línea siempre tiene 5' de alto por 5 de ancho,
+**Un cono es tan alto y ancho como largo.
+Presencia pavorosa (Ex): un dragon joven adulto o más vel
+puede inquietar a Sus enemigos consu mera presencia. Esta aptitud
+surte efecto automáticamente siempre que el dragón ataca, carga
+sobrevuela a un enemigo. Todas las criaturas en un radio de 30' XL
+categoría de edad del dragón que tengan menos DG que él sufririn
+el efecto. Una criatura potencialmente afecrada que tenga éxito en
+una salvación de Voluntad (CD 10 + 1/2 de los DG del dragón + mb:
+dificador de Carisma del dragón) será inmune a la presencia pavo
+rosa de ese dragón durante las siguientes 24 horas. Si falla, una cue
+tura que tenga 4 DG o menos huirá despavorida durante +d6 asaltos
+una que tenga 56 más DG quedará estremecida durante 4d6 asaltos
+Los dragones ignoran la presencia pavorosa de otros dragones
+Aptitudes especiales: las apritudes especiales de un dragón gen:
+dependen de su edad y tipo. Gana las aprirudes indicadas para su cate
+goría de edad, más todas las de categorias anteriores. La CD de la salve
+ción es 10 + modificador de Carisma del dragón + nivel del conjun
+Poderes psiónicos (St): todos los dragones gema tienen pode
+res psiónicos, según se indique en su descripción, Situsas el Man
+de Psiónica, trata la resistencia a conjuros del dragón como resisten [
+cia a poderes.
+Vista ciega (Ex): el dragón puede percibir su entorno con me
+dios no visuales (normalmente el oido y el olfato, pero también
+vibración y otras pistas del entorno). Estaaptitud le permite |
+zar objetos y criaturas dentro de un alcance de 30' x categoría d
+edad del dragón. Normalmente, el dragón no necesita hacerpme. E
+bas de Avistar o Escuchar para notar la presencia de criaturas den
+tro del alcance de su vista ciega.
+Inmunidades (Ex): todos los dragones son inmunes a lo
+efectos de dormir y parálisis. Adicionalmente, y según se indiqu
+en su descripción, cada tipo de dragón es inmune a una o dos for
+mas de ataque, sin importar la edad del dragón.
+Sentidos agudos (Ex): un dragón puede ver cuatro veces me
+jor que un humano en la penumbra, Y dos WECES mejor con has
+normal. También posee visión en la oscuridad con un alcance di
+100'x categoría de edad del dragón.
+Habilidades: los dragones empiezan con 6 puntos de habil
+dad por DG, más un número de puntos adicionales igual a sumo

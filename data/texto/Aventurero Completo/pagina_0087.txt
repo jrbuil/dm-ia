@@ -1,0 +1,93 @@
+Rey delos piratas (Ex): las proezas de un terror de los mares
+10*nivel son tan legendarias que muchos marineros capaces
+Istán dispuestos a enrolarse como miembros de su tripulación
+¡cambio de nada excepto una parte del botín. Trata esta aptitud
+omo el equivalente a la dote de Liderazgo, con la diferencia
+Iuesólo se obtienen seguidores (y no allegados).
+JEMPLO DE TERROR DE LOS MARES
+Capitán Daniel “el Chiflado” Simone: humano Brd 3/Gue 2/
+'Tdm honorable 4; VD 9; humanoide Mediano; DG 3d6 más 2d10
+más 4ds; pg 42; Inic +4; Vel 30; CA 19, toque 14, desprevenido
++3 adistancia (1d4+1/19-20, daga de gran calidad); Atq compl
+daga de gran calidad); o +13 a distancia (1d4+1/19-20, daga de
+calidad); AE conjuros; CE alentar a la tripulación, carga
+obática, conocimiento de bardo +4, marinería +4 (+2 para
+lados), música de bardo 3/día (contraoda, fascinar, infundir
+spirar gran aptitud), postura estable, reputación aterradora +2; AL CB; TS Fort +5, Ref +11; Vol +4 (+7 contra efectos
+Habilidades y dotes: Avistar+7, Diplomacia+12, Disfrazarse +2 (+4
+acterizado), Engañar +8, Equilibrio +10, Escapismo +10, Interxr (oratoria) +8, Intimidar +4, Nadar +9, Oficio (marinero) +11,
+tetas+16, Saltar-+13, Tasación +9, Trepar+5, Uso de cuerdas +8
+kOpara ataduras); Combate con dosarmas', Desarme mejorado,
+'Desenvainado rápido, Experto táctico, Fuerza de personalidadt,
+Pericia en combate, Reflejos de combate, Sutileza con las armas.
+Nueva dota descrita en el Capítulo 3.
+Idiomas: común; elfo.
+Carga acrobática (Ex): Daniel puede cargar a través de
+terreno difícil que normalmente ralentizaría el movimiento
+'nentre aliados que obstaculicen su paso.
+Música de bardo: Daniel puede utilizar música de bardo
+res veces al día. Consulta el rasgo de clase bardo, pág. 29 del
+Manual del jugador.
+Contraoda (Sb): usa música o poesía para contrarrestar efectos
+"mágicos que dependan del sonido.
+CÓDIGO PIRATA
+mayoría de códigos piratas comparten una serie de elementos en
+b que se refiere a la “etiqueta” correcta de la piratería. Aquí tienes
+ll las para el código de conducta
+nal de tu terror de los mares:
+¡Cada hombre obedecerá todas las órdenes.
+¡Cada hombre tendrá un voto en las decisiones importantes (este punto
+notiene por qué limitarse a terrores de los mares honorables).
+¡Cada hombre tendrá una parte de las provisiones y bebida capturadas.
+El botín se repartirá de la siguiente manera: una parte para cada
+miembro de la tripulación; una parte y media para el primero de a
+bordo, el carpintero y el contramaestre; y dos partes para el capitán
+TABLA 2-25: EL TERROR DE LOS MARES
+Ataque S.de S.de S.de
+Nivel — base Fort Ref Vol Especial
+1 +1 +0 +2 +0 Combatecondos armas,
+marinería
+22 +2 +0 +3 +0 Reputación aterradora +2
+20 +3 +1 +3  +I Alentaralatripulación +1
+(1/día) o ataque furtivo
+42 +4 +1 +4 +1 Cargaacrobáticao
+postura estable
+5 +5 +1 +4 +1 Suertealvientoo azote
+de los mares
+62 +6 +2 +5 +2 Reputación aterradora +4
+72 +7 +2 +5 +2  Alentarala tripulación +2
+(2/día) o ataque furtivo
+82 +8 +2 +6 +2 Maestría en habilidades
+EN +9 +3 +6 +3  Lucharhastalamuerteo
+motivar a la escoria
+rey de los piratas
+Fascinar (St): usa música o poesía para hacer que una o más
+criaturas queden fascinadas con él.
+Infundir valor (Sb): usa música o poesía para fortalecer a sus
+aliados frente al miedo y mejorar sus aptitudes de combate.
+Inspirar gran aptitud (Sb): usa música o poesía para ayudar a
+un aliado a tener éxito en una tarea.
+Alentar a la tripulación (Ex): una vez al día, Daniel puede
+infundir gran coraje en combate a sus aliados (incluyéndose a sí
+mismo), lo que les confiere un bonif. de moral de +2 alos TS contra
+efectos de hechizo y miedo ya las tiradas de ataque y las de daño por
+arma. Paraserafectado, unaliado debe ser capazde veruoíra Daniel.
+La activación del efecto requiere una acción gratuita y éste tiene
+una duración de 4 minutos, incluso si Daniel se mueve fuera del
+alcance o queda inconsciente. Ésta es una aptitud enajenadora.
+Postura estable (Ex): a Daniel no se le considera desprevenido cuando esté en equilibrio o escalando y obtiene un
+bonificador de +4 a las pruebas de Equilibrio o Trepar para
+permanecer en el sitio cuando sufra daño.
+Conjuros de bardo conocidos (3/2; 35" nivel de lanzador): 0:
+atontar (CD 12), conocer la dirección, cuchichear mensaje, luces
+(algunos capitanes honorables podrían aceptar partes más pequeñas, pero nunca menos de una y media).
++ Cualquier hombre que no mantenga sus armas limpias y preparadas para la batalla no recibirá su parte correspondiente del botín y
+recibirá otro castigo que el capitán considere apropiado.
++ Cualquier hombre que golpee a otro miembro de la tripulación
+recibirá 40 latigazos en la espalda,
++ Cualquier hombre que intente desertar o ocultar cualquier secreto
+será abandonado en un islote desierto con una botella llena de
+agua y un arma.
++ Cualquier hombre que robe a otro miembro de la tripulación será
+abandonado en un islote desierto o atravesado con un arma (el último
+castigo es más apropiado para terrores de los mares sin honor).

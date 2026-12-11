@@ -1,0 +1,94 @@
+NUTILIZAR MECANISMO (INT)
+Puedes reducir el tiempo necesario para inutilizar un mecanismo o para añadir un elemento de desactivación a una
+trampa ya existente.
+Desactivar trampa: puedes intentar incorporar un ele-
+'mento de desactivación que te permita evitar los efectos de
+una trampa si te topas con ella otra vez más tarde. Llevara cabo
+tstoimpone un penalizador de 40 a tu prueba de Inutilizar
+inecanismo. Si tienes éxito, puedes no sólo desactivarla sin
+tener que desmontarla (como si hubieses superado la CD
+dela trampa en 10 o más; ver pág. 70 de la Guía del Dungeon
+Master) sino también añadir un elemento que te permita a tio
+atus compañeros evitar dispararla más adelante. Por ejemplo,
+podrías insertar una cuña que bloquee los engranajes de una
+trampa mecánica o distinguir un estrecho paso entre las placas
+apresión que disparan dardos envenenados desde el muro.
+Inutilizar rápido: puedes intentar desactivar un mecanismo con más rapidez de la habitual. Para reducir el tiempo
+necesario a una acción de asalto completo, suma +20 a la CD.
+Por ejemplo, una trampa que normalmente requiere una
+prueba a CD 20 y 2d4 asaltos para desarmarla, podría ser
+inutilizada en 1 asalto con una prueba de CD 40 con éxito.
+ADAR (FUE; PENALIZADOR DE ARMADURA)
+«des nadar más deprisa de lo habitual.
+Nadar acelerado: intentas nadar más deprisa de lo
+habitual. Aceptando un penalizador de -10 a tu prueba de
+tadar, puedes hacerlo hasta tu velocidad como una acción
+deasalto completo (en vez de a 1/2) o a 1/2 como una acción
+de movimiento (en vez de a 1/4).
+RUETAS (DES; PENALIZADOR DE
+ADURA)
+Ruedes caer desde alturas considerables sin sufrir daño,
+erte en pie más deprisa de lo habitual o hacer piruetas
+entras esprintas.
+Alzarse gratis: si tienes éxito en una prueba de Piruetas
+¡CD35, puedes ponerte en pie desde una posición tumbada
+10 una acción gratuita (en vez de una de movimiento). El
+de esta habilidad provoca ataques de oportunidad de la
+2 habitual.
+Ignorar daño por caída: por cada 15 puntos del resultado
+tu prueba de Piruetas, puedes tratar una caída como si la
+istancia de ésta fuera menor de lo en realidad es al calcular
+daño. Un resultado de 15-29 en la prueba la trata como si
+viera 10' menos de los que tiene en realidad; 30-44, como
+Piruetas a la carrera: puedes atravesar o pasar por en
+lio del espacio de un oponente pirueteando mientras
+res si aceptas un penalizador de -20 a tu prueba de
+lruetas.
+SANAR (SAB)
+Puedes utilizar Sanar para determinar las causas de la muerte
+de una criatura que haya fallecido. La dificultad de esta tarea
+depende de la naturaleza de la muerte en sí misma, tal y como
+se muestra en la siguiente tabla.
+Causa de la muerte cD
+Heridas físicas 0
+Por ambiente (fuego, asfixia, etc.) 5
+Conjuro con efectos visibles 10
+Veneno 15
+Conjuro con efectos no visibles 20
+Cada día transcurrido entre el momento del fallecimiento
+de la criatura y el del examen aumenta en 5 la CD de la prueba
+de Sanar para determinar las causas de la muerte.
+Acción: realizar una prueba de Sanar para determinar las
+causas de la muerte de una criatura requiere 10 minutos.
+Nuevos intentos: sí, pero cada prueba requiere 10 minutos
+más.
+SUPERVIVENCIA (SAB)
+Puedes abrir camino por entre la espesura, mejorando así tu
+velocidad terrestre y la de tus aliados.
+Abrir camino: cuando viajéis por terreno difícil o en malas
+condiciones, puedes realizar una prueba de Supervivencia
+Para apresurar el avance del grupo.
+Con un resultado de 15 o más en la prueba, aumentas el
+modificador de movimiento para el terrestre en 1/4, hasta un
+máximo de x1 (consulta la tabla 9-5: terreno y movimiento
+terrestre, pág. 164 del Manual del jugador). Por ejemplo,
+Podrías aumentar tu índice de movimiento a través de una
+jungla sin sendas de x1/4 a x1/2 de tuíndice de movimiento
+terrestre normal. Con un resultado de 25 o mejor, puedes
+aumentar el modificador de movimiento en 1/2 (y así viajar
+através de ésta a 3/4 de tu índice normal). En cualquier caso
+el máximo de x1 se continua aplicando, es decir, que puedes
+mejorar pero no superar tu índice de movimiento normal
+de esta manera.
+Puedes guiar a un grupo de hasta cuatro individuos (incluyéndote a ti mismo) sin penalizador. No obstante, por cada
+tres miembros adicionales (redondeando hacia arriba) en el
+grupo que guíes, aplica un penalizador de -2 al intento de
+abrir camino. Por lo tanto, un grupo de cinco a siete (tú y de
+cuatro a seis más) impondría un penalizador de -2; uno de
+ocho a diez, —4; etc.
+Esta aptitud tan sólo se aplica al movimiento terrestre de
+larga distancia, no tiene efecto en el movimiento táctico.
+TASACIÓN (INT)
+Ya sea porque estén llevando a cabo un arriesgado robo o
+un apresurado acto de espionaje, los aventureros no siempre
+tienen tiempo para evaluar detenidamente un botín poten-

@@ -1,0 +1,103 @@
+Fiebre del necrófago (Sb): enfermedad, mordisco, Fortaleza CD 1
+periodo de incubación 1 día, daño 1d3 Constitución y 1d3 Destreza.
+CD de la salvación utiliza el bonificador de Carisma,
+Un humanoide infectado que muera de fiebre del necrófago se real
+mará convertido en un necrófago a la medianoche siguiente. Un hum
+noide que se convierta en necrófago no conserva ninguna de las aptitud
+que tuvo en vida. No está bajo el control de ninguno de los demás nect
+fagos, pero sentirá hambre por la carne de los seres vivos y se comporta
+como un necrófago normal en todos los aspectos. Un humanoide de 4 1
+o más se reanimará convertido en un necracrio, no en necrófago.
+Parálisis (Ex): las víctimas alcanzadas por el ataque de mordisco o gal
+de un necrófago deben tener éxito en su salvación de Fortaleza (CD 12)
+quedarán paralizadas durante 1d4+1 asaltos. Los elfos son inmunes a este ti;
+de parálisis. La CD de la salvación utiliza el bonificador de Constitución.
+LACEDÓN
+Estos primos acuáticos de los necrófagos poseen el subtipo “acuático. L
+lacedones acechan cerca de acantilados ocultos y demás lugares en q|
+los barcos puedan encontrar su fin. Su velocidad táctica
+terrestre es de 30' y poseen una velocidad natato- 4
+Estas criaturas
+solamente se
+encuentran en
+entornos acuáticos.
+Necrófago
+Muerto viviente Mediano
+Dados de golpe: 2d12 (13 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas)
+CA: 14 (+2 Des, +2 natural), toque 12, despreve
+Ataque base/Presa: +1/+2
+Ataque: mordisco +2 c/c (1d6+1 más parálisis)
+Ataque completo: mordisco +2 c/c (1d6+1 más parálisis) y 2
++0 c/c (1d3 más parálisis)
+Espacio/Alcance: 5/5
+Ataques especiales: fiebre del necrófago, parálisis
+Cualidades especiales: rasgos de muerto viviente, resistencia a la
+visión en la oscuridad hasta 60'
+Salvaciones: Fort +0, Ref +2, Vol +5
+Características: Fue 13, Des 15, Con —, Int 13, Sab 14, Car
+Habilidades: Avistar +7, Equilibrio +6, Esconderse +6, )
+sigilosamente +6, Saltar +5, Trepar +5
+Dotes: Ataque múltiple
+Entorno: cualquiera
+Organización: solitario, banda (2-4) o manada (7-12)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: caótico maligno (siempre)
+Avance: 3 DG (Mediano)
+Ajuste de nivel: —
+2 NECRARIO ]
+La Aunque estos seres, también llamados ghasts, en apariencia son igualesa.
+sus parientes menores, son mucho más mortíferos y astutos. E!
+Yi- J
+a-. Combate
+es Fiebre del necrófago (Sb): enfermedad, mordisco, Fortaleza CD 15,
+Ó- periodo de incubación 1 día, daño 1d3 Constitución y 1d3 Destreza. la
+rá CD de la salvación utiliza el bonificador de Carisma.
+IG Hedor (Ex): el hedor a muerte y corrupción que envuelve a los necrarios.
+es repugnante. Las criaturas vivas que estén en un radio de 10' deben tener,
+Ta éxito en una salvación de Fortaleza (CD 15) o quedarán afectadas durante.
+Ko) 1d6+4 minutos. Una criatura que tenga éxito en su salvación no podrá ser.
+DO afectada otra vez por el hedor del mismo necrario durante 24 horas. Un con:
+juro de lentificar veneno o neutralizar veneno elimina el efecto de una criatun:
+afectada. Las criaturas con inmunidad al veneno no se ven afectadas y aque-
+W llas que sean resistentes recibirán sus bonificadores normalesa.
+OS 1. sus TS. La CD de la salvación utiliza el bonificador de Carisma.
+1e MA. Parálisis (Ex): las víctimas alcanzadas por el ataque de.
+mordisco o garra de un necrario deben tener éxito en su.
+salvación de Fortaleza (CD 15) o quedarán paralizadas
+durante 1d4+1 asaltos. Los elfos son vulnerables a este.
+tipo de parálisis.
+OOO NINA
+ago
+Fata Mediana i
+Iniciativa: +3 +
+Velocidad: 30' (6 casillas), Nd 20' ]
+CA: 17 (+3 Des, +4 desvío), toque 17, desprevenida 14
+Ataque base/Presa: +3/+3 Q]
+Ataque completo: daga +6 c/c (1d4/19-20)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortilegas, belleza
+cegadora, conjuros, vistazo aturdidor
+Cualidades especiales: empatía salvaje, encanto
+2 ultraterreno, RD 10/hierro frío, visión en la
+¿ penumbra
+Necrario
+Muerto viviente Mediano
+nido 12 17 (+3 Des, +4 natural), toque 12, desprevenido 14 y
+mordisco +5 c/c (1d8+3 más parálisis)
+garras mordisco +5 c/c (1d8+3 más parálisis) y 2 garras +3 c/c (1d4+1
+más parálisis)
+SUS
+fiebre del necrófago, parálisis
+expulsión +2, rasgos de muerto viviente, resistencia a la expulsión +2, visión
+en la oscuridad hasta 60'
+Aoverse Avistar +8, Equilibrio +7, Esconderse +8, Moverse
+sigilosamente +8, Saltar +9, Trepar +9
+Ataque múltiple, Dureza
+cualquiera
+solitario, banda (2-4) o manada (2-4, más 7-12 necrófagos)
+estándar
+caótico maligno (siempre)
+5-6 DG (Mediano)

@@ -1,0 +1,100 @@
+BLA 3-24: EFECTOS DEL VIENTO
+¿Viento Velocidad Ataques a distancia
+,ffuerza) del viento Armas normales/de asedio!
+Flojo 0-10 millas/h =h
+Moderado 11-20 millas/h —/-
+¿Fuerte 21-30 millas/h 2
+¡Severo 31-50 millas/h an 4/—
+¡Vendaval 51-74 millas/h Imposible/-4
+Huracán 75-174 millas/h -Imposible/-8
+Tornado 175-300 millas/h Imposible/imposible
+La categoría de armas de asedio incluye los ataques con balistas y catapulta
+2 Las criaturas voladoras o las que están en el aire, se tratan como si tuviesen
+. Gargantuesco es considerado Enorme al determinar los efectos del viento, .
+| Frenada: las criaturas frenadas son incapaces de vencer la fuerza del viento.
+¡_Abatida: las criaturas que han sido abatidas quedan tumbadas a causa de la
+|_Arrastrada: las criaturas terrestres son abatidas y quedan tumbadas, siendo :
+| yoladoras son arrastradas hacia atrás 2d6x10' y sufren 2d6 puntos de daño.
+lamques contra ellas o procedentes de las 1 mismas tienen. un 20% de posi-
+¡bilidad de fallo).
+Los vientos
+|El viento puede originar un aguijoneante bombardeo de arena o o polvo,
+avivar un incendio, hacer volcar un bote, o esparcir gases y vapores. Si tiene suficiente fuerza, puede incluso abatir. a los personajes (consulta la tabla 3-24: efectos del viento), interferir en los ataques a distancia.o.impo-.
+ner penalizaciones sobre algunas pruebas de habilidad. 4
+Viento flojo: una brisa tenue, con poco o ningún efecto en el juego.
+Viento moderado: un viento constante que tiene un 50% de posibilidades de apagar pequeñas llamas no protegidas, como por ejemplo velas,
+Viento fuerte: ráfagas que automáticamente apagan llamas sin protección (velas, antorchas y. similares). Estas. ráfagas confieren un -2 a los ataques de distancia y a las pruebas de Escuchar.
+Viento severo; además de extinguir automáticamente cualquier tipo de
+llama no protegida, los vientos de esta magnitud hacen que las que dis-
+¿ponen de protección (como la de una linterna) oscilen fuertemente has-
+Lta el punto de haber un 50% de posibilidades de que se apaguen. Las ar-
+¡mas a distancia y las pruebas de Escuchar sufren un —4 de penalización.
+¡Ésta es la velocidad del viento causado por el conjuro ráfaga de viento.
+Vendaval: suficientemente potentes como para arrancar ramas e incluso árboles enteros, los vendavales apagan automáticamente las llamas no
+protegidas y tienen un. 75%.de posibilidades de apagar las protegidas. Los
+ataques con armas a distancia son imposibles e incluso las armas de asedio sufren una penalización —4 al ataque. Las pruebas de Escuchar se hacen con un -8 a causa del ulular del viento,
+Huracán: todas las llamas se extinguen y los ataques so son »n imposibles
+(excepto con armas de asedio que sufren un—8). Las pruebas de Escuchar
+¿son imposibles: todo lo que los personajes pueden oír es.el rugido del
+¡viento, Los vientos huracanados a menudo tumban árboles.
+| Tornado (VD 10); todas las llamas se extinguen. Todos los ataques a distan-
+Lcia (incluso con armas de asedio) y pruebas de Escuchar son imposibles. En
+lugar de ser arrastrados (consulta tabla 3-24; efectos del viento), los personajes que se hallen cerca del tornado y fallen un TS de Fortaleza son engullidos
+por el tornado. Los que entren en contacto con el cono son absorbidos y dan.
+vueltas en él durante 1d10 asaltos, sufriendo 6dé puntos de daño por asalto,
+Tamaño de PU Efecto del viento CD
+la criatura? sobre la criatura Fortaleza
+Cualquiera Ninguno —
+Cualquiera > Ninguno —
+Diminuto o menor Abatida 10
+Pequeño o mayor Ninguno
+Diminuto Arrastrada 15
+Pequeño Abatida
+Mediano Frenada
+Grande o mayor Ninguno
+Pequeño o menor Arrastrada 18
+Mediano Abatida
+Grande o Enorme Frenada
+Gargantuesco o Colosal Ninguno :
+Mediano o menor Arrastrada 20
+Grande Abatida
+Enorme Frenada
+Gargantuesco o Colosal Ninguno
+Grande o menor Arrastrada 30
+Enorme Abatida
+Gargantuesco o Colosal Frenada
+s, así como las rocas lanzadas por los gigantes.
+una categoría de tamaño menos de la que tienen en realidad. Un dragón
+Las criaturas voladoras son arrastradas hacia atrás 1d6x5'.
+fuerza del viento. Las criaturas voladoras son arrastradas hacia atrás 1d6x10'.
+irrastradas 1d4X10', y sufriendo 1d4 puntos de daño no letal por cada 10'. Las
+no letal a consecuencia de los golpes y el azote del viento.
+antes de ser expelidos violentamente (es posible que haya que aplicarles da- ;
+ño por caída). Si bien la velocidad de rotación de un tornado puede llegar a!
+las 300 millas/h, el embudo en sí mismo se desplaza a una media de 30 mi-,
+llas/h (unos 250' por asalto). Un tornado arranca árboles de cuajo, destruye
+edificios y provoca otros muchos tipos de destrucción de importancia.
+ENCUENTROS ALEATORIOS AL AIRE LIBRE
+Cuando te propongas generar encuentros aleatorios para una aventura que
+implique viajes al aire libre, lo primero que necesitarás es determinar las oportunidades de que suceda un encuentro en un área dererminada. Consulta la
+! siguiente tabla, determinando el área en cuestión y después tirando un d% tras
+cada hora que los PJs pasen. en unárea, para ver si ocurre un encuentro.
+POSIBILIDADES DE ENCUENTROS AL AIRE LIBRE
+Tipo de área Probabilidad en d%
+Yermo/desolada Probabilidad del 5% por hora
+Fronteriza/tierras salvajes Probabilidad del 8% por hora
+Fértil/zona civilizada Probabilidad del 10% por hora
+Densamente transitada Probabilidad del 12% por hora
+Creación de una tabla de encuentros al aire libre
+En esta sección encontrarás todas las herramientas que necesitas para
+crear tablas de encuentros al aire libre que se adapten a las diferentes regiones de tu mundo de juego. Entre éstas está la tabla 3-25: listas de encuentros al aire libre, en la cual las criaturas del Manual de monstruos están
+agrupadas de acuerdo con el entorno en el que se las suele encontrar. La
+lista incluye a todas las criaturas del Manual de monstruos excepto las. que
+se encuentran sólo bajo tierra (ver la sección anterior de este capítulo, |
+donde se proporcionan las tablas de encuentros de dungeons), las que |
+son nativas de un plano de existencia distinto del plano Material (ver:
+¡Aventuras en otros planos, a partir de la pág. 147) y algunas criaturas con.)
+VD bajo que.no suelen ser apropiadas para encuentros (como la rana, el!
+lagarto y. el mono). j
+Las tablas de encuentros de ejemplo presentadas en la sección de cal racterísticas de terreno (a partir del terreno de bosque en la pág. 87) fue-
+|ron construidas usando el procedimiento descrito a continuación. Consulta esas tablas cuando comiences a construir las tuyas propias.

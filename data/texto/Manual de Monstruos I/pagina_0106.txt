@@ -1,0 +1,110 @@
+las criaturas que golpeen a un elemental de fuego con sus armas
+ales o ataques sin arma se quemarán igual que si hubieran sufrido el
+ataque del elemental, y también empezarán a arder si no tienen éxito en
+'wmasalvación de Reflejos.
+TAMAÑOS DE ELEMENTALES DE FUEGO
+Elemental Altura Peso CD salv. quemadura
+[EMENTAL DE TIERRA
+¡Como una colina andante, la criatura. da pasos pesados l Ñ
+acercándose sobre dos piernas de roca que carecen de
+1msgos sobresalientes, sus brazos que semejan clavas de >
+a puntiaguda se balancean a sus costados, y SU px», yo
+beza carente de rasgos faciales mira inexpresiva- Y
+mente en tu dirección.
+Los elementales de tierra son inmensa-
+"mente fuertes y resistentes. Los mayores
+de ellos pueden reducir a escombros prácmente cualquier cosa. Muy pocas
+'yeces abandonan su plano natal, salvo
+al ser convocados a algún otro lugar
+mediante un conjuro.
+Cuando son convocados al
+plano Material, se forman a
+de los tipos de tierra,
+piedras, metales preciosos y
+gemas de los que hayan sido
+conjurados.
+Estas criaturas hablan ¿
+érraro, aunque rara vez 44
+deciden utilizarlo. Sus
+“voces suenan como el
+eco en un túnel profundo,
+vel ruido sordo de un
+terremoto o el rechinar de
+piedra contra piedra.
+combate
+“Aunque los elementales de tierra se mueven despacio, son oponentes
+'implacables. Pueden atravesar el suelo o la piedra firme tan fácilmente C
+omo los humanos pueden caminar sobre una superficie de tierra. Sin
+embargo, no pueden nadar, y deben rodear las masas de agua o atravesar el
+suelo bajo ellas. Los elementales de tierra son capaces de moverse bajo el
+“fondo de una masa de agua, pero preferirán no hacerlo.
+Atravesar tierra (Ex): un elemental de tierra puede moverse fluida-
+“mente a través de piedra, barro o cualquier tipo de tierra excepto metal
+con la misma facilidad que un pez nada en el agua. Cuando excava no
+deja detrás de él túnel o agujero alguno, ni provoca ondulación alguna o
+“cualquier otro signo de su presencia. Un conjuro de remover tierra lanzado
+'sobre un área que contenga en su interior a un elemental de tierra arrojará
+hacia atrás al elemental 30, dejando a la criatura atontada durante 1 asalto
+¡salvo que tenga éxito en una salvación de Fortaleza (CD 15).
+Empujón (Ex): el elemental de tierra puede iniciar una maniobra de
+mbestida sin provocar ataque de oportunidad. Los modificadores de com-
+'bate indicados más arriba, en su aptitud de Maestría de la tierra, también se
+aplican a las pruebas enfrentadas de Fuerza realizadas por el elemental.
+- Maestría de la tierra (Ex): el elemental de tierra obtiene un bonifica-
+“dorde+1 al ataque y al daño si tanto él como su enemigo están en contacto
+con el suelo. Si su enemigo estuviera en el aire o en el agua, el elemental
+sufriría un penalizador de-4 al ataque y al daño (estos modificadores
+están incluidos en el bloque de estadísticas).
+TAMAÑOS DE ELEMENTALES DE TIERRA
+Elemental Altura Peso Elemental Altura Peso
+OOO ELFO
+Este humanoide, esbelto y ligeramente más bajo que un humano, tiene la piel
+pálida y cabello oscuro. Sus orejas puntiagudas, que asoman a los lados de su
+cabeza alargada le conceden un cierto atractivo, y luce una armadura de un
+»,. diseño natural, con los colores del bosque, que parece orgánica en vez de ser
+k:- y una pieza creada por artesanos.
+Los elfos son guardianes esquivos de los bosques, que se dedican al estudio de la magia
+5 yelmanejo de la espada mientras
+duran sus largas vidas.
+Estos seres miden unos 5 de alto y
+suelen pesar unas 100 lb. Viven de las
+frutas y los cereales, aunque de vez en
+cuando cazan para conseguir carne fresca.
+Prefieren las ropas de colores vivos, not-
+A malmente con una capa verde y gris que se
+confunda bien con los colores del bosque.
+Les gustan las cosas hermosas, desde las joyas
+gus JOy:
+“e ¿ elegantes a las flores atractivas con que
+ó A A =/ decorar la ropa y las herramientas.
+e pay ,
+$ "5 Al igual que los enanos, los elfos
+F ] Ñ son maestros artesanos, aunque
+, EA y ) trabajan la madera y el metal
+q 2% enlugar del metal y la piedra. Los
+E? g yhp
+s be 1 » objetos élficos son apreciados por
+y p -Í otras razas, y muchas comunida-
+0 E des élficas han prosperado inter-
+Elemental de tierra ha cambiando sus productos manu-
+Ae facturados con otras gentes, tanto de
+los bosques como de fuera de ellos.
+'—— Loselfos hablan élfico, y la mayoría conocen también el común y
+el silvano.
+La mayoría de los elfos que se encuentran lejos de sus hogares son combatientes; la información del bloque de estadísticas corresponde a uno de
+1% nivel,
+OMBATE
+Los elfos son combatientes precavidos y, cuando es posible, se toman su
+tiempo para evaluar a sus oponentes y la ubicación de la batalla, aumentando su ventaja mediante el empleo de emboscadas, el uso de francotiradores y el camuflaje. Prefieren disparar desde lugares a cubierto y retirarse
+antes de ser vistos, repitiendo esta maniobra hasta que todos sus enemigos
+han muerto. Prefieren los arcos largos y cortos, los estoques y las espadas
+largas. En el combate cuerpo a cuerpo, los elfos son elegantes y mortiferos, utilizando complejas maniobras que son hermosas de observar. A
+menudo, sus magos utilizan conjuros de dormir durante el combate, pues
+no afectarán con ellos a otros elfos.
+Rasgos élficos (Ex): los elfos poseen los rasgos raciales siguientes.
+— +2 Destreza, -2 Constitución.
+— Tamaño Mediano.
+— La velocidad táctica terrestre de un elfo es de 30".
+— Inmunidad a los conjuros y efectos de dormir, y poseen un bonificador racial de +2 a las salvaciones contra conjuros o efectos de encantamiento (no reflejados en los modificadores a los TS que figuran en las
+fichas de más adelante).
+— Visión en la penumbra.

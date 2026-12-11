@@ -1,0 +1,85 @@
+Ataques: el bonificador de araque base de una criarura titánica Salvaciones:
+(con cualquier ataque que pueda realizar vación base de «
+Sila criarura base no posee ataque físico que inflija daño, se le rística se aplica 1
+asigna un ataque natural que se corresponda con lá criatura base. Caracteristi
+Daño: Se sustituyen los valores de daño de la criatura base por como se indica
+os valores de daño titánico tal y como aparecen abajo puntuación de I
+! cia, Sabiduria y
+lALORES DE DAÑO TITÁNICO
+Habilidades
+Mordisco Garra Cornada Golpetazo A
+Dotes: una €
+Frente/Alcance: el Frente/Alcance de una criatura titánica es adicional,
+forma de su cuerpo. Terreno/Cli
+Ataques especiales: una criatura titánica conserva los ataques Organizació
+especiales de la criatura base y también gana las aptitudes y mo- Valor de des:
+dificaciones que se describen abajo. nor. Idéntico al «
+a Zona de ataque(Ex): la zona de ataque de una criatura titánica (co- es de 20 mayor.
+: mola aptitud de una araña para crear telarañas) aumenta de tamaño Tesoro: idént
+en proporciones gigantescas. Se multiplican la altura, anchura y Alineamient
+: longitud de la zona de ataque de la criatura base, según el modifica- Avance: ning
+: dor de área que aparece en la tabla de abajo Modificadores tiránicos.
+Daño aumentado (Ex):el daño de una ataque especial, quenosea Ejemplo de cria
+veneno o pisotear, se triplica, siinflige daño de puntos de golpe, He aquí un ejer
+Aumento de veneno (Ex): si la criatura base posee ataque veneno- criatura base,
+so, el daño inicial y secundario sube a 2d6. La salvación CD para
+evitar el veneno de la criatura titánica es de 22+ el modificador de Sapo titánico
+Constitución de la criatura. Animal Gargar
+Pisotear (Ex): como acción estándar durante su turno, en cada asal Dados de golpe
+to, una criatura titánica puede pisotear a los oponentes Enormes o Iniciativa: +0
+| más pequeños. Este ataque inflige una cantidad de puntos de daño Velocidad: 20'
+igual a 3d8+1 1/2 veces el bonificador de Fuerza de la criatura. Un CA: 26 (-4 tama
+oponte pisoteado puede intentar o bien un ataque de oportunidad, Ataques: mordi
+con un penalizador-4, o una salvación de Reflejos (ED 224 el bonifi- Daño: mordisco
+cador de Fuerza de la criatura titánica) para sufrir la mitad del daño Frente/Alcance
+Cualidades especiales: idénticas a las de la criatura base. Ataques espec
+Cualidades esp
+NODIFICADORES TITÁNICOS
+! Salvaciones: Fo
+Tamaño de la
+Criatura Base Fue Des Con Zona Modificador Caracteristicas
+Minúsculo +36 12 +16 «12 Habilidades: Ar
+Diminuto +36 -10 +16 «10 Dotes: Gran for
+rial 4 9 pRS 9 Terreno/Clima
+Organización: :
+Valor
+y pu
+puede inténtar o U
+o una salvación €
+una cnatura titanica ene un bonificador de sal
+14 en cada categoría (el modificador de Caracte:
+ormalmente)
+as: Fuer Destreza y Constitución varian ral v
+en la tabla de Modificadores titánicos, pero la
+destreza nunca puede ser menor de 10. Inteligen-
+Carisma son idénticos a los de la criatura base.
+] idénticas á las de la criatura base, ajustadas á los
+is puntuaciones de tamaño y característica
+iatura titánica recibe Gran fortaleza como dote
+na: idéntico al de la criatura base
+n: solitario, pareja o agrupamiento (3+5),
+fio: 13 si el VD de la criatura base es de 1 0 mele la criatura base +13, si el VD de la criatura base
+ico al de la criatura base.
+o: idéntico al de la criatura base.
+uno
+tura titánica
+aplo de criátura titánica que usa un sapo como
+Tuesco
+ño, +20 natural), toque 6, desprevenido 26
+CO +27 efe
+ales: pisotear 3d8+19
+eciales: visión en la penumbra
+istar +5, Esconderse -4, Escuchar +5
+aleza (A
+tierras templadas y cálidas y acuáticas
+solitaria
+de desafio: 13
+O: ninguno
+Alineamiento: neutral (siempre)
+Avance:
+Pisotear (Ex): Como acción estandar dunl rante su turno, en cada asalto, un sapo tí
+e tanico puede pisotear a un oponente
+Enorme o menor. Este ataque inflige 3d8+19
+ntos de daño contundente. Un oponente pisoteado,
+nataque de oportunidad con un penalizador de +,
+e Reflejos (CD 35) para sufrir la mitad del daño.

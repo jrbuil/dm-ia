@@ -1,0 +1,122 @@
+TABLA 3—17: TIPOS DE PUERTAS. ALEATORIOS
+d% Tipo (CD para romperla)
+01-08 De madera, normal, abierta
+09 De madera, normal, abierta y con.trampa
+10-23 De madera, normal, atascada (13) q
+24 De madera,.normal, atascada (13) y con trampa +
+25-29 De madera, normal, con llave (15) +
+30 De madera, normal, con llave (15) y con. trampa -.. :
+31-35 De madera, buena, abierta 4
+¿36 De.madera, buena, abierta y. con trampa E)
+37-44 De madera, buena, atascada (18)
+¿43 De madera, buena, atascada (18) y con trampa
+46-49 De madera, buena, con llave (18)
+50 De madera, buena, con llave (18) y con trampa
+51-55 De madera, recia, abierta
+56 De madera, recia, abierta y con trampa
+¿57-64 De madera, recia, atascada (23)
+¿65 De madera, recia, atascada (23) y con trampa 4
+166-69 De madera, recia, con llave (25) 4
+¿70 De madera, recia, con llave (25) y con trampa 4
+71 De piedra, abierta
+72 De piedra, abierta y con trampa
+73-75 De piedra, atascada (28)
+76 De piedra, atascada (28) y con trampa
+77-79 De piedra, cerrada con llave (28)
+80 De piedra, cerrada con llave (28) y.con trampa
+¿81 De hierro, abierta
+¿82 De hierro, abierta y con trampa
+183-85 De hierro, atascada (28)
+86 De hierro, atascada (28) y con. trampa...
+87-89 De hierro, cerrada con llave (28)
+90 De hierro, cerrada con llave (28) y con trampa.
+¿91-93 Puerta deslizante hacia un lado (no se abre normalmente). Tira
+otra vez el tipo (ignora >91). Añade un +1 a la CD para romperla.
+94-96 Puerta deslizante hacia abajo (no se abre normalmente)..Tira otra
+vez el tipo (ignora 291). Añade un +1 a la CD para.romperla.
+97-99 Puerta deslizante hacia arriba (no se abre normalmente).
+Tira otra vez el tipo (ignora 291). Añade un +2 a la CD para 4
+romperla. 4
+100 Puerta reforzada mágicamente. Tira otra vez el tipo (ignora 291)....4
+CD para romperla.es 30 para madera y 40 para piedra.o hierro. 4
+Con trampa: vuelve a tirar.en la tabla 3-19; trampas aleatorias de VD 1-3, en
+la tabla 3-20: trampas de VD 4-6, o.en la tabla 3-21: trampas de VD 7-10,
+para determinar la naturaleza de la trampa, después consulta la
+descripción de la trampa en las páginas 70-74,
+Primero crea las partes especiales. Éstas pueden ser habitaciones con
+¿los monstruos y los tesoros que te gusten, retorcidas trampas, extrañas
+¡habitaciones con estanques mágicos o estatuas encantadas, misterios y
+¡enigmas, o cualquier otra cosa inusual que quieras introducir, Cuando
+linventes el contenido de.una habitación, descríbelo en la clave, dale un
+número y sitúa el número en el mapa para que te indique dónde se va a
+encontrar lo descrito, Para determinar qué tipo de puerta (o puertas)
+tiene una habitación, puedes tirar un d% y mirar la tabla 3-17: tipos de
+puertas aleatorios, o simplemente elegir un tipo de puerta de entre las
+de la lista.
+Lo siguiente que debes hacer es terminar de llenar.el resto del dungeon, decidiendo qué irá en cada habitación, o determinándolo aleatoriamente con la tabla 3-18: contenido aleatorio de las. habitaciones. Los resultados que saques te irán enviando a otras tablas, tanto aquí como en
+otros capítulos.
+| Puedes tirar con antelación por cada puerta e ir anotando los resultaidos. en. la clave o simplemente ve haciéndolo a medida que juegues. Si
+| quieres, incluso puedes jugar con un mapa en blanco e ir tirando lo rela:
+tivo alas puertas y los contenidos de las habitaciones a medida que. los
+personajes vayan explorando, una habitación cada vez. j
+ENCUENTROS ALEATORIOS EN DUNGEONS]
+Esta sección te enseña cómo generar encuentros aleatorios, más concre-!
+tamente, encuentros en dungeons. Puedes utilizar estas tablas simple-/
+mente como una lista de la que escoges los encuentros para poner en el;
+¿dungeon. pS -
+4 Las tablas de encuentros en dungeons que se dan aquí ofrecen una
+amplia variedad de posibilidades, pero aún así representan sólo una pe-
+: queña fracción de las criaturas (y.combinaciones de criaturas) que podrí-.
+an formar parte de un encuentro apropiado para un nivel concreto den-,
+_tro de un dungeon. Usando las reglas sobre VD y.NE (ver pág.48), podrás;
+| diseñar tus propios encuentros para complementar o reemplazar alos de]
+las tablas. o o
+Cómo usar las tablas Dl 4
+Para generar un encuentro aleatorio de un dungeon sigue estos pasos]
+1. Determina el nivel del dungeon (consulta más abajo) para el cual.
+pe generar un encuentro. PE
+2, Tira un d% y consulta la tabla 4-13: tabla maestra de encuentros ale-;
+intánies para ver en qué tabla de encuentros en dungeons debes tirar...
+1 3.Tira en la tabla apropiada de encuentros en dungeons (desde 1: ni:
+' vel hasta 20: nivel ) para ver qué criaturas aparecen en el encuentro. En;
+algunos casos, esta tirada puede hacerte tirar de nuevo en la tabla del ni-,
+vel superior o.inferior al que te encuentras.
+4, Consulta el Manual de monstruos (o. en algunos.casos.el capítulo 4 del )
+este libro si el encuentro es con uno o más PN]s) para. encontrar las esta-:
+dísticas y. otra información acerca de la criatura. o criaturas del encuentro.
+Usa el apartado Tesoro de la descripción del monstruo para determinar,
+_¡cuánto tesoro puede tener el encuentro (si tiene). —
+Esta sección te proporciona unos cuantos ejemplos de cómo crear des-|
+cripciones de las áreas.de encuentro, que pueden ser más (o.menos) deta-|
+lladas que las notas que tú utilizas, pero en todo caso te proporcionan una.
+idea de lo que necesitas tener anotado para tener una aventura lista para.
+jugar. Las anotaciones en cursiva te explican cómo usar el mapa de dunge-
+TaBLA 3-18: CONTENIDO ALEATORIO DE LAS HABITACIONES
+d% Contenido LS
+01-18 Monstruo
+19-44 Monstruo y mobiliario A
+45 Monstruo y tesoro escondido
+46 Monstruo y trampa__—____
+47 Monstruo, mobiliario y tesoro escondido
+48 Monstruo, mobiliario y trampa
+49 Monstruo, tesoro escondido y trampa
+50 Monstruo, mobiliario, tesoro escondido y trampa
+51-76 Mobiliario S
+77 Mobiliario y tesoro escondido ..
+78 Mobiliario y trampa
+79 Mobiliario, tesoro escondido y trampa
+30 Tesoro escondido
+81 ..—— Tesoro escondido y trampa...
+82 Trampa
+Rasgos: tira 1d4 rasgos secundarios en la tabla 3-12: rasgos y mobiliario
+secundarios. (01-40), 1d4 rasgos principales en la tabla 3-11: rasgos y._../
+mobiliario.principales. (41-80), o en las dos (81-100). a
+Tesoro escondido; tira para obtener un tesoro del nivel del dungeon en la tabla.
+3-5: tesoros. Generalmente el tesoro está escondido de una o”
+| requiere una prueba de Buscar (CD 20 + nivel del dungeon) para encontrarlo
+Monstruo; tira en la. tabla de encuentros.de dungeon (ver. a continuación
+para el nivel apropiado de dungeon. Las criaturas que están. en
+| habitaciones con trampas pueden conocer o no las trampas que hay.
+Trampa: tira. en la tabla 3-19: trampas aleatorias de VD 1-3, tabla 3-20:
+¿trampas aleatorias de VD 4-6, o en la tabla 3-21: trampas aleatorias de VD
+7-10,.0 inventa una.que se corresponda con el contenido de la habitación.

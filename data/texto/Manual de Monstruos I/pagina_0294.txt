@@ -1,0 +1,119 @@
+que un monstruo tenga un TS bueno diferente, al respecto consulta la
+Tabla 44.
+Características: si una plantilla cambia una o más puntuaciones de
+característica, esos cambios figurarán aquí.
+Habilidades: como sucede con los ataques, cambiar un tipo de monstruo no siempre cambia sus puntos de habilidades. La mayoría de las
+plantillas no cambian el número de DG que tiene una criatura, y por eso.no
+tienes que ajustar las habilidades excepto si cambian las características clave
+de ellas, si la plantilla proporciona un bonificador a una o más habilidades, o
+si da una dote que proporciona un bonificador a una prueba de habilidad.
+Si esta entrada cambia el modo de determinación de los puntos de
+habilidad, por lo general solamente resultarán afectados los puntos de
+habilidad obtenidos después de aplicar la plantilla. Trata las habilidades
+citadas en la descripción de la criatura base como habilidades de clase,
+igual que las nuevas habilidades proporcionadas por la plantilla.
+Dotes: como la mayoría de plantillas no cambian el número de DG que
+tiene la criatura, una plantilla no debería cambiar el número de dotes que
+tiene. Algunas plantillas conceden una o más dotes adicionales.
+Entorno: habitualmente el mismo de la criatura base.
+Organización: habitualmente la misma de la criatura base.
+Valor de desafío: la mayoría de plantillas incrementan el VD de la criatura. La plantilla puede proporcionar un modificador que debe añadirse al
+VD de la criatura base, o puede especificar un abanico de modificadores
+dependientes de los DG o del VD de la criatura original.
+Tesoro: habitualmente el mismo de la criatura base.
+Alineamiento: habitualmente el mismo de la criatura base, salvo
+que la plantilla esté asociada a un alineamiento determinado (como las
+plantillas celestial e infernal, y cualquier plantilla que cambie el tipo de la
+criatura a muerto viviente).
+Avance: habitualmente el mismo de la criatura base,
+Ajuste de nivel: la entrada de ajuste de nivel es un modificador al
+ajuste de nivel de la criatura base. Un ajuste de nivel no tiene significado
+excepto si la criatura conserva la suficiente Inteligencia (mínimo 3) para
+obtener niveles de clase después de aplicar la plantilla.
+AÑADIR UNA PLANTILLA PASO A PASO
+Todas las plantillas presentes en este libro incluyen al menos un ejemplo
+de la plantilla aplicada a una criatura. Para aplicar una plantilla a una criatura tú mismo, sigue los pasos que describimos a continuación.
+Si la plantilla cambia el tamaño de la criatura base, utiliza la Tabla 4-2 para
+calcular los cambios en la armadura natural, CA y tiradas de ataque. Comprueba
+el texto de la plantilla para ver si se aplican modificadores de tamaño a la Fuerza,
+Destreza y Constitución. La línea de Características ya puede tenerlas en cuenta.
+Suma todos los modificadores a característica del tamaño y de la línea
+Características de la plantilla a las puntuaciones de característica de la
+criatura base.
+Cuando conozcas el nuevo modificador de Constitución y cualquier
+cambio a los DG, vuelve a calcular los puntos de golpe del monstruo con
+plantilla, Consulta DG y puntos de golpe, anteriormente en este capítulo.
+El nuevo modificador de Constitución también cambia el modificador
+al TS de Fortaleza y cualquier bonificador de habilidad para pruebas de
+Concentración. Comprueba si tienes Gran fortaleza u otra dote que afecte
+al modificador de Fortaleza y aplícalas ahora.
+Cuando sepas el nuevo modificador de Destreza, vuelve a calcular el
+bonificador de Iniciativa y el de CA. Aplica los modificadores por tamaño
+y armadura natural en este momento. Comprueba si tiene Iniciativa mejotada o cualquier otra dote que afecte a la Iniciativa y aplícalas ahora.
+Comprueba si la criatura base o la criatura con plantilla usa Sutileza con
+las armas con uno o más de sus ataques. Si lo hace, utiliza el nuevo modificador de Destreza para volver a calcular el bonificador al ataque. Aplica
+cualquier modificador de tamaño al mismo tiempo.
+El nuevo modificador de Destreza también cambia el modificador del
+TS de Reflejos y cualquier habilidad con la Destreza como característica
+clave. Comprueba si tienes Reflejos rápidos o cualquier otra dote que
+afecte al modificador de Reflejos y aplícalo ahora.
+Cuando conozcas el nuevo modificador de Fuerza, comprueba si la
+criatura base o la criatura con plantilla usa Sutileza con las armas. Para
+todos los ataque que no utilizan Sutileza con las armas, utiliza el nuevo
+modificador de Fuerza para volver a calcular el bonificador al ataque.
+Aplica cualquier modificador de tamaño al mismo tiempo.
+El nuevo modificador de Fuerza afecta al daño y a cualquier habilidad
+con la Fuerza como característica clave.
+Cuando sepas el nuevo modificador de Inteligencia, vuelve a calcular
+los modificadores a las habilidades para cualquiera de ellas que use la Inteligencia como característica clave.
+Cuando tengas el nuevo modificador de Sabiduría, vuelve a calcular el
+modificador de los TS de Voluntad y los modificadores a las habilidades
+para cualquiera de ellas que use la Sabiduría como característica clave.
+Comprueba si tienes Voluntad de hierro o cualquier otra dote que afecte al
+modificador de Voluntad y aplícalas ahora.
+Vuelve a calcular las CD de los TS para todas las aptitudes especiales de
+la criatura base que se conserven (las aptitudes especiales de la plantilla te
+indican cómo calcular sus CD). La formula para la mayoría de CD es 10 +
+1/2 de los DG de la criatura + el modificador de la característica relevante
+de la criatura que usa el ataque. Típicamente, cada aptitud esta relacionada
+con cierto tipo de características, como describimos a continuación:
+Fuerza: cualquier aplicación de fuerza, aplastamiento, ligadura o constricción.
+Destreza: movimiento, restricciones al movimiento, impactar con un
+proyectil, enmarañamiento, telarañas.
+Constitución: casi cualquier cosa que provenga del cuerpo de la criatura,
+incluyendo veneno y armas de aliento,
+Inteligencia: efectos de ilusión.
+Sabiduría: efectos mentales o de percepción (excepto los hechizos y
+compulsiones, ver Carisma).
+Carisma: el Carisma de la criatura afecta a la CD de salvación de cualquier
+aptitud sortílega que tenga la criatura. Utiliza el modificador de Carisma para
+cualquier ataque o efecto que ponga a prueba la voluntad de un contrincante:
+ataques de mirada, hechizos, compulsiones, consunción de energía. Utiliza
+también el modificador de Carisma para cualquier CD que normalmente se
+basaría en una puntuación de característica de la que carece la criatura. Por
+ejemplo, las criaturas muertas vivientes no tienen puntuación de Constitución, así que cualquier ataque venenoso que tengan utilizará su modificador
+de Carisma para determinar la CD de la salvación.
+Añade cualquier nueva aptitud sortílega concedida por la plantilla.
+Suma cualquier bonificador a las habilidades proporcionado por la
+plantilla.
+Añade cualquier dote proporcionada en la plantilla que aún no se haya
+tenido en cuenta.
+Actualiza el VD tal como se indica en la plantilla.
+Cómo añadir más de una plantilla
+En teoría, no hay límite al número de plantillas que puedes añadir a una
+criatura. Para añadir más de una, basta con hacerlo una detrás de otra.
+Aplica siempre las plantillas heredadas antes que las adquiridas. Cuando
+apliques plantillas múltiples, presta atención al tipo de criatura, puesto
+que la plantilla que acabas de añadir puede hacer que la criatura se vuelva
+inadecuada para otras plantillas que quisieras añadir luego. Por ejemplo,
+un vampiro no puede convertirse en liche, y a la inversa.
+VALOR DE DESAFÍO DE UN
+Cuando añades puntuaciones de característica más altas, niveles de clase,
+DG o una plantilla a un monstruo, lo estás convirtiendo en un oponente
+que será un desafío mayor para tus jugadores.
+Alañadir niveles de clase a una criatura con 10 menos DG, avanzas a la criatura como un personaje. Para otros casos, utiliza las siguientes indicaciones.
+CÓMO AÑADIR NIVELES DE CLASE
+Si estás avanzando a un monstruo añadiendo niveles de clase de personaje
+jugador, decide si los niveles de clase incrementan directamente las aptitudes existentes del monstruo.
+Cuando añadas niveles de clase a una criatura, deberías proporcionarle
+puntuaciones de característica típicas apropiadas para esa clase. La mayoría

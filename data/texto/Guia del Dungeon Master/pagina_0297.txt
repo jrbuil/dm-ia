@@ -1,0 +1,94 @@
+Los ataques psiónicos casi siempre permiten un TS de Voluntad con el
+objeto de resistirse a ellos. Sin embargo, no todos los poderes psiónicos
+son ataques mentales. Algunas aptitudes psiónicas permiten a una criatura adquirir una nueva forma, curar heridas o teleportarse a grandes distancias. Algunas criaturas psiónicas pueden ver el futuro, el pasado y el
+presente (en lugares alejados), así como leer la mente.
+POLIMORFAR
+A Lidda le pareció que el capitán de la guardia actuaba de un modo un;
+tanto extraño, pero lo atribuyó a los nervios. Sin embargo, al darse la vuelta, oyó un extraño ruido detrás de ella, Volvió a darse la vuelta rápida-
+¿mente y vio que aquel hombre se había convertido en un monstruo azul
+de 10' de alto con un espadón: un ogro hechicero.
+La magia puede hacer que las criaturas y los personajes cambien de
+forma, a veces en contra de su voluntad, pero normalmente para sacar
+partido de alguna ventaja. Las criaturas polimorfadas tienen la misma
+mente que antes, pero con una forma física diferente, /
+El conjuro polimorfar (consulta el Manual del jugador) define el efecto
+general de este efecto.
+Las criaturas que se polimorfan a sí mismas mediante una aptitud (no
+mediante un conjuro) no sufren desorientación alguna (como la descrita
+en polimorfar).
+El tipo de criatura no cambia cuando se polimorfa, así que un arma especial contra un cierto tipo de criatura seguirá teniendo el mismo efecto
+aunque la criatura esté polimorfada, De la misma forma, una criatura que
+¡se polimorfa en otra, no estará sujeta a los efectos de un arma dirigida
+contra el segundo tipo de criatura.
+El bonificador de enemigo predilecto del explorador se basa en el conocimiento de su enemigo: si una criatura que es. enemigo predilecto de
+un explorador se polimorfa en otra cosa, el explorador no dispone de di-
+¿cho bonificador.
+El bonificador de un enano que lucha contra. un gigante se basa en la
+diferencia de tamaño y de forma, así que no dispondría de él si un gigante se polimorfa en otra cosa, pero lo obtendría si cualquier otra criatura se
+transformara en un gigante.
+RAYOS
+Un fino haz de luz verde sale de uno de los ojos del contemplador y atraviesa ,
+la sala hacia Mialee. Intenta esquivarlo (tal como lo haría para evitar una fle- |
+cha o una espada), pero el rayo la alcanza inexorablemente, La energía verde
+la rodea haciendo que su cuerpo se encienda y trata de desintegrarla. En su
+rostro se dibuja el dolor de la lucha interna que mantiene para resistir el conjuro. Al cabo de un instante, la energía verde ha desaparecido y Mialee está a
+salvo. Pero entonces el contemplador lanza otro rayo ocular hacia ella...
+Todos los ataques de rayo, tanto si provienen de un conjuro de rayo de debilitamiento como del rayo ocular de un contemplador, tienen que superar un ataque de toque a distancia contra el objetivo. Cada rayo tiene su propio alcance,
+| que debe considerarse el alcance máximo. La tirada de ataque de un rayo nun-
+¿ca sufre una penalización por la distancia. Siun rayo impacta, normalmente se
+¡permite a la víctima realizar un TS (Fortaleza o Voluntad). Los rayos nunca permiten un TS de Reflejos, pero si el bonificador a la CA de un personaje es elevado, puede ser difícil, en primera instancia, acertar en su cuerpo con el rayo.
+REDUCCIÓN DEL DAÑO
+La flecha se clava en el vampiro, pero éste se la arranca impávido y empieza a reír al tiempo que su herida se cierra de forma inmediata. “Tendrás que hacerlo mejor”, sisea.
+VARIANTE: PODERES PSIÓNICOS NO MÁGICOS
+Según esta variante de las reglas, los poderes psiónicos no son en absoluto
+mágicos, sino un tipo completamente distinto de poder extraordinario. Los
+campos antimagia no tienen ningún efecto sobre los psiónicos (y de la misma
+forma, la mayoría de aptitudes psiónicas no pueden interferir con la magia).
+La inmunidad o resistencia a la magia que pueda tener una criatura no sirven
+Algunas criaturas mágicas tienen la aptitud sobrenatural de curar al,
+instante el daño producido por armas o simplemente de ignorar los im- |
+pactos, como si fueran invulnerables. 4
+La cifra que forma parte de la reducción del daño de una criatura es la:
+¡cantidad de puntos de golpe que ésta puede ignorar de los ataques norimales. Una criatura que tenga una reducción del daño de 5 puntos y reci-
+¿ba un ataque de 8, sólo perderá 3 puntos.
+Es habitual que ciertos tipos de arma puedan traspasar esta reducción.
+Esta información está separada del número de reducción del daño por,
+¿una barra. Por ejemplo, la reducción del daño del hombre-lobo es 10/pla-,
+ta, lo que significa que esta criatura ignora los primeros. 10 puntos de da- |
+ño de cualquier ataque normal a menos que el arma esté hecha de plata
+alquímica. Las armas mágicas (las que tienen un bonificador de mejora de
++1 o superior, exceptuando las que lo tienen por ser de gran calidad) pueden traspasar otros tipos de reducción del daño; también algunos tipos de
+armas (como cortantes o contundentes), y armas en las que se haya im-
+'buido un alineamiento (como el que se obtiene mediante la aptitud espe-
+¡cial de sagrada o el conjuro de alinear arma). Si después de la barra hay un
+¡guión (como en la reducción del daño del bárbaro) entonces la reducción. ,
+les efectiva contra cualquier ataque que no ignore la reducción del daño.
+La munición disparada con un arma de proyectiles que tenga un bono de
+mejora de +1 o superior, se considera mágica a efectos de traspasar la reducción del daño. Por ejemplo, una piedra lanzada con una honda +1se considera mágica. Del mismo modo, la munición disparada por un arma de proyectiles que posea un alineamiento (como un arco largo sagrado +10 una ballesta
+bajo los efectos del conjuro alinear-arma), gana. el mismo alineamiento que
+dicha arma (además de cualquier otro que tuviese con.anterioridad). Por |
+ejemplo, una flecha sacrílega +1 disparada con un arco corto anárquico +2 posee,
+ría tanto alineamiento maligno como caótico (el primero gracias a su propia.
+aptitud especial de sacrílega y el segundo a causa del arco corto).
+Siempre que una reducción del daño niega completamente el daño de
+un ataque, también niega la mayoría de efectos que acompañan el ataque...
+como las heridas con veneno, el ataque aturdidor del monje o las enferme-.
+dades. La reducción del daño no afecta alos ataques de toque, daño por energía hecho con un ataque (como el ataque de un elemental de fuego) o losataques que consumen energía. Tampoco afecta a venenos o enfermedades que
+actúan por inhalación, ingestión o contacto. Los ataques que nO. provocan
+daño gracias a la reducción del daño no interrumpen los conjuros,
+Los conjuros, las aptitudes sortílegas y los ataques de energía (incluso
+el fuego no mágico) ignoran la reducción del daño.
+Aveces la reducción del daño aparece en forma de curación instantánea. Una espada alcanza aun demonio y le provoca una profunda herida,
+pero ésta se cierra tan rápidamente como se produjo. Otras veces la reducción viene provocada por la dureza de la piel o del cuerpo, como ocurre con gárgolas y gólem de hierro. En ambos casos, los personajes se pueden dar cuenta que los ataques convencionales no sirven de mucho.
+Si una criatura posee reducciones del daño de diferentes orígenes, éstas no se apilan, sino que la criatura se beneficia de la mejor dependiendo
+de la situación. Por ejemplo, un hombre-oso con reducción del daño
+10/plata recibe un conjuro de poder de la justicia y gana una reducción del
+daño de 5/maligno. Si la criatura es atacada con un arma que no es de plata ni maligna, sufre 10 puntos de daño menos de cada ataque. Las heridas
+causadas por un arma de plata que no sea.maligna se ven reducidas en $
+puntos por ataque (ya que traspasa la RD 10/plata, pero no la RD 5/maligno), y las heridas de un arma maligna que no sea de plata se reducen en
+10 puntos por ataque (ya que traspasa la RD 5/maligno, pero no la RD
+10/plata). Tan sólo un arma que sea de plata y además maligna (como un.
+arma argentada sacrílega) causará daño completo a la criatura.
+de nada contra las aptitudes psiónicas.
+El peligro de esta variante es que, sin los controles tradicionales que la magia
+exige, las aptitudes psiónicas amenazan con convertirse en inmensamente poderosas. Como las defensas tradicionales contra la magia no funcionan, es necesario añadir defensas psiónicas a las tablas de tesoro y de conjuros.

@@ -1,0 +1,96 @@
+adicional a los ataques a distancia mientras hostigan, pero
+sólo si el objetivo se encuentra a 30” o menos.
+A 42 nivel, un acechador de las tierras altas gana un
+bonificador de capacidad de +1 a la CA durante cualquier
+asalto que se mueva al menos 10”. Éste se aplica tan pronto
+como se haya desplazado 10” y dura hasta el inicio de su
+siguiente turno. El bonificador aumenta a +2 en el 82
+nivel.
+Unacechador de las tierras altas pierde esta aptitud cuando
+llevaarmadura media o pesada o carga mediana o pesada. Si
+obtiene la aptitud hostigar de otra clase, los bonificadores se
+apilan.
+Rastreador veloz (Ex): comenzando por 3" nivel, un
+acechador de las tierras altas puede moverse a su velocidad
+normal mientras esté siguiendo rastros. Consulta el rasgo de
+dlase explorador, pág. 40 del Manual del jugador.
+Pies firmes (Ex): a partir del 5" nivel, un acechador de las
+tierras altas conoce bien los peligros del terreno montañoso.
+Puede ignorar los modificadores a la CD en las pruebas de
+Equilibrio, Moverse sigilosamente y Piruetas impuestos por
+pedregales, escombros leves y densos, pendientes empinadas
+vescaleras (ver las páginas 89 y 90 de la Guía del Dungeon
+Maste»). Tampoco necesita realizar una prueba de Equilibrio
+1CD 10 cuando corra o cargue bajando por una pendiente
+empinada.
+Camuflaje (Ex): al alcanzar 7? nivel, un acechador de las
+tierras altas puede utilizar la habilidad de Esconderse en
+cualquier tipo de terreno natural
+EJEMPLO DE ACECHADOR
+DELAS TIERRAS ALTAS
+Egeth Cazadora oscura Kolae-Gileana: mujer goliat Exp
+5/Ata3; VD 9; humanoide monstruosa Mediana; DG 8d8+24;
+pg 63; Inic +4; Vel 30 CA 21, toque 15, desprevenida 16;
+'Atqbase +8; Pre +14; Atq +11 c/c (2d6+3, lanza larga Grande
+de gran calidad) o +14 a distancia (2d6+2/x3, arco largo
+compuesto Grande de gran calidad); Atq compl +11/+6 c/c
+(2d6+3, lanza larga Grande de gran calidad) o +12/+12/+7 a
+distancia (2d6+2/23, arco largo compuesto Grande de gran
+calidad); AE enemigo predilecto animales +2, enemigo
+predilecto bestias mágicas +4, estilo de combate (arquería),
+hostigar+1d6; CE beneficios del compañero animal, compaero animal (lobo), empatía salvaje +4 (+0 bestias mágicas),
+rasgos de goliat, rastreador veloz, zancada montañesa; AL
+Habilidades y dotes: Averiguar intenciones +4, Avistar +13,
+Esconderse +12, Escuchar +13, Moverse sigilosamente +12,
+Saber (geografía) +6, Saber (Naturaleza) +8, Saltar +6, Super
+vivencia +13 (+15 para evitar perderse o peligros naturales o
+enla superficie), Trepar +6; Aguante?, Disparo a bocajarro,
+Disparo preciso, Disparo rápido”, Rastrear”, Soltura con un
+arma (arco largo).
+Idiomas: común, gol-kaa; gigante.
+Compañero animal (Ex): Egeth tiene un lobo llamado
+Corredor veloz como compañero animal (ver el Manual de
+monstruos, páginas 275 y 276). Su truco adicional es ataca.
+Beneficios del compañero animal: Egeth y Corredor
+veloz comparten las cualidades especiales de vínculo y
+compartir conjuros.
+Compartir conjuros (Ex): Egeth puede hacer que cualquier
+conjuro que lance sobre sí misma afecte también a su compañero animal si éste está a 5” o menos en el momento de
+hacerlo. Además, puede lanzar un conjuro con un objetivo
+de “tú” sobre su lobo.
+Vínculo (Ex): Egeth puede controlar a Corredor veloz
+como una acción gratuita. Además, gana un bonificador de
+circunstancia de +4 a todas las pruebas de empatía salvaje y
+Trato con animales realizadas con relación a su lobo.
+Enemigo predilecto (Ex): Egeth gana un bonificador de
++2 a sus pruebas de Averiguar intenciones, Avistar, Engañar,
+Escuchar y Supervivencia cuando utiliza estas habilidades
+contra animales. También obtiene el mismo modificador en
+las tiradas de daño con armas.
+Contra bestias mágicas, obtiene un bonificador de +4 en
+las pruebas de esas mismas habilidades y las tiradas de daño
+con armas.
+Hostigar (Ex): Egeth obtiene un bonificador de capacidad
++1 a la CA e inflige 1d6 puntos de daño adicional en todos
+los ataques que realice durante cualquier asalto en el que se
+mueva al menos 10”. Este daño adicional se aplica solamente
+alos ataques realizados durante su turno. También se aplica a
+los ataques a distancia contra objetivos que se encuentren a 30'
+o menos. Las criaturas con ocultación, las que no tengan una
+anatomía reconocible y aquellas inmunes al daño adicional de
+losimpactos críticos no son vulnerables a éste. Egeth pierde
+esta aptitud cuando lleva armadura media o pesada o carga
+mediana o pesada
+Rasgos de goliat: la estatura física de Egeth le permite
+actuar como si fuera de una categoría de tamaño mayor, lo que
+incluye el uso de armas diseñadas para criaturas con esta categoría. Egeth puede llevara cabo saltos de longitud y de altura
+sin carrera como si los iniciara corriendo. También puede
+realizar escaladas aceleradas sin sufrir un penalizador de =5
+a las pruebas de Trepar. Egeth se aclimata automáticamente
+a la vida a grandes alturas y no sufre los penalizadores por
+altitud descritos en la pág. 90 de la Guía del Dungeon Master
+(los goliat están detallados en Razas de piedra).
+Rastreador veloz (Ex)
+cidad normal mientras esté siguiendo rastros sin sufrir el
+: Egeth puede moverse a su velopenalizador de -5 habitual, o con sólo uno de -10 cuando se
+mueve al doble de su velocidad normal mientras rastrea.

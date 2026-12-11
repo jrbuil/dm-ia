@@ -1,0 +1,102 @@
+Tasta 4-8: ROLLOS DE PERGAMINO (CONJUROS ARCANOS)
+Conjuros arcanos de 1.“ nivel Precio de mercado
+Búsqueda instantánea 25 po
+Cántico de concentración 50 po
+Cerrajero instantáneo 25 po
+Descanso reparador 50 po
+Disparo de francotirador 25 po
+Disparo dirigido 25 po
+Distorsionar habla 50 po
+Distraer al asaltante 25 po
+Exigencia del heraldo 50 po
+Finta intuitiva 25 po
+Golpe de gólem 25 po
+Impacto crítico 25 po
+Impulso inspirador 50 po
+Mente de flecha 25 po
+Movimiento acelerado 25 po
+Retirada expeditiva rápida 25 po
+Ruido gozoso 50 po
+Toque del maestro 25 po
+Conjuros arcanos de 2? nivel Precio de mercado
+Arma sónica 150 po
+Entramado de hojas 150 po
+Golpe incorpóreo 150 po
+Invisibilidad rápida 150 po
+Llamamiento al saber auditivo 150 po
+Llamamiento al saber estable 150 po
+Postura de dagaconjuro 150 po
+Precisión táctica 200 po
+Rabia descerebrada 150 po
+Ritmo insidioso 200 po
+Silencio férreo 200 po
+Toque atormentador 150 po
+Volar rápido 150 po
+Conjuros arcanos de 3.* nivel Precio de mercado
+Absorber arma 375 po
+Acorde disonante 525 po
+Allegro 525 po
+Arma espectral 375 po
+¡Coro armónico 525 po
+Endecha de discordia 525 po
+Himno de alabanza 525 po
+Lamentación infernal 525 po
+Unir conversación 525 po
+Conjuros arcanos de 42 nivel Precio de mercado
+Bastón enredador 700 po
+Grito de guerra 1.000 po
+Moneda escucha 1.000 po
+Ojo de francotirador 700 po
+Conjuros arcanos de 52 nivel Precio de mercado
+Forma de sombra 1.125 po
+'Gemido mortal 1.625 po
+Improvisación 1.625 po
+Transformación del acechador nocturno 1.125 po
+Conjuros arcanos de 62 nivel Precio de mercado
+Capa marina 1.650 po
+Protegido 2.400 po
+Conjuros arcanos de 7. nivel Precio de mercado
+Escudo de cacofonía 2.275 po
+Conjuros arcanos de 92 nivel Precio de mercado
+Retrospectiva 3.825 po
+Tasa 4-9: ROLLOS DE PERGAMINO (CONJUROS DIVINOS)
+Conjuros divinos de 1:' nivel Precio de mercado
+Búsqueda instantánea 50 po
+Descanso reparador 25 po
+Disparo concienzudo 50 po
+Disparo de francotirador 50 po
+Disparo dirigido 50 po
+Golpe de enredadera 25 po
+Golpe sepulcral 25 po
+Mente de flecha 50 po
+Movimiento acelerado 50 po
+Ojo de halcón 25 po
+Sabueso 50 po
+Conjuros divinos de 2. nivel Precio de mercado
+Abrazar lo salvaje 150 po
+Acelerar rápido 200 po
+Adiestrar animal 150 po
+Escalada arbórea 150 po
+Facilitar camino 150 po
+Facilitar escalada 200 po
+Favor de la naturaleza 150 po
+Intuición divina 150 po
+Llamamiento al saber auditivo 150 po
+Llamamiento al saber curativo 150 po
+Llamamiento al saber estable 150 po
+Postura de dagaconjuro 150 po
+Silencio férreo 150 po
+Toque atormentador 150 po
+Conjuro divinos de 3.: nivel Precio de mercado
+Bastón enredador 375 po
+Tormenta de cuchillas 375 po
+Volar rápido 375 po
+Conjuros divinos de 4. nivel Precio de mercado
+Azote de enemigos 700 po
+Mezclarse con los bosques 700 po
+Tormenta de flechas 700 po
+Conjuros divinos de 5. nivel Precio de mercado
+Capa marina 1.125 po
+VARITAS
+La siguiente tabla incluye una selección de los nuevos conjuros presentados en este libro. Para más información referente
+a varitas, ver pág. 245 de la Guía del Dungeon Master.

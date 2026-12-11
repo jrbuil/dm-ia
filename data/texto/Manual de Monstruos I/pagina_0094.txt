@@ -1,0 +1,97 @@
+ÁPTITUDES DE LOS DRAGONES DE PLATA POR EDAD
+Edad Velocidad Iniciativa CA Aptitudes e
+Cría 40', VI 100' (regular) +0 17 (+1 tamaño, +6 natural), Caminar pc
+| toque 11, desprevenido 17 alternativa,
+ll al frío, vuln«
+desprevenido 19
+| desprevenido 22
+Juvenil 40', VI 150' (mala) +0 24 (-1 tamaño, +15 natural), Caída de ple
+| toque 9, desprevenido 24
+Joven adulto — 40', VI 150' (mala) +0 27 (-1 tamaño, +18 natural), Reducción
+! toque 9, desprevenido 27
+toque 8, desprevenido 29
+Adulto maduro 40", VI 150' (mala) +0 32 (-2 tamaño, +24 natural), Reducción
+toque 8, desprevenido 32
+Viejo 40', VI 150' (mala) +0 35 (-2 tamaño, +27 natural), Controlar lo
+toque 8, desprevenido 35
+Muy viejo 40', VI 150' (mala) +0 38 (-2 tamaño, +30 natural), Reducciór
+] toque 8, desprevenido 38
+Venerable 40', VI 200' (torpe) +0 39 (4 tamaño, +33 natural), Controlar el
+¡/ toque 6, desprevenido 39
+l Sierpe 40', VI 200' (torpe) +0 42 (4 tamaño, +36 natural), Reducción
+! toque 6, desprevenido 42
+ME — toque 2, desprevenido 41
+'ambién puede lanzar como conjuros arcanos los sortilegios de clérigo y los pertenecientes a los domini
+[pequeño a voluntad como acción estándar. Esta aptitud funciona como el Salvaciones: Fort +13
+conjuro de polimorfar lanzado sobre sí mismo a su nivel de lanzador, excep- Características: Fue :
+'tuando que el dragón no recupera puntos de golpe por cambiar de forma Habilidades: Averig
+y que solamente puede adoptar la forma de un animal o humanoide. La Diplomacia +3, Esc
+criatura puede permanecer en su forma animal o humanoide hasta que +21, Supervivencia
+escoja adoptar una nuevo o volver a su forma natural.
+Presencia pavorosa (Ex): radio de 150”, 18 DG o menos,
+Voluntad CD 23 niega.
+Aptitudes sortílegas: 2 al día: caída de pluma.
+S'nivel de lanzador.
+Conjuros: como hechicero de 5* nivel,
+Conjuros de hechicero conocidos
+habituales (6, 7, 5; CD de la salvación 14 + nivel de conjuro): 0:
+detectar magia, detectar veneno, luces
+danzantes, mano del mago, prestidigitación; £:: favor divino, protección contra
+¿mal sirviente invisible, toque gélido; 2:
+¿iwar heridas moderadas, gracia felina.
+DRAGON
+OR Á
+Dragón Enorme (acuático)
+Dados de golpe: 12d12+60
+Iniciativa: +0
+Velocidad: 20' (4 casillas), Nd 30' Dragón tortuga
+CA:25 (-2 tamaño, +17 natural), toque 8,
+desprevenido 25 y cierta afición por has
+Ataque base/Presa: +12/+28 los marineros.
+Ataque: mordisco +18 c/c (4d6+8) Algunas veces, cuz
+JAtaque completo: mordisco +18 c/c (4d6+8) y 2 garras +13 c/c (2d8+4) confundido con el refl
+Espacio/Alcance: 15/10' verde oscuro es del mi:
+Ataques especiales: arma de aliento, engarro, volcar monstruo, y los reflejo
+¡Cualidades especiales: inmunidad a dormir, al fuego y a parálisis, luz que se refleja en las
+olfato, visión en la oscuridad hasta 60 visión en la penumbra de color verde más cla
+Nivel de
+sp. lanzador” RC
+r las nubes, forma == —=
+inmunidad al ácido y
+rabilidad al fuego
+del daño 5/mágica se 20
+osa ZE 22
+del daño 10/mágica 9% 24
+s vientos mo 26
+del daño 20/mágica 172 30
+os de Aire, Bien, Ley y Sol.
+ar intenciones +16, Avistar +16, Buscar +16,
+onderse +7*, Escuchar +16, Intimidar +16, Nadar
++16 (+18 a seguir rastros)
+Dotes: Ataque poderoso, Embestida mejorada,
+Engarro, Hendedura, Lucha a ciegas
+Entorno: acuático templado
+Organización: solitario
+Valor de desafío: 9
+Tesoro: triple estándar
+Alineamiento: neutral
+(normalmente)
+Avance: 13-24 DG (Enorme);
+25-36 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura enorme posee un ancho
+y caparazón ahusado con protuberancias dentadas. Un largo cuello emerge de
+uno de los extremos del caparazón, terminando
+en una cabeza con cresta con mandíbulas afiladas.
+Aletas armadas con garras se extienden desde
+agujeros a lo largo del caparazón, y una larga
+cola serpentea al final del otro extremo.
+z Los dragones tortuga son de las criaturas
+acuáticas más hermosas, imponentes y temidas. Sus mortíferas mandíbulas, aliento humeante
+-er zozobrar los barcos los convierten en el terror de
+ndo un dragón tortuga emerge a la superficie, es
+ajo del sol o la luna sobre el agua. Su áspero caparazón
+smo color que las profundas aguas en las que habita el
+s plateados que recorren su protección se parecen a la
+ondulaciones del agua. Sus piernas, cola y cabeza son
+ro, salpicado con reflejos dorados. Un dragón tortuga

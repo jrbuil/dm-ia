@@ -1,0 +1,99 @@
+Sabandija Grande
+Iniciativa: +0
+Velocidad: 50' (10 casillas), Ec 10'
+CA: 24 (natural +15, tamaño —1), toque 9, desprevenido 24
+Ataque base/Presa: +9/+21
+Ataque completo: 2 garras +17 c/c (2d8+8) y mordisco +14 c/c
+Frente/Alcance: 10/10'
+Ataques especiales: campanada sónica, desgarrar 4d8+12,
+estremecer la tierra, pisotear 4d6+12
+Cualidades especiales: curación sónica, inmunidad al sonido,
+olfato, rasgos de sabandija, visión en la oscuridad 60'
+Tiros de salvación: Fort +14, Ref +6, Vol +4
+Características: Fue 26, Des 10, Con 23, Int-, Sab 11, Car 11
+Habilidades: Avistar +10, Escuchar +10, Equilibrio +8,
+Saltar +16
+Dotes: Alerta”, Ataque múltiple*, Ataque natural mejorado
+(garra)*, Reflejos rápidos*, Soltura con un arma (garra)?
+Entorno: subterráneo
+Organización: solitario o colonia (3-12)
+Valor de desafío: 10
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Esta criatura, similar un escarabajo de 10 patas, posee un duro
+caparazón de color rojo brillante. Dos garras retorcidas chasquean en el aire delante de sus cuatro pequeños ojos
+negros y de sus mandíbulas dentadas afiladas.
+Estas se encuentran
+bajo una gran protuberancia que parece
+una campana hecha
+de quitina, de cuyo
+interior puedes oír un
+leve gorjeo agudo.
+Los escarabajos de difuntos son una variedad de
+escarabajos gigantes que
+mutaron hace mucho
+tiempo por la sobreexposición a la magia
+de transmutación y a la
+energía sónica. Desde su
+creación original, esta sabandija Escarabajo PR
+de 12 patas ha prosperado en colonias dE Afina
+subterráneas, construyendo inmensas fl
+y enrevesadas estructuras de túneles complejos, :
+similares a los hormigueros. El caparazón rojo y
+negro de un escarabajo de difuntos parece que esconda unas alas,
+pero en realidad sólo es una armadura resistente. Dos miembros
+articulados, ágiles y con garras retorcidas surgen a cada lado del
+par de grandes mandíbulas. Encima de la cabeza del escarabajo
+de difuntos hay una protuberancia similar a un cuerno con la
+forma del pabellón de una enorme trompeta, estrechándose por
+encima de los hombros de la criatura y ensanchándose sobre sus
+mandíbulas afiladas. Sus cuatro ojos negros de insectoide están
+ubicados en una capa de quitina situada justo bajo este cuerno.
+Esencialmente, la criatura carece de una auténtica cabeza: en
+su lugar se encuentra el largo cuerno, el cual gorgojea y suena
+cuando el escarabajo de difuntos se comunica con otros escarabajos.
+Los escarabajos de difuntos, como la mayoría de las sabandijas, son cazadores que carecen de mente. Viven para aparearse y
+expandir sus colonias, fundando nuevas comunidades cuando
+una colonia ha crecido demasiado para una zona (habitualmente
+cuando una colonia tienen más de 50 miembros). Los escarabajos de difuntos también son conocidos por ser utilizados, como
+monturas por las razas de la Infraoscuridad. Los grandes trasgos
+los han domesticado en el pasado, así como algunas tribus orcas.
+Estos grupos saben que los escarabajos de difuntos son más eficaces en grandes números y unidades de jinetes montados sobre
+escarabajos de difuntos a veces forman unidades de combate de
+élite en ciertas tribus o ciudades.
+Un escarabajo de difuntos habitualmente mide unos 9 de
+largo y pesa cerca de 1.500 lb.
+COMBATE
+Los escarabajos de difuntos luchan en grupo utilizando su
+aptitud de estremecer la tierra, intentando derribar a todos los
+enemigos que puedan. Entonces se lanzan a embestir y pisotear
+a cualquier enemigo que puedan antes de atacarle con sus garras,
+mordiscos y ataques de desgarro. Las criaturas solamente utilizan
+su ataque de campanada sónica si es necesario. Aunque son sabandijas carentes de
+mente, los escarabajos de difuntos luchan
+con una cierta astucia salvaje, quizá como
+resultado de los antiguos experimentos de transmutación que los
+crearon.
+Desgarro (Ex): si un escarabajo de difuntos impacta con
+sus dos ataques de garra,
+desgarra la carne de su
+oponente. Este ataque
+inflige automáticamente
+4d8+12 puntos de daño
+adicional.
+Estremecer la
+tierra (Ex): un escarabajo de difuntos puede
+canalizar parte de la energía sónica
+del interior de su cuerpo realizando
+golpeando rítmicamente contra el suelo
+como una acción estándar. Cualquier criatura a 50 menos del escarabajo de difuntos cuando use
+esta actitud, debe realizar un TS de Reflejos CD 24 o caerá el
+suelo debido a las sacudidas y las vibraciones. Los escarabajos de
+difuntos son inmunes a los estremecimientos de la tierra generados por ellos u otros escarabajos de difuntos y nunca necesitan
+realizar TS contra este efecto.
+Si varios escarabajos de difuntos activan su aptitud de estremecer la tierra en el mismo asalto, el radio del efecto se amplía al combinarse la resonancia en el suelo. Por cada escarabajo de difuntos
+a 5' 0 menos que utilice esta aptitud, el efecto se amplía otros 5.
+De esta manera, si dos escarabajos de difuntos a 5' o menos uno
+de otro generan un efecto de estremecer la tierra, éste afectará a

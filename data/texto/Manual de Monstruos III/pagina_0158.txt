@@ -1,0 +1,109 @@
+Evasión mejorada (Ex): esta aptitud funciona igual que la
+evasión, excepto que mientras el rakshasa naztharune sigue sin
+sufrir daños al realizar con éxito un TS contra ataques como el
+arma de aliento de un dragón o una bola de fuego, a partir de ahora
+solo sufrirá la mitad de daño cuando falle las tiradas.
+Esquiva asombrosa mejorada (Ex): un rakshasa naztharune
+no puede ser flanqueado excepto por un pícaro de al menos 152
+nivel.
+Salto sombrío (Sb): un rakshasa naztharune tiene la capacidad de viajar entre las sombras como si utilizara un conjuro
+puerta dimensional.
+La limitación consiste en que el transporte mágico debe
+comenzar y terminar en una zonas que contenga al menos algún
+tipo de sombra. Un naztharune puede saltar hasta 20' cada día de
+esta manera; puede ser un solo salto de 20' o dos saltos de 10' cada
+uno.
+Ataque furtivo (Ex): si un naztharune coge a su oponente
+en un momento en que sea incapaz de defenderse eficazmente
+de su ataque, puede apuntar a un punto vital para infligir
+mayor daño. Básicamente, el ataque del naztharune infligirá
+daño adicional siempre que su víctima no pueda beneficiarse
+de su bonificador de Destreza a la CA (tenga o no bonificador
+en esa característica) o pueda ser flanqueada por el naztharune.
+Esta habilidad es equivalente a la de un pícaro de un nivel igual
+al de la criatura. Este daño adicional no se multiplica cuando
+el naztharune logra propinar un golpe crítico con un ataque
+furtivo.
+Esquiva asombrosa (Ex): un naztharune puede reaccionar
+al peligro incluso antes de lo que sus sentidos le permitirían
+normalmente hacerlo. Conserva su bonificador de Destreza a su
+CA incluso cuando es cogido desprevenido.
+Habilidades: un rakshasa naztharune posee un bonificador
+racial +4 a las pruebas de Engañar y Disfrazarse.
+*Cuando utiliza cambio de forma, un rakshasa naztharune
+gana un bonificador por circunstancia +10 a las pruebas de Disfrazarse. Si está leyendo la mente de un oponente, su bonificador
+por circunstancia en Disfrazarse y Engañar se incrementa en
+otro +4 adicional.
+TÁCTICAS ASALTO POR ASALTO
+Un rakshasa naztharune suele atacar emboscado. Los rakshasa
+naztharune a veces trabajan en pareja para maximizar sus oportunidades de flanqueo y ataque furtivo. Evitan luchar contra
+constructos, muertos vivientes y otras criaturas contra las que
+no puedan utilizar sus ataques furtivos.
+Antes del combate: esconderse y detectar pensamientos para vigilar
+la aproximación de sus víctimas.
+Asalto 1: saltar de las sombras, atacar una criatura viva con una
+espada corta y realizar daño por ataque furtivo.
+Asalto 2: moverse y esconderse de nuevo. Si no puede esconderse
+(debido un conjuro luz del día u otra razón), ataque completo.
+Asalto 3: moverse y esconderse de nuevo. Si no puede esconderse (debido un conjuro luz del día u otra razón), ataque completo. Si está moderadamente herido, realiza un salto sombrío
+hasta ponerse a salvo y huir. Repetir asalto 3 hasta que el combate
+termine.
+LOS RAKSHASA NAZTHARUNE
+COMO PERSONAJES
+Los personajes rakshasa naztharune poseen los siguientes rasgos
+raciales.
+— Fuerza +4, Destreza +10, Constitución +8, Inteligencia +4,
+Carisma +4.
+— Tamaño Mediano.
+— Un rakshasa naztharune tiene una velocidad táctica terrestre de 40.
+— Visión en la oscuridad 60".
+— Dados de golpe raciales: un rakshasa naztharune comienza
+con 11 niveles de ajeno, lo que le proporciona 11d8 DG, un ataque
+base +11 y una salvación base de Fort +7, Ref +7 y Vol +7.
+— Habilidades raciales: los niveles de ajeno de un rakshasa
+naztharune le proporcionan unos puntos de habilidad igual
+a 14 x(8 +modificador de Int). Sus habilidades cláseas son
+Avistar, Buscar, Disfrazarse, Engañar, Equilibrio, Escapismo,
+Esconderse, Escuchar, Moverse sigilosamente y Piruetas. Un
+Naztharune tiene un bonificador racial +4 a las pruebas de
+Engañar y Disfrazarse, además de poder ganar bonificadores
+adicional es utilizando cambio de forma (+10 a las pruebas
+de Disfrazarse) y detectar pensamientos (+4 a las pruebas de
+Disfrazarse y engañar).
+— Dotes raciales: un naztharune tiene 4 dotes debido a sus
+niveles de ajeno.
+— Armadura natural +5.
+— Armas naturales: 2 garras (1d4).
+— Detectar pensamientos (Sb): la CD es 15 + modificador de
+Característica del personaje.
+— Cualidades especiales (ver arriba): cambiar de forma,
+esconderse a plena vista, esquiva asombrosa mejorada, esquiva
+asombrosa, evasión mejorada, evasión, rasgos de ajeno, RC 21 +
+niveles de clase, RD 15/buena y perforante, salto sombrío, visión
+en la oscuridad 60".
+— Idiomas automáticos: común, infernal. Idiomas adicionales: silvano, infracomún.
+— Clase predilecta: pícaro. Los naztharune también se cualifican automáticamente para la clase de prestigio asesino.
+— Ajuste de nivel +5.
+LOS RAKSHASA NAZTHARUNE
+EN EBERRON
+Los rakshasa naztharune son leales servidores de los grandes
+rajás rakshasa aprisionados en Kbyber bajo los yermos Demoníacos. Trabajan para expandir el mal de sus amos, eliminando
+amenazas a los Señores del polvo y espiando a sus enemigos
+desde las sombras. Los rakshasa naztharune suelen trabajar
+en parejas y tienen contactos y seguidores esparcidos por todo
+Khorvaire, la mayoría de ellos miembros de medio y alto rango
+de los gremios de ladrones.
+LOS RAKSHASA NAZTHARUNE
+EN FAERUN
+La mayoría de los rakshasa naztharune sirven a los rakshasa
+ak'chazar como espías y asesinos. Una pareja de ak'chazar que
+está operando bajo Unzher ha enviado agentes naztharune para
+que fomenten revueltas en la vecina Khessenta, sobre todas
+las ciudades de Cimbar, Luthceq y Surenar. Estos rakshasa
+naztharune han comprometido a varios gremios locales y han
+eliminado a políticos y mercaderes través en un intento de
+convertir el odio de las ciudades de Khessenta en una guerra
+declarada entre ellas. Los rakshasa naztharune también pueden
+ser encontrados en ciudades tan occidentales como Aguas
+profundas y puerto Cálim, en algunos casos actuando en su
+propio interés.

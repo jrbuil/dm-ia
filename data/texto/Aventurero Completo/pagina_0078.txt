@@ -1,0 +1,79 @@
+Competencia con armas y armaduras: los señores de
+las bestias no adquieren ninguna competencia con armas ni
+armaduras.
+Compañero animal (Ex): un señor de las bestias obtiene
+el servicio de un compañero animal leal. Consulta el rasgo
+de clase druida, pág. 35 del Manual del jugador. Trata al señor
+de las bestias como un druida con nivel igual al de la clase de
+prestigio + 3. Puede elegir uno de los animales disponibles
+para un druida de 1: nivel y entonces aplicar las modificaciones que sean apropiadas para el compañero animal de uno
+de 4*nivel o escoger directamente una versión típica de uno
+de los disponibles para un druida de 4? nivel.
+Al ganar niveles en esta clase, su compañero animal obtiene
+DG y otras aptitudes especiales tal como lo hace el de un
+druida. Utiliza el nivel de clase del señor de las bestias + 3
+para determinar éstas.
+Si un señor de las bestias ya tiene un compañero animal por
+otra clase, sus niveles de clase se apilan con los de todas las quelo
+conceden. Por ejemplo, un druida de S*nivel/señor de las bestias
+de 2*nivel sería tratado como un druida de 10?nivel a efectos de
+mejorar las estadísticas de su compañero animal (y cuáles serían
+los compañeros animales alternativos que podría elegir).
+Empatía salvaje (Ex): un señor de las bestias puede
+mejorar la actitud de un animal. Consulta el rasgo de clase
+druida, pág. 35 del Manual del jugador. Si ya tiene empatía
+salvaje proporcionada por otra clase, los niveles se apilan para
+calcular el bonificador.
+Alerta: los sentidos de un señor de las bestias se agudizan
+al ir aprendiendo algunos de los trucos del reino animal. En
+consecuencia, gana Alerta como dote adicional a 22 nivel.
+a de las malas calles, tm
+tias
+TaBLa 2-22: EL SEÑOR DE LAS BESTIAS
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+empatía salvaje
+32. 043 43 +3 +I Hablarconlosanimales
+1/día
+42 +4 +4 +4  +l Compañeroanimal
+adicional (-3)
+52 +5 +4 +4 +l Visiónenla penumbra
+62 +6 +5 +5 +2 Hablarconlosanimales
+2/día
+72 4745 45 +2 Compañeroanimal
+adicional (-6)
+9% 49 +6 +6 +3 Hablarconlosanimales
+3/día
+adicional (-9)
+Hablar con los animales (St): a partir del 32 nivel, un
+señor de las bestias puede utilizar hablar con los animales una:
+vez al día como si fuera un lanzador de su mismo nivel de
+clase. Puede utilizar esta aptitud dos veces al día a 6*nively
+tres veces al día a 9.
+Compañero animal adicional (Ex): a 4%nivel, un señor de
+las bestias obtiene un segundo compañero animal, elegido dela
+lista de los disponibles para un druida de 1:* nivel. Trata al señor
+de las bestias como un druida con nivel igual al de la clase de
+prestigio 3 a efectos de mejorar las estadísticas del compañero
+animal (o de seleccionar uno alternativo a niveles superiores).
+Enel 7*nivel, obtiene un tercer compañero animal, elegido
+de la lista anteriormente mencionada. Trata al señor de las
+bestias como un druida con nivel igual al de la clase =64
+efectos de mejorar las estadísticas del compañero animal (0
+de seleccionar uno alternativo a niveles superiores).
+A 10”nivel, obtiene un cuarto compañero animal, elegido
+de la lista de los disponibles para un druida de 1:* nivel. Traw
+al señor de las bestias como un druida con nivel igual al
+de la clase 9 a efectos de mejorar las estadísticas del
+compañero animal (o de seleccionar uno alterna
+tivo a niveles superiores).
+Otros niveles de clases que proporcionen
+compañero animal no se apilan para
+determinar el poder de los adicion+les de un señor de las bestias, ni
+tampoco le permiten elegirlos
+de listas alternativas.
+Visión en la penumbra (Ex): al alcanzar 52
+nivel, un señor de las bestias obtiene visión en
+la penumbra, lo que le
+permite ver el doble de bien que
+los humanos a la luz de las estrellas, de

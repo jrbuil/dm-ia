@@ -1,0 +1,94 @@
+mantienen el equilibrio entre los intereses de las comunidades civilizadas y la esencia sagrada de la naturaleza, pero
+llídonde un cambiante es tranquilo y calculador, un mago
+dagaconjuro es desenfrenado e impulsivo. Las dos mitades
+dela organización trabajan juntas de manera amistosa, si
+bien tienen planteamientos decididamente distintos en lo
+querespecta a la mayoría de los problemas.
+Casi todos ellos comienzan su carrera como magos o hechi-
+«ws, adquiriendo uno o dos niveles de pícaro tras algunas
+“ienturas con éxito. Atraídos por el exótico estilo de combate
+ylas equilibradas ideas de los Guardianes dagaconjuro, estos
+individuos gustan de la reputación enigmática y las técnicas poco
+ortodoxas de la cofradía. Aunque los miembros de ésta son sobre
+todo lanzadores de conjuros, algunos siguen sendas multiclase
+mís complejas que incluyen niveles de guerrero o paladín. Si
+bienestos personajes siguen todos los preceptos del gremio, es
+sásprobable que defiendan la verdad con las aguzadas puntas
+desus dagas que con el poder arcano de sus conjuros.
+Adaptación: aunque los cambiantes y los magos dagaconjuo están relacionados mediante su organización común,
+no es necesario utilizarlos juntos en todas las campañas.
+los magos, apropiados para magos/pícaros de cualquier
+alineamiento, podrían convertirse en un grupo mortífero
+decultistas esgrimidores de dagas y conjuros.
+Además, en una campaña que incluya psiónica, ésta sería
+una clase excelente para psiónicos/pícaros. Simplemente
+cambia el prerrequisito de lanzamiento de conjuros arca-
+1os por uno de manifestador de psiónica y una progresión
+sinilares y el psiónico dagaconjuro, la tercera rama de los
+Guardianes dagaconjuro, estará listo para tu campaña.
+Dado de golpe: de.
+RERREQUISITOS
+hara poder convertirse en mago dagaconjuro, un personaje
+hade reunir las siguientes características:
+Alineamiento: cualquiera no maligno.
+Habilidades: Concentración 8 rangos.
+Dotes: Combate con dos armas, Soltura con un arma
+(laga).
+Especial: 5? nivel de lanzador de conjuros arcanos.
+Especial: Ataque furtivo +1d6.
+ABILIDADES DE CLASE
+Lsbabilidades de clase del mago dagaconjuro (y la característica
+de de cada una) son Artesanía (Ing), Avistar (Sab), Concentación (Con), Conocimiento de conjuros (Int), Equilibrios
+Di) Esconderse (Des), Escuchar (Sab), Montar (Des), Moverse
+slosamente (Des), Nadar (Fue), Oficio (Sab), Piruetas (Des),
+Sber (arcano) (Ino) Saltar (Fue), Sanar (Sab), Supervivencia
+(Sh) Trato con animales (Con) y Trepar (Fue).
+Puntos de habilidad en cada nivel: 6 + modif. de Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio mago
+dagaconjuro.
+Competencia con armas y armaduras: los magos
+dagaconjuro no adquieren ninguna competencia con armas
+ni armaduras.
+Dagaconjurar (Ex): los magos dagaconjuro combinan de
+manera perfecta el uso de sus dagas gemelas con poderosas
+aptitudes de lanzamiento de conjuros. Uno de ellos puede
+lanzar un conjuro con componentes somáticos y materiales
+incluso cuando empuña una daga en cada mano. Si sostiene
+cualquier otra cosa que no sea una daga, debe tener al menos
+una mano libre para lanzar uno que precise de alguno de
+estos componentes. Conjurar de esta forma provoca ataques
+de oportunidad de la forma habitual.
+Además, un mago dagaconjuro puede transmitir un conjuro
+de toque con un ataque de daga (ya sea uno cuerpo a cuerpo
+de toque o uno normal, pero no si la arroja).
+Invocación del cuchillo (Sh): a partir del 22 nivel, los
+magos dagaconjuro desarrollan una fuerte conexión mística
+entre su capacidad de conjuración arcana y las dagas que
+esgrimen. Siempre que uno de ellos lance un conjuro arcano
+que inflija daño por energía, puede convertir la mitad del
+causado por éste en daño por corte mágico. La RE no se le
+aplica, pero es posible que la RD sí. Este poder no afecta a la
+capacidad de resistir el conjuro afectado mediante un TS o
+la resistencia a conjuros de una criatura.
+Utilizar esta aptitud no precisa de una acción; su uso es
+parte de la necesaria para lanzar el conjuro afectado. Invocación del cuchillo sólo puede modificar conjuros con una
+duración instantánea.
+Conjuros diarios/conocidos: comenzando a 22 nivel,
+un mago dagaconjuro obtiene nuevos conjuros diarios (y
+conjuros conocidos, si es aplicable) como si también hubiese
+adquirido un nivel en una clase lanzadora de conjuros arcanos
+a la que perteneciera antes de añadir la clase de prestigio.
+Sin embargo, no obtiene ningún otro de los beneficios que
+hubiese conseguido un personaje de aquella clase. Si tiene
+más de una de éstas antes de convertirse en mago dagaconjuro, debe decidir a cuál de ellas añade el nuevo nivel para
+determinar los conjuros diarios y los conocidos.
+Ataque furtivo (Ex): a partir del 3: nivel, un mago dagaconjuro inflige 1d6 puntos de daño adicional cuando flanquea
+aun oponente o siempre que su objetivo no puede beneficiarse
+de su bonificador de Destreza. Este daño adicional se aplica a
+los ataques a distancia si el objetivo se encuentra a 30'o menos
+y se incrementa a 2d6 puntos en el 6 nivel y a 3d6 en el 10%.
+Consulta el rasgo de la clase de pícaro, pág. 57 del Manual del
+jugador. Si un mago dagaconjuro consigue un bonificador
+de ataque furtivo de otra fuente (como teniendo niveles de
+pícaro), los bonificadores al daño se apilan.

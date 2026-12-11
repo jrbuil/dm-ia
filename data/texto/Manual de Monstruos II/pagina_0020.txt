@@ -1,0 +1,91 @@
+Cuando una nota incluye la palabra “no”, significa que la criatura no atesora O no puede poseer esa cosa. 51 una tirada diera co
+J ¿ s ñ mo
+mo resultado esa cosa, trátalo como's1 hubiera sido nada”, For
+ejemplo, si en el epigrafe de objetos de la criatura indicara “no in
+flamables Y la tirada diera como resultado 011 1
+llo de pergaminao, la natura no tendrá objeto alguno puede que el rollo ardie
+ra, 0 que la cnatura no lo recopiese
+Cuando una nota incluye la palabra “sólo”, la criatura hu
+imposible para conseguir tesoros del tipo indicado. Si una entrada de "Bienes indica "sólo gemas", tira en las columnas 'Bienes' y
+trata cualquier resultado de “arte” como “gemas”.
+En ocasiones será necesario seguir realizando tiradas hasta obtener el tipo adecuado de tesoro. Por ejemplo, si el epigrafe 'Olsólo no inflamables”, haz una tira
+jetos' de una criatura indic:
+da en la columna “Objetos. Si obtienes un objeto inflamable,
+vuelve a tirar hasta que obtengas uno no inflamable. Sila tabla
+que estabas usando sólo contiene objetos inflamables, retrocede
+un paso y sigue tirando hasta llegar a una tabla que pueda proporcionarte el tipo de objeto adecuado,
+ALINEAMIENTO
+Esta línea indica el alineamiento que es más probable que tenga
+la criatura. La línea de alineamiento siempre incluye un califica
+tivo que indica la probabilidad de que una criatura de esa raza
+tenga ese alineamiento,
+Siempre: la criatura nace con el alineamiento indicado, ya
+sea porque tiene Una pred ISposicion heredi aca al mismo ó por
+que procede de un plano que lo predetermina. Es posible que
+una crmátura Como esta cambie de á lineamiento, Pero éstos indi
+v id LOs 501 Unicos eb su especie 0 exce pc 1ones d e uno entre un
+millón.
+Normalmente a mayor parte de estas Criaturas tienen el all-
+¿mi indicado. Es de deber fuer y
+neamiento indicado. Esto puede deberse a Muertes influencias
+culturales, o puede ser una herencia de su origen. Por ejemplo,
+la mayor pal te de los elfos 1a4n heredado el alineamiento caoltco bueno de su creador, la deidad Corellon Larethian.
+A menudo: la criatura tiende hacia el alineamiento indicado,
+vasea por nacimiento O por educac 10M, pero Esa tendencia no es
+muy fuerte, Una mayoría relativa de individuos (el 40% o el 50%)
+tienen el alineamiento indicado, pero las excepciones son trecuentes.
+AVANCE
+Este libro describe sólo la Versión mas dé bil Y mas comun de Cdda criatura El apartado Ava nce del epigra te de una criatura
+muestra lo poderosa que puede llegar a ser en terminos de DG
+extra. Este noes un limi te absoluto, pero las excepciones son eXxtremadamente raras, En general, una criatura puede llegara te
+ner hasta el triple de sus DG originales (p.ej., una criatura con 3
+DG debería poder avanzar hasta tener 9 DG).
+Incrementos de tamaño
+Las criaturas pueden crecer a medida que ganan DG,
+Un incremento de tamaño puede afectar a las puntuaciones
+de caracteristicas físicas de la criatura, así como a su armadura
+natural, CA, bonificador de ataque y daño infligido, como se in:
+dica en las siguientes tablas:
+Tamaño Tamaño Armadura CA/
+anterior* nuevo Fue Des Com natural Ataque
+Minúsculo Diminuto — Igual —2 Igual Igual el
+Diminuto Menudo +2 2 Igual Igual 2
+Menudo Pequeño 24 2 Igual Igual 1
+Pequeño Mediano +4 -2 +2 legval 1
+Grande Enorme +8 2 +4 +3 l
+Enorme Gargantuesco +8 — Igual +4 +4 2
+Gargantuesco Colosal +8 Igual +4 +5 4
+Es necesario sumar los ajustes si la criatura avanza más de una
+categoría de tamaño de una vez. Por ejemplo, si una criatura
+Mediana avanza hasta Enorme, los cambios serán: Fue +16, Des 4,
+CA/Ataque —2.
+Daño anterior (cada cosa)” Daño nuevo
+*Es necesario sumar los ajustes si la criatura avanza más de una
+categoría de tamaño de una vez, Por ejemplo, si una criatura
+Mediana con dos ataques de garra que Infligen 144 cada uno avanza
+de Mediana a Enorme, pasaría a infligir 1d8 con cada uno de sus
+ataques de garra,
+Habilidades y dotes
+ara determinar e
+número de dotes y puntos de habilidad que
+posee una criatura avanzada, Usa las formulas indicadas para su
+tipo en la sección Descripciones según tipo de la introducción
+La única diferencia es que, si es necesario calcular sus DG extra
+dara estas fórmulas, hay que usar el minimo de DG para su anti
+guo tamaño (no para el nuevo) indicado en la tabla “Estadísticas
+ipicas de una criatura según el tipo. De este modo se evita que
+una criatura avanzada tenga menos dotes y puntos de habilidad
+de los que tenía cuando era más pequeña.
+Otras mejoras
+A medida que se incrementan sus DG, los bonificadores de ata
+que y tiros de salvación de la criatura pueden mejorar, y ésta puede adquirir aucvas dotes Y habilidades, segun su tipo.
+Los bonificadores a los tiros de salvación se encuentran en la Tabla 3-1: Salvación base y ataque base, en el Manual del jugador. Un
+tiro de salvación “bueno” usa el mas alto de los valores indicados
+Nótese que si una criatura adquiere una clase de personaje,
+avanzara segun su clase, nó segun su tipa.
+Criaturas con clases de personaje
+Cuando una criatura adquiera una clase de personaje, deberá se
+guir las reglas para personajes mulriclase del capitulo 3 del Manual del jugador. El nivel de personaje de la criafura sera igual asu
+nivel de clase más los DG totales para su tipo (si son 2 ó más), Por
+ejemplo: un ogro suele tener 4 DG. Si adquiere un nivel de clase
+de barbaro, se convierte en un personaje de nivel 5: bárbaro

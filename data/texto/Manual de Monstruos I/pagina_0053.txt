@@ -1,0 +1,109 @@
+Los bébilith son demonios arácnidos, enormes y depredadores, que cazan
+a otros demonios. Aunque su presa favorita son los tanarri, no son nada
+escrupulosos: acecharán y atacarán a todo tipo de criaturas.
+El cuerpo de un bébilith es del tamaño de un caballo de tiro, con patas
+de una longitud de más de 14), y pesa más de 2 toneladas.
+Los bébilith no hablan, pero entienden el abisal. Su telepatía les permite comunicarse en silencio los unos con los otros.
+COMBATE
+Los bébilith atacan a cualquier criatura que vean. Por regla general, eligen
+un objetivo y concentran sus ataques en ese oponente, empleando su telaraña para aislar a la víctima escogida de sus compañeros. Á menudo, si el
+bébilith se ve superado por oponentes más duros, intentará morder
+O más víctimas y retirarse, dejando que el veneno haga su efecto.
+Las armas naturales de un bébilith, así como cualquier arma que
+esgrima, se consideran como de alineamiento caótico y maligno para los
+efectos de sobreponerse a la RD,
+Daño a las armaduras (Ex): si un bébilith acierta con ambos ataques
+de garra, puede despedazar la armadura de su oponente. Este ataque
+inflige 4d6+18 puntos de daño a la armadura del oponte. Las criaturas
+que no lleyen armadura no se verán afectadas por este ataque especial. Las
+armaduras que queden reducidas a 0 puntos de golpe quedarán destruidas.
+Las armaduras dañadas pueden repararse mediante una prueba con é
+de Artesanía (Fabricación de armaduras).
+Desplazamiento de plano (Sb): esta aptitud sólo afecta al bébilith. Por lo
+demás, es igual al conjuro homónimo lanzado por un lanzador de 122 nivel.
+Telaraña (Ex): un bébilith puede lanzar telarañas desde su abdomen
+hasta cuatro yeces al día. Esto es similar a un ataque con red, pero con un
+alcance máximo de 30”, con un incremento de distancia de 10. El ataque
+es eficaz contra objetivos de tamaño Gargantuesco o menor, La telaraña
+sujeta a la víctima, impidiéndole el movimiento.
+La criatura enredada puede huir con una prueba con éxito de Escapismo
+(CD 24) o rompiendo la tela con una prueba con éxito de Fuerza (CD 24). Las
+CDs de las salvaciones utilizan el bonificador de Constitución. La telaraña tiene
+14- puntos de golpe, y dureza O. Hay una posibilidad del 75% de que la telaraña
+no arda si se le aplica cualquier tipo de fuego (hacer la prueba cada asalto),
+Veneno (Ex): herida, salvación Fortaleza (CD 20); daño inicial 1d6
+Constitución; daño secundario 2d6 Constitución.
+El veneno de los bébilith es muy perecedero, perdiendo su potencia y convirtiéndose en una sustancia inerte y maloliente prácticamente al entrar en contacto con el aire. La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: la pigmentación moteada que posee bébilith le concede
+un bonificador racial de +8 a las pruebas de Esconderse.
+COBRADOR
+Constructo Enorme (extraplanario)
+Iniciativa: +3
+Velocidad: 50' (10 casillas)
+CA: 21 (2 tamaño, +3 Des, +10 natural), toque 11, desprevenido 18
+Ataque base/Presa: +7/+25
+Ataque: garra +15 c/c (2d6+10) y rayo ocular +8 toque a distancia
+Ataque completo: 4 garras +15. c/c (2d6+10) y mordisco +10 c/c
+(1d8+5) y rayo ocular +8 toque a distancia
+Espacio/Alcance: 15/10
+Ataques especiales: agarrón mejorado, encontrar objetivo, rayos oculares
+Cualidades especiales: curación rápida 5, rasgos de constructo, visión
+en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +3, Ref +6, Vol +3
+Características: Fue 31, Des 17, Con -, Int-, Sab 11, Car 1
+Habilidades: —
+Dotes: —
+Entorno: las capas infinitas del Abismo
+Organización: solitario
+Valor de desafío: 11
+Tesoro: ninguno
+auna
+xito
+Alineamiento: caótico maligno (siempre)
+Ayance: 11-15 DG (Enorme); 16-30 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura se asemeja a una araña enorme, midiendo dos veces la al
+tura de
+un humano. Sus patas delanteras terminan en cuchillas enormes. Cuatro ojos
+bulbosos, cada uno de ellos con un brillo malévolo, surgen de su caparazón.
+Un cobrador está especializado en recuperar objetos perdidos o deseados
+ÓNdC: en la caza, cobrar una pieza), esclavos y enemigos fugitivos, y traerlos
+de vuelta a presencia de su amo. Los cobradores fueron creados por medio
+de una horrible hechicería para ser los asesinos, combatientes y servidores
+de los poderosos nobles demonio. La mayoría de los eruditos creen que ¿
+los cobradores fueron construidos para que se parecieran a los bébiliths, E
+A menudo, los demonios más poderosos utilizan a estos constructos des-,
+cerebrados para que lleven a cabo tareas desagradables, o aquellas que no GI
+confiarían a los de su propia especie intrigante. 2
+Un cobrador tiene un cuerpo del tamaño de un buey, con patas de un 1
+longitud de más de 14, y pesa sobre las 6.500 lb. 8
+Combate C
+Los cobradores atacan con cuatro garras, pero sus rayos oculares resultan A
+mucho más mortíferos. A
+Agarrón mejorado (Ex): para utilizar esta aptitud, el cobrador debe tener A
+éxito con su ataque de mordisco. Entonces puede intentar efectuar una pres E
+como acción gratuita sin provocar un ataque de oportunidad. Si tiene éxito A
+en la prueba de presa resultante inmovilizará a su oponente y lo mantendrá C
+agarrado con la boca. Éste es el método con el que suele “recobrar” las cosas, |
+Encontrar objetivo (St): cuando se le ordena que encuentre un objeto !
+o criatura, el cobrador lo consigue sin error alguno, como si fuera guiado :
+por un conjuro de discernir ubicación. El ser que da la orden debe haber e
+visto a la criatura (o debe tener un objeto que le pertenezca) que debe ser, H
+encontrada, o debe haber tocado el objeto que debe ser
+aptitud es equivalente a un conjuro de 8 nivel.
+Rayos oculares (Sb): los ojos de un cobrador pueden generar cuatro D
+rayos mágicos de distinta naturaleza, con un alcance de 100. Cada asalto, la Er
+criatura puede disparar uno de ellos como acción gratuita, pero
+localizado. Esta.
+cada rayo Or
+tana
+pesa
+sí CO
+Comi
+Los.
+no e
+tient
+isuR
+supe:
+vocal
+prob;

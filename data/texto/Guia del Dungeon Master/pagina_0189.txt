@@ -1,0 +1,96 @@
+TABLA 6-11: EL ENANO DEFENSOR
+Ataque Salv.  Salv.  Salv.  Bonif.
+Nivel base Fort Ref Vol ala CA Especial
+mejorada,
+daño 3/—
+las trampa
+El incremento de Constitución au-
+¡menta los puntos de golpe del defen-
+¡sor en 2 por nivel, pero estos puntos de golpe desaparecen cuando f
+el enano defensor finaliza su po- É
+sición defensiva, pues en ese momento su Constitución vuelvea
+bajar 4 puntos. Estos puntos de h
+golpe adicionales no se pierden
+los primeros, como los tempora-
+¿les. Un enano defensor no puede
+¡emplear habilidades ni aptitudes
+¿que impliquen abandonar su
+puesto (como Moverse sigilosa-
+¿mente o Saltar) durante una posición defensiva. La posición defensi- *
+ya dura un número de asaltos igual a 3
++ el modificador (recién mejorado) de
+Constitución del personaje, pero el personaje puede finalizar voluntariamente
+la defensa antes de alcanzar este límite,
+Cuando finaliza, el defensor se queda
+jadeante y luchará con un penalizador
+de -2 en Fuerza durante el resto del encuentro. Un defensor sólo puede adoptar posición defensiva un cierto número
+de veces al día, dependiendo de su nivel
+(consulta la tabla 6-9). Adoptar esta posición
+no requiere tiempo en sí mismo, pero sólo
+puede hacerlo durante su acción (es decir, un
+¿defensor no puede emplear esta posición
+| cuando es golpeado por una flecha, con la intención de ganar los puntos de golpe adiciona-
+¿les del aumento en Constitución).
+Esquiva asombrosa (Ex): a partir de 2.0
+nivel, un enano defensor adquiere la aptitud
+extraordinaria de reaccionar ante el peligro
+antes de que sus sentidos sean siquiera capaces de alertarle. Desde ese
+momento, retendrá su bonificador
+de Destreza en la CA (en caso de tenerlo) aunque le cojan desprevenido o sea atacado por un enemigo invisible (aunque seguirá perdien
+¿cador.en caso de quedar inmovilizado).
+| Si un personaje adquiere esquiva asombrosa por perten
+¡da clase (como en el caso de un pícaro), ganará automát
+| asombrosa mejorada (consulta más adelante).
+Sentido de las trampas (Ex): en 4” nivel, un enano
+re una percepción intuitiva que le advierte del peligro
+gándole un bonificador de +1 en las salvaciones de ref
+evitar trampas y -un bonificador de esquiva de +1 en la CA contra los ata-,
+ques de éstas. En 8/ nivel, estos bonificadores se elevan a +2. Los bonifi-|
+cadores se apilan con los de su mismo tipo, si el personaje pertenece 2 al,
+fensiva 1/día guna otra clase que también le proporcione sentido de las trampas. y
+ambrosa l Reducción del daño (Ex): en 6. nivel, un enano defensor adquiere la
+fensiva 2/día Laptitud de ignorar algunas de las heridas causadas por golpes o ataques. Calas trampas +14 ¿da vez que el defensor sufra daño, redúcelo en 3 puntos. En 10.” nivel, esta
+fensiva 3/día reducción del daño se eleva a 6/-. Esta aptitud puede reducir el daño hasta
+ombrosa J 0, pero no por debajo de esta cifra (es decir, el defensor enano nunca puede,
+reducción del ganar puntos de golpe de esta forma). )
+Esquiva asombrosa mejorada (Ex): en 6. nivel, un enano defensor ya no)
+fensiva 4/día puede ser flanqueado, puesto que es capaz de enfrentarse a enemigos que le roóvil, sentido de deen con tanta facilidad como a un único atacante. Esta defensaimposibilita la
+Ss +2 aptitud de los pícaros para utilizar ataques por el flanco para atacar furrivamenfensiva 5/día te al enano defensor. La excepción a esta defensa es que un pícaro de, como mí-|
+del daño 6/— nimo, cuatro niveles más que el defensor, podrá flanquearle (y, por lo tanto, ata-
+,carle furtivamente).
+L 1 Siun personaje gana esquiva asombrosa (consulta con anterioridad) por.,
+| pertenecer a una segunda clase (como en el caso de un pícaro), ganará auto-,
+| máticamente esquiva asombrosa mejorada, y los niveles de ambas clases se
+apilarán ala hora de determinar el nivel mínimo que necesitará un pícaro para flanquear al personaje. bi ¿
+Defensa móvil (Ex): en 8* nivel, un enano defensor puede variar su
+situación durante una posición defensiva, Mientras esté realizando
+sor una posición defensiva podrá moverse. 5' por
+_asalto sin perder.sus beneficios.
+GUARDIA NEGRO |
+El guardia negro.es la personifi-;
+cación del mal y.no dista mu-;
+cho de ser un infernal encarna-)
+do. Caballero maligno por!
+excelencia, este villano arrastra.
+una bien merecida reputación
+de la peor calaña. El guardia negro se asocia con demonios y
+diablos, y. sirve a deidades oscuras, por lo que es temido y odiado por todos, Algunas personas
+los llaman antipaladines, debido
+-2.su naturaleza maligna.
+El guardia negro tiene muchas
+maneras de actuar: enviar a sirvientes y lacayos oscuros a cumplir
+sus órdenes, atacar con sigilo y artimañas carentes de honor, o arremeter abiertamente contra las fuerzas
+del bien que se cruzan en su camino.
+Los guerreros, ex paladines, exploradores, monjes, druidas y bárbaros pueden convertirse en formidables guardias negros adeptos del combate,
+mientras que los pícaros y bardos enfatizan los aspectos más sutiles de sus aptitudes y conjuros. A los hechiceros,
+magos y clérigos que se convierten en
+guardias negros se les llama. en ocasio-.
+nes diabolistas, y gustan de la compañía;
+de seres infernales incluso más que los de-;
+do el bonifi- más guardias negros. 5
+Como. PNJs,.los guardias negros suelen liderar legiones de muertos .vi-/
+ecer auna segun- vientes, ajenos malignos u otros monstruos, para hacerse.con una comar-!
+¡camente esquiva ca propia sobre la que llevar la perdición, o para expandir su territorio. Al-|
+| gunas veces sirven a personajes más poderosos.como lugartenientes
+defensor adquie- | oscuros. En ocasiones, operan en solitario como asesinos de alquiler o vade trampas, otor-. | gan propagando la maldad, la destrucción y el caos.
+ejos destinadas a, Dado de golpe: d10.

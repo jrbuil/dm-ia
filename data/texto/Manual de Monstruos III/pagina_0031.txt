@@ -1,0 +1,104 @@
+——— CANTANTE PETREO
+Aberración Grande (tierra)
+Iniciativa: +0
+Velocidad: 30' (6 casillas), Ec 20”, Tr 20
+CA: 21 (tamaño —1, natural +12), toque 9, desprevenido 21
+Ataque base/Presa: +6/+15
+Ataque: mordisco +10 c/c (2d6+5 más veneno)
+Ataque completo: mordisco +10 c/c (2d6+5 más veneno) y 6
+Frente/Alcance: 10/10'
+Ataques especiales: chillido aplastante, veneno
+Cualidades especiales: aptitudes sortílegas, RD 5/magia,
+visión en la oscuridad 120'
+Tiros de salvación: Fort +7, Ref +3, Vol +6
+Características: Fue 20, Des 10, Con 18, Int 16, Sab 10, Car 18
+Habilidades: Avistar +12, Escuchar +12, Interpretar (cantar)
++16, Supervivencia +12, Trepar +25
+Dotes: Ataque natural mejorado (mordisco), Ataque múltiple,
+Ataque poderoso, Correr
+Entorno: cualquiera subterráneo
+Organización: solitario, coral (2-4) o coro (5-11)
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: 10-14 DG (Grande); 15-18 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura parece un escorpión que se mueve
+sobre una docena de patas y está cubierta
+con un brillante caparazón . de
+obsidiana. Su cola termina
+en una abertura similar a la
+boca de una lamprea.
+El cantante pétreo es una
+horrible y extraña criatura
+compuesta de piedra flexible. A primera vista parece
+unescorpión,conuncuerpo
+ancho y plano cubierto
+con gruesas escamas.
+Se mueve con ayuda
+de sus largas patas de
+araña que terminan en
+garras de cristal capaces Cantar
+de perforar la piedra. La parte anterior de la criatura
+alberga seis largas garras engastadas en gruesos brazos segmentados. La “cola” de la criatura es en realidad un largo tallo de piedra
+negra flexible que termina en una enorme boca similar a la de una
+lamprea y que está rodeada por cinco brazos con garfios.
+Aunque habitualmente son confundidos con ajenos del plano
+Elemental de la tierra, los cantantes pétreos son nativos del plano
+Material. Son excelentes controlando la tierra y cantan canciones
+retumbantes y ominosas que son confundidas a menudo con el
+viento que sopla sobre las hondonadas en los páramos desolados.
+Los cantantes pétreos son bastante inteligentes. Aprecian bastante la música y un intérprete dotado puede veces aplacar la furia
+de un cantante pétreo con una canción impresionante. Esto funciona de la misma manera que influir en la aptitud de una criatura
+con Diplomacia, excepto que el personaje realiza una prueba de
+Interpretar (cantar) en lugar de una prueba de Diplomacia.
+Los cantantes pétreos son aficionados a capturar a criaturas
+inteligentes y aprisionarlas en contenedores de piedra, dejando
+solamente expuesta la cabeza de la víctima, para que estén obligadas escuchar la canción del cantante pétreo. Los cantantes
+pétreos a veces realizan incursiones en pueblos simplemente
+para secuestrar audiencia para su guarida. Normalmente, estos
+individuos son envenenados y devorados una vez que el cantante
+pétreo ha finalizado su interpretación.
+Los cantantes pétreos subsisten gracias a materia orgánica
+fosilizada. Aunque pueden consumir fósiles naturales, normalmente se alimentan envenenando a criaturas vivas y devorando
+después su cuerpo endurecido. Un cantante pétreo típico mide
+Los cantantes pétreos hablan su propio idioma.
+COMBATE
+Un cantante pétreo invariablemente canta durante el combate.
+Aunque el sonido puede ser inquietante para los oyentes, no
+afecta en modo alguno al combate. A los cantantes pétreos les
+gusta realizar movimientos grandiosos en combate y utilizan
+Ataque poderoso para hacer sus ataques más impresionantes y
+dolorosos cuando tienen interés en ello.
+Veneno (Ex): herida, Fortaleza CD 18, daño inicial y secundario 1d4 Des. La CD de la salvación se basa en la Constitución.
+Una criatura cuya Destreza queda reducida a O de
+esta manera queda completamente fosilizada. De
+la piedra a la carne puede restablecer a una víctima.
+Chillidos aplastantes (Sb): una vez cada
+5 asaltos, un cantante pétreo puede emitir
+un chillido perforador de tímpanos como
+un ataque. Estos chillidos crean una explosión de energía sónica que puede ser dirigida
+a cualquier objetivo único que se
+encuentre a menos de 60'; el cantante pétreo realiza una prueba
+de Interpretar (cantar),
+utilizando la CA de toque
+del objetivo como
+CD de su prueba. Si
+tiene éxito, el ataque
+inflige 12d6 puntos de
+daño no letal y la víctima
+queda aturdida durante 1d6 asalte pétreo tos (Fortaleza CD 18 niega el aturdimiento). La CD de
+la salvación se basa en la Constitución.
+Aptitudes sortílegas: 3/día: fundirse con la piedra, transformar
+piedra; 1/día: muro de piedra (CD 19). Al contrario que las aptitudes sortílegas normales, estas tienen un componente verbal (el
+cantante pétreo debe cantar). Nivel de lanzador 9.
+Habilidades: un cantante pétreo tiene un bonificador racial
++8 a las pruebas de Trepar y siempre puede elegir 10 en una
+prueba de Trepar, incluso si está apresurado o amenazado.
+LOS CANTANTES PÉTREOS
+EN FAERÚN
+A los cantantes pétreos se les puede encontrar habitualmente
+cerca de la Gran brecha y representan un azote constante para los
+enanos dorados que viven allí. También se les puede encontrar
+en lugares tan al oeste como el antiguo Shanatar y llegan al norte
+hasta la Raíz de la tierra.

@@ -1,0 +1,108 @@
+el sortilegio del mismo nombre. Si no se especifica ningún nivel de
++ lanzador, éste equivaldría a los DG de la criatura.
+| El TS (en caso de haberlo) de una aptitud sortílega será de 10 +
+el nivel del conjuro al que la actitud se asemeja o reproduzca + el
+modificador de Carisma de la criatura.
+Algunas aptitudes sortílegas reproducen conjuros que funcionan de manera diferente dependiendo de los personajes de clases
+distintas que los lancen, por ejemplo visión verdadera. Se supone que
+las aptitudes sortílegas de un monstruo son las versiones del hechicero/mago. Si el conjuro en cuestión no es uno de hechicero/mago,
+entonces considéralo por defecto de clérigo, druída, bardo, paladín
+y explorador, en este mismo orden.
+Arma de aliento (Sb): los ataques de un arma de aliento suelen
+infligir daño y a menudo están basados en algún tipo de energía
+(como el fuego). Para sufrir sólo la mitad del daño, se permite
+una salvación de Reflejos con CD 10 + 1/2 de los DG raciales de la
+criatura exhaladora + el modificador de Constitución de la criatura
+exhaladora (la CD exacta aparecerá indicada en el texto descriptivo
+de la criatura). Sino seindica lo contrario, toda criatura seráinmune
+a su propia arma de aliento. Algunas armas de aliento permiten
+una salvación de Fortaleza o Voluntad en lugar de una salvación de
+Reflejos.
+Armas manufacturadas: algunos monstruos utilizan armas
+manufacturadas cuando atacan. Las criaturas que utilizan espadas,
+arcos, lanzas y armas parecidas siguen las mismas reglas que los
+personajes, incluyendo aquellas referentes a ataques adicionales
+por un ataque base alto y penalizadores por combatir con dos
+armas. Esta categoría también incluye las “armas improvisadas;
+objetos que se pueden encontrar en cualquier sitio, tales como
+rocas y maderos, que una criatura puede utilizar en combate (en
+principio se considerará como tal cualquier arma que no sea intrínseca de la criatura).
+Ciertas criaturas combinan ataques con armas naturales y manufacturadas cuando efectúan un ataque completo. Cuando lo hagan de esta
+manera, consideraremos el ataque con el arma manufacturada como
+el ataque principal, salvo que se indique lo contrario en la descripción
+de la criatura (el hecho de utilizar el arma manufacturada consume
+la mayor parte de la atención de la criatura), y cualquier arma natural
+que también utilice la criatura la consideraremos como un ataque
+secundario. Estos ataques secundarios no interfieren con un ataque
+principal como lo hace un ataque con la mano torpe, pero sufre el
+penalizador habitual de=5 (2 con la dote de Ataque múltiple), incluso
+si el arma natural utilizada es normalmente el arma natural principal
+de la criatura.
+Armas naturales: las armas naturales son armas que forman
+parte física de una criatura. Una criatura que efectúe un ataque
+cuerpo a cuerpo con un arma natural se considera armada y no
+provoca ataques de oportunidad. De igual modo, amenaza cualquier
+espacio que pueda alcanzar.
+Al utilizar armas naturales, las criaturas no obtienen ataques adicionales por un ataque base alto. La cantidad de ataques que una criatura
+puede efectuar con sus armas naturales depende del tipo de ataque:
+por regla general una criatura puede efectuar un ataque de mordisco,
+un ataque por cada garra o tentáculo, un ataque de cornada, un ataque
+de aguijón o un ataque de golpetazo (aunque las criaturas Grandes con
+brazos o extremidades como brazos pueden efectuar un ataque de
+golpetazo con cada brazo). Consulta la descripción individual de cada
+monstruo para más detalles al respecto.
+Salvo que se diga lo contrario, un arma natural posee una posibilidad de amenaza de golpe crítico con una tirada natural de 20.
+Cuando una criatura posee más de un arma natural, una de ellas
+(o algunas veces un par o grupo de ellas) es el arma principal. Todas
+las demás armas naturales restantes son armas secundarias.
+El arma principal es la que figura en la línea de Ataque de la criatura, y el arma principal (o armas principales) es la primera que encontrarás en la línea de 'Ataque completo. El arma natural principal de
+una criatura es su ataque natural más eficaz, por regla general a causa
+de la fisiología de la criatura, su entrenamiento o su talento innato
+con dicha arma. Un ataque con el arma natural principal utilizar el
+bonificador de ataque de la criatura al completo. Los ataques con las
+armas naturales secundarias son menos eficaces y se efectúan con
+un penalizador de -5 a la tiradas de ataque, sin que importe cuantos
+sean (las criaturas con la dote Ataque múltiple sufren solamente yn
+penalizador de -2 a los ataques secundarios). Este penalizador se
+aplica incluso cuando la criatura efectúa un único ataque con el arma
+secundaria como parte de una acción de ataque o como un ataque de
+oportunidad.
+Las armas naturales están clasificadas por tipo, igual que el resto de
+las armas. A continuación, enumeramos las más comunes:
+Aguijón: la criatura ensarta a sus oponentes con un apéndice o
+aguijón, infligiendo daño perforante. Habitualmente, los aguijones
+suelen infligir daño por veneno además de los puntos de daño normales.
+Garra o desgarrón: la criatura rasga con un apéndice afilado, infligiendo daño perforante y cortante.
+Golpetazo o manotazo: la criatura golpea a sus oponentes con un
+apéndice, infligiendo daño contundente.
+Mordisco: la criatura ataca con la boca, infligiendo daño perforante, cortante y contundente.
+Tentáculo: la criatura azota a sus oponentes con un tentáculo poderoso, infligiendo daño contundente (y a veces cortante).
+Ataques sónicos (Sb): salvo que se indique lo contrario, los
+ataques sónicos siguen las reglas correspondientes a las expansiones
+(consulta Dirigir un conjuro', en el Manual del jugador al respecto).
+El alcance de la expansión se medirá desde la criatura que esté
+utilizando el ataque sónico. Cuando un ataque sónico ya haya sido
+lanzado, ensordecerá su receptor y que se tapone sus oídos no evitará
+el efecto. Taparse los oídos antes de tiempo permitirá a los oponentes
+evitar los TS contra ataques sónicos enajenadores, pero no sucederá
+asi contra los de otro tipo (como los ataques sónicos capaces de
+infligir daño). Taponarse los oídos es una acción de asalto completo
+y requiere cera u otro material a prueba de sonido que haga las veces
+de tapón.
+Ausencia de características: algunas criaturas carecen de
+puntuación en ciertas características. Esto no significan que tenga
+un valor O las mismas, sino que carecen por completo de ellas. El
+modificador de una característica ausente es +0. A continuación, te
+indicamos los demás efectos de las características ausentes:
+Fuerza: toda criatura capaz de manipular objetos físicamente
+posee, como mínimo, 1 punto de Fuerza.
+Por regla general, una criatura sin puntuación en esta característica no puede ejercer fuerza, debido a que carece de cuerpo físico
+(por ejemplo, un espectro) o a que no puede moverse (por ejemplo,
+un chillón). La criatura falla la automáticamente todos sus pruebas
+de Fuerza. Si puede atacar, aplicará su modificador de Destreza a su
+ataque base en lugar del modificador de Fuerza.
+Destreza: toda criatura que pueda moverse tendrá, como mínimo,
+1 punto de Destreza.
+La criatura sin puntuación de Destreza no podrá moverse (por
+ejemplo, un chillón). Si puede realizar acciones (por ejemplo, lanzar
+conjuros), aplicará su modificador de Inteligencia a las pruebas de ini-

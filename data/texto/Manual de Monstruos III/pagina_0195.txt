@@ -1,0 +1,103 @@
+de 60. Todas las criaturas dentro de esta oscuridad, incluyendo
+el vasuzhant, ganan ocultación. Las criaturas con visión en
+la penumbra o visión en oscuridad pueden ver normalmente
+dentro del área de la emanación. Las fuentes de luz dentro del
+área son anuladas, no disipadas. Si un vasuzhant se mueve fuera
+del alcance antes de que la duración de las fuentes de luz expire,
+las fuentes de luz vuelven a iluminar de nuevo (aunque su iluminación no se puede extender dentro del área del efecto de atrapar
+la luz del vasuzhano).
+Dureza sacrílega (Ex): un vasuzhant gana un bonificador
+a sus puntos de golpe igual a su modificador de Carisma x sus
+Habilidades: un vasuzhant obtiene un bonificador racial
++2 a las pruebas de Avistar y Escuchar. *Un vasuzhant gana un
+bonificador racial +4 a las pruebas de Esconderse en áreas de
+iluminación débil. En áreas de iluminación brillante, sufre una
+penalización de —4 a las pruebas de Esconderse.
+VASUZHANT HORRENDO
+Muerto viviente Enorme
+Iniciativa: +10
+Velocidad: V1 30 (perfecta) (6 casillas)
+CA: 24 (Destreza +6, natural +10, tamaño -2), toque 14,
+desprevenido 18
+Ataque base/Presa: +12/+35
+Ataque completo: golpetazo +21 c/c (2d8+11/19-20) y hasta 4
+aplastamientos enervantes (4d6+11 más 1d8 Fue)
+Frente/Alcance: 15/15
+Ataques especiales: aplastamiento enervante, agarrón
+mejorado, aptitudes sortílegas, distorsión de la realidad
+Cualidades especiales: alterar el pasado, atrapar la luz,
+dureza sacrílega, inmunidad a la luz, inmunidad al ácido
+y frío, rasgos de muerto viviente, RD 15/mágica, RE 25
+(fuego y electricidad), resistencia a la expulsión +2, visión
+en oscuridad 60, vista ciega 60'
+Tiros de salvación: Fort +8, Ref +14, Vol +17
+Características: Fue 32, Des 23, Con -, Int 10, Sab 16, Car 23
+Habilidades: Avistar +29, Concentración +28, Escuchar +29,
+Esconderse +22*, Moverse sigilosamente +28
+Dotes: Agarrón mejorado”, Alerta, Arrollar mejorado, Ataque
+en vuelo, Ataque poderoso, Crítico mejorado (golpetazo),
+Embestida mejorada, Golpe demoledor, Iniciativa mejorada,
+Romper arma mejorado
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 17
+Tesoro: no
+Alineamiento: siempre caótico maligno
+Avance: 26-34 DG (Gargantuesco); 35-48 DG (Colosal)
+Ajuste de nivel: —
+Un vasuzhant horrendo ha crecido de manera gigantesca y
+aterradora después de siglos absorbiendo energía vital. Los
+vasuzhant horrendos tienen poderes más potentes para distorsionar la realidad que los vasuzhant normales, además de poseer
+aptitudes sortílegas.
+Un vasuzhant horrendo Enorme tiene 15' de diámetro. Conforme progresa en DG y se hace más grande, su diámetro se
+incrementa hasta 20' con tamaño Gargantuesco y 30'con tamaño
+Colosal. Los vasuzhant horrendos no pesan y no conocen ningún
+idioma.
+Combate 4
+Un vasuzhant horrendo tiene las mismas actitudes que un
+vasuzhant normal, con las excepciones que se detallan a continuación. >
+Distorsión de la realidad (Ex): un vasuzhant horrendo
+puede utilizar esta actitud a voluntad, pero no más de una vez por
+asalto. ;
+Aptitudes sortílegas: 4/día: levitar, olas de fatiga, ralentizar
+(CD 19), telecinesis (CD 21); 2/día: invertir gravedad (CD 23), olas de
+agotamiento; 1/día: éxtasis temporal (CD 24), detener el tiempo. Nivel
+de lanzador 172.
+Alterar el pasado (Sb): como una acción gratuita, un
+vasuzhant horrendo puede producir una grieta en el tiempo
+que le permite repetir su último asalto. El vasuzhant retorna a
+la posesión que ocupaba cuando comenzó su turno y cualquier
+efecto que ocurriera durante ese tiempo es invertido (incluyendo
+cualquier acción preparada o ataques de oportunidad que sus
+acciones provocaron). Si utilizó cualquier aptitud sortílega, los
+usos diarios se gastaron. Un vasuzhant horrendo puede utilizar
+esta actitud tres veces al día, pero no más de una vez por asalto.
+Atrapar la luz (Ex): un vasuzhant horrendo absorbe casi toda
+la luz cercana, ya sea mágica o natural, creando una emanación
+de sombras de 120”. Todas las criaturas dentro de este área, incluyendo el vasuzhant horrendo, ganan ocultación. Las criaturas
+con visión en la penumbra o visión en oscuridad pueden ver
+normalmente dentro del área de la emanación. Las fuentes de
+luz dentro del área son anuladas, no disipadas. Si el vasuzhant
+horrendo se mueve fuera del alcance antes de que la duración de
+las fuentes de luz expire, las fuentes de luz vuelven a iluminar de
+nuevo (aunque su iluminación no se puede extender dentro del
+área del efecto de atrapar la luz del vasuzhant horrendo).
+Dureza sacrílega (Ex): un vasuzhant horrendo gana un bonificador a sus puntos de golpe igual a su modificador de Carisma x
+sus DG.
+Habilidades: un vasuzhant horrendo obtiene un bonificador
+racial +2 a las pruebas de Avistar y Escuchar. *Un vasuzhant
+horrendo gana un bonificador racial +4 a las pruebas de Esconderse en áreas de iluminación débil. En áreas de iluminación
+brillante, sufre una penalización de -4 a las pruebas de Esconderse.
+LOS VASUZHANT EN EBERRON
+En el escenario de campaña de Eserron, los vasuzhant son nativos del plano de Mabar, la Noche interminable y tienen el subtipo “extraplanario”. A menudo acechan en dungeons antiguos,
+merodeando cerca de tesoros con la esperanza de alimentarse
+con la energía vital de aventureros poderosos.
+LOS VASUZHANT EN FAERÚN
+Las Guerras de la corona acabaron con el legado de más de un
+imperio élfico, el poderoso Aryvandeir entre ellos. Los elfos
+solares de Aryvandeir fueron terribles supremacistas al mando
+de una magia poderosa y destructiva. Aunque su imperio pereció
+hace más de diez mil años antes del Cómputo de los valles, los
+restos de muchas hechicerías de Aryvandeir continúan acechando las antiguas ruinas de suimperio en forma de vasuzhant;
+elfos solares ambiciosos y sedientos de poder consumidos por
+una oscuridad absoluta.

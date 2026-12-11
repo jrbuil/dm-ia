@@ -1,0 +1,114 @@
+Poder dedicado: canción de discordia,
+Personalidad: forjada por un herrero enano que murió hace mucho
+tiempo, Jomnoth, también conocida como Arrasagigantes, data de una
+era de invasiones de gigantes. El éxito del hacha de guerra es incuestionable, pues cuando se presenta la ocasión un sólo héroe enano puede ful: ,
+minar a gran número de gigantes desconcertados y abrumados. Una vo-,
+luntad estoica pero enérgica se ha reencarnado dentro de su filo. |
+|Jomnoth habla poco, y no se siente inclinada a dar consejos o a llevar la;
+| contraria a su portador excepto bajo las circunstancias más extremas, |
+¿Mientras el portador esté dispuesto a arrasar hasta el fondo las guaridas y |
+' fortalezas de la raza gigante, el hacha nunca le pondrá objeciones.
+Conjuración fuerte. NL 15. Fabricar armas y armaduras mágicas, convocar monstruo 1. Precio 176.430 po.
+Vesac, la impostora: hoja de la suerte; AL NM; Int 16, Sab 10, Car 16;
+voz, visión en la oscuridad 60”, y oído; Puntuación de Ego 15.
+Poderes menores: imagen menor 1/día, imagen mayor 1/día.
+¿ Personalidad: Vesac, una hoja poderosa y egoísta, ha servido como arma a,
+¡decenas de tiranos insignificantes y aspirantes a conquistador. El atractivo |
+| de sus poderosos tres deseos llama la atención a quien desea obtener poder,
+riquezas, o poner en.marcha sus planes ocultos. No obstante, Vesac sólo es- |
+tá interesada en extender los relatos de su propia leyenda. A pesar de haber
+tenido muchos portadores alo largo de las eras, continúa atesorando sus deseos, engañando frecuentemente a sus portadores (usando sus poderes de
+ilusión) para hacerles creer que sus deseos se han visto cumplidos.
+Evocación fuerte (si se usa milagro). NL 17, Fabricar armas y armaduras mágicas, deseo o milagro. Precio 80.780 po + 5,718.PX,
+| Zax, capa de reyes: capa de Carisma +6; AL LN; Int.10, Sab 14, Car 14;
+| voz, visión en la oscuridad 120', y oído; Puntuación de Ego 5.
+| Poderesmenores: zona de verdad 3/día, el objeto tiene 10 rangos en Diplomacia
+| (modificador total +12) y 10 rangos en Saber (historia) (modificador total +10).
+Personalidad: esta capa mágica ha proporcionado consejos a las cortes
+¡reales generación tras generación, no sólo para resolver disputas, sino
+también con respecto a las manías de los líderes pasados. Zax, tal como
+siempre se ha conocido a esta capa, es una prenda de aspecto delicado hecha de pieles. Como la mayoría de los gobernantes, Zax se ha vuelto algo
+seria y distante a lo largo de los años, aunque su Ego nunca ha sido lo bas-,
+tante potente como para dominar a su portador. L
+Conjuración moderada. NL 15. Fabricar armas y armaduras mágicas, |
+esplendor de águila. Precio 56.500 po.
+En el proceso de fabricación de un objeto mágico, han de tenerse en
+cuenta tal cantidad de factores delicados que a veces las cosas no van como debieran, Estos pequeños errores son a menudo muy aparentes y se
+descubren de inmediato. Algunas veces, sin embargo, son más sutiles y
+| no emergen hasta días, meses o incluso años más tarde,
+Otros factores también pueden hacer que un objeto mágico se estropee; co-
+| sas que no son en absoluto culpa del creador, Las fuerzas del caos y la entropía
+general pueden hacer que la magia se debilite o. se corrompa. El tiempo corroe
+todas las cosas (incluso la magia). Una larga exposición a poderosas fuerzas mágicas, portales a otros planos o incluso la proximidad de otros objetos mágicos
+o criaturas pueden alterar un objeto mágico de una manera peligrosa.
+Finalmente, los objetos con efectosimpredecibles o malditos pueden ser creados debido alas tortuosas intenciones de lanzadores de conjuros maliciosos, caóticos o simplemente locos. Éstos son los objetos malditos más peligrosos.
+Los objetos malditos son objetos mágicos con algún tipo de impacto po-
+,tencialmente negativo. Algunas veces no hay duda de que son malos para el
+¿usuario, otras sólo son molestos, Ocasionalmente mezclan lo bueno con lo
+| malo, forzando a los personajes a realizar elecciones difíciles. Si quieres in-
+! cluir la probabilidad de que existan objetos malditos en tu juego, determina
+l el tesoro aleatoriamente de la manera habitual. Cuando salga un objeto mágico, sin embargo, haz una segunda tirada d% secreta. Con un resultado de
+01-05, el objeto generado está de alguna manera maldito. Para determinar de |
+qué forma está maldito, consulta la tabla siguiente: 4
+MALDICIONES COMUNES DE LOS OBJETOS MALDITOS
+de Maldición ]
+01-15 Engañoso | l
+16-35 Efecto u objetivo opuesto ¿ |
+, 36-45 Funcionamiento intermitente :
+46-60 Requisito
+61-75 Inconveniente
+76-90 Efecto completamente diferente
+91-100 Sustitúyelo por un objeto maldito específico
+Engañoso: el usuario cree que el objeto es lo que aparenta ser, aunque |
+realmente no tiene más poder mágico que el del engaño. El usuario se ve
+condicionado mentalmente a creer que el objeto funciona (haciéndole
+invisible, emitiendo rayos relampagueantes o lo que sea) y no puede ser, +
+convencido de lo contrario sin la ayuda de quitar maldición. 14
+Efecto u objetivo opuesto: estos objetos malditos funcionan mal
+| porque, o hacen justo lo contrario de lo que el creador pretendía, o tienen
+[como objetivo el usuario en lugar de cualquier otro. Por ejemplo, unos
+t ojos hechizadores que tengan el efecto opuesto enfurecen a los objetivos,
+|más que hechizarlos. Un bastón de curación infligirá heridas. Unos ojos petrificantes convertirán a su portador en piedra, Una flecha mágica se desviará para impactar al arquero. Lo que hay que tener en cuenta es que es-,
+tos objetos no son siempre malos para el que los tiene: una varita de rayos
+relampagueantes que cure en vez de dañar puede ser usada como un po- |
+tente objeto de curación. pe
+Entre los efectos opuestos de los objetos.se han de incluir las armas
+que impongan penalizadores a las tiradas de ataque y daño en vez de bo-;
+¿nificadores. De igual manera que un personaje no tiene necesariamente y
+que saber de forma inmediata cuál es el bonificador de mejora de un ob-| "
+jeto mágico bueno, tampoco debería saber inmediatamente que el arma, l
+está maldita. Una vez que lo sabe, sin embargo, el objeto puede ser des-4 |
+cartado a menos que tenga algún tipo de encantamiento que obligue al ¡ '
+portador a guardarlo y. usarlo. En tales casos, un conjuro de quitar maldi-.
+ción suele ser necesario para librarse de este tipo de objetos. |
+Funcionamiento intermitente: las tres variedades de objetos con
+funcionamiento intermitente funcionan perfectamente de acuerdo con |
+su descripción, aunque no siempre. Los tres tipos de objetos son los poco
+fiables, los dependientes y los incontrolados.
+Poco fiables: cada vez que el objeto. es activado, hay una probabilidad de
+un 5% (un resultado de 01-05 en un d%) de que no funcione. A opción del
+DM, la probabilidad de fallo puede ser alterada a la cifra que desee entre
+un 1 y un 10%, dependiendo del objeto y de la campaña. |
+Dependientes: el objeto sólo funciona en ciertas situaciones. Para determinar cuál es esa situación, o la eliges o tiras.en la siguiente tabla,
+d% Situación
+01-03 Temperatura por debajo del punto de congelación
+04-05 Temperatura por encima del punto de congelación
+06-10 Durante el día '
+11-15 Durante la noche
+16-20 Bajo la luz solar
+21-25. Sin luz solar 5
+26-34 Bajo el agua
+35-37 Fuera del agua : |
+38-45 Bajo tierra
+46-55. En la superficie (tierra)
+56-60 A menos de 10' de un tipo de criatura aleatoria
+61-64 _Amenos de 10' de una raza o clase de criatura aleatorias... ; '
+65-72  Amenos de 10' de un lanzador de conjuros arcano !
+73-80 A menos de 10' de un lanzador de conjuros divino 4
+81-85  Enlas manos de un no lanzador de conjuros 4
+86-90 Enlas manos de un lanzador de conjuros... > 3:
+91-95  Enlas manos de una criatura de un alineamiento particular 4
+96  Enlas manos de una criatura de un sexo en particular
+97-99 En días no sagrados o durante unos fenómenos astrológicos
+particulares
+100. _A.más de 100 millas de un sitio en particular

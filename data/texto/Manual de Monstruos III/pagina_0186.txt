@@ -1,0 +1,106 @@
+EEE
+TRITURAMENTES ZENZAL
+“"Aberración Mediana
+Iniciativa: +3
+¿ Velocidad: 40' (8 casillas)
+CA: 25 (Destreza +3, natural +8, escudo +4) toque 13,
+desprevenido 22
+Ataque base/Presa: +9/+8
+Ataque: tentáculo +12 c/c toque (1d4 Sab)
+Ataque completo: 2 tentáculos +12 c/c toque (1d4 Sab)
+Frente/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas,
+daño a la Sabiduría
+Cualidades especiales: escudo de fuerza, percibir
+pensamientos 60' visión en oscuridad 60'
+Tiros de salvación: Fort +6, Ref +7, Vol +11
+Características: Fue 8, Des 16, Con 15, Int 12,
+Habilidades: Avistar +7, Escuchar +7, Concentración +18,
+Intimidar +20, Saltar +3
+Dotes: Apresurar aptitud sortílega (pauta hipnótica), Soltura
+con una aptitud (confusión), Soltura con una aptitud (pauta
+hipnótica), Sutileza con un arma, Voluntad de hierro
+Entorno: subterráneo
+Organización: solitario o tropa (1 zenzal más 2-5 soldados
+trituramentes)
+Valor de desafío: 8
+Tesoro: no
+Alineamiento: habitualmente legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+Esta criatura de aspecto extraño parece una araña descarnada
+con sólo cuatro delegadas patas. Dos tentáculos sobresalen de
+sus hombros, agitandose sobre la cabeza de la criatura y exudando un cieno de aspecto tóxico. La piel de la criatura posee un
+débil resplandor azulado y está claro que alguna extraña energía
+mística la rodea.
+El último y más poderoso estadio vital de las extrañas criaturas
+conocidas como trituramentes es el zenzal. El zenzal combina
+poderosas aptitudes sortílegas con los ataques de daño a la Sabiduría que comparten todos los trituramentes. Al igual que los
+demás trituramentes, los zenzal son depredadores crueles que se
+alimentan de la energía mental de las criaturas vivientes. Aunque
+“un zenzal es lo suficientemente inteligente como para razonar
+con otras criaturas, sólo lo hace como un medio de preservar su
+propia vida o para asegurarse criaturas inteligentes con las cuales
+a alimentar a su progenie.
+Los zenzal trituramentes comparten la misma estructura corporal básica con los demás trituramentes, pero donde los otros
+trituramentes son robustos y fuertes, los zenzal son delgados y
+notablemente rápidos. Poseen cuatro patas similares a las de una
+araña que salen de su demacrado torso. En su transformación
+desde soldados, los zenzal mudan su caparazón quitinoso y
+ganan la capacidad de generar campos mágicos de energía similares a los conjuros armadura de mago y escudo. Estas protecciones
+mágicas son prácticamente invisibles, pero otorgan a la piel del
+zenzal un brillo azulado.
+El toque de los tentáculos de un zenzal inflige daño a la
+Sabiduría a las criaturas vivientes. Al contrario que las formas
+menores de los trituramentes, los cuales almacenan esta energía
+mental y la utilizan para su transformación a un estadio mayor,
+los zenzal la utilizan para generar progenie. Una vez que un
+zenzal ha inflingido 60 puntos de daño a la Sabiduría, se oculta
+lejos durante una semana mientras produce asexualmente 1d4
+larvas de trituramentes.
+Aunque las larvas y los soldados se mueven instintivamente
+en grupos para protegerse, los zenzal saben que esos grupos
+llaman la atención. Después de haber dado a luz a uno o dos
+grupos de larvas, un zenzal suele trasladarse a una nueva zona,
+dejando a las larvas para que se alimenten por sí mismas. Los
+zenzal trituramentes miden unos 4' de longitud y pesan cerca
+Combate
+Un zenzal es un adversario mucho más inteligente y sofisticado que los demás trituramentes. Mientras que los soldados
+y las larvas de los trituramentes se lanzan de cabeza hacia el
+combate, un zenzal utiliza sus aptitudes sortílegas para distraer y confundir a sus enemigos antes de entrar al combate.
+Cuando es posible, los zenzal reúnen a su alrededor grupos de
+soldados y larvas de trituramentes, dirigiendo los esfuerzos de
+esas criaturas más simples y beneficiándose de la protección
+física que le otorgan. Aunque los zenzal están dispuestos a
+sacrificar a trituramentes menores para salvarse a sí mismos,
+están interesados verdaderamente en preservar la especie y
+no desperdiciarán la vida de ningún trituramentes innecesariamente.
+Escudo de fuerza (Sb): un escudo de fuerza mágico protege
+al zenzal todo el tiempo. Este escudo concede al zenzal un bonificador de escudo +4 a la CA (incluso contra ataques de toque
+incorporal, ya que es un efecto de fuerza) y anula los proyectiles
+mágicos dirigidos contra el zenzal (igual que lo hace el conjuro
+de escudo).
+Aptitudes sortílegas: 3/día: confusión (CD 20), pauta hipnótica
+(CD 18). Nivel de lanzador 13/.
+Percibir pensamientos (Sb): al igual que las larvas y
+los soldados, un zenzal trituramentes es sensible a los pensamientos que emanan de las criaturas vivas. La aptitud de
+percibir pensamientos de un zenzal trituramentes tiene un
+alcance de 60".
+Daño a la Sabiduría (Sb): cada vez que un zenzal trituramentes impacta a una criatura viva con el ataque de toque de sus
+tentáculos inflige 1d4 puntos a la Sabiduría.
+Si un zenzal trituramentes apresa a un oponente, ese oponente
+sufre 1d4 puntos adicionales de daño a la Sabiduría al comienzo
+de cada turno del zenzal.
+Por cada punto de daño a la Sabiduría que inflija, el zenzal
+trituramentes se cura 2 puntos de golpe. Si un zenzal ya tiene el
+máximo de sus puntos de golpe totales, obtiene 2 puntos de golpe
+temporales adicionales por cada punto de daño de Sabiduría que
+inflija. Estos puntos de golpe temporales tienen una duración
+máxima de 1 hora.
+Tácticas asalto por asalto
+Un zenzal trituramentes es más eficaz cuando puede dividir
+y distraer al grupo de enemigos con sus aptitudes sortílegas y
+entonces ataca a una criatura cada vez.
+Antes del combate: un zenzal trituramentes sabe que tiene pocas
+posibilidades de dañar a las criaturas que sean tanto inmunes á
+a las aptitudes enajenadoras como al daño a las características. I 8 5

@@ -1,0 +1,117 @@
+_quear cualquier ruta de escape, entonces empiezan con relámpago zigzagueante
+mientras se acercan a distancia de lucha cuerpo a cuerpo. Una vez allí, golpean
+consus grandes y pesados puños, utilizando un círculo de muerte si seven rodeados
+por una gran cantidad de defensores. En todo momento bombardean a los oponentes lanzadores de conjuros con un disipar magia mayor tras otro, y utilizarán
+puerta dimensional y localizar criatura para seguir la pista a los enemigos que huyan.
+. Lasarmas naturales de un marut, así como cualquier arma que pueda esgrimir, €
+consideran como de alineamiento legal en lo referente a sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: caminar por el aire, disipar magia mayor,
+¡infligir heridas leves en grupo (CD 19), localizar criatura, miedo (CID 18), orden
+¿imperiosa mayor (CD 19), puerta dimensional, visión verdadera; 1 al día: círculo
+ide muerte (CD 20), relámpago zigzagueante (CD 20), marca de la justicia, muro de
+_ fuerza; 1 la semana: desplazamiento de plano (CD 21), geas/búsqueda, terremoto
+(CD 22). Estas aptitudes son como los conjuros lanzados por un lanzador de
+14?nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Puños del trueno y el relámpago (Sb): cada vez que el puño izquierdo
+¿de un marut golpea alguna cosa, produce un fuerte trueno, que inflige 3d6
+¿puntos de daño adicionales de daño sónico y que causa que el objetivo quede
+nsordecido durante 2d6 (CD de Fortaleza 31 niega la sordera). Supuño dere-
+¡cho produce descarga que inflige 3d6 puntos de daño adicionales de daño
+por electricidad y que causa que el objetivo quede cegado durante 2d6 (CD
+de Fortaleza 31 niega la ceguera). La CD de la salvación utiliza el bonificador
+de Fuerza e incluye la dote Soltura con una aptitud del Marut.
+Habilidades: un marut posee un bonificador racial de +4 a las pruebas
+de Avistar, Concentración y Escuchar.
+ZELEKHUT
+¡Constructo Grande (extraplanario, legal) un
+Iniciativa: +0
+Velocidad: 35' con barda de placas (7 casillas), Vl 40' (regular) con barda
+¿de placas (8 casillas); velocidad base 50”, VÍ base 60' (regular)
+¿CA: 27 (1 tamaño, +10 natural, +8 barda de placas), toque 9, desprevenido 27
+“Ataque base/Presa: +6/+15
+Ataque: cadena armada +10 c/c (2d6+5 más 1d6 electricidad)
+Ataque completo: 2 cadenas armadas +10 c/c (2d6+5 más 1d6 electricidad)
+Espacio/Alcance: 10'/10'
+Ataques especiales: aptitudes sortílegas
+Cualidades especiales: curación rápida 5, rasgos de constructo, RD 10/
+caótica, RC 20, visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +4, Ref +2, Vol +5
+Características: Fue 21, Des 11, Con -, Int 10, Sab 17, Car 15
+Habilidades: Averiguar intenciones +12, Avistar +9, Buscar +9, Diplomacia
++4, Escuchar +9, Supervivencia +3 (+5 a seguir rastros)
+Dotes: Ataque al galope, Carga impetuosa, Gran fortaleza
+Entorno: el nirvana de los mecanismos de Mechanus
+Organización: solitario
+Valor de desafío: 9
+Tesoro: ninguno
+¡Alineamiento: legal neutral (siempre)
+¡Ayance: 9-16 DG (Grande); 17-24 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura hecha con A
+de relojería parece un centauro, por
+su forma. Lleva una armadura
+decorada dorada sobre piel de alabastro. No lleva armas ni ningún
+otro equipo.
+¡Los zelekhut se encargan de *
+laquellos que querrían negar
+la justicia, en especial aquellos
+_que huyen para escapar al castigo.
+Rastreadores expertos, utilizan una combinación de habilidades naturales y mágicas para encontrar a los fugitivos
+dondequiera que puedan esconderse. Al principio, un zelekhut pude parecer poco amenazador, pero cuando llega el momento de entrar en combate,
+puede hacer que broten de sus antebrazos dos cadenas armadas como una
+acción gratuita. De forma parecida, puede hacer que un par de alas metálicas
+doradas emerjan de su lomo. Replegar las cadenas o las alas también es una
+acción gratuita.
+ombate
+Una vez ha encontrado a su fugitivo, un zelekhut utiliza su velocidad y
+sus aptitudes sortílegas para tapar las rutas de escape más obvias. Entonces
+inmoviliza a cualquier defensor mientras intenta proteger a cualquier
+espectador inocente. Finalmente, captura al fugitivo con sus cadenas
+armadas o lo desarma, según sea necesario. Si la sentencia es de muerte, el
+zelekhut la ejecuta sin aspavientos y con poca ceremonia.
+Las armas naturales de un zelekhut, así como cualquier arma que
+pueda esgrimir, se consideran como de alineamiento legal en lo referente
+asobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: ancla dimensional, clariaudiencia/clarividencia,
+inmovilizar persona (CD 15), disipar magia, localizar criatuna, miedo (CD 16), visión
+verdadera; 3 al día: inmovilizar monstruo (CD 17), mara de la justicia; 1 a la semana:
+geas menor(CD 16). Estas aptitudes son como los conjuros lanzados por un lanzador de 8 nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Habilidades: un zelekhut posee un bonificador racial de +4 a las pruebas de Averiguar intenciones y Buscar.
+Dotes: debido a su construcción en forma de centauro, un zelekhut está
+habilitado para dotes como si tuviera la de Combatir desde una montura.
+O KE HU
+Aberración Grande (acuático)
+Iniciativa: +7
+Velocidad: 30' (6 casillas), Nd 20'
+CA: 22 (1 tamaño, +3 Des, +10 natural), toque 12, desprevenido 19
+Ataque base/Presa: +8/+17
+Ataque completo: 2 garras +12 c/c (2d6+5)
+Espacio/Alcance: 10'/5'
+Ataques especiales: agarrón mejorado, constreñir 3d6+5, tentáculos
+paralizantes
+Cualidades especiales: anfibio, inmunidad al veneno, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +6, Vol +9
+Características: Fue 20, Des 16, Con 18, Int 10, Sab 14, Car 5
+Habilidades: Avistar +11, Esconderse +13, Escuchar +11, Saltar +13
+Dotes: Alerta, Iniciativa mejorada, Lucha a ciegas,
+reflejos de combate
+Entorno: marjales templados
+Organización: solitario, pareja o manada (3-5)
+Valor de desafío: 7
+Tesoro: monedas 1/10; bienes 50%; objetos
+estándar
+Alineamiento: caótico maligno (normalmente)
+(Enorme)
+Ajuste de nivel: —
+Como algún gran insecto o
+crustáceo monstruoso, la criatura
+emerge del tranquilo estanque,
+haciendo chascar sus garras
+parecidas a pinzas furiosamente
+mientras la luz de las antorchas
+se refleja en su acorazado caparazón moteado. Sus pequeños ojos
+oscuros se fijan en ti con una mirada
+hambrienta, y los tentáculos que cuelgan
+desde su boca se retuercen de forma excitada mientras sale del agua.
+Khuul

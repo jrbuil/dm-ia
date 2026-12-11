@@ -1,0 +1,90 @@
+O ORCO
+Orco, combatiente de 1 nivel
+Humanoide Mediano (orco)
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 13 (+3 armadura de cuero tachonado), toque 10, desprevenido 13
+Ataque base/Presa: +1/+4
+Ataque: alfanjón +4 c/c (2d4+4/18-20) o jabalina +1 a distancia (1d6+3)
+Ataque completo: alfanjón +4 c/c (2d4+4/18-20) o jabalina +1 a
+distancia (1d6+3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: -
+Cualidades especiales: sensibilidad a la luz, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +3, Ref +0, Vol -2
+Características: Fue 17, Des 11, Con 12, Int 8, Sab 7, Car 6
+Habilidades: Avistar +1, Escuchar +1
+Dotes: Alerta
+Entorno: colinas templadas
+Organización: banda (2-4), escuadra (11-20 más 2 sargentos de 35"
+combatientes, más 1 sargento de 3: nivel por cada 10 adultos, 5
+tenientes de S? nivel y 3 capitanes de 7* nivel)
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: según clase del personaje
+Ajuste de nivel: +0
+Esta criatura tiene el aspecto de un humano primitivo con piel grisácea y cabello
+áspero. Tiene la postura encorvada, la frente baja y rostros porcinos con unos
+prominentes caninos inferiores que parecen los colmillos de un verraco.
+Los orcos son humanoides agresivos que asaltan, saquean y luchan con
+otras criaturas, Odian a los elfos y enanos desde hace generaciones, y a
+menudo los matan nada más verlos.
+El cabello de los orcos es habitualmente negro. Tienen orejas lupinas,
+ojos rojizos y visten con vivos colores que la mayoría de los humanos considerarían desagradables, tales como rojo sangre, amarillo mostaza, verde
+amarillento y púrpura intenso. Su equipo está sucio y descuidado. Un orco
+varón adulto mide un poco más de 6' de altura y pesa aproximadamente
+210 Ib. Las hembras suelen ser ligeramente más pequeñas.
+Cuando no se encuentran luchando con otras criaturas, los orcos acostumbran a estar planeando algún asalto o practicando sus habilidades de lucha.
+Su idioma varía levemente de una tribu a otra, pero es comprensible para todo el que hable orco. Algunos orcos también conocen
+el trasgo o el gigante.
+La mayoría de orcos que se encuentran lejos de sus hogares
+son combatientes; la información del bloque de estadísticas
+corresponde a uno de 1:* nivel, $
+COMBATE
+Los orcos están familiarizados con el uso de la mayoría de armas, prefiriendo aquellas que causen más daño en menos tiempo. Muchos orcos que
+adoptan la clase de guerrero o combatiente también obtienen competencia con el alfanjón o la gran hacha como armas marciales. Les gusta atacar
+desde sitios ocultos y llevar a cabo emboscadas, y solamente obedecen las
+reglas de la guerra, como respetar las treguas, cuando les conviene.
+Sensibilidad a la luz (Ex): los orcos sufren un penalizador —1 a las tiradas de ataque a la luz del sol o dentro del radio de un conjuro de luz del día.
+LA SOCIEDAD ORCA
+Los orcos creen que, para sobrevivir, deben conquistar tanto
+territorio como les sea posible, lo que les hace estar reñidos con
+todas las criaturas inteligentes que viven cerca de ellos. Constantemente
+están guerreando (o preparándose para ello) contra otros humanoides,
+incluyendo otras tribus de orcos. Pueden aliarse con otros humanoides por:
+un tiempo, pero se rebelan enseguida si no están dirigidos por orcos, Si
+dioses les enseñan que los demás son inferiores y que todos los bienes mun:
+danos pertenecen legítimamente a los orcos, habiendo sido robados porlos
+demás. Los lanzadores de conjuros orcos son ambiciosos, y las rivalidades
+entre ellos y los líderes combatientes pueden destrozar una tribu.
+Su sociedad es patriarcal: las hembras son posesiones preciadas en el mejor.
+de los casos y “bienes inmuebles” en el peor. Los varones se enorgullecen del.
+número de hembras que poseen y de los niños varones que engendran, además
+de su destreza en el combate, su riqueza y la extensión de su territorio. em
+sus cicatrices de batalla con orgullo, y se hacen otras de manera ritual paraseña, [
+lar las proezas importantes o momentos decisivos de sus vidas. Ñ
+Una guarida orca puede ser una cueva, una serie de cobertizos demaden
+un fuerte o incluso una gran ciudad, construida sobre y bajo el suelo. Toda!
+guarida incluye hembras (tantas como varones), jóvenes (la mitad que hen
+bras) y esclavos (aproximadamente, uno por cada 10 varones). 3 +
+Su deidad principal es Gruumsk, un dios tuerto que no tolera ninguna;
+muestra de aptitud pacífica entre su gente. $ [
+LOS ORCOS COMO PERSONAJES
+Los líderes orcos tienden a ser bárbaros. Los clérigos adoran a Gruumshy,
+pueden elegir dos de los siguientes dominios: Caos, Fuerza, Guerra (arma
+predilecta: cualquier lanza) y Mal. La mayoría de lanzadores de conjuros,
+son adeptos, que prefieren los conjuros que infligen daño. |
+Rasgos de orco: los orcos poseen los rasgos raciales siguientes.
+— +4 Fuerza, 2 Inteligencia, 2 Sabiduría, 2 Carisma.
+— La velocidad táctica terrestre
+de un orco es de 30".
+— Visión en la oscuridad
+hasta 60.
+— Sensibilidad a la luz: A
+los orcos quedan deslum- pe
+brados a la luz del sol o dentro del
+radio de un conjuro de luz del día.
+e Eo

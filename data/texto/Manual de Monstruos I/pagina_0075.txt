@@ -1,0 +1,100 @@
+CATEGORÍAS DE EDAD DE LOS DRAGONES
+Categoría Edad (años)
+2 Muy joven 6-15
+5 Joven adulto 51-100
+7 Adulto maduro 201-400
+12 Gran sierpe (gran wyrm) =1.201+
+COMBATE
+El dragón ataca con sus garras poderosas y su mordisco y, dependiendo de su
+tamaño, también con su arma de aliento y ataques físicos especiales. Prefieren
+combatir en vuelo, permaneciendo fuera del alcance del enemigo hasta debilitarlo con sus ataques a distancia. Los dragones más ancianos e inteligentes son
+expertos en evaluar a la oposición y eliminar en primer lugar a los enemigos
+más poderosos, o evitarlos mientras acaban uno a uno con los más débiles.
+La tabla que adjuntamos proporciona las estadísticas de espacio y
+alcance para dragones de tamaños diversos, además de las armas naturales
+que un dragón de un tamaño determinado puede utilizar, y el daño que
+esos ataques infligen.
+Mordisco: los ataques de mordisco infligen el daño indicado más el
+bonificador de Fuerza del dragón. El dragón también puede utilizar este
+ataque para aplicar su ataque de Engarro a sus oponentes, si posee la dote
+del mismo nombre (consulta la página 304).
+Garra: los ataques de garra infligen el daño indicado más la mitad
+del bonificador de Fuerza del dragón (redondea hacia abajo). La criatura
+también puede usar estos ataques para aplicar su ataque de Engarro a sus
+oponentes, si posee la dote del mismo nombre (consulta la página 304).
+Los ataques de garra son secundarios, obteniendo un penalizador —5 a las
+tiradas de ataque. Muchos dragones escogen la dote de Ataque múltiple
+para reducir ese penalizador a 2.
+Ala: el dragón puede usar las alas para golpear a sus oponentes, incluso
+durante el vuelo, Los ataques de ala infligen el daño indicado más la mitad
+del bonificador de Fuerza del dragón redondeado hacia abajo y se consideran ataques secundarios, recibiendo los penalizadores correspondientes.
+Coletazo: el dragón puede golpear aun oponente por asalto utilizando
+su cola. Un coletazo inflige el daño indicado más una vez y media el
+bonificador de Fuerza del dragón (redondea hacia abajo) y se considera un
+ataque secundario, recibiendo los penalizadores correspondientes.
+Aplastamiento (Ex); este ataque especial permite que un dragón de tamaño
+Enorme (como mínimo), cuando vuele o salte, pueda aterrizar sobre sus oponentes como acción estándar, utilizando su peso muerto para aplastarlos. Los ataques de aplastamiento solamente son eficaces contra oponentes cuyos tamaños
+sean tres categorías inferiores o más a la del dragón (aunque éste podrá efectuar
+ataques normales de arrollar. o presa contra oponentes mayores).
+Un ataque de aplastamiento afectará a todas las criaturas que quepan
+bajo el cuerpo del dragón. Las criaturas que se encuentren en el área afectada deben tener éxito en una salvación de Reflejos contra una CD igual
+a la del arma de aliento del dragón; si fallan, quedarán sujetas, sufriendo
+EsPACIO/ALCANCE, ATAQUES Y DAÑO DE LOS DRAGONES
+Tamaño Espacio/Alcance* 1 Mordisco
+Pequeño 5/5 1d6
+Mediano (o 1d8
+Grande 10'/5' (10' con mordisco) 2d6
+Enorme 5'/10' (15' con mordisco) 2d8
+Gargantuesco  20'/15' (20' con mordisco) 4d6
+Colosal 30'/20' (30' con mordisco) 4d8
+*El mordisco de un dragón tiene un alcance como si la criatura fuera de una
+estándar del tamaño del dragón.
+automáticamente daño contundente durante el siguiente asalto, a no ser,
+que el dragón se aparte de ellos. Si el dragón escoge mantener la sujeción.
+ésta habría de tratarse igual que un ataque de presa normal. Si no escapan,
+los oponentes sujetos sufrirán el daño por aplastamiento cada asalto,
+Un ataque de aplastamiento inflige el daño indicado más una vez y
+media el bonificador de Fuerza del dragón (redondeado hacia abajo).
+Barrido (con la cola) (Ex): este ataque especial permite que un dragón
+de tamaño Gargantuesco (como mínimo) pueda barrer con su cola como
+acción estándar. El ataque afectará a un semicírculo con un diámetro de 30,
+(o 40' para un dragón Colosal) extendiéndose desde una intersección en el
+borde del espacio del dragón en cualquier dirección (NdE la descripción física de
+éste y otros ataques, como el arma de aliento, hace referencia al tablero de batalla). Las
+criaturas que se encuentren dentro del área del barrido solamente resultarán
+afectadas si sus tamaños son cuatro categorías o más inferiores al del dragón.
+El barrido infligirá automáticamente el daño indicado más una vez y media!
+el bonificador de Fuerza del dragón (redondeado hacia abajo). Las criaturas
+afectadas podrán intentar una salvación de Reflejos (contra una CD igual ala
+del arma de aliento del dragón) para sufrir sólo la mitad del daño.
+Presa: a los dragones no les gustan demasiado los ataques de presa,
+aunque su ataque de aplastamiento, y la dote de Engarro, si la conocen,
+emplean las reglas normales de la presa,
+El dragón siempre puede utilizar su arma de aliento a la vez que parti.
+cipa en una presa, al igual que sus conjuros y aptitudes sortílegas o sobrenaturales, siempre y cuando tenga éxito en las pruebas de Concentración.
+Arma de aliento (Sb): utilizar un arma de aliento se considera acción
+estándar. Cuando el dragón usa su arma de aliento, no puede volvera hacerlo
+hasta transcurridos 1d4 asaltos. Si el dragón tuviera más de un tipo de arma!
+de aliento, seguiría sin poder exhalarla más de una vez cada 1d4 asaltos, Una!
+explosión del aliento de fuego siempre se origina en cualquier intersección.
+adyacente al dragón y se extiende en la dirección que éste desee, abarcando
+el área indicada en la tabla que adjuntamos más abajo. Si el arma de aliento.
+inflige daño, las criaturas que se encuentren en el área podrán intentar una!
+salvación de Reflejos para sufrir sólo la mitad del daño; la CD dependerá dela,
+edad del dragón y la variedad, y vendrá indicada en cada ficha individual, Las
+salvaciones contra los alientos que no inflijan daño usarán la misma CD, pero
+los tipos cambiarán según se indique en la descripción de cada variedad.
+La CD de la salvación contra un arma de aliento es de 10 + 1/2 de los
+DG del dragón + modificador de Con del dragón.
+Las armas de aliento poseen dos formas básicas, línea y cono, cuyas
+áreas varían dependiendo del tamaño del dragón.
+ARMAS DE ALIENTO DE LOS DRAGONES
+Tamaño del dragón Línea” (longitud) Cono** (longitud)
+Pequeño 40 20'
+Gargantuesco 120' 60'
+* Una línea siempre tiene 5' de alto por 5' de ancho.
+** Un cono es tan alto y ancho como largo.
+Presencia payorosa (Ex): los dragones jóvenes adultos o más maduros
+pueden inquietar a sus enemigos con su mera presencia. Esta aptitud surte
+2 Garras 2 Alas 1 Coletazo 1 Aplastamiento 1 Barrido
+categoría de tamaño mayor. Todos los demás ataques, con el alcance

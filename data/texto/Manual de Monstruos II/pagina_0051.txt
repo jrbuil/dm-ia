@@ -1,0 +1,94 @@
+E CATOBLEP;
+Aberración Enorme
+di Dados de golpe: 6d8-30 (57 pg)
+da Iniciativa: +1
+ES Velocidad: 30'
+ni CA: 19 (2 tamaño, +1 Des, +10 natural), toque 9, desprevenid
+ne Ataques: coletazo +10 €/c, o rayo letal +43 toque a distancia
+b- Daño: coletazo 1d6+12, más aturdimiento
+Si Erente/Alcance: 10 20'/10'
+5 Ataques especiales: rayo letal, aturdimiento
+'D Cualidades especiales: visión en la oscuridad hasta 60', olf
+mn Salvaciones: Fort +7, Rel +3, Vol +6
+E Caracteristicas: Fue 26, Des 13, Con 21, Int 2, Sab 13, Car 8
+d: Habilidades: Avistar +3, Escuchar 3, Saltar +10, Supervivenci
+Terreno/Clima: marjal cualquiera
+Organización: solitario, pareja o familia (3)
+E Valor de desafio: 6
+o Tesoro: 1/10 monedas, 50% bienes, 50% objetos
+me Alineamiento: neutral (siempre)
+la Avance: 7-12 DG (Enorme), 13-18 DG (Gargantuesco)
+car
+do Elcatoblepas es una criatura estrambótica, odiosa, que habit
+de | ; pantanos y marjales. Se cree que es el resultado de
+Ei experimento mágico que salió terriblemente mal. Aunque
+ds exa ocasionalmente, su naturaleza letal es legendaria,
+El cuerpo del catoblepas parece el de un búfalo hinchado, y
+m- ne las patas cortas, como las de un hipopotamo o un elefante
+ta no. Su musculosa cola, que puede mover con
+velocidad cegadora, termina en un bulto quial, tinoso, La cabeza cuel- |
+m- gade un cuello
+Hi debil y largo,
+aL que. aper
+puede sopor:
+e tar el peso,
+al de modo que la
+pi criatura tiende a llevar su cabea muy baja, cerca del suelo,
+de Su cara parece la de un jabali
+el VEmugoso, pe ro mas tea,
+Los caroblepas se emparejan í
+depor vida, de modo que cuando
+seencuentra más de uno, el grupo constideuna pareja o bien (el 10% de las veces)
+E una familia compuesta por una pareja con una
+los sola cría. En un grupo así, la cría de catoblepas tiene 3d8415
+or 15 pg) y no lucha, ni posee ninguno de los ataques especiale
+OS losejemplares adultos.
+éa Los catoblepas no acumulan tesoros, Cualquier objeto de y.
+7 que haya en sus proximidades está ahí porque las anteriores y:
+q más lo dejaron caer. La guarida de la criatura suele estar en
+E zona que ofrezca tanto cobijo como suelo firme, escondida po
+dis tosjuncos 0 hierbas que el caroblepas, que es lo bastante listo
+mo para ello, no consume, Un adulto catoblepas no tiene mus
+AS que temer de los OTús mórade
+vulnerables a los ataques de los depredadores
+ano, pero sus crias son
+COMBATE
+Norm
+Imente, el catoblepas es un herbivoro que deambula por el
+o 18 marjal en busca de los pastos y malezas más sabrosos, Pero una
+vez al mes, normalmente a la luz de la luna llena, sale a cazar en
+busca de carne para completar su dieta de juncos y hierbas. Du
+rante este período, normalmente se alimenta de presas fáciles, como peces, pájaros del pantano, anguilas, ratas, grandes anfibios,
+ro serpientes, y otros animales del pantano, pero está dispuesto a ca
+Zar criaturas mayores, 51 6s nec
+aria,
+La criatura saca todo el partido a su alcance cuando ataca con la
+123 cola, y nunca intenta enzarzarse con más de un enemico a la vez
+Suele reservar su ataque de rayo letal para usarlo en defensa propia. Una pareja de catoblep:
+Intentar: Manquear aun solo objeti
+vo y matarlo antes de pasar al siguiente
+Rayo letal (Sb): e
+yo verde hasta a 160' desde sus ojos inyectados en sangre. Toda
+catoblepas puede proyectar un delgado racriatura viviente golpeada por este rayo deberá hacer un tiro de
+salvación de Fortaleza (CD 18) o mor
+enel acto. Incl
+ne éxito, el objetivo sufrirá 5d6 de daño. Tras alcanzar a una cria
+4 en tura, el rayo se disipará, y no podrá volver a usarse de nuevo has
+un ta pasados 1d4 asaltos.
+sólo Aturdimiento (Ex): toda criatura viviente a a por la cola
+del catoblepas deberá tener éxito en una salvación de Fort
+tie (CD 18) 0 quedará aturdida durante un asalto; el éxito indica que el
+urdiena objetivo sufre sólo el daño norma
+del ataque. Una criatur:
+da no puede actuar, y pierde su bonificador de Destreza a la CA. Un
+atacante recibe un bonificador de 42 en sus tita
+das de ataque contra un oponente aturdido
+ES je LGW
+Olfato (Ex): un catoblepas
+puede detectar seres que se aproxi
+man, descubrir a enemigos escondidos que husmean, y rastrear
+DG e su sentido del olfaro
+lor z
+ana Los planos Exteriores (el lugar que los celestiales llaman su horal. gar) albergan una i9 variedad de criaturas buenas. La bondad
+co- de los celestiales es de una clase e intensidad tales, que hace que
+ho más de un paladín se sienta indigno y empequeñecido.

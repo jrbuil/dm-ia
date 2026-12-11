@@ -1,0 +1,104 @@
+CÓMO CREAR
+UNA ORGANIZACION
+En este apartado presentamos un sistema para ayudarte a crear
+organizaciones para tu campaña de DunroNs $2 DRAGONS.
+Utilizando un sistema similar a las reglas para creación de
+comunidades en la Guía del Dungeon Master, puedes diseñar
+cualquier cosa desde una diminuta asociación de barqueros
+en el pueblo local a un gremio de ladrones en expansión en
+tu metrópolis favorita, incluyendo el tipo y tamaño de la
+organización, el alineamiento dominante, los recursos disponibles, el liderazgo, la demografía racial y la composición
+de clases y niveles del grupo al completo.
+Las organizaciones detalladas anteriormente en este
+capítulo no siguen necesariamente este formato, ya que la
+mayoría están extendidas a muchas comunidades. Cuando
+utilices una de éstas en tu juego, podrías querer utilizar las
+directrices que ofrecemos a continuación para crear una
+sección del gremio en un pueblo o ciudad en particular.
+TasLa 6-1: TIPOS DE ORGANIZACIÓN
+d% Tipo de organización Alineamiento típico*
+01-40 Comercial (tira d% para el subtipo) =
+01-45 Gremio de artesanos L8, NB, LN, N, LM, NM
+46-90 Gremio de oficios LB, NB, LN, N, LM, NM
+91-00 Gremio de aventureros Cualquiera
+41-55 Religiosa (tira d% para el subtipo) =
+01-60 Orden sagrada Cualquiera
+61-80 Capilla druídica NB, LN, N, CN, NM
+81-90 Culto marginal Cualquiera
+91-00 Orden de paladines L8
+56-70 De conocimientos (tira d% para el subtipo) =
+01-40 Universidad LB, NB, LN, N, LM, NM
+41-55 Escuela de bardos LB, NB, CB, LN, N, CN
+56-75. Monasterio LB, LN, LM
+76-85 Red de espionaje Cualquiera
+36-00 Liga de exploradores LB, NB, CB, LN, N, CN
+71-80 Mágica (tira d% para el subtipo) =
+01-50 Universidad de magia NB, LN, N, CN, NM
+51-70 Cónclave de alquimistas NB, LN, N, CN, NM
+71-90 Academia de arcanistas NB, LN, N, CN, NM
+91-00 Gremio de hechicería NB, LN, N, CN, NM
+81-90 Criminal (tira d% para el subtipo) Be
+01-30 Gremio de ladrones N, CN, LM, NM, CM
+31-40 Gremio de asesinos LM, NM, CM
+41-50 Gremio de mendigos N, CN, NM, CM
+51-70 Banda callejera N, CN, NM, CM
+71-80 Cuadrilla de bandidos LN, N, CN, LM, NM, CM
+81-90 Cartel de contrabandistas Cualquiera
+91-95 Pandilla de anarquistas CB, CN, CM
+96-00 Guerrilleros CB, CN, CM
+91-95 Tira de nuevo dos veces P.
+y combina los resultados
+96-100 Otra (a elección del DM) Cualquiera
++Ver Alineamiento, más adelante, y la tabla 6-2 para más
+detalles y opciones.
+PASO 1: TIPO
+El tipo de una organización describe su papel en la sociedad,
+desde un simple gremio de artesanos a una cuadrilla de
+bandidos en expansión. Si todavía no has decidido el tipo de
+la que quieres crear, utiliza la tabla 6-1: tipos de organización
+para generar de manera aleatoria esta información. La tabla
+no pretende ser una lista exhaustiva de la diversidad de
+posibilidades, sino un estímulo para tu creatividad.
+PASO 2: ALINEAMIENTO
+Todas las organizaciones tienen un alineamiento por defecto
+que describe la actitud general del grupo en lo relativo a cuestiones morales y éticas. El de todos los miembros no tiene por
+qué coincidir con éste, pero el de la mayoría probablemente
+esté muy cercano.
+No es necesario que el alineamiento de una organización
+coincida con el dominante de su comunidad, aunque muchos
+lo hacen. Si todavía no has elegido el de la tuya, tira al azar en
+la tabla 6-2: alineamiento de la organización. La mayoría de
+éstas tienden a ser legales (los alineamientos más estables).
+No obstante, algunos alineamientos podrían no ajustarse
+bien a ciertos tipos de organizaciones (consulta la tabla 6-1:
+tipos de organización), si bien eso no significa que no puedas
+mezclar estos dos elementos de manera creativa para dar
+forma a una organización única, siempre y cuando ofrezcas
+un fundamento lo suficientemente convincente.
+TaBLA 6-2: ALINEAMIENTO DE LA ORGANIZACIÓN
+d% — Alineamiento de la organización
+01-25. El mismo del centro de poder principal de la comunidad
+26-30 El opuesto al del centro de poder principal de la
+comunidad*
+31-45 Legal bueno
+46-55 Neutral bueno
+56-60 Caótico bueno
+61-73 Legal neutral
+74-80 Neutral
+81-83 Caótico neutral
+34-93 Legal maligno
+94-93 Neutral maligno
+99-100 Caótico maligno
++Si el centro de poder principal de la comunidad es neutral, tira
+de nuevo.
+Descripciones de alineamiento
+Legal bueno: una organización legal buena se esfuerza por
+ayudara otros, pero templa su benevolencia con la devoción a
+la letra de la ley y la atención al detalle y las normas. Muchos
+centros de conocimiento son legales buenos.
+Neutral bueno: estas organizaciones buscan ayudar a
+aquellos que lo necesiten sin interesarse por la influencia que
+podrían ejercer sobre el centro de poder de una comunidad.
+Muchas organizaciones benéficas son neutrales buenas.
+Caótico bueno: una organización de este alineamiento
+trabaja incesantemente para proteger a la gente de la tiranía.

@@ -1,0 +1,120 @@
+Incontrolados: un objeto incontrolado se activa ocasionalmente, en un
+momento al azar. Lanza un d% cada día. Con un resultado de 01-05 (o
+cualquier rango que el DM estime apropiado), el objeto.se activa enalgún
+momento del día. Los resultados varían entre lo gracioso, como cuando el
+| portador de un anillo de invisibilidad desaparece de repente justo en me-,.
+dio de un regateo en.el mercado, y lo desastroso, como cuando el porta: /.
+¡ dor de una varita de bolas de fuego la descarga en medio de sus amigos... es-
+¿1O.... ex amigos.
+|. Requisito: en cierto sentido, una palabra de mando es un requisito, 3
+'Sin.embargo, algunos objetos tienen requisitos mucho más estrictos a la |
+¡hora de funcionar. Para hacer que el objeto funcione, una (o más) de las :
+¡siguientes condiciones deben ser satisfechas:
++» El personaje debe comer el doble de lo normal.
++ El personaje debe dormir el doble de lo normal.
++ El personaje debe llevar a cabo una misión especial (sólo una vez y el
+objeto funcionará normalmente a partir de entonces).
+» El personaje debe sacrificar (destruir) cosas de valor por un total de |.
+¡100 po cada día. cad.
+|» El personaje debe sacrificar (destruir) cosas de valor por un total de |
+2.000 po cada semana. J
++ El personaje debe jurar lealtad a un noble en particular o a su
+) familia.
++ El personaje debe desprenderse de sus otros objetos mágicos.
++ El personaje debe adorar a una deidad en particular.
+¡»El personaje debe cambiar su nombre por uno específico (el objeto sólo funciona para personajes con.ese nombre).
+» El personaje debe adoptar una clase concreta a la primera oportunidad (en el caso de que no fuera ya de esa clase),
++ El personaje debe tener un número mínimo de rangos.en una habilidad en particular.
+» El personaje debe sacrificar alguna parte de su , energía vital (2 puntos
+de Constitución) una vez. Si el personaje consigue recuperar esos
+puntos (como con un restablecimiento), el objeto deja de funcionar (el
+objeto no deja de funcionar si el personaje consigue el incremento a
+su Constitución mediante una subida de nivel, un deseo.o el uso de un
+objeto mágico). tl
+»  Elobjeto debe ser purificado con agua bendita cada día. ny ¿
++ Elobjeto debe usarse para matar a una criatura viva cada día, +
++ El objeto debe ser bañado en lava volcánica una vez al mes. Ed,
++ El objeto debe usarse al menos una vez al día, o nunca más funciona-¿.
+rá para su poseedor actual.
++ Elobjeto debe derramar sangre al plandinis (sólo las armas). No se
+puede dar ni intercambiar por otraarma hasta que haya propinado un
+1 golpe con éxito,
++ Un conjuro en particular ha de ser lanzado sobre el objeto cada día
+(como bendecir, expiación o animar objetos).
+¡Los requisitos son tan dependientes de su posible adecuación al objeto
+¡que nunca deberían ser determinados aleatoriamente. Un objeto con
+|un requisito, y que a la vez.sea también un objeto inteligente suele imponer el requisito mediante su personalidad, Si el requerimiento no es
+satisfecho, el objeto deja de funcionar. Si es satisfecho, suele funcionar
+durante un día antes de que el requisito tenga que ser cumplido nuevamente (aunque algunos requisitos pueden ser también de una sola
+vez, otros mensuales e incluso algunos continuos).
+Inconveniente: los objetos con inconvenientes suelen ser beneficio-
+| s0s para su poseedor (por ejemplo, un arma con un bonificador de mejora sigue beneficiando a su portador en un. combate), pero también con-
+¿Jlevan algún aspecto negativo. Se podría pensar que son objetos “de toma
+¡y daca”. Aunque algunos inconvenientes tienen lugar sólo.cuando el obpisto: se utiliza (o se sujeta, en el caso de algunos objetos como las armas),
+¡por lo general el inconveniente permanece con el personaje durante to-
+¿do el tiempo que lo posea.
+Tira en la tabla siguiente para generar un inconveniente que (am no ser |
+que se indique otra cosa) se mantiene en efecto durante todo el tiempo.
+) que el objeto.esté en posesión del personaje: 4
+d%. —Inconveniente
+01-04 El cabello del personaje crece 1” (sólo sucede una vez).
+05-09. El personaje o se encoge 1/2” (un resultado de 01-50 en un d%) o crece |
+en la misma proporción (un resultado de 51-100). Sólo sucede una vez.
+10-13 La temperatura alrededor del objeto es 10*F [5”C] más fría de lo normal.
+14-17 La temperatura alrededor del objeto es 10*F [5*C] más caliente de
+lo normal.
+18-21 El color de los cabellos del personaje cambia.
+22-25 El color de la piel del personaje cambia.
+26-29 — El personaje lleva una nueva marca identificativa (tatuaje, brillo
+extraño, etc.)
+30-32 El sexo del personaje cambia.
+33-34  Laraza o especie del personaje cambia.
+35 El personaje se ve afligido por una enfermedad aleatoria que no se
+puede curar.
+36-39 — El objeto emite continuamente un sonido molesto (gemidos,
+¿ lloriqueos, aullidos, maldiciones, insultos).
+140 Elobjeto parece ridículo (de un color chillón, forma tonta, brilla con
+luz de color rosa brillante, etc.).
+41-45. El personaje se vuelve muy posesivo con respecto al objeto.
+46-49 — El personaje se comporta de forma paranoica ante la posibilidad de
+que el objeto se pierda o reciba algún daño.
+50:51 El alineamiento del personaje cambia.
+52-54 El personaje debe atacar a la criatura más próxima (probabilidad
+diaria del 5% [un resultado de 01-05 en un d2%)).
+55-57 — El personaje queda aturdido durante 1d4 asaltos al acabar de
+funcionar el objeto (o, aleatoriamente, 1/día). )
+58-60 La visión del personaje se torna borrosa (penalizador-2 a los ataques,...
+salvaciones y pruebas de habilidades que requieran visión).
+61-64 El personaje obtiene un nivel negativo.
+65 El personaje.obtiene dos niveles negativos.
+66-70 El personaje debe hacer una salvación de Voluntad cada día o sufre 1
+punto de daño de Inteligencia.
+71-75 El personaje debe hacer una salvación de Voluntad cada día o sufre 1
+punto de daño de Sabiduría.
+76-80 El personaje debe hacer una salvación de Voluntad cada día o sufre 1
+punto de daño de Carisma.
+81-85 El personaje debe hacer una salvación de Fortaleza cada día o sufre 1
+punto de daño de Constitución,
+36-90 El personaje debe hacer una salvación de Fortaleza cada día o sufre 1
+punto de daño de Fuerza.
+91-95 El personaje debe hacer una salvación.de Fortaleza cada día o sufre 1
+punto de daño de Destreza. .
+96 El personaje es polimorfado en una criatura específica (probabilidad
+diaria del 59% [un resultado de 01-05 en un d%)).
+97 El personaje no puede lanzar conjuros arcanos.
+98 El personaje no puede lanzar conjuros divinos.
+99 El personaje no puede lanzar ningún tipo de conjuro.
+100  Aelección del DM: el DM, o.escoge uno de los anteriores que piense
+es apropiado, o crea un inconveniente específico para ese objeto.
+Efecto completamente diferente: el DM debería escoger un efecto
+negativo para el objero, quizás usando como ejemplos los objetos malditos específicos (consulta más adelante). El objeto debería aparentar ser el
+objeto que fue determinado en primera instancia, pero en algún momento se revela como un objeto con propiedades distintas.
+OBJETOS MALDITOS ESPECÍFICOS
+Los objetos de la tabla 7-31; objetos malditos específicos, se muestran como ;
+ejemplos de objetos malditos. Se les han dado prerrequisitos de creación, ,
+¿por si alguien tuyiera la intención de crearlos (aunque éste no tiene por qué ;
+ser el origen del objeto si así lo eliges). Hay.sin embargo, en- dos excepcio- |
+¿nes: la bola de cristal hipnótica y la bolsa devoradora no pueden ser creadas por |
+ningún medio conocido. La bolsa devoradora es una criatura y la bola de cristal
+! hipnótica es la herramienta de PNJs poderosos como, por ejemplo, los liches.
+Un sencillo detectar magia detecta.un aura y una fuerza engañosas, indicando amenudo que es algún tipo similar de objeto normal.

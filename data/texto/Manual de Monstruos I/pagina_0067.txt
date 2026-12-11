@@ -1,0 +1,121 @@
+Las armas naturales de un diablo gélido, así como cualquier arma que
+esgrima, se consideran como de alineamiento legal y maligno para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: aura sacrílega (CD 23), cono de frío
+(CD 20), imagen persistente (CD 20), muro de hielo (CD 19), teleportar mayor
+(solamente a sí mismo y hasta 50 lb. de objetos), tormenta de hielo, y volar.
+Estas aptitudes son iguales a los conjuros lanzados por un hechicero de
+13** nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Aura de miedo (Sb): como acción gratuita, un diablo gélido puede
+crear un aura de miedo de 10' de radio. Toda criatura en el área debe tener
+éxito en una salvación de Voluntad (CD.22) o será afectada como si lo fuera
+por un conjuro de miedo lanzado por un lanzador de 131 nivel. La criatura
+que tenga éxito en su salvación no podrá ser afectada durante 24 horas por
+el aura de ese mismo diablo gélido. Los demás baatezu son inmunes a esta
+aura. La CD de la salvación utiliza el bonificador de Carisma.
+Convocar baatezu (St): una vez al día, el diablo gélido puede intentar
+convocar a 2410 lémures o 1d6 diablos barbados, 2d4 diablos óseos con un
+50% de posibilidades de éxito, o bien a otro diablo gélido con un 20%. Esta
+aptitud es equivalente a un conjuro de 4* nivel.
+Ralentizar (Sh): los golpes de la cola y la lanza del diablo gélido transmiten un frío que entumece a la víctima. El oponente debe tener éxito en
+una salvación de Fortaleza (CD 23) o quedará afectado durante 1d6 asaltos
+como si le hubieran lanzado un conjuro de ralentizar. La CD de la salvación
+utiliza el bonificador de Constitución.
+Regeneración (Ex): un diablo gélido sufre el daño normal infligido por las
+armas de alineamiento bueno, y por conjuros y efectos con el descriptor bueno.
+DIABLO ÓSEO CÓSYLUTH)
+Ajeno Grande (baatezu, extraplanario, legal, maligno)
+Iniciativa: +9
+Velocidad: 40' (8 casillas)
+CA: 25 (1 tamaño, +5 Des, +11 natural), toque 14, desprevenido 20
+Ataque base/Presa: +10/+19
+Ataque: mordisco +14 c/c (1d8+5)
+Ataque completo: mordisco +14 c/c (1d8+5) y 2 garras +12 c/c (1d4+2)
+y aguijón +12 c/c (3d4+2 más veneno)
+Espacio/Alcance: 10/10
+Ataques especiales: aptitudes sortílegas, aura de miedo, convocar
+baatezu, veneno
+Cualidades especiales: inmunidad al fuego y al veneno, RD 10/buena,
+RC 21, resistencia al ácido 10 y al frío 10, telepatía hasta 100', ver en
+la oscuridad, visión en la oscuridad hasta 100'
+Salvaciones: Fort +12, Ref +12, Vol +11
+Características: Fue 21, Des 21, Con 21, Int 14, Sab 14, Car 14
+Habilidades: Averiguar intenciones +15, Avistar +17, Buscar +15,
+Concentración +18, Diplomacia +6, Disfrazarse +2 (+4a disfrazarse), Engañar
++15, Esconderse +14, Escuchar +17, Intimidar +17, Moverse sigilosamente
++18, Saber (uno cualquiera) +15, Supervivencia +2 (+4 a seguir rastros)
+Dotes: Alerta, Ataque múltiple, Iniciativa mejorada, Voluntad de hierro
+Entorno: los nueve infiernos de Baator
+Organización: solitario, equipo (2-4) o escuadra (6-10)
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: legal maligno (siempre)
+Avance: 11-20 DG (Grande); 21-30 DG (Enorme)
+Ajuste de nivel: —
+Esta alta criatura parece esqueléica y demacrada, casi la cáscara de una figura
+humanoide, con una piel seca tan estirada que perfila y señala cada hueso.
+Posee una espantosa cabeza con forma de calavera y una cola parecida a la de
+un escorpión, y un olor asqueroso.a putrefacción infesta el aire a su alrededor.
+Los diablos óseos, también conocidos como ósyluth, suelen servir.como
+informadores y guardianes de la ley de los Nueve infiernos, vigilando las
+actividades de otros diablos e informando sobre sus servicios.
+Los diablos óseos miden unos Y de estatura y pesan unas 500 lb.
+Combate /
+Los diablos óseos odian a todas las demás criaturas y atacan de forma,
+despiadada. Utilizan sin restricciones su muro de hielo para mantener.
+divididos a sus enemigos. /
+Las armas naturales de un diablo óseo, así como cualquier arma que
+esgrima, se consideran como de alineamiento legal y maligno para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: ancla dimensional, imagen mayor
+(CD 15), invisibilidad (solamente a sí mismo), muro de hielo, teleportar mayor,
+(solamente a sí mismo y hasta 50 Ib. de objetos) y volar. Estas aptitudes:
+son como los conjuros lanzados por un lanzador de 122 nivel. La CD de ha,
+salvación utiliza el bonificador de Carisma.
+Aura de miedo (Sb): como acción gratuita, un diablo óseo puede crear
+un aura de miedo de 5' de radio. Toda criatura en el área debe tener éxito;
+en una salvación de Voluntad (CD 17) o será afectada como si lo fuera por:
+un conjuro de miedo lanzado por un lanzador de 7” nivel. La criatura que.
+tenga éxito en su salvación no podrá ser afectada durante 24 horas porel
+aura de ese mismo diablo óseo. Los demás baatezu son inmunes a esta,
+aura. La CD de la salvación utiliza el bonificador de Carisma. ¿
+Convocar baatezu (St): una vez al día, un diablo óseo puede intentar convocar a 2d10 lémures con un 50% de posibilidades de éxito, o bien a otro
+diablo óseo con un 35% de posibilidades. Esta aptitud es equivalente a un,
+conjuro de 4" nivel.
+Veneno (Ex): herida, salvación Fortaleza (CD 14); daño inicial 1d
+Fuerza; daño secundario 2d6 Fuerza. La CD de la salvación utiliza el bonificador de Constitución.
+DIABLO PUNZANTE (HAMATULA) |
+Ajeno Mediano (baatezu, extraplanario, legal, maligno) ]
+Iniciativa: +6 )
+Velocidad: 30' (6 casillas) )
+CA: 29 (+6 Des, +13 natural), toque 16, desprevenido 23 ]
+Ataque base/Presa: +12/+22
+Ataque: garra +18 c/c (2d8+6 más miedo)
+Ataque completo: 2 garra +18 c/c (2d8+6 más miedo)
+Espacio/Alcance: 5'/5'
+Ataques especiales: agarrón mejorado, aptitudes sortílegas , convocar
+baatezu, empalar 3d8+9, miedo
+Cualidades especiales: defensa punzante, inmunidad al fuego y al
+veneno, RD 10/buena, RC 23, resistencia al ácido 10 y al frío 10,
+telepatía hasta 100', ver en la oscuridad, visión en la oscuridad hasta
+Salvaciones: Fort +14, Ref +14, Vol +12
+Características: Fue 23, Des 23, Con 23, Int 12, Sab 14, Car 18
+Habilidades: Averiguar intenciones +17, Avistar +19, Buscar +16,
+Concentración +21, Diplomacia +6, Esconderse +21, Escuchar +19,
+Intimidar +19, Moverse sigilosamente +21, Saber (uno cualquiera)
++16, Supervivencia +2 (+4 a seguir rastros)
+Dotes: Alerta, Ataque poderoso, Hendedura, Presa mejorada, Voluntad
+de hierro
+Entorno: los nueve infiernos de Baator
+Organización: solitario, pareja, equipo (3-5) o escuadra (6-10)
+Valor de desafío: 11
+Tesoro; estándar
+Alineamiento: legal maligno (siempre)
+Avance: 13-24 DG (Mediano); 25-36 DG (Grande)
+Ajuste de nivel: — '
+Esta criatura tiene la apariencia de un humanoide cubierto de púas afiladas,
+hasta la punta de su cola larga y carnosa. Sus ojos cambian y se mueven ráp:
+damente, por lo que parece estar nervioso o agitado. M!
+Los diablos punzantes, también llamados hamatula, sirven como guardia:
+nes de las cámaras fuertes y guardaespaldas de los habitantes más poderosos de los Nueve infiernos.
+Un diablo punzante mide unos 7' de alto y pesa cerca de 300 lb.

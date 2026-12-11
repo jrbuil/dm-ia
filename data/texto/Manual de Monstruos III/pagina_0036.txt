@@ -1,0 +1,108 @@
+___  CIENO CONVOCADO
+Cieno Mediano
+Iniciativa: +4
+Velocidad: 20' (4 casillas), Tr 10'
+CA: 17 (natural +7), toque 10, desprevenido 17
+Ataque base/Presa: +3/+5
+Ataque: golpetazo +5 c/c (1d8+2 más 1d6 ácido)
+Ataque completo: 2 golpetazos +5 c/c
+Frente/Alcance: 5/5
+Ataques especiales: ácido, convocar monstruo
+Cualidades especiales: curación rápida 5, inmunidad al áci
+y al fuego, rasgos de cieno, vista ciega 60'
+Tiros de salvación: Fort +6, Ref +1, Vol +2
+Características: Fue 14, Des 10, Con 16, Int 10, Sab 12, Car 1
+Habilidades: Concentración +10, Esconderse +8, Escuchar -
+Moverse sigilosamente +5, Trepar +10
+Dotes: Aumentar convocación?, Gran fortaleza, Iniciativa
+mejorada
+Entorno: subterráneo
+Organización: solitario o pareja
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: 6-8 DG (Mediano); 9-15 DG
+(Grande)
+Ajuste de nivel: —
+Una criatura gelatinosa se desliza hacia ti.
+Su cuerpo es casi transparente excepto ,
+por varios símbolos arcanos extraños y o
+brillantes, que parecen flotar dentro de
+su protoplasma. Estos símbolos parecen formar unos círculos dentro del
+cieno, brillando y latiendo mientras
+se mueve.
+Un cieno convocador, el resultado
+de un extraño ritual de convocación
+que salió mal, es la personificación
+viviente de un círculo de convocación. Al ser capaz de convocar a distintas criaturas para que cumplan sus
+órdenes, un cieno convocador nunca
+lucha sólo. Se rodea con seguidores
+convocados que le defienden con sus
+vidas.
+Un cieno convocador parece
+una masa gelatinosa translúcida de protoplasma, de unos
+4' de grosor. Las runas de
+su círculo de convocación
+absorbido cambian y bri- :
+llan en su interior, arremo- !
+linánd juntas con un destello Sl
+inándose juntas
+de luz dorada arcana para formar un círculo de
+convocación cuando el cieno utiliza su aptitud de com
+monstruo.
+Un cieno convocador normalmente se mueve motivado
+la necesidad de cazar y reproducirse. Con una inteligencia 1
+R nable y la capacidad de producir cualquier seguidor que pueda
+necesitar para cualquier propósito que pueda imaginar, puede ser
+un enemigo potente. Algunos cienos convocadores fijan su objetivo en la dominación de tribus humanoides, complementando
+sus fuerzas convocadas con seguidores reales.
+Un cieno convocador crece hasta que alcanza 10 DG, momento
+en el cual se divide en dos cienos de 5 DG. Asimismo, un cieno
+convocador con 15 DG se puede dividir en tres cienos de 5 DG
+o un cieno de 10 DG y un cieno de 5 DG. Algunos cienos convocadores pueden dividirse tan pronto como alcancen uno de
+esos umbrales, mientras que otros nunca se dividen. Los cienos
+convocadores miden una media de 6' de diámetro y pesan 300 lb.
+do No hablan. ha
+COMBATE
+4 Los cienos convocadores son bastante perceptivos. Prefieren rea-
++9, lizar emboscadas en lugar de luchar abiertamente. Si pueden, se
+colocan lejos del lugar de batalla elegido, convocando monstruos
+cada asalto y enviándolos contra su presa. Solamente se enzarzan
+en combate cuando es absolutamente necesario.
+Ácido (Ex): un cieno convocador segrega un ácido natural
+a través de su membrana protoplásmica. Cada uno de sus
+ataques naturales inflige 1d6 puntos de daño adicional por
+ácido.
+Convocar monstruo (St): una vez
+por asalto, como una acción estándar,
+un cieno convocador puede convocar
+una criatura igual que el conjuro convocar monstruo 1 (nivel de lanzador 20.). La
+criatura convocada permanece durante 20
+asaltos o hasta que muera. Un cieno convocador puede convocar un máximo
+del doble de sus DG en criaturas por
+día.
+Por cada 2 DG que el cieno
+convocador tenga por encima de
+S, la aptitud de convocar monstruo
+aumenta en un nivel de conjuro
+(convocar monstruo II con 7 DG,
+convocar monstruo III con 9 DG
+y así sucesivamente, hasta un
+máximo de convocar monstruo VI
+con 15 DG). Cada 2 DG ganados
+también se incrementa el VD del
+cieno convocador en 1 (en lugar del
+habitual +1 VD por cada 4 DG que
+obtenga un cieno).
+Debido a la dote DG de los cienos Convocación aumentada, sus criaturas
+convocadas tienen un bonificador
+de mejora +4 a la Fuerza y Constitución durante la duración del
+efecto.
+Habilidades: los cienos convocadores tienen un bonificador racial +4
+a las pruebas de Esconderse, Escuchar y
+Moverse sigilosamente. Un cieno convocador tiene
+car unbonificador racial +8 a las pruebas de Trepar y siempre puede
+elegir 10 en una prueba de Trepar, incluso si está apresurado o
+por amenazado.
+10 convocador
+'azo-

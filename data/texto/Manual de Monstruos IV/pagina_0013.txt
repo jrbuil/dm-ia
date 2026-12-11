@@ -1,0 +1,123 @@
+ARAÑA DE SED
+Esta fofa araña es tan grande como un lobo, con gruesas y fuer
+patas, y una gruesa ampolla de carne en su lomo.
+ARAÑA DE SEDA SANGRIENTA VD 2
+Bestia mágica Pequeña normalmente N
+Inic +3; Sentidos visión en la oscuridad 60',
+vibración 60”; Avistar +4, Escuchar +0
+Idiomas —
+sentido de la
+CA 16, toque 14, desprevenido 13 (
+A distancia telaraña sangrienta +6 toque a distancia
+Maj, página 121)
+Espacio 5'; Alcance 5'
+Atq base +2; Prs -3
+Acciones especiales absorción de sangre
+Características Fue 9, Des 16, Con 10, Int 2, Sab 10, Car 2
+Dotes Sutileza con las armas
+Habilidades Avistar +4, Esconderse +12*, Escuchar +0, Moverse
+sigilosamente +3x, Trepar +11
+*Cuando una araña de seda sangrienta está en su telaraña, su
+bonificador racial a Esconderse aumenta a +8, además de
+ganar un +8 racial a sus pruebas de Moverse sigilosamente.
+Avance 3-4 DG (Pequeña); 5-8 DG (Mediana); 9-12 DG (Grande)
+Telaraña sangrienta (Ex): una araña de seda sangrienta puede
+arrojar una telaraña de color rojo sangre hasta ocho veces al
+día. Esta acción es similar a un ataque con una red, pero tiene
+un alcance máximo de 50', con un incremento de distancia de
+10', y será efectivo contra objetivos que sean como máximo
+una categoría de tamaño mayores que la araña. La telaraña
+aprisionará a su objetivo en el sitio, impidiéndole cualquier
+movimiento. Los intentos por escapar o romper la telaraña
+obtendrán un bonificador +5 si la criatura apresada dispone
+de algo a lo que agarrarse mientras se libera.
+Una criatura enmarañada puede escapar mediante una
+prueba de Escapismo contra CD 11 o rasgar la tela con
+una prueba de Fuerza contra CD 15. Ambas son acciones
+estándar. Las CD de las pruebas se basan en Constitución, y
+la CD de la prueba de Fuerza incluye un bonificador +4 racial,
+La telaraña tiene 12 pg y dureza 0. La sangre que la empapa le
+concede inmunidad al daño por fuego, a diferencia de otras
+telarañas ordinarias.
+Una araña de seda sangrienta puede crear zonas de seda
+pegajosa de entre 5' y 20” de lado. Estas telarañas serán rojas
+por la sangre drenada a sus víctimas, y en algunos lugares
+llegan incluso a gotear este líquido. La araña suele emplear
+estas telas para atrapar criaturas voladoras, pero también
+son efectivas contra criaturas terrestres. Las criaturas que se
+acerquen deberán superar una prueba de Avistar contra CD 20
+para detectar una de estas telarañas; si no lo logran, toparán
+con ella y quedarán enmarañadas como si hubiesen sufrido
+un ataque a distancia con éxito de la araña. Cada sección de 5'
+de tela tiene 12 pg y reducción de daño 5/-.
+Una araña de seda sangrienta puede moverse por su
+propia telaraña a su velocidad de Trepar, y podrá conocer
+con exactitud la ubicación de cualquier criatura que esté en
+contacto con las hebras de su tela.
+Absorción de sangre (Sb): como acción rápida cada asalto, una
+araña de seda sangrienta podrá ordenar a sus telarañas que
+se entierren en la carne de las criaturas apresadas en ellas,
+I 3) sorbiéndoles la sangre y canalizándola hacia ella. La araña
++l tamaño, +3 Des, +2 natura
+(enmarañar,
+A debe estar en contacto con sus telarañas para poder hacer
+: esto. La telaraña de una araña de seda sangrienta causa
+A 1d4 puntos de daño al inicio de cada asalto a cada víctima
+tes enmarañada en ella. Esta aptitud no afecta a elementales,
+plantas o criaturas que carezcan de puntuación de
+Constitución.
+Una araña de seda sangrienta obtiene una cantidad de Pg
+temporales igual al daño causado. La araña no podrá tener
+más de 10 pg temporales gracias a esta aptitud. Estos puntos
+desaparecen en 24 horas (si no los gasta antes)
+Habilidades: las arañas de se
+da sangrienta tienen un +4 racial a
+E Esconderse (excepto cuando estén en sus telas; consulta más
+1) arriba) y un bonificador +4 racial a sus pruebas de Avistar.
+Una araña de seda sangrienta dispone de un bonificador
++8 racial a sus pruebas de Trepar y siempre podrá elegir
+10 en dichas pruebas, incluso aunque esté apresurada o
+amenazada. Podrá emplear su modificador de Fuerza o
+Destreza en sus pruebas de Trepar, según el que sea más alto.
+Las arañas de seda sangrienta, al igual que sus primas mundanas,
+son depredadoras que emboscan a sus víctimas para sorberles los
+fluidos vitales. Acechan en telarañas rojizas, que pueden emplear
+para drenar la sangre de las criaturas atrapadas.
+ESTRATEGIAS Y TÁCTICAS
+A diferencia de los arácnidos mundanos o incluso MONStruosos,
+las arañas de seda sangrienta poseen una inteligencia astuta. Atacarán a cualquier ser vivo por su sangre, empleando sus telarañas
+arrojadizas para inmovilizar y devorar a todos los que puedan.
+Individualmente no son poderosas, por lo que prefieren atacar
+en grupos de habitualmente cuatro a ocho miembros. Una de las
+arañas inicia el ataque con el lanzamiento de sus telarañas, tras lo
+cual las demás cargan contra cualquier víctima enmarañada.
+Una araña solitaria tejerá sus telas entre dos árboles, rocas o
+cualquier otro lugar apropiado de alguna senda forestal. Después
+se esconderá en las cercanías, empleando su aptitud de sentido de
+la vibración para detectar la llegada de alguna presa. Cuando haya
+caído una víctima en sus redes, la araña se abalanzará sobre ella.
+Su telaraña absorberá su sangre, mientras que la araña la morderá
+con sus mandíbulas.
+Las arañas de seda sangrienta que se vean enfrentadas a enemigos mayores que ellas, siempre esperarán a haber eliminado a
+alguna presa fácil (y, por tanto, a haber obtenido pg adicionales)
+antes de encararse con los rivales más peligrosos.
+“Al tercer día nos encontramos con un par de leñadores que |
+hablaban de telarañas rojas. El príncipe Lumien quiso verlas
+en persona, y persuadió al santón Ilix para que lo
+acompañase. No volvimos a verlos de nuevo; al menos, vivos”.
+Guldur, de la Guardia rea]
+ENCUENTROS DE EJEMPLO
+Las arañas de seda sangrienta son asesinas pacientes y arteras.
+Individuo (NE 2): una araña solitaria emplea sus tácticas de
+escondite y ataque sorpresa para asaltar a su víctima. En uno de
+cada diez casos, la araña de seda sangrienta solitaria acabará de
+alimentarse y tendrá 5 Pg temporales.
+Grupo (NE 6-8): los gru
+sangrienta suelen acechar
+de escombros,
+cerca.
+Nidada (NE 8-10): un nido de arañas de seda sangrienta puede
+contener de 8 a 16 criaturas. Al menos la mitad de ellas se habrán
+pos de cuatro a ocho arañas de seda
+entre el follaje denso o bajo pilas
+a la espera de que alguna víctima propicia pase

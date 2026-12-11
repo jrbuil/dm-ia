@@ -1,0 +1,111 @@
+pueden revelar alguna pista de lo que se esconde:tras ellas. La puertas que hay  TABLA.3—10:.
+en los dungeons puede ser de tres tipos: de madera, de piedra. o de hierro.
+De madera: construidas a base de planchas unidas por clavos, algunas Tipo.de puerta
+veces están reforzadas con hierro (disminuyendo así la dilatación de la ma- Madera (normi
+dera fruto de la humedad de un dungeon); las puertas de madera son el tipo + ¿Madera (buen:
+más común y aparecen en tres. grados principales de resistencia: normal, + ¿Madera (recia)
+¡buena y recia. Las normales (CD 13 para romperlas) no pueden reteneraunj ¿Piedra
+latacante con ganas de cruzarla. Las buenas (se rompen con una CD 16), aun-) ¡Hierro
+[que más fuertes y duraderas, no significa que no acaben recibiendo lo suyo 1 Rastrillo de ma
+¡y se rompan. Las recias (CD 23 para romperlas) están reforzadas con marcos Rastrillo de hie
+¡de hierro y son una buena barrera para todo el que intente cruzarlas. | ¡Cerradura
+| Las bisagras de hierro aseguran la puerta al marco y generalmente hay una Bisagra
+«anilla de hierro en el centro que ayuda a tirar de la puerta. Dado que muchas 1 CD para levar
+puertas sólo se abren en un sentido, la anilla sólo está puesta del lado desde donde se abre la puerta (el mismo lado en el que están las bisagras). A veces, en lu- o bien enel l
+gar de anilla, la puerta tiene una barra en uno o en los dos lados para que sirva ras de las pue
+¡deasidor. En los dungeons habitados, este tipo de puertas dispone de un buen ¿pared o con s
+¡mantenimiento (nose atascan por abandono) y no están cerradas con llave, ¿(o madera) q
+jaunque en las áreas importantes están cerradas con llave (de ser posible). ¿la
+¡De piedra: excavadas a partir de bloques sólidos de piedra, estas Ny WS y una d
+puertas pesadas y. poco manejables suelen estar construidas de ma- se
+nera que pivotan al abrirlas, aunque los enanos y otros pueblos arresanos son capaces de crear bisagras lo suficientemente fuertes
+para sostenerlas. Las puertas secretas, camufladas en paredes de
+piedra, generalmente son de piedra. Por otro lado, estas puertas $
+¡también representan una robusta barrera que protege lo que ha-
+¡ya de importancia al otro lado. Por tanto, con gran frecuencia
+¡están cerradas con llave o atrancadas. PONE
+| De hierro: este tipo de puertas de los dungeons (que gene-
+¡ralmente están corroídas aunque no por.eso dejan de ser resis-
+¡tentes) dispone de bisagras igual que las de madera. Son las
+imás difíciles de superar entre las puertas no mágicas. Lo más
+¡frecuente es que estén cerradas con llave o atrancadas. —.....
+| Cerraduras, trancas y sellos: las puertas de los dungeons.
+[pueden estar.cerradas con llave, llenas de trampas, encantadas, +
+reforzadas, atrancadas, cerradas mágicamente o a veces simplemente, atascadas. Todos, exceptuando los. personajes más débi-les, pueden derribar una puerta con alguna herramienta pesa- |:
+da como un martillo pilón, aparte de que un gran número de
+conjuros y objetos mágicos aportan buenas soluciones. 2 tacerr
+Los intentos de derribar, literalmente, una puerta con un arma A y de abr
+cortante o contundente, usan la dureza y.los puntos de golpe que se dan en | llave y hacerse
+la tabla 3-10; puertas. A menudo la mejor manera de cruzar una Una puert
+Puerta que se resiste.no es destrozándola, sino rom- en la que la ce;
+piendo su cerradura, sus soportes o sus bi- ción adecuada
+sagras. Cuando asignes una CD a un in- rrectos enlase
+4 tento de golpear o derribar una puerta, poder abrirla.
+usa las siguientes guías: que deban.sol
+CD 100 menor: la puerta puede ser for- de, simplemer
+o zada por cualquiera. ba con éxito.
+A CD 11-15: una puerta que puede ser de- ejemplo, si un:
+AUT) rribada por una persona fuerte o por un do se resuelve
+, [2 grupo de personas, en sólo un intento. tra grabado so
+y 17 CD 16-20: una puerta que casi cualquier de los jugado:
+ES] persona puede romper con algo de tiempo. Puertas at
+5% CD 21-25: una puerta que sólo una per- dungeons son
+E sona fuerte o muy fuerte puede abrir y se- chas veces las
+guramente no al primer intento. todo las de ma
+CD 26. 0 mayor: una puerta que sólo una las puertas de
+persona excepcionalmente fuerte puede no lo son estár
+tener alguna posibilidad de abrir... ¡pueden dobla:
+ca Para ejemplos específicos en la aplica- mente) para d
+! — ción de estas guías, consulta la tabla 3-17: ¿tiempo aband
+| Puerta de piedra _ tipos de puertas aleatorios, en la pág..78.... lJleyaacaboun
+Cerraduras: muchas veces las puertas están ce- | ¿La tabla 3-17
+tradas con llave, por lo que la habilidad de Abrir cerraduras viene muy! de pruebas de
+bien, Generalmente las cerraduras están en la puerta propiamente dicha, ; tipos de puert:
+PUERTAS
+Grosor Puntos CD de rotura
+, típico Dureza  degolpe Atascada Conllave |
+ttarlo. Usa los valores de la puerta correspondiente para romperlo.
+ado opuesto de las bisagras o bien en su centro. Las.cerradu-/
+rtas controlan una barra de hierro que une la puerta con la
+u marco, o controlan el mecanismo de una tranca de hierro
+1e está detrás. En cambio, los candados no forman parte de
+í, sino que generalmente unen dos anillas, una de la puerta,
+e la pared. Algunas cerraduras más complejas como las de
+binación o las de rompecabezas suelen estar en la misma
+erta. Dado que estas cerraduras “sin llave” son.más grandes,
+complejas, sólo acostumbran a encontrarse en puertas muy
+eforzadas (puertas recias de madera, de hierro, o. de piedra).
+La CD para abrir una cerradura con una prueba de Abrir cerraduras muchas veces falla cuando.se sitúa en el rango entre
+20 y 30, aunque pueden existir cerraduras con una CD menor.
+y una mayor. Una puerta puede tener más de una cerradura y. 4
+cada una de ellas debe abrirse por separado..Las cerraduras |
+muchas yeces tienen trampas, generalmente agujas con ve-,
+neno.que se disparan y pinchan el dedo del pícaro. j
+Romperuna cerradura es mucho más rápido que rom-!
+per la puerta. Si un PJ quiere destruir la. cerradura con.
+una arma, una cerradura típica suele tener dureza 10 y
+30 puntos de golpe. Una cerradura sólo puede romperse si puede ser atacada de forma separada de la puerta.
+Esto significa que si la cerradura está en el interor de la
+lo A puerta, no puede ser destruida de esta manera.
+Date cuenta de que en un dungeon ocupado, cada puerada tiene su llave en algún lugar. Silos jugadores no son capaces
+ir la cerradura o de derribar la puerta, encontrar a quien tiene la
+con ella puede ser una parte muy interesante de la aventura.
+especial (mira más abajo para ver ejemplos) puede ser aquella
+radura no tiene llave y. en vez de eso se requiere una combinade unas palancas cercanas o deben oprimirse los símbolos cocuencia correcta en un panel para
+Es razonable que uses acertijos
+ucionar los jugadores en vez
+te, pasar gracias a una pruele Abrir cerraduras, Por...
+1 puerta sólo se abre cuan:
+un acertijo que se encuenore la piedra,.va a ser tarea
+es resolver el problema,
+ascadas: a menudo, los
+un lugar húmedo y mupuertas se atascan, sobre
+dera. Supón que el 10% de
+madera y el 5% de las que
+1atascadas. Estos valores se
+(al 20% y. el 10% respectivaungeons que llevan mucho
+onados o en los que no se
+mantenimiento adecuado.
+(pág. 78) proporciona CD
+Fuerza para abrir distintos
+is atascadas.

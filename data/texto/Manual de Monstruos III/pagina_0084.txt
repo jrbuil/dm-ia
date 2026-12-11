@@ -1,0 +1,103 @@
+Ataque: golpetazo +7 c/c (1d8+5 o Carga poderosa 1d8+5
+más 2d6)
+Ataque completo: 2 golpetazos +7 c/c (1d8+5)
+Frente/Alcance: 10/10'
+Ataques especiales: puños de adamantita
+Cualidades especiales: fortificante moderada, RD 2/
+adamantita, revestimiento adamantino, rasgos de constructo
+viviente
+Tiros de salvación: Fort +6, Ref +1, Vol —1
+Características: Fue 20, Des 10, Con 20, Int 5, Sab 7,
+Car 13
+Habilidades: Saltar +12
+Dotes: Ataque poderoso, Carga poderosa*, Cuerpo de
+adamantita?*, Embestida mejorada
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: normalmente
+legal neutral
+Avance: según clase de
+personaje
+Ajuste de nivel: +4
+Éste constructo parece un
+gorila del tamaño de un ogro,
+caminando sobre sus dos
+patas cortas y sus manos como
+martillos. Su cuerpo está muy
+blindado.
+Un modelo de forjado anterior a los
+batidores y los soldados fueron los embestidores; más grandes, menos inteligentes
+y generalmente menos adaptables que
+sus sucesores. Estaban diseñados para
+una sola tarea: cargar contra las defensas
+del enemigo y reducirlas a pulpa.
+Un embestidor forjado mide de 10411
+de altura y pesa hasta 2.400 lb. Apenas
+habla el idioma de sus creadores, habitualmente el común.
+Combate Embestid
+Los embestidores forjados demuestran
+tener menos estrategia e iniciativa que los forjados más pequeños, ajustándose a órdenes simples o, a falta de ellas, aplastando
+cualquier cosa que se cruce en su camino.
+Puños de adamantita (Ex): los enormes puños de un
+embestidor forjado están hechos de adamantita, lo que le permite superar la RD de otros constructos e ignorar la dureza de
+los objetos.
+Revestimiento adamantino (Ex): el revestimiento compuesto utilizado para construir a la mayoría de los forjados es
+mejorado con adamantita en el caso del embestidor forjado
+(reflejado mediante la dote Cuerpo adamantino), lo que le proporciona un bonificador de armadura +8 y le otorga RD 2/adamantita. Este revestimiento no es armadura natural ni se apila
+con otros efectos que concedan bonificadores de armadura
+(excepto la armadura natural). Este revestimiento compuesto
+ocupa el mismo espacio corporal que una armadura o túnica,
+por lo que un forjado no puede llevar armaduras o túnicas
+mágicas. Los embestidores forjados pueden ser encantados de
+la misma forma que una armadura normal. El personaje deberá
+estar presente durante todo el tiempo necesario para encantarlo.
+El revestimiento compuesto también impone al embestidor
+forjado una probabilidad del 35% de fallo arcano, similar a la
+penalización por llevar armadura pesada. Un embestidor se
+considera que lleva armadura pesada, que le permite un bonificador de Destreza máximo +1 y le impone un penalizador de
+armadura -5.
+Fortificante moderado (Ex): cuando un golpe crítico o ún
+ataque furtivo impacte a un embestidor, hay un 75% de probabilidades de que el daño adicional sea negado y sólo cause el daño
+normal.
+Los embestidores forjados como personajes
+Los embestidores forjados adoptan casi universalmente la clase
+de guerrero en las raras ocasiones en que progresan
+de nivel.
+Los embestidores forjados tienen
+los siguientes rasgos raciales.
+— Fuerza +10, Constitución +10, Inteligencia —6, Sabiduría —4, Carisma -8.
+— Tamaño Grande. Penalización a la
+clase de armadura —1, penalización
+-1 al ataque, penalización —4 a las
+pruebas de Esconderse, bonificador
++4 a las pruebas de presa, límites de
+levantamiento y carga son el doble
+que los de personajes Medianos.
+— Espacio/Alcance: 10/10”.
+— La velocidad base terrestre de
+un embestidor forjado es 30', pero
+se reduce a 20' por su dote Cuerpo
+Y de adamantita.
+— Dados de golpe raciales: un
+embestidor forjado comienza con
+cuatro niveles del constructo,
+los cuales le proporcionan 4d10
+DG, un ataque base +3 y unas
+: salvaciones base de Fort +1, Ref
+r forjado +1 y Vol +1.
+— Habilidades raciales: los niveles de
+constructo le proporcionan a un embestidor forjado unos puntos
+de habilidad igual a 7 x(2 +modificador Int, mínimo 1). Su habilidad clásea es Saltar.
+—- Dotes raciales: los niveles de constructo le conceden 2 dotes
+aun embestidor forjado. También recibe Cuerpo de adamantita y
+Carga poderosa como dotes adicionales.
+— Armas naturales: 2 golpetazos (1d8).
+— Ataques especiales: puños adamantinos.
+— Cualidades especiales: fortificante ffbderada, RD 2/
+adamantita, revestimiento adamantino, rasgos de constructo
+viviente.
+— Idioma automático: común. Idiomas adicionales: ninguno.
+— Clase predilecta: guerrero.
+— Ajuste de nivel +4.

@@ -1,0 +1,104 @@
+Nota: las tablas de generación de dungeons aleatorios en el
+capítulo 3 de la Guía del Dungeon Master muestran su propia
+información de tesoros. Utiliza esa información en lugar de los
+tesoros que aparecen en la descripción de cada monstruo cada
+vez que utilices esas tablas.
+Alineamiento
+Este párrafo proporciona el alineamiento que la criatura poseerá con
+mayor probabilidad. Cada entrada indica un calificativo que indica
+en términos generales cómo se aplica ese alineamiento a la especie
+en su conjunto. Consulta el glosario para más detalles al respecto.
+Avance
+Este libro normalmente describe sólo la versión más común que
+se encuentra de una criatura (aunque en algunas fichas se pueden
+encontrar referencias a monstruos avanzados). La línea Avance de una
+criatura muestra lo fuerte que puede llegara seruna criatura, en términos de DG adicionales (el límite superior que aparece en la descripción
+no es el máximo, pero las excepciones son extremadamente raras). A
+menudo, las criaturas inteligentes avanzan obteniendo un nivel en
+una clase de personaje en lugar de ganar simplemente nuevos DG.
+MONSTRUOS POR TIPO (Y SUBTIPO)
+Aberración: araña arpón, cuárafon, estrangulador acechante, morfópodo prismático, odopi, otyugh absorbevida, piedra cantante, sabueso
+rúnico, saqueador de cetros, seryulin, susurrante, terror chillón, larva de
+trituramentes, trituramentes soldado, trituramentes zenzal.
+(Acuático): cangrejo de asedio, dragón anguila, seryulin.
+(Agua): omnimental.
+(Aire): elemental de la tormenta, omnimental.
+Ajeno: acechador astral, ajusticiador, canoloth, demonio flecha,
+demonio jurapenado, lumi, mezzoloth, nycaloth, rakshasa ak'chazar,
+rakshasa naztharune, rejkar, tríilokh, ultroloth, visiluz.
+Animal: dinosaurio desgarracarne, dinosaurio escupidor engañoso, dinosaurio golpeador sangriento, dinosaurio titán de combate,
+mastodonte, plaga de dientes de aguja, tigre de mar.
+Bestia mágica: aullador salvaje, despeñador, foera, guardián de la
+progenie, machacador de garras aceradas, mivilorn, plaga de larvas
+de guardián de la progenie, sabueso rúnico, zezir.
+(Bueno): gólem prismático.
+(Cambiaformas): azote maleable, cambiante,
+(Caótico): demonio flecha, demonio jurapenado, mivilorn, nigronauta, odopi, trílokh.
+Cieno: cieno arcano, niebla escalofriante,
+(Constructo viviente): batidor forjado, embestidor forjado, forjado.
+Constructo: batidor forjado, embestidor forjado, forjado, gólem
+alquímico, gólem de acero umbrio, gólem de barro, gólem de
+penumbra, gólem de telaraña, gólem prismático, gólem verdugo,
+jirón de tormenta, masacrador pétreo extirpador, masacrador pétreo
+inmenso, recolector de cadáveres.
+Dragón: dracotauro, dragón anguila, dragón de furia, dragón emboscador, ssvaklor.
+Elemental: chraal, elemental de la tormenta, omnimental, plaga de
+ceniza.
+(Extraplanario): canoloth, demonio flecha, demonio jurapenado,
+elemental de la tormenta, gólem de acero umbrío, gólem de penumbra, gólem prismático, mezzoloth, mivilorn, nigronauta, nycaloth,
+odopi, omnimental, plaga de flores terroríficas, plaga de maleza,
+terror chillón, trílokh, ultroloth.
+Fata: caminante de la furia, diablillo escupeastillas, enjambre resplandeciente, espino, glaistig, gorro rojo, jirón de tormenta, pétalo.
+Ajuste de nivel
+Este párrafo se incluye en las descripciones de las criaturas adecuadas para usar como personajes jugadores o como allegados
+(habitualmente criaturas con puntuaciones de Inteligencia de al
+menos 3 y que posean pulgares oponibles). Añade este número
+al total de DG de la criatura, incluyendo niveles de clase, para
+obtener el nivel efectivo de personaje de la criatura (NEP). El
+NEP del personaje afecta a la experiencia que gana, la cantidad
+de experiencia que el personaje debe obtener antes de progresar
+al siguiente nivel y el equipo inicial del personaje. Consulta
+la Guía del Dungeon Master para obtener más información al
+respecto.
+Texto descriptivo
+El cuerpo de cada ficha comienza con una o dos frases que describen lo que los personajes pueden ver cuando se encuentran con
+el monstruo la primera vez, seguido por una corta descripción de
+la criatura; qué hace, qué aspecto tiene y lo más destacable acerca
+de la criatura. Las secciones especiales describen cómo lucha la
+criatura y proporcionan detalles sobre los ataques especiales, las
+cualidades especiales, las habilidades y las dotes.
+(Frío): cieno copo de nieve, charal, rejkar.
+(Fuego): cieno conflagrador, foelarca, foera, gigante de la arena,
+harssaf, omnimental, plaga de ceniza, zezir.
+Gigante: geriviar, gigante de la arena, gigante de la muerte, gigante
+sobrenatural, ogro aplastacráneos, troll cristalino, troll de las cavernas, troll de las montañas, troll de los bosques, troll de guerra.
+(Gnoll): flind.
+Humanoide monstruoso: armand, azote maleable, cambiapiel, cuchillo brujo, foelarca, gulgar, harssaf, hombre lagarto Escama negra,
+Ihosk, níctero, caprino, señor de las sabandijas.
+Humanoide: cambiante, flind, hombre lagarto del Ocaso venenoso, kenku, replicante, trasgo bosquimano.
+(Incorpóreo): aullador mortal, gólem prismático, plaga efímera,
+tríilokh.
+(Legal): ajusticiador, visiluz.
+(Maligno): blasfemia viviente, canoloth, demonio flecha, demonio
+jurapenado, gólem de penumbra, mezzoloth, nicaloth, nigronauta,
+odopi, ultroloth.
+Muerto viviente: ahogado, aullador mortal, extraño lúgubre, garra
+ósea, momia de sal, nigronauta, plaga efímera, sabueso sepulcral,
+sorbehuesos, tumulario de polvo, vasuzhant, vomitador de plaga.
+(Nativo): rakshasa ak'chazar, rakshasa naztharnne.
+(Plaga): enjambre resplandeciente, jirón de tormenta, larva de
+guardián de la progenie, plaga de ceniza, plaga de dientes de aguja,
+plaga de flores terroríficas, plaga de zancudos, plaga efímera.
+Planta: brezal de batalla, enredadera nocturna, jabalí guardián
+vegetal, león guardián vegetal, plaga de flores terroríficas, plaga de
+maleza, planta del bosque, tricerátopo guardián vegetal.
+(Reptiliano): hombre lagarto del Ocaso venenoso, hombre lagarto
+Escama negra.
+Sabandija: cangrejo de asedio, escarabajo de difuntos, plaga de
+zancudos, quelícero.
+(Tanar'ri): demonio flecha, demonio jurapenado.
+(Tierra): cantante pétreo, despeñador, gigante de la arena, gulgar,
+masacrador pétreo extirpador, masacrador pétreo inmenso, omnimental, tumulario de polvo.
+(Trasgoide): trasgo bosquimano.
+(Yugoloth): canoloth, mezzoloth, nycaloth, ultroloth.
+A A A

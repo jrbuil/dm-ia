@@ -1,0 +1,108 @@
+Aquí tienes algunos indicadores acerca de cómo enseñar a jugar.
+Léete el Manual del jugador y apréndete las reglas de creación de personajes para que puedas ayudar a los nuevos jugadores a construir sus
+personajes. Haz que cada uno de ellos te diga con qué tipo de personaje quiere jugar y enséñale cómo puede crear a ese héroe con las reglas,
+de D8zD. Si no saben qué elegir, muéstrales los tipos de personaje, des-,
+críbeselos brevemente y déjales elegir el que más les guste. Otra op-,
+_ción es tener unos cuantos personajes sencillos (por ejemplo un gueirrero o un pícaro de nivel 1) para los recién llegados. Sube a esos,
+_personajes de nivel a medida que lo haga el grupo, y tendrás “viejos |
+amigos” que irán de aventuras con el grupo cuando haya jugadores
+nuevos que los lleven.
+Una vez creados los PJs de todo el mundo, no intentes que aprendan
+todas las reglas de golpe. Lo único que necesitan saber son los conceptos básicos que tienen relación con sus personajes (cómo funcionan
+los conjuros, qué significa la CA, cómo se usan las habilidades, etc.) y
+conseguirán el resto de la información a medida que vayan jugando,
+¿Recuerda la regla más básica: para atacar, hacer un tiro de salvación,
+(IS) o usar una habilidad, tira un d20 y reza para que salga un número;
+alto, j
+En cuanto sepas las reglas, el juego puede empezar y los jugadores
+pueden pasar a preocuparse tan sólo de sus personajes y de cómo reaccionarán a lo que les suceda en el juego. Haz que los jugadores te digan
+qué quieren que hagan sus personajes y trasládalo a términos de juego.
+Enséñales cómo funcionan las reglas cuando lo necesiten, pero caso
+por caso. Por ejemplo, si un jugador quiere que su mago lance un conjuro o el guerrero quiere atacar, el jugador te dirá qué intenta hacer el
+personaje y tú le dirás qué modificador o. modificadores debe usar en
+¿la tirada del d20, y qué sucede como resultado. Tras unas cuantas veces,
+_el jugador sabrá qué hacer sin tener que preguntarlo.
+PROPORCIONAR EL MUNDO
+El Dungeon Master es el creador de su propio mundo de campaña. Incluso si usas el escenario de GrevHawxk (el escenario de campaña estándar de Dé-D, también conocido como Farconcrís) o cualquier otro
+escenario publicado para D8zD, como el Escenario de campaña de REL
+NOS OLVIDADOS, sigue siendo tu mundo,
+El escenario es algo más que un decorado para las aventuras, aunque.
+también lo es. El escenario es todo lo que ocurre en el mundo ficticio.
+excepto los PJs y el argumento de la aventura. Un mundo bien diseña-.
+do y bien desarrollado parece envolver a los PJs, de forma que pueden,
+sentirse parte de algo, en lugar de verse como algo superpuesto. Aunque los PJs sean poderosos e importantes, deben sentirse habitantes de
+un mundo de fantasía mucho mayor que ellos.
+La coherencia interna es la clave para que un mundo ficticio sea creíble. Cuando regresen a la ciudad para obtener pertrechos, los PJs deberían encontrarse con algunos de los PNJs que ya habían visto antes.
+¿Pronto se acordarán del nombre del tabernero (y él también de los su-
+| yos). Una vez logrado este nivel de coherencia, sin embargo, deberías
+¡tener presente que convendría hacer algún cambio ocasional. Si los PJs
+¡vuelven para comprar más caballos en el establo de la localidad, haz
+que descubran que el hombre que dirigía el negocio volvió a su hogar
+natal en las colinas y ahora es su sobrino quien lleva el negocio familiar. Este tipo de cambios (los que no tienen que ver directamente con
+los PJs, pero que éstos notarán) consiguen que los jugadores sientan
+que se están aventurando en un mundo que está vivo y es tan real como ellos, no un simple decorado plano que sólo existe para surtirles de
+dungeons.
+Para conocer más acerca de cómo dirigir una campaña, consulta el
+Capítulo 5.
+TOMAR DECISIONES
+¡Cuando todos os reunís alrededor de la mesa para jugar, tú estás al
+mando, Eso no significa que puedas decirles a todos lo que deben hacer fuera de los límites del juego, pero sí significa que eres el árbitro y
+que tienes la última palabra en lo que se refiere a las reglas del juego.
+Los buenos jugadores siempre reconocerán que tienes la autoridad final sobre la mecánica del juego, incluso por encima de lo que esté es-,
+crito en este libro. Los buenos DMs saben que no deben modificar una,
+regla existente sin una razón buena y lógica, para que los jugadores no;
+se sientan frustrados (desarrollaremos este tema más adelante).
++ Para poder cumplir con tus responsabilidades, has de conocer las re-
+¡glas. No tienes por que sabértelas de memoria, pero sí deberías tener
+¿una idea muy clara de lo que se dice en ellas para que, cuando aparezca
+una situación que requiera tomar una decisión, sepas a qué parte del libro debes referirte. ¿
+A menudo surgirán situaciones que no estarán cubiertas explícita-,
+| mente en las reglas, y tendrás que decidir cómo solventarlas. Cuando)
+te encuentres en uno de estos bretes, considera los siguientes cursos
+de acción:
++  Buscaalguna situación similar que aparezca en un libro de reglas, Tra- ,
+ta de extrapolarla y aplicarla a la situación que tienes entre manos..
++ Si tienes que inventarte una regla, úsala del mismo modo durante
+_el resto de la campaña (a esto se le llama una “regla casera”). La coherencia agrada a los jugadores y les da la sensación de que juegan ,
+en un universo estable y predecible, no en un lugar caótico y sin,
+sentido, sujeto sólo a la voluntad del DM.
++ Cuando dudes, recuerda este pequeño truco. Las condiciones favorables añaden un +2 a cualquier tirada de un dado de 20 y las con-,
+diciones desfavorables penalizan la tirada con un —2. Te sorprenderá lo a menudo que esta “regla secreta del DM” solucionará
+problemas.
+Si aprecias una contradicción aparente en las reglas, considera estos
+factores a la hora de resolverla: j
+¡+ Una regla de un libro de reglas tiene prioridad sobre una que apa-/
+rezca en una aventura, a menos que ésta se refiera a algo específico;
+y limitado a esa ayentura. 4
++ Elige la regla que más te guste y aplícala durante toda la campaña. |
+La coherencia es básica a la hora de tomar decisiones. ]
+HACER QUE LA PARTIDA SE DESARROLLE
+SIN PAUSA
+Aunque todos los jugadores son responsables de contribuir al desarrollo de la partida, la responsabilidad final recae en el DM en lo que a
+mantener el interés de los jugadores y la diversión respecta. Recuerda
+que es mucho más importante mantener la acción en movimiento que
+ponerse a buscar en los libros de reglas tratando de encontrar los detalles exactos de algún aspecto, o discutir sobre las reglas.
+Incluso una partida bien llevada puede resultar un poco aburrida en
+algunas ocasiones. Quizá los jugadores lleven mucho rato jugando y estén un poco cansados; quizá simplemente la sesión ha sido aburrida sin
+motivo aparente. Á veces esto pasa y no se puede hacer nada por evitarlo (al fin y al cabo, eres humano). De hecho, de vez en cuando verás que
+es preferible dar por acabada una sesión de juego o acortarla, en vez de
+alargarla innecesariamente y que acabe afectando a toda la campaña.
+Sin embargo, hay formas de convertir una sesión de juego normal
+en una que sea memorable o de animar un poco una que esté siendo
+aburrida. Por ejemplo, algunos objetos pueden aportar savia fresca a la
+partida, Puedes fabricar pergaminos de atrezzo a partir de papel normal,
+mojándolo en café o té y dejándolo secar para que amarillee. Rómpelo
+o agriétalo un poco y así, cuando los PJs encuentren un mapa o un
+mensaje, puedes dárselo en lugar de leérselo. Monedas viejas, cartas de
+tarot, un viejo libro en un idioma raro y todo tipo de cosas, pueden
+convertirse en maravillosas ayudas para introducir a los jugadores en,
+la atmósfera del juego.
+Otro tipo de ayuda visual son los dibujos. En todos los productos,
+DézD encontrarás magníficas ilustraciones de fantasía. Rebusca en sus,
+¿páginas o en sus portadas y localiza alguna imagen que encaje con lo que;
+se encontrarán los jugadores. Luego, cuando llegue el momento del en-:
+cuentro, saca el dibujo, enséñaselo y diles “esto es lo que veis”, A pesar de,
+. que la imaginación de los jugadores es muy fértil, a veces ver un dibujo
+. de algo que encuentran en la partida (un personaje, un monstruo o un
+Jugar) hace que la experiencia sea mucho más interesante o real. A veces
+puedes encontrar buenas ilustraciones en lugares extraños. Un catálogo

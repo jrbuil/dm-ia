@@ -1,0 +1,107 @@
+TABLA 7—24: ROLLOS DE PERGAMINO . 88-89 Salto
+(CONJUROS ARCANOS) 90:91 — Simiente invisible
+| Conjuros arcanos de nivel 0 92-94  Soportar los elementos
+d% Conjuro Precio de mercado 95-96 Toque gélido
+01-05 Abrir/cerrar 12 po5pp 97-98  Trabar portal
+06-09  Atontar 12 po5 pp 99-100  Ventriloquia
+10-11 Conocer la dirección 12po5pp.
+12-13 Convocar instrumento 12 po 5 pp! Conjuros arcanos de nivel 2
+14-18 Cuchichear mensaje 12 po5 pp, ,  d% Conjuro Precio de
+(19-25 Detectar magia 12. po5.pp! 01-03 Apertura
+| 26-29 Detectar veneno 12 po5 pp. 1 04-06 Astucia de zorro
+30-35 Leer magia 12po5 pp! LEIOz Atontar monstruo
+13640 Llamarada 12 po5 pp 1.08 Boca mágica
+41-45 Luces danzantes 12 po 5 pp. 105509 Calmar emociones
+52-56 Mano del mago 12 po 5 pp! 11-12  Ceguera/sordera
+57-60 Marca arcana 12 po5 pp, 13 Cerradura arcana__
+61-62 Nana 12 po5 pp! 14-15 Comandar muertos vivientes
+63-66  Perturbar muertos vivientes 12 po 5 pp. 16-17 Contorno borroso
+67-71 _Prestidigitación..__...—.12.po.5pp 18-19 Convocar enjambre
+72-75 Rayo de escarcha 12po5 pp ¿20-21 Convocar monstruo ll
+76-80 Remendar _12po5ppi Al 22 Curar heridas moderadas
+81-87 Resistencia 12 po5 pp. 1523 Desorientar
+88-91 Salpicadura.de ácido 12 po5 pp! J 24-26 Detectar pensamientos
+92-96 Sonido fantasma 12po5pp._ _ 27-29 Esfera flamigera
+97-100. Toque de fatiga... 12 po.5 pp. ña Esplendor de águila
+E AE E 4-33 Estallar
+Conjuros arcanos de nivel 1____________1 1 34 Explosión de sonido
+d% Conjuro Precio de mercado. 35-36 Falsavida
+01-03 Agrandar persona 25 po 37-38 Flecha ácida de Melf
+04-06 Alarma. ! PRE! 39-41 Fuerza de toro
+07 Alineamiento indetectable 50 po 42-44 Gracia felina
+08-09 Animar cuerda , 25 po 45 Imagen menor
+10-12 Arma mágica 25 po. | 46-47 Imagen múltiple
+13-15 Armadura de mago 25 pol -4-48-50 Invisibilidad
+16-17 Aura mágica de Nystul 25 po. LES Lentificar veneno
+20 Caída de pluma 25 po 11:54 Llama continua
+21-22  Causar miedo 23:09) ] 55 Localizar objeto
+, 23-25 Comprensión idiomática 25 po 56 Mano espectral
+126 Confusión menor 25po! 57 _ Mensajero animal
+| 27-28 Contacto electrizante 25 po 58 Nube brumosa
+(29-30 Convocar monstruo] 25po 59  Obscurecer objeto
+| 31. Curar heridas leves 25 po 60 Oscuridad
+ls 32-33 Detectar muertos vivientes 25 po 61-62 Partículas rutilantes
+| 34-36 Detectar puertas secretas 25 po 63-64 Pauta hipnótica
+37-39 Disco flotante de Tenser 25 po 65-66. Pirotecnia
+40-42 Disfrazarse 25 po 67-69 Protección contra las flechas
+43-44 — Dormir AT: 70 Ráfaga de viento
+45-46 Escudo 25.po 71-72. Rayo abrasador
+47-48 Grasa SO 73-75 Resistencia de oso
+49-51  Hechizar persona 25 po 76-783. Resistir energía
+52-53  Hipnotismo 25 po 79-81 Sabiduría de búho
+, 54:55 Identificar 125 po 82 Silencio
+1456-57 Imagen silenciosa 25 po, 83 Sobresaltar
+H 58-59 Impacto verdadero 25 po 84-85 Telaraña
+60-61 Manos ardientes 25 po 86 Terribles carcajadas de Tasha
+| 62-64 Montura 25 po 87 Toque de idiotez
+65-66 Niebla de obscurecimiento 25 pol 88 Toque de necrófago
+67-74 Protección contra el caos/ 25 po 89 Trampa de Leomund
+el mal/el bien/la ley 90 Trance animal
+75-76 Proyectil mágico 25 po 91-92 Trepar cual arácnido
+77-78 Quitar miedo 50 po 93 Truco de la cuerda
+79-80 _Rayo.de debilitamiento 25 po 94-96 Verlo invisible
+81-82 Reducir persona 25 po 97 Viento susurrante
+83-85 Retirada expeditiva 25 po; ¿98-100 Visión en la oscuridad
+86-87  Rociada de color 25 po, Lo
+25.po Conjuros arcanos de nivel 3
+25 po d% Conjuro Precio de mercado
+25 po 07-08 Apacible descanso 375 po
+25 po 09-11 Arma mágica mayor 375 po
+12-13 Bola de fuego 375 po
+14-15. Clariaudiencia/clarividencia 375 po |
+mercado 16-23 Círculo mágico contra el bien/
+150 po el caos/el mal/la ley 375 po|
+150 po 26-27  Corcel fantasmal 375 po
+160 po 28-29  Cubículo de Leomund 375 po
+200 po 30 Curar heridas graves 525 po
+200 po 31-32 Desplazamiento 375 po
+150 po , 33-34 Detener muertos vivientes 375 po
+150 po 41 Encoger objeto 375 po
+150 po 42 Escritura ¡lusoria 425 po
+150 po 43 Esculpir sonido 525 po
+200 po 44-46 Esfera de invisibilidad 375 po
+150 po 47 Esperanza alentadora 525 po
+150 po 48-49 Flecha flamígera 375 po
+150 po li 54 Hablar con los animales 525 po
+150 po: eat) Impronta de la serpiente sepia 875 po
+150 po! 1 60-61 Inmovilizar persona 375 po
+200 po 74 Página secreta 375 po
+150 po 75-77 _ Protección contra la energía 375 po
+150 po: | 82-83 Rayo relampagueante 375 po
+150 po] 1_34-86 Respiración acuática 375 po
+150 po 87 Runas explosivas 375 po
+150 po 88-89 Sueño profundo 375 po
+150 po 92-93 Toque vampírico 375 po
+150 po 94-95 Tormenta de aguanieve 375 po.
+150 po Conjuros arcanos de nivel 4
+150 po d% Conjuro Precio de mercado
+200 po 01-02 Agrandar persona en grupo  700po
+150 po 05:07 Ancla dimensional 700 po
+150 po 08-09 Asesino fantasmal Ñ 700 po
+150 po 12-13  Cobijo seguro de Leomund 700 po
+200 po 17-18 Conjuración sombría 700 po
+150 po 21-22 Convocar monstruo IV 700 po
+150 po 23-24 Creación menor 700 po
+150 po 25 Curar heridas críticas 1.000 po
+150 po 26-27 Desesperación aplastante 700 po
+28 Detectar escudriñamiento 700 po!

@@ -1,0 +1,91 @@
+Habilidades: Descifrar escritura 7 rangos, Diplomacia 7
+rangos, Hablar un idioma (druídico), Interpretar (instrumentos de cuerda) 13 rangos, Juego de manos 7 rangos, Reunir
+información 7 rangos, Saber (Naturaleza) 7 rangos.
+Alineamiento: neutral bueno, neutral, caótico neutral o
+neutral maligno.
+Conjuros: capacidad para lanzar conjuros arcanos y
+divinos de nivel 12.
+Especial: aptitudes de conocimiento de bardo y evasión.
+HABILIDADES DE CLASE
+Las habilidades de clase del lírico fochlucan (y la característica
+clave de cada una) son Artesanía (cualquiera) (Ing), Averiguar
+intenciones (Sab), Concentración (Con), Conocimiento de
+conjuros (Int), Descifrar escritura (Int), Diplomacia (Car),
+Disfrazarse (Car), Engañar (Car), Esconderse (Des), Escuchar
+(Sab), Hablar un idioma (n/a), Interpretar (Car), Juego de
+manos (Des), Montar (Des), Moverse sigilosamente (Des),
+Nadar (Fue), Oficio (Sab) Reunir información (Cos) Saber
+(todas, escogidas individualmente) (Int), Sanar (Sab), Supervivencia (Sab), Tasación (Ing), Trato con animales (Car) y Usar
+objeto mágico (Car).
+Puntos de habilidad en cada nivel: 6 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio lírico
+fochlucan:
+Competencia con armas y armaduras: los líricos
+fochlucan no adquieren ninguna competencia con armas ni
+armaduras.
+Conjuros diarios/conocidos: a cada nivel, un lírico
+fochlucan obtiene nuevos conjuros diarios (y conjuros conocidos, de ser aplicable) como si también hubiese adquirido
+un nivel en una clase lanzadora de conjuros arcanos a la que
+perteneciese antes de adoptar esta clase de prestigio, y en
+una de conjuros divinos de la que también formara parte
+antes de añadirla. Sin embargo, no obtiene ningún otro de
+los beneficios que hubiese conseguido un personaje de estas
+clases. Si tiene más de una de cada tipo antes de convertirse en
+lírico fochlucan, debe decidir a cuál de ellas añade el nuevo
+LA BANDURRIA FOCHLUCAN
+Del mismo modo que la mayoría de la gente considera al Colegio Fochlucan como la más famosa de las escuelas de bardos, el más conocido y con frecuencia encontrado de todos los afamados instrumentos
+de bardos es la bandurria fochlucan (este objeto y otros instrumentos
+de bardo están descritos con detalle en el Arcano completo).
+Este laúd de gran calidad y tres cuerdas concede un bonificador
+de circunstancia de +2 a las pruebas de Interpretar (instrumentos
+de cuerda) y uno de capacidad de +1 a las de conocimiento de bardo
+nivel para determinar los conjuros diarios y los conocidos
+el nivel de lanzador global.
+Por ejemplo, un pícaro de 2?nivel/bardo de 5*nivel/druidi
+de 4?nivel/lírico fochlucan de 3:* nivel puede lanzar conjuri!
+arcanos como si fuera un bardo de 82 nivel y divinos com
+un druida de 72.
+Conocimiento de bardo (Ex): un lírico fochlucan pued:
+intentar recordar alguna información relevante acerca de
+personajes importantes, objetos legendarios o lugares digas
+de destacar. Consulta el rasgo de clase del bardo, páginas
+y 29 del Manual del jugador. Uno de ellos suma su niveld
+clase de lírico fochlucan a las pruebas de conocimiento de
+bardo, por lo que éstas tienen un bonificador igual a sunt
+de bardo + su nivel de clase + su modificador de Int.
+Música de bardo: un lírico fochlucan suma su nivel de
+clase de prestigio al de bardo para determinar el númerode
+veces que puede utilizar su música de bardo, las aptitudesde
+ésta y el poder de estas últimas. Por ejemplo, una pícaro de
+nivel /hardo de 5*nive)/druida de 42nivel/lírico fochlucande
+3:* nivel puede utilizar su música de bardo ocho vecesal día
+usar cualquier aptitud de ésta que un bardo de 8?nivel pued
+utilizar (siempre y cuando cumpla con los prerrequisitos de
+rangos en Interpretar) y se la considera un bardo de 8*niwe
+para decidir los efectos es esas aptitudes (como número de
+objetivos, CD de la salvación, etc).
+Desligamiento: los juramentos druídicos de un lírico
+fochlucan se suavizan, lo que le permite llevar armadura de
+metal ligera sin perder la capacidad para lanzar conjuroso
+de utilizar aptitudes sobrenaturales o sortílegas. Además
+tampoco sufre el penalizador a los puntos de experienciapor
+ser multiclase,
+EJEMPLO DE LÍRICO FOCHLUCAN
+Tyrea Neylis: semielfa Pcr 2/Brd 4/Drd 4/LAl 2; VD
+humanoide Mediano (elfo); DG 8d6 más 4d8 más 3 pg; pg45;
+Inic +1; Vel 30; CA 18, toque 12, desprevenida 17; Atq bases9
+Pre +8; Atq +10c/c (1d6, bastón almacenaconjuros +1); Atq compl
++10/+5.C/c (1d6, bastón almacenaconjuros +1); AE ataque furtivo
++1d6, conjuros; CE beneficios del compañero animal, conv |
+pañero animal (comadreja terrible), conocimiento de bardo |
++7, empatía salvaje +7, encontrar trampas, evasión, músicade
+AAA
+realizadas para contraodas, fascinar y sugestión. Cualquiera puedetocarlo para producir luz una vez al día. Asimismo, cualquier personaje
+que tenga al menos 2 rangos en Interpretar (instrumentos de cuerda)
+puede utilizar la bandurria para lanzar cuchichear mensaje, llamaraday
+remendar una vez al día cada uno de ellos.
+Transmutación y evocación débil. NL 3. Fabricar objeto maravilloso,
+cuchichear mensaje, luz, llamarada, remendar, el creador debe ser un
+bardo. Precio 1.900 po. Peso 3 lb.

@@ -1,0 +1,99 @@
+VD en las trampas gastes.e
+Las trampas varían considerablemente. Las presentadas o
+en este libro (ver págs. 70-74) tienen VD asignados.
+Para aquellas trampas creadas por ti y tus jugadores, otorga +1 VD por cada 2dé puntos de daño que cause la trampa. Para las trampas mágicas, comienza con un VD de 1 y asigna +1 al VD
+¡por cada 2d6 puntos de daño.que cause la trampa o
+l+1 por cada nivel del hechizo. Las trampas no
+¡deberían, por lo general, superar una cifra de 10
+len VD.
+El desafío de una trampa es superar el en-
+¿cuentro con ésta, bien desarmándola, bien
+evitándola o simplemente sobreviviendo al
+daño que produce. Una trampa no descubierta o no superada, nunca repre-
+¡senta un encuentro y. por lo tanto
+¡no otorga PX.
+Cómo modificar
+el NE y la recompensa
+en PX
+Un pelotón de orcos que atacan
+alos PJs sobrevolándolos con
+primitivas alas delta y arrojándo- ?
+les enormes rocas no es el mismo ”
+encuentro que uno en el que los
+¡orcos simplemente cargan con lanizas. A veces las circunstancias ofrecen
+ventaja alos contrincantes de los personajes. En ocasiones son los PJs quienes gozan
+de la ventaja. Ajusta los PX y el NE en la
+medida en que las circunstancias varían la
+¡dificultad del encuentro.
+Un NE 2 o menor es la excepción. El NE
+incrementa y disminuye proporcionalmente al
+cambio de. PX. Por ejemplo, un encuentro que tiene normalmente un NE 1 pero es el doble de duro
+tiene un NE 2, no de 3.
+Por supuesto, puedes incrementar o disminuir
+los PX en pequeñas cantidades de +/-10% y ajustara ojo el NE.
+Es perfectamente correcto que modifiques a tu gusto. todos los NE y las.recompensas, pero ten siempre presentes algunos puntos:
++ Los PX son encauzadores del juego.
+No seas ni muy tacaño ni demasiado
+| generoso.
+¡La mayoría de los encuentros no necesitan ser modificados. No mal-
+Circunstancia —— Ajuste de los PX Ajuste al NE
+La mitad de difícil PX x1/2 NE-2 nimo:
+Mucho menos difícil PX x2/3 NE-1 de exy
+Mucho más difícil PX 3/2 NE +1 minad:
+El doble de difícil PX x2 NE +2 Esto se puede
+alternarlo con 30
+VARIANTE: ESTILO LIBRE EN LA CONCESIÓN peli
+DE EXPERIENCIA
+Es muy fácil
+En lugar de calcular los puntos de experiencia, da 75 PX multiplicado por el nivel zando este sist
+medio del grupo para cada personaje por cada encuentro equilibrado con su nivel. los P]s más que
+Da más por los encuentros que hayan resultado más duros: 100 o incluso 150 PX los jugadores q
+por nivel y personaje. Recompensa con menos los más fáciles: 25 6 50 PX. Podrías sesión.
+Ltiempo preocupándote por minucias. No te preocupes de
+modificar los encuentros hasta que hayas jugado bastante.
++  Lastiradas desafortunadas o las malas eleccio-|
+nes de los PJs no deberían influir ni en
+los PX ni en los NE. Que el encuentro
+haya resultado muy duro por mala
+fortuna o por falta de iniciativa de
+los personajes jugadores no implica
+que deban recibir más experiencia...
+» Sólo porque los personajes jugadores estén agotados debido a encuentros
+anteriores no quiere decir que,.más tarde,
+encuentros más difíciles deban proporcionar
+recompensas mayores. Juzga la dificultad de un encuentro teniendo en cuenta sus propios méritos.
+Conceder PX ad hoc
+En ocasiones la tabla de PX no cubre
+apropiadamente una situación dada..,
+Si dos orcos tienen un NE de 1, cuatro.tienen 3,.ocho tienen 5, y 16.(posiblemente) 7, ¿32 orcos tienen NE 9?
+Un grupo con personajes de nivel 9
+puede, casi con seguridad, barrerlos fácilmente. A nivel 9, las defensas de los
+personajes. son tan buenas que un orco
+normal no puede atravesarlas, y un
+par de conjuros lanzados por un.
+personaje de esos niveles destruiría a los 32 orcos con facilidad. Llegados a este punto,
+tu buen juicio como DM.
+supera en rango.
+cualquier cosa
+que la tabla de PX
+pueda decir.
+Un encuentro
+tan fácil que no requiera del uso de los recursos de
+los PJs no debería representar PX, mientras que un peligroso encuentro en el que los PJs
+yenzan hábilmente, por suerte o
+buena estrategia, debe ser bien recompensado con PX. No obstante,
+un encuentro en el que los P]s derrotan algo muy por encima de su nivel
+(un valor por lo menos ocho puntos superior al VD correspondiente a los personajes) es
+posiblemente resultado de una suerte brutal o de un
+cúmulo de circunstancias irrepetibles; en tal caso reci-
+“todos los PX que corresponderían tampoco sería justo y apro-
+.Como-DM deberás tomar decisiones. Usa como guía los mí-
+; y máximos reflejados en la Tabla 2-6: recompensa en puntos
+riencia (un solo monstruo). Para un grupo de un nivel deter-
+, son el máximo y el mínimo con que deberías recompensar.
+ver alterado tod circunstancias de tu campa-
+O PX multiplicado por el nivel medio del grupo por cada personaje
+justándolo ligerarnente en sesiones más duras o más fáciles.
+seguir la velocidad con que los personajes ganan niveles utiliema. El inconveniente es que generaliza las recompensas de
+'garantizarlas según los logros específicos. Te arriesgas a que
+seden algo frustrados al recibir la misma recompensa en cada

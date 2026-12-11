@@ -1,0 +1,110 @@
+Este humanoide mide sus buenos 7” de alto cuando lucha, pero se
+mueve y corre sobre sus cuatro extremidades. Mantiene una postura
+encorvada, tiene dos articulaciones en sus patas traseras y su pellejo
+es nervudo y correoso. La criatura tiene cierto parecido con un gran
+trasgo peludo y asilvestrado, pero con un rostro más primitivo, y dos
+cuernos curvados que sobresalen de su cráneo. También empuña una
+cimitarra más parecida a un machete.
+VARAG vD1
+Humanoide Mediano (trasgoide) normalmente CM
+Inic +6; Sentidos olfato, visión en la oscuridad 60'; Avistar +0,
+Escuchar +0
+Idiomas trasgo
+CA 18, toque 12, desprevenido 16 (+2 Des, +3 armadura, +3 natural)
+Vel 60' (12 casillas); Ataque elástico, Correr
+C/C cimitarra de gran calidad +6 (1d6+2/18-20)
+Espacio 5'; Alcance 5'
+Atq base +2; Prs +4
+Equipo de combate poción de curar heridas moderadas
+Características Fue 15, Des 15, Con 13, Int 6, Sab 10, Car 10
+Dotes Ataque elástico*, Correr”, Iniciativa mejorada, Soltura con
+un arma (cimitarra)
+Habilidades Avistar +0, Escuchar +0, Moverse sigilosamente
++13%, Saltar +17, Supervivencia +0 (+4 rastreando por olfato)
+*Un varag siempre puede elegir 10 en sus pruebas de Moverse
+sigilosamente, incluso cuando esté apresurado o amenazado.
+Avance por clase de personaje; Clase predilecta batidor (El
+aventurero completo); ver texto
+Posesiones equipo de combate más armadura de cuero
+tachonado de gran calidad, cimitarra de gran calidad
+Habilidades: los varag disponen de un bonificador +8 racial a sus
+pruebas de Moverse sigilosamente, así como un bonificador
++4 a sus pruebas de Supervivencia cuando rastrean por olfato.
+Los varag, también conocidos como rastreadores de sangre, son
+trasgoides más rápidos, fuertes y primitivos que sus parientes.
+Menos inteligentes que otros trasgoides, los varag cuentan con
+CONOCIMIENTO SOBRE LOS VARAG
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los varag. Cuando un personaje realice una prueba
+con éxito descubrirá estos datos, incluyendo los de las CD inferiores.
+También se puede recurrir a Saber (local), pero entonces todas las
+CD de las pruebas aumentan 5 puntos.
+Saber (Naturaleza)
+D Resultado
+n Los varag son una raza trasgoide muy salvaje. Este
+resultado revela todos sus rasgos de humanoide.
+16 Los varag persiguen a sus presas con deleite
+inigualable. Rápidos y ágiles, los varag pueden pasar
+junto a un rival, propinarle un golpe letal y escabullirse
+de nuevo antes de que pueda reaccionar.
+21 Los varag son asesinos silenciosos. Incluso cuando
+corren a todo galope se muestran sorprendentemente
+sigilosos.
+26 Los varag son caóticos y difíciles de controlar. Son más
+fáciles de derrotar cuando se los obliga a plantar cara y
+luchar en firme.
+una astucia de depredador. Son criaturas sádicas, capaces de
+coger a sus rivales por sorpresa o enfrentarse a ellos cara a cara.
+Los varag actúan como batidores e incursores mercenarios para
+algunas partidas de guerra grandes trasgas. Estas criaturas son
+competentes con todas las armas marciales.
+LÍDER DE MANADA VARAG
+Este trasgoide primitivo lleva un collar de dientes humanos. Su rostro
+y fauces están manchados de sangre seca, y se mueve más como una
+bestia que haya aprendido a empuñar un arma que como un verdadero humanoide.
+LÍDER DE MANADA VARAG VD 5
+Varón varag Btd* 4
+*Clase descrita en El aventurero completo
+Humanoide Mediano (trasgoide) LM
+Inic +10; Sentidos olfato, visión en la oscuridad 60”; Avistar +8,
+Escuchar +8
+Idiomas trasgo
+CA 22, toque 15, desprevenido 22; esquiva asombrosa (+5 Des,
++4 armadura, +3 natural)
+Vel 70' (14 casillas); Ataque elástico, Correr
+A distancia arco corto compuesto de gran calidad +11 (1d6+3/x3)
+Espacio 5'; Alcance 5”
+Atq base +5; Prs +8
+Opciones de ataque hostigar (+1d6, +1 CA)
+Equipo de combate poción de curar heridas moderadas, poción de
+fuerza de toro
+Características Fue 17, Des 20, Con 14, Int 10, Sab 10, Car 8
+CE encontrar trampas, fortaleza de combate +1, movimiento
+rápido, pisada sin rastro
+Dotes Ataque elástico*, Correr', Iniciativa mejorada, Soltura con
+un arma (cimitarra), Rastrear*, Voluntad de hierro
+Habilidades Avistar +8, Esconderse +13, Escuchar +8, Moverse
+sigilosamente +21*, Saltar +21, Supervivencia +10 (+14
+rastreando por olfato)
+*Un varag siempre puede elegir 10 en sus pruebas de
+Moverse sigilosamente, incluso cuando esté apresurado o
+amenazado.
+Posesiones equipo de combate más armadura de cuero tachonado
++1, cimitarra +1, arco corto compuesto (bonif. +3 Fue) de gran
+calidad con 20 flechas, capa de resistencia +1
+Hostigar (Ex): bonificador +1d6 a las tiradas de daño y +1 a la
+CA, en cualquier asalto en el que el líder de manada varag se
+mueva al menos 10”. El aventurero completo.
+Fortaleza de combate (Ex): bonificador a las pruebas de iniciativa
+y TS de Fortaleza, mientras no lleve armadura o armadura
+ligera y transporte una carga como mucho ligera. Ya incluido
+en las estadísticas. El aventurero completo.
+Habilidades: los varag disponen de un bonificador +8 racial a sus
+pruebas de Moverse sigilosamente, así como un bonificador
++4 a sus pruebas de Supervivencia cuando rastrean por olfato.
+Los varag forman manadas de caza de forma muy similar a los
+lobos. A veces un líder con talento obtiene niveles de batidor, para
+poder dirigir las cacerías con mayor eficacia.
+El líder de manada varag descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales y aumentos
+de característica por DG: Fue 13, Des 15, Con 12, Int 14, Sab 10,
+Car 8.

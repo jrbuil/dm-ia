@@ -1,0 +1,95 @@
+Gólem de piedra mayor
+Un gólem de piedra mayor es un coloso de granito, normalme:
+grande y más temible de todos los gólem de piedra creados. Con £
+estos constructos inmensamente poderosos son utilizados para
+tumbas reales, armerías mágicas, y lugares parecidos de antiguo po:
+Un gólem de piedra mayor mide 18' de altura y pesa aproxim
+32.000 lb. Se parece a un gólem de piedra en todos los aspectos, exce
+CD de la salvación de Voluntad contra su aptitud de ralentizar es de
+NL 14.) Fabricar constructo (consulta la página 304 al respec
+antimagia, geas/empeño, símbolo aturdidor, el lanzador debe ser al
+Bestia mágica Grande
+Iniciativa: +4
+Velocidad: 30' (6 casillas)
+CA: 20 (1 tamaño, +11 natural), toque 9, desprevenido 20
+Ataque base/Presa: +8/+17
+Ataque: cornada +12 c/c (1d8+7)
+Ataque completo: cornada +12 c/c (1d8+7)
+Espacio/Alcance: 10'/5'
+Ataques especiales: arma de aliento, pisotear 1d8+7
+Cualidades especiales: olfato, visión en la oscuridad hasta 60,
+en la penumbra
+Salvaciones: Fort +11, Ref +6, Vol +5
+Características: Fue 21, Des 10, Con 21, Int 2, Sab 12, Car 9
+Habilidades: Avistar +8, Escuchar +9
+Dotes: Voluntad de hierro
+Entorno: llanuras templadas
+Organización: solitario, pareja, manada (3-4) o rebaño (5-13)
+Valor de desafío: 8
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 9-15 DG (Grande); 16-24 DG (Enome)
+Ajuste de nivel: —
+Unas escamas metálicas negruzcas cubren el
+cuerpo de esta criatura con aspecto de toro,
+que posee cuernos plateados.
+Gorgón
+Los gorgones protegen su territorio con fiereza. Les gustan las ZONAS IOCO-|
+rte el más sas, especialmente los laberintos subterráneos. >
+'ecuencia, Un gorgón típico mide más de 6' de alto hasta la cruz y 8' desde sul
+proteger hocico a la cola. Pesa aproximadamente unas 4.000 lb. ler. Esta criatura es cualquier cosa menos pacífica. Ataca a los intrusos:
+adamente nada más verlos, intentando pisotearlos, cornearlos o petrificarlos. No hay
+pto que la manera de calmar a estas criaturas furiosas, y son imposibles de domesticar.
+LO), campo COMBATE +
+menos de Siempre que es posible, un gorgón comienza un encuentro a.
+contra su oponente.
+Arma de aliento (Sb): cono de 60', 1 vez cada 1d4 asaltos (pero nomás,
+y de 5 veces al día), convierte en piedra permanentemente, CD de Fortaleza.
+ON 19 niega. La CD de la salvación utiliza el bonificador de Constitución.
+Pisotear (Ex): CD de Reflejos 19 para mitad de daño. La CD de la salva-!
+ción utiliza el bonificador de Fuerza.
+Gran trasgo, combatiente de 1." nivel
+Humanoide Mediano (trasgoide) |
+Dados de golpe: 1d8+2 (6 pg)
+Iniciativa: +1 ]
+Velocidad: 30' (6 casillas)
+visión CA: 15 (+1 Des, +3 cuero tachonado, +1 escudo ligero), toque 11,
+desprevenido 14
+Ataque base/Presa: +1/+2
+Ataque: espada larga +2 c/c (1d8+1/19-20) o jabalina +2 a distancia ]
+Ataque completo: espada larga +2 c/c (1d8+1/19-20) ojabalina+2a
+distancia (1d6+1)
+Espacio/Alcance: 5/5
+Ataques especiales: -
+Cualidades especiales: visión en la oscuridad hasta 60'
+Salvaciones: Fort +4, Ref +1, Vol -1
+Características: Fue 13, Des 13, Con 14, Int 10, Sab 9, Car 8
+Habilidades: Avistar +2, Esconderse +3, Escuchar +2, Moverse
+sigilosamente +3
+Dotes: Alerta
+Entorno: colinas templadas
+Organización: banda (4-9), partida (10-100 más 50% de no combatientes,
+2 N. más 1 sargento de 3:* nivel por cada 20 adultos y 1 líder de 4-62 nivel),
+AN partida de guerra (10-24) o tribu (30-300 más 1 sargento de 3.* nivel por
+É IN cada 20 adultos, 1 6 2 tenientes de 4*- 52 nivel, 1 líder de 62-8? nivel,
+rá EN 2-4 lobos terribles y 1-4 ogros o 1-2 trolls)
+Q Valor de desafío: 1/2
+My Tesoro: estándar
+> : alineamiento: legal maligno (normalmente)
+A, Avance: según clase de personaje
+Mo. Ajuste de nivel: +1
+Este humanoide corpilento mide cerca de 6
+1/2' de alto. Tiene
+la piel hirsuta, ojos fieros y nariz y
+barbilla chatas y aplastadas.
+A ll
+Los grandes trasgos (también llama]
+dos hobgoblins) son los primos mayores!
+de los trasgos. Son mucho más agresi
+y están más organizados que sus parient
+pequeños, y libran una guerra conti
+con otros humanoides, especialmente con.
+los elfos.
+Su color de pelo va del marrón rojizo al gris, con
+sn la piel morena o naranja rojiza. Los varones grandes tienen
+narices azules o rojas. Sus ojos son amarillentos o mano:

@@ -1,0 +1,96 @@
+Conductor/arriero: el que conduce carros o Carretas: y sajina ¿con ida *
+Doncella: sirviente doméstico que limpia.
+Escribiente: alguien que sabe escribir, Incluye también alos copistas
+(copian manuscritos ys
+Herrero: un trabajador del metal. Incluye a los que trabajan el oro, la 4
+plata, el cobre, el bronce y el latón, peltreros, acuñadores, cerrajeros, ar- |
+meros y los que confeccionan armaduras. |
+Mercenario de a caballo: un combatiente de nivel 1 que puede mon-|
+Ltar y luchar sobre una montura, +
+Mercenario de a pie: un combatiente de nivel 1 (consultar la clase de +
+[PNJ combatiente, en la página 108)_
+| Mercenario, líder: un combatiente de nivel 2. Para un líder mercenario del
+_nivel superior al 2, añade 3 pp. por día y nivel a lo que se indica en la tabla 44.
+Mozo de cuerda: alguien que lleva cargas pesadas.
+Procurador: un abogado...
+Retratista: un pintor de cuadros, no de paredes. Incluye a todo tipo de
+¡Artesanos,
+Sabio: un investigador, erudito o ilustrado, una persona culta que day
+¡información. Debes asignar un cierto período de tiempo para indagar y 4.
+[hallar la respuesta a una cuestión, que puede ser tan breve como una ho-¿
+ra o tan largo como un mes o más (según la dificultad de la pregunta y lo |
+probable que sea que el sabio conozca la respuesta o la pueda hallar rápidamente). Los sabios de más renombre piden mayores honorarios, particularmente para áreas de investigación difíciles.
+Tenedor de libros: un escribiente especializado en contabilidad.
+También incluye a traductores e intérpretes de idiomas.
+LOS PJS EN EL PAPEL DE LÍDERES
+LA medida que los PJs atesoran niveles, también se labran una reputación. Los
+| que muestran cumplir su palabra, gran poder, un futuro prometedor o quizás
+¡simplemente un carácter afable, descubrirán que existen PN]Js que desean se-
+| guirles, Estos PNJs pueden ir en busca de aprendizaje, trabajo o un líder digno.
+Abraer allegados
+Un personaje de 6* nivel o superior puede comenzar. aatraer allegados (consultar página 104) y seguidores (consultar página 105), adquiriendo la dote
+Liderazgo (ver a continuación). A diferencia de otras dotes, ésta depende
+mucho del escenario social de la campaña, la localización actual del PJ y la;
+dinámica del grupo. Eres libre de no permitir esta dote si piensas quevaaal- |
+terar la campaña. Considera seriamente las consecuencias de que un Pl ten-]
+gaallegados. Un allegado es ala mayoría de los efectos como tener otro PJen¿
+el grupo pero bajo el control del personaje, uno que compartirá PX, tesoro y |
+protagonismo con los personajes de los otros jugadores. Si tu grupo es pequeño, los allegados. son una gran idea, pero si es tan grande que el allegado
+puede convertirse en un problema, no permitas a los PJs tener allegados.
+Un personaje puede intentar atraer a un allegado de una raza, clase o
+alineamiento concretos. El alineamiento del allegado no puede ser
+¿opuesto al del líder, en el eje ley-caos o bien-mal y el líder sufre un penallizador si el alineamiento de su allegado es distinto al suyo. El DM es
+¡quien decide los detalles del allegado, El allegado se equipa como un PNJ
+| (consulta la tabla 4-23: valor del equipo.de un PNJ, en la página 127).
+LIDERAZGO [GENERAL]
+Un personaje con esta dote es el tipo de persona al que la gente gusta de
+seguir y que se ha esforzado, poro menos un poco, en tratar de reclutar
+allegados y seguidores.
+Prerrequisitos: para adquirir esta dote, un personaje debe ser de 6*
+nivel como mínimo.
+Beneficios: tener esta dote permite al personaje atraer compañeros
+¿leales y seguidores devotos; subordinados que le prestan su ayuda y le
+¡asisten. Consulta la tabla que hay a continuación para ver qué tipo de allepeados y cuántos seguidores puede reclutar el personaje.
+_Modificadores de Liderazgo: la puntuación de Liderazgo de un perso-
+[baje puede verse afectada por diferentes razones, haciendo que varíe de la
+puntuación básica (nivel de personaje + modificador de CAR). La reputación ;
+de un personaje (desde el punto de vista del allegado o el seguidor que está |
+intentado atraer) aumenta o disminuye su puntuación de Liderazgo: 4
+Puntuación Nivel del ———Número de seguidores por nivel —-__,
+bars O |
+¡ ACTO 82 8 ERAN
+AS 102 OESTE SS
+¿Puntuación de Liderazgo: la puntuación de Liderazgo de un personaje es igual.
+a su nivel más el modificador de Carisma. A fin de tener en cuenta )
+modificadores negativos, esta tabla permite puntuaciones de Liderazgo
+muy bajas, pero el personaje debe ser al menos de 6: nivel para adquirir la
+dote. Hay factores externos que pueden modificar la puntuación de 1
+Liderazgo, como se muestra a continuación. Li ad
+Nivel del allegado: se puede atraer a 1 allegado de hasta este nivel,
+Independientemente de su puntuación de Liderazgo, el personaje tan _
+sólo puede reclutar a un allegado que tenga como máximo dos niveles.
+menos que él. Por ejemplo, un paladín de nivel 6 y un bonificador de
+Carisma de +3, sigue viéndose obligado a reclutar a un allegado de nivel
+4. 0 menor. El allegado debe estar equipado con un equipo acorde a su
+nivel (consulta la tabla 4-23: valor del equipo de un PNJ, en la página
+Número de seguidores por nivel: el personaje puede liderar personajes hasta el
+número indicado de cada nivel. Por ejemplo, un personaje con una
+puntuación de Liderazgo de 14 puede liderar hasta 15 seguidores de
+primer nivel y uno de segundo.
+Reputación del líder Modificador
+Gran renombre +2
+Equidad y generosidad — +1
+Poder especial +1
+Fracaso -- A )
+Altivez al
+End AA 2
+Pueden tenerse. en cuenta otros modificadores cuando el personaje intente atraer a un allegado.
+El líder... o Modificador |
+Tiene un familiar, una montura especial o un compañero animal -2 4
+Recluta un allegado de un alineamiento distinto A An
+¡Es responsable de la muerte de un allegado -2* )
+*Acumulativo por.cada allegado muerto, _—— PEZ —+
+|Los seguidores tienen prioridades distintas alas de los allegados. |
+[Cuando el personaje intente atraer a un nuevo seguidor, examina los
+modificadores que se detallan a continuación y utiliza los que sean
+aplicables:

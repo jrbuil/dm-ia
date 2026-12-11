@@ -1,0 +1,80 @@
+qgcinfluya en los objetos. La criatura ho se ve afectada por golpes
+tríticos, daño atenuado, daño de caracteristica, consunción de catácteristica, consunción de energia o muerte por daño masivo.
+No se puede curar a sí mismo pero puede ser curado mediante
+ina reparación. No se le puede revivir o resucitar. Un gólem tierevisión en la oscuridad (distancia de 605),
+Inmunidad mágica (Ex): los gólem resisten completamente la
+mayoria de los efectos mágicos y sobrenaturales, excepto los desfritos abajo.
+(ONSTRUCCION
+El coste que supone cada gólem incluye el precio del cuerpo fisico, más rodos los materiales y componentes sorrilegos que se utidurante el proceso, que se convierten en parte permanente
+del gólem.
+La primera tarea consiste en tallar o ensamblar el cuerpo físico
+del gólem. El creador puede hacerlo personalmente o contratar a algilen para que lo haga, El constructor debe tener la habilidad necearia que variará segun el tipo de gólem. El verdadero trabajo creariimplica rituales de magia extendida, que necesitan dos meses
+para completarse. Entender los rituales precisa de un personaje del
+tivel apropiado con dotes de Crear armas y armaduras mágicas y
+Crear objetos maravillosos, El creador debe trabajar al menos dutante 8 horas diarias en un laboratorio o taller especialmente prepatdo. Esta camara sería muy similar al laboratorio de un alquimista
+ycuesta 500 po establecerla. Cuando el creador no esté trabajando
+enlos rituales, debe descansar y no puede realizar actividad alguna
+ticepto comer, dormir o hablar. Si está construyendo personalmente el Cuerpo del gólem, el creador puede realizar la construc
+cón y los riruales al mismo tiempo. Perderse un día de riruales, sigtifica el fracaso del proceso y se tiene que volver a empezar desde el
+principio. El dinero invertido se pierde, pero no los PX. El cuerpo
+del gólem puede ser reurilizado, al igual que el laboratorio.
+Completar el ritual consume los PX propios del creador y hace
+necesario lanzar los conjuros el último día. El creador debe lanzar
+ticonjuro personalmente, pero éste puede proceder de fuentes
+euernas, como de rollos de pergamino,
+MÓLEM VIDRIADO
+Lis hermosas vidrieras de un templo o baluarte no sólo indican
+firiqueza, también pueden ser un guardián. Estos hermosos
+constructos están construidos en armonía con la decoración de la
+estructura, para que su presencia no sea detectada, excepto por
+lsintrusos.
+Los gólem vidriados son réplicas de seres humanos planos y bidim
+nsionales, Cuando se mueven producen un sonido tintineate como el producido por delicadas campanitas de cristal.
+Cuando se desplazan por una zona iluminada emiten destellos
+prrpadeantes, ya que la luz que incide sobre ellos revela los colots que lo forman. Los gólem vidriados nunca se comunican en
+brma alguna.
+bate
+wgólem vidriados atacan acuchillando con sus “brazos”, tan afílidos como cristales rotos
+Afilada (Sb): el ataque desgarrador del
+amenaza con un golpe crítico en una tirada de ataque natural
+gólem vidriado
+Inmunidad mágica (Ex): un gólem vidriado es inmune a todos los hechizos, aptitudes sortilegas y efectos sobrenaturales excepto a los siguientes. Un conjuro de estallar normalmente le
+afecta. Un conjuro de remendar le cura 2d6 puntos del daño sufrido. Los ataques sónicos le afectan normalmente
+Habilidades: 'un gólem vidriado recibe un bonificador de aptitud en las pruebas de Esconderse cuando se queda inmóvil en el
+marco de una ventana
+Construcción
+El cuerpo de un gólem vidriado está formado por 50 libras de
+fragmentos de cristal y cuesta 10.000 po crearlo. Ensamblar su
+cuerpo supone tener una prueba de Árte (vidriero) con éxito
+El creador debe ser de nivel 16.” y ser capaz de lanzar conjuros
+arcanos, Completar el ritual consume 200 PX del creador y preci
+sa de los conjuros geas/empeño, deseo limitado y polimorfar cualquier
+GOLEM DE OROPEL
+El gólem de oropel existe para
+cumplir un objetivo, establecido
+desde el momento de su creación. Espera con infinita paciencia a
+ser activado y entonces, se convierte en un terrible instrumento
+de destrucción. Si su objetivo es inalcanzable (por ejemplo, si
+creado para proteger un templo que ya no existe) el gólem de oropel pierde su
+*'ncantamiento por completo Y se convierte en poco más que una estatua.
+El gólem de oropel suele ser forjado con el aspecto de un mi
+notauro. Hasta que se activa, simplemente parece una estatua de
+oropel grande provista de una gran hacha brillante
+Combate
+Un gólem de oropel lucha principalmente con su gran hacha
+Laberinto (St): una vez al día, un gólem de oropel puede lanzar
+un efecto laberinto (nivel lanzador 16.) contra una sola presa, El
+gólem es inmune a los efectos de su propia aptitud de laberinto, al
+igual que a los de su clase, y puede entrar libremente en su propio
+laberinto para rastrear un objetivo.
+Inmunidad mágica (Ex): un golem de oropel es inmune a to
+dos los conjuros, aptitudes sortilegas y efectos sobrenaturales, excepto los siguientes. Un efecto de electricidad lo detiene (como
+el conjuro de ralentizar) durante 3 asaltos, sin tiro de salvació
+Un efecto de fuego rompe cualquier efecto de ralentizar al gólem
+y cura 1 punto de daño por cada 3 puntos de daño que, por el con
+trario, recibiría (por ejemplo, un gólem de oropel alcanzado por
+una bola de fuego lanzada por un mago de 57 nivel, recupera 6 puntos de golpe si el daño toral es de 18). El golem metálico no tiene
+TS contra efectos de fuego.
+Habilidades: “un gólem de oropel es un rastreador incan:
+ble. Gana un bonificador de capacidad +20 en las pruebas de Supervivencia con el objetivo de buscar a un enemigo designado
+por su creador, o en relación con cualquier otro objetivo marcado

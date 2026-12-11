@@ -1,0 +1,96 @@
+Los inquisidores deben vigilar atentamente a los acechadores azote de sombras para asegurarse de que no caen
+en la oscuridad, ya que éstos están dispuestos a utilizar el
+subterfugio para encontrar al mal allá donde se esconda, y la
+sutileza y el sigilo son herramientas de éste. De vez en cuando,
+esta situación ocasiona que los dos brazos de la Orden de la
+iluminación estén en desacuerdo, pero en su conjunto ésta
+permanece celosamente dedicada al bien,
+Casi todos los inquisidores azote de sombras fueron antes
+paladines que adoptaron algunos niveles de pícaro para así
+entender y combatir mejor las sutiles fuerzas del mal. Esta
+inusual combinación de clases proporciona al inquisidor
+una notable capacidad para resistir las manipulaciones de
+criaturas malignas y hacerles frente sin temor. Algunos
+clérigos/pícaros se convierten en inquisidores, sacrificando
+su estudio de la magia divina en aras del perfeccionamiento
+de sus aptitudes de combate.
+Adaptación: los inquisidores azote de sombras pueden
+ser incluidos fácilmente a una campaña como parte de
+una organización menos extremista presentándolos como
+detectives de alineamiento bueno, con sólidas capacidades
+de combate y poderes especiales particulares. Aunque la
+mayoría de personajes marciales tienen dificultades a la hora
+de participar en el trabajo detectivesco o en los encuentros
+sociales, losinquisidores son brillantes en ambos terrenos. Por
+otro lado, con tan sólo quitar el prerrequisito de alineamiento
+de la clase y ponerle un nuevo nombre para que encaje con
+una orden de caballeros neutral o maligna, ésta se convierte
+en una clase de partida más abierta que la de guardia negro.
+Dado de golpe: d10.
+PRERREQUISITOS
+Para poder convertirse en inquisidor azote de sombras, un
+personaje ha de reunir las siguientes características:
+Alineamiento: legal bueno.
+Ataque base: +5.
+Habilidades: Averiguar intenciones 8 rangos, Reunir
+información 4 rangos, Saber (religión) 2 rangos.
+Dotes: Ataque poderoso.
+Especial: rasgo de clase detectar el mal o capacidad para
+lanzar detectar el mal como conjuro divino.
+Especial: rasgo de clase expulsar muertos vivientes.
+Especial: rasgo de clase ataque furtivo.
+HABILIDADES DE CLASE
+Las habilidades de clase del inquisidor azote de sombras
+(y la característica clave de cada una) son Artesanía (In),
+Averiguar intenciones (Sab), Buscar (Int), Concentración
+(Con), Descifrar escritura (Ing), Esconderse (Des), Moverse
+sigilosamente (Des), Nadar (Fue), Oficio (Sab), Reunir
+información (Car), Saber (religión) (Int), Saltar (Fue), Sanar
+(Sab) y Trepar (Fue).
+Puntos de habilidad en cada nivel: 4 + modificador de
+Int.
+ASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio inquisidor
+azote de sombra:
+Competencia con armas y armaduras: los inquisidores
+azote de sombras tienen competencia con todas las armas
+simples y marciales, así como con todas las armaduras y
+escudos (excepto el pavés).
+Convicción absoluta (Ex): si el alineamiento de un inqui:
+sidor azote de sombras cambia de legal bueno por cualquier
+razón, éste no puede adquirir niveles adicionales de esta clase
+de prestigio, si bien no pierde ningún rasgo de clase que ya
+tenga.
+*Traspasarlas sombras (Sh): un inquisidor azote de sombras
+puede gastar uno de los usos diarios que tiene de su aptitud
+de expulsar muertos vivientes para desprender un resplandor
+sagrado. Este brillo ilumina con intensidad en un radio de20'
+más 5 por nivel de clase. La luzestá centrada en él y más alláde
+su límite no proporciona ninguna iluminación. El resplandor
+tiene una duración de 10 minutos por nivel de esta clase.
+Castigo (Sh): una vezal día, un inquisidor azote de sombras
+de 22 nivel o superior puede intentar infligir castigo a una
+criatura que juzgue corrupta con un ataque cuerpo a cuerpo
+normal. Suma su bonificador de Carisma (de tener) a su tirada
+de ataque einflige 1 punto de daño adicional por nivel de clase
+de inquisidor. A diferencia de la aptitud castigar al mal de un
+paladín, un inquisidor se basa en su propio parecer ala horade
+determinar contra qué criaturas utilizar esta aptitud. La manera
+enla que la use ejemplifica su punto de vista respecto al mundo.
+Cuanto más desconfiado e inflexible sea, más probabilidades
+tendrá de sentir que una criatura debe ser fulminada.
+Un inquisidor puede utilizar esta aptitud dos veces al día
+a 6? nivel y tres en el 10%.
+Sigilo sacro (Sb): a partir del 2*nivel, un inquisidor azote
+de sombras puede canalizar parte de su poder de conjuración
+divina para volverse más sigiloso. Para ello, debe perderun
+conjuro divino que tuviera preparado en memoria (0 sacrificar
+un espacio de conjuro potencial para el día silos lanza como
+un hechicero). Obtiene un bonificador sagrado de +4 a hs!
+pruebas de Esconderse y Moverse sigilosamente durante un
+número de minutos igual a su bonificador de Carisma (de
+tener) más el nivel del conjuro así sacrificado.
+A7?nivel, el bonificador aumenta a +8.
+Utilizar esta aptitud es una acción rápida que no provoca
+ataques de oportunidad (consulta Acciones rápidas y acciones
+inmediatas, pág. 137).

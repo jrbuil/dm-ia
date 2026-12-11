@@ -1,0 +1,112 @@
+TABLA 7-30: INTELIGENCIA, SABIDURÍA, CARISMA Y CAPACIDAD
+d% Puntuaciones de caract. mentales Comunica
+01-34 Dos a 12, una a 10 Empatía) Un poder
+35-59 —_Dosa13,una a 10 Empatía! Dos pode
+60-79  Dosa14,unaa10 Voz? Dos pode
+92-97  Dosal6,unaa 10 Voz? Tres pode
+98 Dos a 17, una a 10 Voz, telepatía3* Tres pode
+un poder
+99 Dos a 18, una a 10 Voz, telepatía*5 Tres pode
+dos pode!
+100 Dos a 19, una a 10 Voz, telepatía*5 Cuatro po
+tres pode:
+1 El poseedor siente apremios y a veces emociones procedentes del objeto que |
+2 De igual manera que un personaje, el objeto inteligente habla común más un ¡
+telepáticamente con el portador.
+3 El objeto también puede leer cualquier idioma que sepa hablar.
+4 El objeto puede utilizar el modo de comunicación que desee, con un uso idion
+con el portador.
+5 El objeto puede leer todos los idiomas además de leer magia.
+6 El objeto inteligente puede tener una finalidad especial (y el poder dedicado c
+una combinación es muy rara o demasiado poderosa, simplemente
+cámbiala o ignórala.
+El primer paso para determinar las propiedades de un objeto inteligente aleatorio es determinar sus capacidades generales. Estas se averi-
+¿guan lanzando un d% y consultando la tabla 7-30: Inteligencia, Sabidu-
+,Hía, Carisma y capacidades de un objeto.
+ALINEAMIENTO DE LOS OBJETOS.
+INTELIGENTES
+¡Cualquier objeto con inteligencia tiene alineamiento. Observa que las ar-
+¡mas inteligentes ya tienen alineamiento, bien porque se haya fijado ex-
+Iplícitamente o porque se entienda implícitamente (un arma hecha para
+matar ajenos caóticos difícilmente podría ser caótica; sería legal). Si generas aleatoriamente un arma inteligente, el alineamiento del arma debe
+encajar con cualquier propiedad especial orientada según el alineamiento que tenga (como en el caso de la aptitud especial “sagrada”), , 4
+Cualquier personaje cuyo alineamiento no se corresponda.con.el:
+del objeto (excepto en los casos marcados con los asteriscos en la tabla) /
+obtiene un nivel negativo al coger el objeto. Aunque esto nunca pro-;
+duce una pérdida real de nivel, el nivel negativo permanece durante
+todo el tiempo que se sujete el objeto, y no puede ser evitado de ninguna manera (ni siquiera mediante conjuros de restablecimiento). Este
+nivel negativo es acumulativo con cualesquiera otros penalizadores
+que el objeto pudiera imponer sobre portadores inapropiados. Los objetos con puntuaciones de Ego (consulta más adelante) entre 20 y 29
+confieren dos niveles negativos. Los que tengan un Ego de 30 0 más
+¡confieren 3 niveles negativos.
+ALINEAMIENTO DE UN OBJETO INTELIGENTE
+d% Alineamiento del objeto
+01-05 Caótico bueno
+06-15 Caótico neutral”
+16-20 Caótico maligno
+21-25 Neutral maligno”
+26-30 Legal maligno
+31-55 Legal bueno
+56-60 Legal neutral*
+61-80 Neutral bueno*
+1* El objeto también puede ser usado por un personaje cuyo alineamiento se
+| corresponda. con la parte no neutral del alineamiento del objeto (en otras
+palabras: caótico, maligno, bueno o legal). Así, cualquier personaje caótico
+(CB, CN,.CM) puede usar un objeto con alineamiento caótico neutral.
+ES DE UN OBJETO
+ción Capacidades Sentidos Modif. al precio base
+menor Visión 30' y oído +1.000 po
+res menores Visión 60' y. oído +2.000 po
+res menores Visión 120' y oído +4.000 po
+res menores Visión en la oscuridad 30' y oído +5.000 po
+res menores Visión en la oscuridad 60' y oído +6.000 po
+res menores y Visión en la oscuridad 120' y oído +9.000 po
+mayor?
+res menores y Visión en la oscuridad 120", +12.000 po
+es mayores! sentido ciego y oído
+deres menores y Visión en la oscuridad 120', +15,000. po
+es mayores? sentido ciego y oído
+e animan, o no, a seguir ciertos cursos de acción,
+diorma por cada punto en el bonificador de Inteligencia. Puede comunicarse
+tático igual al de cualquier objeto parlante. Puede comunicarse telepáticamente
+orrespondiente) en vez de un poder mayor, si es apropiado.
+IDIOMAS HABLADOS POR UN OBJETO
+Al igual que un personaje, un objeto inteligente habla común más un
+idioma por cada punto que tenga en el bonificador de Inteligencia. Escoge los idiomas apropiados, teniendo en cuenta el origen y finalidad de un
+objeto. Por ejemplo, un arma inteligente drow hablaría probablemente |
+élfico y un arma sagrada podría hablar celestial,
+APTITUDES DE.LOS OBJETOS INTELIGENTES |
+La tabla 7-30 determina cuántos poderes menores y mayores tiene un;
+objeto inteligente. Para encontrar los poderes específicos del objeto, elige ,
+o tira en la tabla apropiada de entre las siguientes.
+PODERES MENORES DE LOS OBJETOS INTELIGENTES
+d% Poder menor Modificador al precio base
+01-04 El objeto puede bendecir a sus aliados 3/día +1.000 po
+06-10 El objeto puede usar fuego feérico 3 /día +1.100 po
+11-13 El objeto puede lanzar imagen menor 1/día +2.200 po
+14-20 El objeto tiene reloj de.la muerte activo continuamente  +2.700 po
+21-25 El objeto puede usar detectar magia a voluntad +3.600 po
+26-31... El objeto tiene 10 rangos.en. Intimidar +5.000 po
+32-33 El objeto tiene 10 rangos en Descifrar escritura +5.000 po
+34-36... El objeto tiene 10 rangos en. Saber (elige categoría)  +5.000 po
+37-40 - El objeto tiene 10 rangos en Buscar +5.000 po
+41-45 El objeto tiene 10 rangos en Avistar +5.000 po
+46-50 El objeto tiene 10 rangos en Escuchar +5.000 po
+51-54 El objeto tiene 10 rangos en +5.000 po
+Conocimiento de conjuros
+55-60 El objeto tiene 10 rangos en Averiguar intenciones +5.000 po
+61-66 El objeto tiene 10 rangos en Engañar +5.000 po
+67-72 El objeto tiene 10 rangos en Diplomacia +5.000 po
+73-77. El objeto puede lanzar imagen mayor 1/día +5.400 po
+78-80 El objeto puede lanzar oscuridad 3 /día +6.500 po
+81-3.. El objeto puede usar inmovilizar persona +6,500 po
+sobre un enemigo 3/día
+84-86 El objeto puede activar zona de verdad 3 /día +6.500 po,
+87-89 _El objeto puede usar atontar monstruo 3 /día +6,500 po
+90-95 El objeto puede usar localizar objeto 3/día +6.500 po. .,
+96-100 El objeto puede curar heridas +6,500 po...
+moderadas (2d8+3) sobre el portador 3/día
+Todos los poderes funcionan cuando el objeto quiere, aunque los obje-
+.tosinteligentes suelen seguir los. deseos de su poseedor. Activar un po-
+¡der o concentrarse sobre uno activo es una acción estándar que realiza
+¿el objeto,

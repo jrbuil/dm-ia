@@ -1,0 +1,78 @@
+! Esqueleto de troll Esqueleto de quimera
+] Muerto viviente Grande Muerto viviente Grande
+Iniciativa: +7 +6
+Velocidad: 30' (6 casillas) 30' (6 casillas)
+| toque 12, desprevenido 11 toque 11, desprevenido 11
+Ataque completo: 2 garras +8 c/c (1d6+6) y mordisco +3 mordisco +7 c/c (2d6+4) y mordis
+Espacio/Alcance: 10/10' 10/5
+Ataques especiales:  — —
+Cualidades especiales: inmunidad al frío, rasgos de muerto inmunidad al frío, rasgos de muer
+viviente, RD 5/contundente, visión en viviente, RD 5/contundente, visió
+la oscuridad hasta 60' la oscuridad hasta 60'
+Salvaciones: Fort +2, Ref +5, Vol +5 Fort +3, Ref +5, Vol +6
+Características: Fue 23, Des 16, Con —, Fue 19, Des 15, Con—,
+Habilidades: — —
+Dotes: Iniciativa mejorada Iniciativa mejorada
+Entorno: montañas frías colinas templadas
+Organización: cualquiera cualquiera
+Valor de desafío: 3 +
+'SOro: ninguno ninguno
+Alineamiento: neutral maligno (siempre) neutral maligno (siempre)
+| Ajuste de nivel: — —
+Esqueleto de megarraptor avanzado Esqueleto de gigante de las nube:
+Muerto viviente Enorme Muerto viviente Enorme
+Iniciativa: +7 +6
+Velocidad: 60' (12 casillas) SO' (10 casillas)
+toque 11, desprevenido 11 toque 10, desprevenido 11
+Ataque: espolones +9 c/c (2d8+5) maza de armas Gargantuesca +18
+o roca +8 a distancia (2d8+12)
+Ataque completo: espolones +9 c/c (2d8+5) y 2 garras +4 c/c maza de armas Gargantuesca +18/
+o roca +8 a distancia (2d8+12)
+Espacio/Alcance: 15/10 15/15
+Ataques especiales:  — —
+¡Cualidades especiales: inmunidad al frío, rasgos de muerto arma descomunal, inmunidad al f
+L viviente, RD 5/contundente, visión en rasgos de muerto viviente, RD 5/
+la oscuridad hasta 60' contundente, visión en la oscurid:
+Salvaciones: Fort +4, Ref +7, Vol +8 Fort +5, Re£+7, Vol +10
+Características: Fue 21, Des 17, Con-—, Fue 35, Des 15, Con—,
+Habilidades: — —
+Dotes: Iniciativa mejorada Iniciativa mejorada
+Entorno: bosques cálidos montañas templadas
+Drganización: cualquiera cualquiera
+Valor de desafío: 6 il
+Tesoro: ninguno ninguno
+Alineamiento: neutral maligno (siempre) neutral maligno (siempre)
+Avance: 13-16 DG (Enorme); —
+17-20 DG (Gargantuesco)
+Ajuste de nivel: = a
+Esqueleto de ettin
+Muerto viviente Grande
+40' (8 casillas)
+desprevenido 11
+maza de armas +10 c/c (2d6+6) o garra
++10.c/c o jabalina +4 a distancia (1d8+6)
++4) garras +10 c/c o 2 jabalinas +4 a distancia
+to combate con dos armas superior,
+men inmunidad al frío, rasgos de muerto
+viviente, RD 5/contundente, visión en la
+oscuridad hasta 60'
+Iniciativa mejorada
+colinas frías
+cualquiera
+ninguno
+neutral maligno (siempre)
+5 Esqueleto de dragón rojo joven adulto
+Muerto viviente Enorme (fuego)
+40' (8 casillas)
+; 12 (2 tamaño, +1 Des, +3 natural), toque
+9, desprevenido 11
+coletazo (2d6+15)
+río, inmunidad al frío y al fuego, rasgos de
+muerto viviente, RD 5/contundente,
+id visión en la oscuridad hasta 60'
+Iniciativa mejorada
+montañas cálidas
+cualquiera
+ninguno
+neutral maligno (siempre)
+20 DG (Enorme)

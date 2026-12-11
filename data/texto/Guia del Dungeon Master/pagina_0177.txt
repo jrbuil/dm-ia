@@ -1,0 +1,102 @@
++ Cambiar su lista de sortilegios para que esté constituida por conjuros
+que sólo tengan que ver con muertos vivientes o por aquellos que se
+usen para el subterfugio y la furtividad,.
++ En3" nivel, darle la aptitud del paladín de castigar el mal, utilizable
+sólo contra muertos vivientes. ]
+Ahora la clase es un acechador de muertos vivientes, un personaje si-/
+| giloso experto en rastrear y aniquilar seres de este tipo. )
+Este método de mezclar e intercambiar aptitudes de clases diferentes |
+| es el mejor método y deberías utilizarlo cuando quieras crear una clase]
+¿completamente nueva. ; de dal
+Las clases de prestigio ofrecen una nueva forma de hacerse multiclase. A
+diferencia de las clases básicas que se encuentran en el Manual del jugador,
+los personajes deben poseer ciertos requisitos antes de poder adoptar el
+¿primer nivel de una clase de prestigio. Las reglas de subida de nivel (con-
+¡sulta el Manual del jugador) se aplican a este sistema, y escoger una clase es |
+| siempre el primer paso para subir, Si un personaje no reúne los requisitos |
+' de una clase de prestigio antes de dar ese primer paso, no podrá adoptar;
+el primer nivel de dicha clase. 1
+Por ejemplo, los requisitos para convertirse en asesino son: cualquier alineamiento malvado, 8 rangos en Moverse sigilosamente, 8 rangos en Esconderse, 4 rangos en Disfrazarse y, además, el candidato debe matar a alguien sin más razón que para unirse a los asesinos. Cualquier pícaro es
+capaz de contar con las habilidades que se piden en 5* nivel (consulta la ta-
+| bla 3-2: experiencia y beneficios dependientes del nivel, en el Manual del
+| jugador, para conocer los rangos máximos en las habilidades de clase).
+| Cuando el pícaro gane suficientes puntos de experiencia para alcanzar 6.
+| nivel, podrá adoptar su primer nivel como asesino.
+| Lasclases de prestigio son totalmente opcionales y siempre están sometidas
+| ala aprobación del DM. Se te anima a que, desde tu papel como DM, limitesen
+¿gran medida las clases de prestigio disponibles en tu campaña. Obviamente, las
+| clases de prestigio de ejemplo no son definitivas, ni abarcan todas las posibilidades; de hecho, puede que ni siquiera encajen con tu campaña, ya que las que
+mejor se adaptarán a ella serán las que tú mismo crees a tu propio gusto,
+Definición de los términos ' )
+Estas son las definiciones de algunos términos que se emplean en este
+apartado:
+Clase base: una de las once clases descritas en el Manual del jugador,
+Nivel de lanzador: generalmente, para una clase lanzadora de conjuros es igual al número de niveles de clase (consultar más adelante). Algunas clases de prestigio añaden niveles de lanzador a una clase existente.
+Nivel de personaje: el nivel total del personaje, que se obtiene sumando todos los niveles de clase que posea. Por ejemplo, un personaje
+con tres niveles como guerrero y otros tres como pícaro, tendrá seis nive-
+¿les de personaje. E
+Nivel de clase: el nivel de un personaje. en una clase determinada. Para
+llos personajes que sólo poseen niveles en una clase, el nivel de clase y el de
+| personaje son el mismo.
+ARCHIMAGO z
+La más elevada de las artes es la magia (es frecuente referirse a ella como
+“el Arte”). Sus practicantes más avanzados suelen ser archimagos, personajes que manipulan los sortilegios de formas que escapan al alcance de
+otros lanzadores de conjuros, El archimago adquiere extraños poderes y la
+aptitud de alterar los sortilegios de forma sorprendente, pero para poder
+TABLA 6—T: EL ARCHIMAGO
+¡Nivel Ataque Salv. Salv. Salv.
+de clase base _ Fort Ref Vol.
+dominar estos secretos ha de sacrificar parte de su capacidad conjuradora.,
+La mayor parte de los archimagos son exclusivamente magos o hechi-|
+ceros, y.no es habitual que sean multiclase, pues prefieren concentrarse.
+en perfeccionar sus habilidades arcanas. pr
+| Los archimagos PNJ de zonas urbanas ostentan posiciones de poder
+Len gremios donde la magia juega un importante papel. Su búsqueda de la
+| perfección arcana y su conocimiento de la alta magia los sitúan por enci-
+| ma de la mayor parte de sus colegas. Existen archimagos que prefieren recorrer una senda más solitaria y suelen alejarse de la sociedad para estu-,
+_¡diaren tranquilidad, E EE
+Dado de golpe: d4, Bn E ]
+Prerrequisitos Le,
+Para convertirse en archimago, un personaje ha de reunir las siguientes,
+características: — Ut
+Habilidades: Conocimiento de conjuros 15 rangos, Saber (arcano) 15
+Tangos. ts
+| _ Dotes: Soltura con una escuela de magia (en dos de ellas), Soltura con;
+una habilidad (Conocimiento de conjuros). /
+Lanzamiento de conjuros: aptitud para lanzar conjuros arcanos de
+72 nivel, conocimiento de conjuros de nivel 50 superior, pertenecientes ;
+5 escuelas como mínimo. AAA An
+Habilidades de clase Arne |
+Las habilidades de clase del archimago (y la característica clave de cada
+una) son; Artesanía (alquimia) (Int), Buscar (Int), Concentración (Con),
+Conocimiento de conjuros (Int), Oficio (Sab) y Saber (rodas las habilida-/
+_¡des escogidas individualmente) (Int). Consulta el capítulo 4 del Manual.
+. del jugador para las descripciones de las habilidades... ]
+Puntos de habilidad en cada nivel: 2 + modificador de Int.
+Rasgos de clase. ade
+Estos son los rasgos de la clase de prestigio archimago. zz 4
+Competencia con armas y armaduras: los archimagos no adquieren ninguna competencia con armas ni armaduras. ES
+Conjuros diarios: cuando adquiere un nuevo nivel de archimago, el
+personaje obtiene nuevos conjuros diarios (y conjuros conocidos, si es aplicable) como si también hubiera adquirido un nivel en una clase lanzadora
+' de conjuros arcanos en la que pudiese lanzar sortilegios de 7. nivel antes de
+adquirir niveles en la clase de prestigio, Sin embargo, no ganará ningún otro
+¿beneficio que un personaje de esa clase pudiera obtener (nuevas dotes metamágicas o de creación de objetos, etc.). Sin personaje pertenecía a más de
+una clase lanzadora de conjuros arcanos en la que pudiese lanzar sortilegios
+de 72 nivel antes de convertirse en archimago, debe decidir a cuál de ellas
+añade cada nivel de archimago, a efectos de determinar sus conjuros diarios.
+Grandes arcanos: un archimago aprende secretos desconocidos para
+los hechiceros y magos menores. Eliminando permanentemente uno de
+sus espacios de conjuro (que no puede ser de un nivel superior al del con:
+juro de nivel más alto que pueda lanzar), adquiere la posibilidad de elegir
+una aptitud especial de entre las que se describen a continuación. Por
+ejemplo, un. mago de 15; nivel puede lanzar normalmente dos conjuros |
+de 7? nivel al día (los sortilegios adicionales por especialización o una alta Inteligencia pueden elevar esta cifra). Un mago de 13? nivel/archimago de 2? que elija la aptitud de alcance arcano pierde un conjuro de7?nivel, con lo cual, tan sólo podrá ejecutar un sortilegio de 7* nivel al día (sin
+contar sus conjuros adicionales). )
+Un archimago puede optar por eliminar un espacio de conjuro de ni- |
+vel superior al que se necesita para adquirir un gran arcano determinado, |
+Especial Conjuros diarios. E
+Gran arcano +1 nivel a una clase lanzadora de conjuros arcanos existente,
+Gran arcano ————+ nivel a una clase lanzadora de conjuros arcanos existente |
+Gran arcano +1 nivel a una clase lanzadora de conjuros arcanos existente
+(Gran árcano————+] nivel a una clase lanzadora de conjuros arcanos existente
+Gran arcano +1 nivel a una clase lanzadora de conjuros arcanos existente

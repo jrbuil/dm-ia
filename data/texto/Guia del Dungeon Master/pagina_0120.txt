@@ -1,0 +1,76 @@
+ABLA 4-17: PN] GUERRERO
+¿ Cuerpo Pts
+Nivel pg CA a cuerpo A distancia F/R/V
+cador de Fue +4), 12 flechas normales, 5 flechas +3, 10 flechas de hierro frío,
+15 flechas argentadas, 10 flechas adamantita, botas de zancadas y brincos, capa élfica, ojos de águila, guantes de Destreza. +2, brazaletes menores de la arquería,
+presea de Sabiduría +2, carcaj de Ehlonna.
+PNJ GUERRERO
+¡Puntuaciones de característica iniciales: Fue 15, Des 13, Con 14,
+| Puntuaciones de característica incrementadas: 4;, Fue 16; 8”, Fue
+Ejemplo de PNJ guerrero de 5. nivel: gran trasgo Gue 5; VD 5; humanoide mediano (trasgoide); DG 5d10+15; pg 47; Inic +6; Vel 20; CA 21,
+toque 11, desprevenido 20; Atq base +5; Prs +8; Atq +10 cuerpo a cuerpo
+(1d10+5/19-20, espada bastarda de gran calidad) o +8.a distancia
+(1d8+3/X3, arco largo compuesto de gran calidad [bonificador de Fue +3]);
+Atq completo +10 cuerpo a cuerpo (1d10+5/19-20, espada bastarda de
+¡gran calidad) o +8 a distancia (1d8+3/%3, arco largo compuesto de gran ca-
+¡lidad [bonificador de Fue +3]); AE -; CE visión en la oscuridad 60 AL LM;
+|. Habilidades y dotes: Mov. sigilos. —1, Saltar +3, Trepar +1; Ataque poderoso,
+Competencia con. arma exótica (espada bastarda), Especialización en armas
+¡(espada bastarda), Iniciativa mejorada, Soltura con un arma (espada bastarda). .
+Pertenencias: armadura completa, escudo pesado de acero, espada bastarda..
+de gran calidad, arco largo compuesto de gran calidad (bonificador de Fue ;
+.habilidad/
+Dotes Equipo
+8/2 armadura laminada, escudo pesado de acero, cuerpo a cuerpo dgc, a
+distancia normal, 350 po
+10/3 armadura de placas y mallas, escudo pesado de acero, cuerpo a cuerpo
+dgc, a distancia dgc,.750 po
+12/4 armadura completa, escudo pesado de acero, cuerpo a cuerpo dgc, a
+distancia dgc, 350 po
+14/5 como en 3.“ nivel, excepto 1.150 po
+18/7 armadura completa +1, escudo pesado de acero, cuerpo a cuerpo dgc, a
+distancia dgc, 2.300 po
+20/7 armadura completa +1, escudo pesado de acero, cuerpo a cuerpo +1, a
+distancia dgc, 2.900 po
+22/8 armadura completa +1, escudo pesado de acero +1, cuerpo a cuerpo +1,.a
+distancia dgc, 4,900 po
+24/9 armadura completa +1, escudo pesado de acero +1, cuerpo a cuerpo +1, a
+distancia +1, 4.500 po
+26/10. armadura completa +2, escudo pesado de acero +1, cuerpo a cuerpo +1, a
+distancia +1, 5.500 po
+28/10 armadura completa +2, escudo pesado de acero +1, anillo de protección +1,
+cuerpo a cuerpo +1, a distancia +1, 8.500 po
+30/12 armadura completa +2, escudo pesado de acero +1, anillo +1, cuerpo a
+cuerpo +2, a distancia +1, 9.500 po
+34/13 armadura completa +2, escudo pesado de acero +1, amuleto de armadura
+natural +2, anillo +7, cuerpo a cuerpo +2, a distancia +1, 20.500 po
+36/14 armadura completa +2, escudo pesado de acero +2, amuleto +2, anillo +1,
+cuerpo a cuerpo +3, a distancia +1, 21.500 po
+38/15 armadura completa +2, escudo pesado de acero +3, amuleto +2, anillo +2,
+cuerpo a cuerpo +3, a distancia +2, 27.500 po
+40/15 armadura completa +3, escudo pesado de acero +3, amuleto +2, anillo +2,
+cuerpo a cuerpo +3, a distancia +2, 47.500 po
+42/17 armadura completa +4, escudo pesado de acero +3, amuleto +2, anillo +2,
+cuerpo a cuerpo +4, a distancia +2, 56.500 po
+44/17 armadura completa +4, escudo pesado de acero +3, amuleto +2, anillo +2,
+cuerpo a cuerpo +4, a distancia +2, cinturón de fuerza de gigante +6, piedra
+Joun rosa, 52.500 po
+46/18 armadura completa +4, escudo pesado de.acero +3, amuleto +2, anillo +4,
+cuerpo a cuerpo +4, a distancia. +2, cinturón +6, piedra loun rosa, 78.500 po
++3), 10 flechas normales, 10 flechas de hierro frío, 10 flechas argentadas, capa
+de resistencia +1, poción de resistencia de oso, poción de curar heridas moderadas.
+Ejemplo de PNJ guerrero de 15; nivel: gran trasgo Gue 15; VD 15;
+humanoide mediano (trasgoide); DG 15d10+45; pg 132; Inic +6; Vel 20;
+CA 28, toque 12, desprevenido 27; Atq base +15; Prs +19; Atq +23 cuerpo
+20/X3, arco largo compuesto +1 [bonificador de Fue +4]); Atq completo
+Fue +4)); AE +; CE yisión en la oscuridad 60', AL LM; TS Fort +14, Ref +9,
+Habilidades y.dotes: Intimidar +5, Moverse sigilosamente +1, Saltar +8,
+Trepar +10; Ataque poderoso, Competencia con arma exótica (espada bastarda), Crítico mejorado (arco largo compuesto), Crítico mejorado (espada bastarda), Disparo a bocajarro, Disparo preciso, Especialización en armas (arco largo compuesto), Especialización en armas (espada bastarda),
+Esquiva, Gran hendedura, Hendedura, Iniciativa mejorada, Soltura con
+¿un arma (arco largo compuesto), Solrura con un arma (espada bastarda)...
+Pertenencias: armadura completa +2, escudo pesado de acero +2, amuleto de
+armadura natural +2, anillo de protección +1, espada bastarda +3, arco largo
+compuesto +1 (bonificador de Fue +4), 15 flechas normales, 5 flechas de
+ladamantita, 5 flechas de hierro frío, 10 flechas argentadas, 15 flechas +2,
+¡carcaj de Ehlonna, botas de velocidad, capa de resistencia +2, poción de resistencia
+de oso, poción de curar heridas moderadas, poción de heroísmo.

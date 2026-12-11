@@ -1,0 +1,108 @@
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 40' (8 casillas), Ec 10, Tr 20'
+CA: 18 (natural +8, Destreza +1, tamaño 1), toc
+desprevenido 17
+Ataque base/Presa: +6/+16
+Ataque: golpetazo +11 c/c (1d8+9)
+Ataque completo: golpetazo +11 c/c (1d8+9)
+Frente/Alcance: 10/10'
+Ataques especiales: provocar avalancha,
+trasmutar roca en barro
+Cualidades especiales: inmunidad al
+daño contundente, visión a todo
+alrededor, visión en la penumbra,
+visión en la oscuridad 120'
+Salvaciones: Fort +12, Ref +6,
+Vol +3
+Características: Fue 22, Des
+Car 11
+Habilidades: Avistar+10,  ”
+Buscar +1, Esconderse
+Dotes: Ataque poderoso,
+Embestida mejorada,
+Gran fortaleza
+Entorno: montañas frías
+Organización: solitario,
+pareja o enterramiento
+Valor de desafío: 5
+Tesoro: no j 5
+Alineamiento: siempre neutral Ñ
+(Enorme)
+Ajuste de nivel: —
+Un gran pedrusco sobre la pendiente rocosa
+encuentra ante ti, extiende un largo tentáculo
+El pedrusco se mueve de repente, enviando un 1
+y escombros hacia ti.
+Los despeñadores son criaturas extrañas y peligri
+las pendientes rocosas de las grandes montañas. Sc
+utilizan su habilidad para causar avalanchas y en:
+potenciales, permitiéndoles alimentarse cuan
+Aunque son peligrosos de cazar, los despeñador:
+por las razas que habitan en las montañas como pr
+carne, aunque matar a un despeñador es una tare
+razas incluso “pastorean” a despeñadores manteni
+ras donde sus temibles habilidades no pueden ca
+Para un viajero fortuito, un despeñador se as
+peñasco de la misma coloración y textura que e
+dante. Ocasionalmente extiende su único ojo,
+final de un tentáculo, para escrutar los alredec
+ñador pasa la mayor parte de su tiempo inm«
+desplazarse con una velocidad asombrosa con su
+parecidas a las de los cangrejos.
+Un despeñador mide 6' de alto y pesa 4001b, L
+hablan un térraro rudimentario.
+ÑADOR COMBATE
+Aunque no son especialmente inteligentes, los despeñadores son
+tremendamente astutos y utilizan su profundo conocimiento de
+los terrenos montañosos para obtener ventaja. La táctica predilecta
+de un despeñador es esconderse en una ladera rocosa por encima
+jue 10, de un sendero o camino, utilizando su habilidad para provocar
+avalanchas y enviar una riada de rocas sobre su presa. También
+embiste a sus oponentes, empujándolos hacia
+acantilados y despeñaderos para que mueran
+estrellados contra las rocas de abajo.
+> e Utilizará su aptitud de transmutar
+E roca en barro contra oponentes que
+no se vean afectados por una avalancha. Si está perdiendo ún combate, un despeñador utilizará su
+capacidad de provocar avalanchas y “cabalgará” sobre las
+rocas hacia abajo hasta lugar
+seguro. Al serinmune al daño
+contundente, no corré riesgo
+alguno al utilizar esta táctica.
+Provocar avalancha (Sb):
+tres veces al día, un despeñador
+puede emitir un sonido grave
+y retumbante que provoca
+avalanchas. Esta avalancha
+se origina a menos de 30' del
+despeñador y debe tener lugar
+en terrenos que tengan tanto
+rocas sueltas como una pendiente
+significativa (a discreción del DM).
+La avalancha desciende por una
+pendiente de 45% a una velocidad de 30'
+por asalto (más lentamente en una pendiente menos inclinada, más rápido en un
+O ES pendiente más inclinada). Se dispersa en
+y un cono, infligiendo 2dé puntos de daño a cualquiera que coja en su camino (CD 15 Reflejos mitad).
+Despeñador Las criaturas que fallen esta salvación deben realizar
+que se un TS de Reflejos CD 20 o quedarán enterradas bajo
+con un solo ojo. las rocas. Los personajes enterrados sufren 1dé puntos de daño no
+orrente de rocas Lera por minuto. Si un personaje enterrado cae inconsciente, debe
+realizar una prueba de Constitución o sufrirá 1dé puntos de daño
+sas que viven en letal cada minuto posterior hasta que sea liberada o muera.
+In carroñeros que Trasmutar roca en barro (St): una vez al día, un despeñador
+rerrar a las presas puede utilizar transmutar roca en barro igual que el conjuro del
+do les apetezca. mismo nombre. Nivel de lanzador 90.
+"s son apreciados Visión todo alrededor (Ex): un despeñador está excepcioincipal fuente de nalmente alerta y prevenido, lo que le confiere un bonificador
+a ardua. Algunas racial de +4 a las pruebas de Avistar y Buscar. Un despeñador
+éndoles en llanu- nunca puede ser flanqueado.
+¡sar daño alguno. Habilidades: un despeñador posee un bonificador racial
+emeja a un gran +8 alas pruebas de Trepar y siempre puede elegir 10 en dichas
+l terreno circun- pruebas, incluso si está amenazado o apresurado. “Un despeñael cual reposa al dorobtiene un bonificador racial +4 a las pruebas de Esconderse
+lores. Un despe- cuando se encuentra en áreas de terreno rocoso o montañoso.
+vil, pero puede SS
+sestrechas patas LOS DESPENADORES EN EBERRON
+Se puede encontrar más fácilmente a los despeñadores en las
+os despeñadores montañas al noroeste de los confines de Eldeen, aunque se sabe
+que especimenes más grandes habitan en los baluartes de Mror.

@@ -1,0 +1,102 @@
+daño a un objetivo de su tamaño o menor sobre el que se abalanza
+durante una carga, puede realizar un intento gratuito de derribo sin
+provocar ataques de oportunidad. Si el desgarracarne gana la prueba
+enfrentada de derribo, puede hacer inmediatamente una prueba de
+presa. Si tiene éxito, se considera al oponente apresado y derribado en
+el suelo debajo del desgarracarne. Cada asalto posterior, el desgarracarne puede infligir automáticamente daño por garra y desgarro si
+realiza con éxito una prueba de presa contra el oponente derribado.
+Si un desgarracarne falla la prueba enfrentada de derribo, no
+puede ser derribado como respuesta a su intento. Si derriba con
+éxito a su oponente pero falla la subsiguiente prueba de presa,
+el oponente aun se encuentra tendido en la casilla del desgarracarne, pero no esta apresado o derribado.
+Veneno (Ex): herida, Fortaleza CD 14, daño inicial y secundario 1d6 Destreza. La CD de la salvación esta basada en la Constitución.
+Desgarro (Ex): bonificador de ataque +2 cuerpo a cuerpo,
+Habilidades: los desgarracarne poseen un bonificador racial
++8 a las pruebas de Esconderse y un bonificador racial +6 a las
+pruebas de Saltar. *El bonificador de esconderse aumenta hasta
++10 en las zonas boscosas.
+LOS DESGARRACARNE COMO
+COMPANEROS ANIMALES
+Los druidas de 4* nivel o mayor pueden elegir como compañero
+animal a un desgarracarne. Aplica al druida un ajuste de nivel -3
+a efectos de determinar las características y aptitudes especiales
+del compañero.
+DINOSAURIO
+____ ESCUPIDOR ENGANOSO
+Animal Pequeño
+Dado de golpe: 2d8+2 (11 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 18 (natural +2, Destreza +5, tamaño +1), toque 16,
+desprevenido 18
+Ataque base/Presa: +1/-4
+Ataque: picotazo +7 c/c (1d4-1)
+Ataque completo: picotazo +7 c/c (1d4-1)
+Frente/Alcance: 5/5
+Ataques especiales: rociada de veneno
+Cualidades especiales: esquiva asombrosa, olfato, visión en la
+oscuridad 60 visión en la penumbra
+Tiros de salvación: Fort +4, Ref +8, Vol +3
+Características: Fue 9, Des 21, Con 13, Int 2, Sab 16, Car 14
+Habilidades: Avistar +5, Escuchar +5, Esconderse +9*, Juego
+de manos +10, Moverse sigilosamente +5*, Saltar +24
+Dotes: Correr, Movilidad*, Soltura con un arma*
+Entorno: bosques cálidos
+Organización: solitario o manada (4-16)
+Valor de desafío: 1
+Tesoro: estándar
+Alineamiento: siempre neutral
+Avance: 3-6 DG (Pequeño); 5-8 DG (Mediano)
+Ajuste de nivel: —
+Esta criatura reptiliana bípeda tiene un cuerpo delgado y una
+cola similar a un látigo. Más pequeño que un mediano, posee
+un par de manos hábiles, un pico afilado y unos grandes ojos
+absolutamente negros.
+No todos los dinosaurios son gigantescas bestias que hacen
+retumbar el suelo a su paso. El escupidor engañoso se basa en su |
+pequeño tamaño y en su agilidad natural para sobrevivir bajo'la
+atención de sus primos mayores. Se le puede encontrar en cualquier lugar donde viven otros dinosaurios y son una molestia
+para todas las criaturas con las que se encuentran.
+Los escupidores engañosos son ladrones naturales, devorando los huevos que hurtan de los nidos de otras especies. Sin
+embargo, se confunden fácilmente con los objetos manufacturados, tomándolos erróneamente por huevos de formas extrañas.
+Los viajeros deben tener cuidado con su tendencia a hurtar en los
+campamentos y robar mochilas, libros de conjuros y otros 'objetos de tamaño similar. Portan esos objetos hacia la jungla, hasta
+una distancia segura, antes de intentar desgarrarlos para obtener
+la preciada yema alimenticia que creen dentro. Muchos aventureros encuentran sus posesiones hechas trizas para cuando son
+capaces de recuperarlas de un perplejo escupidor.
+En las tierras donde los humanos y los dinosaurios viven
+juntos, los escupidores engañosos son considerados una desafortunada necesidad. Aunque las criaturas se marchan con objetos
+que no están vigilados, aquellos que conocen las vías de los ciclos
+naturales se dan cuenta de la importancia del modesto escupidor
+engañoso. Al devorar los huevos de dinosaurios mayores, evitan
+que esas criaturas se reproduzcan demasiado y acaben con el
+entorno. En algunas culturas, el escupidor engañoso incluso
+es considerado como un símbolo de equilibrio y armonía con
+la naturaleza. Cualquiera que sea descubierto dañando a uno
+de esos pequeños dinosaurios en una de estas sociedades se
+encuentra rápidamente en el lado equivocado de un difícil malentendido cultural.
+Un escupidor engañoso mide menos de 3' y pesa unas 30 lb.
+COMBATE
+Un escupidor engañoso no tiene interés alguno en luchar contra
+otras criaturas, sino que confía solamente en su sigilo para
+adquirir comida. Huye si es descubierto, ya sea para encontrar un
+lugar donde esconderse o simplemente para correr lo más rápido
+que pueda con sus ganancias conseguidas de mala manera. Si es
+acorralado, intenta cegar a sus perseguidores con su veneno y
+escapar. Un escupidor engañoso atacará con su pico solamente
+como último recurso. Cuando son grandes grupos son un poco
+más valientes, a veces descendiendo hacia un campamento o
+nido y llevándose todo lo que pueden.
+Rociada de veneno (Ex): cuando es amenazado, un escupidor
+engañoso escupe un veneno corrosivo en un cono de 15' desde
+su boca. Contacto; Fortaleza CD 12; daño inicial ceguera 2d4
+minutos; daño secundario 1d4 Con. El escupidor puede utilizar
+la rociada de veneno cada 1d4 asaltos. Los escupidores engañosos
+huirán de los oponentes cegados si pueden. La CD de la salvación
+se basa en la Constitución.
+Esquiva asombrosa (Ex): un escupidor está acostumbrado a
+apartarse del camino de otros dinosaurios mayores. Posee la habilidad de reaccionar ante el peligro antes de que sus sentidos lo hayan
+detectado. Conserva su bonificador de Destreza a la CA incluso si
+es cogido desprevenido o golpeado por un enemigo invisible.
+Habilidades: un escupidor engañoso tiene un bonificador
+racial +2 a las pruebas de Avistar y Escuchar. *Obtiene un bonificador racial +2 a las pruebas de Esconderse y Moverse sigilosamente cuando se encuentra en terrenos boscosos.

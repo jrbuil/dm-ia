@@ -1,0 +1,120 @@
+Velocidad: 40' (8 casillas)
+CA: 13 (+1 Des, +2 natural), toque 11, desprevenido 12
+Ataque base/presa: +1/+2
+Ataque: pezuña 3 c/c* (1d3*)
+Ataque completo: 2 pezuñas -3 c/c* (1d3*)
+Espacio/Alcance: 5'/5'
+¡Ataques especiales: -
+¡Cualidades especiales: olfato, visión en la penumbra
+¡Salvaciones: Fort +4, Ref +4, Vol +0
+Características: Fue 13, Des 13, Con 12, Int 2, Sab 11, Car 4
+Habilidades: Avistar +5, Escuchar +5
+¿Dotes: Aguante
+Entorno: llanuras templadas
+Organización: solitario
+Valor de desafío: 1/4
+Avance: —
+Ajuste de nivel: —
+Las estadísticas que te presentamos aquí describen a un poni pequeño,..
+¡de unos S' de alto hasta la cruz. Por lo demás, los ponis son similares a los
+caballos ligeros y no pueden combatir cuando llevan a un jinete.
+Combate
+Normalmente un poni que no esté entrenado para la guerra no utilizará
+sus pezuñas o cascos para atacar. Trataremos su ataque de pezuñas como
+un ataque secundario y sumaremos solamente la mitad del bonificador de
+¿Fuerza del poni al daño.
+Carga transportable: para un poni, la carga ligera llega hasta las 75 lb,
+la media va de 76 a 150; y la pesada, de 151 a 225. El poni puede arrastrar
+PONI DE GUERRA
+Animal Mediano
+¡Dados de golpe: 2d8+4 (11 pg)
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 13 (+1 Des, +2 natural), toque 11, desprevenido 12
+Ataque base/presa: +1/+3
+Ataque: pezuña +3 c/c (1d3+2)
+Ataque completo: 2 pezuñas +3 c/c (1d3+2)
+Espacio/Alcance: 5/5
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Re£+4, Vol +0
+Características: Fue 15, Des 13, Con 14, Int 2, Sab 11, Car 4
+Habilidades: Avistar +5, Escuchar +5
+Dotes: Aguante
+Entorno: llanuras templadas
+Organización: domesticado
+¿Valor de desafío: 1/2
+Avance: —
+Ajuste de nivel: —
+Los ponis de guerra se crían para ser fuertes y agresivos, y son parecidos a
+los caballos de guerra ligeros.
+Combate
+El poni de guerra puede combatir cuando lleva jinete, pero este último no
+podrá atacar a la vez si no tiene éxito en una prueba de Montar.
+Carga transportable: para un poni de guerra, la carga ligera llega hasta
+| guerra puede arrastrar 1.500 1b.
+PULPO
+Animal Pequeño (acuático)
+Dados de golpe: 2d8 (9 pg)
+Iniciativa: +3
+Velocidad: 20' (4 casillas), Nd 30'
+CA: 16 (+1 tamaño, +3 Des, +2 natural), toque 14, desprevenido 13
+Ataque base/presa: +1/+2
+Ataque: tentáculos +5.c/c (0)
+Ataque completo: tentáculos +5.c/c (0) y mordisco +0 c/c (1d3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: nube de tinta, propulsión, visión en la
+penumbra
+Salvaciones: Fort +3, Ref +6, Vol +1
+Características: Fue 12, Des 17, Con 11, Int 2, Sab 12, Car 3
+Habilidades: Avistar +5, Escapismo +13, Esconderse +11, Escuchar +2,
+Nadar +9
+Dotes: Sutileza con las armas
+Entorno: acuático cálido
+Organización: solitario
+Valor de desafío: 1
+Ayance: 3-6 DG (Mediano)
+Ajuste de nivel: —
+Estos habitantes de las profundidades solamente son peligrosos para sus
+presas. Por lo general, intentan escapar cuando se les molesta.
+Combate
+Agarrón mejorado (Ex): para utilizar esta aptitud, el pulpo debe
+acertar con su ataque de tentáculos a un oponente de cualquier tamaño.
+Entonces puede intentar efectuar una presa como acción gratuita sin
+provocar un ataque de oportunidad. Si tiene éxito en la prueba de presa
+resultante inmoviliza a su oponente e infligirá daño de mordisco de forma
+automática.
+Nube de tinta (Ex): un pulpo puede expulsar una nube de tinta negra
+(de 10' x 10' x 10') una vez por minuto, como acción gratuita. La nube
+proporciona ocultación total, que el pulpo utiliza normalmente para escapar de una lucha que esté perdiendo. Toda visión dentro de la nube queda
+obscurecida y las criaturas que se encuentren dentro de la nube sufrirán
+los efectos de la oscuridad total.
+Propulsión (Ex): un pulpo puede propulsarse hacia atrás una vez por
+asalto como una acción de asalto completo, a una velocidad de 200. Debe
+moverse en línea recta, pero hacer esto no provoca ataques de oportunidad
+mientras se propulsa.
+Habilidades: un pulpo puede cambiar de color, obteniendo un bonif.
+racial de +4 a las pruebas de Esconderse. También puede comprimir y
+retorcer su cuerpo, obteniendo un bonificador racial de +10 a las pruebas
+de Escapismo.
+Un pulpo posee un bonificador racial de +8 a cualquier prueba de
+Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre
+puede elegir 10 en una prueba de Nadar, incluso si está distraído o en peligro. Puede utilizar la acción de correr mientras esté nadando, siempre que
+lo haga en línea recta.
+PULPO GIGANTE
+Animal Grande (acuático)
+Dados de golpe: 8d8+11 (47 pg)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), Nd 30'
+CA: 18 (1 tamaño, +2 Des, +7 natural), toque 11, desprevenido 16
+Ataque base/presa: +6/+15
+Ataque: tentáculo +10 c/c (1d4+5)
+Ataque completo: 8 tentáculos +10 c/c (1d4+5) y mordisco +5 c/c
+Espacio/Alcance: 10'/10' (20' con tentáculo)
+Ataques especiales: agarrón mejorado, constreñir
+Cualidades especiales; nube de tinta, propulsión, visión en la penumbra
+Salvaciones: Fort +7, Ref+8, Vol +3
+Características: Fue 20, Des 15, Con 13, Int 2, Sab 12, Car 3
+Habilidades: Avistar +6, Escapismo +12, Esconderse +12, Escuchar +4,
+Nadar +13

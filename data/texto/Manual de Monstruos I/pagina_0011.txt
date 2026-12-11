@@ -1,0 +1,95 @@
+Unacechador invisible convocado lleyará a cabo cualquier tarea quele ordene el
+convocador, aunque ello suponga desplazarse cientos o miles de millas. La criatura
+cumplirá una orden hasta haber completado la tarea, y sólo obedecerá al convocador. Sin embargo, esta criatura se ofende con las misiones prolongadas o las tareas
+complejas y, por consiguiente, intentará tergiversar las instrucciones recibidas.
+Los acechadores invisibles tienen una forma amorfa. Un conjuro de ver lo
+invisible solamente mostrará la débil silueta de una nube, mientras que uno de
+visión verdadera mostrará una arremolinada nube de vapor.
+Estas criaturas sólo hablan aurano, pero pueden comprender el común.
+COMBATE
+Unacechador invisible ataca utilizando el aire mismo como arma. Crea un
+repentino e intenso vórtice de viento que golpea a una sola víctima que se
+encuentre en el mismo plano que la criatura.
+Solamente puede morir cuando se encuentre en el plano Elemental del
+aire. Cuando esté realizando una tarea en cualquier otro lugar, regresará
+automáticamente a su plano en caso de sufrir un daño capaz de destruirlo.
+Invisibilidad natural (Sb): esta aptitud es constante, lo que le permite permanecer invisible incluso cuando ataca. Esta aptitud es inherente
+y no resulta afectada por el conjuro purgar invisibilidad.
+Rastreo mejorado (Ex): el acechador invisible es un rastreador consumado, y efectúa pruebas de Avistar en lugar de las pruebas normales de
+Supervivencia para localizar el rastro de una criatura.
+——— AGUILA GIGANTE
+Bestia mágica Grande
+Dados de golpe: 4d10+4 (26 pg)
+Iniciativa: +3
+Velocidad: 10' (2 casillas), VI 80' (regular)
+CA: 15 (1 tamaño, +3 Des, +3 natural), toque 12, desprevenida 12
+Ataque base/Presa: +4/+12
+Ataque: garra +7 c/c (1d6+4)
+Ataque completo: 2 garras +7 c/c (1d6+4) y mordisco +2 c/c (1d8+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+Cualidades especiales: evasión, visión en la penumbra
+Salvaciones: Fort +5, Ref +7, Vol +3
+Características: Fue 18, Des 17, Con 12, Int 10, Sab 14, Car 10
+Águila Sigante
+Habilidades: Averiguar intenciones +4, Avistar +15, Escuchar +6, Saber CG
+(naturaleza) +2, Supervivencia +3 ;
+Dotes: Alerta, Ataque en vuelo Cc
+Entorno: montañas templadas
+Organización: solitario, pareja o aguilera (5-12) H
+Valor de desafío: 3
+Tesoro: ninguno D
+Alineamiento: neutral bueno (normalmente) !
+Avance: 5-8 DG (Grande); 9-12 DG (Enorme) E
+Ajuste de nivel: +2 (allegado) O
+Las águilas gigantes son aves de presa, inteligentes y de vista aguda, que a Te
+veces se asocian con criaturas buenas.
+Atacan a las criaturas que les parecen una amenaza, especialmente A
+aquellas que intentan asaltar su nido para coger los huevos o las crías, que
+se venden a buen precio en muchas zonas civilizadas. Las águilas jóvenes A
+pueden ser domadas y convertidas en monturas aéreas apreciadas,
+El águila gigante típica mide unos 10' de alto, tiene una envergadura de alas ¿A
+de hasta 20 y sólo se diferencia de sus primas más pequeñas en el tamaño.
+Estas criaturas hablan común y aurano. Ú
+COMBATE e
+Lo más normal es que el águila gigante ataque desde gran altura, preci- Cl
+pitándose a tierra a gran velocidad. Cuando no puede atacar en picado, n
+utiliza sus poderosas garras y su pico cortante para golpear la cabeza y los e
+ojos de su objetivo. y
+Normalmente, un águila gigante solitaria estará cazando y patrullando u
+en las cercanías de su nido e ignorará, por regla general, a las criaturas que a
+no parezcan una amenaza. Una pareja combatirá unida, realizando repeti- u
+dos ataques en picado para alejar a los intrusos, y luchando hasta la muerte
+para defender sus nidos o crías. E
+Evasión (Ex): un águila gigante no sufre daño alguno si efectúa con d
+éxito una salvación de Reflejos contra un ataque que permita tal salvación p
+para reducir el daño a la mitad.
+Habilidades: las águilas gigantes poseen un bonificador racial de +4 a g
+las pruebas de Avistar. C
+CÓMO DOMAR A UN ÁGUILA GIGANTE
+Aunque sea una criatura inteligente, un águila gigante necesita ser domada l
+antes de poder llevar a un jinete al combate. Para poder domarla, un águila P
+gigante debe tener una actitud amistosa hacia su domador,
+lo que se conseguirá mediante una prueba con éxito de
+Diplomacia. Domar a un águila gigante amistosa requiere cc
+seis semanas trabajo y una prueba de Trato con animales 2
+con CD 25. Para poder montar a una de estas criaturas se t
+necesita una silla de montar exótica. El águila gigante puede !
+luchar cuando lleva a un jinete, pero este último no podrá a
+atacar sí no tiene éxito en una prueba de Montar.
+Los huevos de este águila valen 2.500 po cada uno en el ]
+mercado libre, mientras que los polluelos alcanzan las 4.000 po 1
+cada uno. Los domadores profesionales cobran 1.000 po por criar o ?
+domar a una de estas criaturas. l
+Carga transportable: para un águila gigante, la carga ligera llega
+— AHOGADOR
+Aberración Pequeña
+IRM Dados de golpe: 3d8+3 (16 pg)
+Iniciativa: +6 1
+Velocidad: 20' (4 casillas), Tr 10
+CA: 17 (+1 tamaño, +2 Des, +4 natural), toque 13, desprevenido 15
+2 Ataque base/Presa: +2/+5
+Ataque: manotazo de tentáculo +6 c/c (1d3+3)
+Ataque completo: 2 manotazos de tentáculo +6 c/c (14343)
+Espacio/Alcance: 5'/10'
+Ataques especiales: agarrón mejorado, constreñir 1d343

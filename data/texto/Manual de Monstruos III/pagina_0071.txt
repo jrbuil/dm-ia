@@ -1,0 +1,104 @@
+ENREDADERA NO(
+Planta Grande
+Iniciativa: -2
+Velocidad: 10' (2 casillas)
+CA: 27 (natural +15, tamaño -1, Destreza 2, «
+12, desprevenido 27
+Ataque base/Presa: +11/+29
+Ataque: golpetazo +24 c/c (2d8+14)
+Ataque completo: 3 golpetazos +24 c/c (2d8+
+Frente/Alcance: 10/20'
+Ataques especiales: aptitudes sortílegas, can
+desesperante, explosión de viento, maldicié
+Cualidades especiales: gracia sacrílega, ra:
+RD 10/cortante, visión en la penumbra, v:
+fuego
+Tiros de salvación: Fort +23, Ref +8, Vol +14
+Características: Fue 39, Des 6, Con 29, Int 12
+Habilidades: Avistar +12, Esconderse +7*, Es
+Moverse sigilosamente +8, Saber (naturalez
+Dotes: Aguante, Ataque poderoso, Duro de pe
+ciegas, Romper arma mejorado, Voluntad de
+Entorno: pantanos templados
+Organización: solitario
+Valor de desafío: 12
+Tesoro: monedas estándar, bienes no,
+objetos estándar
+Alineamiento: siempre neutral maligno
+Avance: 16-24 DG (Grande); 25-48 DG (Enorm
+Ajuste de nivel: —
+Ves un gran árbol negro sin hojas, carac- CG
+terizado por unas formas inquietantes y
+antinaturales. Irradia un desasosiego sombrío, pesadillas y dolor.
+Mucho antes de que los desafor- á
+tunados viajeros de los más
+remotos y desamparados pantanos vislumbren la horrible figura
+de una enredadera nocturna, escuchan su melancólica y hechizante
+canción. Los sonidos de su
+canción, similares a gemidos
+fantasmales, suenan un poco
+distintos para cada viajero.
+Para algunos, la canción de una
+enredadera nocturna se parece a
+una mujer llorando. Para otros, se
+asemeja más a un viento helado
+soplando sobre un cementerio
+desolado. Casi siempre, la canción
+desesperante de una enredadera
+nocturna es el sonido más doloroso que cada viajero puede
+imaginar.
+Las enredaderas nocturnas
+subsisten en los pantanos más
+inhóspitos, alimentándose de
+los restos putrefactos de las criaturas
+y los viajeros atraídos por su canción desespe-
+E l ) R N A rante. Una enredadera nocturna típica mide 15' de altura y pesa
+Las enredaderas nocturnas raramente hablan, pero comprenden común, élfico y silvano.
+lesvío +5), toque COMBAT E
+Una enredadera nocturna, cuando busca víctimas, emite su
+canción desesperante para atraer presas hacia ella. Cuando aquellos atraídos por la canción se encuentran dentro de su radio de
+14) acción, una enredadera nocturna utiliza su aptitud sórtílega de
+asesino fantasmal. Una enredadera nocturna emplea su poderosa
+ción ataque de golpetazo sólo si los oponentes sobreviven a la ilusión.
+n mortal La criatura utiliza sus aptitudes sortílegas de eimarañar y oscugos de planta, ridad profunda para evitar que los oponentes escapeh. Cuando
+11nerabilidad al una verdadera nocturna se siente amenazada, utiliza su ataque
+de viento y su aptitud sortílega de miedo.
+Maldición mortal (Sb): matar a una enredadera nocturna
+, Sab 14, Car 21 conlleva provocar una maldición parecida a la lanzada por un
+cuchar +17, conjuro de pesadilla. La criatura que inflige el golpe mortal, debe
+2) +10 realizar un TS de Voluntad CD 22 para evitar ser maldecido con
+lar, Luchar a horribles e inquietantes pesadillas que impiden que duerma
+hierro y descanse, además de sufrir 1d10 puntos de daño. La víctima
+queda fatigada e incapaz de preparar conjuros arcanos durante
+las próximas 24 horas. Las pesadillas y el daño resultante afectan
+a la víctima cada noche hasta que la maldición sea extirpada o la
+víctima muera. Si se quita la maldición, la víctima permanece
+fatigada otras 24 horas más.
+Un conjuro de deseo limitado o magia más poderosa lanzada
+e) mientras el sujeto es víctima de una pesadilla es la única
+manera de extirpar la maldición mortal
+de una enredadera nocturna. La CD de
+la salvación se basa en el Carisma.
+Si la víctima de una enredadera nocturna muere y es enterrada, una nueva
+enredadera nocturna surgirá un mes
+más tarde del lugar donde está enterrado
+el cuerpo. Mientras la criatura está desarrollándose, un retoño de enredadera
+nocturna aparece en la tumba;
+la criatura parece ser una planta
+normal (carente de inteligencia)
+hasta que alcanza la madurez.
+Canción desesperante (Sb):
+cada tarde, una enredadera nocturna emite un sonido lastimoso
+que inspira melancolía y desesperación en todas las criaturas
+con una puntuación de Inteligencia
+de 6 o más y que se encuentren dentro
+de un radio de 50' por DG de la
+enredadera nocturna. Aquellos
+que fallen un TS de Voluntad
+CD 22 son afectados como si estuviesen bajo los efectos del conjuro desesperación aplastante y
+deben descubrir la fuente de su
+pena (la enredadera nocturna),
+hasta el punto de dejar de lado
+todas sus demás tareas o necesidades,
+incluyendo comer o dormir. Si está
+Enredadera nocturna impedida físicamente y no puede buscar a la enreda-

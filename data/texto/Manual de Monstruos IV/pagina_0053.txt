@@ -1,0 +1,81 @@
+Estrategias y tácticas
+Un bébilith tocado por Lolth es un depredador astuto igual que el
+resto de su raza, pero sus características físicas mejoradas hacen que sus
+telarañas sean más difíciles de eludir y su veneno más letal. Su dureza
+y carencia de miedo le hacen osado, y es menos probable que huya de
+un combate. Comenzará empleando una generosa cantidad de ataques
+cuerpoa cuerpo potenciados con su Ataque poderoso, moderando su
+agresividad sólo si ve que su objetivo es difícil de impactar.
+EXPLORADORA DROW TOCADA
+POR LOLTH
+Esta frágil humanoide tiene la piel del color de la tinta y una mata
+de pelo blanco. Parece más fuerte que otras de su raza, y su sombría
+armadura está adornada con el emblema de una araña.
+EXPLORADORA DROW TOCADA POR LOLTH VD 7
+Mujer drow Exp 5
+Humanoide Mediano (elfo) CM
+Inic +2; Sentidos visión en la oscuridad 120”; Avistar +10,
+Escuchar +10
+Idiomas común, élfico, infracomún, lenguaje de los signos drow
+CA 16, toque 12, desprevenido 14; Esquiva, (+2 Des, +4 armadura)
+inmune miedo, sueño
+Fort +8, Ref +6, Vol +2 (+4 contra encantamientos); +4 contra
+conjuros y aptitudes sortílegas de las fatas
+Debilidad ceguera ante la luz
+Vel 30' (6 casillas) E
+C/C cimitarra +1 +11 (1d6+7/18-20) y espada corta de gran calidad
+A distancia ballesta de mano de gran calidad +8 (1d4/19-20 más
+veneno)
+Atq base +5; Prs +11
+Opciones de ataque enemigo predilecto (aberraciones +4),
+enemigo predilecto (humanos +2), veneno (veneno drow, CD
+13, inconsciente 1 minuto/inconsciente
+2d4 horas)
+Equipo de combate 3 dosis de
+veneno drow, 2 pociones
+de curar heridas
+moderadas,
+poción
+de piel
+robliza
+Un bébilith, un drow y una araña ;
+Conjuros de explorador preparados (NL 2):
+12: zancada prodigiosa
+Aptitudes sortílegas (NL 5):
+1/día: fuego feérico, luces danzantes, oscuridad
+Características Fue 22, Des 15, Con 18, Int 10, Sab 12, Car 12
+CE capaz de detectar puertas secretas u ocultas, compañero
+animal, compartir conjuros, empatía salvaje +6 (+2 con
+bestias mágicas), vínculo con el compañero
+Dotes Aguante*, Combate con dos armas”, Esquiva, Soltura con
+un arma (cimitarra), Rastrear?
+Habilidades Avistar +10, Buscar +2, Esconderse +14, Escuchar
++10, Moverse sigilosamente +19, Saber (dungeons) +6, Saber
+(Naturaleza) +4, Saber (religión) +1, Supervivencia +9 (+11
+bajo tierra)
+Posesiones equipo de combate más armadura de cuero +1
+silenciosa, cimitarra +1, espada corta de gran calidad, ballesta
+de mano de gran calidad con 20 virotes
+Compañero animal: víbora Mediana (MM, pag. 280).
+Habilidades: una exploradora drow tocada por Lolth disfruta
+de un bonificador +4 racial a sus pruebas de Esconderse y
+Moverse sigilosamente.
+Una exploradora drow tocada por Lolth es una cazadora feroz que
+revisa las cavernas y corredores subterráneos, en busca de enemigos a los que pueda enfrentarse sola o a la cabeza de su equipo
+de asalto. La exploradora drow aquí descrita posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales y
+aumentos de característica por DG: Fue 15, Des 13, Con 14, Int
+strategias y tácticas
+Una exploradora drow tocada por Lolth se especializa en los ataques por sorpresa. Prefiere rastrear a su presa sin ser detectada,
+hasta que la situación táctica la favorezca, para atacar después con
+la sorpresa de su parte, si le es posible. Antes de entrar en combate,
+beberá su poción de piel robliza y se lanzará zancada prodigiosa sobre
+sí misma. Su víbora debilitará a sus rivales con su mordisco venenoso y le ayudará a obtener buenas posiciones de flanqueo.
+ÓMO CREAR UNA CRIATURA
+TOCADA POR LOLTH
+“Tocada por Lolth” es una plantilla
+adquirida que puede ser añadida a
+cualquier criatura viva corporal
+no buena y no legal (que, a
+partir de ahora, será llamada “criatura base”).
+monstruosa tocadas por Lolth

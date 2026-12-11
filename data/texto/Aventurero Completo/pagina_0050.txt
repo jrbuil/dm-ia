@@ -1,0 +1,83 @@
+TasLa 2-11: EL JINETE ESCOLTA DE LAS LLANURAS SALVAJES
+Ataque S.de Side  S.de
+Nivel base Fort Ref Vol Especial
+animal/mo
+niveles de jinete escolta de las llanuras salvajes sin perder su
+capacidad de progresar en la clase de paladín.
+EJEMPLO DE JINETE ESCOLTA
+IDE LAS LLANURAS SALVAJES
+Joran Vhask: humano Exp 6/Jel 3; VD 9 humanoide
+12, desprevenido 15; Atq base +9; Pre +12; Atq +13 c/c
+arco corlo compuesto +1 con flecha +1); Atq compl +13/+8
+(1d6+4/x3, arco corto compuesto +1 con flecha +1 y dote de
+Disparo rápido); AE enemigo predilecto orcos +2, enemigo
+predilecto trasgoides +4, ofensiva de las llanuras salvajes;
+CE beneficios del compañero animal, compañero animal
+(caballo de guerra pesado), empatía salvaje +5 (+1 bestias
+salvajes), rapidez de las llanuras salvajes; AL NB; TS Fort
+Car8.
+Habilidades y dotes: Avistar +9, Buscar +4, Concentración +6,
+Escuchar +9, Montar +19, Moverse sigilosamente +5, Nadar
++6, Saber (geografía) +5, Saber (Naturaleza) +6, Saltar +5,
+Sanar +7, Supervivencia +7 (+9 evitar perderse o peligros, +9
+en espacios naturales en la superficie), Trato con animales +7
+(+10 para el compañero animal), Uso de cuerdas +6; Aguante”,
+Ataque al galope, Combatir desde una montura, Disparar
+desde una montura, Disparo a bocajarro, Disparo preciso,
+Disparo rápido”, Disparos múltiples”, Rastrear*.
+Idiomas: común.
+Compañero animal (Ex): Joran tiene un caballo de guerra
+pesado llamado J?ikala como compañero animal. Las aptitudes y características de Ji'ikala se resumen más adelante.
+Beneficios del compañero animal: Joran y su caballo
+de guerra comparten las cualidades especiales de vínculo y
+compartir conjuros.
+Compartir conjuros (Es): Joran puede hacer que cualquier
+conjuro que lance sobre sí mismo afecte también a su compañero animal si éste está a 5' o menos en el momento de
+hacerlo. Además, puede lanzar un conjuro con un objetivo
+de “tú” sobre Ji'ikala.
+Vínculo (Ex): Joran puede controlar a J'ikala como una
+acción gratuita. Además, gana un bonificador de +4 de
+circunstancia a todas las pruebas de empatía salvaje y Trato
+con animales realizadas con relación a su caballo de guerra.
+de las llanuras salvajes, bonificador de Montar, compañero
+ntura especial
+las llanuras salvajes
+> las llanuras salvajes
+Enemigo predilecto (Ex): Joran gana un bonificador de
++4 asus pruebas de Averiguar intenciones, Avistar, Engañas,
+Escuchar y Supervivencia cuando utiliza estas habilidades
+contra trasgoides. También obtiene el mismo bonificadorá
+las tiradas de daño con armas.
+Contra orcos, obtiene un bonificador de +2 en las pruebas
+de esas habilidades y las tiradas de daño con armas.
+Ofensiva de las llanuras salvajes (Ex): siempre y cuando
+su montura sólo realice un único movimiento, Joran puede
+realizar un ataque completo con un arma cuerpo a cuerpo.
+Rapidez de las llanuras salvajes (Ex): mientras esté mon
+tado, Joran aumenta la velocidad base de su montura en 10.
+Conjuros de explorador preparados (3? nivel de lanzador):
+zancada prodigiosa.
+Posesiones: camisote de mallas +1, espada larga +1, arco corto.
+compuesto +1 (bonificador por Fue +3) con 50 flechas +1, espada
+corta de gran calidad, capa de resistencia +1, 2 pociones de curar
+heridas moderadas, fetiche de plumas de Quaal (ave), muda de
+viajero, ropa de abrigo, raciones de viaje (LO días), cuerda de
+cáñamo de 50, 22 po.
+Jiikala, compañero caballo de guerra pesado: VD<
+Joran a la grupa); CA 22, toque 11, desprevenido 20; Atg
+Alcance 10/5 CEacechador de las llanuras salvajes, devoción,
+evasión, olfato, trucos adicionales (3), visión en la penumbra;
+Habilidades y dotes: Avistar +6, Esconderse 2, Escuchar +7,
+Moverse sigilosamente +2; Aguante, Alerta, Correr.
+Carga transportable: para un caballo de guerra pesado, la
+carga ligera es hasta 300 1b; la mediana, de 301 a 600 1b; y la
+pesada, de 601 a 900 Ib. Un caballo de guerra pesado puede
+arrastrar hasta 4.500 lb.
+Trucos; ataca, defiende, junta, vigila.
+Acechador de las llanuras salvajes (Ex): Jiikala, en vez de sus
+propios rangos de habilidades, utiliza los de Joran para realizar
+las pruebas de Esconderse y Moverse sigilosamente.
+Devoción (Ex): la devoción de Jiikala por Joran es tan
+completa que obtiene un bonificador de moral de +4 en las
+salvaciones de Voluntad contra conjuros y efectos de encan:
+tamiento.

@@ -1,0 +1,95 @@
+Diablillo escupeastillas
+Fata Mediana
+Dado de golpe: 2d6+5 (12 pg)
+Iniciativa: +9
+Velocidad: 50' (10 casillas), Tr 50'
+CA: 17 (Destreza +5, natural +2), toque 15,
+desprevenido 12
+Ataque base/Presa: +1/+1
+Ataque: garra +6 c/c (1d4) o escupir astillas +6
+a distancia (1d6)
+Ataque completo: 2 garras +6 c/c (1d4) o escupir astillas +6
+a distancia (1d6)
+Frente/Alcance: SS
+Ataques especiales: ataque furtivo +2d6, escupir astillas,
+llamar a las zarzas, transformación
+Cualidades especiales: camuflaje, RD 5/plata, RC 7, visión
+en la penumbra, zancada forestal superi
+Tiros de salvación: Fort +1, Ref +8, Vol +5
+Características: Fue 11, Des 20, Con 12,
+Habilidades: Averiguar intenciones +5, Avistar +4,
+Buscar +7, Diplomacia +5, Disfrazarse +8
+(actuar +10), Engañar +8, Equilibrio +12,
+Esconderse +20, Escuchar +4, Intimidar
+Moverse sigilosamente +5, Piruetas +10,
+Saber (local) +10, Saltar +10, Supervivenc
+Trepar +13
+Dotes: Dureza, Iniciativa mejorada”,
+Sutileza con un arma*
+Entorno: llanuras templadas
+Organización: solitario o grupo (2-5 más 1 diablillo
+escupeastillas bribón)
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: siempre neutral maligno
+Avance: 3-6 DG (Mediano)
+Ajuste de nivel: +4
+no puede matar rápidamente a su presa, se retira y busca alguna
+presa más fácil. Un diablillo escupeastillas bribón acompañado
+por diablillos escupeastillas más débiles no huye tan rápidamente
+y se lanza al cuerpo a cuerpo si ve la oportunidad de flanquear a
+un enemigo para realizarle ataques furtivos.
+LA SOCIEDAD DE LOS DIABLILLOS
+ESCUPEASTILLAS
+Nadie está seguro de cómo se originaron los diablillos escupeastillas; la teoría más popular dice que no son más que dríadas dementes
+que de alguna manera han sobrevivido a la tala de su árbol elegido.
+Se dice que el hecho de cortar su árbol obliga a la dríada a entrar en
+un estado de hibernación incorpórea, durante el cual se transforma
+en una burla de su anterior estado. Una vez que el árbol se ha convertido en leña y se ha utilizado para construir barcos, casas o vallas,
+despierta y reclama la región a la cual ha sido transplantada.
+Esta teoría comienza a desmoronarse si se examina cuidadosamente. Por ejemplo, los diablillos escupeastillas no muestran un
+vínculo simbiótico en particular con nada de su entorno, ni se
+encuentran atados a una región específica. De hecho, los diablillos escupeastillas son transportados a veces de manera inadvertida a nuevas ciudades cuando viajan de polizones en barcos.
+Diablillo escupeastillas bribón
+Fata Mediana
+So' (10 casillas), Tr 50' os
+17 (Destreza +5, natural +2), toque 15,
+desprevenido 12.
+garra +8 c/c (1d4) o escupir astillas +8 a distancia (1d6)
+2 garras +8 c/c (1d4) o escupir astillas +8 a distancia (1d6)
+ataque furtivo +4d6, escupir astillas, llamar a las zárzas,
+transformación
+camuflaje, RD 5/plata, RC 11, visión en la penumbra,
+1 zancada forestal superior
+Averiguar intenciones +9, Avistar +8, Buscar +12,
+Diplomacia +7, Disfrazarse +8 (actuar +10), Engañar +12,
+Equilibrio +12, Esconderse +24, Escuchar +8, Intimidar +5,
++5, Moverse sigilosamente +14, Piruetas +14, Reunir
+información +5, Saber (local) +10, Saltar +10,
+ia +5, Supervivencia +9 (seguir rastros +11), Trepar +13
+Dureza, Esquiva, Iniciativa mejorada?, Rastrear, Sutileza
+con un arma?
+llanuras templadas
+solitario o grupo (1 más 2-5 diablillo escupeastillas)
+estándar
+siempre neutral maligno
+La guarida de un diablillo escupeastillas es difícil de descubrir,
+pero un signo seguro de la actividad de estos es la presencia de
+pequeños arbustos de zarzas en una parcela vacía o en un almacén
+de maderas. Estos arbustos suelen ser invariablemente los cuerpos
+de la gente que los diablillos escupeastillas locales han capturado,
+matado y transformado. Los diablillos escupeastillas tienen cuidado
+de escoger víctimas en lugares aleatorios por toda la ciudad y suelen
+concentrarse en huérfanos y otros niños que no sean echados en
+falta. Los diablillos escupeastillas tienen una única razón horrible
+para transformar los cuerpos de aquellos que capturan y matan; les
+encanta el sabor de un niño al que hayan matado y transformado en
+un arbusto seco con espinas. Un diablillo escupeastillas a veces se
+ve obligado a matar adultos. También transforman a estas víctimas,
+aunque solo sea para ocultar los cuerpos. Sin embargo, los diablillos
+escupeastillas encuentran a los adultos transformados agrios y poco
+apetecibles, por lo que los arbustos de las víctimas adultas suelen
+acumularse con el tiempo y denotan la actividad de un diablillo
+escupeastillas en la región. Curiosamente, a los diablillos escupeastillas no les gusta destruir esos arbustos y una vez que son demasiado densos o indican de manera obvia la presencia de la guarida
+de un diablillo escupeastillas, la criatura simplemente se traslada a
+un nuevo hogar en lugar de destruir los arbustos espinosos.

@@ -1,0 +1,119 @@
++ Inmunidad a la magia (Ex): los gólem resisten por completo a la mayoría
+¿delos efectos mágicos y sobrenaturales, excepto cuando se diga lo contrario.
+CONSTRUCCIÓN
+'Elcosteindicado para cada gólem incluye el del cuerpo físico y todos los materia-
+Jesy componentes de conjuros quese utilizan durante el procesoo pasana formar
+¡parte de la criatura para siempre. Crear un gólem es básicamente parecido a crear
+cualquier clase de objeto mágico consulta al respecto la Guía del Dungeon Master).
+in embargo, el cuerpo de un gólem incluye componentes materiales costosos
+que pueden necesitar alguna preparación adicional. El creador puede dar forma
+¡Alcuerpo o contratar a otros para que se encarguen de ello. El constructor debe
+vseer la habilidad adecuada, que varía dependiendo del gólem.
+Para completar el proceso de creación del gólem, el creador pierde los PX
+¿que correspondan, debiendo realizar todos y cada uno de los conjuros durante
+elúltimo día. El creador debe ejecutar personalmente tales sortilegios, pero
+éstos pueden proceder de otras fuentes, como rollos de pergamino.
+Las características de un gólem que provienen de su naturaleza como
+¡objero mágico (nivel de lanzador, prerrequisitos de dotes y conjuros, precio
+:mercado, coste de creación) figuran en forma de resumen al final de la desipción de cada gólem, siguiendo el mismo formato utilizado en el capítulo
+72 de la Guía del Dungeon Master.
+Nota:el precio de mercado de un gólem avanzado (un gólem con más DG que
+“el gólem típico descrito en cada ficha) se incrementa en 5.000 po por cada DG
+“adicional, y se incrementa en otras 50.000 po si aumenta el tamaño del gólem. El
+¿coste en PX de crear un gólem avanzado es igual a 1/25 del precio de mercado
+¿del gólem avanzado menos el coste de los materiales especiales requeridos.
+GÓLEM DE ARCILLA
+Constructo Grande
+niciativa: —1
+lelocidad: 20' (4 casillas)
+4:22 (-1 tamaño, —1 Des, +14 natural), toque 8, desprevenido 22
+¡Ataque base/Presa: +8/+19
+Ataque: golpetazo +14 c/c (2d10+7 más herida maldita)
+Ataque completo: 2 golpetazos +14 c/c (2d10+7 más herida maldita)
+Espacio/Alcance: 10'/10'
+Ataques especiales: bersérker, herida maldita
+Cualidades especiales: acelerar, inmunidad a la magia, rasgos de
+constructo, RD 10/adamantita y contundente, visión en la oscuridad
+hasta 60, visión en la penumbra
+Salvaciones: Fort +3, Ref +2, Vol +3
+Características: Fue 25, Des 9, Con -, Int-, Sab 11, Car 1
+Habilidades: —
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o banda (2-4)
+¿Valor de desafío: 10
+! esoro: ninguno
+'Alineamiento: neutral (siempre)
+Avance: 12-18 DG (Grande); 19-33 DG (Enorme)
+“Ajuste de nivel: —
+Este autómata ha sido esculpido en arcilla blanda. Es unas 18” más alto que
+un humano normal y sus rasgos están muy distorsionados en comparación con
+la norma humana. Su torso es extremadamente grande, con brazos sujetos a
+los hombros por gruesas fibras de músculo, que le cuelgan hasta las rodillas y
+terminan en dedos cortos y rechonchos. Carece de cuello y su gran cabeza tiene
+osgos anchos y planos. Sus piernas son cortas y arqueadas, con los pies anchos
+y planos. Huele débilmente a arcilla.
+Este gólem es un cuerpo humanoide, hecho de arcilla.
+n gólem de arcilla no lleva ropa, a excepción de una prenda de metal
+pcuero rigido cubriéndole las caderas. Estas criaturas no pueden hablar ni
+emitir ningún sonido vocal y caminan y se mueven con un paso lento y
+torpe. Pesan aproximadamente unas 900 lb.
+Combate
+Los gólem de arcilla son combatientes terroríficos, gracias a sus inmunidades y su aptitud de acelerar.
+Acelerar (Sb): un gólem de arcilla puede acelerarse una vez al día, como
+acción gratuita, tras enzarzarse en combate cuerpo a cuerpo durante 1 asalto
+como mínimo. El efecto durará 3 asaltos y, por lo demás, será como el conjuro.
+Bersérker (Ex): cuando un gólem de arcilla entra en combate, hay un
+1% acumulativo por asalto de que su espíritu elemental logre evadirse y se
+deje llevar por una furia bersérker. El gólem incontrolado causará destrozos,
+atacará a la criatura viviente más cercana (o, si no hay ninguna, destrozará
+algún objeto más pequeño que él) y se moverá para continuar sembrando la
+destrucción. Una vez que un gólem de arcilla se ha convertido en bersérker,
+no hay ningún método para recuperar el control de estas criaturas,
+Herida maldita (Ex): el daño infligido por un gólem de arcilla no puede
+curarse de forma natural y resiste a los conjuros de curación. Un personaje que
+intente lanzar un conjuro de conjuración (curación) sobre una criatura herida
+por un gólem de arcilla deberá tener éxito en una prueba de nivel de lanzador
+(CD 26) o el conjuro no tendrá ningún efecto sobre el personaje herido.
+Inmunidad a la magia (Ex): los gólem de arcilla son inmunes a
+cualquier conjuro y aptitud sortílega que permita RC. Además, algunos
+conjuros y efectos funcionan de forma diferente contra la criatura, como
+te describimos a continuación.
+Un conjuro de remover tierra hará que la criatura retroceda 120' y le
+infligirá 3d12 puntos de daño,
+Un conjuro de desintegrar ralentizará al gólem (como el conjuro ralentizar) durante 1d6 asaltos y le infligirá 1d12 puntos de daño.
+Un conjuro de terremoto lanzado directamente contra la criatura impedirá que ésta se mueva durante ese asalto y le infligirá 5d10 puntos de
+daño. El gólem no podrá realizar TS contra ninguno de estos efectos.
+Cualquier ataque mágico contra un gólem de arcilla que inflija daño por
+ácido le curará 1 punto de daño por cada 3 puntos que de otro modo le infligiría. Si la cantidad de curación excediera sus puntos de golpe normales, la
+criatura obtendría cualquier exceso como puntos de golpe temporales.
+Por ejemplo, un gólem de arcilla alcanzado por el arma de aliento de un
+dragón negro se curaría 7 puntos de daño si el ataque le tuviera que haber
+infligido 22 puntos de daño. Un gólem de arcilla no tiene derecho a TS
+contra ataques mágicos que infligen daño por ácido.
+Construcción
+El cuerpo de uno de estos gólem debe esculpirse a partir de un solo bloque
+de arcilla que pese, como mínimo, 1.000 Ib., tratado con aceites y polvos
+inusuales que cuestan 1.500 po. Crear el cuerpo requerirá una prueba con
+éxito de Artesanía (escultura o albañilería) con CD 15.
+NL 11; Fabricar constructo (consulta la página 304 al respecto), animar
+objetos, bendecir, comunión, plegaria, resurrección, el lanzador debe ser al
+GÓLEM DE CARNE
+Constructo Grande
+Iniciativa: —1
+Velocidad: 30' (6 casillas)
+CA: 18 (1 tamaño, -1 Des, +10 natural), toque 8, desprevenido 18
+Ataque base/Presa: +6/+15
+Ataque: golpetazo +10 c/c (2d8+5)
+Ataque completo: 2 golpetazos +10 c/c (2d8+5)
+Espacio/Alcance: 10/10'
+Ataques especiales: bersérker
+Cualidades especiales: inmunidad a la magia, rasgos de constructo, RD
+5/adamantita, visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +3, Ref +2, Vol +3
+Características: Fue 21, Des 9, Con —, Int, Sab 11, Car 1
+Habilidades: -
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o banda (2-4)
+Valor de desafío: 7

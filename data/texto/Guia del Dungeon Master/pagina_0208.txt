@@ -1,0 +1,109 @@
+Merece A
+tendría una CD para la salvación de 27 + el modificador de Inteligencia (10
++ nivel de clase hasta 107 + 1/2 de los niveles de clase por encima de 102).
++ Para los lanzadores de conjuros, el nivel de lanzador continúa elevándose después del 20? nivel, De modo que un mago de 23; nivel es un
+lanzador de conjuros de 23? nivel, mientras que un paladín de 24* nivel.
+es un lanzador de.conjuros de 12/ nivel (la mitad de su nivel de clase). ,
+Sin embargo, los conjuros diarios no aumentan después del 202 “nivel |
+Los poderes de familiares, monturas especiales y siervos infernales,
+e continúan aumentando según sus amos ganan niveles, siempre y 4
+¡cuando estén basados en.una fórmula que incluya el nivel de paro
+|* Cualquier rasgo de clase que se incremente o. acumule como parte de un
+| esquema repetido (como el ataque furtivo del pícaro o el número de ve-
+¿ces diarias que un bárbaro puede entrar en furia) continúan incrementándose o acumulándose al mismo ritmo después del 20 nivel. Un pícaro de 27? nivel añade +14d6. de daño a sus ataques furtivos. Un bárbaro de
+32/ nivel puede entrar en furia nueve veces al día, Una excepción a esta
+¡- regla es cualquier progresión de dotes adicionales concedida como rasgo
+p de clase, Si consigues dotes adicionales como parte de los rasgos de clase |.
+omo las dotes que ganan los guerreros y los magos), éstas no se incri
+| —mentan en los niveles épicos. En su lugar, estas clases ganan dotes adi-/
+cionales a un ritmo diferente (descrito más adelante en cada clase). |
++ Además de los rasgos de clase que se mantienen desde los niveles no
+épicos, cada clase obtiene una dote adicional cada dos, tres, cuatro o cinco niveles después del 20: nivel. Este beneficio aumenta la progresión
+de rasgos de cada clase, porque no todas ellas mejoran sus rasgos de clase a partir del 20? nivel. Esas dotes adicionales se añaden a la dote que todos los personajes obtienen cada tres niveles (según la tabla 3-2: expe-
+| riencia y beneficios dependientes del nivel, en el Manual del jugador).
++ Un personaje no gana ningún rasgo de clase nuevo después de 20” nivel.
+¡Los rasgos de clase cuya progresión disminuye o termina antes del 20? ni.
+|. vel (como el ataque desarmado del monje) y los que tienen una lista limi-
+| tada de opciones (como las aptitudes especiales del pícaro) no mejoran al
+¿obtener niveles épicos. Asimismo, los rasgos de clase que se obtienen en
+| un solo nivel (como el movimiento rápido del bárbaro) no aumentan.
+Añadir una segunda clase
+Cuando un personaje épico con una sola clase gana un nivel, puede gle-;
+gir entre incrementar el nivel de su clase actual o seleccionar una clase;
+nueva a 1” nivel, Se siguen aplicando las reglas habituales para los pe
+najes multiclase del Manual del jugador, pero los personajes épicos deben |.
+tener en cuenta las reglas de progresión épica. ¿== +
+El personaje épico obtiene las habilidades cláseas, competencias enar-!
+mas y armaduras, conjuros y demás rasgos de clase de la nueva clase, así
+TRAS EL TELÓN: UN LÍMITE PARA LOS ATAQUES
+Y SALVACIONES
+¿Por qué no se incrementan el ataque y la salvación base después de 202
+nivel? Obviamente, por razones de juego.
+Si el ataque base continuara aumentando, todos los personajes acabarían
+teniendo tantos ataques por asalto que las partidas se ralentizarían hasta
+decir basta. Y lo que es peor, sólo los primeros ataques serían significativos,
+porque el descenso en los bonificadores de los últimos ataques haría que
+éstos no tuviesen oportunidad alguna de impactar. Por esta razón, las reglas
+establecen un tope en el ataque base del personaje, ya que éste determina el
+número de ataques por asalto que puede realizar. Después del 202 nivel, tu
+ataque base ya no aumenta. Ganas bonificadores épicos y otros bonificadores a tu tirada de ataque, pero éstos ya no aumentan tu ataque base, y por lo
+tanto, no te otorgan ataques adicionales.
+Este límite no se aplica al ataque base derivado estrictamente de los DG de un
+monstruo. Por ejemplo, un titán con 21 DG usando las reglas de progresión de
+monstruos del Manual de monstruos, tiene un ataque base de +21. De modo que
+ésta es otra limitación: un ataque base alto nunca otorga a una criatura más de
+cuatro ataques con cualquier arma usando la opción de ataque completo. Otros
+efectos (como armas con la aptitud especial 'veloz', ciertas dotes y aptitudes de
+como el DG apropiado. Además, el personaje consigue los puntos de ha-,
+bilidad normales de la nueva clase. Igual que con el multiclase normal, |
+añadir una segunda clase no confiere algunos de los beneficios de un per-!
+sonaje de 1; nivel, incluyendo los puntos de golpe máximos para el pri-!
+¿mer DG, cuadruplicar los puntos de habilidad a primer nivel, equipo y
+Ldinero inicial, o un compañero animal.
+| Un personaje épico.no gana el ataque y la salvación base que se obtienen normalmente cuando se añade una segunda clase, En su lugar, el
+personaje épico usa la progresión de ataque y salvación épica mostrada de ,
+¿Ja tabla 6-18: bonificadores de salvación y ataque épicos. A
+BÁRBARO ÉPICO
+El bárbaro épico es terrorífico de contemplar. La encarnación án de la abia
+misma, este furioso guerrero puede hacer pedazos a sus oponentes con |
+una facilidad que causa pavor. rni0
+Dado de golpe: d12.
+¿Puntos de habilidad en cada nivel adicional: 4 + modificador de Int.
+4 — Furia bárbara: el bárbaro épico gana un uso de la furia al día cada cua- ,
+j1tro.niveles después del 20; (7 /día en 24, 8/día 28”, y así sucesivamente)...
+Sentido de las trampas (Ex): los bonificadores del bárbaro épico aumentan en +1 cada tres niveles por encima del 18*(+7 en 21., +8.en 24, y
+así sucesivamente),
+Reducción del daño (Ex): la reducción del daño que posee el bárba-|
+ro épico aumenta en 1 punto cada tres A del 19-(6/—
+en 22:,7/- en 25;, y así sucesivamente).
+Dotes adicionales: el bárbaro épico adquiere una. a dote adicional cada
+cuatro niveles por encima de 20; (24., 28:, y así sucesivamente),
+BARDO ÉPICO /
+La música del bardo épico puede conmover incluso a laz más cruel y de-|
+salmada criatura, o inspirar a sus aliados a las más altas cotas de fuerza y |
+valentía. pa 0:
+Dado de golpe: dé. —
+Puntos de habilidad en cada nivel adicional: 6 + modificador del
+Int. E
+Conjuros: el nivel de lanzador de un bardo es igual a su nivel de clase.
+El número de conjuros diarios de un bardo no se incrementa después del
+20; nivel. El bardo no aprende conjuros adicionales.
+Música de bardo: el bardo no obtiene nuevos efectos de la música de
+bardo por sus rangos en Interpretar,
+Conocimiento de bardo: el bardo añade su nivel de clase + el modificador de Inteligencia en todas las pruebas de conocimiento de bardo,
+como se hace habitualmente, ______
+clase como la progresión especial del monje en ataques desarmados) pueden
+otorgar acciones o ataques adicionales que excedan este límite. Pero no importa
+lo alto que sea el ataque base que una criatura consiga, nunca podrá realizar más
+de cuatro ataques con ese arma usando una acción de ataque completo.
+El límite para la salvación base es también una decisión tomada por razones de juego. Hasta 202 nivel, las salvaciones base progresan a diferente
+ritmo (salvaciones “buenas” contra “malas”; consulta la tabla 3-1, en el
+Manual del jugador). Si esa progresión continuase, la diferencia entre las
+salvaciones base de un personaje aumentaría hasta tal punto que dos situaciones distintas con la misma CD, podrían suponer dos amenazas de magnitudes muy diferentes. Por ejemplo, la diferencia entre una tirada de salvación
+buena y una mala, para un personaje de 60; nivel, sería de 12 puntos (+32
+contra +20). Añádele los bonificadores por puntuaciones de característica
+elevadas y los objetos mágicos que el personaje probablemente tenga, y
+puedes esperar que la diferencia sea aún mayor. Esto conduce a situaciones
+donde un personaje tendría éxito en una salvación de Fortaleza con un resultado de 2 o más, pero tendría que conseguir un 20 para superar una de
+Reflejos contra la misma CD. Por este motivo, las salvaciones base no se
+incrementan después del 20 nivel, sino que las salvaciones épicas se incrementan a un ritmo fijo para todos los personajes épicos.

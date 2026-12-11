@@ -1,0 +1,113 @@
+Trampas de ataque cuerpo a cuerpo: estas trampas causan el mismo
+daño que las armas de cuerpo a cuerpo “empuñadas”. Enel caso de un
+desplome de rocas, puedes asignar el daño contundente que quieras, pero recuerda que quien vaya a rearmar la trampa tiene que devolver las rocas a su sitio. Una trampa de ataque cuerpo a cuerpo puede construirse 4,
+con un bonificador incorporado en las tiradas de ataque, igual que si laj
+| propia trampa tuviera una puntuación alta de Fuerza,
+| Trampas de conjuros: las trampas de conjuros producen los efectos;
+| del conjuro, como se describa en la entrada apropiada del Manual del ju-4
+¿gador. Como los conjuros, las. trampas basadas en conjuros que permitan.
+lun TS tienen una CD igual a 10+el nivel del conjuro + el modificador de!
+la característica relevante del lanzador...
+Trampas de dispositivo mágico: estas. rampas producen los efectos
+de cualquier conjuro incluido en su construcción, tal y como se describa
+en la entrada apropiada del Manual del jugador. Si el conjuro permite un
+TS, su CD es 10 + el nivel del conjuro Xx 1'5. Algunos conjuros en lugar de
+¿eso realizan tiradas de ataque.
+, Especial: algunas trampas tienen rasgos diversos que producen efectos es- |
+| peciales, como el ahogarse en una trampa de agua o el daño de características |.
+¡debido al veneno, LosTS y el daño dependen del veneno (ver tabla 8-3: vene- j
+nos, pág, 299) o son determinados por el constructor, según sea apropiado. |
+Rasgos diversos de las trampas
+Algunas trampas incluyen rasgos opcionales que pueden hacerlas mucho más mortíferas. Los más comunes se enumeran a continuación.
+Activación retardada: el retraso en la activación es la cantidad de tiem-
+|po que transcurre entre el disparo de la trampa y el momento en que causa
+| daño. Una trampa inevitable siempre tiene el rasgo de activación retardada.
+| Ataque de toque: este rasgo se aplica a cualquier trampa que requiera tan
+' sólo un ataque de toque con éxito (a distancia. o cuerpo.a cuerpo) para impactar.
+Blancos múltiples: las trampas con este rasgo pueden afectar a más
+¡de un personaje. 0000 Baila
+| Dispositivo alquímico: las trampas mecánicas pueden incorporar dis-
+| positivos alquímicos, así como otras sustancias u objetos especiales, como
+bolsas de maraña, fuego de alquimista, piedras de trueno y demás. Algunos
+de estos objetos imitan efectos de conjuros. Por ejemplo, el efecto de una
+bolsa de maraña es similar al del conjuro enmarañar, y Jos efectos de una piedra de trueno son iguales a los de un conjuro de sondera. Si el objeto imita el]
+efecto de conjuro, aumenta el VD tal y como se muestra en la tabla 3-13..1.
+Estacas de foso: trata las estacas del fondo de un foso como dagas, cada.
+una con un bonificador de ataque de +10. El bonif. de daño para cada esta- |
+ca es de +1 por cada 10' de profundidad (hasta un máximo de +5). Cada per '
+sonaje que caiga dentro del foso es atacado por 1d4 estacas. Las estacas de
+foso no se añaden al daño medio de la trampa (ver Daño medio, pág. 75).
+Fondo de foso: si hay algo diferente a estacas en el fondo de un foso,
+es mejor tratarlo comouna trampa separada (ver Trampas múltiples, pág.
+75) con un disparador de localización que se active.con cualquier impac-
+¡to significativo, como un personaje que caiga. Las posibilidades para las
+| trampas de fondo de foso incluyen ácido, monstruos, o agua.
+| Gas: en una trampa de gas, el peligro se encuentra en inhalar el vene-
+¡no que libera. Las trampas que emplean gas. normalmente tienen los rasgos de inevitable y activación retardada (consultar dichos apartados).
+Pan
+VARIANTE: ¿QUÉ SIGNIFICA INUTILIZAR MECANISMO?
+Así que has superado tu prueba de Inutilizar mecanismo para la trampa. ¿Qué
+efectos tiene esto sobre ella? Con esta variante, la respuesta a esa pregunta
+depende de la cantidad con la que el personaje sobrepasó la CD. Consulta la
+sección que corresponda a tu margen de éxito para conocer los resultados.
+Resultado de la prueba entre CD y CD+3: la próxima vez que el disparador
+deba activar la trampa, no lo hará. Sin embargo, después el disparador funcionará normalmente, y será necesaría otra prueba de Inutilizar mecanismo para
+volver a desarmarla.
+Resultado de la prueba entre CD+4 y CD+6: la has desmontado y no funcionará de nuevo hasta que la rearmen. Si es una trampa con rearme automático,
+utiliza el siguiente resultado.
+Inevitable: cuando todo el muro del dungeon se desplaza para aplas-,
+tarte, tus reflejos rápidos no te salvarán, ya que es imposible que el muro!
+falle, Una trampa con este rasgo no tiene ni bonificador de ataque niTS4,
+para evitarla, pero tiene activación retardada (consultar apartado). La ma]
+Lyoría de las trampas de líquido y gas. son inevitables. 3)
+| Líquido: cualquier trampa que incluya el riesgo de ahogarse (como una
+yhabitación cerrada llenándose de agua o una zona de arenas movedizas) en-
+[tra en esta categoría. Las. trampas que emplean líquido, normalmente tié-,
+nen los rasgos de inevitable y activación retardada (consultar apartado)...
+|. Veneno: las trampas que emplean veneno son más mortíferas
+equivalentes no envenenadas, por lo que tienen VD proporcionalmente sud]
+altos, Para determinar el modificador al VD de un determinado veneno con:
+sulta la tabla 3-13 (pág. 74). Sólo los venenos por herida, contacto o inhala-,
+ción son adecuados para trampas; los que actúan por ingestión no sirven,
+Algunas trampas (como una mesa cubierta de veneno de contacto).sim-|
+plemente causan daño por veneno. Otras, como las flechas envenenadas 0.
+yla hoja de una espada, causan además daño a distancia O CUerpo.a. cuerpo,
+EJEMPLOS DETRAMPAS J
+Las siguientes trampas son adecuadas para proteger un dungeon, una casa.
+| gremial de comerciantes o un complejo militar. Los.costes dados para las,
+trampas mecánicas son los precios de mercado; los de las trampas de dís-,
+positivo mágico corresponden.a las materias primas. El nivel de lanzador y
+la clase utilizada en los conjuros empleados para producir los efectos de ha,
+trampa se proporcionan en las entradas de las trampas de dispositivo mági:
+co y de conjuro. Para todos los demás conjuros utilizados (en los disparado-;
+res, por ejemplo), se ha supuesto que el nivel del lanzadores el mínimo requerido, TN A o
+Trampas de VD1____ jas des
+Alambre de púas cruzando el corredor: VD 1; mecánica; disparado,
+localización; sin rearme; Atg +10 cuerpo a cuerpo (2d6, alambre); b
+múltiples (el primer blanco en cada una de dos casillas de 5' adyacentes); Bus!
+car (CD 22); Inutilizar mecanismo (CD 15). Precio de mercado: 400-po..—— ]
+Descarga de dardos: VD 1; mecánica; disparador de localización; rear,
+me manual; Atq +10 a distancia (1d4+1, dardo); blancos múltiples (dispara
+1d4 dardos a cada blanco en dos casillas adyacentes de 5); Buscar (CD 14);
+Inutilizar mecanismo (CD 20). Precio de mercado: 500 po.
+Pomo de puerta embadurnado con veneno de contacto: VD 1; me-
+'cánica; disparador de contacto (unido); rearme manual; veneno (líquido cerebral de carroñero reptante, TS Fortaleza [CD 13] resiste, parálisis/0); Buscar (CD 19); Inutilizar mecanismo (CD 19). Precio de mercado: 900 po.
+Trampa de aguja envenenada: VD 1; mecánica; disparador de contacto; rearme manual; Atq +8 a distancia (1 más veneno de aceite de sangreverde); Buscar (CD 22) Inutilizar mecanismo (CD 20). Precio de mercado: 1.300 po.
+Trampa de bloque oscilante: VD 1; mecánica; disparador de contacto;
+rearme manual; Atq +5 cuerpo a cuerpo (4d6, bloque de roca); Buscar (CD
+20); Inutilizar mecanismo (CD 20). Precio. de mercado: 500 po.
+Trampa de dardo envenenado; VD 1; mecánica, disparador de localiza:
+ción; rearme manual; Atq +8 a distancia (1d4 más veneno, dardo); veneno (ra-,
+íz de sanguinaria, TS Fortaleza [CD 12] resiste, 0/1d4 Con + 1d3 Sab); Buscar;
+(CD 20), Inutilizar mecanismo (CD-18). Precio de mercado: 700 po.
+Resultado de la prueba entre CD+7 y CD+9: la has roto bien rota y no
+volverá a funcionar hasta que alguien la repare utilizando la habilidad de Arte
+(fabricación de trampas). Esta reparación cuesta 1d3 x 10% del coste total de
+construcción de la trampa.
+Resultado de la prueba mayor que CD+10: puedes, o bien romper la trampa
+como se acaba de explicar, o añadirle una característica de desactivación. Esta
+última opción te permite o bien pasar por la trampa sin dispararla o evitar su efecto,
+pero la trampa sigue activa, Por ejemplo, un personaje que logre este grado de éxito
+en una prueba de Inutilizar mecanismo puede atascar una trampa de muelle para
+que no dispare, o fijarse en el pequeño nicho en la pared que proporciona refugio
+frente a la roca rodante.

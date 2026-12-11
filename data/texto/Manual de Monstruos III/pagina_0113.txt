@@ -1,0 +1,101 @@
+Compasivo (Ex): un guardián vegetal puede infligir daño atenuado con cualquiera de sus ataques sin sufrir la penalización
+habitual de -4 a su ataque. La criatura elige cuando inflige daño
+letal o daño atenuado dependiendo de las órdenes que haya
+recibido de su creador. Las órdenes de capturar o reducir a los
+enemigos hacen que el guardián vegetal use ataques atenuados;
+cualquier otra orden de ataque hace que la criatura inflija daño
+letal.
+Quedar inmóvil (Ex): un guardián vegetal puede quedarse
+tan quieto que parece un arbusto normal esculpido. Un observador debe realizar con éxito una prueba de Avistar CD 30 para
+darse cuenta de que el guardián vegetal es en realidad una criatura animada.
+Habilidades: un guardián vegetal tiene un bonificador racial
++8 a las pruebas de Moverse sigilosamente.
+GUARDIÁN VEGETAL JABALÍ
+Planta Mediana
+Iniciativa: +3
+Velocidad: 40' (8 casillas)
+CA: 17 (Destreza +3, natural +4), toque 13, desprevenido 14
+Ataque base/Presa: +3/+6
+Ataque: cornada +6 c/c (2d6+4)
+Ataque completo: colmillo +6 c/c (2d6+4)
+Frente/Alcance: 5/5'
+Ataques especiales: compasivo, ferocidad
+Cualidades especiales: RD 10/cortante, quedarse quieto,
+rasgos de planta, sentido de la vibración 90, visión en la
+penumbra, vulnerable al fuego
+Tiros de salvación: Fort +6, Ref +4, Vol +1
+Características: Fue 17, Des 16, Con 14, Int—, Sab 10, Car 1
+Habilidades: Moverse sigilosamente +11
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o jardín (2-8)
+Valor de desafío: 3
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Un guardián vegetal jabalí mide 3'de altura hasta los hombros y
+4'de largo. Pesa unas 100 lb.
+Combate
+Un guardián vegetal jabalí tiene el siguiente ataque especial:
+Ferocidad (Ex): un guardián vegetal jabalí continúa luchando
+sin penalización incluso cuando está incapacitado o moribundo.
+GUARDIÁN VEGETAL LEÓN
+Planta Grande
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 17 (Destreza +2, natural +6, tamaño -1), toque 11,
+desprevenido 15
+Ataque base/Presa: +7/+18
+Ataque completo: 2 garras +13 c/c (1d6+7) y mordisco +8 C7c
+Frente/Alcance: 10/10'
+Ataques especiales: abalanzarse, agarrón mejorado,
+compasivo, desgarramiento
+Cualidades especiales: RD 10/cortante, quedarse quieto,
+rasgos de planta, sentido de la vibración 90' visión en la ,
+penumbra, vulnerable al fuego
+Tiros de salvación: Fort +11, Ref +5, Vol +3
+Características: Fue 25, Des 14, Con 18, Int—, Sab 10, CaP'1
+Habilidades: Moverse sigilosamente +10
+Dotes: -
+Entorno: cualquiera
+Organización: solitario o jardín (2-8)
+Valor de desafío: 7
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Un guardián vegetal león mide hasta 8'de largo y pesa unas
+Combate
+Un guardián vegetal león tiene los siguientes ataques especiales:
+Agarrón mejorado (Ex): para utilizar esta aptitud, un guardián vegetal león debe impactar con su ataque de mordisco. A
+continuación puede intentar comenzar una presa como acción
+gratuita sin provocar ataques de oportunidad. Si gana la prueba
+de presa, establece un agarre y puede desgarrar en los asaltos
+siguientes.
+Abalanzarse (Ex): si un guardián vegetal león carga contra
+un enemigo, puede realizar un ataque completo, incluyendo dos
+ataques de desgarramiento.
+Desgarramiento (Ex): bonificador de ataque +13 c/c, daño
+GUARDIÁN VEGETAL TRICERÁTOPO
+Planta Enorme
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 18 (Destreza +1, natural +9, tamaño —2), toque 9,
+desprevenido 17
+Ataque base/Presa: +15/+34
+Ataque: cornada +24 c/c (4d6+16 o Carga poderosa 7d6+16)
+Ataque completo: cornada +24 c/c (4d6+16)
+Frente/Alcance: 15/10'
+Ataques especiales: compasivo, pisotear 4d6+16
+Cualidades especiales: RD 10/cortante, quedarse quieto,
+rasgos de planta, sentido de la vibración 90', visión en la
+penumbra, vulnerable al fuego
+Tiros de salvación: Fort +18, Ref +7, Vol +6
+Características: Fue 33, Des 12, Con 22, Int—, Sab 10, Car 1
+Habilidades: Moverse sigilosamente +9
+Dotes: Carga poderosa*
+Entorno: cualquiera
+Organización: solitario o jardín (2-8)
+Valor de desafío: 12
+Tesoro: no

@@ -1,0 +1,92 @@
+—Bonificador racial +4 a las salvaciones contra venenos.
+— Imposición de manos (Sb): esto funciona como la aptitud del pala-
+“dí, pero el guardinal puede curar tanto daño por día como sus propios
+puntos de golpe totales.
+— Inmunidad a la electricidad y la petrificación.
+- —Resistencia al frío 10 y al sonido 10.
+—Telepatía animal (Sb): esta aptitud funciona como un conjuro de
+hablar con los animales lanzado por un lanzador de conjuros de 8? nivel
+(pero no requiere sonido).
+¿Visión en la oscuridad hasta 60' y visión en la penumbra.
+ORAL
+¿Ajeno Mediano (bueno, extraplanario, guardinal)
+Dados de golpe: 7d8+35 (66 pg)
+Iniciativa: +6
+Velocidad: 40' (8 casillas), Vl 90' (buena) Avoral
+CA: 24 (+6 Des, +8 natural), toque 16, desprevenido 18
+¡Ataque base/Presa: +7/+9
+E Espacio/Alcance: 5'/5
+Ataques especiales: aptitudes sortílegas, aura de miedo
+Cualidades especiales: inmunidad a la electricidad y la
+petrificación, imposición de manos, RD 10/maligna o
+plateada, RC 25, resistencia al frío 10 y al sonido 10,
+telepatía animal, visión en la oscuridad hasta 60,
+visión en la penumbra, visión verdadera
+¡Salyaciones: Fort +10 (+14 contra veneno), Ref +11,.
+Vol +8
+Características: Fue 15, Des 23, Con 20, Int 15, Sab
+L 16,Cartó
+Habilidades: Averiguar intenciones +13, Avistar
++21, Concentración +15, Conocimiento de
+conjuros +12, Diplomacia +7, Disfrazarse +3
+(+5 a actuar), Engañar +13, Esconderse +16,
+Escuchar +13, Intimidar +5, Montar +8,
+Moverse sigilosamente +16, Saber (uno
+cualquiera) +12, Trato con animales +13
+Dotes: Ataque en vuelo, Potenciar aptitud
+sortilega (proyectil mágico), Sutileza con
+las armas
+Entorno: los campos benditos del
+Eliseo
+Organización: solitario, pareja o
+escuadra (3-5)
+Valor de desafío: 9
+Tesoro: monedas no; bienes doble;
+objetos estándar
+Alineamiento: neutral bueno (siempre)
+(Grande)
+Ajuste de nivel: —
+“Esa criatura posee el cuerpo de un humano alto y musculoso, pero con grandes alas
+poderosas en lugar de brazos. Su rostro es más humano que de ave, pero su cabello
+barece una capucha de plumas, y sus ojos son de color dorado brillante. Sus piemas
+poseen fuertes garras y barbas de pluma que hacen las veces de cola durante el vuelo.
+os huesos de un avoral son fuertes pero huecos, por lo que incluso los
+jemplares más grandes no pesan más de 120 lb. Un avoral mide unos 7 L
+dealtura.
+Las alas de los ayorales tienen pequeñas manos en los puntos intermedios.
+ando las llevan plegadas, esos apéndices se encuentran más o menos
+¡donde los hombres tienen las manos, y pueden utilizarse de la misma forma.
+Su agudeza visual es prácticamente inigualable. Pueden observar detales en objetos situados a un máximo de 10 millas, y se dice que pueden
+¡percibir el color de ojos de una criatura a 200 pasos de distancia.
+Combate
+En el suelo, los avorales pueden arremeter con sus alas, asestando duros
+golpes. Sin embargo, prefieren enfrentarse a sus enemigos en el aire,
+donde pueden emplear sus durísimas garras y sacar el máximo provecho
+a su velocidad y agilidad aéreas. La contrapartida es que no pueden atacar
+con sus alas cuando están volando.
+Las armas naturales de un avoral, así como cualquier arma que pueda
+esgrimir, se consideran como de alineamiento bueno en lo referente a
+sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: auxilio divino, círculo mágico contra el mal
+(sólo a sí mismo), contorno borroso (sólo a sí mismo), detectar magia, disipar magia,
+inmovilizar persona, luz, orden imperiosa (CD 14), proyectil mágico, puerta dimensional, ráfaga de viento (CD 15) y ver lo invisible; 3 al día: rayo relampagueante (CD
+16). Estas aptitudes son como los conjuros lanzados por un lanzador de 82
+nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Aura de miedo (Sb): una vez al día, los avorales pueden crear un aura
+de miedo de 20' de radio. Por lo demás, será idéntica a un conjuro de miedo
+(CD 17) lanzado por un lanzador de 8? nivel. La CD de la salva-
+Ry ción utiliza el bonificador de Carisma.
+Visión verdadera (Sb): funciona como el
+conjuro de visión vendadera lanzado por un lanzador de
+14?nivel, excepto que posee alcance personal y que
+FU el avoral debe concentrarse durante
+F A Ml ú L asalto completo antes de que
+surta efecto. A partir de entonces, seguirá activo mientras el avoral continúe
+concentrado,
+Habilidades: los agudos ojos de los avorales les conceden un bonificador racial de +8 a las pruebas de Avistar.
+EONAL
+Ajeno Mediano (bueno, extraplanario, guardinal)
+Iniciativa: +3
+Velocidad: 60' (12 casillas)
+CA: 27 (+3 Des, +14 natural), toque 13, desprevenido 24
+Ataque base/Presa: +12/+20

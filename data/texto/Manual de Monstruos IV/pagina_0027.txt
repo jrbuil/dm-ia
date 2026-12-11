@@ -1,0 +1,112 @@
+Habilidades Avistar +16, Escapismo +32, Esconderse +29,
+Escuchar +26, Moverse sigilosamente +32, Saber (los Planos)
++13, Supervivencia +23 (+25 en otros planos), Uso de cuerdas
++10 (+12 con ataduras)
+Avance 27-40 DG (Grande)
+Vientos protectores (Sb): un destructor ciclónico controla el aire
+a su alrededor para desviar golpes, flechas e incluso rayos
+mágicos. El destructor obtiene un bonificador +6 de desvío a
+su CA.
+Castigo de los siete vientos (Sb): un destructor ciclónico puede
+realizar un ataque de toque cuerpo a cuerpo, que genera una
+brusca ráfaga de viento que azota a su víctima. Este ataque
+causa 4d6+7 puntos de daño. Las criaturas inmunes a los
+golpes críticos sufrirán 1d6+7 puntos de daño.
+Vientos lacerantes (Sb): como acción estándar, un destructor
+ciclónico puede crear una increíble ventolera tormentosa en
+una explosión de 100' de radio centrada en sí mismo. Una
+criatura que se encuentre en esta zona deberá superar un TS
+de Reflejos contra CD 28, o verse empujada hasta 30' en la
+dirección deseada por el destructor. La criatura puede elegir
+fallar voluntariamente esta salvación. Un destructor puede
+empujar a una criatura afectada fuera del área de acción de
+esta aptitud, pero nunca hacer que se detenga en el espacio
+de otra criatura u objeto. La CD de la salvación se basa en
+Fuerza.
+Una criatura sufre un penalizador -4 a este TS por cada
+categoría de tamaño por debajo de Mediano. Las criaturas
+mayores obtienen un bonificador +4 por cada categoría de
+tamaño por encima de Mediano.
+Cuando un destructor ciclónico active esta aptitud podrá elegir
+afectar sólo a algunas de las criaturas que estén dentro del
+área de efecto, dejando indemnes a las que desee.
+Habilidades: un destructor ciclónico disfruta de un bonificador
++10 racial a sus pruebas de Escapismo, Esconderse, Escuchar,
+Moverse sigilosamente y Supervivencia.
+Yan-C-Bin, el príncipe de los elementales de aire malignos, envía
+alos destructores ciclónicos para dispersar a sus enemigos como
+cometas en medio de una tormenta.
+CONOCIMIENTO SOBRE LOS DESTRUCTORES
+CICLÓNICOS
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los destructores ciclónicos. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+15 Esta criatura compuesta por vientos ululantes es,
+obviamente, un elemental. Este resultado revelará todos
+sus rasgos de elemental y el subtipo de aire.
+25 Esta criatura es un destructor ciclónico, avatar de Yan-C-
+Bin, príncipe de los elementales de aire malignos. Su
+transparente cuerpo está compuesto únicamente por un
+intenso viento.
+30 El dominio del aire que tiene un destructor ciclónico le
+permite desplazar a sus rivales y aliados por todo el
+campo de batalla.
+35 Un destructor ciclónico puede desgarrar a una criatura
+con sus ráfagas de viento, pero aquellas inmunes a los
+golpes críticos sufren mucho menos daño.
+Estrategias y tácticas
+Su capacidad para generar fuertes corrientes de aire permite al
+destructor ciclónico dominar el campo de batalla. Puede lanzar
+a sus rivales de un lado a otro, haciendo que choquen entre sí y
+anulando sus tácticas o lanzamiento de conjuros.
+Un destructor ciclónico rinde mucho más si lucha junto a
+los demás habitantes de un templo del aire del Ojo elemental
+arcano. Tiene la capacidad de generar intensas ráfagas de aire a
+través de los cuerpos de sus enemigos, que pueden llegarincluso
+aarrancarles sus órganos; no obstante, esta forma de ataque tiene
+muy poco impacto sobre los elementales o los constructos, que
+son inmunes al daño adicional de los golpes críticos. Contra
+estos rivales, el destructor se quedará atrás para dejar que otros
+se traben en combate cerrado, empleando sus vientos lacerantes
+para desequilibrar o despistar a sus enemigos, o moverlos hacia
+posiciones poco ventajosas. También será capaz de desplazar a
+sus aliados a los sitios donde puedan ser más eficaces.
+Encuentro de ejemplo
+Los destructores ciclónicos luchan mejorjunto a otros monstruos
+grandes y fuertes, que puedan beneficiarse del caos que creen.
+Fuerza de ataque (NE 16): un destructor ciclónico y tres
+gigantes de las nubes forman la fuerza de ataque principal de un
+templo del aire. Los vientos lacerantes del destructor evitarán que
+los combatientes se lleguen a trabar con los gigantes, que podrán
+sacar todo el partido posible a su gran alcance natural, mientras
+que dejarán a los lanzadores de conjuros enemigos en posiciones
+vulnerables. El destructor también podrá usar su control del
+viento para colocar a los gigantes en posiciones de flanqueo, o
+sacarlos de situaciones peliagudas.
+Ecología
+Un destructor ciclónico ayuda a los sacerdotes del aire del Ojo
+elemental arcano. Estos seres son estrategas astutos y un complemento excelente a los lanzadores de conjuros del templo.
+Yan-C-Bin envía a estas criaturas cuando un templo pasa poruna
+mala racha, sobre todo si sufre el ataque de los siervos de otros
+príncipes elementales.
+Entorno: los destructores ciclónicos son nativos del plano
+Elemental del aire, y suelen hallarse en un templo del aire del Ojo
+elemental arcano o en un nodo de aire. Los destructores viajan
+por el aire allá donde el deber los llame.
+Características físicas típicas: un destructor ciclónico mide
+16' de alto y pesa unas 5 lbs. Tiene la apariencia de una estilizada
+columna de aire arremolinado, aunque con ciertos rasgos humanoides.
+Alineamiento: como creaciones de Yan-C-Bin, los destructores ciclónicos siempre son Neutrales malignos.
+Tesoro típico
+Los destructores ciclónicos acaparan tesoros en nombre de su
+amo, Yan-C-Bin. Prefieren las monedas y gemas, que pueden atrapar al vuelo y desplazar en complejas pautas que hacen las veces
+de alabanza a su temible señor. Un destructor ciclónico tiene el
+tesoro estándar para su VD, alrededor de unas 22.000 po.
+DISCÍPULO DEL HOLOCAUSTO
+(AVATAR DE FUEGO)
+Una alta criatura de forma humana, compuesta por llamas, se alza
+ante vosotros. Viste una túnica roja sin adornos, que parece flotar y
+ondular en medio del tremendo calor reinante, mientras que el aire a

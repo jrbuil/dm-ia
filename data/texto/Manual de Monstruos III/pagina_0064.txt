@@ -1,0 +1,106 @@
+_ DRAGON ANGUILA «
+Dragón Grande (acuático)
+Iniciativa: +4
+Velocidad: 20' (4 casillas), Nd 60'
+CA: 27 (natural +18, tamaño 1), toque 9, desprevenido 27
+Ataque base/Presa: +14/+26
+Ataque: mordisco +21 c/c (4d8+12 o Carga poderosa 4d8+12
+más 2d6)
+Ataque completo: mordisco +21 c/c (4d8+12)
+Frente/Alcance: 10/5'
+Ataques especiales: agarrón mejorado, engullir
+Cualidades especiales: inmunidad a los efectos de sueño
+mágico y parálisis, olfato agudo, RD 5/adamantita, sentido
+ciego 30) visión en la oscuridad 60, visión en la penumbra
+Tiros de salvación: Fort +14, Ref +9, Vol +10
+Características: Fue 26, Des 11, Con 21, Int 8, Sab
+Habilidades: Averiguar intenciones Je
+Esconderse +13, Escuchar +18,
+Nadar +16
+Dotes: Ataque poderoso,
+Carga poderosa”, Embestida
+mejorada, Hendedura,
+Iniciativa mejorada, Romper
+arma mejorado
+Entorno: aguas templadas
+Organización: solitario o
+pareja
+Valor de desafío: 11
+Tesoro: estándar
+Alineamiento: normalmente neutral
+maligno
+DG (Enorme)
+Ajuste de nivel: —
+Escamas plateadas brillan tras los
+musculosos flancos de esta criatura
+larga y delgada. Un dentado pico surge
+bajo unos ojos terriblemente inteligentes.
+Parejas de aletas terminadas en garras
+surgen bajo su vientre, mientras que una cresta
+recorre toda su espalda. Dragón a
+La única cualidad que tiene el dragón anguila es que no puede
+permanecer cerca de otros dragones anguila excepto cuando
+se aparean y crían a su progenie. Un dragón anguila puede
+agujerear fácilmente el costado de un barco, devorando a la tripulación placenteramente mientras el barco se hunde. En grupo
+pueden llegar a destruir flotar enteras. Se sabe de capitanes que
+han negociado con dragones anguila para lograr que sus barcos |
+pasen sin daño alguno, pero los dragones anguila tienen la E
+reputación de ser grandes mentirosos y algunas tripulaciones
+que pensaban que estaban a salvo han desaparecido sin dejar
+ningún rastro.
+Un dragón anguila mide unos 20' de longitud y pesa unas
+Los dragones anguila hablan acuano y dracónico, y los especimenes más inteligentes hablan sajuaguín y común.
+.OMBATE
+Un dragón anguila prefiere atacar barcos cargando contra ellos,
+abriendo agujeros en su costado bajo la línea de flotación para
+intentar hundirlos. Si un oponente es demasiado grande como
+para engullirlo, el dragón anguila intentará apresarlo y sumergirse con él, para ahogarlo.
+Agarrón mejorado (Ex): para utilizar esta aptitud un dragón
+anguila debe impactar con un ataque de mordisco. Á continuación puede intentar comenzar una presa como una acción gratuita sin provocar ataques de oportunidad. Si gana la prueba de
+presa, establece un agarre y puede intentar engullir al enemigo
+en el siguiente asalto (ver abajo).
+Engullir (Ex): un dragón anguila puede intentar engullir
+a un oponente apresado, siempre que sea de tamaño Mediano
+o menor, mediante una prueba de presa. La
+criatura engullida sufre 1d8+8 puntos de
+daño aplastante cada asalto y 8 puntos de
+daño por ácido debido al estómago
+del dragón anguila. Una criatura
+engullida puede abrirse camino
+cortando con un arma ligera perforante o cortante hasta infligir
+25 puntos de daño al estómago
+(CA 17). Una vez que la criatura
+ha salido, la acción muscular
+cierra el agujero; cualquier otra
+criatura engullida debe abrirse
+camino por sus propios medios.
+El estómago de un dragón
+anguila Grande puede contener 2 criaturas Medianas,
+8 Pequeñas, 32 Menudas, 128
+Diminutas o 512 Minúsculas.
+Sentido ciego (Ex): un dragón
+anguila puede localizar a criaturas
+bajo el agua que se encuentren a menos
+de 30' por medios no visuales. Los oponentes
+que el dragón anguila no puede ver en reali-
+% dad aún conservan la ocultación total contra el
+dí dragón anguila. Esta aptitud sólo funciona cuando
+el dragón anguila esta bajo el agua.
+Olfato agudo (Ex): un dragón anguila puede percibir a
+criaturas que se encuentren a menos de 180' gracias a su
+Pe olfato, y puede detectar sangre en el agua hasta una milla
+de distancia.
+Habilidades: un dragón anguila posee un bonificador racial
++8 a cualquier prueba de Nadar para realizar alguna acción
+especial o evitar un peligro. Siempre puede elegir 10 en una
+prueba de Nadar, incluso si esta distraído y en peligro. Puede
+utilizar la acción de correr mientras nada, siempre que sea en
+línea recta.
+OS DRAGONES ANGUILA
+N EBERRON
+Los dragones anguila viven en los océanos de Eberron y se alimentan de los dragones tortuga y los barcos. Son más habituales
+en las islas al norte de Xen'drik, donde habitan los sajuaguín. La
+relación entre los dragones anguila y los sajuaguín no esta clara.
+Los sajuaguín hablan de una alianza con las criaturas, pero los
+dragones anguila consideran claramente a los sajuaguín como
+servidores, o como esclavos, y como guardianes de sus tesoros.

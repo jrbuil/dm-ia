@@ -1,0 +1,94 @@
+en Sabiduría, la cual mejora su CA, le otorga usos adicionales
+de sus poderes del hi y le ayuda a localizar a sus enemigos con
+habilidades como Avistar y Escuchar.
+Alineamiento: cualquiera.
+Dado de golpe: de.
+Dinero inicial: 4d4x10 po.
+Habilidades de clase
+Las habilidades de clase del ninja (y la característica clave
+de cada una) son Abrir cerraduras (Des), Artesanía (Ing),
+Averiguar intenciones (Sab), Avistar (Sab), Buscar (Int), Concentración (Con), Disfrazarse (Car), Engañar (Car), Equilibrio
+(Des), Escapismo (Des), Esconderse (Des), Escuchar (Sab),
+Inutilizar mecanismo (Ing), Juegos de manos (Des), Moverse
+sigilosamente (Des), Nadar (Fue), Piruetas (Des), Reunir
+información (Car), Saltar (Fue) y Trepar (Fue).
+Puntos de habilidad en 1: nivel: (6 + modif. de Int)
+Puntos de habilidades en cada nivel adicional: 6 +
+modificador de Int.
+Rasgos de clase
+Los siguientes son los rasgos de clase del ninja.
+Competencia con armas y armaduras: los ninja tienen
+competencia con todas las armas simples, así como con
+ballesta de mano, kama, kukri, nunchaku, sai, arco corto,
+espada corta, shuriken y siangham. En cambio, no poseen
+competencia con ningún tipo de armadura ni escudo.
+Bonificador a la CA (Ex): un ninja tiene un gran entrenamiento para esquivar golpes y posee un sexto sentido que
+le permite evitar incluso los ataques imprevistos. Cuando no
+lleva armadura y está sin impedimenta, añade su bonificador
+de Sabiduría (de tener) a su CA. Esta aptitud no se apila con
+el bonificador a la CA del monje (un ninja con niveles de esa
+clase no suma el bonificador dos veces). Además, un ninja
+obtiene un bonificador de +1 a su CA a 5?nivel. Éste aumenta
+en 1 cada cinco niveles de clase posteriores (+2 al 10, +3 al
+Estos bonificadores a la CA se aplican incluso contra
+ataques de toque o cuando el ninja está desprevenido. No
+obstante, el personaje los pierde cuando está inmovilizado
+o indefenso, cuando lleva cualquier tipo de armadura o una
+carga media o pesada o cuando porta un escudo.
+Encontrar trampas (Ex): un ninja puede utilizar la habilidad de Buscar para localizar trampas con una CD mayor de
+20, y la de Inutilizar mecanismo para desactivar trampas o
+desarmar las que sean mágicas. Consulta el rasgo de clase de
+pícaro, pág. 57 del Manual del jugador.
+Golpe súbito (Ex): si un ninja puede sorprender a un
+oponente cuando éste sea incapaz de defenderse con eficacia
+de su ataque, puede golpear un punto vital para infligir daño
+adicional. Cuando al objetivo de un ninja se le deniegues:
+bonificador de Destreza a la CA (lo tenga o no realmente
+éste inflige 1d6 puntos de daño adicional con su ataque
+Este daño adicional aumenta en 1d6 puntos cada dos nivele
+de clase posteriores. Sin embargo, no puede utilizar golpe:
+súbito cuando flanquee a un oponente a menos que a éste
+se le deniegue su bonificador de Destreza a la CA.
+Este daño también se aplica a los ataques a distancia contr
+objetivos que se encuentren a 30' o menos. Las criaturas con
+ocultación, las que carezcan de una anatomía reconocible,
+las inmunes al daño adicional de los golpes críticos, no son
+vulnerables a esta aptitud. Asimismo, un ninja no puede
+asestar un golpe súbito cuando golpea a una criatura cuyos
+órganos vitales están fuera de su alcance.
+Un ninja no puede utilizar esta aptitud para infligir daño
+no letal. Las armas capaces de causar únicamente este último
+tipo de daño no infligen el adicional cuando se utilizan como
+parte de un golpe súbito.
+El daño adicional de golpe súbito se apila con el de ataque
+furtivo siempre que ambos puedan aplicarse al mismo objetivo.
+Poder del ki (Sb): un ninja puede canalizar su ki para
+manifestar poderes especiales de sigilo y movilidad. Puede
+utilizar sus poderes del ki un número de veces al día iguala
+la mitad de su nivel de clase (mínimo 1) más su bonificador
+de Sabiduría (si tiene). Estos poderes sólo pueden utilizarse!
+si el ninja no lleva armadura y está sin impedimenta.
+Siempre que la reserva ki del ninja no esté vacía (es decir,
+mientras le quede al menos un uso diario), gana un bonif
+cador de +2 a sus salvaciones de Voluntad.
+Los poderes del ki de un ninja son paso fantasmal, esquiva
+mediante ki, golpe fantasmal, esquiva mediante ki mayor y
+paseo fantasmal. Cada poder se describe por separado más
+adelante.
+Paso fantasmal (Sb): comenzando en el 2*nivel, un ninja
+puede utilizar un uso diario de su poder del ki para volverse
+invisible durante 1 asalto. Utilizar esta aptitud es una acción:
+rápida (consulta Acciones rápidas y acciones inmediatas, pág.
+137) que no provoca ataques de oportunidad.
+A10*nivel, un ninja puede volverse etéreo cuando utiliza
+paso fantasmal en lugar de invisible.
+Empleo de venenos (Ex): en el 35" nivel y posteriores,
+un ninja nunca corre el riesgo de envenenarse por accidente
+cuando aplica veneno a un arma.
+Gran salto (Sb): a 42 nivel y superior, un ninja siempre
+realiza las pruebas de Saltar como si tomara carrerilla y
+tuviera la dote de Correr, lo que le permite dar saltos más
+largos sin tener que correr y le otorga un bonificador de +4
+a éstos (consulta la descripción de esta habilidad, pág. 80 del
+Manual del jugador). Esta aptitud puede utilizarla únicamente
+si no lleva armadura y como mucho una carga ligera.

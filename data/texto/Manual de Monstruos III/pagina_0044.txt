@@ -1,0 +1,102 @@
+Igual que disfrutan devorando los cerebros de criaturas menores,
+los azotamentes están interesados en encontrar nuevas maneras
+de crear siervos. Muchas criaturas son preservadas en las ciudades de los azotamentes para investigación, o para servir como
+base para nuevas creaciones monstruosas adecuadas para servir
+alos ilícidos.
+En tiempos pasados, los azotamentes experimentaron para
+descubrir los métodos necesarios para crear una nueva raza
+de siervos, consumiendo los cerebros de muchas criaturas
+durante el proceso. Sólo cuando uno de los ilícidos propuso
+dejar una parte del cerebro intacta, suficiente para preservar
+las funciones motoras del cuerpo, fue creada la primera criatura Sin mente.
+Una criatura Sin mente está al borde de la muerte como
+resultado del proceso de su creación, obteniendo poder de
+un ritual psiónico utilizado para insuflarle un semblante de
+vida.
+La creación de una criatura Sin mente requiere el esfuerzo
+conjunto de tres ilícidos, uno de los cuales debe ser el azotamentes que tuvo éxito adhiriendo sus cuatro tentáculos sobre
+el cráneo de la criatura. Se comienza devorando las partes del
+cerebro del sujeto hasta dejar solamente la parte que permite
+a la criatura moverse. En un cráneo casi vacío, a través de los
+agujeros creados por los tentáculos, se introduce una cantidad
+de fluido viscoso verde translúcido cargado psiónicamente.
+Cuando el cráneo de la criatura Sin mente es vuelto a llenar,
+los azotamentes tapan los cuatro agujeros del cráneo con un
+poco de mucosidad que se solidifica rápidamente en unas tapas
+holgadas.
+Al final del proceso, la criatura esta lista y dispuesta a cumplir las horribles órdenes de sus amos.
+Una criatura Sin mente puede pensar por sí misma. Aunque
+su cerebro casi ha desaparecido, el fluido viscoso psiónico colocado para reemplazar la materia gris proporciona a la criatura
+la capacidad de funcionar intelectualmente incluso mejor que
+antes de la transformación. El proceso también hace que la criatura sea más rápida, más fuerte, más resistente y (lo más importante para los azotamentes) que su apariencia física permanezca
+igual.
+Una criatura Sin mente parece en todos los aspectos igual que
+la criatura original, excepto por cuatro agujeros tapados en su
+cabeza, los cuales son obvios si se inspeccionan de cerca y puede
+darse esta oportunidad, de los que a veces mana una pequeña
+cantidad del fluido verdoso. Una criatura Sin mente es el espía
+casi perfecto para los ilícidos, capaz de regresar a su hogar y
+a su antigua vida sin temor a ser detectado mientras recaba
+información para preparar el inevitable ataque devastador de los
+ilícidos.
+Una criatura Sin mente está vinculada a sus tres amos ilícidos (consulta la cualidad especial “anfitrión de azotamentes, a
+continuación). Sin embargo, algunas han obtenido la libertad
+de sus amos. Si los tres ilícidos vinculados a una criatura Sin
+mente mueren, la criatura recupera su libre albedrío, aunque
+sigue estando alterada físicamente. Además, un conjuro de
+milagro o deseo dictado cuidadosamente pueden liberar de su
+vínculo a una criatura Sin mente e incluso revertir el proceso,
+aunque los ilícidos vinculados a la criatura son conscientes del
+intento y normalmente buscarán a su obstinado sirviente para
+volverlo a capturar o matarlo directamente.
+EJEMPLO DE CRIATURA SIN MENTE
+Este ejemplo utiliza un grimórlock como criatura base.
+Grimórlock Sin mente
+Humanoide monstruoso Mediano
+Dado de golpe: 2d8+6 (15 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas)
+CA: 20 (Destreza +2, natural +8), toque 12, desprevenido 18
+Ataque base/Presa: +2/+6 (+10 con tentáculo)
+Ataque: hacha de batalla +6 c/c (1d8+6/x3) y tentáculo +6 c/c
+Ataque completo: hacha de batalla +6 c/c (1d8+6/x3) y +
+tentáculo +6 c/c (1d6+4)
+Frente/Alcance: 5/5 (tentáculo hasta 10')
+Ataques especiales: agarrón mejorado, cono de légamo,
+constreñir 1d6+6, tentáculo sensitivo
+Cualidades especiales: anfitrión de azotamentes,
+inmunidades, olfato, RC 12, RD 5/mágica, vista ciega 40'
+Tiros de salvación: Fort +5, Ref +5, Vol +2
+Características: Fue 19, Des 15, Con 17, Int 12, Sab 8, Car 4
+Habilidades: Avistar +3, Engañar +1, Escapismo +6,
+Esconderse +4*, Escuchar +5, Intimidar +1, Trepar +6
+Dotes: Alerta, Gran fortaleza, Rastrear”, Reflejos de combate
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: normalmente legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: +5
+Este humanoide musculoso sin ojos, tiene un hilillo viscoso verde
+pálido resbalando por su cuello.
+Un grimórlock Sin mente sirve como espía para su amo azotamentes en su enclave natal.
+COMBATE
+Un grimórlock utiliza en combate su cono de légamo para intentar atrapar a todos los adversarios que pueda, antes de valerse de
+sus armas y su tentáculo.
+Cono de légamo (Sb): una vez al día, una vez al día, un grimórlock Sin mente puede lanzar un cono de légamo de 30' desde
+el interior de su cráneo. El cono inflige 2d6 puntos de daño por
+ácido (Reflejos CD 14 mitad). Cualquier criatura dañada por el
+légamo sufre una penalización -2 a sus salvaciones de Voluntad
+y está aturdida durante 1d4+1 asaltos (Fortaleza CD 14 niega
+el efecto de aturdimiento). La CD de la salvación se basa en la
+Constitución.
+Constreñir (Ex): un grimórlock Sin mente inflige 1d6+6
+puntos de daño si realiza con éxito una prueba de presa con su
+tentáculo.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un grimórlock Sin mente debe impactar con su tentáculo a una criatura
+Mediana o menor. A continuación puede intentar comenzar una
+presa como acción gratuita sin provocar ataques de oportunidad.
+Un grimórlock Sin mente tiene un bonificador racial +4 a las
+pruebas de presa realizadas con su tentáculo. Si gana la prueba
+de presa, establece un agarre y puede constreñir.

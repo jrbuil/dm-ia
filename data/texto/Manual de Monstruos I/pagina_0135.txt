@@ -1,0 +1,116 @@
+Los gigantes de piedra poseen una reputación inmerecida de ser gamberros lanzadores de piedras. De hecho, tienden a mostrarse reservados
+cuando hay extraños por los alrededores.
+Prefieren las prendas de cuero grueso, teñidas con tonos marrones y
+grises a juego con la piedra que les rodea.
+Los adultos tienen unos 12 de estatura y pesan en torno a 1.500 Ib. Los
+gigantes de piedra pueden vivir hasta los 800 años.
+Los gigantes de piedra tienden a mostrarse reservados ante la presencia de extraños, pero eso no significa que sean tímidos. Muchos de ellos
+poseen una vena artística. Algunos dibujan o pintan escenas de sus vidas
+en las paredes de sus cuevas y en pergaminos de piel curtida. A otros les
+gusta la música, y tocan flautas y tambores hechos de piedra. Otros fabrican joyas sencillas insertando cuentas de piedra pintada en collares.
+La mayoría de ellos son alegres, especialmente de noche. Les encantan
+las competiciones de lanzamiento de rocas y demás juegos que pongan
+a prueba la fuerza. Los grupos de gigantes suelen reunirse para lanzarse
+rocas los unos a los otros, siendo el bando perdedor aquel que reciba más
+pedradas. Los relatos acerca de tales encuentros narrados por viajeros son
+los culpables de la fama de salvajes que poseen estos gigantes.
+La bolsa de un gigante de piedra suele contener 2d12 rocas arrojadizas,
+1d4+6 objetos mundanos y la riqueza personal de su dueño. Las posesiones de estas criaturas no están especialmente limpias ni sucias, pero la
+mayoría de ellas están hechas de piedra.
+Combate
+Estos gigantes combaten a distancia siempre que resulta posible, pero, en
+caso de no poder evitar el cuerpo a cuerpo, usan sus gigantescas clavas de
+piedra cincelada.
+La táctica favorita de estos gigantes es permanecer prácticamente quietos, camuflándose con el entorno y, a continuación, avanzar para arrojar
+piedras y sorprender a sus enemigos.
+Atrapar rocas (Ex): los gigantes de piedra obtienen un bonificador
+racial de +4 cuando intentan atrapar al vuelo una roca arrojadiza.
+Lanzar rocas (Ex): el incremento de distancia para las rocas lanzadas
+por un gigante de piedra es de 180.
+Habilidades: *los gigantes de piedra obtienen un bonificador racial de
++8 a las pruebas de Esconderse cuando se encuentran en terreno rocoso.
+Gigantes de piedra ancianos
+Algunos gigantes de piedra desarrollan aptitudes especiales relacionadas con el
+entorno. Estos ancianos tienen al menos 15 puntos en Carisma y poseen aptitudes sortílegas que utilizan como hechiceros de 10* nivel. Una vez al día, puede
+usar piedra parlante, transformar piedra y hansmutar roca en barro o transmutar barro
+en roca (CD 17). La CD de la salvación utiliza el bonificador de Carisma. Uno de
+cada diez ancianos es hechicero, normalmente, de entre 3." y 62 nivel.
+La sociedad de los gigantes de piedra
+Los gigantes de piedra prefieren vivir en cuevas profundas situadas en
+montañas elevadas y tormentosas. Normalmente, viven en grupos bastante cercanos entre sí (separados por no más de un día de viaje), lo que les
+ofrece una sensación de protección y de formar una comunidad. La mayoría de las guaridas de estos gigantes poseen 2d4 guaridas vecinas. Algunos
+individuos viejos deciden vivir en soledad, meditando y creando obras de
+arte. Muchos de ellos se convierten en ancianos al cabo de varias décadas.
+La mayoría de grupos de gigantes de piedra subsisten gracias a la caza,
+la recolección y el pastoreo de animales de montaña, como ovejas y cabras.
+Comercian con otras comunidades cercanas, cambiando alimento y objetos
+de piedra por ropa, alfarería y objetos manufacturados. Los grupos de gigantes malignos suelen saquear o exigir peaje a quienes viajan por la montaña.
+Los gigantes de piedra como personajes
+Los personajes gigantes de piedra, fuertes, y silenciosos solitarios son un
+espectáculo poco común.
+Los personajes gigantes de piedra poseen los rasgos raciales siguientes.
+— +16 Fuerza, +4 Destreza, +8 Constitución, +2 Sabiduría.
+— Tamaño Grande. Penalizador -1 a la CA, penalizador —1 a las tiradas
+de ataque, penalizador -4 a las pruebas de Esconderse, bonificador +4 a
+las pruebas de presa, sus límites de levantar y transportar doblan el de los,
+personajes Medianos.
+— Espacio /Alcance: 10'/10' y
+— La velocidad táctica terrestre de un gigante de piedra es de 40, |
+— Visión en la oscuridad hasta 60' y visión en la penumbra.
+— Dados de golpe raciales: un gigante de piedra comienza con 14 niveles
+de gigante, lo que le proporciona 14d8 DG, un ataque base de +10, y unos
+bonificadores a los tiros de salvación base de Fort +9, Ref +4, y Vol +4.
+— Habilidades raciales: los niveles de gigante de un gigante de piedra,
+le proporcionan una cantidad de puntos de habilidad igual a 17 x (2+
+modificador de Int). Sus habilidades de clase (o cláseas) son: Avistar.
+Esconderse, Saltar y Trepar. y
+— Dotes raciales: los niveles de gigante de un gigante de piedra le pro:
+porcionan $ dotes.
+— Bonificador de armadura natural de +11.
+— Ataques especiales: lanzar rocas.
+— Cualidades especiales: atrapar rocas.
+— Competencia con armas y armadura: un gigante de las colinas es.
+competente de forma automática con armas sencillas y marciales, con.
+armaduras ligeras e intermedias y con escudos.
+— Idiomas automáticos: gigante. Idiomas adicionales: común, dracó:
+nico, élfico, orco, trasgo.
+— Clase predilecta: bárbaro, !
+— Ajuste de nivel: +4.
+GIGANTE DEL FUEGO
+Gigante Grande (fuego) ]
+Iniciativa: —1 )
+Velocidad: 30' con armadura de placas y mallas (6 casillas), velocidad base 40.
+CA: 23 (-1 tamaño, —1 Des, +8 natural, +7 armadura de placas y mallas), |
+toque 8, desprevenido 23 y
+Ataque base/Presa: +11/+25 |
+Ataque: espadón +20 c/c (3d6+15) o golpetazo +20 c/c (1d4+10) o roca
++10 a distancia (2d6+10 más 2d6 fuego)
+Ataque completo: espadón +20/+15/+10 c/c (3d6+15) o 2 golpetazos
+Espacio/Alcance: 10/10'
+Ataques especiales: lanzar rocas
+Cualidades especiales: atrapar rocas, inmunidad al fuego, visión en la
+penumbra, vulnerabilidad al frío
+Salvaciones: Fort +14, Ref +4, Vol +9
+Características: Fue 31, Des 9, Con 21, Int 10, Sab 14, Car 11
+Habilidades: Artesanía (una cualquiera) +6, Avistar +14, Intimidar +6,
+Saltar +9, Trepar +9
+Dotes: Arrollar mejorado, Ataque poderoso, Gran hendedura,
+Hendedura, Romper arma mejorado, Voluntad de hierro
+Entorno: montañas cálidas
+Organización: solitario, banda (2-5), partida (6-9 más 35% de no
+combatientes más 1 adepto o clérigo de 1% o 2? nivel), expedición
+de caza/saqueo (6-9 más 1 adepto o hechicero de 3:* - 5% nivel más
+2-4 canes del infierno y 2-3 trolls o ettin) o tribu (21-30 más 1 adepto,
+clérigo o hechicero de 620 7? nivel más 12-30 canes del infierno, 12-
+22 trolls, 5-12 ettin, y 1-2 dragones rojos jóvenes)
+Valor de desafío: 10
+Tesoro: estándar
+Alineamiento: legal maligno (a menudo)
+Avance: según clase de personaje
+Ajuste de nivel: +4
+Este gigante parece un enano de tamaño descomunal, con la piel negra comoe!.
+carbón, cabello rojo flamígero y mandíbulas prominentes que dejan ver dientes:
+de un sucio color marfil.
+Los gigantes del fuego son brutales, crueles y militaristas.
+Algunos de estos gigantes tienen el cabello naranja brillante. Un varón
+adulto tiene 12' de estatura, Y de contorno de pecho y pesa unas 7.000 lb,

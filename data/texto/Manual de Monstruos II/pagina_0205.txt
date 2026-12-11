@@ -1,0 +1,85 @@
+REAR UNA BESTIA DE GUERRA
+La "bestia de guerra” es una plantilla que se puede unir a cualquier ani
+mal Mediano o mayor, bestia o sabandija (lo que se llamará criatura
+hase en adelante). Una bestia de guerra hace uso de todos los atribu
+tos y aptitudes especiales de la criatura base, salvo las que se indican.
+El Manual de monstruos describe varias "criaturas de guerra" que presentan características similares a las de la bestia de guerra pero que difieren de las de las criaturas estándar de cualquier tipo. Se considera
+que estas criaturas ienen una “plantilla de guerra" por separado y por
+btanto no se las puede unir con esta plantilla, Por ejemplo, no se pue:
+de aplicarla plantilla de bestia de guerra a un caballo de guerra pesado.
+Dados de golpe: idénticos a los de la criatura base +1.
+Velocidad: idéntica a la de la criatura base +10,
+CA: idéntica a la de la criatura base.
+Ataques: idénticos a los de la criatura base (modificados como
+corresponde, para el incremento de DG y
+Fuerza añadidos).
+Daño: idéntico al de la criatura base
+modificado como corresponde para el incemento de Fuerza).
+Cualidades especiales: una bestia de gue
+rra conserva las cualidades especiales de la criatura base y gana la siguiente cualidad especial
+Montura combativa (Ex): un jinete
+sobre una monttira doma
+da de bestia de guerra
+obtiene un bonificador de circunstancia +2 en todas las pruebas de Monta. Una bestia de guerra
+entrenada ES buena con las armadu- Sy
+ns ligeras, medianas y pesadas. Una
+bestia de guerra sabandija, es descerebrada y como no se le puede domar, no posee esta caracteristica.
+Salvaciones: idénticas a las de la criatura base (modificadas
+como corresponde para el incremento añadido de las puntuaciones de DG y caracteristicas)
+Características: las de la criatura base aumentan como sigue:
+Habilidades: una bestia de guerra recibe un bonificador racial
++ en las pruebas de Escuchar y Avistar.
+Terreno/Clima: idéntico al de la criatura base.
+Organización: solitario.
+Valor de desafio: idéntico al de la criatura base +1.
+Tesoro: ninguno.
+Alineamiento: idéntico al de la criatura base,
+Avance: idéntico al de la criatura base.
+JOMAR A UNA BESTIA DE GUERRA
+Se puede criar y domar a una bestia de guerra, al igual que se podría  (
+hacer con la criatura base. Si la criatura base es un animal doméstico, la criatura no necesita ser criada de forma especial, pero debe
+serdomada durante 2 meses (Trato con animales CD 20) para desarrollar sus aptitudes. Una bestia de guerra basada en un animal salrato con animales CD 15 4
+vaje, debe ser criada durante un año (
+DG de la bestia de guerra), luego debe ser entrenada durante 2 me
+ses (Trato con Animales CD 20+ DG de la bestia de guerra).
+Una bestia de guerra basada en una bestia, debe ser criada durante un año (Trato con animales CD 20+ PG de la bestia de gue
+rra) y luego entrenada durante 2 meses (Trato con animales CD
+254 PG de la bestia de guerra).
+Una bestía de guerra que se basá en una sabandija, al ser descerebrada, no puede Ser entrenada.
+Una bestia de guerra entrenada es capaz de llevar a un jinete a la
+batalla y gana la cualidad especial de montura combariva (ver arriba)
+Precio de mercado: el precio de mercado de una bestia de guerra
+está en función de sus Dados de golpe: 50 po/DG para una bestia de
+guerra de 3 DG o menos, o 100 po+?5
+po/DG para una de 4 DG o
+Ejemplo de bestia
+de querra
+He aquí un ejemplo de bes
+tia de guerra que utiliza un ri
+noceronte como criatlira base
+Bestia de guerra rinoceronte
+Animal Grande
+Iniciativa: +0
+Velocidad: 30' (base 40")
+natural, +4 barda de escamas
+), toque 9, desprevenido 20
+Ataques: ¿cornada +14 c/c
+Tay Daño: cornada 2d6+13
+Cualidades especiales: montura
+combativa, visión en la penumbra
+Frente/Alcance: 5 x10/8'
+Salvaciones: Fort +13, Ref +6, Vol +5
+Características: Fue 29, Des 10, Con 24, Int2, Sab 15, Car 2
+Habilidades: Avistar +3, Escuchar +13
+Terreno/Clima: llanuras templadas
+Organización: solitario
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 10-13 DG (Grande); 14-27 DG (Enorme)
+El valor de mercado de la bestia de guerra rinoceronte es de
+combate
+Montura combativa (Ex): un jinete montando una bestia de
+guerra rinoceronte, obtiene un bonificador de circunstancia +2
+en las pruebas de Monta. Una bestia de guerra rinoceronte es
+buena con las armaduras ligeras, medianas y pesadas

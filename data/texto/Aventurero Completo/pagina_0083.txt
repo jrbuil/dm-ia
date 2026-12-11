@@ -1,0 +1,93 @@
+sxatacado por un enemigo invisible (a pesar de ello, seguirá
+perdi
+Esquiva asombrosa mejorada (Ex): Kozakh no puede
+serflanqueado y sólo puede ser atacado furtivamente por un
+:ndolo en el caso de quedar inmovilizado).
+personaje que tenga al menos 9 niveles de pícaro.
+Furia (Ex): dos veces al día, Kozakh puede sumirse en un
+estado de furia feroz que dura 7 asaltos. Los siguientes cambios
+tienen efecto mientras esté enfurecido: los pg aumentan en 16;
+gran hacha de hierro frío de gran calidad) o +15c/c(1d4+5, garra);
+Atqcompl +16/+11 c/c (1d12+7/x3, gran hacha de hierro frío de
+24,Con18; Saltar +21, Trepar +21. Al finalizar el estado de furia,
+Kozakh estará fatigado durante el resto del encuentro.
+Rasgos de semiorco: para todos los efectos relacionados
+con la raza, se considera que un semiorco es un orco.
+Vínculo animal (Ex): Kozakh gana un bonificador de +4 las
+pruebas de Trato con animales y alas de empatía salvaje realizadas
+parainfluir en mandriles, monos, simios o simios terribles.
+Posesiones: camisote de mallas +2, gran hacha de hierro frío
+degran calidad, guanteletes de fuerza de ogro, 2 pociones de curar
+heridas moderadas.
+TEMPESTAD (Tos
+Una tempestad (NdT: aunque, al igual que con la mente sombría,
+Jimosutilizado el femenino para el nombre de la ase de prestigio, ésta
+esúabierta tanto a mujeres como a hombres) es el punto de calma
+enelinterior de una vertiginosa barrera de cuchillas mortíferas.
+los poetas utilizan términos coloristas como “danza” para des-
+«ibirsus movimientos y los de sus dos armas, pero la maestría
+en este estilo nada tiene que ver con bailar, ni tampoco con
+impresionar a nadie, y menos aún a los poetas. Una tempestad
+secentra en aprender los secretos del combate con dos armas
+onun único propósito: la destrucción de sus enemigos.
+Normalmente individualistas acérrimas, las tempestades
+raramente aprenden sus habilidades mediante adiestramiento
+frmal. En lugar de ello, llegan al dominio de suarte a través dela
+aplicación constante de sus disciplinas y la experimentación con
+sisenemigos. De un modo similar, no importa lo famosa que
+llegue a ser, es raro que una de ellas acepte discípulos. Su arte,
+dicen, es uno que puede aprenderse pero nunca enseñarse.
+Esta clase de prestigio está abierta a todas las clases y razas.
+Sibien las tempestades son raras, todas las razas humanoides
+ueden presumir al menos de algunas. Incluso los miembros
+de las más pequeñas pueden encontrar atractiva esta senda.
+Loselfos dan tempestades ágiles y astutas que disfrutan de la
+ventaja que su Destreza les proporciona. Por el contrario, los
+enanosson los menos inclinados a convertirse en tempestades,
+quizás porque prefieren armaduras y armas pesadas, si bien
+también las hay de esta raza.
+Adaptación: guerreros con dos armas de élite podrían
+recibir entrenamiento en muchas escuelas y reinos. Una
+manera interesante de incluir a las tempestades en un mundo
+de campaña supone hacer que varios grupos de éstas se especialicen es diferentes pares de armas. Los líderes de guerra
+elfos podrían adiestrarse para perfeccionar su gracia y eficacia
+con dos espadas cortas, mientras que un grupo de humanos
+exótico podría preferir un hacha de mano y un kukri.
+Dado de golpe: d10.
+PRERREQUISITOS
+Para poder convertirse en tempestad, un personaje ha de
+reunir las siguientes características:
+Ataque base: +6.
+Dotes: Ataque elástico, Combate con dos armas, Combate
+con dos armas mejorado, Esquiva, Movilidad.
+HABILIDADES DE CLASE
+Las habilidades de clase de la tempestad (y la característica
+clave de cada una) son Artesanía (Int), Equilibrio (Des), Juego
+de manos (Des), Piruetas (Des), Saltar (Fue) y Trepar (Fue).
+Puntos de habilidad en cada nivel: 2 + modif. de Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio tempestad:
+Competencia con armas y armaduras: las tempestades no
+adquieren ninguna competencia con armas ni armaduras.
+Defensa tempestuosa (Ex): cuando empuña un arma
+doble o dos armas (sin incluir las naturales o los impactos
+sin armas), una tempestad gana un bonificador de +1 a la CA.
+Este bonificador aumenta a +2 a 3:" nivel y a +3 en el 5%. El
+personaje pierde esta aptitud cuando lucha llevando armadura
+intermedia o pesada.
+Ambidextrismo (Ex): para una tempestad de 22 nivel o
+superior, los penalizadores al ataque por luchar con dos armas
+se reducen en 1 (de-4a-3, 0 de -2a-1 si la de la mano torpe es
+Ligera). El personaje pierde esta aptitud cuando lucha llevando
+armadura intermedia o pesada. Consulta la tabla 8-8: penalizadores por combatir con dos armas, pág. 155 del Manual del jugador.
+Versatilidad con dos armas (Ex): cuando una tempestad
+de 3“ nivel o superior combate con dos armas, puede aplicar los
+Tasa 2-24: LA TEMPESTAD
+Ataque S.de S.de S.de
+Nivel — base Fort Ref Vol Especial
+TA +1 +2 +0 +0 Defensa tempestuosa +1
+as +3 +3 +1 +I  Defensatempestuosa+2,
+versatilidad con dos armas
+59 +5 +4 +I  +I  Ataqueelástico con dos
+armas, defensa
+tempestuosa +3

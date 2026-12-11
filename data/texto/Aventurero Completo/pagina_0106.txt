@@ -1,0 +1,95 @@
+Beneficio: si utilizas música de bardo para infundir
+grandeza, heroicidad o valor, los efectos terminan 1 minuto
+después de que los aliados inspirados dejen de oírte tocar.
+Normal: infundir grandeza, heroicidad o valor duran
+mientras un aliado oiga al bardo cantar más los 5 asaltos
+siguientes.
+¡CAZADOR ASCÉTICO
+Hasido más allá de los límites de tu entrenamiento monástico
+para incorporar nuevas maneras de llevar a aquellos fuera de
+la ley ante la justicia. Aunque muchos de tus colegas monjes
+desaprueban tus métodos, ninguno de ellos puede poner en
+duda que tu variado adiestramiento ha mejorado tu capacidad para golpear con precisión y derribar a tus enemigos
+rápidamente.
+Prerrequisitos: Impacto sin arma mejorado, enemigo
+predilecto.
+Beneficio: cuando utilices un impacto sin arma para
+acometer un ataque aturdidor contra un enemigo predilecto, puedes sumar la mitad de tu bonificador de enemigo
+predilecto a las tiradas de daño para la CD de tu intento de
+aturdimiento.
+Si tienes niveles de explorador y monje, éstos se apilan
+para calcular el daño de tuimpacto sin arma. Por ejemplo, un
+humano explorador de 7? nivel/monje de 1: nivel infligiría
+1d10 puntos de daño con su impacto sin arma.
+Además, puedes adquirir libremente niveles de las clases de
+monje y de explorador. Sin embargo, debes continuar siendo
+legal para conservar tus aptitudes de monje y adquirir niveles
+de esta clase. Asimismo, todavía sufres los penalizadores
+a los PX por tener varias clases con dos o más niveles de
+diferencia.
+CONCENTRACIÓN
+EXTRAORDINARIA
+"Tu mente está tan centrada que puedes lanzar conjuros incluso
+mientras te concentras en uno.
+Prerrequisitos: Concentración 15 rangos.
+Beneficio: cuando estés centrado en mantener un conjuro,
+puedes realizar una prueba de Concentración (CD 25 + el
+nivel del conjuro) para mantener la concentración simple-
+“mente con una acción de movimiento. Si superas la CD en
+10 o más, puedes mantenerla como una acción rápida (ver
+Acciones rápidas y acciones inmediatas, pág. 137). Utilizar
+esta aptitud es una acción gratuita, pero si fallas la prueba
+de Concentración, te distraes del conjuro mantenido y su
+efecto termina. Esta dote no te proporciona la capacidad de
+mantener la concentración en más de un conjuro al mismo
+tiempo.
+Normal: concentrarse en un conjuro es una acción
+estándar.
+CONJURO CAMUFLADO
+Puedes lanzar conjuros sin que los que te observan se den
+cuenta de ello,
+Prerrequisitos: Interpretar (cualquiera) 9 rangos, música
+de bardo.
+Beneficio: puedes lanzar conjuros de manera discreta
+mezclando los componentes verbales y somáticos con tus
+actuaciones. Para camuflar un conjuro, realiza una prueba de
+Interpretar como parte de la acción utilizada para lanzar éste,
+Los espectadores deben igualar o superar el resultado de tu
+prueba con una de Avistar para percibir que estás lanzando
+un conjuro (tu interpretación es obvia para cualquiera quese
+halle cerca, pero que estás lanzando un conjuro no). A menos
+que éste proceda directamente desde ti de manera visibleo
+los espectadores tengan algún otro medio de determinar su
+origen, no saben de dónde viene el efecto.
+Un conjuro camuflado no puede ser identificado con una
+prueba de Conocimiento de conjuros, incluso por alguien
+que se dé cuenta de que estas lanzándolo. El lanzamiento
+provoca ataques de oportunidad de la forma habitual.
+CONOCIMIENTO OSCURO
+Eres una fuente de información poco conocida.
+Prerrequisitos: rasgo de clase de conocimiento o de
+conocimiento de bardo.
+Beneficio: obtienes un bonificador introspectivo de +4a
+las pruebas utilizando los rasgos de clase de conocimientoo
+de conocimiento de bardo.
+DISTRACCIÓN MEJORADA
+Puedes crear una distracción para esconderte rápidamente
+y con menos esfuerzo.
+Prerrequisitos: Engañar 4 rangos.
+Beneficio: puedes utilizar Engañar para crear una distracción para esconderte (ver pág. 74 del Manual del jugador)
+como una acción de movimiento. Además, obtienes un
+bonificador de +4 a las pruebas de esta habilidad realizadas
+a este efecto.
+sin esta dote, crear una distracción para escon-
+Normal
+derse utilizando Engañar requiere una acción estándar.
+Especial: un guerrero puede elegir Distracción mejorada
+como una de sus dotes adicionales de clase.
+ESCUCHAR LO INVISIBLE
+Tu sentido del oído es tan agudo que puedes localizar
+parcialmente la ubicación de un oponente a través del
+sonido, lo que te permite atacar incluso si éste está oculto
+o desplazado.
+Prerrequisito: Escuchar 5 rangos, Lucha a ciegas.
+Beneficio: como una acción de movimiento que no provoca
+ataques de oportunidad, puedes intentar una prueba de Escu-

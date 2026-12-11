@@ -1,0 +1,96 @@
++11; Competencia con arma marcial (martillo de guerra), Conjuros penetrantes, Conocimiento oscuroi, Reflejos rápidos.
+Nueva dote descrita en pág. 106.
+Idiomas: común, enano; infracomún.
+Inspirar gran aptitud (Sb): un aliado que se halle a 30'
+o menos y pueda ver y oír a Oviff obtiene un bonificador de
+capacidad de +2 las pruebas con una habilidad en particular
+mientras pueda escucharla perorar. Si éste es un enano, el
+bonificador aumenta a +3. Infundir gran aptitud tiene una
+duración de hasta 2 minutos.
+Rasgos de enano: los enanos poseen afinidad con la
+piedra, lo que les confiere un bonificador racial de +2 a las
+pruebas de Buscar para advertir obras poco frecuentes de
+mampostería. Con sólo acercarse a 10' o menos de ellas, un
+enano tiene derecho a realizar una prueba de Buscar como
+si estuviera buscando activamente.
+Cuando están de pie, los enanos son excepcionalmente estables y tienen un bonificador de +4 a las pruebas de característica
+para resistir el ser embestido o derribado. Además, poseen un
+bonificador racial de +1 a las tiradas de ataque contra orcos y
+trasgoides, y otro de +4-a la CA contra gigantes. Su raza también
+les proporciona un bonificador de +2 a las pruebas de Tasación
+o Artesanía relacionadas con objetos de piedra o metal.
+*Los enanos tienen un bonificador racial de +2 a los TS
+contra conjuros y efectos sortílegos.
+Conjuros de clérigo preparados (9: nivel de lanzador): O: detectar
+magia (2), leer magia, luz, remenda», resistencia; 1%: comprensión
+idiomática, escudo de la fe, favor divino, orden imperiosa (CD 15),
+protección contra el mal**, reloj de la muerte; 2: arma espiritual,
+escudar a otro”, inmovilizar persona (CD 16), intuición divina,
+quitar parálisis, resistencia de oso; 3:: disipar magia, hablar con los
+muertos, luz abrasadora (+5 toque a distancia), protección contra la
+energía”, vestidura mágica; 4:: adivinación, castigo divinoP* (CD 18),
+discernir mentiras, recado 5*: descarga flamigera, disipar el mal?*,
+D: conjuro de dominio. Dominios: Bien (lanza conjuros
+benignos [*] a 10*nivel de lanzador), Protección (las custodias
+protectoras confieren un bonificador de resistencia de +7 a
+la siguiente salvación, 1/día).
+Nuevo conjuro descrito en pág. 152.
+Posesiones: armadura completa +1, anillo de protección +1,
+escudo de madera ligero de gran calidad, martillo de guerra
++1, ballesta ligera de gran calidad, 20 virotes, capa de carisma
++2, presea de sabiduría +2, capa de resistencia +1, incienso (50 po),
+2 anillos de platino (50 po cada uno), 150 po.
+o — SABUESO (sas)
+Un jefe de bandoleros asalta caravanas en el camino. Un ogro
+saquea granjas al norte. Un hechicero ha raptado al hijo del
+alcalde y lo ha escondido en alguna parte del pantano... y los
+soldados del rey parecen incapaces de detener la marea. Los
+aterrorizados ciudadanos tienen tan sólo una opción y noes
+barata: llaman a un sabueso.
+Un sabueso sigue la pista a los malhechores, los encuentra y
+los lleva ante la justicia. Los de bajo nivel dependen de sus agudos
+sentidos y su esmerado adiestramiento para dar caza a sus objetivos
+Alir ganando experiencia, su determinación obsesiva les propor
+ciona aptitudes sobrenaturales que les hacen casi imparables,
+Aunque algunos sabuesos dejan tarjetas de visita o incluso
+marcas en sus objetivos, la mayoría de ellos no matan a sus
+presas si pueden evitarlo. En vez de ello, prefieren reducirlasy
+detenerlas. Para aquellos de alineamiento bueno, esta práctica
+satisface una creencia profundamente arraigada en la causa
+de la justicia, mientras que para los neutrales y malignos, les
+asegura un flujo constante de ingresos por atrapar a los mismos
+objetivos una y otra vez cuando se fugan de la cárcel.
+Los exploradores y los bárbaros son los mejores sabuesos, sibien
+los pícaros, bardos, druidas y guerreros también destacan en este
+papel. Ocasionalmente, un paladín asume esta responsabilidad,
+pero nunca por dinero. La mayoría de los sabuesos son humanos,
+si bien los elfos y semielfos a veces encuentran satisfactorio este
+tipo de vida. Algunos de los mejores sabuesos son, no obstante,
+humanoides como gnol!s, grandes trasgos y osgos.
+La mayoría de los sabuesos PNJs trabajan por dinero (nor-
+'malmente mucho), pero algunos aceptan trabajos por justicia
+venganza o diversión. Cuando uno acepta una tarea, señalaasu
+objetivo como presa. A partir de entonces, no abandona el caso
+hasta que no se haya cerrado, lo cual sucede cuando la presaes
+capturada o, bien ésta, bien el sabueso, mueren.
+Adaptación: la manera más fácil de adaptar esta clase 3
+tu propia campaña es vinculando a los sabuesos a una o más
+organizaciones de rastreadores extraordinarios. La elección
+más obvia es la de los Sabuesos, la organización descrita en
+el Capítulo 6 de este libro. Sin embargo, también podrías
+presentar un grupo de sabuesos más localizado; por ejemplo,
+los “Rastreadores de Brennmark”, una banda de exploradores
+y sabuesos que han jurado servir a una pequeña baronía en el
+lejano norte y cuyas ganancias podrían ser los ingresos más
+importantes de su diminuto terruño.
+Dado de golpe: d10.
+PRERREQUISITOS
+Para poder convertirse en sabueso, un personaje ha de reunir
+las siguientes características:
+Ataque base: +4.
+Habilidades: Moverse sigilosamente 4 rangos, Reunir
+información 4 rangos, Supervivencia 4 rangos.
+Dotes: Aguante, Rastrear.
+HABILIDADES DE CLASE
+Las habilidades de clase del sabueso (y la característica clave de
+cada una) son Abrir cerraduras (Des), Averiguar intenciones

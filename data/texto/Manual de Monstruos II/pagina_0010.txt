@@ -1,0 +1,97 @@
+tos vivientes inteligentes se recuperan del daño de forma normal, a
+pesar de carecer de puntuación de Constitución. La energía negativa
+(como la del conjuro infligir) puede sanar a los muertos vivientes, La
+cualidad especial de curación rápida hunciona en los muertos vivien
+tes nor
+lmente, a pesar de carecer de puntuación de Constitución.
+Un muerto viviente no corre peligro de muerte por daño masivo
+(ver Heridas y muerte, en el capitulo 8 del Manual del jugador), pero
+es destruido cuando sus puntos de golpe quedan reducidos a 0, No
+puede ser revivido, y aunque los conjuros de resurrección sí pueden
+afectarle, estos intentos casi siempre fallan, dado que la mayoría de
+los muertos vivientes no d esean volver a la vida de nuevo (ver “Devolver la vida a los muertos, en el capitulo 10 del Manual del jugador)
+Un inuerto viviente que lance conjuros utilizará su modifica
+dor de Constitución (+0) o de Carisma (el mayor de los dos) cuando realice pruebas de Concentración, Salvo que se indique otra coón en la oscuridad hasta 60'
+sa, los muertos vivie 5 poseen vi
+Planta: aquí se incluyen todos los vegerales, tanto las plantas
+normales como las criaturas planta.
+Dado de Golpe: ds
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo
+Tiros de salvación buenos: Fortaleza.
+Puntos de habilidad: ninguno.
+Dotes: ninguna.
+Ejemplo: trampaverde.
+Notas: l:
+res (compul
+plantas son inmunes a los efectos de dormir y enajenado
+iones, fantasmagorías, hechizos, pautas y efectos de mo
+ral), así como al veneno, la parálisis, el aturdimiento y el polimorfismo,
+y ño pueden serafectadas por golpes críticos. Á menos que se indique
+las criaturas de este tipo poseen visión en la penumbra
+Sabandija: aquí se incluyen los insectos, arácnidos, artrópo
+s similares
+dos, gusanos y otros invertebra
+Dado de Golpe de.
+Alaque base: como el clérigo (3/4 DG, redondeando hacia abajo)
+Tiros de salvación buenos: Fortaleza.
+Puntos de habilidad: 10-15
+Dotes: ninguna.
+Ejemplo: sanguijuelandante.
+s: las sabandijas carecen de puntuación de Inteligencia, y son
+por tanto inmunes a todos los etectos enajenadores (compulsiones
+ias, hechizos, pautas y efectos de moral)
+fantasme A menos que se
+ión en la oscuridad hasta 60. Las
+indique lo contrario, todas poseen
+icadora la CD de su veneno, como se muestra en la siguiente tabla
+sab: 415 Venenosas de tamaño mediano 10) superior reciben un bo-
+Tamaño de la sabandija Bonificador CD veneno
+Medianá +2
+Grande 1d
+Enorme +6
+Gargantuesca +8
+Colosal +10
+Modificadores de tipo
+Las notas entre parentesis que siguen al tipo de criatura indican
+un modificador de tipo. Esto quiere decir que la criatura está aso
+ciada con un entorno concreto (por ejemplo, acuático), un subti
+po de criatura (trasgoide), una forma de energía (fuego), un estado de existencia (incorperal), o algo semejante.
+Un modificador de tipo puede identificar un subtipo dentro de
+un tipo mayor, como en "muerto viviente (incorporal)”, vincular
+criaturas que compartan características, como en “humanoide
+(trasgoide!”, o relacionar criaturas de distintos tipos que compartan un rasgo común, Por ejemplo, las salamandras de la escarcha y
+losimmoth pertenecen, respectivamente, al tipo de las bestias mágicas y al de los elementales, pero ambos están incluidos en el subtipo de frio. Á continuación se describen algunos modificadores
+de tipo comunes que afectan a las apritudes de las criaturas.
+Frio: éstas criaturas son inmunes al daño por frio, pero Trecr
+ben el doble de daño por fuego, a menos que se permita una salvación para la mitad del daño. En este caso, recibirán la mitad del
+daño si tienen éxito, o el doble si fracasan.
+Fuego: estas criaturas son inmunes al daño por Fuego, pero reciben el doble de daño por frio, a menos que se permita una salvación para la mitad del daño. En este caso, recibirán la mitad del
+daño si tienen éxito, o el doble si fracasan.
+neorporal: estas criaturas carecen de cuerpo fisico. Sólo pue-
+I poral: est t d po 1 Sólo]
+den serdañadas por otras criaturas incorporales, por armas mágicas
++10 mejores, por conjuros y por aptitudes sortilegas o sobrenaturales, Son inmunes a todos los ataques no mágicos, Incluso cuando
+son alcanzadas por conjuros O armas magicas, fenen un 50% de
+probabilidades de ignorar todo el daño que provenga de esa fuente
+corporal (excepto de los efectos de fuerza, como el proyechil mágico,
+o los ataques efectuados con armas con la aptitud fantasmal). Las
+criaturas incorporales carecen de bonificador de armadura natural,
+pero poseen un bonificador de desvío igual a su modificador de Catisma (+1 mínimo, incluso si la puntuación de Carisma de la criatura no otorgara normalmente un bonificador),
+Una criatura incorporal puede atravesar objetos sólidos a voluntad,
+pero no efectos de fuerza. Sus ataques atraviesan (es decir, ignoran) las
+armaduras, armaduras naturales y escudos, si bien los bonificadores de
+desvio y los efectos de fuerza (como la armadura de mago) funcionan de
+la forma habitual contra ella, Las criaturas incorporales se mueven silenciosamente, y no pueden ser detectadas mediante pruebas de Es
+cucharsi nolo desean. Carecen de puntuación de Fuerza, de modo que
+pueden utilizar indistintamente su modificador de Fuerza (+0) o de
+Destreza, el que sea más alto, para sus ataques cuerpo a Cuerpo,
+DADOS DE GOLPE
+En esta linea se indica el número y tipo de DG que tiene la criatura, así como sus puntos de golpe adicionales. Una nota entre
+paréntesis indica la media de puntos de golpe de un ejemplar tipico, Los DG totales de la criatura representan también su nivel
+ala hora de determinar cómo es afectada por los conjuros, su velocidad de curación natural y su rango máximo en una habilidad.
+INICIATIVA
+En esta linea se indica el modificador de la criatura para sus tira:
+das de iniciativa. Este valor será el del modificador de Destreza de
+la criatura (44 por la dote de Iniciativa mejorada, caso de tenerla).
+VELOCIDAD
+A menos que se diga otra cosa, esta línea indica la velocidad táctica de la criatura en la superficie terrestre (es decir, la distancia

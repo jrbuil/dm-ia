@@ -1,0 +1,113 @@
+vigilia de un lugar sagrado, pero lo más normal es que acuda para
+librar alguna batalla concreta y luego sea liberado. Los enanos
+son reacios a “aprisionar” a estas almas valientes durante mucho
+tiempo, prefiriendo devolverlas a los salones de Moradin tan
+pronto como sea posible.
+El vínculo entre un antepasado enano y su anfitrión pétreo
+no puede ser eliminado por ningún medio, excepto matando
+a la criatura o desterrándola de vuelta a los salones de Moradin
+(aunque en este último caso la estatua permanecerá en el plano
+Material, inerte).
+Antepasados corruptos: los antepasados enanos a veces caen en
+manos de los duergar. Estas almas desgraciadas suelen verse
+corrompidas por los duergar (a quienes los antepasados ven como
+enanos normales) y se vuelven contra su verdadera naturaleza. En
+tierras donde las fortalezas enanas hayan caído en manos de los
+duergar, algunos antepasados enanos trastornados patrullan sus
+antiguos corredores, desando aplacar su sed de sangre con la de
+los vivos.
+Entorno: los antepasados enanos suelen habitar casi siempre
+en complejos subterráneos, formando la última línea de defensa
+de una comunidad. Salones reales, hogares ancestrales y templos
+son algunos de los lugares más habituales en los que montará
+guardia un antepasado enano, aunque ciertos sacerdotes enanos
+pueden convocar a estos campeones de Moradin para otros combates breves.
+Características físicas típicas: un antepasado enano típico
+tiene la forma de una estatua normal de unos 12” de alto. La estatua
+está tallada de roca sin tratar, a menudo granito, y (dependiendo
+CONOCIMIENTO SOBRE LOS ANTEPASADOS
+ENANOS
+Los personajes con rangos en Saber (local), Saber (los Planos), o
+Saber (religión) pueden aprender más cosas sobre los antepasados
+enanos. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo los de las CD inferiores.
+Saber (local)
+CD Resultado
+16 Los enanos reverencian a sus héroes ancestrales y a veces
+los llaman al combate.
+21 Las leyendas afirman que estos héroes viven con Moradin
+el Forjador de almas, hasta que puedan ser invocados por
+sus descendientes vivos.
+Saber (los Planos)
+CD Resultado
+16 Esta criatura es un antepasado enano, el espíritu de un héroe
+enano. Este resultado revela todos sus rasgos de ajeno.
+21 Los sacerdotes de Moradin llaman a los antepasados
+enanos para defender a su pueblo en épocas de crisis.
+26 Los antepasados enanos son muy resistentes al daño.
+31 El espíritu convocado puede variar enormemente en poder;
+algunas son las almas de combatientes corrientes que
+sirvieron con honor en su día, mientras que otras pertenecen
+a héroes épicos. Descubrir la verdadera fuerza de un espíritu
+requiere entrar en combate con el antepasado.
+Saber (religión)
+CD Resultado
+10 Moradin es una deidad enana legal buena y el creador
+de su pueblo.
+16 Moradin a veces responde a las peticiones de ayuda de su
+pueblo y envía a uno de estos emisarios.
+21 Un antepasado enano es el espíritu de un héroe enano,
+invocado para acudir en ayuda de su pueblo.
+del tipo de piedra) pesa entre 3.000 y 4.000 lbs. El espíritu convocado puede ser cualquier cosa, desde un guerrero de nivel bajo
+a un campeón legendario. La apariencia exterior de la estatua
+no ofrece ninguna pista al poder del ajeno que la habita en ese
+momento.
+Aunque el ejemplo aquí descrito va armado con un gran hacha,
+un antepasado enano puede empuñar cualquier arma que pueda
+aparecer en una estatua (con frecuencia un hacha de guerra enana,
+una atarraga o una gran clava).
+Alineamiento: los antepasados enanos siempre son legales
+buenos. Son espíritus de aquellos que lucharon desinteresadamente por su pueblo, y serán enemigos implacables de cualquier
+cosa que amenace a los clanes enanos. Los antepasados corruptos,
+no obstante, son legales malignos.
+SOCIEDAD
+Los antepasados enanos responden a la llamada de los fieles de
+Moradin en apuros, ya que antaño fueron héroes que protegieron
+a los suyos. Muchos murieron en combate y dan la bienvenida a
+cualquier oportunidad para volver a luchar contra los enemigos
+de su gente. Sus cuerpos pétreos no sienten el dolor, por lo que
+pueden pelear hasta su destrucción total sin miedo; saben que
+regresarán a los salones de Moradin al final del combate.
+Los combatientes enanos son fieros e implacables, pero estos
+campeones renacidos luchan con una determinación que resulta
+inspiradora. No tienen nada que perder y su causa siempre es de
+lo más noble. Gritan y cantan en combate con sus graves y resonantes voces, mientras empuñan sus armas.
+GUARIDA DE EJEMPLO: TEMPLO
+CORRUPTO DE MORADIN
+Un antaño orgulloso templo ha sido ocupado por un siniestro
+grupo de duergar. El lugar aún está protegido por un par de
+antepasados enanos convocados hace siglos, que ahora acatan la
+voluntad de los duergar.
+1. Sala de adoración: esta zona es donde se desarrollaban las
+ceremonias a Moradin. Cuatro estatuas de héroes enanos montan
+guardia en esta área (ninguna de ellas contiene un espíritu ancestral). Dos estatuas inanimadas más flanquean el altar.
+2. La gran forja (NE 4): esta cámara estaba destinada a la forja y
+bendición de armas mágicas. Sólo los sacerdotes, herreros y armeros
+del templo entraban en este lugar sagrado cuando los enanos controlaban el lugar, pero ahora los duergar entran y salen a su antojo,
+empleando la forja como les place. Hay un conjuro de sacralizar
+centrado en la forja. Cuatro enanos duergar trabajan allí.
+Combatientes duergar (4): pg 9 cada uno; MM, página 109.
+3. Antepasados enanos corruptos (NE 8): dos grandes
+estatuas de Moradin se alzan en estos puntos, cada una de ellas
+corrompida con sangre y basura, y muy dañada por los golpes de
+martillos y picos. Ambas contienen antepasados enanos, invocados para defender el santuario interior, corrompidos ahora por
+los duergar. Cuando cualquier no duergar trate de atravesar las
+puertas del oeste, atacarán.
+Antepasados enanos (2): pg 67 cada uno; consulta más arriba.
+4. Celdas de los clérigos: estos austeros dormitorios contienen catres destartalados.
+5. Cámara del Sumo sacerdote: esta gran cámara acomodaba
+al Sumo sacerdote del templo. Está decorada con mayores lujos que
+las demás celdas, aunque sus muebles muestran claros signos de
+abandono. Un cofre sin cerrar contiene unas túnicas ceremoniales
+y un pergamino de sanar.
+6. Biblioteca (NE 5): los textos religiosos y seculares del templo
+aún están en las estanterías, pero el tiempo y la humedad los han

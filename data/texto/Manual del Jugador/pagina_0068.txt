@@ -1,0 +1,113 @@
+Especialoel resto de deralles aplicables ala habilidad, como efectos es
+peciales que puede proporcionar su-uso 0 los bonificadores que ciertos
+personajes podrisn recibir gracias a su clase 0 raza.
+Sinergia: algunas habilidades proporcionan un bonificador abuso de
+ora y ocras habilidades debido u un efecto de sinergia, Esta entrada,
+cundo está presente, indica qué bonificadores puede conceder o recibir]
+exa habilidad debido a esas sinergias Consulta la tabla 4-5 para una lista] |
+¡completa de los bonificadores de sinergia cores las diferentes habilidades |
+¡centre no habilidad y un rasgo de clases, 4
+Restricciones: la utilidad máximo de ciertas habilidades está testringilas ciertas clases o personajes que poseen determinadas dotes. Esta en- |
+adicindica si existe alguna de estos restricciones para la habilidad.
+Sin entrenamiento: estientcada indica qué puede hacer con la huhil
+did un personaje que hotenga ni siquiera l rango.en la habilidad. Siesta
+entrada nogparece, quiere decir que la habilidad funciona de manera noc:
+mal para personajes no entrenados (si puede serutilizada sin entrenámmientoloqueun personaje no entrenado no puede mi siquieta intentar pruebas |
+¡de esta habilidad (para las habilidades designadas como "sólo entrenada”), |
+ABRIR CERRADURAS (DES; SÓLO ENTRENADA) |
+Púedes abrir candados, delicadas cerriduras de combinación y cerrojos |
+que reguiecan la solución de un rompecabezas; El esfuerzo requerirá, como minimo, el uso de una herramienta del tipo adecuado (una
+gira una palenqueta, una lave sin muescas, un alambre, etc.) Intentar
+ura prueba de Abrir cerraduras sin hermmientas de ladrón (pág. 130
+conllevará un penalizador 2 de circonstencia, aunque se utilice una le
+mmients sencilla, El uso de herramientas de ladrón de gran calidad con-
+¡ceder un bonificador+2 de circunstancia,
+| Prueba: la CD parasbrir uno cerradura va de 20040, dependiendo de
+lacalidad de la cermdura, tal y comose indicuenda tabla siguiente.
+¡Cerradura CD Cerradura AS
+Cerradura muy sencilla — 20. Cerradura de calidad 30
+[Cerradura corriente 25 Cerradura asombrosa 40.
+Acción: abrir una cerradura es una acción de asalto completo, 4
+Especial: 5i menes la dote Dedos ¿giles recibes un bonificador +2
+colas pruebas de Abrir cerraduras.
+Sin entrenamiento: no puedes abrir cerrucduns sin
+entrenamiento, pero puedes forzarlas (consulta “Hacer pediros un objeto, pág, 165)
+ARTESANIA (INT)
+Estds cualificado en una disciplina derres y oficios o
+una práctica de artesania, como alfarería, alquimio, armeria. caligrafía carpinceria, cerrajeria, ES
+costería, consrrucción naval, cosrora, curtido, >
+encuadernación, escultura, fabricación de
+lirampas, herrería, mampostería, pintora, talla
+ile gemas o zapatería,
+Como Interpretar, Oficio y Sa
+ber, Artesania es en ceplidad una
+setie de habilidades diberentes, Por
+semplo, puedes tener la habilidad de Artesaro (carpinteria) y tus tangos en esa habilr
+dad no afectarán a ninguna prueba de Artesania (al»
+farecio) o Artesanía (curtido) que puedas hacer. Puedes.
+ebervarias habilidades de Artesanía, cada 000.000.545 poo
+pios tangos adquiridos por separado, :
+Las habilidades de Artesania he centran expresamen:
+teenda cresción de algo; en caso contrario, probablemente
+¿sctratará de una habilidad de Oficio (pág. 78),
+Prueba: puedes practicar tu Artesgnia y ganur-
+¡se besarte bien la vida, obteniendo más 01m
+nos tantis piezas de pco por semana de trabajo |
+como la mitad del resultado de tu prueba, Sabes usar las herramientas de |
+tu profesión, Devir acabodas tireas cotidianas, supervisar o losaprendices |
+vrosolver los problems comunes los tabajadores no cualiticados y los!
+ayudantes genan uná media de una pieza de plata por día de trabajo). |
+Sin embargo, la función básica de esta habilidad es permitirte crear ob: |
+jeros. del tipo adecuado, La CD depende de la dificultad de la pieza cres,
+da. La CO, el resultado de tu prueba y el precio del objeto determinarán
+cuánto riempoemplearisen Eibbricarlo. A su vez, el precio del objeto aci
+hado decserminara el costeo las imuterios primas (en el mundo de juego,
+el precio de un objem.se calcula según el nivel de habilidad que éste exija, el tiempo que requiera y los materiales necesarios; es por eso que el,
+precio del objeto y la CD determinan codrto tiempo costará crearlo y,
+cual será el precio de las materias primas).
+El conjuro labor pig 235) puede usarse en algunos c1905 para obte
+net los mismos resultados que una prueba de Arresania sin necesidad de
+reilizudo No obstante, si que tendrás que resticacla proebaaluserelsor
+dlegio pora fabricar artículos que requieran un gran dominio de lu Arte
+sata (joyas, espadas, vidrio, ene).
+Lina prueba de Arresania relacionada con la carpinteria, unida al Lun
+¿amiento del conjuro madema férrea (pág. 258) te permite crear objeros de
+madera dorados de la resispencia del acero
+Al ejecutar el sortileglo cracidicinemor ¿pág 223) par crear objetos complejos (como astlles de Mecha rectos), debes tener éxico eb una prueba de la
+habilidad de Artesania adecuada (hibricación dearcos, en este caso).
+Todas Las Artesanias requieren el uso de heramientas de artesano (pág.
+129) para poder tenecéxico; 5 se emplearan herramientos improvisadas, se
+sufrió un penalizador-2 de circunstancia. Por el contrario, las herramientas de grin calidad concederán un bonificador+2 de circunstancia.
+Para determinar cuánto tiempo y dinero requiere la Eibricación de un.
+objera, sigue estos pasos al
+L. Busca su precio.co el Capitulo 7: equipo de este libro o en la Guñn del,
+Durgcon Master, o pide al DM que decida uno en caso denoaparecer endo.
+lista. Calcila lo equivalencia de tal precioen plezas de plata (1 po=0 pp.
+2 Busca la CD indicada en la tablo sigutente o haz que el DM decida |
+Lena
+3. Paga una tercera parte del precio del objeto en concepto. de mateblales,
+4, Realiza ira prueba de habitidad que represente una sera
+na de trabajo
+Sitlenes éxivo, multiplica el resultado por la CD, Svel resultado: la
+(CD equivale al precio del objeto.en pp habris terminado de
+fubricarlo (el resultado lo CD fuera igual al doble del precio del objeto en piezas de plata, habnss.completado li fabricación en la mirad
+de tempo; si fuera igual al triple, en una
+tercera parte eto). 510) vesultado da CD
+nofueciigua al precio, esa cifra represen
+taria el progreso que has conseguido du
+tante la semana; anótalo y reali ma nueva
+tirado a la sernana siguiente. Podrás seguir
+progresando semana tros semana hasta que
+cu totalalcanec.cl precio del objeto en pp.
+Si falls la prueba por 4 0 menos, no hy
+brás logrado progresar durante
+esasemana: Si fallas por 5 0 más,
+matedlales necesarios y tendulas que pugar de nuevo porellos
+Progreso diario: puedes realizar pruebas dianamente
+en lugar de semana a sernana; en tal caso, tu progreso
+p tresultado ED) se medina en piezas de cobre en lugar de
+en piesas de plara, ]
+Crucobicios de gron. calidad: 1u personaje puede fabricar objetos de gran cl
+lidad tes decir obras maestras que confieran bonificadoses al uso porstuex,
+cepcional manalicruny no gruciés a da magno. Para creacion úubjeto dle gran |
+calidad debes fbrcar el tcomponente de grán calidad” como si fuera un otjaodisiomo, además de crear el normal El componente de gran calidad tendesu poopio precio (300 po en el c50 de un arma y 150 po en el de una armadura) yu CD de Artesanía de 20, La fabricación llegará a su fin una vez

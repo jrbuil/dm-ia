@@ -1,0 +1,97 @@
+Destrachan
+Aberración Grande
+Dados de golpe: 8d8+24 (60 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 18 (1 tamaño, +1 Des, +8 natural) toque 10, desprevenido 17
+Ataque base/Presa: +6/+14
+Ataque: garra +9 c/c (1d6+4)
+Ataque completo: 2 garras +9 c/c (1d6+4)
+Espacio/Alcance: 10'/5'
+Ataques especiales: armonía destructora
+Cualidades especiales: inmunidades, protección contra el sonido,
+vista ciega hasta 100'
+Salvaciones: Fort +5, Ref +5, Vol +10
+Características: Fue 18, Des 12, Con 16, Int 12, Sab 18, Car 12
+Habilidades: Esconderse +8, Escuchar +25, Moverse sigilosamente +7,
+Supervivencia +9
+Dotes: Esquiva, Iniciativa mejorada, Reflejos rápidos
+Entorno: subterráneo
+Organización: solitario o manada (3-5)
+Valor de desafío: 8
+Tesoro: ninguno
+Alineamiento: neutral maligno (normalmente)
+Avance: 9-16 DG (Grande); 17-24 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura anda con paso vacilante sobre sus gruesos pies acabados en garras,
+De un aspecto vagamente reptiliano, su gran cuerpo encorado termina en una
+cabeza casi sin rasgos dominada por las estructuras de sus grandes orejas y sus
+fauces abiertas y desdentadas.
+Este morador de dungeons parece una bestia algo extraña y poco inteligente, pero en realidad es un sádico increíblemente malvado y astuto.
+El destrachan tiene dos complejas orejas, divididas ambas en tres
+partes, que pueden ajustarse para conseguir más o menos sensibilidad
+hacia varios sonidos. Es ciego, pero caza mediante un sentido del oído más
+preciso que la vista de la mayoría de criaturas.
+El destrachan emite desde su boca tubular una armonía cuidadosamente enfocada, produciendo una energía sónica tan poderosa que puede
+hacer pedazos un muro de piedra. Es tan diestro controlando los sonidos
+que emite, que puede elegir el tipo de material que afectará con su ataque.
+Estos monstruos se alimentan de la muerte y la miseria. Cazan en.
+complejos subterráneos deshabitados, extendiendo el dolor a beneficio del
+mal en sí mismo. Se abren camino tan fácilmente a través de la piedra, que |
+pueden viajar bajo la superficie como deseen. A veces, el destrachan captura.
+a sus víctimas y las conduce a su guarida para torturarlas y encarcelarlas,
+Ningún ser vivo se aliaría jamás voluntariamente
+con este monstruo, aunque, a veces, los muertos vivientes o
+los ajenos malignos lo acompañan mientras ataca y mataa
+Otras criaturas, ]
+Un destrachan mide unos 10' de largo desde su bocaa.
+la punta de la cola y pesa unas 4.000 1b.
+No habla ningún idioma, pero entiende el
+común. Cuando ha de comunicarse, lo hace
+mediante la acción.
+É COMBATE
+El destrachan sólo utiliza sus garras como último recurso
+o para acabar con los enemigos debilitados por sus ataques
+sónicos. Con frecuencia, siempre que sea posible, entra.
+en combate por sorpresa. Primero, se centra en destruir
+las armas y armaduras de metal, para, a continuación, cambiar a una
+armonía que haga estragos en la carne.
+Armonía destructora (Sb): un destrachan puede disparar energía
+sónica en un cono de hasta 80' de largo. También puede utilizar este ataque
+para afectar a cualquier criatura u objeto dentro de un radio de 30. Puede sintonizar la armonía de este poder destructivo para afectar a diferentes tipos de
+objetivos. Las CDs de todas las salvaciones utilizan el bonificador de Carisma. |
+Carne: al destruir los tejidos y desgarrar el hueso, este horrible ataque
+inflige 4d6 puntos de daño a todo el que se encuentre dentro del área (CD
+de Reflejos 15 para mitad de daño). |
+Material: cuando utiliza este tipo de armonías, el destrachan debe esco-|
+ger entre madera, piedra, metal o cristal. Todos los objetos fabricados con]
+ese material que se encuentren dentro del área deben tener éxito en una
+salvación de Fortaleza (CD 15) o se romperán. Pueden resultar afectados
+por este ataque los objetos (o porciones de ellos) que tengan hasta 30 Q
+puntos de golpe. Nervios: la criatura puede enfocar sus poderes armónicos
+para poner fuera de combate a sus enemigos en vez de matarlos. Este
+ataque inflige 6d6 puntos de daño no letal a todo el que encuentre dentro
+del área (CD de Reflejos 15 para mitad de daño).
+Inmunidades: los destrachan son inmunes a los ataques de mirada,
+los efectos visuales, ilusiones y cualquier otra forma de ataque que se base
+en la vista.
+Protección contra el sonido (Ex): aunque pueden resultar afectados por
+sonidos fuertes y conjuros de sonido (como silencio y sonido fantasma), los destrachan son menos vulnerables a los ataques basados en el sonido (bonificador de
+circunstancia +4 a todas las salvaciones), pues pueden proteger sus oídos, Cuando
+el sentido del oído de un destrachan se vea afectado, el monstruo quedará ciego,
+considerándose que todos sus enemigos disponen de ocultación total.
+Vista ciega (Ex): un destrachan puede utilizar su oído para encontrara
+todos los enemigos que se encuentren en un radio de 100, igual que haría
+una criatura con vista.
+Habilidades: un destrachan posee un bonificador racial de +10 a las
+pruebas de Escuchar.
+Muerto viviente Grande (extraplanario)
+Dados de golpe: 12d12 (78 pg)
+Iniciativa: +4
+Velocidad: 30' (6 casillas)
+CA: 24 (-1 tamaño, +15 natural) toque 9, desprevenido 24
+Ataque base/Presa: +6/+19
+Ataque completo: 2 garras +15 c/c (1d6+9)
+Espacio/Alcance: 10/10'
+Ataques especiales: aptitudes sortílegas, atrapar esencia, consunción
+de energía

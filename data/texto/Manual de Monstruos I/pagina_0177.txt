@@ -1,0 +1,101 @@
+Hombre-tigre, forma humana
+Humanoide Mediano
+(cambiaformas, humano)
+Iniciativa: +4
+Velocidad: 20' con coraza (4 casillas); velocidad base 30
+desprevenido 17
+Ataque base/Presa:  +5/+6
+Ataque: guja +6 c/c (1d10+1/x3) 0 arco largo
+compuesto (bonificador +1 a Fue) +5
+a distancia (1d8+1/x3)
+Ataque completo: guja +6 c/c (1d10+1/x3) o arco largo
+compuesto (bonificador +1 a Fue) +5
+a distancia (1d8+1/x3)
+Espacio/Alcance: 5/5' (10' con guja)
+Ataques especiales: —
+Cualidades especiales: empatía con los tigres, forma alternativa,
+olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +5, Vol +4
+Características: Fue 13, Des 11, Con 12,
+Habilidades: Ayistar +6, Equilibrio +0, Esconderse +0,
+Escuchar +6, Moverse sigilosamente +0,
+Trato con animales +3, Trepar +1
+Dotes: Alerta”, Ataque natural mejorado (garra,
+mordisco), Iniciativa mejorada, Reflejos
+de combate, Voluntad de hierro*
+Entorno: bosques cálidos
+Organización: solitario o pareja
+Valor de desafío: 5
+Tesoro: estándar
+Alineamiento: neutral (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +3
+Forma alternativa (Sb): un hombre-rata puede asumir la for
+una rata terrible o de un híbrido bípedo de humanoide y rata terribl
+Maldición de licantropía (Sb): cualquier humanoide o gi
+alcanzado por un ataque de mordisco de un hombre-rata en forma a
+o híbrida deberá tener éxito en una salvación de Fortaleza (CD15)
+traerá la licantropía.
+Habilidades: los hombres-rata en forma híbrida o animal utili:
+modificador de Destreza en las pruebas de Nadar y Trepar. Pose
+bonificador racial de +8 a las pruebas de Trepar y siempre pueden ele
+en tales pruebas, incluso si están apresurados o amenazados.
+Un hombre-rata posee un bonificador racial de +8 a cualquier Í
+de Nadar en su forma de rata terrible.
+Dotes: los hombres-rata obtienen la dote Sutileza con las armas
+dote adicional.
+El hombre-rata que te presentamos aquí es un combatiente humano
+nivel y licántropo nacido, que posee las puntuaciones de característica si
+tes, antes de los ajustes raciales: Fue 13, Des 11, Con 12, Int 10, Sab 9, Car
+HOMBRE-TIGRE
+Lustroso y poderoso, este humanoide tiene un pelaje leonado y rayado, y
+y dientes mortíferos. Mide más de 8' de altura.
+Los hombres-tigre en forma humanoide tienden a ser lustrosos y n
+lados, más altos de lo normal y muy ágiles.
+Combate
+Los hombres-tigre pueden adoptar tanto forma híbrida como animal. En
+híbrida o de tigre, pueden abalanzarse y agarrar igual que los tigres norn
+Hombre-tigre, forma de tigre Hombre-tigre, forma híbrida
+Humanoide Grande Humanoide Grande
+(cambiaformas, humano) (cambiaformas, humano) e.
+desprevenido 14 11, desprevenido 14
+abalanzarse, agarrón mejorado, maldición de la licantropía
+desgarramiento, maldición de la licantropía
+empatía con los tigres, forma alternativa, empatía con los tigres, forma alternativa, .
+olfato, RD 10/plateada, visión olfato, RD 10/plateada, visión en la
+en la penumbra penumbra .
+Avistar +6, Equilibrio +6, Esconderse +2*, — Avistar+6, Equilibrio +6, Esconderse+2
+Escuchar +6, Moverse sigilosamente +12, Escuchar +6, Moverse sigilosamente +12,
+Trato con animales +3, Trepar +12 Trato con animales +3, Trepar +12
+(igual que en forma humana) (igual que en forma humana) bosques cálidos bosques cálidos
+(igual que en forma humana) (igual que en forma humana)
+estándar estándar j
+neutral (siempre) neutral (siempre)
+según clase de personaje según clase de personaje
+ma de Abalanzarse (Ex): si un hombre-tigre en forma animal carga contra
+e. un enemigo, puede efectuar un ataque completo, incluyendo dos ataques
+gante de desgarramiento.
+nimal Agarrón mejorado (Ex): para utilizar esta aptitud, el hombre-tigre en
+) con- forma animal debe tener éxito con su ataque de garra o de mordisco. Entonces.
+puede intentar efectuar una presa como acción gratuita sin provocar un ataque
+an su de oportunidad. Si tiene éxito en la prueba de presa resultante inmoviliza asu
+en un oponente y puede efectuar un ataque de desgarramiento.
+gir 10 Desgarramiento (Ex): bonificador de ataque +9 c/c, daño 1d8+3.
+Empatía con los tigres (Ex): esta criatura puede comunicarse con los |
+rueba tigres y tigres terribles y posee un bonificador racial de +4 a las pruebas
+basadas en Carisma contra tigres y tigres terribles.
+como Forma alternativa (Sb): un hombre-tigre puede asumir la forma del
+un tigre o de un híbrido bípedo.
+Maldición de licantropía (Sb): cualquier humanoide o gigante alcanzado
+de 15 por un ataque de mordisco de un hombre-tigre en forma animal o híbrida deberá
+guien- tener éxito en una salvación de Fortaleza (CD15) o contraerá la licantropía.
+8. Habilidades: en cualquier forma, los hombres-tigre poseen un bon
+ficador de +4 a las pruebas de Equilibrio, Esconderse y Moverse sigilosa-|
+mente. *En las zonas con hierba alta o una espesa maleza, el bonificadorde,
+garras Esconderse aumentará hasta +8 en forma de tigre.
+El hombre-tigre que te presentamos aquí es un combatiente humano de 1%]
+1uscu- nivel y licántropo nacido, que posee las puntuaciones de característica siguien:
+tes, antes de los ajustes raciales: Fue 13, Des 11, Con 12, Int 10, Sab 9, Car8.
+GIGANTE DE LAS COLINAS-JABALÍ TERRIBLE
+forma Este gigante está cubierto por un pelaje corto y duro y tiene garras afiladas. Su cabeza
+ales, es porcina, con colmillos como los de los jabalíes y pequeños ojos rojos coléricos.

@@ -1,0 +1,108 @@
+opuesto (como azote sacrílego) note afectan. Con respecto ala magia, tu ali- H
+neamiento es igual al que domine en el plano, pero-tu comportamiento y
+los rasgos de clase que dependan del alineamiento no se verán afectados.
+Cavernoso (planario): obtienes sentido de la vibración con un alcan-
+Otro (planario): si en tu campaña existen planos inventados por ti;
+mismo (consulta Cómo crear una cosmología en la página 167), podrías./
+¡diseñar tipos adicionales de terreno planario. Por ejemplo, un plano for-|
+| mado en su totalidad por una inmensa tela.de araña negra, suspendida
+¿sobre un agitado mar de alimañas insectoides, podría tener como beneficios derivados de la familiaridad con. el terreno planario un bonificador! R
+¡de capacidad de +4 en las pruebas de Equilibrio y un bonificador de +4 en
+las salvaciones de Fortaleza contra veneno.
+DANZARÍN SOMBRÍO
+Moviéndose entre los límites de la luz y la oscuridad, los danzarines sombríos
+son ágiles artistas del engaño. y, Dancarinasimiita
+¿Son misteriosos y desconocidos,
+¿y nunca se confía en ellos, pero
+¡siempre maravillan cuando se les
+encuentra.
+Los pícaros, bardos y monjes sonexce- Y
+lentes danzarines sombríos. Los guerreros,
+paladines, exploradores y bárbaros también descubren que las aptitudes del danzarín sombrío les permiten golpear a sus oponentes con sorpresa y pericia.
+| Los magos, hechiceros y clérigos emplean las defensas
+L inherentes a la clase de prestigio para poder lanzar sus conjuros
+¡con seguridad y alejarse rápidamente. A pesar de su vínculo
+¡con el engaño y las sombras, los danzarines sombríos. son tan-
+Lto buenos como malignos.
+Los danzarines sombríos trabajan a menudo.en
+¿compañías artísticas y circos ambulantes, los cuales
+| no permanecen mucho tiempo en el mismo lugar.
+Algunos emplean sus habilidades para entretener.
+Otros operan como ladrones, empleando sus extraordinarias aptitudes para infiltrarse y traspasar defensas o para engañar a la gente. Todas las
+compañías de danzarines sombríos mantienen un
+aura de misterio de cara ala gente corriente, porlo
+que no se sabe si pensar bieno mal de ellos.
+Dado de golpe: de.
+Prerrequisitos
+Para convertirse en danzarín sombrío, un personaje ha de reunir las siguientes características:
+Habilidades: Esconderse 10 rangos, Interpretar (danza) 5 rangos,
+¿Moverse sigilosamente 8 rangos.
+Dotes: Esquiva, Movilidad, Reflejos de. combate.
+TABLA 6-8: EL DANZARÍN SOMBRÍO
+Ataque Salw. Salv...Salv.
+Nivel base Fort Ref Vol Especial
+ve +0 +0 +2 +0 Esconderse a simple vista
+22 +1 +0 +3 +0. Evasión, visión en la oscuridad,
+esquiva asombrosa
+3 +2 +1 +3 +1 Ilusión sombría, convocar
+sombra
+53 +3 +1 +4 +1  Rodar a la defensiva, esquiva
+asombrosa mejorada
+462 2d +2 +5 +2.....Salto sombrío 40', convocar sombra
+RE +5 +2 +5 +2 Mente escurridiza
+mejorada
+abilidades de clase
+Las habilidades de la clase del danzarín sombrío (y la característica
+Clave de cada una) son: Avistar (Sab), Buscar (Int), Engañar (Car), Equili-|
+brio (Des), Descifrar escritura (Int), Diplomacia (Car), Disfrazarse (Car),
+Escapismo (Des), Esconderse (Des), Escuchar (Sab), Interpretar (Car),
+Juego de manos (Des), Moverse sigilosamente (Des), Oficio (Sab), Piruetas (Des), Saltar (Fue), y Uso.de cuerdas (Des). Consulta el capítulo 4 del
+Manual del jugador para las descripciones de las habilidades.
+Puntos de habilidad cada nivel: 6 + modificador de Int.
+asgos de clase ]
+Estos son los rasgos de la clase de prestigio danzarín sombrío...
+Competencia con armas y armaduras: un danzarín sombrío es competente con clava, ballesta (de mano, ligera y pesada),-daga (cualquiera),
+dardo, maza, maza de armas, bastón, estoque, cachiporra, arco corto (nor-|
+mal y compuesto) y espada corta. También es competente con armadura li-
+-gera, pero no con escudos.
+_—Esconderse a simple vista (Sb): un danzarín sombrío puede hacer uso,
+¿de la habilidad de Esconderse incluso cuando está siendo observado. Mien-,
+- tras se encuentre a menos de 10' de una sombra de cualquier
+N tipo, un danzarín será capaz de ocultarse en campo
+abierto sin necesidad de que haya algo tras lo que,
+esconderse en realidad, aunque no podrá ha-
+_cerlo.en su propia sombra.
+Evasión (ex): un danzarín sombrío adquiere esta facultad al alcanzar 2. nivel. Si
+se ve expuesto aun efecto que normal-/
+mente permite intentar un TS de Reflejos;
+para reducir el daño.a la mitad (como una
+bola de fuego), no sufrirá daño alguno si logra,
+superar la salvación. El danzarín sólo puede.
+hacer uso de la evasión si lleva armadura AS ol
+ninguna en absoluto. 4
+Visión en la oscuridad (Sb): en 2; oa un
+danzarín sombrío puede ver en la oscuridad comossise
+encontrase permanentemente bajo los efectos de un conjuro
+de visión en la oscuridad.
+Esquiva asombrosa (ex): a partir de 2* eniel, el danzarín sombrío adquiere la aptitud de reaccionar ante el
+peligro antes. de.que sus sentidos sean siquiera capaces de
+alertarle, Retendrá su bonificador de Destreza en la CA (en
+caso de tenerlo) aunque le cojan desprevenido o sea atacado
+por un enemigo invisible (aunque seguirá perdiendo el bonifi-
+'_cador en caso de quedar inmovilizado).
+Siun personaje adquiere esquiva asombrosa por pertenecer a una segunda clase (como en el caso de un bárbaro/pícaro), ganará automáticamente esquiva asombrosa mejorada (consulta más adelante).
+Ilusión sombría (st): cuando un danzarín sombrío alcanza 3." nivel, puede crear ilusiones visuales a partir de las sombras que hay
+alrededor. El efecto de esta aptitud es idéntico al del conjuro arcano imagen silenciosa, y puede ser empleado una vezal día.
+Convocar sombra (Sb): en 3 nivel, un danzarín sombrío puede convocar una sombra, un muerto viviente de las sombras (consulta el Manual
+de monstruos para sus estadísticas). A diferencia de una sombra normal, el
+alineamiento de ésta será igual al que posea el danzarín sombrío, y.no podrá crear engendros. La sombra convocada no puede ser expulsada, re-,
+prendida o:comandada por una tercera persona. Esta sombra servirá co-;
+mo compañero del danzarín, y podrá comunicarse inteligiblemente con;
+él. Por cada 3.niveles ganados por el danzarín sombrío, la sombra aumen-;
+tará en +2 DG (y.se elevarán su ataque base y las salvaciones). Por ejemplo,.|
+¡un danzarín de 9: nivel puede tener una compañera sombra de 6 DG.
+Siuna sombra es destruida o el danzarín sombrío decide deshacerla, ésteten-1
+¿ drá que realizar un TS de Fortaleza contra CD 15. Si falla, el personaje perderá |
+1200 PX por cada nivel de danzarín sombrío. Si la supera, sólo perderá la mitad:
+1100 PX por.nivel de danzarín. Su experiencia nunca podrá bajar de O a causa de
+| que la sombra sea destruida u opte por deshacerla. Una compañera sombra destruida o deshecha.no puede ser remplazada hasta transcurridos 30 días.

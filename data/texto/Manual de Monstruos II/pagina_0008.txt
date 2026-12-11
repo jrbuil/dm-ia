@@ -1,0 +1,96 @@
+Dotes: bonificador de Int + 1 por cada 4 DGA.
+Ejemplo: catoblepas.
+Notas: a menos que se indique lo contrario, las aberraciones
+poseen visión en la oscuridad hasta 60".
+Ajeno: un ajeno es un ser no elemental que procede de otra
+dimensión, realidad o plano, o bien que tiene un antepasado procedente de uno de estos lugares, o que sufre un cambio que le hace similar a una de estas criaturas.
+Dado de Golpe: de.
+Ataque base: como el guerrero (DG).
+Tiros de salvación buenos: Fortaleza, Reflejos, Voluntad.
+Puntos de habilidad: (8 X modificador de Int) x DG.
+Doles: 1 +1 por cada 4 DG.
+Ejemplo: saqueador abisal.
+Notas: los ajenos son competentes con todas las armas sencillas. Si su puntuación de Inteligencia es de 6 Ó más, también se
+rán competentes con las armas marciales. No es posible revivir o
+resucitar a un ajeno muerto, si bien un conjuro de milagro o deseo
+si puede devolverlo a la vida. Á menos que se indique otra cosa,
+los ajenos poseen visión en la oscuridad hasta 60",
+Animal: los animales son criaturas no humanoides, normal
+mente vertebrados. Todos los animales incluidos en este libro
+han vivido en la Tierra a lo largo de la Historia, o son versiones
+mayores de estos seres.
+Dado de Golpe: d8.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: normalmente, Fortaleza y Reflejos, pero puede variar según la criatura en concreto,
+Puntos de habilidad: 10-15,
+Dotes: ninguna.
+Ejemplo: caballo terrible.
+Nolas: la puntuación de Inteligencia de un animal es normalmente 1ó 2. Los depredadores tienen una Inteligencia de 2, para
+reflejar su astucia. Salvo que se indique otra cosa, los animales
+poseen visión en la penumbra.
+Bestia: las bestias son criaturas vertebradas que no han existido históricamente; poseen una anatomía razonablemente normal y no tienen capacidades mágicas o extrañas.
+Dado de Golpe: d10.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: Fortaleza y Reflejos.
+Puntos de habilidad: 10-15.
+Doles: ninguna.
+Ejemplo: desbocado.
+Notas: las bestias tienen una Inteligencia de 16 2. A menos
+que se indique otra cosa, poseen visión en la oscuridad hasta 60'
+y visión en la penumbra.
+Bestia mágica: estas criaturas son similares a las bestias, pero
+pueden tener una puntuación de Inteligencia superior a 2. Habitualmente tienen capacidades extraordinarias o sobrenaturales.
+Dado de Golpe: d10.
+Ataque base: como el guerrero (DG).
+Tiros de salvación buenos: Fortaleza y Reflejos.
+Puntos de habilidad: (2 < puntuación de Int) + DGA.
+Dotes: 1 + bonificador de Inteligencia + 1 por cada 4 DGA.
+Ejemplo: corólax.
+Notas: a menos que se especifique lo contrario, las bestias mágicas poseen tanto visión en la penumbra como visión en la oscuridad hasta 60.
+Cambiaformas: estos seres poseen una forma corporal estable, pero pueden asumir otras.
+Dado de Golpe: d8.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo)
+Uivos de salvación buenos: Fortaleza, Reflejos y Voluntad,
+Puntos de habilidad: (2 < puntuación de Int) + DGA.
+Dotes: 1 + bonificador de Int+ 1 por cada 4 DGA.
+Ejemplo: grimalkin,
+Notas: a menos que se indique lo contrario, los cambiaformas
+poseen visión en la oscuridad hasta 60",
+Cieno: un cieno es una criatura amorfa o mutante.
+Dado de Golpe: d10.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: ninguno.
+Puntos de habilidad: ninguno.
+Dotes: ninguno.
+Ejemplo: gelatina de carne
+Notas: los cienos son inmunes a los efectos de dormir, el veneno, la
+parálisis, el anardimiento y el polimorfismo. Dado que carecen de partes frontal y trasera diferenciadas, no pueden ser afectados por golpes
+críticos ni flanqueados. Los cienos carecen de puntuación de Inteligencia, y por tanto son inmunes a todos los efectos enajenadores
+(compulsiones, fantasmagorías, hechizos, pautas y efectos de moral)
+Los cienos son ciegos, pero poseen la cualidad especial de vista
+ciega. Estas criaturas no tienen bonificadores de armadura natural, pero aun así resultan difíciles de matar, ya que su cuerpo está
+compuesto principalmente de simple protoplasma. Esto se refleja
+en el bonificador a los puntos de golpe que reciben (sumados a sus
+DG y su puntuación de Constitución) según su tamaño, tal y como
+se muestra en la siguiente tabla.
+Tamaño del cieno Puntos de golpe adicionales
+Minúsculo —
+Diminuto
+Menudo —
+Pequeño 5
+Mediano 10
+Grande 15
+Enorme 20
+Cargantuesco 30
+Colosal 40
+Constructo: los construcros son objetos animados o criaturas
+construidas artificialmente,
+Dado de Golpe: d10.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: ninguno.
+Puntos de habilidad: ninguno.
+Dotes: ninguna.
+Ejemplo: serpiente de bronce
+Notas: habitualmente, los constructos no tienen puntuación de
+Inteligencia, y nunca tienen puntuación de Constitución. Salvo
+ue se indique otra cosa, poseen visión en la oscuridad hasta 60".

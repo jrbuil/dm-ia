@@ -1,0 +1,90 @@
+«muy útil para evitar pequeños derrumbes o para deslizarse
+furtivamente en bóvedas.
+Encontrar la senda (St): desde el 8 nivel, un fisgón de
+dingeons puede utilizar encontrar la senda dos veces al día
+como un lanzador de su mismo nivel de clase. Por lo general, lo utiliza para entrar y salir de laberintos y dungeons
+desorientadores. Sólo puede utilizar la aptitud consigo
+mismo.
+Puerta en fase (St): a 9nivel, un fisgón de dungeons gana
+lcapacidad de utilizar puerta en fase una vez al día como si
+fuera un lanzador de conjuros de 18? nivel. Esta aptitud le
+permite evitar hundimientos, atravesar túneles sin salida
+yobstáculos inamovibles y huir rápidamente atravesando
+muros.
+EJEMPLO DE FISGÓN DE DUNGEONS
+Morzul Cazadoroscuro: enano Per 7/Fdg 3; VD 10; humatoque 15, desprevenido 21; Atq base +7; Pre +9; Atq +12 c/c
+Jalleta ligera de gran calidad con virote +1); Arq compl
+(1d8+1/19-20, ballesta ligera de gran calidad con virote +1);
+'ABataque furtivo +4d6; CE augurio 1/día, encontrar trampas,
+squiraasombrosa, evasión, maestría en habilidades, rasgos de
+enano, reducir 3/día, sentido de las trampas +3, supervivencia
+enlas profundidades, visión en la oscuridad 90; AL NB; TS
+Hobilidades y dotes: Abrir cerraduras“! +16, Artesanía
+albañilería) +8, Avistar +15, Buscar*! +14, Escapismo +9,
+Esconderse +17, Escuchar +2, Inutilizar mecanismo" +16,
+"Moverse sigilosamente +17, Nadar +5, Saber (dungeons) +6,
+Saltar =4, Supervivencia +0 (+5 en subterráneos, +2 seguir
+rastros), Tasación +4 (+6 con metalistería, +8 con trabajo sobre
+piedra), Trepar“"! +12, Uso de cuerdas +7 (+9 con ataduras);
+Alerta, Iniciativa mejorada, Lucha a ciegas, Sutileza con las
+armas.
+Idiomas: común, enano; infracomún.
+Ataque furtivo (Ex): Morzul inflige 4d6 puntos de daño
+“adicional cuando flanquea a un oponente o siempre que su
+“objetivo no puede beneficiarse de su bonificador de Destreza.
+"Este daño adicional se aplica a los ataques a distancia si el
+objetivo se encuentra a 30'o menos. Las criaturas con ocultación, las que no tengan una anatomía reconocible y aquellas
+inmunes al daño adicional de los impactos críticos no son
+vulnerables a éste. Morzul puede elegir causar daño no letal
+consu ataque furtivo, pero sólo con un arma diseñada para
+este propósito, como una cachiporra.
+Augurio (St): Morzul puede utilizar augurio una vez al día
+como acción gratuita a 3." nivel de lanzador.
+TasLa 2-8: EL FISGÓN DE DUNGEONS
+Nivel Ataque S.de S.de S.de
+base Fort Ref Vol Especial
+19 40 +2 +2 +0 Sentidodelastrampas,
+supervivencia en las
+profundidades, visión en
+la oscuridad
+2 +1 +3 +3 +0 Afinidad con la piedra,
+reducir
+35 +2 +3 +3 +l  Augurio1/día, maestría
+en habilidades
+40 +3 +4 +4  +l Evasión sentido de las
+trampas +2
+62 +4 +5 +5 +2  Augurio2/día, pasamiento
+8: +6 +6 +6 +2  Encontrarlasenda
+enfase
+sentido de las trampas +4
+Encontrar trampas (Ex): Morzul puede encontrar,
+desarmar o desactivar trampas con una CD de 20 o superior.
+Puede utilizar la habilidad de Buscar para localizar trampas
+mágicas y la de Inutilizar mecanismo para desactivarlas
+(CD de 25 + el nivel del conjuro utilizado para crearlas). Si
+su resultado en Inutilizar mecanismo supera en 10 o más la
+CD de la trampa, descubre cómo desactivarla sin tener que
+dispararla o desarmarla.
+Esquiva asombrosa (Ex): Morzul conserva su bonificador
+de Destreza a la CA incluso aunque le tomen desprevenido o
+sea atacado por un enemigo invisible (a pesar de ello, seguirá
+perdiéndolo en el caso de quedar inmovilizado).
+Evasión (Ex): de verse sometido a un ataque que normalmente permite un TS de Reflejos para medio daño, Morzul
+no sufre ninguno si realiza la salvación con éxito.
+Maestría en habilidades (Ex): Morzul domina las habilidades de Abrir cerraduras, Buscar, Inutilizar mecanismo y
+Trepar hasta tal punto que puede elegir 10 con ellas incluso
+bajo presión. Estas habilidades tienen la anotación “* en el
+bloque de estadísticas.
+Rasgos de enano:
+piedra, lo que les confiere un bonificador racial de +2 a las
+los enanos poseen afinidad con la
+pruebas de Buscar para advertir obras poco frecuentes de
+mampostería. Con sólo acercarse a 10' o menos de ellas, un
+enano tiene derecho a realizar una prueba de Buscar como
+si estuviera buscando activamente. Morzul suma sus bonificadores raciales a los de su clase de fisgón de dungeons para
+calcular sus bonificadores totales de afinidad con la piedra.
+Cuando están de pie, los enanos son excepcionalmente
+estables y tienen un bonificador de +4 las pruebas de característica para resistir el ser embestido o derribado. Además,
+poseen un bonificador racial de +1 a las tiradas de ataque
+contra orcos y trasgoides, y otro de +4a la CA contra gigantes
+Su raza también les proporciona un bonificador de +2 a las

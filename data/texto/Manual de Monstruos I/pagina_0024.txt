@@ -1,0 +1,101 @@
+Canarconte
+Ajeno Mediano
+(arconte, bueno, extraplanario, legal)
+Dados de golpe: 6d8+6 (33 pg)
+Iniciativa: ++
+Velocidad: 40' (8 casillas)
+CA: 19 (+9 natural), toque 10, desprevenido 19
+Ataque base/Presa: +6/+8
+Ataque: mordisco +8 c/c (1d8+2)
+Ataque completo: — mordisco +8 c/c (1d8+2) y golpetazo +3 c/c (1d4+1);
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas
+Cualidades espec.: aura de amenaza, cambiar forma, círculo mágico contra
+el mal, don de lenguas, inmunidad a la electricidad y
+petrificación, olfato, RC 16, RD 10/maligna, teleportar,
+visión en la oscuridad hasta 60', visión en la penumbra
+Salvaciones: Fort +6 (+10 contra veneno), Ref +5, Vol +6
+Características: Fue 15, Des 10, Con 13,
+Habilidades: Averiguar intenciones +10, Avistar +10,
+Concentración +10, Diplomacia +3, Esconderse +9*,
+Escuchar +10, Moverse sigilosamente +9, Saltar +15,
+Supervivencia +10* (+12 a seguir rastros)
+Dotes: Ataque poderoso, Iniciativa mejorada, Rastrear
+¡Entorno: los siete montes de Celestia
+¡Organización: solitario, pareja o escuadra (3-5)
+Valor de desafío: 4
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: legal bueno (siempre)
+Avance: 7-9 DG (Mediano); 10-18 DG (Grande)
+Ajuste de nivel: +5
+—Dados de golpe raciales: un canarconte comienza con 6 niveles de
+Ajeno, lo que le proporciona 6d8 DG, un ataque base de +6, y unos bonificadores a los TS base de Fort +5, Ref +5, y Vol +5.
+—Habilidades raciales: los niveles de ajeno de un canarconte le proporcionan una cantidad de puntos de habilidad igual a 9 x (8 + modificador
+de Int). Sus habilidades de clase son: Avistar, Concentración, Esconderse,
+Escuchar, Moverse sigilosamente, Saltar y Supervivencia.
+—Dotes raciales: los niveles de ajeno de un canarconte le proporcionan
+3 dotes,
+—Bonificador de armadura natural de +9,
+—Rasgos de arconte (consulta la página 22): aura de amenaza (CD Vol
+115 + modificador de Car del personaje), bonificador racial de +4 contra
+¡venenos, círculo mágico contra el mal, don de lenguas, inmunidad a la
+electricidad y petrificación, teleportar, visión en la oscuridad hasta 60,
+visión en la penumbra.
+—Ataques especiales: aptitudes sortilegas.
+—Cualidades especiales: cambiar forma, olfato, resistencia a conjuros
+igual a 16 + niveles de clase, RD 10/maligna.
+— Idiomas automáticos: celestial, Idiomas adicionales: común, dracónico, infernal.
+—Clase predilecta: explorador.
+— Ajuste de nivel: +5.
+CLANGARCONTE
+¿Ajeno Mediano (arconte, bueno, extraplanario, legal)
+Iniciativa: +7
+Velocidad: 40' (8 casillas), Vl 90' (buena)
+CA: 27 (+3 Des, +14 natural), toque 13, desprevenido 24
+Canarconte heroico, paladín de 11 “nivel
+Ajeno Mediano
+(arconte, bueno, extraplanario, legal)
+30' en armadura completa; velocidad táctica terrestre 40'
+30(+9 natural, +11 armadura completa +3), toque 10, desprevenido 30
+espadón +2 de hierro frío +25 c/c (2d6+9/19-20) y mordisco +17 c/c
+aptitudes sortílegas, castigar al mal, conjuros, expulsar muertos
+vivientes 6/día
+Aura de amenaza, cambiar forma, círculo mágico contra el mal, don
+de lenguas, inmunidad a la electricidad y petrificación, olfato, rasgos
+de paladín, RC 27, RD 10/maligna, teleportar, visión en la oscuridad
+hasta 60', visión en la penumbra.
+Averiguar intenciones +19, Avistar +10, Concentración +20,
+Diplomacia +19, Esconderse +2*, Escuchar +10, Montar +14, Saltar +0,
+Supervivencia +2*
+Ataque al galope, Combatir desde una montura, Iniciativa mejorada,
+Liderazgo, Rastrear, Soltura con un arma (espadón)
+los siete montes de Celestia
+solitario o junto a dragón de bronce juvenil
+estándar
+legal bueno (siempre)
+según clase de personaje
+Ataque base/Presa: +12/+17
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, conjuros, trompeta
+Cualidades especiales: aura de amenaza, círculo mágico contra el
+mal, don de lenguas, inmunidad a la electricidad y petrificación
+olfato, RC 29, RD 10/maligna, teleportar, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +14 (+18 contra veneno), Ref +11, Vol +11
+Características: Fue 20, Des 17, Con 23, Int 16, Sab 16, Car 16
+Habilidades: Averiguar intenciones +18, Avistar +18, Concentración
++21, Diplomacia +20, Escapismo +18, Escuchar +18, Interpretar
+(instrumentos de viento) +18, Montar +20, Moverse sigilosamente
++18, Saber (uno cualquiera) +18, Trato con animales +18, Uso de
+cuerdas +3 (+5 con ataduras)
+Dotes: Ataque poderoso, Hendedura, Iniciativa mejorada, Lucha a
+ciegas, Reflejos de combate
+Entorno: los siete montes de Celestia
+Organización: solitario, pareja o escuadra (3-5)
+Valor de desafío: 14
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: legal bueno (siempre)
+Avance: 13-18 DG (Mediano); 19-36 DG (Grande)
+Ajuste de nivel: +8
+Con la apariencia de un elfo alado de color verde de bondad y belleza sobrenaturales, la criatura alza una gran trompeta de plata y la hace sonar con un
+estallido de música penetrante capaz de conmocionar el alma.

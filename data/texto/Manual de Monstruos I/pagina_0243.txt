@@ -1,0 +1,91 @@
+Un slaad azul mide unos 10' de altura y es muy ancho de cuerpo,
+llegando a pesar alrededor de las 1.000 lb. Como su nombre indica,
+un slaad azul es prácticamente de ese color, más oscuro en la espalda y
+más claro en su vientre.
+Estos slaad se encuentran con más frecuencia en grupo y colaboran
+mejor que otros; al menos, mejor que los slaad rojos.
+Combate
+Un slaad azul se enfurece rápidamente y ataca a la mayoría de criaturas
+que se cruzan en su camino nada más verlas por el mero hecho de
+probar su fuerza. Además de sus garras normales, el slaad azul posee
+garfios óseos en el dorso de cada mano, lo que le permite efectuar
+cuatro ataques de garra por asalto.
+Aptitudes sortílegas: a voluntad: inmovilizar persona (CD 13),
+pasamiento y telecinesia (CD 15). Estas aptitudes son iguales
+a los conjuros lanzados por un lan- ¿4 e y
+zador de 8” nivel. La CD de la ¿ pa E Slaad verde
+salvación utiliza el bonificador
+de Carisma,
+Convocar slaad (St): 1 vez
+al día, el slaad azul puede
+intentar convocar a otro 1
+slaad azul con un 40%
+de posibilidades de
+éxito. Esta
+aptitud es
+equivalente a
+un conjuro de 42 nivel.
+Fiebreslaad (Sb): enfermedad sobrenatural: mordisco,
+salvación Fortaleza (CD 18),
+periodo de incubación 1 día; daño:
+1d3 Destreza y 1d3 Carisma. La CD
+de la salvación utiliza el bonificador
+de Constitución.
+Un humanoide infectado que
+alcance Carisma 0 debido a la fiebre
+slaad se convertirá de forma inmediata en un slaad rojo. No conservará
+ninguna de sus características, rasgos,
+recuerdos o aptitudes de su antiguo yo,
+y será un slaad rojo normal en todos
+los aspectos.
+Si la criatura infectada fuera
+un lanzador de conjuros arcanos,
+la enfermedad produciría en su lugar un
+slaad verde.
+SLAAD VERDE
+Ajeno Grande (caótico, extraplanario)
+Dados de golpe: 9d8+36 (76 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 23 (1 tamaño, +1 Des, +13 natural), toque 10, desprevenido 22
+Ataque base/Presa: +9/+19
+Ataque completo: 2 garras +14 c/c (1d6+6) y mordisco +12 c/c
+Espacio/Alcance: 10'/10'
+Ataques especiales: aptitudes sortílegas, convocar slaad
+Cualidades especiales: cambiar forma, curación rápida 5,
+inmunidad a los ataques sónicos, resistencia al ácido 5, a la
+electricidad 5, al frío 5 y al fuego 5, visión en la oscuridad hasta 60.
+Salvaciones: Fort +10, Ref +7, Vol +6 Ml
+Características: Fue 23, Des 13, Con 19, Int 10, Sab 10, Car 12
+Habilidades: Avistar +12, Buscar +12, Concentración +10,
+Esconderse +9, Escuchar +12, Moverse sigilosamente +13, Saltar
+Dotes: Ataque poderoso, Ataque múltiple, Hendedura, Iniciativa
+mejorada
+Entorno: el caos cambiante del Limbo
+Organización: solitario o banda (2-5)
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: caótico neutral (normalmente)
+Avance: 10-15 DG (Grande); 16-27 DG (Enorme)
+Ajuste de nivel: +7
+Esta criatura alta y flacucha parece un
+cruce entre un ogro y una rana. Su piel
+es de un color verde moteado, y tiene
+unas garras largas y afiladas y una boca
+amplia. '
+Si el huevecillo del slaad rojo o la fiebre
+slaad del slaad azul infectan a un lanzador de conjuros arcanos producirán un.
+; slaad verde. '
+SS Esta criatura mide cerca de
+10” de altura y es muy ancha,
+pesando aproximadamente 1.000 Ib. Como su nombre indica, un slaad
+verde es prácticamente de ese color, más oscuro en la espalda y más. 3
+claro en su vientre. J .
+Los slaad verdes son patanes, arrogantes y egocéntricos, y solamente,
+piensan en sí mismos. Ansían conseguir poder mágico y, en caso del ]
+encontrarlo, terminan convirtiéndose en slaad grises (consulta más
+adelante al respecto). +
+Los slaad verdes forman grupos si ello se ajusta a sus necesidades, . Co
+ombate á
+Los slaad verdes prefieren utilizar sus aptitudes sortílegas antes que 1
+combatir físicamente, pero no temen atacar con garras y dientes

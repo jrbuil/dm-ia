@@ -1,0 +1,109 @@
+Resistencia a conjuros (Ex); si el nivel de personaje del guardia ne- Conjuros ygro es 19 o superior, el siervo adquirirá RC igual al nivel del guardia ne- prestigio no imy
+gro +5, Para que el siervo se yea afectado por un conjuro, quien lo ejecute naje, sí que se ap
+tendrá que realizar una prueba de nivel de lanzador (1d20 + nivel de lan- sea ala hora de «
+zador) que iguale o supere la RC del siervo, ¿Aptitud esp.
+laptitud especial
+Alcance divino
+de toque sobre «
+HIEROFANTE
+¡Un lanzador de conjuros divinos
+¡que alcance una posición pro- , sortilegio requie
+¡minente al servicio de su dei- / debe efectuar
+dad, obtendrá acceso a con- : Ne os leccionada
+¡juros y aptitudes con los
+¿que los fieles menores sólo
+pueden soñar, La clase de
+prestigio de hierofante
+está abierta a poderosos
+¡lanzadores de conjuros di-
+¡vinos que estén alcanzando
+¡los sortilegios diyinosmás
+potentes y difíciles, Estos
+personajes posponen
+laadquisición de tales dones a cambio de una comprensión más profunda y una
+capacidad mayor para controlar el
+poder que canalizan.
+La mayor parte de los hierofantes
+¡fueron clérigos o druidas. Puede que
+¡algunos hayan pertenecido a alguna otra
+clase de prestigio con la capacidad de lanzar conjuros divinos, pero muy pocos se han hecho
+multiclase con clases incapaces de conjurar.
+Es habitual que los hierofantes sean miembros de.al-
+¡to rango de una iglesia o círculo druídico. La mayoría
+son representantes ejemplares de la fe que profesan...
+Dado de golpe: d8.
+Prerrequisitos
+Para convertirse en hierofante, un personaje ha de reunir las siguientes características:
+Habilidades: Saber (religión) 15 rangos.
+Dotes: cualquier dote metamágica.
+Lanzamiento de conjuros: aptitud para lanzar conjuros divinos
+de7. nivel,
+Habilidades de clase
+Las habilidades de clase del hierofante (y la característica Hierofan
+clave de cada una) son: Artesanía (Int), Concentración
+¡(Con), Conocimiento de conjuros (Int), Diplomacia (Car), Curación de la f
+¡Oficio (Sab), Saber (arcano) (Int), Saber (religión) (Int) y Sanar (Sab). ximo de su efecto
+¡Consulta el capítulo 4 del Manual del jugador para las descripciones de las cluyendo al propi
+habilidades. zado sobre tales c
+Puntos de habilidad en cada nivel: 2 + modificador de Int. Maximizar conjur
+Don divino (Sb);
+Rasgos de clase clérigo, permite a
+Estos son los rasgos de la clase de prestigio hierofante. usos de su aptitud
+Competencia con armas y armaduras: los hierofantes no adquieren vientes transferirá
+ninguna competencia con armas ni armaduras. durará entre 24 hc
+acabo) y, mientras
+TABLA 6-13: EL HIEROFANTE hierofante quedar
+Ataque Salv. Salv. Salv. pulsará (o reprend
+Nivel base Fort Ref ol Especial de clérigo que el 1
+¡6 +0 +2 +0 +2 Aptitud especial Dote metamági
+22 +1 +3 +0 +3 Aptitud especial tamágica en luga
+3 +] +3 +1 +3 Aptitud especial Maestría en enet
+42 +2 +4 +1 +4 Aptitud especial veles de clérigo, pe
+57 +2 +4 +1 +4 Aptitud especial forma más eficaz,
+nivel de lanzador: aunque los niveles de esta clase de
+ulsan la progresión de conjuros de la clase base del perso- |
+ilan con los niveles base de lanzador de conjuros que poalcular su nivel de lanzador.
+cial: en cada nivel, el hierofante gana, a su elección, una
+de entre las siguientes:
+(Sb): un hierofante con esta aptitud puede usar conjuros
+bjetivos situados a un máximo de 30' de distancia. Si el
+Te un ataque de toque en cuerpo a cuerpo, el archimago
+en su lugar uno de toque a distancia. En caso de ser se-,
+una segunda vez esta aptitud especial, el alcance se inntará hasta 60".
+Aptitud sortílega: un hierofante que selec-
+Ry. cione esta aptitud podrá utilizar uno
+de sus espacios de conjuro divino
+para preparar permanentemente
+| uno de sus sortilegios divinos como aptitud sortílega, que podrá
+usar dos veces al día. El hierofante
+no usará componente alguno al ejecutar el conjuro, aunque cualquiera
+que cueste PX seguirá costándolos, y
+un sortilegio con un componente
+material caro costará en su lugar 10
+veces esa cantidad de PX.
+Normalmente, la aptitud sortílega usa un espacio de conjuro del nivel que tenga el sortilegio (o superior, si,
+el hierofante opta por aplicar permanentemente una dote metamágica al
+sortilegio elegido). El hierofante puede :
+utilizar un espacio de conjuro de nivel supe- :
+| rior que esté disponible para poder usar.
+más a menudo la aptitud sortílega, Usar
+un espacio de conjuro tres niveles superior le permitirá usarla cuatro veces al
+día, y un espacio seis niveles superior le
+permitirá usarla seis veces al día. Por ejemplo, Lonafin el hierofante, desea poder crear
+muertos vivientes siempre que tenga oportunidad, de modo que usa permanentemente un espacio de conjuro de 9: nivel para obtener reanimar a los muertos como aptitud sortílega
+que poder usar seis veces al día.
+En caso de ser seleccionada más de una vez como
+aptitud especial, ésta puede aplicarse al mismo
+te conjuro (aumentando la cantidad de veces diarias que puede utilizarse) o bien a uno diferente,
+> (Sb): un hierofante puede usar conjuros de curación al másobre criaturas que tengan el mismo alineamiento que él (ino hierofante). Todo conjuro.con el atributo de curación lanriaturas actuará como si estuviera bajo lo efectos de la dote
+o (sin emplear un espacio de conjuro de nivel más elevado).
+esta aptitud, disponible sólo para hierofantes con niveles de
+l hierofante transferir a una criatura voluntaria uno o más
+| de expulsión (los hierofantes que reprendan muertos viin la reprensión en lugar de la expulsión). La transferencia
+ras y una semana (según se elija en el momento de llevarla
+surta efecto, los intentos de expulsión diarios permitidos al
+án reducidos en el número que transfiera. El receptor exerá) muertos vivientes como un clérigo con el mismo nivel
+rierofante, pero utilizará su propio bonificador de Carisma.
+ca: si lo desea, un hierofante puede elegir una dote mer de una de las aptitudes especiales aquí descritas.
+cía (Sb): esta aptitud, disponible sólo para hierofantes con nirmite al hierofante canalizar la energía positiva o negativa de
+incrementando su capacidad para afectar a los muertos vi-

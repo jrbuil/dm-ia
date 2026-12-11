@@ -1,0 +1,105 @@
+Fata Pequeña
+Iniciativa: +6
+Velocidad: 20' (4 casillas)
+CA: 19 (Destreza +2, tamaño +1, natural +3, armadura
+de cuero de hojas +2, broquel +1), toque 13,
+desprevenido 17
+Ataque base/Presa: +3/+2
+Ataque: espada larga de espino +8 c/c (1d6+3/19-20) o arco
+largo +6 a distancia (1d6/x3)
+Ataque completo: espada larga de espino +8 c/c (1d6+3/19-20)
+oarco largo +6 a distancia (1d6/x3)
+Frente/Alcance: 5/5'
+Ataques especiales: ataque furtivo
++2d6, flecha adormecedora
+Cualidades especiales: RD 5/hierro
+frío, visión en la penumbra
+Tiros de salvación: Fort +4, Ref +7,
+Vol +5
+Características: Fue 16, Des 15,
+Habilidades: Averiguar
+intenciones +9, Avistar +9,
+Buscar +9, Diplomacia +3,
+Esconderse +17, Escuchar +9,
+Moverse sigilosamente +13,
+Supervivencia +0 (seguir
+rastros +2)
+Dotes: Iniciativa mejorada,
+Sigiloso, Soltura con un
+arma (espada larga)
+Entorno: bosques templados
+Organización: solitario, pareja
+o patrulla (3-5)
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento:
+normalmente neutral bueno
+Avance: según clase de
+personaje
+Ajuste de nivel: +2 (allegado)
+Esta pequeña criatura de
+forma humanoide, elegantemente vestida con un grueso
+traje de hojas flexibles, sostiene un broquel y esgrime
+una espada larga parecida
+a un espino. Su piel es de
+color verde oscuro y su pelo es
+marrón. 1
+Los espinos, guerreros de los reinos feéricos, son unos defensores
+fanáticos. Con frecuencia, un grilio, un nixi o un pixi descubre
+que su naturaleza impulsiva o traviesa le mete en mas problemas
+de los que puede manejar. Algunas veces, un espino estará cerca
+para ayudar a salir del embrollo a esta criatura. Estos guerreros
+también actúan como guardianes de fatas prestigiosas o importantes lugares feéricos. Por ejemplo, si una dríada lleva a cabo una
+misión lo suficientemente importante como para abandonar su
+árbol durante un tiempo, procura reclutar a un espino para que
+lo proteja.
+Los espinos deben su nombre a las extrañas espadas largas
+que llevan, las cuales están hechas de espinos procedentes de los,
+enormes rosales cultivados cuidadosamente que se encuentran
+en las cortes feéricas. Su armadura está hecha de gruesas hojas
+flexibles y les proporciona una protección equivalente al cuero.
+Un espino mide unos 3' de altura y es muy delgado, pesando
+solamente 25 lb. Su piel puede ser de cualquier tono verdoso. Su
+pelo normalmente es de color marrón corteza, pero unos Pocos
+tienen trenzas restos de color rojo baya.
+Los espinos hablan común y silvano.
+COMBATE
+Los espinos generalmente no comienzan pelea alguna,
+pero atacarán a cualquiera que amenace o dañe a otras
+fatas. No obstante, como la mayoría de las fatas, no
+suelen escoger una aproximación directa hacia
+su adversario, son criaturas sigilosas que lanzan
+terribles ataques desde sus escondites.
+Flechas adormecedoras (Ex): los espinos llevan las flechas adormecedoras
+utilizadas habitualmente por los pixi.
+Cualquier oponente golpeado por
+una esas flechas, sin importar sus
+DG, debe realizar un TS de Fortaleza CD 16 o quedará afectado
+igual que por el conjuro de sueño.
+La CD de la salvación se basa en el
+Carisma, que incluye un bonificador racial +2.
+Ataque furtivo (Ex): un espino
+puede realizar ataques furtivos igual
+que un pícaro, obteniendo 2d6 puntos
+de daño adicional si realiza con éxito
+un ataque furtivo.
+LOS ESPINOS
+EN EBERRON
+Los espinos habitan los bosques silvanos de Aundair, defendiendo sus territorios pastorales contra el mal invasor.
+También habitan en la parte meridional de los confines de Eldeen, en dos
+grandes bosques al oeste del lago
+Plateado, donde llevan a mal traer a los
+cazadores orcos y trasgos que bajan
+desde las montañas Byeshk.
+LOS ESPINOS
+EN FAERUN
+Los relatos junto a la hoguera hablan acerca de espinos
+y pétalos (descritos en este mismo libro) que evitan que
+los niños de las tierras de los valles se extravíen y se adentren
+en las profundidades de los bosques de alrededor. Las historias
+sugieren que los espinos son criaturas traviesas, no una amenaza,
+y los exploradores y druidas locales que se han encontrado con
+espinos generalmente hablan bien de ellos. De hecho, los espinos
+se ven a sí mismos como los guardianes de Cormanzhor, vigilando varios sitios malignos que yacen medio enterrados en las
+estribaciones más oscuras de los bosques antiguos.
+spino

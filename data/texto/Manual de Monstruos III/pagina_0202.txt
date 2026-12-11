@@ -1,0 +1,72 @@
+Ajeno Mediano (extraplanario, maligno, yugoloth)
+Iniciativa: +5
+Velocidad: 40' (8 casillas)
+CA: 21 (natural +8, Destreza +1, escudo metálico grande +2)
+toque 11, desprevenido 20
+Ataque base/Presa: +10/+13
+Ataque completo: 2 garras +13 c/c (1d4+3) o tridente +1
+Frente/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, convocar
+yugoloth
+Cualidades especiales: inmunidad al ácido y veneno,
+RC 22, RD 10/buena, RE 10 (frío, fuego y electricidad),
+telepatía 100'
+Tiros de salvación: Fort +12, Ref +8, Vol +7
+Características: Fue 16, Des 12, Con 21, Int 7, Sab 10,
+Car 14
+Habilidades: Avistar +13, Esconderse +12, Escuchar
++13, Intimidar +15, Moverse sigilosamente +12, Saber
+(los Planos) +11
+Dotes: Ataque poderoso, Crítico mejorado (tridente),
+Iniciativa mejorada, Soltura con un arma (tridente)
+Entorno: la Eternidad desolada de Gehenna
+Organización: solitario, grupo (3-8) o pelotón (10-18 más 1
+ultroloth)
+Valor de desafío: 6
+Tesoro: estándar más tridente +1
+Alineamiento: siempre neutral maligno
+Avance: 10-18 DG (Mediano); 19-24 DG (Grande)
+Ajuste de nivel: +5
+Este horror insectoide de seis miembros mira fijamente h
+delante de manera impasible a través de sus brillantes ojos r
+Sostiene con sus garras un largo tridente.
+Los mezzoloth son los soldados regulares más habituale
+los ejércitos yugoloth. Apenas entienden poco más que el «
+bate, pero su habilidad en batalla es temible. Cuando no e
+luchando, están imaginando nuevas maneras de dañar sus
+migos y practicando sus habilidades marciales.
+Un mezzoloth parece un insecto de tamaño humano
+un grueso caparazón de quitina y cuatro miembros remat
+con garras afiladas. Sus grandes ojos brillan con un color r:
+cuando está enfadado, es decir, casi siempre. Cuando se pr
+ran para el combate, los mezzoloth llevan tridentes y po
+escudos. Un mezzoloth mide 7'de altura y pesa 250 lb.
+Los mezzoloth hablan abisal, dracónico e infernal.
+COMBATE
+Cuando se dirigen para atacar a un oponente, los mezzc
+primero intentan debilitarlo mediante nube aniquiladora, er
+ces se acercan para atacar con sus tridentes. Si es posible q;
+enemigo utilice magia que potencie el combate como fuer.
+toro o piel pétrea, unos pocos mezzoloth utilizan un disipar n
+Mezzoloth
+en el área antes de que comience el combate cuerpo a cuerpo. Si
+la batalla les va mal, los mezzoloth utilizan oscuridad y teleportar
+sin error para huir.
+acia Sus tácticas son similares cuando forman grandes ejércitos.
+ojos. Escuadras de mezzoloth con tridentes son la espina dorsal de las
+fuerzas yugoloth. Se teleportan a la batalla, lanzan nube aniquiladora al enemigo y a continuación cargan hacia la niebla amarilla
+s en con sus tridentes.
+om- Las armas naturales de un mezzoloth, así como cualquier arma
+stán queesgrima, se consideran de alineamiento maligno a efectos de
+ene- superarla RD.
+Aptitudes sortílegas: a voluntad: causar miedo (CD 13), deteccon tar el bien, detectar magia, flamear, oscuridad, profanar, ver lo invisible;
+ados 2/día: disipar magia, nube aniquiladora (CD 17). Nivel de lanzador
+epa- Dos veces al día, un mezzoloth puede utilizar teleportar mayor
+rtan (solamente él más 50 lb. de objetos), como el conjuro lanzado por
+un hechicero de 14 nivel.
+Convocar yugoloth (St): una vez al día, un mezzoloth
+puede intentar convocar a otro mezzoloth con un 40% de probabilidades.
+loth Inmunidades (Ex): los mezzoloth son inmunes al veneno y
+1tOn- al ácido.
+1e el Telepatía (Sb): los mezzoloth pueden comunicarse telepáticaa de mente con cualquier criatura que posea un idioma y se encuentre
+agia a menos de 100.

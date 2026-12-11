@@ -1,0 +1,99 @@
+alas pruebas de Montar relacionadas con permanecer en ella
+(consulta el Manual del jugador, pág. 132).
+Cada silla de montar de gran calidad está confeccionada
+para untipo específico de criatura. Comotal, se adapta mejora
+esa clase de criatura y por lo tanto proporciona su bonificador
+tan sólo cuando se use con ésa. Por ejemplo, una fabricada
+para caballos de guerra pesados proporcionaría su bonificador
+cuando se usara con cualquier caballo de guerra pesado, pero
+no al utilizarla con un dragón (suponiendo que la silla fuera
+de un tamaño apropiado para éste).
+INSTRUMENTOS DE GRAN CALIDAD
+Este apartado presenta una variedad de instrumentos musi:
+cales especialmente apropiados para los bardos aventureros.
+Cada entrada ofrece una breve descripción de un instrumento
+e indica qué razas o criaturas lo prefieren. Sin embargo, esta
+información no pretende ser una relación exhaustiva de todos
+estos instrumentos, ni siquiera de las numerosas variantes
+posibles entre estos pocos. Debido a que cada uno de éstos está
+hecho a mano, no hay dos iguales, por lo que el tamaño, los
+números de orificios o cuerdas y otras características pueden
+variar entre dos ejemplares del mismo instrumento.
+Cada uno de estos instrumentos proporciona una modificación especial a música de bardo cuando un personaje con
+algunas de estas aptitudes en particular toca uno de gran
+calidad de ese tipo. Un músico que no tenga esa aptitud
+específica, o un bardo que toque una versión que no sea de
+gran calidad de estos instrumentos, no puede conseguir estos
+bonificadores.
+TasLa 4-6: INSTRUMENTOS
+Instrumento Habilidad de Interpretar
+Arpa Instrumentos de cuerda
+Cuerno Instrumentos de viento
+Fídula Instrumentos de cuerda
+Flauta Instrumentos de viento
+Flauta de Pan Instrumentos de viento
+Laúd Instrumentos de cuerda
+Lira Instrumentos de cuerda
+Mandolina Instrumentos de cuerda
+Tambor Instrumentos de percusión
+Arpa: un arpa tiene por regla general 17 cuerdas pero puede
+constar de tan pocas como 12 en caso de un instrumento
+más pequeño o tantas como 47 en uno mayor. La elección
+más común de cuerdas son las de hilo de plata, pero a veces
+se utilizan otros materiales. Normalmente, las arpas están
+hechas de madera, aunque algunos artesanos las tallan de
+hueso o marfil. Sea cual sea su material, la mayoría están
+sumamente pulidas y decoradas de forma intrincada con
+tallas. Las más finamente elaboradas se consideran obras
+de arte por derecho propio, dejando de lado su condición
+de instrumento. Si bien hay arpas que pueden llegar a hasta
+los 6' de alto, las versiones más pequeñas (a veces llamadas
+arpas portátiles) son de dimensiones mucho más reducidas
+(alrededor de 2 de alto) y más fáciles de transportar.
+Los bardos elfos sienten especial predilección por el arpa
+debido a su sonido suave y relajante y sus notas delicadas
+y susurrantes. A menudo estos instrumentos se pasan de
+generación en generación de elfos, y muchos con el tiempo
+adquieren nombres y leyendas propios. Cualquier personaje
+con la aptitud de conocimiento de bardo que examine un
+arpa élfica automáticamente obtiene un bonificador de +5
+a su prueba de conocimiento de bardo para identificar el
+instrumento y a su portador.
+Música de bardo: un bardo que toque un arpa puede afectar
+auna criatura más de lo habitual con sus aptitudes de fascinar
+e inspirar grandeza.
+Un bardo que utilice un arpa para música de bardo puede
+lanzar conjuros mientras esté tocando, pero únicamente si ésos
+no tienen componentes somáticos, materiales o de foco.
+Cuerno: originariamente, los cuernos eran, tal y como sus
+¡nombres indican, cuernos reales obtenidos de toros o bestias
+más exóticas. En su forma más sencilla, uno de estos instru
+mentos consiste en una punta estrecha conectada a un orificio
+circular más ancho por un asta hueca y a menudo curvada. Un
+músico toca un cuerno simplemente soplando por el extremo
+pequeño. Existen otras formas de este instrumento, desde el de
+concha utilizado por los sirénidos hasta la trompeta de heraldo,
+pero todos funcionan de manera más o menos similar.
+Los cuernos son populares en sociedades primitivas
+de todo tipo. Normalmente los hay de todos los tamaños;
+aquellos utilizados por las criaturas Medianas tienen por
+regla general entre 1 y 2 de longitud. Los grandes trasgosy
+los orcos en particular disfrutan con estos instrumentos por
+su fuerte sonido impresionante y marcial. Los humanoides
+más grandes y los gigantes prefieren los hechos de criaturas
+terribles. Hay leyendas que sostienen que los minotauros
+utilizan instrumentos hechos con los cuernos cortados de
+otros de su raza que sufrieron la derrota en contiendas de
+honor singulares.
+Un cuerno es un excelente instrumento para señales, especialmente cuando se utiliza bajo el agua, ya que el sonido llega
+a mucha más distancia en ésta que en el aire. Algunas razas
+acuáticas como los sirénidos y los kuo-toa recogen diferentes
+clases de conchas con forma de cuerno de distintos tamaños
+y los tocan en armonía, en secuencia o de ambas manerasa
+un tiempo. La música de estas orquestas de conchas marinas
+puede alcanzar una grandeza profunda y evocadora.
+Música de bardo: cuando un bardo toca un cuerno para
+infundir valor, aumenta el bonificador de moral a las tiradas
+de daño de armas y los TS contra miedo en 1, pero los efectos
+duran tan sólo hasta 1 asalto después de que el aliado deje de
+escuchar tocar al bardo.

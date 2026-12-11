@@ -1,0 +1,109 @@
+entrenar sus aptitudes marciales como ninja, ya que su puesto
+como madre de la progenie suele ser muy tenue.
+La mayoría de razas y grupos familiarizados con losincursores
+de la progenie negra no quieren mantener relaciones diplomáticas
+con esta banda de brutales cazadores. A veces alguna organización
+maligna y osada pretende aliarse con una tribu para alguna misión
+concreta. Un emisario que sobreviva al primer contacto con un
+batidor o partida de caza será llevado ante el consejo de madres
+de la progenie. Un incentivo lo bastante grande o importante,
+como el regalo de la piel de un dragón bueno o la ubicación de su
+guarida, puede obtener la promesa de ayuda de la tribu.
+GUARIDA DE EJEMPLO:
+CAMPAMENTO DE INCURSORES
+DE LA PROGENITE NEGRA
+Este mapa muestra un campamento típico de los incursores de la
+progenie negra, levantado cerca del cadáver de un dragón.
+1. Tienda del líder guerrero: además de albergar al cacique
+guerrero, esta tienda es el lugar en el que se planifican las estrategias. Las partidas de caza se reúnen aquí antes de partir, para
+consultar mapas, pedir informes a los batidores y discutir la mejor
+ruta a seguir para encontrar presas.
+Los mapas dibujados a mano que hay sobre una tosca mesa plegable muestran la región circundante, con sus rasgos geográficos
+más importantes y los caminos que la atraviesan. Una prueba
+de Saber (geografía) contra CD 10 revelará que en el mapa hay
+marcados varios puntos para emboscadas. Un cofre cerrado con
+llave contiene las propiedades personales del líder guerrero, que
+siempre lleva la llave encima. El catre está tapado por un pequeño
+trozo de piel de dragón de oro.
+2. Tienda comunal: las madres de la progenie gobernantes
+se reúnen en esta gran tienda, que también es donde se realizan
+los actos comunitarios de la tribu y donde se alojan los invitados.
+También se almacenan en este lugar las provisiones comunes.
+Un puñado de sacos arrugados contiene carne seca y otros artículos sobrantes, que también pueden ser empleados como asientos
+improvisados. La tienda no contiene nada de valor significativo.
+3. Tiendas familiares: cada tienda alberga entre dos y seis
+individuos (de uno a tres adultos y entre una y tres crías). Casi
+siempre hay presente un incursor de la progenie negra (50% de
+que sea adulto, 50% de que sea joven); las hembras tratan de permanecer siempre cerca de sus huevos.
+4. Cadáver de dragón: esta tribu acaba de terminar con éxito
+una cacería; su víctima es un dragón de cobre adulto.
+5. Fogata: los incursores de la progenie negra ahuman y desecan la carne sobrante del banquete celebrado con el cuerpo del
+dragón de cobre.
+Tesoro típico
+Los incursores de la progenie negra tienen el tesoro estándar de
+su VD, unas 1.200 po. Almacenan gran parte de su riqueza en
+forma de pociones.
+Un exterminador de la progenie negra tiene el tesoro estándar
+de un PNJ de VD 10, unas 16.000 po. Los exterminadores emplean
+gran variedad de venenos, que se incluyen en su tesoro.
+Incursores de la progenie negra con niveles
+de clase
+La clase predilecta de los incursores de la progenie negra es la de
+ninja, descrita en El aventurero completo. Son asesinos muy sigilosos. Si no empleas El aventurero completo en tu campaña, sustituye
+su clase predilecta por la de pícaro.
+Ajuste de nivel: +3.
+Los Incursores de la progenie negra en Eberron
+Los incursores de la progenie negra de Eberron no están tan seguros sobre sus orígenes, pero sospechan que el cumplimiento de la
+Profecía dracónica será muy malo para su raza. Sienten predilección por matar a personajes con Marcas del dragón, y dragones
+de cualquier alineamiento, en la creencia de que así evitarán una
+gran catástrofe.
+Los incursores de la progenie negra viven en las zonas salvajes
+del mundo, aunque sus partidas de caza pueden acercarse a la
+civilización para buscar presas dignas.
+ARCANISS DE LA PROGENIE ROJA
+Un humanoide, cubierto de escamas rojas y marcas en forma de
+llamas naranjas y amarillas, salta hacia vosotros. Lleva una armadura
+de cuero tachonado y emplea una rodela. Empieza a escupir unos
+sonidos guturales, mientras su mano vacía se alarga hacia un saquillo
+de componentes de conjuro.
+ARCANISS DE LA PROGENIE ROJA VD 6
+Humanoide monstruoso Mediano (fuego, sangre dracónica)
+siempre CM
+Inic +1; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +0, Escuchar +0
+Idiomas común, dracónico
+CA 18, toque 11, desprevenido 17; mago blindado (+1 Des, +3
+armadura, +2 escudo, +2 natural)
+pg 52 (3 DG); afinidad con conjuros de fuego
+Inmune fuego, parálisis, sueño
+Debilidades vulnerabilidad al frío
+Vel 40' (8 casillas)
+C/C maza pesada de gran calidad +9/+4 (1d8)
+Espacio 5'; Alcance 5'
+Atq base +8; Prs +8
+Opciones de ataque Disparo a quemarropa, Disparo preciso
+Equipo de combate poción de curar heridas moderadas, poción de
+escudo de la fe (+3)
+Conjuros de hechicero conocidos (NL 6):
+2. (6/día): flecha ácida de Melf (toque a distancia +10), rayo
+abrasador (toque a distancia +10; NL 8)
+12 (7/día): impacto verdadero, manos ardientes (CD 14; NL 8),
+proyectil mágico, toque gélido (toque c/c +8; CD 14)
+O (6/día): cuchichear mensaje, detectar magia, perturbar
+muertos vivientes (toque a distancia +10), rayo de escarcha
+(toque a distancia +10), salpicadura de ácido (toque a
+distancia +10), sonido fantasma (CD 13), toque de fatiga
+Características Fue 10, Des 13, Con 15, Int 10, Sab 10, Car 17
+Dotes Disparo a quemarropa, Disparo preciso, Soltura con un
+arma (toque a distancia)
+Habilidades Avistar +0, Concentración +13, Escuchar +0, Saber
+(arcano) +11, Saltar +4
+Avance por clase de personaje; Clase predilecta hechicero; ver
+texto
+Afinidad con conjuros de fuego (Ex): un arcaniss de la progenie roja
+puede lanzar conjuros de fuego con un +2 a su Nivel de lanzador.
+Además, los arcaniss se curan 2 puntos de daño por nivel de
+conjuro cada vez que lancen uno con el descriptor fuego".
+Mago blindado (Ex): un arcaniss de la progenie roja puede
+llevar armadura ligera y emplear escudos ligeros sin sufrir
+probabilidad de fallo arcano. El arcano completo.

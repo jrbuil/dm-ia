@@ -1,0 +1,108 @@
+_ORMYRR
+Humanoide monstruoso Enorme
+Iniciativa: +7
+Velocidad: 20, Nd 40
+5, toque 10, desprevenido 15
+Ataques: + garras 213 0/0 y mordisco =8 c/c, 0 arm
+y 3 armas lig
+c/c y 3 armas (al menos una de las cuales no sea ligera) +11
+y mordisco +8 c/c, 0 4 piedras +54 distancia
+Daño: garra 2d4+8, por arma (bonificador de daño +8 en mano
+h +4 en cada mano torpe), mordisco 1d8+4, piedra
+1dé+8 (mano hábil) o 1d6+4 (mano torpe)
+Frente/Alcance: 10 x 25/10
+Ataques especiales: constreñir 1d8-12, agarrón mejorado
+Cualidades especiales: vision en la oscuridad 60, Combate
+con múltiples armas mejorado, uso de arma
+Salvaciones: Fort +5, Ref +7, Vol +6
+Caracteristicas: Fue 26, Des 15, Con 16, Inc 11, Sab 12, Car 13
+Habilidades: Conocimiento de conjuros +9, Escuchar +11, Nadar
++16, Saber farcano) +9
+Dotes: Combate con múltiples armas (Aj, Multidextrismo
+Terreno/Clima: acuático templado y cálido (tios, lagos y las
+orillas de ambos
+vo tribu (6-12
+Organización: solitario, parej
+Valor de desafio: 6
+Tesoro: estandar
+Alineamiento: legal neutral
+normalme
+Avance: 8-14 DG (Enorme),
+1521 DG (Gargantuesco
+Los ormyrr son criatu
+ras inteligentes seminomadas que viven en
+os campamen
+tos, junto a los ban-
+LOS [erTrosos de
+los rios y lagos. En
+su mayoria viven aislados, excepto
+cuando tienen que cazar o saciar su deseo de coleccionar objetos
+mayicos.
+Un ormyrr tiene un cuerpo enorme que puede llegar a medir has
+a 25' de largo, semejante al del gusano. En la parte superior de su
+cuerpo presenta una cabeza como la de una rana, de aspecto increiblemente granmae y pesado. Bajo la ps abeza, v saliendo de su CUETpo,
+posee cuatro brazos cortos pero muy poderos ss. Encima de los ojos
+resta huest la Y sul boca está llena de dientes én forma de
+pene ina
+sierra, que completan su imonstie
+apariencia.
+Las expediciones de caza de los ormyrr pueden alejarse como mu
+cho 40 millas de sus hogares. Durante sus incursiones, suelen viajar
+por el rio todo lo que pueden, entonces van a tierra para la verdad
+1 Los ormyrr no tienen aptitudes mágicas, pero la magia les fasci
+na. De hecho su objetivo racial es el de desarrollar una magia ormyrr
+única Codician la magia y los objer 5 Magicos. La posiblidad
+mar posesión de un objeto magico, tin pergamino o un libro, son bs
+únicas cosas que pueden hacer que estas criaturas, normalmenteo:
+¿ona bles, mientan, roben Oaftaquen sin haber sido provocados
+Huelga decir que esta tendencia les puede llevara peleas con los
+aventureros, Sin embargo, como son legales de forma innata, Aqui
+que buscan recuperar los objetos mágicos robados por los ormym gr
+nan masapelando al sentido del bien y del mal de la criatura, ques
+cándola, lanzando acusaciones, o intentando robar los objetos paran:
+cuperarlos Los armyrr hablan comun
+COMBATE
+La Mayor de las WECéS los DINTyIT lucha í con armas, más que con
+sus garras. El ormyrr típico posee al menos un arma mágica, not
+imalmente con un bonificador de mejora de +1 0 +2, y lucha con
+más de un arma a la vez, sacando partido de su cualidad especial de
+Combate con múltiples armas mejorado.
+La tactica favorita de los ormyrr es esconderse a lo largo del bar
+co de un rio y tender una emboscada a los enemigos lanzando un
+lluvia de piedras, con hondas, hachas y redes Sili
+simación parece prometedora, los OTTAyT
+se abalanzan arrojando armas. En 0290
+contrario, simplemente $e zam:
+bullen en el agua y nadan hi
+alejarse del peligro,
+Constrenir (Ex): con un
+prueba con exito de presa, un
+ormyrr puede aplastar a un opo:
+AR ente atrapado,
+pao lo que conlleva
+1d8+12 puntos de daño
+contundente
+Agarron mejorado (Ex) siun
+Ormyrr ataca 4 un oponente que
+sed al menes una categoria 1h
+rior a la suya con un atac
+Jue a
+dos garras, inflige daño normal
+e intenta iniciar una presa como ac:
+ción gratuita, sin provocar un ataque de opor
+tunidad (bonificador de presa +23). Si consigue inmovilizar
+también constriñe en el mismo asalto. Posteriormente, el ormyn
+tiene la posibilidad de realizarla presa normalmente 0, SU
+mente, puede utilizar 54ys garras para agarrar al oponente 20pe
+nalizador en la prueba de presa, pero el ormyrr no se consider
+apresado). En cualquier caso, cada prueba de presa con éxito que
+realice en asaltos sucesivos, automáticamente supone daño pot
+ataque a dos garras,
+Combate con múltiples armas mejorado (Ex): esta aptitud
+reduce en 2, el penalizador de uso de arma con mano torpe, tanto
+para manos habiles como torpes. Asi, cuando se combina con las do
+tes de la criatura de Multidextrismo y Combate con multiples 1
+mas, permite el uso de uma o más armas ligeras con mano torpesín
+penalización en las tiradas de ataque.
+Uso de armas (Ex): un ormyrr es un gran experto en todas las
+armas simples y marciales,

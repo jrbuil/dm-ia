@@ -1,0 +1,78 @@
+'A11' nivel, un robaconjuros puede robar resistencia 20 a
+'un tipo de energía usando esta aptitud, y a 192, resistencia
+Conjuros: comenzando a 4?nivel, un robaconjuros gana la
+aptitud de lanzar unos pocos conjuros arcanos, extraídos de
+“unsubconjunto de la lista de conjuros de mago/hechicero (ver
+continuación). Puede lanzar cualquier conjuro que conozca
+ssinprepararlo de antemano, como un hechicero (ver pág. 43
+del Manual del jugado»).
+Parapoder aprender o lanzar un conjuro, un robaconjuros
+de tener una puntuación de Carisma de al menos 10
+el nivel del conjuro (Car 11 para los de nivel 1%, Car 12
+para los de 25, etc.). La CD de los TS contra sus conjuros
+.esde 10+ el nivel del conjuro + el modificador de Car del
+Como otros lanzadores de conjuros, un robaconjuros tan
+“sólo puede lanzar un número determinado de conjuros de
+-cadanivelal día. Su asignación diaria de conjuros se muestra
+enla tabla 1-3: el robaconjuros. Además, recibe conjuros
+“diarios adicionales si tiene una puntuación alta de Carisma
+(verla tabla 1-4, pág. 8 del Manual del jugado»). Cuando la
+133 indica que un robaconjuros obtiene O conjuros al
+deun nivel determinado (por ejemplo, conjuros de nivel
+Asparauno de 42nivel), gana únicamente los adicionales que
+¡corresponderían para ese nivel basados en su puntuación
+Carisma.
+Zaselección de conjuros de un robaconjuros es extremalamente limitada. Comienza el juego sin conocer ninguno
+o gana uno o más nuevos en determinados niveles, tal
+nose indica en la tabla 1-4: conjuros conocidos por el
+robaconjuros (a diferencia de los diarios, su Carisma no
+taalos conocidos; los números en la tabla 1-4 son fijos).
+Puede aprender cualquier conjuro de mago/hechicero de
+“las siguientes escuelas: abjuración, adivinación, encantamiento, ilusión y transmutación. Ningún otro conjuro
+£ mago/hechicero está incluido en la lista de clase del
+-robaconjuros.
+'Alalcanzar el 12*nivel, y cada tres niveles posteriores (15%y
+18) unrobaconjuros puede elegir aprender un nuevo conjuro
+enlugar de uno ya conocido. A todos los efectos, “pierde” el
+ntiguoa cambio del nuevo. El nivel de este último debe ser
+mismo que el del conjuro por el que se intercambia, y debe
+al menos de dos niveles menos que el del de nivel más
+“alto que pueda lanzar. Por ejemplo, al llegar a 122 nivel, un
+obaconjuros puede intercambiar un conjuro de nivel 12 por
+-otro diferente de ese mismo nivel. Sólo puede intercambiar
+“¡único conjuro en cada nivel, y debe elegir si realiza o no
+el cambio al mismo tiempo que obtiene nuevos conjuros
+“conocidos para el nivel.
+'A4?nivel ysuperior, el nivel de lanzador de un robaconjutspara lanzar conjuros es la mitad de su nivel de de clase.
+TasLa 1-4: CONJUROS CONOCIDOS POR El ROBACONJUROS
+Conjuros conocidos
+1 Siempre y cuando el robaconjuros tenga suficiente Carisma
+para tener un conjuro adicional de este nivel.
+Robar aptitud sortílega (Sb): a 5* nivel y posteriores,
+un robaconjuros puede utilizar un ataque furtivo para robar
+temporalmente una aptitud sortílega a una criatura. Cuando
+impacte a un oponente con un ataque furtivo puede escoger
+noinfligir 1d6 puntos de daño de éste y ganar, en vez de ello,
+un uso de una de las aptitudes sortílegas del objetivo. Si éste
+es voluntario, puede hacer esto con un toque como una acción
+estándar.
+Esta aptitud sortílega puede proceder de la clase, raza o
+plantilla del objetivo, o de cualquier otra fuente y puede
+ser de hasta un nivel máximo igual a 1/3 del nivel de clase
+del robaconjuros. Éste puede elegir cuál tomar para sí;
+en caso contrario, el DM determina la robada al azar. Si
+la aptitud tiene un número de usos diarios limitados, al
+objetivo debe quedarle al menos uno de ellos, o el robaconjuros no puede robarla. Si el objetivo no puede utilizar
+su aptitud en este momento (como la de convocación de
+un demonio convocado), el robaconjuros tampoco puede
+apropiársela.
+Un robaconjuros puede utilizar una aptitud sortílega
+robada una sola vez. A todos los efectos (nivel de lanzador, CD
+de la salvación, etc.), trátala como si estuviera siendo utilizada
+por su poseedor original. Sin embargo, debe utilizarla antes
+de que transcurra 1 minuto después de hacerse con ella o ésta
+se desvanece. Hasta que el robaconjuros no la use (o hasta que
+finalice el minuto), el objetivo no puede utilizar la aptitud
+robada.
+Absorber conjuro (Sb): a partir de 7? nivel, si un robaconjuros realiza con éxito un TS contra un conjuro que le
+tenga como objetivo, puede intentar absorber su energía para

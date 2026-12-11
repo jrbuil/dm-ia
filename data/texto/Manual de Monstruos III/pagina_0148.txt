@@ -1,0 +1,76 @@
+| PLAGA EFIMERA
+Muerto viviente Diminuto (incorpóreo, plaga)
+Iniciativa: +4
+Velocidad: Vl 30' (buena) (6 casillas)
+CA: 20 (desvío +4, Destreza +4, tamaño +2), toque 20,
+desprevenido 16
+Ataque base/Presa: +6/-
+Ataque: enjambre (1d6 Fue)
+Ataque completo: enjambre (1d6 Fue)
+Frente/Alcance: 10/10'
+Ataques especiales: daño de Fuerza, distracción
+Cualidades especiales: rasgos de incorporal, rasgos de
+muerto viviente, rasgos de plaga, sufre la mitad del daño
+punzante y cortante, visión en la oscuridad 60'
+Tiros de salvación: Fort +4, Ref +8, Vol +8
+Características: Fue -, Des 18, Con —, Int 2,
+Habilidades: Avistar +10, Escuchar +9
+Dotes: Alerta, Dureza (4)
+Entorno: plano Etéreo
+Organización: solitario
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: normalmente caótico maligno
+Avance: —
+Ajuste de nivel: —
+Una plaga fantasmal de ratas flota de manera silenciosa y espeluznante por el suelo, arrastrándose cada vez más cerca.
+Un plaga efímera es una congregación fantasmagórica de
+muchas criaturas pequeñas que han sufrido una muerte
+común. Del mismo modo que el espíritu de una criatura
+puede persistir como un fantasma, cuando muchas criaturas
+pequeñas mueren violentamente, pueden permanecer como
+una plaga efímera vengadora. La plaga muerta viviente está
+compuesta por la agonía y la angustia psíquica de los recién
+fallecidos.
+La apariencia física de las criaturas de la plaga corresponde
+a la que tenían cuando murieron. De este modo, en una zona
+donde una plaga ha matado a todos los gatos, la plaga efímera
+parecerá una manada de gatos y gatitos. Si un conjuro de bola de
+fuego impacta contra una madriguera de ratas, la plaga efímera
+parecerá una plaga de ratas espectrales.
+COMBATE
+Casi todas las plagas efímeras regresan de la muerte deseando
+infligir un dolor y sufrimiento similares al que padecieron en
+su muerte. Si el agente de su destrucción es visible y reconocible
+por las criaturas, la plaga efímera dirigirá todos sus esfuerzos a
+matarlo. Aparte de esto, una plaga efímera rodeará y atacará a
+cualquier criatura viva que se encuentre.
+Distracción (Ex): cualquier criatura viva que sea vulnerable al daño infligido por una plaga efímera y que comience
+su asalto con una plaga efímera en su casilla queda mareada
+durante 1 asalto; un TS de Fortaleza CD 20 anula este efecto.
+Incluso después de tener éxito en la salvación, lanzar conjuros
+o concentrarse en conjuros dentro del área de la plaga efímera
+requiere pasar con éxito una prueba de Concentración (CD 20 +
+nivel del conjuro). Utilizar habilidades que requieran paciencia
+y concentración requiere una prueba de Concentración CD 20.
+La CD de la salvación se basa en el Carisma.
+Daño a la Fuerza (Sb): el ataque de enjambre de una plaga efímera inflige 1dé puntos de daño a la Fuerza a cualquier criatura
+viva cuyo espacio ocupe al final de su movimiento. Una criatura
+cuya Fuerza quede reducida a O por una plaga efímera muere.
+Este es un efecto de energía negativa.
+LAS PLAGAS EFÍMERAS EN EBERRON
+Las plagas efímeras a veces se manifiestan en ciudades que se
+están recobrando de alguna terrible infestación de sabandijas
+o animales. Estas plagas son los restos de una o más plagas que
+fueron exterminadas anteriormente. Las plagas efímeras también se pueden encontrar en las fortalezas en ruinas del imperio
+Dhakaani y en las estancias encantadas del Trono de Noldrun,
+una ciudad enana en ruinas bajo las montañas Raizférrea en los
+baluartes de Mror.
+LAS PLAGAS EFÍMERAS EN FAERÚN
+Las plagas efímeras vagan por la Infraoscuridad y por distintos
+dungeons desperdigados por Faerún (consulta Dungeons conocidos de Faerún en el Escenario de campaña de Reinos OLVIDADOS,
+para ver localizaciones adecuadas). También acechan en las laberínticas alcantarillas de las ciudades más antiguas de Faerún, la
+capital mulhorandina de Skuld en particular. Algunas plagas efímeras de gatos que se encuentran bajo Skuld, son especialmente
+antiguas y causan otro tipo de daño a las características además
+del daño a Fuerza.
+llaga eftimera

@@ -1,0 +1,99 @@
+Combate BATICU
+Los forjados están construidos para el combate y llevan a cabo Batido
+esa tarea de manera admirable. Aunque son capaces de tener Consti
+emociones, pocos forjados permiten que estas mermen su Dado «
+capacidad para la guerra. Luchan de manera eficiente y brutal, Inicia
+mientras permanecen notablemente calmados en el fragor de Veloci
+la batalla. CA: 16
+Revestimiento compuesto (Ex): el revestimiento empleado escu
+para construir a los forjados les concede un bonificador +24 Ataque
+la armadura. Este revestimiento no es armadura natural ni se Ataque
+apila con otros efectos que concedan bonificadores de armadura dista
+(excepto la armadura natural). Este revestimiento compuesto Ataqu
+ocupa el mismo espacio corporal que una armadura o túnica, por com:
+lo que un forjado no puede llevar armaduras o túnicas mágicas. Frente
+Los forjados pueden ser encantados de la misma forma que una Ataqu
+armadura normal. El personaje deberá estar presente durante Cualic
+todo el tiempo necesario para encantarlo. adar
+El revestimiento compuesto también impone al forjado una Tiros«
+probabilidad del 5% de fallo arcano, similar a la penalización por Caract
+llevar armadura ligera. Cualquier aptitud de clase que permita Habili
+al forjado ignorar las probabilidades de fallo arcano por llevar Dotes.
+armadura ligera también le permite ignorar esta penalización. Entor:
+Fortificante leve (Ex): cuando un golpe crítico o un ataque Organ
+furtivo impacte a un forjado, hay un 25% de probabilidades de Valor:
+que el daño adicional sea negado y sólo cause el daño normal. Tesorc
+El guerrero forjado descrito aquí tiene las siguientes puntua- Aline:
+ciones de característica antes de los ajustes raciales: Fue 13, Des Avanc
+Los forjados a Est
+como personajes
+La mayoría de los forjados tienen
+niveles en clases marciales
+como luchador, guerrero y ocasionalmente paladín, exploradoro bárbaro. Algunos forjados
+abandonan su herencia militar,
+convirtiéndose en lanzadores
+de conjuros o incluso pícaros.
+Los personajes forjados
+poseen los siguientes rasgos
+raciales.
+— Constitución +2, Sabiduría -2, Carisma -2.
+— La velocidad base terrestre de un forjado es de 30".
+— Cualidades especiales:
+revestimiento compuesto, fortificación leve, rasgos de constructo viviente.
+— Idiomas automáticos:
+común. Idiomas adicionales:
+ninguno.
+— Clase predilecta: guerrero.
+Batidor forjado
+JOR FORJADO
+r forjado, Cmb de 1.* nivel
+“ucto Pequeño (constructo viviente)
+le golpe: 1d8 (4 pg)
+dad: 20' (4 casillas)
+(tamaño +1, Destreza +2, revestimiento compuesto +2,
+do ligero de acero +1), toque 13, desprevenido 14
+>: pico ligero +2 c/c (1d3/x4) o arco largo compuesto +4 a
+> completo: pico ligero +2 c/c (1d3/x4) o arco largo
+puesto +4 a distancia (1d6/x3)
+/Alcance: 5/5
+s especiales: lades especiales: fortificante leve, revestimiento
+nantino, rasgos de constructo viviente
+le salvación: Fort +2, Ref +2, Vol 1
+erísticas: Fue 10, Des 15, Con 11, Int 9, Sab 8, Car 6
+dades: Esconderse +8, Moverse sigilosamente +6
+Sigiloso
+no: cualquiera
+ización: solitario o escuadra (2-8)
+le desafío: 1/2
+): no monedas; 50% bienes; objetos estándar
+miento: a menudo legal neutral
+e: según clase de personaje
+de nivel: +0
+a criatura, que tiene básicamente la forma y el tamaño de
+in mediano, es un constructo fabricado con una variedad
+de materiales. Hebras de tendones fibrosos se agitan
+con vida bajo sus placas flexibles de material
+más duro. Se mueve con velocidad, agilidad y
+determinación.
+Los más pequeños de los forjados,
+los batidores del tamaño de medianos,
+fueron construidos para servir como
+espías, infantería ligera y tropas de reconocimiento. Son mucho menos comunes que
+las variedades más grandes, ya que ofrecían pocas ventajas sobre los batidores
+humanoides.
+Un batidor forjado mide unos 3'de alto y
+pesa 60 lb. Los batidores forjados hablan
+el idioma de sus creadores, habitualmente
+el común.
+Combate
+Los batidores forjados evitan el enfrentamiento cuerpo a cuerpo directo, ya que
+prefieren acribillar a sus oponentes con
+flechas desde una cobertura y desaparecer
+antes de volver a golpear.
+Revestimiento compuesto (Ex):
+el revestimiento empleado para
+construir a los forjados les
+concede un bonificador +2 a la
+armadura. Este revestimiento
+no es armadura natural ni se
+apila con otros efectos que conce-

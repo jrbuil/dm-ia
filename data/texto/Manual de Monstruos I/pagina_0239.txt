@@ -1,0 +1,89 @@
+menudo sirven a infernales más poderosos o lideran a criaturas malignas del plano Material. ul
+EJEMPLO DE SEMIINFERNAL
+Este humanoide alado tiene garras, colmillos y unos pequeños cuernos. ci
+Sus ojos tienen un brillo rojizo y apesta a azufre. mi
+Este ejemplo utiliza un clérigo humano de Erythnul de 7* nivel como ar
+criatura base. res
+Semiinfernal, clérigo humano de 7* nivel cri
+Ajeno Mediano (humanoide agrandado, nativo)
+Dados de golpe: 7d8+14 (49 pg) ad
+Iniciativa: +7 ni
+Velocidad: 20' con coraza (4 casillas), VÍ 20' con coraza (regular);
+velocidad base 30', V1 30' (regular) Sa
+CA: 24 (+3 Des, +1 natural, +10 coraza +2 y escudo pesado +1), toque 13, pc
+desprevenido 21 6
+Ataque base/Presa: +5/+9 CO
+ballesta ligera de gran calidad +9 a distancia (1d8/19-20) qu
+Ataque completo: maza de armas +1 +11 c/c (1d8+5) y mordisco +4 In
+ballesta ligera de gran calidad +9 a distancia (1d8/19-20) es
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, castigar al bien, conjuros, vO
+reprender muertos vivientes 8 al día El
+Cualidades especiales: inmunidad al veneno, reducción na
+del daño 5/mágica, RC 17, resistencia al ácido 10, a la
+electricidad 10, al frío 10 y al fuego 10, visión en la oscuridad la
+hasta 60' vo
+Salvaciones: Fort +7, Ref +5, Vol +9
+Características: Fue 18, Des 17, Con 14, Int 12, Sab
+Habilidades: Avistar +9, Concentración +12,
+Conocimiento de conjuros +3, Diplomacia
++6, Saber (arcano) +6, Saber (religión) +6,
+Sanar +9
+Dotes: Ataque en vuelo, Conjutar en combate,
+Expulsión incrementada, Iniciativa mejorada,
+Soltura con un arma (maza de armas)*
+Entorno: llanuras templadas
+Organización: solitario
+Valor de desafío: 9
+Tesoro: doble estándar
+Alineamiento: cualquiera maligno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +4
+Por regla general, a los lanzadores
+de conjuros semiinfernales como
+el que te describimos aquí se les
+encuentra como líderes de ;
+cultos oscuros o templos
+malignos.
+Combate
+Estas criaturas atacan con gran agresividad y sed
+de batalla, utilizando su aptitud para volar para
+adquirir mayor ventaja lanzando conjuros desde
+el aire. Disfrutan torturando a cualquier enemigo
+lo bastante desafortunado como para caer en
+sus manos.
+Aptitudes sortílegas: 3 al día: oscuridad, veneno
+(CD 15); 1/día: azote sacrílego (CD 15) y profanar. Estas aptitudes son
+como conjuros lanzados por un lanzador de conjuros de 72 nivel. La
+CD de la salvación utiliza el bonificador de Carisma.
+Castigar al bien (Sb): 1 vez al día este semiinfernal puede efectuar,
+1 ataque normal cuerpo a cuerpo sin que inflige 7 puntos de daño!
+icionales a un oponente bueno.
+Conjuros de clérigo preparados habituales (6, 6, 5, 4, 3; CD de la salva
+3n 14 + nivel de conjuro): 0: curar heridas menores, detectar magia, leer
+agia, luz, orientación divina, resistencia; 1%: curar heridas leves, escudo de
+fe, favor divino, orden imperiosa, perdición, protección contra el bien*; 2%
+ma espiritual*, explosión de sonido, fuerza de toro, inmovilizar persona,
+istencia de oso; 32: curar heridas graves, disipar magia, lanzar maldición,
+stidura mágica”; 4.2. azote sacrílego*, convocar monstruo IV, curar heridas
+ticas. !
+Conjuro de dominio. Deidad: Erythnul. Dominios: Guerra (dote
+icional Soltura con un arma) y Mal (lanza conjuros malignos como
+vel de lanzador +1). ¡
+Posesiones: coraza +2, escudo pesado +2, maza de armas +1, presea de.
+biduría +2, poción de acelerar (diferentes semiinfernales pueden tener
+sesiones distintas).
+MO CREAR UN SEMIINFERNAL
+emiinfernal” es una plantilla heredada que puede añadirse a cual:
+lier criatura corporal viva con una puntuación mínima de 4 en
+teligencia y alineamiento no bueno a la que llamaremos a partir de
+ora “criatura base”. Ésta utilizará todas las estadísticas y aptitudes
+peciales de la criatura base, con las siguientes excepciones,
+Tipo y tamaño: el tipo de la criatura cambia a “ajeno. No debes
+lver a calcular los DG, el ataque base, o las salvaciones de la criatura
+tamaño no cambia. Los semiinfernales son normalmente ajenos.
+tivos. 1
+Velocidad: un semiinfernal posee alas de murciélago. Salvo que.
+criatura base tenga una velocidad voladora mejor, la criatura podrá.
+lar a la velocidad táctica terrestre de la criatura base (maniobrabilid regular).
+Semiin

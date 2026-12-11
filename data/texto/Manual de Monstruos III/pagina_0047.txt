@@ -1,0 +1,107 @@
+CUARAFON
+Esta ¡inusual bestia tiene una forma achaparrada, parecida a
+la de un centauro, con una piel de color azul celeste oscuro. Su
+cabeza alargada contiene dos bocas, una encima de la otra,
+remarcadas por cuatro ojos amenazadores.
+Los cuárafones son criaturas beligerantes y arrogantes que vagan
+por las llanuras buscando perfeccionar sus habilidades de lucha
+con cualquier cosa que parezca ser un desafío. Los cuárafones
+pasan la mayor parte de su tiempo vagando en grupos nómadas,
+cazando rebaños de animales grandes y peligrosos como los
+bisontes y elefantes. Debido a que estas criaturas requieren una
+enorme cantidad de comida, el territorio de una manada de cuárafones puede ser enorme y que a menudo traspasa el territorio
+de otras razas que habitan las llanuras. La mayoría de las veces,
+estas intrusiones territoriales se vuelven violentas, aunque en
+ocasiones los miembros de una manada pueden apaciguar su
+naturaleza belicosa para comerciar con otros.
+Aunque son bastante tontos, a los cuárafones les encantan las
+armas y armaduras de todo tipo y atacarán a cualquiera que entre
+en su territorio llevando estos objetos.
+Un cuárafon mide entre 9 y 10' de altura y pesa entre 650 y 750
+lb. Su piel es de un color azul celeste oscuro y está cubierta con
+gruesas verrugas. La cabeza de un cuárafon es anormalmente
+grande e incluye dos bocas, una encima de la otra, y cuatro ojos.
+La ubicación de los ojos varía con cada cuárafon; algunos están
+colocados uniformemente rectos y en horizontal, mientras que
+otros cuárafones parece como si tuvieron los ojos colocados al
+azar sobre su cara. A pesar de este extraño rasgo fisiológico, los
+cuárafones están alerta y no parecen impedidos en modo alguno
+por el extraño emplazamiento de sus ojos.
+Los cuárafones hablan gigante.
+COMBATE
+Un cuárafon es un combatiente poco sutil que
+confía en su fuerza bruta para acabar con
+cualquier resistencia. Primero emite
+un bramido ensordecedor antes de
+cargar sobre su víctima.
+Un cuárafon ataca normalmente
+utilizando su dote Ataque poderoso,
+recibiendo una penalización -3 a su
+ataque y o en un bonificador +3 al
+daño.
+Bramido ensordecedor (Sb):
+una vez al día, un cuárafon puede
+emitir un ruido cacofónico con
+sus dos bocas. Cualquier criatura
+a menos de 60' sufre 2dé puntos
+de daño sónico y debe realizar
+un TS de Fortaleza CD 20 o
+quedará sorda durante 1d6
+asaltos. La CD de la salvación
+se basa en la Constitución.
+CUÁRAFON MATÓN
+Los cuárafones normalmente
+adquieren la clase de bárbaro,
+uniendo su fuerza y agresividad natural con el estilo de vida
+brutal de esa clase.
+Bramido ensordecedor (Sb): como el anterior excepto que
+el TS de Fortaleza tiene una CD 22 (24 cuando esta en furia).
+Furia (Ex): dos veces al día, este cuárafon bárbaro puede dejarse
+llevar por una furia sedienta de sangre que dura 13 asaltos. Los
+siguientes cambios están en efecto mientras continúe enfurecido: '
+CA 21 (toque 8, desprevenido 21); incremento de pg en 28; Atq. +17
+Vol +10; Fue 28, Con +31. Al final de esta furia, el cuárafon bárbaro
+queda fatigado durante el resto del encuentro.
+Esquiva asombrosa mejorada (Ex): este cuárafon biebáto
+no puede ser flanqueado; retiene su bonificador pot Destreza a
+la CA sin importar si está desprevenido o es atacado por uñ oponente invisible. Esta defensa no se aplica la criatura si es atacado
+por un pícaro de 9? nivel o mayor.
+Sentido las trampas (Ex): este cuárafon bárbaro tiene un
+bonificador +1 a los TS de Reflejos realizados para evitar trampas.
+También posee un bonificador +1 a su CA contra ataques realizados
+por trampas.
+Esquiva asombrosa (Ex): este cuárafon bárbaro gana la capacidad de reaccionar ante el peligro antes de lo que sus sentidos
+le permitirían normalmente. Por ello retiene su bonificador de
+Destreza a la CA (en caso detenerlo) incluso aunque le cojan
+desprevenido o sea atacado por un enemigo invisible. A pesar de
+ello seguirá perdiendo el bonificador de Destreza a la CA en caso
+de quedar inmovilizado.
+LA SOCIEDAD DE LOS CUÁRAFONES
+Los cuárafones viven en manadas nómadas que vagan por las
+llanuras y los paisajes accidentados. La mayoría de las manadas
+tienen entre 30 y 100 individuos, siendo la mitad de ellos hembras y crías. Aunque son omnívoros, los cuárafones prefieren la
+carne y los machos pasan la mayor parte de su tiempo rastreando
+grandes presas, mientras las hembras recolectan nueces, bayas y
+tubérculos para complementar su dieta. Al estar constantemente
+en movimiento, los cuárafones viajan ligeros y prefieren no
+entorpecerse con grandes cantidades de material.
+Al líder de una manada cuárafon se le conoce como
+el macho dominante y siempre es el miembro
+mayor y más fuerte. El macho dominante pasa
+la mayor parte de su tiempo vigilando a los
+cuárafones más jóvenes que compiten por su
+noble posición. Un duelo entre cuárafones
+se puede escuchar a millas de distancia,
+otorgando un aspecto escalofriante a
+las llanuras desoladas. Sin embargo,
+aunque los machos están sin lugar a
+dudas a cargo de la tribu, las hembras ancianas también tienen una
+importante participación en los
+asuntos; un macho dominante sería
+estúpido si tomara decisiones sin
+consultar primero con la hembra
+más antigua de la tribu. Las hembras son también las más proclives
+a convertirse en lanzadores de
+conjuros, especialmente druidas y
+clérigos. A los cuárafones les desagrada profundamente la magia arcana
+y atribuyen todo tipo de creencias superstiárafon

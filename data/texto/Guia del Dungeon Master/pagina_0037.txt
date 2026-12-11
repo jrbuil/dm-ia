@@ -1,0 +1,98 @@
+DAÑO MÁXIMO PARA CONJUROS ARCANOS
+Nivel del Daño máximo Daño. máximo
+conjuro arcano (una.sola criatura). (varias criaturas)
+Ve 5 dados -
+32 10 dados 10 dados j
+A 20 dados 20 dados ¿
+8. 25 dados 20 dados
+97 25 dados 25 dados
+DAÑO MÁXIMO PARA CONJUROS DIVINOS
+Nivel del Daño máximo Daño máximo
+conjuro divino (una sola criatura) (varias criaturas)
+Za 5. dados 1 dado 4
+42 10 dados 10 dados J
+57 15 dados 10 dados
+62 15 dados 15 dados
+ES 20 dados 15 dados
+EN 20 dados 20 dados
+92 25 dados 20 dados
+¡La capacidad de daño depende de si un conjuro afecta a una sola cria-
+Ltura o a varias, Un sortilegio de una sola criatura afecta sólo a una criatura o bien divide su daño total entre varias. Por ejemplo, el conjuro
+Inroyectil mágico puede causar 5 puntos de daño.aun objetivo..Si alcanza
+La más de uno, el daño debe ser dividido entre todos los que haya. Un
+¡conjuro de varias criaturas inflinge todo el daño a. dos.o más criaturas
+¡simultáneamente. Por ejemplo, la bola de fuego. daña todo aquello que
+¡halla en su expansión de 20.
+Mialee y Tordek permanecen quietos en el interior de la cámara del teso- +
+ro, contemplando las riquezas que hay ante ellos. Para llegar allí, abatie-¿.
+ron a tres trolls, esquivaron varias trampas maquiavélicas y resolvieron el |
+acertijo del gólem dorado, impidiendo así que los aplastara. Ahora, no.só-4
+lo son más ricos, sino que a través de sus experiencias han crecido en conocimientos y poder,
+VARIANTE: TIRADA DE CONJURO
+Sustituye el método general de determinar la CD del TS de los sortilegios por
+esta variante. Cada vez que un personaje lanza un conjuro que requiera un TS,
+el lanzador tira 1420 y le suma el nivel del conjuro y el modificador de la característica relevante en la ejecución del conjuro. El resultado es la CD para la salvación. Tira sólo una vez, incluso con conjuros que afecten a muchas criaturas.
+Esta variante introduce mucha más aleatoriedad en el lanzamiento de conjuros. Algunas veces los conjuros de niveles bajos, ejecutados por gente mediocre
+tendrán CD altas, y otras los conjuros de niveles altos lanzados por seres poderosos serán fáciles de resistir. La variante rebaja el nivel del conjuro y el modificador de característica. Como ocurre con las variantes para el combate, los
+cambios que incrementan el factor suerte en una batalla favorecen a los menos
+aventajados y éstos son, por lo general, los enerigos de los PJs.
+VARIANTE: COMPONENTES DE PODER
+Un cuerno del raro minotauro rojo puede combinarse con una potente
+mezcla de hierbas para restablecer la totalidad de la salud a los enfermos. Tan
+potente es la energía contenida en el brebaje que un clérigo que lo use mientras recita restablecimiento mayor no necesita sacrificar poder personal (PX) al
+lanzar el conjuro.
+Los. puntos de experiencia son una medida de los logros obtenidos. Representan el entrenamiento y el aprendizaje por la práctica e ilustran el
+hecho de que, enla fantasía, cuanto más experimentado es un personaje,
+más poder posee. Los.puntos de experiencia permiten que un personaje,
+¡suba de nivel. Subir de nivel es algo que aumenta la diversión y la emo-.
+¿ción del juego... A
++ Los puntos de experiencia pueden ser gastados por los lanzadores de
+conjuros para potenciaralgunos de sus sortilegios más potentes. También,
+representan la impronta que un personaje debe otorgar a un objeto para,
+crear un artefacto mágico... a AZ
+Además de la experiencia, en sus aventuras los personajes obtienen 4)
+soros. Hallan oro y otros objetos valiosos, lo que les permite. comprar más,
+y mejor equipo. También es posible que hallen objetos mágicos que les,
+otorguen nuevas y mejores características, AE E ai.
+RECOMPENSAS DE EXPERIENCIA. |
+do el grupo derrota monstruos, el DM los premia con puntos de ex:
+¿periencia (PX). Cuanto más peligrosos son los monstruos, comparados;
+_jcon el nivel del grupo, más PX se ganan. Los PJs se reparten los PX entre
+Lellos y cada personaje sube de nivel a medida que crece su total de PX.
+Necesitas calcular las recompensas de PX durante el transcurso de una;
+aventura, tanto sí la has hecho tú como si la has. comprado. Puede que de-,
+sees recompensar con puntos de experiencia al final de la sesión para per-!
+mitir a los jugadores que sus personajes suban de nivel si tienen suficien-,
+tes puntos de experiencia, Como alternativa, puede que desees dar los PX|
+al comienzo de la partida que siga a la sesión.en la que los personajes gar.
+naron los PX. Esto te da tiempo entre sesión y sesión para usar estas re-
+¿glas y determinar la recompensa de PX. RA
+Para poder dar PX a los personajes, necesitas dividir el juego en:
+cuentros y los encuentros en partes. Si usas monstruos del Manual de,
+monstruos, parte del trabajo ya lo encontrarás hecho. Cada monstruo q
+hay allí tiene asignado un Valor de desafío (VD) que, al compararlo c
+nivel del grupo, se traduce directamente en PX.
+Un VD es una medida, un rasero, de lo fácil o difícil que resulta supe-|
+rar una trampa o un monstruo. Los VD se usan en el Capítulo 3: aventu-.
+ras, para determinar el Nivel de encuentro (NE), que describe lo difícil
+que resulta superar un encuentro entero (a menudo con varios.monstruos). Normalmente se supera a un monstruo venciéndole en batalla; a
+una trampa, desarmándola, etc.
+Como DM, debes decir cuándo un desafío ha sido superado. Normal-
+¿mente no es difícil. ¿Vencieron los PJs al enemigo en la batalla? Entonces
+superaron el desafío y obtuvieron puntos de experiencia. Otras veces
+puede resultar más complicado. Supón que un PJ se mueve sigilosamen:
+Esta variante permite que ingredientes especialmente raros (componentes de poder) añadidos a los componentes materiales de los conjuros sean
+sustitutivos de los PX. Eres libre de usar esto sólo como excepción. Quizás
+esos componentes sólo existan para ciertos conjuros; serán muy poco
+frecuentes y realmente caros: de 10 a 20 veces la pérdida de PX en po es un
+buen precio de partida. Además, los personajes deberán consultar oráculos
+o lanzar adivinaciones para descubrir cuáles son los ingredientes precisos.
+Considera la posibilidad de no permitir a los personajes comprar componentes de poder bajo ningún concepto; haz que sean el objeto de una aventura. La búsqueda del minotauro rojo puede ser una divertida y desafiante
+aventura por sí misma, pero si además el minotauro es el primer paso hacia
+el objetivo final de recuperar a un camarada caído, el escenario adquiere una
+mayor trascendencia,
+De igual forma, los ingredientes especiales pueden ser sustitutivos de los
+PX que el personaje debe gastar para crear objetos mágicos.
+Esta variante funciona si hace que la magía poderosa sea más colorista y
+si encaja en la forma de concebir la magia en tu campaña. Pero será un
+fracaso si se convierte en una forma de burlar el único control sobre los objetos mágicos y los conjuros poderosos (la pérdida de PX), porque tales acciones acabarán siendo aburridas y rutinarias.

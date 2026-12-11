@@ -1,0 +1,109 @@
+ANCIANO MARCHITO
+Lo que en principio tomáis por una especie de arbusto retorcido, se
+despliega hasta convertirse en una criatura de aspecto antiguo del
+tamaño de un enano. Una corteza cubierta de musgo cuelga de su
+cuerpo, y grupos de hojas atrofiadas brotan a intervalos en sus extremidades. Unos ojos suspicaces os contemplan desde sendas ranuras.
+ANCIANO MARCHITO VD 2
+Planta Mediana normalmente CN
+Inic +0; Sentidos visión en la penumbra; Avistar +3, Escuchar +3
+Idiomas hablar con las plantas, silvano
+CA 14, toque 10, desprevenido 14 (+4 natural)
+pg 30 (4 DG); RD 5/cortante
+Inmune inmunidades de planta
+Debilidades vulnerabilidad al fuego
+Vel 20' (4 casillas); zancada forestal mejorada
+€/C 2 golpetazos +5 cada uno (1d8+1)
+Espacio 5”; Alcance 5'
+Atq base +3; Prs +4
+Acciones especiales enmarañar
+Características Fue 13, Des 10, Con 17, Int 8, Sab 12, Car 13
+CE rasgos de planta
+Dotes Alerta, Soltura con un arma (golpetazo)
+Habilidades Avistar +4, Esconderse +0*, Escuchar +3, Saber
+(Naturaleza) +4, Supervivencia +3 (+5 en entornos naturales
+al aire libre)
+*Un anciano marchito dispone de un bonificador +8 racial a
+las pruebas de Esconderse realizadas en zonas boscosas.
+Avance por clase de personaje; Clase predilecta: druida; ver texto
+Hablar con las plantas (Sb): igual que el conjuro homónimo; a
+voluntad; NL 4.
+Zancada forestal mejorada (Ex): un anciano marchito puede
+moverse por cualquier tipo de maleza (como espinos
+naturales, zarzas, sotobosque y zonas similares) a
+su velocidad normal y sin sufrir daño ni ningún otro
+impedimento. Además, los espinos, zarzas y maleza que
+hayan sido manipulados mágicamente no impedirán su
+movimiento ni le afectarán en forma alguna.
+Enmarañar (Sb): igual que el conjuro homónimo; a voluntad;
+CD 15; NL 4, Esta aptitud afecta a un área de 60' de radio
+alrededor del anciano marchito y dura 1 minuto. La CD del TS
+se basa en la Constitución.
+Un anciano marchito es una criatura de tipo planta atrofiada, de
+aspecto antiguo, emparentada con los ents pero que habita las tierras
+más solitarias de los bordes de los bosques. Aunque no son malignos, los ancianos marchitos son criaturas amargadas y crueles que
+se funden a la perfección con su rudo entorno. Se arrastran por los
+paisajes desolados, para interceptar y expulsar a cualquier intruso.
+Estrategias y tácticas
+Losancianos marchitos patrullan soloso en pequeños grupos (bosquecillos). Disponen de un camuflaje excelente, ya que son virtualmente
+indistinguibles de los demásárbolesresecos o arbustos, incluso hasta el
+punto de tener uno de sus costados con más musgo quelos otros, igual
+que los árboles centenarios. Prefieren permanecer a la espera, quietos
+y ala espera, hasta poder coger a sus enemigos desprevenidos.
+Si un enemigo no parece demasiado peligroso, el anciano
+empleará su aptitud de enmarañar para atraparlo y después azotarlo desde lejos con sus ramas. Incluso aunque su víctima no haya
+quedado inmovilizada, su velocidad reducida hará que no pueda
+superar con facilidad al anciano.
+Obviamente, estas tácticas no funcionan contra enemigos que
+dispongan de ataques a distancia. La gruesa corteza del anciano
+marchito le protegerá contra la mayoría del daño de las flechas, y
+las hondas serán casi inefectivas contra él. Cuando sea necesario,
+se limitará a retirarse. Si se ve enfrentado a enemigos que empleen
+fuego, el anciano marchito los inmovilizará si puede, y después
+buscará a otros aliados que lo ayuden a machacarlos.
+Los bosquecillos de ancianos marchitos cooperan para derrotar a enemigos poderosos. Emplean tácticas inteligentes, que les
+conceden bonificadores por flanqueo y se ayudan unos a otros
+en ataque o defensa según requiera la situación. Se concentrarán
+en un enemigo de cada vez, empezando por aquellos que usen
+armas cortantes o empleen fuego. Si se ven superados se retirarán, dejando al enemigo atascado en terreno enmarañado, y se
+ocultarán entre la vegetación en cuanto estén fuera de su vista.
+ENCUENTRO DE EJEMPLO
+Los ancianos marchitos no son especialmente cooperativos y rara
+vez empiezan una pelea. Un espécimen solitario forma el encuentro más común, pero también se juntan en grupos.
+Pareja (NE 4): dos ancianos marchitos vigilan un manantial
+termal que fluye todo el año, a pesar del frío reinante en la zona.
+Los viajeros se detienen aquí a menudo, lo cual lo convierte en un
+lugarideal para una emboscada. Los ancianos emplearán enmarañar
+para ralentizar a sus enemigos. Luego se concentrarán en el mismo
+objetivo, tratando de apresarlo, arrastrarlo al agua y ahogarlo.
+ECOLOGÍA
+Los ancianos marchitos pueden ser hallados en lugares elevados o al borde de las tundras, donde los árboles son pequeños
+y se debaten al borde de la habitabilidad. Viven durante mucho
+tiempo, pero nunca superan el tamaño de un pequeño arbusto.
+No se suelen ver especímenes inmaduros, ya que son casi indistinguibles del mantillo forestal y las zarzas de los alrededores.
+Esto los hace vulnerables ante los herbívoros pequeños, pero
+siempre están atentos ante cualquier amenaza escuchando a las
+plantas cercanas. Pueden expulsar con facilidad a la mayoría de
+estos animales, ya que no éstos no están acostumbrados a que
+las plantas se defiendan. Las plantas maduras también procuran
+proteger las zonas en las que crecen sus retoños, ya que no abundan precisamente.
+Tras un siglo o así, un anciano marchito será capaz de vivir
+de forma independiente y obtendrá su propio territorio de roca
+musgosa o pantano en el que vivir. A esa edad, ya será capaz
+de reproducirse. No obstante, existen tan pocos que encontrar
+pareja se convierte en una tarea ardua y a menudo infructuosa.
+CONOCIMIENTO SOBRE LOS ANCIANOS MARCHITOS
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los ancianos marchitos. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+12 Esta criatura es un anciano marchito, un pariente remoto
+de los ents. Este resultado revela todos sus rasgos de planta.
+17 La dura corteza de un anciano marchito es difícil de
+penetrar con armas perforantes o contundentes.
+22  Losancianos marchitos pueden hacer que las plantas
+cercanas cobren vida y enmarañen a sus enemigos.
+27 Mientras las plantas animadas enmarañan a los rivales
+del anciano, éstos pueden atravesar dicha zona sin
+impedimentos.

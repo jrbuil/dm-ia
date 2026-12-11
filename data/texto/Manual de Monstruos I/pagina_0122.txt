@@ -1,0 +1,113 @@
+conjuro dependa del toque). Los conjuros de toque de un fantasma manifestado no funcionan sobre los objetivos que no sean etéreos. en
+Un fantasma tiene dos planos hogar, el plano Material y el Etéreo. No se le
+considera extraplanario cuando esté en cualquiera de esos dos planos.
+Mirada corruplora (Sb): el fantasma podrá marchitar a las criaturas vivientes con su mirada, hasta una distancia máxima de 30'. Las criaturas que
+.crucen su mirada con la del monstruo deberán tener éxito en una salvación
+Fortaleza o sufrirán 2d10 puntos de daño y 1d4 puntos daño de Carisma.
+Telecinesia (Sb): el fantasma puede utilizar telecinesia como acción
+¿gratuita una vez por asalto, ejecutándola como un lanzador de 12? nivel o
+igual a sus DG (lo que sea mayor). Cuando un fantasma utiliza este poder,
+be esperar 1d4 asaltos antes de volver a utilizarlo.
+Toque consumidor (Sb): un fantasma que alcance a un objetivo vivo con su
+toque incorporal consume 1d4 puntos de cualquier puntuación de característica que escoja. Por cada uno de estos ataques que tenga éxito, el fantasma
+se curará 5 puntos de daño a sí mismo. Contra oponentes etéreos, añadirá su
+¿modificador de Fuerza a las tiradas de ataque solamente. Contra oponentes
+materiales, añadirá el modificador de Destreza, pero sólo a las tiradas de ataque.
+Toque corruptor (Sb): el fantasma infligirá 1d4 puntos de daño cuando alcance
+aun objetivo vivo con su ataque incorporal. Contra oponentes etéreos, añadirá
+sumodificador de Fuerza a las tiradas de ataque y daño. Contra oponentes materiales, añadirá el modificador de Destreza, pero sólo a las tiradas de ataque.
+Cualidades especiales: los fantasmas poseen todas las cualidades
+especiales de la criatura base y las que te indicamos a continuación.
+Rejuvenecimiento (Sb): en la mayoría de los casos, resulta dificil destruir a un
+fantasma por medio del simple combate: a menudo, el espíritu “destruido” se
+¡recupera al cabo de 2d4 días. Hasta los conjuros más
+¡poderosos suelen representar solamente soluciones
+!temporales. Un fantasma que sea destruido
+¡regresará a su viejo lugar de aparición si tiene
+¡éxito en una prueba de nivel (1d20 + DG del
+fantasma) contra CD 16. Como regla general,
+¿laíínica forma de librarse para siempre de un
+¿fantasma será averiguar la razón por la que
+lexiste y solucionar aquello que le impida
+descansar en paz. El modo exacto variará
+dependiendo de cada fantasma y podría
+requerir un gran esfuerzo de investigación.
+Resistencia «a la expulsión (Ex): los fantasmas
+poseen una resistencia a la expulsión de +4.
+Características: igual que la criatura base, exceptuando
+que el fantasma carecerá de puntuación de Constitución y que su
+Carisma se incrementará en +4,
+Habilidades: los fantasmas reciben un bonificador racial de Fasmo
++8 a sus pruebas de Avistar, Buscar, Esconderse y Escuchar. Por lo
+demás, igual que la criatura base.
+Entorno: cualquiera, a menudo como la criatura base.
+Organización: solitario, banda (2-4) o turba (7-12)
+1. Valor de desafío: el mismo de la criatura base +2.
+Tesoro: ninguno.
+Alineamiento: cualquiera.
+Ajuste de nivel: el mismo de la criatura base +5.
+Equipo fantasmal
+Normalmente, al crearse un fantasma, todo objeto y equipo que transporte
+se vuelve etéreo con él. Además, conservará 2d4 objetos que apreciara especialmente en vida (siempre y cuando no estuvieran en posesión de otra criatura). El equipo funcionará normalmente en el plano Etéreo, pero atravesará
+sin hacer daño alguno objetos y criaturas materiales. Sin embargo, un arma
+¿con un encantamiento +1 o mejor podrá infligir daño a las criaturas materia-
+¡les cuando el fantasma se manifieste, pero cualquiera de esos ataques tiene
+juns posibilidad del 50% de fallar salvo que esa arma sea una de toque fantasmal (igual que las armas mágicas pueden fallar al infligir daño al fantasma).
+Los objetos materiales originales quedarán atrás, igual que los restos físi-
+¿cos del fantasma. Si otra criatura se hiciese con el original, la copia etérea del
+objeto desaparecería. Esta pérdida enfurecerá sin duda al fantasma, que no
+se detendrá ante nada hasta devolver el objeto a su lugar de descanso.
+Aberración Mediana (cambiaformas)
+Iniciativa: +6
+Velocidad: 30' (6 casillas)
+CA: 17 (+2 Des, +5 natural), toque 12, desprevenido 15
+Ataque base/Presa: +11/+12
+Ataque: golpetazo +12 c/c (1d3+1)
+Ataque completo: golpetazo +12 c/c (1d3+1)
+Espacio/Alcance: 5'/5'
+Ataques especiales: —
+Cualidades especiales: amorfo, elástico, forma alternativa, olfato,
+sentido de la vibración hasta 60', telepatía hasta 100'
+Salvaciones: Fort +11, Ref +11, Vol +11
+Características: Fue 12, Des 15, Con 15, Int 16, Sab 15, Car 14
+Habilidades: Artesanía (una cualquiera) +12, Avistar +12, Diplomacia
++12, Disfrazarse +20 (+22 a actuar)", Engañar +20, Escuchar +12,
+Intimidar +4, Saber (uno cualquiera) +18, Supervivencia +8, Trepar +7
+Dotes: Alerta, Esquiva, Iniciativa mejorada, Lucha a ciegas, Movilidad,
+Reflejos de combate
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: caótico neutral (normalmente)
+Avance: 15-21 DG (Enorme); 22-42 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura parece un charco de masa viscosa multicolor que se
+arrastra, quizás de unos 5' de ancho y un poco menos de la
+mitad de eso de alto.
+El fasmo es una criatura amorfa, que puede
+padoptar la apariencia de casi cualquier criatura u objeto.
+Su aptitud de cambiaformas lo libra de
+la mayoría de necesidades materiales, lo
+que suele conducirle a una vida de exploración, hedonismo o contemplación filosófica. No se sabe dónde aparecerá ni qué
+hará si es descubierto. Son espías naturales,
+aunque notablemente poco fiables, pues
+no sienten una necesidad especial de contar lo que averiguan. Tienen cierta
+afinidad con los doppelgánguers y, a veces, se alían con grupos de ellos por
+seguridad (o por diversión).
+En su forma natural, el fasmo mide unos 5' de lado a lado y 2 de alto en el
+centro. Unas espirales de color señalan sus órganos sensoriales. En esta forma,
+el fasmo se desliza igual que un cieno y puede atacar con un seudópodo.
+Los fasmos pueden hablar común, pero prefieren comunicarse telepáticamente.
+OMBATE
+Cuando se enfrenta con un peligro potencial, existen las mismas posibilidades de que un fasmo se retire, negocie o ataque, según le apetezca. Los fasmos
+valoran las experiencias nuevas: olores y sabores nuevos, hechos poco conocidos, chismorreos, baratijas extrañas, etc. Aquellos que ofrecen tales cosas a
+esta criatura consiguen una buena oportunidad de evitar la lucha.
+Si es perseguido o acosado, un fasmo se transformará en la criatura
+más temible que conozca (como un dragón blanco adulto o un gigante de
+fuego) y atacará. Si estuviera gravemente herido, cambiaría a alguna forma
+rápida o ágil e intentaría escapar.
+Amorfo (Ex): en su forma natural, el fasmo es inmune a al veneno y a los
+efectos de dormir, parálisis, aturdimiento y polimorfismo. No le afectan los golpes
+críticos y, como no tiene parte frontal o posterior, no puede ser flanqueado.
+Elástico (Ex): un fasmo posee un bonificador racial de +4 a las salvaciones de Fortaleza y Reflejos (ya incluido en el bloque de estadísticas).

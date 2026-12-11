@@ -1,0 +1,90 @@
+o gran sierpe: solitario, pareja o familia (1-2 y 2-5 descendientes).
+Valores de desafío: cría 2; muy joven 3; joven 5; juvenil 7; joyen adulto
+9; adulto 11; adulto maduro 14; viejo 16; muy viejo 18; venerable 19;
+sierpe 20; gran sierpe 22,
+Tesoro: triple estándar.
+Alineamiento: caótico bueno (siempre)
+Avance: cría 5-6 DG; muy joven 5-9 DG; joven 11-12 DG; juvenil 14-15
+DG; joven adulto 17-18 DG; adulto 20-21 DG; adulto maduro 23-24 DG;
+viejo 26-27 DG; muy viejo 29-30 DG; venerable 32-33 DG; sierpe 35-36
+DG; gran sierpe 38+ DG.
+Ajuste de nivel: cría +2; muy joven +3; joven +4, juvenil +4, otros —
+La cabeza del dragón tiene una gran placa en su frente y un cuerno con forma de
+cuchilla en su mentón. Un adorno en forma de cresta le recorre la longitud del
+cuello y sus alas parecen las de una mantarraya. El dragón huele como la arena
+calentada por el sol, y sus escamas relucen como el oropel pulido. G
+Los dragones de oropel, llamados también dragones de latón, son extraordinariamente habladores. Pueden poseer información útil, pero normalmente sólo la comparten tras prolongados desvaríos e insinuaciones
+acerca de la ofrenda de un presente.
+Al nacer, las escamas del dragón de oropel son de tono marrón,
+moteado y mortecino. A medida que el dragón envejece, las escamas se
+vuelven más ho
+parecidas al oropel,
+hasta que alcanzan una apariencia cálida y bruñida. Las
+grandes placas de su cabeza son
+lisas y metálicas, y también muestran cuernos en el mentón —*
+que van afilándose más y más con
+la edad. Sus alas y adornos tienen en
+los bordes unas motas de color
+verde que se van oscureciendo a
+medida que pasan los años. Conforme
+el dragón madura, sus pupilas van apagándose hasta parecer orbes de
+metal fundido,
+Estos dragones adoran el calor seco
+e intenso y pasan la mayor parte
+del tiempo tumbados bajo el sol del
+DRAGONES DE OROPEL POR EDADES
+Edad Tamaño DG (pg) Fue Des Con Int Sab Car
+desierto. Siempre van acompañados de un penetrante olor a metal o, A
+arena. Se guarecen en cuevas elevadas, preferiblemente orientadas al sol
+naciente para disfrutar del calor matinal, y en sus territorios siempre hay!
+un par de lugares en los que poder tumbarse al sol y sorprender a viajeros!
+imprudentes con los que entablar conversación.
+Cuando hay necesidad, los dragones de oropel comen (y se comerán)
+lo que haga falta, aunque normalmente consumen poco alimento. Son
+capaces de obtener sustento del rocío matinal (todo un producto de luja
+en su hábitat) y se les ha visto quitándoselo cuidadosamente a las plantas, J
+con ayuda de su larga lengua.
+Al compartir el mismo hábitat, los dragones azules y los de oropel y ]
+enemigos enconados. En los enfrentamientos uno contra uno, los azules, que,
+son mayores, llevan las de ganar, por lo que sus parientes de oropel los eluden J
+hasta que pueden reunir a sus vecinos para lanzar un ataque en masa. pl I
+ombate P
+Los dragones de oropel prefieren hablar antes que combatir. Si una criatura A
+inteligente trata de alejarse sin entablar conversación, el dragón puede forzar
+su conformidad por puro despecho, utilizando sugestión o bien una dosis de gas... | V
+de dormir. Al despertar, la criatura dormida podría descubrir que estará sujeta,
+o incluso enterrada hasta el cuello en la arena, hasta que sacie la sed de charla, N
+del dragón. Cuando se enfrentan a un peligro real, los dragones de oropel más
+jóvenes vuelan alejándose hasta estar fuera de vista, entonces se entierran V
+bajo la arena y
+[permanecen S
+Dragón de oropel f escondidos. Los
+dragones más | G
+ancianos desdeñan este
+ardid, pero prefieren llevar | *Ta
+ventaja en el combate, |
+Arma de aliento (Sh): el
+dragón de oropel posee dos tipos de| | Ej
+arma de aliento: una línea de fuego, a
+y un cono de dormir. Las criaturas
+situadas dentro del cono deben tener |
+sid.
+éxito en una salvación de Voluntad
+o caerán dormidas (sin importar Dr:
+sus DG) durante 1d6 asaltos, más 1 ps;
+asalto adicional por categoría de edad 15:
+del dragón. ple:
+Aptitudes sortílegas: a voluntad: Esp
+hablarcon losanimales; 3 al día: soportar los dez
+elementos(juvenilo másviejo, bs
+radio de 10' x categoría de Ref
+edad del dragón); 1 al día 1
+sugestión (adulto o más Sab
+viejo), controlar los vientos ic
+(viejo o más anciano) y A
+controlar el clima (venerable | it
+o más viejo). L_A
+anz
+cD DRA
+Ataque base/ Salv. Salv.  Salv. Arma Presencia Dra
+Presa Ataque Fort Ref Vol aliento(CD)  pavorosa Ent

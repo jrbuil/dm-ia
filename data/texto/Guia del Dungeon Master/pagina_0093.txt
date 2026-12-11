@@ -1,0 +1,106 @@
+lina abajo durante 1 casilla. Las bermas de dos casillas proporcionan a quien
+esté tras ellas la misma cobertura que las paredes bajas. Las bermas más
+grandes proporcionan el beneficio de una pared baja a cualquiera que se
+encuentre a 1 casilla por debajo de la cúspide de la berma.
+Cercas: las cercas de madera suelen usarse para contener al ganado o |
+impedir la llegada de soldados. Cruzar una cerca de madera cuesta una ca- |
+¡silla adicional de movimiento. Una cerca de piedra proporciona algo de |
+¡cobertura también, funcionando como una pared baja. Los personajes |
+| con montura pueden cruzar la cerca sin frenar su movimiento si superan |
+¿na prueba de Montar CD 15. Si la prueba falla, la montura cruza la cer- |
+ca, pero el jinete se cae. HIT
+TABLA DE ENCUENTROS DE EJEMPLO EN UNA LLANURA
+TEMPLADA (NE 4)
+d% Encuentro NE medio
+01-03 1 semidragón, guerrero humano de 42 nivel 6
+14-19 1d3 plagas de langostas PESA!
+¡ 20-26  PNJ] humano, paladín de 5. nivel 51
+27-35  1d3 perros intermitentes 4,
+36-44  1d3 hormigas soldado gigantes 4
+58-69  1d3 hombres-lobo (licántropo) 4
+70-78 1 engendro vampírico 4
+Otras características del terreno de llanuras: por el paisaje de mu-
+¡chas llanuras hay árboles desperdigados de vez en cuando, aunque en los
+| campos de batalla suelen haber sido talados para proporcionar materia pri-
+¿ma para las máquinas de asedio (descritas en Características urbanas, pág.
+199). En las llanuras también se encuentran setos (descritos en Terreno de
+marjal, pág. 88). Los arroyos, por lo general de 5 420' de ancho yde 5'2 10'
+de profundidad, son muy comunes.
+Sigilo y detección en una llanura: en terreno de llanuras, la distancia
+máxima a la que una prueba de Avistar para detectar la presencia cercana de ,
+otras criaturas puede tener éxito es 6déx40', aunque los detalles específicos |
+de tu mapa pueden restringir la línea de visión. pl
+El terreno de llanuras no proporciona bonificadores ni penalizadores a,
+las pruebas de Escuchar y Avistar. La cobertura y la ocultación no son infrecuentes por lo que, si no está ahí mismo, cerca suele haber un buen lugar para refugiarse.
+TERRENO ACUÁTICO
+El terreno acuático es el menos hospitalario para la mayoría de los PJs, ya que
+no se puede respirar. Es más probable que los personajes se vean arrastrados al
+l agua en contra de su voluntad (cuando están en el fondo de un foso, por ejem-
+¿plo) que vayan buscando intencionadamente aventuras bajo las olas.
+TABLA 3-22: AJUSTES DE COMBATE BAJO EL AGUA
+Ataque/Daño
+Condición Cortante o contundente Cola
+Libertad de movimiento normal/normal normal/norm
+Tiene velocidad de nadar -2/mitad normal
+Prueba de Nadar con éxito —2/mitad? -2/mitad
+Pie firme? =2/mitad —2/mitad
+Nada de lo anterior -2/mitad -2/mitad
+Y Una criatura sin un efecto de libertad de movimiento o una velocidad de nadar hace l:
+al apresar,
+2 Una prueba con éxito de Nadar permite a una criatura moverse a 1/4 de su velocidad
+de asalto completo.
+3 Las criaturas tienen pie firme cuando caminan por el fondo, están agarradas.al casco de ur
+peso para aguantarse abajo (al menos 16 lb. para las criaturas Medianas, el. doble para cad
+4 A las criaturas que se debaten en el agua (por lo general porque han fallado sus pruet
+pierde su bonificador de Destreza a la CA, y los oponentes obtienen un bonificador +
+El terreno acuático no ofrece la variedad que tiene el terrestre. El sue-,
+lo del océano contiene muchas maravillas, incluyendo análogos subacuá-|
+ticos de cualquiera de los elementos de terreno terrestre descritos en las.
+secciones anteriores, pero si tus personajes se ven en el agua porque fue-!
+| gas a cientos de pies por debajo de ellos les dan lo mismo.
+1 Porlo tanto, estas reglas simplemente dividen el terreno acuático en
+¡dos categorías: agua corriente (como la de arroyos y ríos) y agua no corriente (como la de lagos y océanos). J
+ABLA DE ENCUENTROS DE EJEMPLO EN UN TERRENO. )
+CUÁTICO TEMPLADO (NE 8) EN
+d% Encuentro ___ NE medio
+01-04 1 dragón de bronce juvenil 4
+05-08 1 dragón tortuga a
+09-17 1 calamar gigante (animal) a
+, 18-28 1 pulpo gigante (animal) AR
+40-56 1d4+2 tiburones Enormes (animal) __ 8,
+| 71-83 1 cachalote cn A A
+34-94 1 naga acuática Y
+Agua corriente: los ríos plácidos y grandes se mueven a unas cuantas mi-;
+llas por hora, por lo que funcionan como aguas tranquilas para la mayoría de.
+propósitos. Pero algunos ríos y arroyos son más veloces; todo lo que flota en]
+,to. Los rápidos más veloces envían a los nadadores entre sacudidas río abajoa.
+60' 6 90' por asalto. Los ríos rápidos siempre son al menos aguas agitadas (Ne-|
+dar CD 15) y los rápidos de agua dulce son aguas tormentosas (Nadar CD20).|
+Si un personaje se mueve por el agua, muévele corriente abajo la distancia]
+indicada al final de suturno. Un personaje que intente mantener su posición
+con respecto a la orilla debe dedicar todo su turno a nadar contra la corriente, !
+Barrido por las aguas: los personajes barridos por un río que se muevan a 60
+por asalto o más rápido deberán realizar pruebas de Nadar (CD 20) cada asalto
+para evitar hundirse. Si un personaje consigue 5 ó más que el mínimo necesa
+rio en una prueba, detiene su movimiento agarrándose a una roca, la rama de
+un árbol, o un tocón del fondo; ya.no se ve arrastrado por el flujo del agua. Escapar de los rápidos alcanzando la orilla requiere tres pruebas seguidas de Na-
+¿dar (CD 20). Los personajes aferrados a una roca, rama o tocón no pueden escapar por sus propios medios a no ser que se echen al agua y traten de abrirse
+pados en arenas movedizas (descritas en terreno de marjal, anteriormente).
+Agua no corriente: los lagos y los océanos simplemente requieren
+una velocidad de nado y pruebas con éxito de Nadar para poder moverse
+por ellos (CD 10':en aguas tranquilas, CD 15 en aguas agitadas, CD 20 en
+aguas tormentosas). Los personajes necesitan alguna manera de respirar
+si están bajo el agua; si no es así, se arriesgan a ahogarse (ver 'Ahogarse,
+pág. 303). Cuando están bajo el agua, los personajes pueden moverse en
+Movimiento ¿Desequilibrado?*
+al normal No
+normal No
+un cuarto o mitad? No
+mitad No
+normal Sí
+is pruebas de presa bajo el agua con un penalizador —2, pero inflige daño normal
+como una acción de movimiento, o a la mitad de su velocidad como una acción .,
+1 barco, o algo similar. Una criatura sólo puede caminar por el fondo si lleva suficiente .
+la categoría de tamaño mayor, y la mitad para cada categoría de tamaño menor)...
+jas de Nadar). les cuesta mucho luchar eficazmente. Una criatura desequilibrada
+alos ataques. - ás = ES a

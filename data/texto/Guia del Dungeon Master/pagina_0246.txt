@@ -1,0 +1,106 @@
+| 42-46 Excursión etérea 2.275 po 20-24 Cerradura dir
+| 47:51. Infligir heridas graves en grupo 2.275 po 25-28 Controlar pla
+51-56  Marabunta 2.275 po 29-32 Convocar alic
+61-63 Palabra del caos 2.275 po 37-39 Crear muertos
+64-67 Palabra sagrada 2.275 po mayores
+63-72 Rayo solar 2.275 po 40-46 Curar heridas
+[38:91  Restablecimiento mayor 4.775 po| | 60-62 Escudo de la
+| 92-93 Resurrección 12.275 po. ) 63-66 _ Infligir heridas
+E NU 94 Símbolo de aturdimiento 7:275:p04 en grupo
+95 Símbolo de debilidad 7.275 po 67-70 Inmunidada!
+96-100  Transmutar metal en madera 2.275 po: j mayor
+! 71-74 Invertir grave
+Conjuros divinos de nivel 8. L 75-78 Formas de a
+d% Conjuro _ Precio de mercado ' 79-83  Repeler piedr
+01-04 Aliado de los planos mayor 5.500 po. 84-85 Símbolo de li
+05-07 Aura sacrílega 3,000 po. 86-87 Símbolo de r
+08-10 Aura sagrada 3.000 po 88-92 Terremoto
+11-16 Campo antimagia 3.000 po, | 93-96 Tormenta de
++ Una oleada de energía mágica incontrolada inflige 1d6 puntos de daño por nivel del conjuro.
+[+ El conjuro impacta al lanzador o a un aliado en vez de al objetivo pre-
+_vyisto, o.a un objetivo aleatorio que se encontrara cerca si el lanzador
+| era el receptor pretendido. o
+|+ El conjuro surte efecto en alguna localización salestoria dentro del al-
+| cance del mismo.
++ _ El efecto del conjuro sobre el objetivo es opuesto al efecto. normal del
+,— conjuro. Por ejemplo, una bola de fuego podría producir una explosión de
+| frío que no produjera daño, o liberar un estallido de energía curativa.
+l« El lanzador sufre algún efecto menor pero grotesco relacionado de alguna manera con el conjuro. Por ejemplo, una bola. de fuego podría causar que saliera humo de las orejas del lanzador, un conjuro de volar po- |
+dría convertir los brazos del lanzador en alas no funcionales o un ;
+conjuro de clariaudiencia/clarividencia podría causar que los ojos y las
+orejas del lanzador crecieran 10 veces su tamaño normal. La mayoría +
+de estos efectos deberían durar sólo lo que especificara la duración del | +
+conjuro original o 2d10.minutos para los conjuros instantáneos. |
++ Algún objeto u objetos inocuos aparecen en el área del conjuro. Por
+ejemplo, una bola de fuego podría producir que una lluyia de antorchas
+encendidas cayeran sobre el área objetivo; un conjuro de caída de pluma
+podría producir una. nube de plumas; un conjuro de pasamiento podría
+originar que surgiera una puerta (no funcional).
+¡* El conjuro tiene un efecto retardado. Dentro de las siguientes 12 horas,
++ el conjuro se activa. Si el lanzador era el receptor pretendido, el conjuro
+| —tiene efecto normalmente. Si el lanzador no era el receptor pretendido,
+| _ el conjuro se dirige hacia la dirección aproximada del receptor original
+u objetivo, hasta llegar al alcance máximo del conjuro, si el objetivo está
+más allá de esa distancia...
+Generación aleatoria: para generar xollos de pergamino de forma aleatoria,
+primero tira en la tabla 7-21: tipos de rollos de pergamino, para determinar si los
+conjuros son arcanos o divinos, Luego determina de forma aleatoria cuántos
+conjuros hay en el rollo de pergamino, según la tabla 7-22: número de conjuros
+enun rollo de pergamino. Para cada conjuro, tira en la tabla 7-23: niveles de conjuro del rollo de pergamino, para determinar su nivel y luego en] lasubtablaapro-
+¿piada de la tabla 7-24: rollos de pergamino (conjuros arcanos) o de la tabla 7-25:
+¡rollos de pergamino (conjuros divinos), para determinar el conjuro concreto.
+Todos los conjuros descritos en el Manual del jugador están representasendas tablas 7-24 y 7-25. 5.Cada rollo de Era aparece en una lis-
+Existen y yarios s conjuros a arcanos que tienen nivel diferente si son para |
+hechiceros y magos o para bardos. Estos conjuros aparecen en la tabla |
+7-24 en el nivel que corresponda para mago o hechicero (se considera lo y
+Conjuros divinos de nivel 9
+nensional 3.000 po E S E
+az 3.000 po d% Conjuros Precio de mercado
+ido natural VII! 3.000 po
+nstruo VII! 3.000 po a
+y 22-27 Convocar aliado natural IX 3.825 po
+erfticas en grupo. 3.000 po -28-33—-Convocar-monstruo-1X 3-825-po-
+4 Es 34-39  Enjambre elemental 3.825 po +
+os COnjuros 3.000 po 66-63. Proyección astral 4.870 po
+dad 3.000 po 75 Resurrección verdadera 28.825 po
+cura 8.000 po 89-94 Tormenta de venganza 3.825.po
+3.000 po 1 Se supone que la petición es poderosa pero que no
+fuego 3.000 po requiere componentes materiales caros de más de
+3.000 po 100 po, y que no hay coste adicional en PX.
+gamino), Por ejemplo: terribles carcajadas de Tasha y sugestión.
+Igualmente, algunos conjuros divinos tienen nivel diferente si son pa- /
+¡ra clérigos y druidas o para paladines y exploradores. Estos conjuros apa- /
+¿recen en la tabla 7-25 en el nivel que corresponda para clérigo o druida las]
+considera lo normal ya que los paladines o exploradores no suelen moles- |
+tarse en inscribir rollos de pergamino). Por ejemplo: leer magia, restableci- ]
+miento menor y reducir animal. " |
+Si hay algún conjuro divino que tenga diferente nivel según lo lance un ¡
+clérigo o un druida, en la tabla 7-25 aparece en el nivel que corresponda para un clérigo (se considera la elección por defecto entre clérigos y druidas).
+Ejemplos: curar heridas graves, neutralizar veneno y descarga flamígera.
+Muchos conjuros son tanto arcanos como divinos, dependiendo de la
+clase del lanzador. Estos conjuros aparecen en ambas listas en el nivel
+apropiado de la clase de lanzador arcana o divina. _
+VARITAS A.
+Una varita es un palito que contiene un solo conjuro de nivel 4” o inferior. Cada varita tiene 50 cargas al ser creada y gastar cada carga permite
+al usuario usar el conjuro de la yarita una vez. Una varita que se queda sin
+cargas es sólo un palito.
+Descripción física: una varita suele tener de 6 a 12” de longitud y 1/4
+de” de grosor y a menudo no pesa más de 1 0z. La mayor parte de las varitas son de madera, pero algunas son de hueso. Unas pocas y raras son de
+metal, cristal o incluso cerámica, pero son bastante exóticas. Ocasionalmente, una yarita tiene alguna gema u objeto en su pomo, y muchas están decoradas con tallas y runas. Una varita típica tiene 7 de CA, 5 puntos
+de golpe, una dureza de 5 y una CD para romper de 16.
+Activación: las varitas usan el método de activación de desencadenante
+de conjuro, por lo que lanzar un conjuro de una varita es normalmente una
+acción estándar que no provoca ataques. de oportunidad (sin embargo, si el
+conjuro tiene un tiempo de lanzamiento más largo que 1 acción, ése será el
+tiempo necesario para lanzarlo desde la varita). Para activar una varita, un |
+personaje debe sujetarla con la mano (o lo más parecido a una mano, para las |
+criaturas no humanoides) y señalar en la dirección aproximada del objetivo |
+o área. Una varita puede usarse mientras se sujete osise iLAÑA £nIEra. - a +
+Genera:
+tabla 7-26: varitas. ns de da tabla son o para]
+¿niveles de lanzador concretos; en estos casos, el nivel de lanzador del ob-|
+ljeto seindica entre paréntesis.
+¿ Cualidades especiales: tira un d%. Un resultado de 01-30 indica que
+lalgo (un diseño, inscripción, etc.) da una pista de la función de la varita, y
+de 31-100 :3 que no tiene ninguna cualidad especial.
+normal ya que los bardos no suelen molestarse en inscribir 1 rollos de per-

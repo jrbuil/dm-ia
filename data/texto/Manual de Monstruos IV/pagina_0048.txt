@@ -1,0 +1,108 @@
+Esta criatura se parece a un caballo construido con fuertes planchas
+de metal y recios muelles. El silbido del vapor y rítmico sonido de los
+engranajes acompaña cada uno de sus movimientos.
+¡CARAÑÓN MECÁNICO VD 3
+Constructo Grande siempre N
+Ínic -1; Sentidos visión en la oscuridad 60', visión en la penumbra;
+Avistar +0, Escuchar +0
+Idiomas —
+CA 15, toque 8, desprevenido 15 (-1 tamaño, -1 Des, +7 natural)
+inmune inmunidades de constructo
+Vel 50' (10 casillas)
+Espacio 10'; Alcance 5'
+Atq base +4; Prs +13
+Características Fue 20, Des 8, Con -, Int -, Sab 10, Car 1
+CE mejoras, rasgos de constructo, respuesta a su jinete
+Dotes —
+Habilidades Avistar +0, Escuchar +0, Saltar +13
+Avance —
+Respuesta a su jinete (Ex): un corcel mecánico está construido
+para responder a las órdenes físicas dadas por un jinete
+que sujete sus riendas o lo guíe con las rodillas. Un corcel
+mecánico sin jinete se detiene de inmediato y permanece
+quieto, sin importarle cualquier amenaza potencial, hasta que
+vuelva a tener jinete. Un corcel mecánico también se detendrá
+y quedará inmóvil si su jinete queda inconsciente, aturdido,
+paralizado, muerto o sufre alguna otra incapacidad para dar
+órdenes.
+Un corcel mecánico no puede aprender trucos igual que
+un caballo o poni real. El jinete puede ordenar que se mueva
+o ataque a enemigos, igual que una montura entrenada para
+la guerra, pero no puede espolearlo para obtener mayor
+velocidad.
+Mejoras (Ex): el creador de un corcel mecánico puede imbuirle
+más aptitudes por un coste de creación mayor. Consulta el
+apartado Para los PJs.
+PONI MECÁNICO VD 3
+Constructo Mediano siempre N
+Inic +0; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +0, Escuchar +0
+Idiomas —
+CA 17, toque 10, desprevenido 17 (+7 natural)
+inmune inmunidades de constructo
+Vel 40” (3 casillas)
+C/C 2 pezuñas +8 cada una (1d4+4)
+Espacio 5'; Alcance 5'
+Atq base +4; Prs +8
+Características Fue 18, Des 10, Con -, Int -, Sab 10, Car 1
+CE mejoras, rasgos de constructo, respuesta a su jinete
+Dotes —
+Habilidades Avistar +0, Escuchar +0, Saltar +8
+Avance —
+Respuesta a su jinete (Ex): igual que el garañón mecánico.
+Mejoras (Ex): igual que el garañón mecánico.
+Un corcel mecánico ofrece a su dueño una montura dócil y lista
+para el combate, que nunca se cansa ni debe alimentarse. Los
+garañones mecánicos son para jinetes Medianos, mientras que
+los ponis son adecuados para los usuarios Pequeños.
+ESTRATEGIAS Y TÁCTICAS
+Los corceles mecánicos carecen por completo de mente y permanecen inertes a menos que cuenten con un jinete que les dé
+órdenes. Dirigira un corcel mecánico es sencillo para cualquiera
+que esté familiarizado con la monta de caballos normales. Como
+acción gratuita, un personaje que posea al menos 1 rango en
+Montar podrá ordenar al corcel mecánico que realice una acción
+de movimiento o ataque o, como acción de movimiento, hacer que
+realice un ataque completo o acción de asalto completo relacionada con el movimiento (como una carga). Un jinete sin rangos en
+Montar deberá hacer uso de una acción de movimiento o acción
+estándar, respectivamente. Las acciones ordenadas no podrán
+ser acciones tácticas complejas, como derribar, arrollar o prestar
+ayuda, pero los corceles mecánicos podrán cargar y saltar como
+cualquier otro caballo. No se necesitan órdenes verbales.
+Los corceles mecánicos actúan igual de bien que las monturas vivas
+entrenadas para el combate, a pesar de su carencia de inteligencia.
+ENCUENTRO DE EJEMPLO
+La gente emplea a los corceles mecánicos igual que a los caballos
+normales. No obstante, la mayoría de estas criaturas pertenece a personas ricas o lo bastante poderosas como para robárselas a aquellas.
+Así pues, cualquier encuentro con un corcel mecánico involucrará
+sin duda a un dueño mucho más peligroso que la montura.
+Recuperación (NE 7): una janni hizo un trato con un mago
+al que salvó de morir en el desierto, y ha venido a cobrar su parte.
+Pero el mago se ha negado a reconocer su deuda, porlo que lajanni
+le ha robado el garañón mecánico. Ahora ella y dos colegas jann
+tratan de abandonar la ciudad. Todos los lugareños saben que el
+caballo mecánico pertenece al mago, por lo que se dará la alarma
+en cuanto alguien vea a un extraño montado sobre él. Los dosjann
+a pie se han lanzado conjuros de invisibilidad y agrandar, para poder
+interceptar a cualquiera que trate de llegar hasta su compañera.
+Embestirán a sus objetivos, con la esperanza de que esta acción y
+su súbita aparición de la nada sirvan para espantar a la mayoría de
+personas; si eso no funciona, empuñarán sus cimitarras. La montura dispone de las mejoras Arrollar mejorado y Pisotear (consulta
+más adelante), que su jinete janni usará contra cualquier rival que
+supere a sus compañeros.
+CONOCIMIENTO SOBRE LOS CORCELES
+MECANICOS
+Los personajes con rangos en Saber (arcano) pueden aprender más
+cosas sobre los corceles mecánicos. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (arcano)
+CD Resultado
+13 Esta criatura es un corcel mecánico, una montura constructa
+diseñada para reemplazar a los caballos ordinarios. Este
+resultado revela todos sus rasgos de constructo.
+18 Los corceles mecánicos no hacen nada si no tienen jinete,
+y cualquiera puede darles órdenes simplemente
+subiéndose a ellos. No hacen falta órdenes verbales.
+23  Aunquelos corceles mecánicos no son peligrosos por
+sí mismos, las personas lo bastante ricas como para
+permitirse uno sí pueden ser una amenaza.

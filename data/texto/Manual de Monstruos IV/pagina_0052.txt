@@ -1,0 +1,108 @@
+CRIATURA TOCADA
+Las criaturas tocadas por Lolth reciben una bendición especial de
+la diosa Araña de los drow. Son más fuertes, duras y escurridizas
+de lo normal.
+ARAÑA MONSTRUOSA TOCADA
+POR LOLTH
+Una gigantesca araña pardusca se mueve más adelante. Su hinchado
+cuerpo, marcado con un difuso emblema, se arquea sobre sus poderosas patas al lanzarse contra vosotros.
+ARAÑA CAZADORA MONSTRUOSA
+TOCADA POR LOLTH VD 3
+Sabandija Grande siempre CM
+Inic +3; Sentidos visión en la oscuridad 60', sentido de la
+vibración 60'; Avistar +8, Escuchar +0
+Idiomas —
+CA 14, toque 12, desprevenido 11 (-1 tamaño, +3 Des, +2 natural)
+Inmune inmunidades de sabandija, miedo
+C/C mordisco +7 (1d8+7 más veneno)
+A distancia telaraña +5 toque (enmarañar, Mdj, página 121)
+Espacio 10'; Alcance 5'
+Atq base +3; Prs +12
+Opciones de ataque veneno (CD 16, 1d6 Fue/1d6 Fue)
+Características Fue 21, Des 17, Con 18, Int -, Sab 10, Car 2
+Dotes —
+Habilidades Avistar +8, Esconderse +7, Escuchar +0, Moverse
+sigilosamente +7, Saltar +15, Trepar +13
+Avance 5-7 DG (Grande)
+Telaraña (Ex): una araña monstruosa tocada por Lolth puede
+arrojar una telaraña hasta ocho veces al día. Esta acción
+es similar a un ataque con una red, pero tiene un alcance
+máximo de 100”, con un incremento de distancia de 20”, y será
+efectivo contra objetivos de hasta una categoría de tamaño
+superior a la de la araña. La telaraña aprisionará a su objetivo
+en el sitio, impidiéndole cualquier movimiento.
+Una criatura enmarañada puede escapar mediante una
+prueba de Escapismo contra CD 21 o rasgar la tela con una
+prueba de Fuerza contra CD 21. Las CD de las pruebas se
+basan en Fuerza e incluyen un bonificador +4 racial. La
+telaraña tiene 12 pg y dureza 0, además de sufrir doble daño
+por fuego.
+Habilidades: las arañas cazadoras monstruosas tocadas por Lolth
+disfrutan de un bonificador +10 racial a sus pruebas de Saltar,
+un bonificador +8 racial a sus pruebas de Avistar, Esconderse
+y Trepar, y un bonificador +4 racial a sus pruebas de Moverse
+sigilosamente. Una araña monstruosa tocada por Lolth
+siempre puede elegir 10 en sus pruebas de Trepar, incluso
+aunque esté apresurada o amenazada.
+Esta es una araña cazadora monstruosa, ascendida al rango de
+centinela en un templo de Lolth.
+Estrategias y tácticas
+Una araña cazadora monstruosa tocada por Lolth se comporta de
+forma muy similar a la de una araña de su tamaño, pero no siente
+miedo ante presas mayores o más peligrosas.
+BÉBILITH TOCADO POR LOLTH
+Un inmenso infernal, retorcido y semejante a una araña, se cierne
+sobre vosotros. El emblema de una araña es levemente discernible en
+su monstruosa cabeza.
+BÉBILITH TOCADO POR LOLTH VD 11
+Ajeno Enorme (caótico, extraplanario, maligno) siempre CM
+Inic +5; Sentidos visión en la oscuridad 60”; Avistar +16,
+Escuchar +16
+Idiomas comprende abisal, telepatía 100'
+CA 22, toque 9, desprevenido 21 (-2 tamaño, +1 Des, +13 natural)
+inmune miedo
+C/C mordisco +22 (2d6+12 más veneno) y 2 garras +17 cada una
+A distancia telaraña +11 toque (enmarañar, Mdj, página 121)
+Espacio 15'; Alcance 10'
+Opciones de ataque Ataque poderoso, Hendedura, daño a las
+armaduras, golpe alineado (caótico, maligno), veneno (CD 27,
+1d6 Con/1d6 Con)
+Acciones especiales desplazamiento de plano (sólo ella misma)
+Características Fue 34, Des 12, Con 32, Int 11, Sab 13, Car 13
+Dotes Ataque poderoso, Hendedura, Iniciativa mejorada, Presa
+mejorada, Rastrear
+Habilidades Averiguar intenciones +16, Avistar +16, Buscar +15,
+Diplomacia +3, Esconderse +20, Escuchar +16, Moverse
+sigilosamente +20, Saltar +31, Supervivencia +1 (+3 siguiendo
+rastros), Trepar +35
+Avance 13-183 DG (Enorme); 19-36 DG (Gargantuesca)
+Telaraña (Ex): un bébilith tocado por Lolth puede arrojar una
+telaraña hasta cuatro veces al día. Esta acción es similar a un
+ataque con una red, pero tiene un alcance máximo de 30',
+con un incremento de distancia de 10', y será efectivo contra
+objetivos de tamaño Gargantuesco o menor. La telaraña
+aprisionará a su objetivo en el sitio, impidiéndole cualquier
+movimiento.
+Una criatura enmarañada puede escapar mediante una
+prueba de Escapismo contra CD 27 o rasgar la tela con una
+prueba de Fuerza contra CD 27. Las CD de las pruebas se
+basan en Constitución. La telaraña tiene 14 pg y dureza O,
+además de un 75% de probabilidades de no arder cuando se
+le aplique algún tipo de fuego (a determinar cada asalto).
+Daño a las armaduras (Ex): un bébilith tocado por Lolth que
+impacte con sus dos ataques de garra podrá hacer trizas
+cualquier armadura empleada por su víctima. Este ataque
+causa 4d6+24 puntos de daño a la armadura del rival
+golpeado, que quedará destruida si llega a O pg.
+Desplazamiento de plano (Sb): igual que el conjuro homónimo; NL 12.
+Habilidades: la coloración oscura y moteada de un bébilith tocado
+por Lolth le concede un bonificador +12 racial a sus pruebas
+de Esconderse. También tiene un bonificador +4 racial a sus
+pruebas de Moverse sigilosamente. Un bébilith tocado por
+Lolth disfruta de un bonificador +8 racial a sus pruebas de
+Trepar y siempre puede elegir 10 en ellas, incluso aunque esté
+apresurado o amenazado.
+Cuando Lolth bendice de esta forma a un bébilith, lo normal es
+que tenga algún plan concreto en mente, puesto que estos demonios arácnidos suelen cazar y destruir a las drañas. Nadie podría
+decir si esto no es más que otra inexplicable prueba para estos
+drow fracasados, o sólo una muestra de su odio.

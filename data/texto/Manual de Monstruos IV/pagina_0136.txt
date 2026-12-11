@@ -1,0 +1,113 @@
+CONOCIMIENTO SOBRE LOS CAVADORES
+DE LA PROGENIE AZUL
+Los personajes con rangos en Saber (arcano) pueden aprender más cosas
+sobre los cavadores de la progenie azul. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD inferiores. Quienes reconozcan el linaje de estas criaturas también podrán hacer
+uso de una prueba de Saber (religión) para aprender más.
+Saber (arcano)
+CD Resultado
+14 Esta criatura es un cavador de la progenie azul, una
+bestia mágica depredadora relacionada con los
+dragones azules. Este resultado revela todos sus
+rasgos de bestia mágica.
+19 Los cavadores de la progenie azul son inmunes a la
+electricidad. Pueden generar un increíble daño
+eléctrico mediante los coletazos que propinan.
+Además, pueden crear un cono de electricidad
+mediante un barrido de sus colas.
+24 Los cavadores de la progenie azul producen tanta
+electricidad que cuando uno de ellos es golpeado en
+cuerpo a cuerpo, los arcos voltaicos saltan de su
+cuerpo y golpean a su atacante.
+29 Los cavadores de la progenie azul tratan de arrastrar a
+sus presas bajo la arena.
+Saber (religión)
+CD Resultado
+14 Los cavadores de la progenie azul forman parte de la
+progenie de Tiamat.
+19 Aveces los cavadores de la progenie azul acompañan a
+otros adoradores de Tiamat, sobre todo dragones azules.
+24  Enlas partes más remotas de los desiertos se alzan
+estructuras monolíticas, compuestas totalmente de
+vidrio, relacionadas de alguna manera con la adoración
+de los cavadores a Tiamat.
+Los cavadores de la progenie azul en Faerún
+Nómadas de las ardientes arenas del desierto de Cálim, se cree que
+los cavadores de la progenie azul sirven a los dragones azules de
+esa tierra inhóspita. Los eruditos especulan con el hecho de que
+una banda de estas criaturas haya podido quedar bajo el control
+de un poderoso señor de las momias, que las ha convertido en
+muertos vivientes.
+EMBOSCADOR DE LA PROGENIE AZUL
+El suelo tiembla y una forma azul emerge de la tierra con una lluvia
+de tierra y piedras. La criatura tiene la forma de un tejón gigante, pero
+presenta gruesas escamas, cuernos afilados y la feroz quijada de un
+dragón azul. De pronto, su cuerpo restalla con la energía eléctrica de
+las chispas y arcos que saltan entre sus escamas.
+EMBOSCADOR DE LA PROGENIE AZUL VD 4
+Bestia mágica Mediana (sangre dracónica) siempre LM
+Inic +0; Sentidos sentido de la vibración 60”, visión en la
+oscuridad 60', visión en la penumbra; Avistar +4, Escuchar +4
+Idiomas dracónico
+CA 18, toque 10, desprevenido 18 (+8 natural)
+inmune electricidad
+Vel 20' (4 casillas), Ec 20' (tierra y piedra)
+Espacio 5'; Alcance 5'
+Atq base +4; Prs +8
+Acciones especiales estallido eléctrico
+Características Fue 19, Des 10, Con 14, Int 3, Sab 14, Car 13
+Dotes Ataque múltiple, Soltura con una aptitud (estallido
+eléctrico)
+Habilidades Avistar +4, Esconderse +0, Escuchar +4, Trepar +7
+Avance 5-10 DG (Mediano)
+Estallido eléctrico (Sb): un emboscador de la progenie azul puede
+activar un estallido eléctrico como acción estándar, una vez
+cada 1d4 asaltos. Cualquier criatura en un radio de 10' deberá
+superar un TS de Reflejos (CD 16) o sufrir 4d6 puntos de
+daño por electricidad. Si supera su TS, el daño se reducirá a la
+mitad. La CD del TS se basa en Constitución.
+El daño del estallido aumenta 1d6 por cada DG adicional de
+la criatura.
+Los emboscadores de la progenie azul adoran a Tiamat como su
+progenitora, y servirán voluntariamente a otros dragones malignos o seguidores de la diosa como guardianes o cazadores. Aunque
+tienen pocas luces, son algo más que meras bestias y pueden
+desarrollar tácticas astutas.
+A A TE RATES: RO RRA
+CONOCIMIENTO SOBRE LOS EMBOSCADORES
+DE LA PROGENIE AZUL
+Los personajes con rangos en Saber (arcano) pueden aprender
+más cosas sobre los emboscadores de la progenie azul. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (arcano)
+CDResultado
+14 Esta criatura es un emboscador de la progenie azul,
+una bestia mágica depredadora relacionada con los
+dragones azules. Este resultado revela todos sus
+rasgos de bestia mágica.
+19 Los emboscadores de la progenie azul son inmunes a
+la electricidad. Pueden liberar estallidos de energía
+eléctrica de sus propios cuerpos y enterrarse con
+rapidez bajo el suelo.
+24  Losemboscadores de la progenie azul prefieren
+sorprender a sus presas cerca de las fuentes de agua
+de los desiertos en los que moran. Poseen cierto grado
+de inteligencia y pueden hablar un dracónico básico.
+29  Losemboscadores de la progenie azul siguen patrones
+migratorios regulares cuando cazan. Algunos
+habitantes del desierto conocen estas costumbres y
+pueden evitar sus correrías.
+34  Losemboscadores de la progenie azul tienen
+descendencia sólo una vez cada diez años. Las
+hembras ponen huevos bajo tierra y luego salen a
+cazar. Los varones vigilan los huevos y avisan de su
+eclosión mediante estallidos eléctricos nocturnos.
+Saber (religión)
+CD Resultado
+14 Losemboscadores de la progenie azul forman parte de
+la progenie de Tiamat.
+19 Los emboscadores de la progenie azul adoran a Tiamat
+como su progenitora y a menudo acatan órdenes de
+sus adoradores más inteligentes.

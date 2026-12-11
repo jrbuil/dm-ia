@@ -1,0 +1,113 @@
+Tejados: llegar al tejado suele requerir trepar por una pared (ver la sección
+Paredes, pág 59), a no ser que el personaje pueda llegar al tejado saltando desde
+una ventana, balcón o puente que haya por encima. Es fácil correr a través de
+lostejados planos, comunes sólo en climas cálidos (en climas fríos, la nieve acumulada puede hacer que un tejado plano se hunda). Moverse por lo alto de un |
+tejado requiere una prueba de Equilibrio (CD 20). Moverse por la superficie de,
+un tejado inclinado sin cambiar de altitud (en otras palabras: paralelamente a la,
+ima) requiere una prueba de Equilibrio (CD 15), Moverse arriba y a
+vesando la cima de un tejado requiere una prueba de Equilibrio (CD 10.
+¿En algún momento un personaje se quedará sin tejado, lo que requiere un.
+¡salto de longitud hasta el siguiente tejado o hasta el suelo. La distancia hasta |
+¡el tejado más cercano suele ser de 1d3X5' horizontalmente, pero dicho tejado
+podría ser 5' más alto, 5' más bajo, o de la misma altura. Usa las reglas del Manual del jugador (la altura máxima de un salto de longitud es un 1/4 de la distancia horizontal) para determinar si el personaje puede realizar el salto.
+Alcantarillas: en el mundo de juego de DézD las alcantarillas son mucho
+¡más numerosas que lo que lo fueron en la época medieval del mundo real. Para
+¡llegar hasta ellas, la mayoría de los personajes abren una rejilla (una acción de
+jasalio completo) y bajan 10. Las alcantarillas están construidas de la misma for-
+¡ma que los dungeons, excepto que tienen muchas más posibilidades de que el |
+suelo sea resbaladizo o esté cubierto de agua (considéralo un estanque poco pro- |
+fundo, tal como se describe en la pág. 64). Las alcantarillas también son similares
+alos dungeons en lo que respecta a la facilidad de encontrar criaturas en su interior(verlas tablas de encuentros en dungeons en este mismo capítulo). Algunas
+ciudades fueron construidas sobre las ruinas de anteriores civilizaciones, por lo
+¿que sus alcantarillas a veces conducen a tesoros AN de una era ancestral.
+Edificios de la ciudad —
+|La mayoría de los edificios de la ciudad pertenecen a una de tres catego-
+¡rías. Muchos de ellos tienen de dos a cinco plantas de altura, construidos
+¡uno al lado de otro para formar largas filas separadas por calles principa-
+¡leso secundarias. Estas casas suelen tener comercios en la planta baja, so-
+¡bre los que se encuentran oficinas o viviendas.
+| Lasposadas, los comercios de éxito y los amplios almacenes (así como los
+'molinos, las curtidorías y otros comercios que requieren espacio adicional)
+suelen ser grandes edificios independientes de hasta cinco plantas (NAC:
+atención, porque los americanos llaman “primer piso” a lo que nosotros llamamos .
+planta baja, y puede inducir a confusión sobre todo en los planos de edificios)._...,
+Por último, las casas pequeñas, las tiendas, los almacenes o los « i
+zos son sencillos edificios de madera de una sola planta, sobre todo si es- |
+tán en los barrios más pobres. _. +
+La mayoría de los edificios de una ciudad están hechos a partir de una na
+mezcla de piedra y adobe (en la planta baja o las dos primeras) y madera
+(para las plantas superiores, las paredes interiores, y los suelos). Los tejados son una mezcla de tablones, paja y tejas con las juntas embreadas.
+Una pared típica de una planta inferior tiene 1' de espesor, con CA 3,
+dureza 8, 90 pg y una CD de Trepar de 25. -
+Las paredes de las plantas superiores tienen 6” de grosor, con CA 3, du-
+|reza 5, 60 pg y una CD de Trepar de 21.
+| Las puertas exteriores de la mayoría de los edificios son puertas bue-
+¡nas de madera (ver pág. 61) que suelen estar cerradas con llave, excepto
+en los edificios públicos como las tiendas y las tabernas.
+Comprar edificios yl
+Los personajes puede que quieran « comprar sus propios edificios o incluso
+construir su propio castillo, Usa los precios de la tabla 3-27 directamente,
+o como guía cuando extrapoles el coste de estructuras más exóticas,
+Las luces de la ciudad =
+¡Si una ciudad tiene calles principales. babrá linternas a cada lado colga-
+¡das a una altura de 7' de las cornisas de los edificios. Estas linternas están
+da s. 60, por lo que su iluminación no es muy continua, Las calles
+ecundarias y los callejones no están iluminados; es común que los ciu-
+|dadanos alquilen portalinternas cuando salen después de que anochezca. :
+¡ Los callejones pueden ser lugares oscuros incluso a la luz del día, merced alas sombras de los altos edificios que los rodean. Un callejón oscuro |
+ala luz del día pocas veces es lo bastante sombrío como para permitir una,
+TABLA 3-27; EDIFICIOS
+Objeto. - Coste
+Casa sencilla 1.000 po
+Casa elegante a 5.000 po
+¡Fortaleza 150.000 po
+Castillo enorme 1.000.000 po
+_Foso con puente e 50.000 po
+¡Casa sencilla: esta casa de una a tres habitaciones está hecha. de tnadera, y
+tiene el tejado de paja.
+Casa elegante: esta casa de cuatro a diez habitaciones está hecha de madera,
+y tiene el tejado de paja. ñ pi
+Mansión: esta casa de diez a veinte habitaciones, de dos o. o. Hes plantas, está. :
+hecha de madera y ladrillo, y tiene el tejado de pizarra,
+¿Torre: esta torre (redonda o cuadrada) de tres plantas, está hecha de piedra.
+Fortaleza: este edificio de piedra fortificado tiene de 15 a 25 habitaciones.
+Castillo: una castillo es una fortaleza rodeada de un muro de 15' de piedra,
+¿con cuatro torres. El muro tiene 10' de grosor.
+Castillo enorme: un castillo enorme es. una fortaleza particularmente grande
+con numerosos edificios asociados (establos, forja, graneros, .etc) y un
+muro almenado de 20' de altura, que crea zonas de patio y muralla. El
+muro tiene seis torres y 10' de grosor. E
+Foso con puente: el foso tiene 15' de profundidad y 30' de anchura. El puente puede
+ser un puente levadizo de madera o una estructura permanente de piedra.
+¿ocultación real, pero puede conceder un bonificador. deci circunstancia +2,
+¿A las pruebas de Ocultarse,
+ENCUENTROS URBANOS 7]
+La tabla de encuentros aleatorios, imprescindible en las aventuras en un |
+dungeon y al aire libre, funciona de forma diferente en un entorno urbano |
+donde los “encuentros” son la regla, no la excepción. Ver gente en las calles
+de una ciudad es constante y se da por supuesto, y casi todos los sitios de la
+ciudad tienen decenas de encuentros potenciales cercanos. En zonas al aire
+libre, no es común encontrarse con otra criatura, como una mantícora volando por encima o un ankheg surgiendo de la tierra para atacar. Por otro lado, sería extraño no vera otras personas en un entorno urbano.
+Como las ciudades están por definición llenas de gente, la mayoría de
+¿las tablas de encuentros urbanos están basadas en sucesos, no en localizaciones, Un encuentro en la ciudad implica algo importante, que merece
+la atención de los personajes. Ver a los mercaderes pregonando las bondades de su género en el distrito mercantil puede ser interesante, pero no
+es un encuentro.
+Cada día que pasen los personajes en una ciudad, realiza una prueba de
+encuentro para determinar si ocurre un acontecimiento que exija su
+atención. Una prueba de encuentro es una tirada de d20, modificada por
+las circunstancias tal como se muestra en la siguiente tabla (aplica un modificador de cada sección de la tabla, si se puede). Un resultado de 20 o
+más indica que tiene lugar un encuentro, ..
+Si se indica que hay un encuentro, tira en la tabla 3-28. En esta tirada,
+aplica el mismo modificador que usaste para determinar si hay encuentro
+(es posible un resultado mayor de 20). Las descripciones y definiciones
+de las entradas de la tabla 3-28 vienen a continuación.
+Accidente de construcción: uno o más de los personajes es golpeado por un objeto que se ha caído, se cae por un andamio inseguro, o.se en- ,
+frenta a un percance similar. Dirige este encuentro adaptando una tram- |
+pa de la lista que empieza en la pág. 70.
+Acoso de la guardia: los PJs encuentran a un oficial de la guardia. quel
+¡quiere hacerse notar, Pueden usar sus habilidades sociales para calmar la,
+situación, pueden recurrir a la magia o incluso llegar a las manos si la si- /
+¡tuación degenera. Los guardias suelen tener VD individuales de 1 a 3...
+¡Ocuparse de un capitán de la guardia abusivo podría considerarse un en-
+| cuentro con unos cuantos de los guardias de la barbacana como mínimo,
+¡porque estos respaldarán al capitán, Los personajes que superen con éxito este encuentro terminarán con el acoso, no importa cómo lo hagan.

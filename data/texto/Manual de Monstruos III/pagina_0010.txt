@@ -1,0 +1,108 @@
+Ataque furtivo (Ex): un acechador astral puede realizar un 1
+ataque furtivo como un pícaro, infligiendo 2dé puntos de daño
+adicional cuando un adversario tenga denegado su bonificador
+de Destreza o cuando el acechador astral este flanqueando. E
+Dardo ala garganta (Ex): el dardo a la garganta de unacecha-  C
+dor astral tiene un alcance de 150' sin incrementos de alcance. v
+Camuflaje (Ex): un acechador astral puede utilizar la habi T
+lidad de Esconderse en cualquier tipo de
+terreno natural, incluso si el terreno
+no ofrece cobertura u ocultamiento.
+Presa escurridiza (Ex): un acechador astral es difícil de rastrear.
+Cualquiera que intente rastrear a uno
+recibe una penalización de —10 a las
+pruebas de Rastrear.
+Evasión (Ex): un acechador astral
+puede evitar los ataques inusuales e
+incluso mágicos debido a su gran agilidad. No sufrirá daño alguno cuando
+tenga éxito en un TS de Reflejos contra
+un ataque que normalmente infligiría
+la mitad de daño con un tiro con éxito.
+Rastreador veloz (Ex): un acechador astral puede moverse a su velocidad normal mientras sigue rastros sin
+recibir la penalización habitual de —S.
+Sólo recibe una penalización de -10
+(en lugar del -20 habitual) cuando
+se mueve al doble de su velocidad
+normal mientras rastrea.
+Gracia ultraterrena (Ex): un
+acechador astral añade su modificador de Carisma como bonificador a
+todos los TS y como bonificador de
+desvío a su CA.
+Habilidades: un acechador
+astral posee un bonificador racial
++8 a las pruebas de Trepar y
+siempre puede elegir 10 en las
+pruebas de Trepar incluso si está
+amenazado o apresurado.
+Muerto viviente Mediano
+Iniciativa: +5
+Velocidad: 30' (6 casillas), Nd 30' ¿raro
+CA: 19 (natural +8, Destreza +1),
+toque 11, desprevenido 18
+Ataque base/Presa: +10/+17
+Ataque: golpetazo +12 c/c (1d8+12)*
+Ataque completo: 2 golpetazos +12 c/c (1d8+12)* r
+Frente/Alcance: 5/5 a
+Ataques especiales: aura de ahogamiento l
+Cualidades especiales: curación rápida 5, dureza sacrílega,  p
+rasgos de muerto viviente, visión en la oscuridad 60' (
+Tiros de salvación: Fort +6, Ref +9, Vol +12 C
+Características: Fue 25, Des 13, Con -, Int 9, Sab 10, Car 12 E
+Habilidades: Avistar +18, Esconderse +20, Escuchar +14, r
+Moverse sigilosamente +20, Nadar +18 C
+lotes: Alerta, Ataque natural mejorado (golpetazo), Ataque
+poderoso, Gran hendedura, Hendedura, Iniciativa mejorada,
+Reflejos rápidos
+ntorno: cualquiera
+Irganización: solitario o pareja
+alor de desafío: 9
+esoro: no
+Alineamiento: siempre caótico
+maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+Este cadáver animado está completamente empapado, como si
+se hubiese arrastrado por el agua.
+El aire a su alrededor es denso y
+asfixiante, exudando los olores de
+la tumba acuática del cadáver.
+Los ahogados perdieron la vida
+en las profundidades acuáticas. La
+evidencia de su asfixiante muerte
+satura siempre sus ropas y su carne,
+y llena el aire a su alrededor.
+Muchos ahogados llegaron a este
+estado cuando su barco se hundió
+por completo. Otros, más antiguos,
+se convirtieron cuando las islas
+donde habitaban se hundieron bajo
+las aguas hace muchísimo tiempo,
+ahogándolos a todos.
+Un ahogado mide entre 5 1/2 y 6
+1/2 de altura y pesa entre 120 y 2101b.
+Los ahogados hablan común y
+abisal.
+COMBATE
+Un ahogado golpea a sus enemigos
+con sus brazos empapados, pero es más preocupante su terrible aura de ahogamiento.
+Un ahogado suele atacar utilizando la
+dote Ataque poderoso, sufriendo una penalización de —5 a sus ataques y obteniendo una
+bonificación +5 al daño.
+Aura de ahogamiento (Sb): un ahogado
+posee una emanación sofocante y asfixiante de
+30' de radio, que llena su entorno con destellos
+acuáticos y amenaza mortalmente a todas las
+criaturas que respiran. Se considera que todas
+4204 las criaturas a menos de 30' de un ahogado se
+encuentran bajo el agua a efectos de respirar.
+El aura de ahogamiento acelera el proceso de asfixia.
+Normalmente, una criatura puede contener la respiración un
+úmero de asaltosigual al doble de la puntuación de Constitución
+ntes de comenzar a ahogarse. Dentro del aura de ahogamiento,
+y criatura sólo puede contener el aliento si realiza cada asalto una
+rueba de Constitución CD 10. Cada asalto la CD aumenta en 1.
+uando el personaje finalmente falla su prueba de Constitución,
+omienza a ahogarse. En el siguiente asalto cae inconsciente (0
+2). En el siguiente, desciende a 1 punto de golpe y comienza a
+norirse. En el tercer asalto, si todavía continua dentro del aura
+e ahogamiento, muere ahogada.

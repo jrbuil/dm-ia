@@ -1,0 +1,141 @@
+objetos mágicos, malditos 214 perderse 86
+objetos mágicos, manejar 212 perderse, posibilidades de 86
+objetos mágicos, nivel de lanzador 215 perdido, efectos de estar 86
+objetos mágicos, nombres 215 perfilar las tareas 30
+objetos mágicos, nuevos 214 persecución 20
+objetos mágicos, peso de 215 persecución y fuga 20
+objetos mágicos, precio de mercado 215 personaje, muerte del 41
+objetos mágicos, prerrequisitos 215 personaje, niveles de poder del 135
+objetos mágicos, reparación 214 personaje, riqueza del 135
+objetos mágicos, tamaño y 213 personajes corrientes 110 *
+objetos mágicos, tiros de salvación personajes de élite: 110
+contra 214 personajes de nivel alto-135, 141
+objetos mágicos, uso de 213 personajes de nivel bajo 134
+objetos mágicos, valores en piezas de peso (de objetos mágicos) 215
+oro 215 pícaro en la sociedad, rol del 132
+objetos mágivos, apariencia 212 + pícaro épico 209
+objetos maravillosos 211, 246-268 . * pícaro, PNJ 125
+objetos maravillosos, creación 288”, , piel de dragón 284
+objetos mundanos (tesoro) 55 S pifias 28
+obtención de beneficios de clase 198 PJs de nivel superior al 1.
+oferta y demanda 140 crear 199
+olfato (aptitud especial) 295 PIs en el papel de líderes, los 106
+Olidammara 143 plano Astral 154
+orcos 141 * plano de Energía negativa 157
+1 organizaciones 132 ; plano de Energía positiva 157
+oro, límite de piezas de (en una plano de la Sombra 152
+comunidad) 137 p plano elemental de la Tierra 155
+oscuridad 303 plano elemental del agua 157
+otras recompensas 56 plano elemental del Aire 155
+paladín caído 190 “plano elemental del Fuego 156
+paladín en la sociedad, rol del 132 plano Etéreo 151
+paladín épico 209 plano Material 147
+paladín, monturas 200, 204 planos Exteriores 147
+paladín, PNJ 123 planos Interiores 147
+Pandemónium 159 planos transitivos 147
+parálisis 295 plata alquímica 284
+pared de roca (característica de terreno) plebeyo (clase de PNJ) 109
+90 PNJ, clases de 107
+paredes (en dungeons) 59 PNJs, Valores de Desafío para 37
+paredes y conjuros de detectar 60 PNJs contesoro 55
+paredes, monstruos errantes 77 PNJs de una comunidad 138
+Pasillos (en dungeons) 63 PNJs lanzadores de conjuros 107
+pedregal (característica de terreno).89 PNJs pregenerados 112-126
+peligros de las aguas 303 PNJs, actitudes de los 128
+Pelor 143 PNJs, dar cuerpo a los 128
+pensamiento metalúdico 11 PNJs, manejar los 16
+LISTA.DE BARRAS LATERALES
+¿Por qué una revisión? mnsncciacano
+El propósito de las barras laterales
+Equipo para dirigir la partida ....
+Tras el telón: bonificadores apilables ,
+Variante: tira iniciativa cada asalto
+Variante: monturas inteligentes... cinirnidiieccoreansaiccós
+Variante: golpear la cobertura en vez
+de a un objetivo no acertado
++ Variante: golpes y fallos automáticos ...
+Variante: tirada de defensa
+Tras el telón: golpes críticos ......
+Variante: muerte por daño masivo basada en el tamaño.
+Variante: daño a zonas determinadas .....
+Variante: equivalencias entre armas
+Variante; muerte instantánea ....
+Variante: golpes críticos más moderados
+Variante: fallos críticos (pifias) ..
+Variante: habilidades con características distintas
+Variante: éxito o fracaso crítico
+Variante: TS con características distintas...
+“Variante: tirada de conjuro
+Variante: componentes de poder
+Variante: Convocar monstruos goncretos .
+PNJs, valor del equipo de los 127 recompensas por interpretación 40
+poca visibilidad 86 recompensas, aparte del tesoro 56
+pociones y aceites mágicos 211, 238, reducción del daño 296
+239 regeneración 297
+pociones y aceites, activación 239 reglas de mesa 11 GA á
+pociones y aceites, creación 286 religión 143 eS :
+pociones y aceites, identificar 239 república (sistema político) 140
+poderes psiónicos 295 resistencia a conjuros 297
+polimorfar 296 resistencia a la energía 298
+política 140 resistencia a la expulsión 298
+*precio,de mercado (para objetos riqueza según el nivel 135
+* mágicos) 215 risco (característica del terreno) 89
+preparada (acción) 25 rollos de pergamino mágicos 211,
+prerrequisitos (para fabricar objetos 239-241 .
+mágicos) 215 rollos de pergamino, activación 239
+prestigio; clases de 176 rollos de pergamino, creación 287
+pruebas de habilidad y característica rollos de pergamino, percances 243
+30 ] salvación o prueba 33
+puertas (en dungeons) 60 San Cuthbert 143 :
+puertas y conjuro de detectar 60 sed 304
+* puntos de golpe fijos (para PJs) 198 seguidores 105
+puntuaciones de característica para semiplanos 147
+monstruos 172 sentido ciego 299
+Puñetazo aturdidor mejorado (dote sentido de la vibración 298
+épica) 210 setos (característica de terreno) 88
+Rabia terrorífica (dote épica) 210 sigilo y detección bajo el agua 93
+rasgos planarios 147, 168 sigilo y detección en el bosque 87
+rayos (ataque especial) 296 sigilo y detección en el desierto 91
+“razas 170 sigilo y detección en el marjal 88
+razas, modificar las 170 sigilo y detección en las colinas 89
+razas, monstruos como 172 sigilo y detección en las llanuras 92
+razas, nuevas 171, 173 sigilo y detección en las montañas 90
+rearme (elemento de trampa) 68 soldado a caballo típico 133
+recluta típico 133 soldado típico 133
+recompensas 36 subir de nivel 197
+recompensas de experiencia (para subrazas 170
+PJs) 36 suelos(en dungeons) 60
+recompensas de experiencia ad hoc" — tablero de combate 4
+39 > tamaño de Mia y dáño 28.
+recompensas de experiencia para los tamaño y objetos mágicos 213
+allegados 104 tamaños de criatura 29
+recompensas de experiencia, tareas, perfilar las 30
+interpretación 40 taumaturgo 195
+recompensas de experiencia, tecnología 144 :
+modificar 39 tecnología rudimentaria 144 -*
+recompensas por historia 40 tejados (urbanos) 101
+Vatiante: estilo libre en la concesión de experieNCid.ccccoccacancocrrsanasesnoss
+Variante: experiencia más rápida o más lenta ...
+Tras el telón: puntos de experiencia
+Tras el telón: cuando se dejaatrás a un PJ .
+Cien ideas para ayenturaS.....icicns
+Lista de control del escritor de aventuras .
+Tras el telón: valores de tesoro
+Tras el telón: ¿por qué dungeons? .
+Paredes, puertas y conjuros de detectar...
+Tras el telón: trampas
+Variante: ¿qué significa Inutilizar mecanismo
+VariaMite; manutención .mcerinnrcintinmnnnintacmcnnnccntccoasrrencisa
+Tras el telón: ¿qué grado de realismo tiene tu fantasía? E
+Variante: sin barras laterales para las variantes de las reglaS ceocao.ocoaaros 174
+Tras el telón: ¿por qué complicarse la vida con las clases de personaje? 175
+Tras el telón: un límite para los ataques y las salvaciones .. ze
+Tras el telón: cómo crear una progresión épica.
+Variante: nuevos objetos mágicos ;
+Tras el telón: situar objetos malditos en tu partida
+Tras el telón: valores en piezas de oro de los objetos mágicos .
+Tras el telón: materiales de armas especiales
+Tras el telón: afinidades de los espacios corporales
+Variante: pérdid; de puntuaciones por separado ....
+Variante: poderes psiónicos no mágicos
+Variante: caídas meños letales

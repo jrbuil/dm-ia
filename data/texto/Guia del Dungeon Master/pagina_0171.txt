@@ -1,0 +1,104 @@
+entre sí. Este método permite algo de elección, pero no deja tener todas las
+puntuaciones de característica donde el jugador desee, Un personaje tendrá
+que aprender a convivir con taras no deseadas (como en la vida real), o puede tener un talento personal que resulte inusual para un miembro de su clase (como una puntuación elevada de Fuerza en un hechicero). /
+6. Personajes promedio a medida: tira 3d6 y repártelos como dese-;
+,es. Este método produce personajes más parecidos a la gente corriente,.,
+pero todavía permite cierta modificación. El jugador puede volvera tirar,
+todas las características si su total de modificadores de característica es de )
+=3.0 peor, o si no posee ninguna característica de 12 o mayor. pl
+7. Personajes promedio aleatorios: tira 3d6 seis veces y pon los resul-
+¡tados en el orden en que los tiras: Fue, Des, Con, Int, Sab y Carisma, Es el
+método más estricto. Frecuentemente genera personajes injugables, pero
+hace que las puntuaciones elevadas sean muy especiales. El jugador puede
+volver a tirar todas las características si su total de modificadores de característica es de 3 o peor, o.si no posee ninguna característica de 12 o mayor.
+8. Personajes muy poderosos: tira 5d6 seis veces, e ignora las dos ti-
+,radas de dado más bajas cada vez. Repártelos a voluntad, Este método es |
+lapropiado para una partida muy poderosa, donde los personajes deben.
+ser realmente buenos sólo para sobrevivir. El jugador puede volvera tirar ;
+todas las puntuaciones si su total de modificadores de característica no es
+de al menos +2, o si no posee ninguna característica de 15 o mayor.
+PERSONAJES DE LA RPGA Y
+PUNTUACIONES DE CARACTERÍSTICA
+En el nuevo programa de campañas DézD, administrado por la página Web
+¿de la RPGA, las puntuaciones de característica de los personajes se generan
+¡mediante el sistema de compra de puntuaciones normal, pero en otras de
+¡la RPGA se emplea la compra de puntuaciones atípica, Por ejemplo, los per-
+¡sonajes de la campaña Living Greyhawk se crean mediante la compra de
+¡puntuaciones atípica de 28 puntos, porque se trata de una campaña más du-
+¿ra y los personajes han de ser, necesariamente, más poderosos.
+¿Por qué utiliza la RPGA el sistema de compra de puntuaciones en lugar
+.de tirar dados para generar las características? A diferencia de la mayor parte de las partidas que se juegan en casa entre un Dungeon Master y un reducido grupo de jugadores, las partidas de D8zD de la RPGA se juegan entre miles de jugadores y son dirigidas por cientos de Dungeon Masters, En .
+las partidas de esta envergadura, un DM de la RPGA no siempre juega con.
+un grupo conocido de jugadores o personajes. En tales situaciones, el método de compra de puntuaciones proporciona a los personajes la opción de
+crear personajes a su gusto, al tiempo que da al DM la posibilidad de medir;
+razonablemente el poder de todos los personajes de la partida.
+Para más información acerca del programa de Campañas de D8zD y saber cómo participar en los acontecimientos organizados por la RPGA, dirígete a; www.wizards.com/rpga.
+_AOOOORAYZAS
+| Una forma sencilla de modificar una campaña es cambiando las razas que
+¿pueden ser elegidas cuando se crean los personajes.
+SUBRAZAS
+Los medianos altos y delgados son conocidos como grandullones. Los elfos silvanos son tipos duros que viven en los bosques y se mantienen
+apartados de los demás, Los enanos de las montañas son más robustos
+que sus congéneres más comunes. Estos grupos derivados de las razas estándar se denominan subrazas,
+Algunas de las razas comunes del juego DéD (elfos, enanos, gnomos y
+medianos) están divididas en subrazas, para mostrar ligeras diferencias en
+apariencia, puntos de vista y adaptación. Aparte de algunas diferencias leves, los miembros de una subraza se asemejan a los miembros de la raza
+descrita en el Manual del jugador. Las subrazas hacen que las elecciones de
+los jugadores sean más variadas e interesantes, pero también cabe la posibilidad de que desees emplear subrazas limitadas sólo a los PNJs. Una buena
+manera de introducir una subraza en la campaña es crear un encuentro con
+los personajes existentes. Al introducir una subraza como PNJ, les demuestras a los jugadores cómo ves a los miembros de esa subraza. En ocasiones, los jugadores no sienten interés por jugar con una nueva subraza,.,
+pero aun así aprecian su aparición como un aspecto novedoso e interesan-|
+te de tu campaña, Las subrazas más importantes de las razas comunes se en- |.
+cuentran descritas en sus respectivos apartados del Manual de monstruos...
+¿ Esposible que optes por no permitir a tus PJs ser miembros de una sub-
+L raza. Después de todo, éstas tienden a alejarse de las razas arquetípicas del
+¿Manual del jugador y por otro lado complican las simples (pero importantes) elecciones raciales. Algunas de las subrazas presentadas en el Manual de
+monstruos, como los drow, los duérgar y otras razas malignas de criaturas, .
+¿pueden resultar poco apropiadas para tu partida. Los drow, duérgar y svirÉ,
+| neblin también podrían ser demasiado poderosos con relación a otras elec- ;
+ciones de razas de personaje. Consulta el apartado "Monstruos. como razas,
+en la página 172, para encontrar una explicación sobre el ajuste de nivel y
+el Nivel efectivo de personaje (NEP). Si sabes cuál es el NEP de un nuevo ;
+personaje, podrás decidir si tiene cabida o no en tu campaña. ——— |
+Para crear una nueva subraza, piensa en un hecho diferencial, como cultura,
+¿clima o estatura física. Después, mientras consultas la descripción de la raza es
+¿tándar en el Manual del jugador, decide qué cambios ejercería en la descripción ,
+_¿esehecho diferencial. Unasubraza podría tener modificadores de puntuaciones ,.
+¿de característica distintos, diferentes habilidades gratuitas (como un bonificador
+racial de +1 0+2 en determinadas pruebas de habilidad), una clase predilecta diferente, distintos idiomas, o incluso aptitudes especiales diferentes, como la re- ,
+sistencia al veneno de los enanos o la competencia con el arco de los elfos. |
+Ten en cuenta que las razas comunes poseen desventajas para equilibrar sus ventajas. Una subraza no debería tener un bonificador de Fuerza
+y un ajuste negativo de Carisma sin algunas consideraciones adicionales...
+ya que la Fuerza es mucho más importante (en general) que el Carisma...
+En cambio, al crear esa subraza de enano podrías darle un +24 Fuerza y un.
+-2 a Carisma, si también le faltasen las aptitudes enanas estándar de visión |
+en la oscuridad y afinidad con la piedra. Otra opción es que tu subraza ena-;
+na tenga un +2.a Fuerza, un +2 a Constitución, un —2 a Destreza, un 2 a)
+Carisma, visión en la penumbra en lugar de visión en la oscuridad y.un +21
+en las pruebas de Trepar.en vez de la aptitud de afinidad con la piedra...
+En general, haz todo lo que puedas por mantener el equilibrio: compensa un bonificador de puntuación de característica con un penalizador
+de puntuación de característica equivalente. Sustituye un bonificador de
+habilidad por un bonificador en una habilidad distinta,.o una aptitud especial (como bonificadores en los TS o visión en la oscuridad) por otra
+que sea equiparable. La cantidad de habilidades y aptitudes diferentes es
+enorme, por lo que sólo tú puedes encontrar la combinación perfecta para tu campaña. Fíjate en las subrazas del Manual de monstruos para tener
+buenos ejemplos y sopesa también las siguientes variaciones:
+Subterráneas: las versiones de las razas comunes que moran bajo la superficie podrían poseer visión en la oscuridad, afinidad con la piedra y una lista diferente de enemigos raciales. La familiaridad élfica con los arcos, un arma que
+es más adecuada para utilizarla al aire libre, podría cambiarse por una con armas
+que sean más adecuadas para un uso subterráneo, como la ballesta de mano.
+Alineadas: una subraza podría inclinarse hacia un determinado alineamiento, lo que alteraría su cultura y actitud general, en lugar de sus características de juego. Esta subraza podría tener una clase predilecta diferente o idiomas distintos entre los que optar, j
+Mágicas: las variaciones que tuvieran mayor o menor afinidad con la
+magia cambiarían las clases predilectas, modificadores de puntuaciones
+de características (particularmente la Inteligencia, Sabiduría y Carisma),
+y rasgos como las aptitudes sortílegas de los gnomos.
+Inclinadas: las subrazas podrían sentir inclinación por crear cosas,.,
+destruirlas, robar, combatir, ciertos animales, navegar, vagar como nóma- ;
+das, la piedad o cualquier otra cosa que se te pueda ocurrir. Es probable ,
+que una orientación de este tipo modifique la clase predilecta y los boni- |
+ficadores de habilidad de esa raza, y podría afectar cambió mal
+¿dores de puntuaciones de característica. z
+Salvajes: la versión menos civilizada de una raza común. podría prefe-|
+¿rir clases como la de bárbaro y hechicero, y ganar bonificadores en prue- |.
+¡bas de Supervivencia o Trato con animales.
+| De mayor o menor tamaño: las subrazas que sean más grandes o más
+| pequeñas que sus contrapartidas comunes ofrecen opciones intrigantes. Los
+medianos de tamaño Mediano o los elfos de tamaño Pequeño podrían em-

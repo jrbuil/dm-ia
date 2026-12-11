@@ -1,0 +1,126 @@
+GAUTH
+Aberración Mediana
+Dados de golpe: 6d8+18 (45 pg)
+Iniciativa: +6
+Velocidad: 5' (1 casilla), VÍ 20' (buena)
+CA: 19 (+2 Des, +7 natural), toque 12, desprevenido 17
+Ataque base/Presa: +4/+3
+Ataque: rayos oculares +6 toque a distancia y mordisco
+Ataque completo: rayos oculares +6 toque a distancia y
+Espacio/Alcance: 5'/5'
+Ataques especiales: mirada aturdidora, rayos oculares
+Cualidades especiales: visión en la oscuridad hasta 60
+periférica, volar.
+Salvaciones: Fort +5, Ref +4, Vol +9
+Características: Fue 8, Des 14, Con 16, Int 15, Sab 15,
+Habilidades: Avistar +17, Buscar +15, Esconderse +11,
+Saber (arcano) +11, Supervivencia +2 (+4 a seguir ras
+Dotes: Alerta”, Ataque en vuelo, Iniciativa mejorada, Vol
+Entorno: colinas frías
+Organización: solitario, pareja o agrupamiento (3-6)
+Valor de desafío: 6
+Tesoro: estándar
+Alineamiento: legal maligno (normalmente)
+Avance: 7-12 DG (Mediano); 13-18 DG (Grande)
+Ajuste de nivel: —
+El gauth, algunas veces conocido como contemplador me:
+unos 4' de ancho dominado por un ojo central. Seis ojos mí
+tan sendos tentáculos (también llamados “tentóculos”) que
+superior de su cuerpo. Es una criatura tiránica y voraz, que by
+cualquiera más débil que ella misma, y a menudo ataca a los
+llamente para apoderarse de sus riquezas.
+Mirada aturdidora (Sb): aturdimiento durante 1 asalt
+de Voluntad 14 niega. La CD de la salvación utiliza el boni
+Cualquier criatura que se encuentre con la mirada del ojo «
+gauth sufrirá este ataque de
+mirada aturdidora. Debido a
+que el gauth puede utilizar
+sus rayos oculares como
+una acción gratuita, la
+criatura puede utilizar una
+acción estándar para enfocar
+su mirada aturdidora a un
+oponente y al mismo
+tiempo atacar con
+todos los rayos
+oculares que pueda
+a sus enemigos.
+Rayos oculares
+(Sb): cada uno de seis rayos
+de un gauth se parece a un
+conjuro lanzado por un lanzador
+de 8% nivel. Cada rayo tiene un
+alcance de 100' y una CD de salvación de 14. La CD de la salvación utiliza el
+bonificador de Carisma. Los seis rayos
+incluyen:
+— Agotamiento: funciona como el conjuro rayo agotador (sin salvación).
+— Disipar magia: funciona como la forma de disipación dirigida del conjuro. La prueba de disipación del
+gauth es de 1d20+8.
+— Dormir. funciona como el conjuro, excepto en que
+afecta a una criatura con cualquier cantidad de DG (Volunta
+niega). Alos gauth les gusta utilizar este rayo contra combatie
+otras criaturas fisicamente fuertes.
+Contemplador
+— Infligir heridas moderadas: funciona como el conjuro, infligiendo
+2d8+8 puntos de daño (Voluntad reduce a la mitad).
+— Parálisis: el objetivo debe tener éxito en una salvación de Fortaleza o
+quedará paralizado durante 2d10 minutos.
+— Rayo abrasador: funciona como el conjuro, infligiendo 4d6 puntos de
+daño por fuego (sin salvación). Un gauth solamente crea un rayo ardiente
+por uso de esta aptitud.
+r mordisco —2 CONTEMPLADOR
+Aberración Grande
+Iniciativa: +6
+visión Velocidad: 5' (1 casilla), Vl 20' (buena)
+CA: 26 (1 tamaño, +2 Des, +15 natural), toque 11, desprevenido 24
+Ataque base/Presa: +8/+12
+Car 13 Ataque: rayos oculares +9 toque a distancia y mordisco +2 c/c (2d4)
+Escuchar +4, Ataque completo: rayos oculares +9 toque a distancia y mordisco +2
+intad de hierro Espacio/Alcance: 10'/5'
+Ataques especiales: rayos oculares
+Cualidades especiales: cono antimagia, visión en la oscuridad hasta
+60', visión periférica, volar.
+Salvaciones: Fort +9, Ref +5, Vol +11
+Características: Fue 10, Des 14, Con 18, Int 17, Sab 15, Car 15
+Habilidades: Avistar +22, Buscar +21, Esconderse +12, Escuchar +18,
+Saber (arcano) +17, Supervivencia +2 (+4 a seguir rastros)
+Dotes: Alerta*, Ataque en vuelo, Gran fortaleza, Iniciativa mejorada,
+nor, es un orbe de Voluntad de hierro
+is pequeños rema- Entorno: colinas frías
+brotan de la parte Organización: solitario, pareja y agrupamiento (3-6)
+sca exigir tributo a Valor de desafío: 13
+aventureros senci- Tesoro: doble estándar
+Alineamiento: legal maligno (normalmente)
+Avance: 12-16 DG (Grande); 17-33 DG (Enorme)
+Ajuste de nivel: —
+o, alcance 30, CD
+cador de Carisma.
+entral del
+Un  contemplador es un orbe de
+8' de diámetro dominado por
+un ojo central y una gran boca
+dentada. Diez ojos más pequeños
+rematan sendos tentáculos (también
+llamados “tentóculos”) que brotan
+de la parte superior de su cuerpo.
+Combate
+A menudo, los contempladores
+atacan sin ninguna provocación.
+Aunque físicamente no son poderosos,
+Sl a veces se meten directamente
+? dentro de un grupo de oponentes para utilizar tantos
+ojos como les sea posible. Al
+acercarse al enemigo, el contemplador intentará provocar
+tantos problemas y confusión
+como le sea posible.
+Cono antimagia (Sb): el ojo La
+central de un contemplador produce de
+forma continua un cono antimagia de 150,
+Esto funciona como un conjuro de campo
+antimagia lanzado por un lanzador de conjuros de 13%
+nivel. Todos los poderes y efectos mágicos y sobrenaturales
+que estén activos dentro del cono desaparecerán; incluso
+los rayos oculares del propio contemplador. Una vez por asalto,
+durante su turno, la criatura decide hacia dónde dirigir el cono anti- y
+magia y si lo activa o no (lo desactiva cerrando su ojo central).
+:ntes y

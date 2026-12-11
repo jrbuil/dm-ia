@@ -1,0 +1,119 @@
+TABLA 7-29: OBJETOS MARAVILLOSOS MAYORES.
+d% Objeto a Precio de mercado
+01 Grilletes dimensionales 28.000 po
+02 Figurita de poder maravilloso (corcel de obsidiana) 28.500 po
+03 Tambores de pánico 30.000 po
+04 Piedra loun (naranja) 30.000 po...
+¡05 Piedra loun (prisma verde pálido) 30.000 po /
+¿06 Linterna de revelación a 30.000 po. |
+1 07 Túnica de camuflaje 30.000 po 1
+08. Amuleto de armadura natural (+4)... 32.000 po...
+| 09 Amuleto contra detección y localización 35.000 po |
+Manual del gólem de hierro 35.000 po
+13 Cinturón de fuerza de gigante (+6) 36.000 po
+14 Brazales de armadura (+6) 36.000 po
+p 17 Diadema del intelecto (+6) 36.000 po |
+18 Piedra loun (prisma púrpura vibrante) 36.000 po
+19 Perla de poder (conjuro de nivel 6) 36.000 po |
+20 Presea de Sabiduría +6 36.000 po
+21 Escarabeo de protección 38.000 po
+22 Piedra loun (elipsoide lavanda y verde) 40.000 po
+23 Anillo umbral 40.000 po
+24 Bola de cristal 42.000 po
+(25 Manual gólem de piedra mayal 44.000 po
+126. Orbe de las tormentas ns IA 48.000 po
+1 27. Botas de teletransporte 49.000 po
+123 Brazales de armadura (+7) 99,000 po
+1 29 Perla de poder (conjuro de nivel 7) 49.000 po
+130 Amuleto de armadura natural (+5) 0,000 po
+EN Capa de desplazamiento mayor 50.000 po
+1-32 Bola de cristal con ver lo invisible de 50,000 po
+33 Cuerno del Valhalla 50.000 po
+34 Bola de cristal con detectar pensamientos 31,000 po
+35 Alfombra voladora (6 por 9') 53.000 po.
+36 Amuleto de puños poderosos +3 54.000 po;
+38 Capa de etereidad 55.000 po |
+39 Fortaleza instantánea de Daern 55.000 po y
+40 Manual de salud corporal +2 55.000 po |
+41 Manual de ejercicio beneficioso +2 55.000 po
+42 Manual de rapidez de acción +2... 55.000 po
+43 Tomo de claridad de pensamiento +2 55.000 po
+44 _ Tomodeliderazgo e influencia +2. 55.000 po
+45 Tomo de entendimiento +2 55.000 po
+46 Ojos hechizadores 56.000 po
+| 47. Túnica de las estrellas 58.000 po
+¡ 49 Craneoscuro 60.000 po
+d% Animal — 4% — Animal de Animal
+01-30 Murciélago 01-30 Glotón 01-30 Oso pardo
+61-75 Gato 61-85 Jabalí 61-80 Caballo de guerra
+76-90 Comadreja 86-100. Osonegro 81:90 Tigre
+91-100 Tejón 91-100 Rinoceronte
+_Conjuración débil a moderada, NL 3 (gris), 5 (óxido) o 9 (canela). Fa-
+[bricar objeto maravilloso, convocar aliado natural 11 (gris), convocar. aliado
+¿natural II (óxido), convocar aliado natural V (canela). Precio 900 po (gris).
+Botas aladas: estas botas a primera vista parecen ordinarias. A una orden, surgen unas alas del talón que permiten volar al portador sin tener].
+que mantenerse concentrado, como si estuviera afectado por un conjuro |
+50 Cubo de fuerza 62.000 po.
+51 Brazales de armadura (+8) 64.000 po |
+52 Perla_de poder (conjuro de nivel 8) 64.000 po |
+53 Bola de cristal con telepatía 70.000 po |
+154 Cuerno detonante mayor 70.000 po
+1055 Perla de poder (dos conjuros) 70.000 po
+56 Yelmo de teletransporte 73.500 po
+57 Gema de visión 75.000 po
+58 Túnica del archimago 75.000 po,
+59 Vestiduras de la fe 76.000 po ,
+60 Bola de cristal con visión verdadera 80.000 po /
+61 Perla de poder (conjuro de nivel 9) 81.000 po
+62 Pozo de muchos mundos 82.000 po
+63 Manual de salud corporal +3 82.500 po ,
+64 Manual de ejercicio beneficioso +3 : 82.500 po
+65 Manual de rapidez de acción +3 82.500 po
+y 66 Tomo de claridad de pensamiento +3 82.500 po
+41567 Tomo de liderazgo e influencia +3 82.500 po
+1-68 Tomo de entendimiento +3 82.500 po,
+1 69 Aparato de Kwalish 90.000 po
+70 Toga de resistencia. a conjuros 90.000 po y
+il Espejo de oposición 92.000 po ,
+72 Hilo de cuentas de plegaria mayor 95,800 po
+73 Amuleto de puños poderosos +4 96.000 po
+74 Ojos petrificantes 98.000 po
+75 Cuenco de comandar elementales de agua 100.000 po
+76 Brasero de comandar elementales de fuego 100,000 po /
+77 Incensario de control de elementales de aire 100.000 po ,
+78 Piedra de control de elementales de tierra 100.000 po !
+79 Manual de salud corporal +4 110.000 po |
+80 Manual de ejercicio beneficioso +4 110.000 po.
+31 Manual de rapidez de acción +4 110.000 po |
+82 Tomo de claridad de pensamiento +4 110.000 po.
+83 Tomo de liderazgo e influencia +4 110.000 po
+84 Tomo de entendimiento +4 110,000 po
+85 Amuleto de los Planos 120.000 po
+86 Túnica de los ojos 120,000 po
+87 Yelmo de fulgor 125.000 po
+88 Manual de salud corporal +5 137.500 po
+89 Manual de ejercicio beneficioso +5 137.500 po
+90 Manual de rapidez de acción +5 — 137.500 po
+91 Tomo de claridad de pensamiento +5 137.500 po
+92 Tomo de liderazgo e influencia. +5 137.500 po
+93 Tomo de entendimiento +5 137.500 po
+94 Botella del ifriti 145.000 po
+95 Amuleto de puños poderosos +5 150.000 po
+96 Diamante del caos 160.000 po
+97 Umbral cúbico 164.000 po
+98 Frasco de hierro 170,000 po
+99 Espejo de poder mental 175.000 po
+100 Espejo atrapavidas ; 200.000 po
+de volax pudiendo volar 3 veces al día hasta un máximo de 5 minutos por
+vuelo,
+Transmutación débil. NL 5. Fabricar objeto maravilloso, volar, Precio
+Botas de las tierras del invierno eterno: este calzado concede mu- ,
+chos poderes al portador, Primero, es capaz de viajar a través de la nieve a
+su velocidad normal, sin dejar rastros. Las botas también le permiten yia- |
+jar a su velocidad normal sobre el hielo más resbaladizo (sólo superficies |
+nalmente, las botas de las tierras del invierno eterno calientan al portador,.co-/
+mo si estuviera afectado por un conjuro de soportar los elementos. 4
+| Abjuración y transmutación débil. NL 5, Fabricar objeto maravilloso, so-
+| portar los elementos, pasar sin dejar rastro, gracia felina. Precio 2.500 po. Peso 1 1b.
+| Botas de levitación: a una orden, estas botas de cuero permiten al
+portador levitar como si se hubiera lanzado sobre él un levitar.

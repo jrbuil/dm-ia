@@ -1,0 +1,109 @@
+Gnomo, combatiente de 1.* nivel
+Humanoide Pequeño (gnomo)
+Dados de golpe: 1d8+2 (6 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas)
+CA: 16 (+1 tamaño, +4 camisote de mallas, +1 escude
+toque 11, desprevenido 16
+Ataque base/Presa: +/3
+Ataque: espada larga +2 c/c (1d6/19-20) o ballesta ligera
+Ataque completo: espada larga +2 c/c (1d6/19-20) o ballesta ligera
+Espacio/Alcance: 5/8
+Ataques especiales: —
+Cualidades especiales: rasgos de gnomo
+Salvaciones: Fort +4, Ref +0, Vol —1
+Características: Fue 11, Des 11, Con 14,
+Habilidades: Avistar +1, Esconderse +3, Escuchar +1
+Dotes: Soltura con un arma (ballesta ligera)
+Entorno: colinas templadas (gnomos del bosque: bosques
+Organización: compañía (2-4), escuadra (11-20 más 1 líder de 3
+nivel y 2 tenientes de 3:* nivel) o partida (30-50.
+sargento de 3." nivel por cada 20 adultos, 5 tenie
+de 52 nivel, 3 capitanes de 7? nivel y 2-5 tejones
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: neutral bueno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +0
+mampostería inusual. Todo gnomo de las profundidades que, simplemente, se
+acerque a 10'o menos de dicha mampostería, podrá realizar una prueba como
+si la estuviera buscando activamente, y tendrá derecho a utilizar la habilidad de
+Buscar para encontrar trampas como si fuera pícaro. También pueden intuir
+la profundidad, sintiendo la distancia aproximada bajo el suelo con la misma
+naturalidad con la que los humanos pueden indicar qué es “arriba”,
+— Visión en la oscuridad hasta 120 y visión en la penumbra,
+— Resistencia a conjuros igual a 11 + nivel de personaje.
+- Bonificador racial de +2 a todos los TS (ya incluido en las estadísticas
+para el personaje que te presentamos aquí). Este rasgo sustituye al bonificador racial de los gnomos de las rocas a los TS contra ilusiones.
+— Añaden +1 a la CD para todos los TS contra conjuros de ilusión
+lanzados por svirfneblin. Este ajuste se apila con aquellos de efectos parecidos, tales como la dote Soltura con una escuela de magia.
+— Bonificador racial de +1 a las tiradas de ataque contra kóbolds y
+trasgoides (incluye grandes trasgos, osgos y trasgos).
+— Bonificador de esquiva +4 a la CA contra todas las criaturas (ya
+incluido en las estadísticas para el personaje que te presentamos aquí).
+Este rasgo sustituye al bonificador de esquiva de los gnomos de las rocas
+contra gigantes.
+— Idiomas automáticos: común, gnomo, infracomún. Idiomas adicionales: élfico, enano, gigante, orco, térraro, trasgo. Este rasgo sustituye a los
+idiomas automáticos y adicionales de los gnomos de las rocas.
+— Aptitudes sortilegas: 1 al día: ceguera/sordera (CD de salvación
+habitual 13), contorno borroso, disfrazarse. El nivel de lanzador equivale a los
+niveles de clase del svirfneblin. La CD de la salvación utiliza el bonificador
+de Carisma e incluye un modificador racial de +4. Este rasgo sustituye a las
+aptitudes sortílegas de gnomo de las rocas.
+— Indetectabilidad (Sb): los svirfneblin poseen una aptitud continua
+de indetectabilidad, igual que el conjuro. El nivel de lanzador equivale a
+los niveles de clase del svirfneblin.
+—Bonificador racial de +2 a las pruebas de Artesanía (alquimia) y Escuchar
+— Bonificador racial de +2 a las pruebas de Esconderse, que aumenta a
++4 en subterráneo.
+— Clase predilecta: pícaro.
+— Ajuste de nivel: +3.
+Svirfneblin, combatiente de 1." nivel
+Humanoide Pequeño (gnomo)
+15' con cota de bandas (3 casillas); velocidad base 20'
+ligero), 23 (+1 tamaño, +1 Des, +4 esquiva, +6 cota de bandas, +1
+broquel), toque 16, desprevenido 18
+13 pico pesado +2 c/c (1d4/x4) o ballesta ligera +3 a distancia
++3 pico pesado +2 c/c (1d4/x4) o ballesta ligera +3 a distancia 4
+aptitudes sortilegas
+rasgos de gnomo, rasgos de svirfneblin, RC 12 —3
+Avistar +2, Esconderse +2, Escuchar +2
+Dureza
+templados) subterráneo
+eto compañía (2-4), escuadra (11-20 más 1 líder de 35" - 6? nivel y2
+más 1 tenientes de 3.* nivel) o partida (30-50 más 1 sargento de 3%
+ntes nivel por cada 20 adultos, 5 tenientes de 52 nivel, 3 capitanes de
+rerribles)  7*nivel y 2-S elementales de tierra Medianos)
+estándar
+neutral (normalmente)
+según clase de personaje
+El combatiente svirfneblin que te presentamos aquí posee las puntuacio:
+nes de característica siguientes, antes de los ajustes raciales: Fue 13, Des
+Valor de desafío: los svirfneblin con niveles en clases de PNJ tienen:
+un VD igual a sus niveles de personaje. Los svirfneblin con niveles en
+clases de PJ tienen un VD igual a sus niveles de personaje +1,
+Los gólem son autómatas creados mágicamente y dotados de un gran poder
+Construir uno implica el uso de magia poderosa y fuerzas elementales.
+La fuerza que anima al gólem es un espíritu del plano Elemental de la:
+tierra. El proceso de fabricación vincula al espíritu reacio con un cuerpo
+artificial, sometiéndolo a la voluntad del creador del gólem.
+COMBATE
+Los gólem son tenaces cuando combaten, además de poseer una fuerza
+prodigiosa. Al ser descerebrados, no hacen nada sin las órdenes de su cresdor. Siguen las instrucciones explícitamente y son incapaces de emplear.
+ningún tipo de estrategia o táctica. Se muestran impasibles durantel'
+combate, y no pueden ser provocados.
+Un gólem puede ser comandado por su creador, siempre que pueda veloy
+oírlo, y éste no se encuentre a más de 60' de distancia. Cuando nadie lo dirige,
+el gólem suele seguir las últimas instrucciones recibidas, poniendo todo de
+su parte; sin embargo, devolverá un ataque en caso de ser atacado. El creador
+puede dar al gólem de una orden sencilla que gobierne las acciones delacii
+durante su ausencia, como: “permanece en la zona y ataca todas las criatun
+entren” (osolamente alas de un tipo concreto); “haz sonarun gongyatacd'yó
+nes parecidas. El creador de un gólem puede ordenar a la criatura que obed
+las órdenes de otra persona (que a su vez podría poner al gólem bajo las órd
+de otra, y así sucesivamente), pero el creador del gólem siempre puede
+el control sobre su creación ordenándole que le obedezca a él solamente,
+Como no necesitan respirar y son inmunes a la mayoría de formas de
+energía, los gólem pueden lanzar un ataque sobre su oponente casi en cual
+quier lugar, desde el fondo del mar hasta la gélida cima de la montaña más
+alta.

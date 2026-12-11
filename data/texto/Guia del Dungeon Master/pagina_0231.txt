@@ -1,0 +1,114 @@
+Un lanzador de conjuros puede lanzar cualquier conjuro del anillo,
+mientras el total de niveles de conjuro no sobrepase el límite de tres. Las
+versiones metamágicas de los conjuros emplean un espacio de almacenamiento equivalente a su nivel de conjuro modificado por la dote metamágica. Un lanzador de conjuros puede usar un rollo de pergamino para po-1
+ner un sortilegio dentro de un anillo de almacenar conjuros menor. 3
+Un mago puede lanzar dos conjuros de proyectil mágico y un conjuro de.
+armadura de mago dentro del anillo (1 +1 +1 =3). Después podría dar el |
+lanillo aun druida, quien lanzaría el conjuro de armadura de mago desde el |
+¿anillo y después pondría un calmar animales dentro del anillo. El druida]
+¡podría dárselo a un bárbaro, quien podría usar todos los conjuros, pero no |
+¡podría poner ninguno.
+El anillo informa mágicamente al portador del nombre de los conjuros que se encuentran almacenados en él en ese momento.
+Evocación débil. NL 5; Forjar anillo, imbuir aptitud para los conjuros. Pre-
+Almacenar conjuros: como el anillo de almacenar conjuros menor, pero
+¿puede almacenar hasta 5 niveles de conjuros. j
+¡ —Evocación moderada. NL 9. Forjar anillo, imbuir aptitud para los conju-1
+Almacenar conjuros, mayor: como el anillo de almacenar conjuros menor, pero puede almacenar hasta 10 niveles de conjuros.
+Evocación fuerte. NL 5. Forjar anillo, imbuir aptitud para los conjuros. Pre-
+Amistad con los animales: a una orden, este anillo afecta a un animal
+de la misma manera que si el portador hubiera lanzado hechizar animal.
+| Encantamiento débil. NL 6. Forjar anillo, hechizar animal. Precio
+EA A A E
+Ariete: el anillo del ariete es un anillo ornamentado forjado de un me-
+¿tal duro, normalmente hierro o una aleación de hierro, Tiene la cabeza de
+Lun ariete (o macho cabrio) como emblema.
+El portador puede hacer que el anillo produzca una fuerza parecida a la
+¿de un ariete, que se manifiesta mediante una forma vagamente discerni-
+¡ble parecida a la cabeza de un carnero o de un macho cabrío, Esta fuerza
+¡golpea a un solo objetivo, infligiendo 1dé6 puntos de daño si se gasta 1 carga, 2d6 puntos si se utilizan 2 cargas o 3d6 puntos si son 3 las cargas utilizadas (el máximo). Trata esto como un ataque a distancia con un alcance :
+máximo de 50' y sin ningún penalizador por distancia. El anillo es bastan-,
+te útil para tirar oponentes de parapetos o cornisas, entre.Otras.cosas.)
+La fuerza del golpe es considerable y aquellos impactados por el anillo |.
+son sometidos a un ataque de embestida si están a menos. de 30' del porta-4
+dor. El ariete tiene Fuerza 25 y es Grande, El ariete gana un bonificador de
++1 al intento de embestida si se gastan 2 cargas o +2 si se utilizan 3 cargas.
+Además del modo de ataque, el anillo del ariete también tiene el poder
+de abrir puertas. como si fuera un personaje de Fuerza 25. Si se gastan 2
+cargas, el efecto es equivalente a un personaje con Fuerza 27. Si son utilizadas 3 cargas, el efecto es el de un personaje con Fuerza 29,
+; —Un anillo recién creado tiene 50 cargas. Cuando se utilizan todas las
+|cargas, el anillo se convierte en un objeto. no mágico.
+Transmutación moderada, NL 9. Eorjar. anillo, fuerza de toro, telecinesia.
+Caída de pluma: este anillo está forjado con un diseño en forma de
+plumas sobre su borde. Actúa exactamente como un conjuro de caída de
+pluma que se activa inmediatamente si el portador cae desde más de 5..
+Transmutación débil, NL 1. Eorjaranillo, caída de pluma. Precio 2.200 po.
+Caminar sobre las aguas: este anillo, con un ópalo engarzado, permite al portador usar de forma continua los efectos del conjuro caminar
+sobre las aguas.
+Transmutación moderada. NL 9, Forjar anillo, cg caminar. y sobre. las aguas.
+Comandar elementales; los cuatro tipos de anillos de comandar ele-
+[mentales son muy poderosos. Todos aparentan ser un anillo de magia me-
+¿nor hasta que se activan completamente (consulta más adelante), pero ca-
+Ida uno tiene sus poderes particulares además de las siguientes!
+¡propiedades comunes.
+Los elementales del plano con el cual el anillo está sintonizado no|.
+pueden atacar al portador, ni siquiera aproximarse a menos de 5' de él. Si;
+el portador lo desea, puede levantar esta protección y en vez de ello in-,
+tentar.hechizar al elemental (como con el conjuro hechizar monstruo, sal-|
+vación de Voluntad CD. 17). Sin embargo, si el intento de hechizarfalla, la.
+protección absoluta se pierde y no se puede hacer ningún otro intento |
+¿de hechizar. ns
+4 Las criaturas del plano.con las.que el anillo está sintonizado que; ata-
+4quen al portador sufren un penalizador —1 a sus tiradas de ataque. El por-
+¡tador del anillo hace todos los TS aplicables debido a los ataques de las
+criaturas extraplanarias con un bonificador de resistencia de +2, gana un,
+-+bonificador +4 de moral a.1odos los ataques contra tales criaturas. Cual-|
+| quier arma que utilice sobrepasa la RD de tales criaturas, sin tener en]
+cuenta las cualidades que el arma pueda tenerono..
+El portador del anillo es capaz de conversar con las criaturas del. pleno!
+con el que éste está sintonizado. Estas criaturas reconocen que lleva el |
+anillo y muestran respeto por el portador si los alineamientos son similares. Si los alineamientos son opuestos, las criaturas pueden temer al por-.
+«stador si es más fuerte. Si es más débil, lo odian y desean matarlo, El mie-
+[do, el odio y el respeto son determinados por el DM. 4
+poseedor de un anillo de comandar elementales sufre los siguientes.
+_¿penalizadores a los TS:
+Elemento e Panalizador ASA A
+Agua —2 contra efectos basados en el fuego ]
+Aire PEA —2 contra efectos basados.en la tierra.
+Fuego —2 contra efectos basados en el agua o en el frío
+Tierra. =2 contra efectos basados. en.el aire o.enla
+electricidad E al
+adenda de los poderes que se han descrito, un anillo específico cocina] al
+que lo lleya puesto las siguientes aptitudes, de acuerdo con el tipo. quesea,
+Anillo decomandar elementales (agua) 0 a)
++ Caminar sobre las aguas (uso ilimitado) E dl
++» Crear agua (uso ilimitado)
++ Respiración acuática (uso ilimitado)
+» Muro de hielo (una vez al día)
++ Tormenta de hielo (dos veces por semana)
+» Controlar las aguas (dos veces por semana)
+El anillo tiene el aspecto de un anillo de caminar sobre las aguas hasta
+que se cumple la condición establecida por el DM.
+Anillo de comandar elementales (aire) — (aire)
++ Caída de pluma (uso ilimitado, sólo el poradon
+* _Resistir energía (electricidad) (uso ilimitado, sólo el portador)
++» Ráfaga de viento (dos veces al día)
++» Muro de viento (uso ilimitado)
+» Caminar por el aire (una vez al día, sólo el portador)
+» Relámpago zigzagueante (una vez. por semana)
+El anillo parece ser un anillo de caída de pluma hasta que se cumple una
+determinada condición, como el hacer que el anillo sea bendecido, al ma- .
+tar en combate individual a un elemental del aire, o cualquier otra cosa;
+que el DM determine necesaria para activar su potencial completo. Debe
+ser reactivado cada vez que un nuevo portador lo adquiera.
+Anillo de comandar elementales (fuegod_— OTE
+Resistir energía (fuego) (como un anillo mayor de resistir energía [fuego]).:
++» Manos ardientes (uso ilimitado)
++ Esfera llameante (dos veces al día)
+* Pirotecnia (dos veces. al día) ,
++» Muro de fuego (una yez al día) E
+je Descarga flamígera.(dos veces por semana) ______
+El anillo tiene el aspecto de un anillo mayor de resistir energía (fuego
+pta que se cumple la condición establecida por el DM.
+Ca comandar ele elementales fiera)
+.“. *_Fundirse.en la piedra (ilimitado, sólo el portador)
+»__Ablandar tierra y piedra (uso ilimitado)

@@ -1,0 +1,121 @@
+Este desagradable charco de sangre manifiesta de vez en cuando la forma
+de un rostro, retorcido por un terrible tormento. Sisea y hierve, apestando
+a azufre, mientras extiende un sanguinolento seudópodo hacia vosotros.
+CIENO DE SANGRE Y FUEGO VD 7
+Cieno Enorme (fuego) siempre NM
+Inic +1; Sentidos ciego, vista ciega 60”, Escuchar +0
+Idiomas —
+CA 16, toque 9, desprevenido 15 (-2 tamaño, +1 Des, +7 natural)
+pg 150 (12 DG); curación rápida 5
+inmune fuego, inmunidades de cieno
+Resiste ácido y electricidad 10; RC 19
+Debilidades vulnerabilidad al frío
+Vel 30' (6 casillas)
+C/C golpetazo +14 (1d8+10 más 2d6 por fuego)
+Espacio 15'; Alcance 10'
+Atq base +9; Prs +24
+Opciones de ataque sangre ardiente
+Acciones especiales estallido flamígero
+Características Fue 24, Des 13, Con 24, Int -, Sab 11, Car 4
+CE potenciar conjuros de fuego, rasgos de cieno
+Dotes —
+Habilidades Escuchar +0
+Avance 13-24 DG (Enorme); 25-48 DG (Gargantuesco)
+Sangre ardiente (Ex): un cieno de sangre y fuego produce un
+calor enorme. Cualquier criatura que lo golpee o toque con
+su cuerpo o un arma, o lo aprese, sufrirá automáticamente
+2d6 puntos de daño por fuego. Una criatura sólo puede sufrir
+daño a causa de esta aptitud una vez por turno.
+Estallido flamígero (Sb): un cieno de sangre y fuego puede activar
+un estallido flamígero, como acción estándar, una vez por
+asalto. Cualquier criatura a 10' o menos deberá superar un
+TS de Reflejos contra CD 23, o sufrir 6d6 puntos de daño por
+fuego. Un TS con éxito reducirá el daño a la mitad. La CD del
+TS se basa en Constitución.
+Potenciar conjuros de fuego (Sb): cualquier conjuro o aptitud
+sortílega con el descriptor fuego" lanzado a 60' o menos de
+un cieno de sangre y fuego quedará potenciado, como si se
+hubiese empleado la dote Potenciar conjuro. Para que activar
+este efecto, tanto el lanzador como el punto de origen del
+efecto deben estar dentro del área afectada.
+Un cieno de sangre y fuego es el impío resultado de mezclar una
+ingente cantidad de sangre de seres inocentes con el icor de un
+demonio. Esta criatura apenas es consciente de su entorno y arde
+constantemente con un calor intenso.
+CIENO DE SANGRE Y FUEGO MANCILLADO VD 12
+Ajeno Enorme (cieno aumentado, fuego) NM
+Inic +1; Sentidos ciego, vista ciega 60”; Escuchar +0
+Idiomas —
+Aura energía negativa (10')
+CA 17, toque 9, desprevenido 16 (-2 tamaño, +1 Des, +8 natural)
+pg 162 (12 DG); curación rápida 5
+Inmune ataques de mirada, efectos visuales, fuego, ilusiones
+Resiste ácido y electricidad 15; RC 22 (27 contra energía positiva)
+Debilidades vulnerabilidad al frío
+Vel 30' (6 casillas)
+Espacio 15'; Alcance 10'
+Atq base +9; Prs +24
+Opciones de ataque impacto mágico, impacto verdadero 1/día,
+sangre ardiente
+Acciones especiales estallido flamígero, forma alternativa, rayo de
+energía negativa
+Características Fue 24, Des 13, Con 26, Int 3, Sab 11, Car 6
+CE adaptación negativa, potenciar conjuros de fuego
+Dotes Armadura natural mejorada, Ataque natural mejorado
+(golpetazo), Crítico mejorado (golpetazo), Soltura con un arma
+(golpetazo), Soltura con una aptitud (estallido flamígero)
+Habilidades Averiguar intenciones +15, Escapismo +16,
+Esconderse +8, Escuchar +0, Moverse sigilosamente +16
+Avance 13-24 DG (Enorme); 25-48 DG (Gargantuesco)
+Aura de energía negativa (Sb): cualquier criatura viva a 10' o menos
+de un cieno de sangre y fuego mancillado perderá 1 pg por asalto.
+Los personajes inmunes a los efectos de energía negativa, así
+como otros seres entrópicos, no se ven afectados por esta aura. Si
+está consciente, el cieno puede suprimir esta aptitud como acción
+estándar, pero sufrirá 1 punto de daño de Fuerza por cada minuto
+completo que esté inactiva. Ver Manual planario.
+Sangre ardiente (Ex): como el cieno de sangre y fuego estándar.
+Impacto verdadero (Sb): como el conjuro homónimo.
+Forma alternativa (Sb): como acción estándar, un cieno de sangre
+y fuego mancillado podrá volverse aún más horripilante,
+imponiendo un penalizador —1 de moral a cualquier tirada de
+ataque contra él. El arcano completo, página 161.
+Estallido flamígero (Sb): como el cieno de sangre y fuego estándar.
+Rayo de energía negativa (Sb): una vez cada 1d4 asaltos; alcance
+60'; ataque de toque a distancia; 1d4-2 de daño por energía
+negativa; este ataque daña a las criaturas vivas y cura a los
+muertos vivientes. Ver Manual planario.
+Potenciar conjuros de fuego (Sb): como el cieno de sangre y fuego
+estándar.
+Adaptación negativa (Ex): los cienos de sangre y fuego
+mancillados no pierden pg ni deben realizar TS de Fortaleza
+por verse expuestos a un entorno de energía negativa
+dominante. Ver Manual planario.
+Los creadores realmente retorcidos o extraplanarios pueden
+moldear a los cienos de sangre y fuego para crear seres aún más
+terribles y extraños. Un cieno de fuego y sangre mancillado se
+crea al añadir la plantilla de criatura pseudonatural, de El arcano
+completo, y la plantilla de criatura entrópica, del Manual planario,
+aun cieno de sangre y fuego normal.
+A AA A A A A AS
+CONOCIMIENTO SOBRE LOS CIENOS DE
+SANGRE Y FUEGO
+Los personajes con rangos en Saber (dungeons) pueden aprender
+más cosas sobre los cienos de sangre y fuego. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (dungeons)
+CD Resultado
+17 Este lodazal de sangre humeante es un cieno de sangre
+y fuego. Este resultado revela todos sus rasgos de cieno.
+22  Lacandente masa de un cieno de sangre y fuego causa
+daño por fuego a quien la toque. Su afinidad con el
+fuego aumenta el poder de los conjuros ígneos
+lanzados en sus cercanías.
+27  Loscienos de sangre y fuego son creados mediante
+rituales indescriptibles, que mezclan la sangre de los
+inocentes con la esencia de los infernales.
+32  Losseres de fuego y los evocadores malignos suelen
+tener a estas criaturas a su servicio, para potenciar sus
+propias aptitudes flamígeras.
+A AA

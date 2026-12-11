@@ -1,0 +1,90 @@
+Las plagas no amenazan a las criaturas que están en su casilla, y
+no efectúan ataques de oportunidad con su ataque de enjambre. Sin
+embargo, distraen a los enemigos cuyas casillas ocupen, tal y como
+describimos a continuación.
+Distracción (Ex): cualquier criatura viva vulnerable al ataque de
+una plaga que comience su turno con una plaga en su casilla quedará
+nauseada durante 1 turno; un TS Fortaleza (CD 10 + 1/2 de los DG de
+la plaga + modificador de Con de la plaga; la CD exacta figurará en
+la descripción de cada plaga) con éxito niega el efecto. La utilización
+de habilidades que impliquen paciencia y concentración requerirá
+una prueba de Concentración CD 20.
+Subtipo reptiliano: estas criaturas son escamosas y, por regla
+general, de sangre fría. El subtipo 'reptiliano' solamente si utiliza
+para describir a un grupo de razas humanoides, no a todos los animales y monstruos que son reptiles verdaderos.
+Subtipo tanar'ri: muchos demonios pertenecen a la raza de
+ajenos malignos conocida como los tanarri.
+Rasgos: un tanarri posee los rasgos siguientes (salvo que indique
+lo contrario la ficha de una criatura).
+Convocar (St): los tanarri poseen la aptitud de convocar a otros
+de su raza (la posibilidad de éxito y tipo de los tanar'ri convocados
+figuran en la descripción de cada monstruo).
+— Inmunidad a la electricidad y al veneno.
+— Resistencia al ácido10, al frío 10 y al fuego 10.
+— Telepatía.
+Subtipo tierra: habitualmente este subtipo es utilizado por
+ajenos elementales con una conexión con el plano Elemental de
+la tierra. Por regla general las criaturas del subtipo 'tierra' poseen
+velocidad minadora, y la mayoría de ellas pueden excavar a través de
+la roca sólida.
+Subtipo trasgoide: los trasgoides son humanoides sigilosos
+que viven cazando y realizando incursiones, y todos ellos hablan
+trasgo.
+Subtipo yugoloth: posiblemente los seres más codiciosos y
+egoístas de los planos Exteriores, los yugoloth son los gobernantes
+supremos de entre los ajenos malignos de Gehenna.
+Rasgos: un yugoloth posee los siguientes rasgos (salvo que se indique lo contrario en la ficha de una criatura).
+— Inmunidad al ácido y veneno.
+— Resistencia al frío 10, electricidad 10 y al fuego 10.
+— Telepatía
+Tamaño: las nueve categorías de tamaño son (en orden ascendente) Minúsculo, Diminuto, Menudo, Pequeño, Mediano, Grande,
+TABLA 7—L: TAMAÑOS DE LAS CRIATURAS
+Modif. a CA/ Modif.a  Modif. a
+Tamaño ataque Presa Esconderse Dimensión” Pes:
+*Altura de los bípedos; longitud del cuerpo de los cuadrúpedos (del +
+**Se supone que la criatura posee la densidad aproximada de un anir
+Una criatura gaseosa pesaría mucho menos.
+Enorme, Gargantuesco y Colosal. El tamaño de una criatura proporciona un modificador a su CA y al bonificador de ataque, las pruebas
+de presa que intente y un modificador a las pruebas de Esconderse.
+La tabla 7-1: tamaños de las criaturas, proporciona un listado los
+atributos que se aplican a cada categoría de tamaño. 7
+Telepatía (Sb): una criatura con esta actitud puede comunicarse
+de forma telepática con cualquier otra criatura dentro de un cierto
+alcance (que se especifica en la ficha de la criatura, habitualmente
+100”) que tenga un idioma. Es posible dirigirse a varias criaturas al
+mismo tiempo de forma telepática, aunque mantener una conversación telepática con más de una criatura el mismo tiempo es tan
+difícil como hablar y escuchar simultáneamente a varias personas a
+la vez. :
+Tesoro: éste apartado describe cuánta riqueza posee la criatura
+(consulta para más detalles sobre el tesoro la Guía del Dungeon Master, de
+forma especial las tablas que van de la 3-5 a la 3-8). En la mayoría de los
+casos, las criaturas guardan sus objetos de valor en sus hogares o guaridas y no lo transportan durante sus viajes. Las criaturas inteligentes que
+posean tesoros útiles y portátiles (como objetos mágicos) tenderán a
+llevarlos consigo y utilizarlos, dejando en casa los bienes voluminosos.
+Los tesoros pueden incluir monedas, bienes y objetos. Las criaturas pueden poseer cantidades variables de cada cosa, en base a lo
+siguiente:
+Estándar: consulta la tabla 3-5 de la Guía del Dungeon Master y realiza
+una tirada de 1d% por cada tipo de tesoro (monedas, bienes, objetos) en
+la sección de nivel de la tabla que corresponda al VD de la criatura (para
+los grupos de criaturas, utiliza en su lugar el NE).
+Algunas criaturas poseen el doble, el triple oincluso el cuádruple
+del tesoro estándar; en tales casos, realiza dos, tres o cuatro tiradas
+por cada tipo de tesoro.
+Ninguno: la criatura no posee tesoro propio.
+No estándar: algunas criaturas poseen manías o hábitos que afectan al tipo de tesoro que reúnen. Estas emplean las mismas tablas de
+tesoro, pero con ajustes especiales.
+Fracción de las monedas: haz una tirada en la columna de las
+monedas correspondiente al VD de la criatura, pero dividiendo el
+resultado tal y como te indicamos.
+% de bienes u objetos: esta criatura posee bienes u objetos sólo algunas veces. Antes de comprobar los bienes u objetos, lanza 1d% contra
+el porcentaje indicado. Si tienes éxito, realiza una tirada normal en
+la columna de bienes o la de objetos (lo que aún podría resultar en
+que no poseyera ningún bien ni objeto).
+Doble de bienes u objetos: realiza dos tiradas en la columna apropiada
+de bienes o de objetos.
+Notas entre paréntesis: algunas líneas de bienes u objetos incluyen
+notas que limitan los campos de tesoros reunidos por la criatura.
+Espacio Alcance (Alto) Alcance (Largo)
+ya (en casillas) (en casillas) (en casillas)
+ocico hasta la base de la cola).
+nal corriente. Una criatura hecha de piedra pesaría bastante más.

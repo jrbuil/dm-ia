@@ -1,0 +1,97 @@
+Trasgo bosquimano, Gue 1.* nivel
+Humanoide Pequeño (trasgoide)
+- Dado de golpe: 1d8 (4 pg)
+Iniciativa: +2
++ Velocidad: 30' (6 casillas), Tr 20'
+CA: 14 (tamaño +1, Destreza +2, natural +1),
+toque 13, desprevenido 12
+Ataque base/Presa: +1/+2
+Ataque: mordisco +3 c/c (1d4+1);
+o red de gran calidad +5 a distancia (ver tex
+Ataque completo: mordisco +3 c/c (1d4+1); o red de gran
+calidad +5 a distancia (ver texto)
+Frente/Alcance: 5/5
+Ataques especiales: frenesí discordante
+Cualidades especiales: forma arbórea, sensibilidad a la luz, visión
+en la oscuridad 60'
+Tiros de salvación: Fort +2, Ref +2, Vol +0
+Características: Fue 12, Des 15, Con 11,
+Habilidades: Artesanía (tejer) +0*, Esconderse +6*,
+Saltar +5, Trepar +9, Moverse
+sigilosamente +2
+Dotes: Presa mejorada
+Entorno: bosques templados
+Organización: solitario (marginados), familia (3-6),
+manada (6-16 mas un bárbaro bosquimano
+de 3." nivel), o tropa (14-34 mas 3 líderes
+bosquimanos bárbaros de 3:* nivel y
+1 anciano bosquimano druida de 5* nivel)
+Valor de desafío: 1/2
+Tesoro: no tiene monedas, no tiene bienes,
+objetos estándar más red de gran calidad
+Alineamiento: normalmente caótico maligno
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Solamente actúan como una manada unida y coordinada
+cuando ejecutan emboscadas o incursiones en busca de comida.
+Los trasgos bosquimanos que se encuentran solos normalmente
+son marginados sociales.
+El poder político en la sociedad de los trasgos bosquimanos
+solamente se define por aquel que puede proporcionar más
+comida. Los líderes pueden ser varones o hembras, determinado
+solamente por quién puede organizar y dirigir las emboscadas e
+- incursiones más letales asi como dirigir personalmente la carga.
+El líder de una manada de trasgos bosquimanos es un bárbaro de
+al menos 3.:* nivel, mientras que líder de: una tropa es un anciano
+druida de al menos 5* nivel.
+LOS TRASGOS BOSQUIMANOS
+COMO PERSONAJES
+Los personajes trasgos bosquimanos poseen los siguientes rasgos
+raciales.
+— Destreza +2, Inteligencia 2.
+— Tamaño Pequeño. Bonificador +1 ala CA, bonificador +1 al
+ataque, bonificador +4 las pruebas de Esconderse, penalización
+de -4 a las pruebas de presa, los límites de levantamiento y carga
+son 3/4 de los de un personaje Mediano. :
+— Un trasgo bosquimano tiene una velocidad táctica terrestre
+Trasgo bosquimano, Brb 1.” nivel
+Humanoide Pequeño (trasgoide)
+30' con armadura de pieles (6 casillas), Tr 15
+velocidad táctica terrestre 40'
+17 (tamaño +1, Destreza +2, natural +1, armadura de pieles
++3), toque 13, desprevenido 15
+gran hacha +5 c/c (1d10+3/x3) o red de gran calidad +5
+to) a distancia (ver texto)
+gran hacha +5 c/c (1d10+3/x3) o red de gran calidad +5
+a distancia (ver texto)
+furia, frenesí discordante
+forma arbórea, sensibilidad a la luz, visión en
+la oscuridad 60'
+Esconderse +1*, Saltar +2, Trepar +8,
+Moverse sigilosamente —1*
+Soltura con un arma (gran hacha)
+bosques templados
+solitario o grupo de guerra (1-3 mas 2-5 guerreros
+de 1: nivel)
+no tiene monedas, no tiene bienes, objetos estándar más
+red de gran calidad
+normalmente caótico maligno
+según clase de personaje
+— Visión en la oscuridad 60".
+— Habilidades raciales: bonificador racial +2 a las pruebas de
+Saltar. También poseen un bonificador racial +8 a las pruebas
+de Trepar y siempre pueden elegir 10 en una prueba de Trepar,
+incluso si están apresurados o amenazados. Los trasgos bosquimanos ganan un bonificador racial +4 a las pruebas de Esconderse y Moverse sigilosamente en las áreas boscosas.
+—Familiaridad con las armas: los trasgos bosquimanos consideran
+las redes como armas marciales en lugar de como armas exóticas.
+— Bonificador de armadura natural +1.
+— Ataques especiales (ver arriba): frenesí discordante.
+— Cualidades especiales (ver arriba): sensibilidad a la luz,
+forma arbórea.
+— Idiomas automáticos: trasgo. Idiomas adicionales: común,
+élfico, gigante, orco.
+— Clase predilecta: bárbaro.
+— Ajuste de nivel +1.
+El guerrero trasgo bosquimano descrito aquí posee las siguientes
+puntuaciones de característica antes de los ajustes raciales: Fue
+El trasgo bosquimano bárbaro descrito aquí tiene las siguientes puntuaciones de característica antes de los ajustes raciales:

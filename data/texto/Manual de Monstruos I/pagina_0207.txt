@@ -1,0 +1,113 @@
+mayores, o 1-2 incorpóreos aterradores. Los muertos vivientes llegar
+en 1d10 asaltos y sirven durante 1 hora o hasta ser liberados.
+Engullir (Ex): la noctoruga puede intentar engullir a un oponente apresado (de tamaño Enorme o inferior) realizando una
+prueba con éxito de presa. Una vez dentro, el oponente sufrirá
+cada asalto 2d8+12 puntos de daño contundente más 12 f
+puntos de daño por ácido, infligidos por el estómago de
+la criatura, y estará sujeto a la consunción de energía
+del monstruo. La criatura engullida puede abrirse
+camino hasta el exterior utilizando un arma ligera
+cortante o perforante para infligir 35 puntos de daño
+al estómago de la criatura (CA 21), Una vez la criatura
+se encuentre en el exterior, la acción muscular cierra el
+agujero; por lo tanto, cualquier otro oponente engullido
+deberá volver a cortar para salir.
+En el estómago de una noctoruga pueden llegar a caber 2
+oponentes Enormes, 8 Grandes, 32 Medianos, 128 Pequeños o 512
+Menudos o más pequeños.
+Veneno (Ex): herida, salvación Fortaleza (CD 22); daño inicial y secu
+dario 2d6 Fuerza. La CD de la salvación utiliza el bonif de Constitución
+Los objetos animados pueden ser de cualquier tamaño, forma y c
+y deben su existencia como criaturas a conjuros como animar
+objetos, o a aptitudes sobrenaturales.
+COMBATE
+Los objetos animados solamente luchan cuando los dirige quien los +
+animado. Siguen las órdenes sin cuestionarlas y las cumplen lo
+mejor que pueden. Como no necesitan respirar y nunca se cansan,
+pueden ser secuaces extremadamente capacitados.
+Dependiendo de su forma, un objeto animado puede tener
+una o más de las aptitudes especiales
+siguientes. Wise Ay
+Cegar (Ex): un objeto animado 2€Cc06
+similar a una sábana, como una alfombra o un tapiz, puede apresar a un oponente hasta tres categ
+tamaños superior. El objeto realiza una prueba normal de presa,
+Objeto animado Menudo
+Constructo Menudo
+Dados de golpe: 1/2d10(2 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas); 50' con piernas, 60' con
+múltiples piernas; 80' con ruedas
+desprevenido 12
+Ataque base/Presa:  +0/-9
+Ataque: golpetazo +1 c/c (1d3-1)
+Ataque completo: golpetazo +1 c/c (1d3-1)
+Espacio/Alcance: 21/2/0
+Ataques Especiales:  vertexto
+Cualidades especiales: rasgos de constructo, visión en la
+oscuridad hasta 60', visión en la penumbx
+también ver texto
+Salvaciones: Fort +0, Ref +2, Vol -5
+Características: Fue 8, Des 14, Con, Int; Sab 1, Car 1
+Habilidades: a
+Dotes: —
+Entorno: cualquiera
+Organización: conjunto (4)
+Valor de desafío: 1/2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Ayance: —
+Ajuste de nivel: —
+: éxito, se envuelve alrededor de la cabeza del oponente, cegán-,
+dolo hasta que éste consigue quitárselo.
+Constreñir (Ex): un objeto animado flexi-.
+ble, como una cuerda, una enredadera o una:
+alfombra, infligirá daño igual a su valor de
+daño por golpetazo más 1 1/2 veces su bonift
+cador de Fuerza, con una prueba con éxito de
+presa contra una criatura hasta una categoría
+de tamaño superior a él mismo. 18
+Un objeto que sea al menos de tamaño.
+Grande puede realizar ataques de constricción:
+contra varias criaturas a la vez, siempre que éstas.
+sean, como mínimo, dos categorías de tamaño
+* menores que el objeto y quepan en él. NN
+Dureza (Ex): un objeto animado tiene la misma *
+dureza que antes de ser animado (consulta las tablas 99
+e, y 9-10, en el Manual del jugador, para ver la dureza de algunas |
+sustancias y objetos corrientes).
+Pisotear (Ex): un objeto animado que sea al menos del
+tamaño Grande, y tenga una dureza mínima de 10,
+puede pisotear a criaturas dos o más catego-.
+rías de tamaño inferiores, infligiéndoles.
+su daño de golpetazo + 1 1/2 vecessu
+olor, bonificador de Fuerza. Los oponentes que
+los no realicen ataques de oportunidad contrael
+objeto podrán intentar una salvación de Reflejos.
+(CD 10 + 1/2 DG del objeto) para sufrir la mitad del,
+daño. y
+¡aya Velocidad mejorada (Ex): las velocidades la]
+dadas en las estadísticas dan por Pe |
+Objeto animado que los objetos animados se tambalean,
+sacuden o deslizan. Los objetos con dos!
+piernas (estatuas, escaleras de mano).
+u otra forma similar que permita un.
+IS movimiento más rápido, tienen un
+: bonificador de velocidad de +10, Los
+objetos con múltiples piernas (mesas,
+orías de sillas) tienen un bonificador de +20. Los
+Si tiene objetos con ruedas ganan un bonificador de +40",
+Objeto animado Pequeño Objeto animado Mediano
+Constructo Pequeño Constructo Mediano
+30' (6 casillas); 40' con piernas, 50' con 30' (6 casillas); 40' con piernas, 50'con
+múltiples piernas; 70' con ruedas múltiples piernas; 70' con ruedas
+toque 12, desprevenido 13 desprevenido14
+golpetazo +1 c/c (1d4) golpetazo +2 (1d6+1)
+golpetazo +1 c/c (1d4) golpetazo +2 (1d6+1)
+ver texto ver texto
+rasgos de constructo, visión en la oscuridad rasgos de constructo, visión en la
+a; hasta 60, visión en la penumbra; también oscuridad hasta 60, visión en la
+ver texto penumbra; también ver texto
+cualquiera cualquiera
+pareja solitario
+ninguno ninguno
+neutral (siempre) neutral (siempre)

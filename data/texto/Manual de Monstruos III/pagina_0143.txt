@@ -1,0 +1,105 @@
+Bestia mágica Grande
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 22 (natural +11, Destreza +2, tamaño -1), t
+desprevenido 20
+Ataque base/Presa: +10/+22
+Ataque: mordisco +18 c/c (1d8+9)
+Ataque completo: mordisco +18 c/c (1d8+9) y
+Frente/Alcance: 10/5'
+Ataques especiales: agarrón mejorado, armas
+encantadas, derribo
+Cualidades especiales: empatía
+salvaje, olfato, pisada sin rastro,
+RE (frío) 10, visión en la
+penumbra, visión en la
+oscuridad 60'
+Salvaciones: Fort +12, Ref +9,
+Vol +5
+Características: Fue 27,
+Car 12
+Habilidades: Avistar +17,
+Esconderse +13, Escuchar +17,
+Moverse sigilosamente +4,
+Saber (naturaleza) +16,
+Supervivencia +18 (+20
+en entornos naturales no
+subterráneos)
+Dotes: Alerta, Ataque poderoso,
+Rastrear?, Sigiloso,
+Soltura con una habilidad
+(Supervivencia)
+Entorno: bosques templados
+Organización: solitario o pareja
+Valor de desafío: 15
+Tesoro: estándar
+Alineamiento: normalmente
+neutral bueno
+(Enorme) DS
+Ajuste de nivel: +4 (allegado)
+Un gran oso, con los dientes afilados y fuertes di
+observando. Tiene el cuello fuerte y la cola larg
+Los osos de caza son inteligentes y unos mae
+Habitualmente son solitarios y aprecian la inti
+que gozan en los bosques, aunque a veces se asoc
+buenas por una causa justa.
+Muchos se ríen ante la sola mención del esq!
+Algunos dicen que es un mito, un animal inven
+res borrachos. Hay pocos avistamientos de un
+procedan de una fuente fiable.
+Un oso de caza típico tiene una alzada de 6 1
+sus hombros cuando esta a cuatro patas. Pesa ca:
+Los osos de caza hablan silvano y común.
+JE CAZA COMBATE
+Un oso de caza ataca normalmente en respuesta a una amenaza.
+Intentará concentrarse en un oponente a la vez. Cuando el oponente esté muerto, se acercará hasta otro oponente.
+Armas naturales encantadas (Sb): un oso de caza gaña un
+oque 11, bonificador de encantamiento +1 al ataque y al daño con todas
+sus armas naturales. .
+Agarrón mejorado (Ex): para utilizar esta aptitud, un oso
+de caza debe impactar con su ataque de garra. A continuación
+2 garras +13 c/c puede intentar comenzar una presa como una acción gratuita sin
+provocar ataques de oportunidad.
+Derribo (Ex): un oso de caza que impacte con su mordisco
+naturales puede intentar derribar a su oponente (modificador +12 a la
+prueba) como acción gratuita sin tener que realizar un
+ataque de toque o provocar ataques de oportunidad. Si el intento falla, el oponente no
+puede reaccionar para derribar al oso de
+caza.
+Pisada sin rastro (Ex): un oso de
+caza no deja rastros en los entornos
+naturales y no puede ser rastreado.
+Puede dejar un rastro si lo desea.
+Empatía salvaje (Ex): un oso
+de caza puede mejorar la aptitud de un animal. Esta habilidad
+funciona igual que una prueba
+de Diplomacia para mejorar la
+aptitud de una persona. El oso de
+caza tira 1d20 y añade +11 para
+determinar el resultado de la
+prueba de empatía salvaje. El
+típico animal domestico tiene
+una aptitud inicial de indiferente, mientras que los animales salvajes son normalmente
+malintencionados.
+Para usar la empatía salvaje,
+el oso de caza y el otro animal
+deben estudiarse uno al otro,
+lo que significa que deben
+encontrarse a menos de 30'
+uno del otro en circunstancias de visibilidad normales.
+Generalmente, influir a un
+animal de esta manera requiere
+Oso de caza
+2 un lobo, teesta un minuto, pero al igual que la influencia con personas, puede
+1 y grande. llevar más o menos tiempo.
+Un oso de caza puede utilizar esta aptitud para influir a una
+stros de la caza. bestia mágica que posea una puntuación de Inteligencia de al
+midad y soledad menos 102, pero recibe una penalización de -4 en la prueba.
+ian con criaturas Capacidad de carga: una carga ligera para un oso de caza es
+hasta 1.038 lb.; una carga media, 1.039-2.079 libra, y una carga
+tado por cazadooso de caza que LOS OSOS DE CAZA EN EBERRON
+Es más habitual encontrar a los osos de caza en los bosques
+/2' a la altura de templados de los confines de Eldeen, aunque agentes de la casa
+si 2.000 Lb. Vadalis también han conseguido hacerse con los servicios de
+estas bestias como guardianes y monturas, para ricos mercaderes
+y nobles de todo el centro de Khorvaire.

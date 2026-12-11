@@ -1,0 +1,97 @@
+(15”) y después otra casilla diagonalmente (107), luego el movimiento total
+Armadura e impedimenta
+El Manual del jugador explica los efectos de la armadura y la impedimen- |.
+ta sobre criaturas con velocidades base de 20' ó 30”. La siguiente tabla pro- ;
+¡porciona cifras de velocidad reducida para todas las velocidades base des- 1
+¡de los 20' alos 100' (en incrementos de 10”. |
+Velocidad Velocidad Velocidad Velocidad.
+base reducida __ base reducida
+MOVIMIENTO TRIDIMENSIONAL |
+| No todas las criaturas caminan o corren. Un tiburón, aunque se mueva na- |
+dando, puede hacer uso de una acción de “correr” para nadar más rápido. Un
+personaje bajo los efectos de un conjuro de volar puede realizar una carga aé- |
+rea, Un pícaro con la habilidad de Trepar puede usar parte de su velocidad para descender por una pared baja y aprovechar lo que le quede para dirigirse
+hacia un enemigo. Usa las reglas de movimiento con cualquier tipo del mismo, no sólo cuando se produzca sobre una superficie plana.
+Movimiento aéreo táctico
+LEl bárbaro elfo que cabalga sobre un águila gigante. se lanza en picado so-
+[bre un grupo de azotamentes, disparando flechas con su arco. Uno de los
+'azotamentes lleva puestas unas botas aladas y asciende para enfrentarse al
+L elfo en mejores condiciones. Una vez que el movimiento se vuelve tridi-
+¡mensional y supone realizar giros en mitad del aire.o mantener una velo-
+¡cidad mínima de avance, las cosas se complican,
+La mayor parte de las criaturas voladoras tiene que desacelerar un poco
+para realizar su acción; y muchas están limitadas a giros prolongados, debiendo mantener una velocidad mínima de avance, Cada criatura yoladora
+goza de una maniobrabilidad, como se muestra en la Tabla 2-1: maniobrabilidad de vuelo. Los apartados de dicha tabla están descritos debajo... ¿
+Velocidad mínima de avance: si una criatura voladora no consigue!
+mantener su velocidad mínima de avance, debe aterrizar al final de su;
+movimiento. Si está demasiado alejada del suelo como para poder ate-;.
+rrizar, cae descendiendo 150' durante el primer asalto de caída. Si con
+esto llega al suelo, sufre el daño de la caída. Si aún no llega al suelo, debe emplear su siguiente turno intentando recuperarse de su incapacidad de remontar. Deberá realizar una salvación de Reflejos (CD 20) para recuperarse, Si no. lo consigue, caerá otros 300”. Si da contra el suelo,
+sufre el daño de la caída; si no, tendrá otra posibilidad de recuperarse
+¿durante el siguiente asalto,
+Flotay: la capacidad de permanecer estático en el aire.
+Volar hacia atrás: la capacidad de volar hacia atrás sin dar la vuelta.
+TABLA 2—1l; MANIOBRABILIDAD DE VUELO
+Perfecta Buena
+(fuego fatuo) (contemp
+Velocidad mínima de avance Ninguna Ninguna
+Flotar Sí Sí
+Volar hacia atrás Sí Sí
+Contramarcha Sin coste 5
+Giro Cualquiera 90*/5'
+Rotación Completa +90*/-5'
+Giro máximo Cualquiera Cualquie
+Ángulo de ascenso Cualquiera Cualquie:
+Velocidad de ascenso Completa Mitad
+Ángulo de descenso Cualquiera __—Cualquie:
+Velocidad de descenso Doble Doble
+Descenso y ascenso 0 0
+Contramarcha; una criatura con buena maniobrabilidad utiliza hasta $
+de su velocidad para comenzar a volar hacia atrás. |
+Giro: cuánto puede girar una criatura tras recorrer la distancia «obligó |
+Rotación: una criatura con maniobrabilidad regular o buena puede uti-!
+Llizar algo de su velocidad para hacer giros sin moverse de su posición.
+1 Giro máximo: cuánto puede girar una criatura en un espacio determinado.
+Ángulo de ascenso: el ángulo con el que la criatura puede ascender.
+Velocidad de ascenso: con qué velocidad puede ascender una criatura,
+Ángulo de descenso: el ángulo con el que la criatura puede descender.
+Velocidad de descenso: una criatura puede volar hacia abajo al doble de sul
+Tvelocidad de vuelo. en |
+Descenso y ascenso: una criatura cuya maniobrabilidad de vuelo sea Je-)
+gular, mala o torpe debe volar a nivel (a una misma altura) durante una!
+distancia mínima tras descender y antes de ascender. Toda criatura voladora puede descender tras un ascenso sin esa distancia de habituación |
+PERSECUCIÓN Y FUGA cel
+LEn el movimiento asalto a asalto, si cuentas casillas solamente resulta imposible que ciertos personajes con movimiento lento puedan escapar de
+_¡ determinados personajes rápidos sin la ayuda de algún tipo de “circuns-.
+tancia” que les ayude. Del mismo modo, resulta fácil para un personaje]
+rápido escapar de uno lento. - s
+Cuando las velocidades de los dos personajes s involucrados son iguales,
+hay una forma sencilla de resolver la carrera: si una criatura persigue a otra,
+las dos se mueven a la misma velocidad y la persecución continúa durante |
+algunos asaltos, haz que realicen pruebas enfrentadas de Destreza para ver/
+quién es el más rápido durante esos asaltos. Si la criatura a la que se está dan-
+¡do caza gana, consigue escapar. Si gana el perseguidor, atrapa a la criatura
+¿la fuga.
+En ocasiones, una persecución que tiene lugar campo a. través puede d ye)
+rar todo el día y los dos bandos se avistan en la distancia sólo de vez. en cuan:
+do. En el caso de una persecución prolongada, sendas pruebas de Constitución por ambas partes determinan cuál puede aguantar más tiempo, Si la
+criatura a la que se está dando caza obtiene el resultado más alto, escapa. Si!
+no, el perseguidor cae sobre su presa al superarla con su mayor aguante.
+MOVIMIENTO SOBRE CASILLAS
+Los personajes se hallan en un pasillo de 5' de anchura. Un guerrero está al final del pasillo, un callejón sin salida. Ha sido envenenado y está pereciendo. El
+clérigo quisiera llegar al guerrero para ayudarle, pero dos personajes bloquean
+¿el camino. No hay forma de que el clérigo llegue hasta el guerrero y lance neutralizar veneno. Estaría bien si determinaras que el clérigo esquiva y pasa entre
+los otros dos personajes, lanza el conjuro y regresa a su posición inicial.
+En general, cuando los personajes no se encuentran enzarzados en un
+combate, deberían ser capaces de moverse de cualquier modo y a cualquier
+lugar posible para la gente del mundo real, Una casilla de 5”, por ejemplo, puede contener varios personajes; lo único es que no pueden luchar apropiadamente en tan reducido espacio. Las reglas relativas al movimiento de las miniaturas son importantes durante el combate; pero fuera del mismo pueden
+significar un estorbo para las actividades de los personajes.
+Maniobrabilidad y criatura de ejemplo
+—————Regular Mala Torpe
+lador)_—..— (gárgola) (draco) (mantícora)
+Mitad Mitad Mitad
+No ERE No NN?
+No No No
+ME =- Ja Lo IMA No No
+Mitad Mitad Mitad
+Doble Doble Doble

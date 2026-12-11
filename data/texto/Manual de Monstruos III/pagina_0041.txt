@@ -1,0 +1,106 @@
+Bola de fuego (Sb): una criatura impactada por el ataque de
+golpetazo de un fuego rutilante ó envuelta por este sufre 5d6
+puntos de daño por fuego (Reflejos CD 14 mitad).
+Partículas rutilantes (Sb): una criatura impactada por el
+ataque de golpetazo de un fuego rutilante ó envuelta por este
+queda cegada (Voluntad CD 13 niega) y queda cubierta de partículas durante 5 asaltos, volviéndola visible (si estaba invisible) y
+aplicando una penalización de -40 a las pruebas de Esconderse.
+NIEBLA ESCALOFRIANTE
+Cieno Grande
+Iniciativa: +1
+Velocidad: 20' (4 casillas)
+CA: 15 (Destreza +1, desvío +5, tamaño 1), toque 15,
+desprevenido 14
+Ataque base/Presa: +6/+12
+Ataque: golpetazo +7 c/c (1d6+3 más 9d6 frío)
+Ataque completo: golpetazo +7 c/c (1d6+3 más ode frío)
+Frente/Alcance: 10/5'
+Ataques especiales: cono de frío, envolver
+Cualidades especiales: rasgos de cieno, RC 19, RD 10/magia,
+vista ciega 60'
+Tiros de salvación: Fort +10, Ref +9, Vol +9
+Características: Fue 15, Des 12, Con 15, Int—, Sab 12,
+Car 15
+Habilidades: —
+Dotes: —
+Entorno: pantanos fríos
+Organización: solitario
+Valor de desafío: 9
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Un espeso banco de niebla irradia frío mientras se desliza
+hacia ti.
+Una niebla escalofriante es un conjuro cono de frío viviente, exponiendo a su presa a un frío mortal.
+Combate
+Una niebla escalofriante a menudo acecha en zonas brumosas, lo
+que hace que sea difícil de detectar hasta que ataca.
+Cono de frío (Sb): una criatura impactada por el ataque de
+golpetazo o que sea envuelta por una niebla escalofriante sufre
+9d6 puntos de daño por frío (Reflejos CD 17 mitad).
+Envolver (Ex): una niebla escalofriante puede echarse
+encima de las criaturas que se encuentren en su casilla como una
+acción estándar. No puede realizar su ataque de golpetazo en los
+asaltos en que envuelva a un oponente. La niebla escalofriante
+solamente tiene que ponerse sobre sus enemigos, afectando
+a cuantos pueda con su movimiento. Los oponentes podrán
+efectuar ataques de oportunidad contra la niebla escalofriante,
+pero, en tal caso, no tendrán derecho a realizar un TS. Los que no
+efectúan ataques de oportunidad tendrán que realizar un TS de
+Reflejos (CD 17) o serán envueltos. Con un éxito, serán empujados hacia atrás o hacia un lado (a elección del propio oponente)
+a medida que el conjuro viviente avance. Las criaturas envueltas
+sufren 9d6 puntos de daño por frío (Reflejos CD 17 mitad) y se
+considerarán apresadas.
+SUEÑO ESCALOFRIANTE
+Cieno Mediano
+Dado de golpe: 1d10 (5 pg)
+Iniciativa: 1 .
+Velocidad: 20' (4 casillas)
+CA: 10 (Destreza —1, desvío +1), toque 10, desprevenido 10.
+Ataque base/Presa: +0/+0
+Ataque: golpetazo +0 c/c (1d4 más debilitamiento y sueño)
+Ataque completo: golpetazo +0 c/c (1d4 más aaa y
+sueño)
+Frente/Alcance: 5/5'
+Ataques especiales: debilitamiento, envolver, sueño
+Cualidades especiales: rasgos de cieno, RC 11, RD 10/magia,
+vista ciega 60'
+Tiros de salvación: Fort +1, Ref +0, Vol +0
+Características: Fue 11, Des 8, Con 11, Int—, Sab 8, Car 11
+Habilidades: —
+Dotes: —
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 2
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Un remolino de niebla gris espesa flota en el aire.
+El conjuro viviente de sueño escalofriante combina los efectos de
+sueño y rayo de debilitamiento.
+Combate
+Un sueño escalofriante a menudo se encuentra en pasadizos
+subterráneos húmedos y fríos.
+Envolver (Ex): un sueño escalofriante puede echarse encima
+de las criaturas que se encuentren en su casilla como una acción
+estándar. No puede realizar su ataque de golpetazo en los asaltos
+en que envuelva a un oponente. El sueño escalofriante solamente
+tiene que ponerse sobre sus enemigos, afectando a cuantos pueda
+con su movimiento. Los oponentes podrán efectuar ataques de
+oportunidad contra el sueño escalofriante, pero, en tal caso, no
+tendrán derecho a realizar un TS. Los que no efectúan ataques
+de oportunidad tendrán que realizar un TS de Reflejos (CD 11)
+o serán envueltos. Con un éxito, serán empujados hacia atrás o
+hacia un lado (a elección del propio oponente) a medida que el
+conjuro viviente avance. Las criaturas envueltas están sujetas al
+efecto del conjuro rayo de debilitamiento y sueño y se consideran
+apresadas.
+Rayo de debilitamiento (Sb): una criatura impactada por
+el ataque de golpetazo de un sueño escalofriante o engullida
+por este sufre una penalización de 1d6 a la Fuerza durante 1
+minuto. Los impactos múltiples no son acumulativos y la puntuación de la característica de Fuerza del sujeto no puede bajar
+a menos de 1.
+Sueño (Sb): una criatura impactada por el ataque de golpetazo de un sueño escalofriante o engullida por este cae dormida
+durante 1 minuto (Voluntad CD 11 niega).

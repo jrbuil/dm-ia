@@ -1,0 +1,100 @@
+Los personajes que atraviesan el ardiente desierto se enfrentan a la insolación
+y a la deshidratación. Sumergirse en las oscuras profundidades conlleva el
+riesgo de ahogarse o sufrir los efectos de una descompresión nociva. Los aven- ,
+tureros pasan normalmente mucho tiempo en los lugares más sombríos, peli: ;
+¡ grosos y desagradables. Si los monstruos o los villanos no acaban con ellos, el |
+| propio entorno puede hacerlo. Esta sección describe los peligros a los que han;
+| de enfrentarse los jugadores y que forman parte del mundo que les rodea. AL;
+¿gunos de ellos pertenecen exclusivamente a ciertos entornos (por ejemplo, el |
+riesgo de un calor extremo casi nunca surge en una zona gélida montañosa),
+| mientras que otros son amenazas que pueden darse en cualquier lugar (como
+¿los efectos del ácido o los causados por la inanición y la sed).
+Los peligros del entorno que se dan en un tipo determinado de terreno (como las avalanchas, que tienen lugar en las montañas) se describen
+en el Capítulo 3: aventuras. A continuación se describen los peligros que
+¡pueden suceder en más de un lugar.
+ASFIXIA [
+¡Un personaje que no disponga de aire que inhalar puede aguantar la respira- |
+ción durante 2 asaltos por punto de Constitución. Tras este periodo, el personaje debe realizar una prueba de Constitución de CD 10, a fin de seguir aguantando. ElTS se repite cada asalto, y la CD aumenta en +1 por cada éxito anterior.
+Cuando el personaje falla una de las pruebas, comienza a asfixiarse. Durante el primer asalto, queda inconsciente (0 puntos de golpe). En el siguiente, baja a—1 pg y se encuentra moribundo, En el tercer asalto se asfixia.
+Asfixia lenta: un personaje Mediano puede respirar con facilidad du-
+| rante 6 horas en una cámara sellada de 10' de lado. Tras este período el per-
+|sonaje sufre 1d6 puntos de daño no letal cada 15 minutos, Por cada perso-
+¡naje Mediano adicional o fuente de fuego relevante (una antorcha, por
+¡ejemplo) se reduce proporcionalmente el tiempo de duración del aire.
+| Por ejemplo, dos personas pueden respirar normalmente 3 horas, tras las
+¿cuales cada una sufre 1d6 puntos de daño no letal cada 15.minutos. Si además
+| tienen una antorcha encendida (equivalente a otro personaje Mediano en lo
+que respecta el oxígeno consumido) el aire se acabará en sólo dos horas.
+Los personajes Pequeños consumen la mitad de aire que los Medianos.
+Obviamente, un volumen mayor de aire dura más tiempo. Por ejemplo, si
+dos humanos y un gnomo se hallan en una cámara sellada de 202010";
+pies, y tienen una antorcha, el aire durará casi 7 horas (6 horas / 3'5 per- |
+sonas y antorchas X por 4 cubos de 10' = 6,86 horas). 4
+CAÍDAS
+Una de los peligros más comunes a los que se enfrentan los aventureros
+es caer de una gran altura.
+Daño por caída: la regla básica es muy sencilla: 1dó de puntos de daño por cada 10' de caída, hasta un máximo de 20d6
+Si un personaje salta por su propia voluntad, en vez de resbalar o caer,
+¿el daño será el mismo, pero el primer 1d6 es de daño no letal Una prueba de Sal-
+¡tar o Piruetas, de CD 15, permite al personaje evitar cualquier daño de los pri-
+¡meros 10 de caída y convierte los siguientes 10'en daño no letal. Porlotanto, un
+| personaje que resbala desde un borde de 30' sufre 3d6 de daño. Si el mismo personaje salta de forma voluntaria, sufre 1d6 puntos de daño no letal y 2d6 de daño letal. Y, si el personaje se deja caer y supera una prueba de Saltar o Piruetas,
+sólo sufre 1d6 puntos de daño no letal y 1d6 de daño letal por el impacto.
+Las caídas sobre superficies blandas (suelo blando, barro) convierten a
+su vez el primer 1d6 de daño en no letal. Esta reducción es acumulable a la
+reducción por saltar voluntariamente y por el uso de la habilidad de Saltar.
+Caídas al agua: las caídas al agua se tratan de una manera diferente.
+Mientras el agua tenga como mínimo 10' de profundidad, los primeros
+= A ORO FA —
+VARIANTE: CAÍDAS MENOS LETALES
+Los DMs generosos que crean que las caídas son demasiado peligrosas...
+pueden hacer que el primer 1d6 de daño por caída sea no letal, independientemente de las circunstancias. j
+20' de caída no hacen daño, y los siguientes 20' causan daño no letal (1d3 ,
+por cada incremento de 10'). A partir de este punto, el daño por caída es |
+letal (1d6 por cada 10' adicionales). |
+Los personajes que se lancen al agua de forma voluntaria no sufren da-; ¿
+¿ño si superan una prueba de Nadar o de Piruetas (CD 15), mientras el
+lagua tenga unos 10' de profundidad por cada 30' de caída, De todas ma-
+¿neras, la CD de la prueba aumenta en 5 por cada 50' de caída.
+EFECTOS DEL ACIDO Lo!
+¿Los ácidos fuertes causan 1d6 puntos de daño por asalto de exposición,.,
+lexcepto en caso de inmersión total (como en una tinaja), lo que causa |
+10d6 puntos de daño por asalto. Un ataque con ácido, como el realizado
+con un vial arrojado o el escupitajo de un monstruo, cuenta como un asal- f
+to de exposición. )
+Los vapores que desprenden casi todos los ácidos se consideran vene- |
+nos inhalados. Aquellos que se aproximan aa de un recipiente de ácido lo
+¿bastante grande como para que quepa una criatura entera deben superar
+Luna salvación de Fortaleza de CD 13, o sufrir 1 punto de daño de Consti-,
+¿tución. Estos personajes tendrán que repetir el tiro un minuto más tarde,
+Lo sufrir 1d4 puntos de daño en Constitución.
+Las criaturas inmunes a las propiedades de los ácidos siguen corriendo
+riesgo de ahogarse si se sumergen totalmente en ellos (consulta Ahogar-, '
+se, en la página 303).
+EFECTOS DEL HUMO
+Un personaje que respira humo denso debe superar una salvación de For.
+taleza cada asalto (CD 15, +1 por cada prueba realizada) o pasar ese asalto |
+¡asfixiándose y tosiendo, Un personaje que se asfixia durante 2 asaltos |
+consecutivos sufre 1d6 puntos de daño no letal. ¡ ¿
+El humo entorpece la visión y sirve como cobertura a Jos. personajes
+que estén rodeados por él (20% de posibilidad de fallar). JE
+OBJETOS QUE CAEN
+Del mismo modo que los personajes sufren daño cuando caen más de 10,
+también lo sufren cuando son golpeados por objetos que caen. Las cosas
+que caen sobre los personajes jugadores causan daño dependiendo del
+peso que tienen y la distancia de la que caen.
+Un objeto causa 1d6 puntos de daño por cada 200 1b., suponiendo que
+caiga como mínimo desde 10'. La distancia también juega un papel importante, añadiendo 1d6 puntos de daño adicionales por cada incremento de 10' de caída a partir de los primeros (hasta un máximo de 20d6).
+Los objetos que pesan menos de 200 lb, también causan daño cuando
+caen, pero deben hacerlo desde una altura superior para causar el mismo
+daño. Utiliza la tabla 8-4: daño producido por objetos que caen, para saber
+desde qué altura tiene que caer un objeto de menos de 200 lb. de peso para causar 1d6 puntos de daño.
+Ejemplo; un barco volador mágico se escora hacia un lado y deja caer
+por la borda una estatua de piedra de 400 1b. de peso (un camarada petrificado). Sólo por su peso, la estatua ya causa 2d6 puntos de daño a cualquier cosa sobre la que caiga. Si además el barco se hallase a una altura de
+100, la estatua causaría un daño adicional de 9d6 puntos de daño al caer:
+el total sería de 11d6.
+Por cada incremento adicional de la caída, el objeto causará 1dé puntos de daño adicionales. Por ejemplo, puesto que una esfera de metal de
+30. Ib. de peso debe caer desde 50' para causar daño (1d6 puntos), si cayese desde 150' pies causaría 3dé6 puntos de daño. Los objetos que pesan menos de una libra no causan daño, independientemente de la altura desde |
+la que caigan.
+TABLA 8-4: DAÑO PRODUCIDO POR OBJETOS QUE CAEN |
+, Peso del objeto... Distancia de caída a

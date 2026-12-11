@@ -1,0 +1,84 @@
+de forma normal, o simplemente puede utilizar su tentáculo para
+agarrar al oponente (penalizador 20 en la prueba de presa, pero la
+sanguijuelandante no se considera apresada). En cualquier caso, ca
+da prueba de presa en asaltos sucesivos automáticamente inflige un
+daño por desgarramiento y por beber sangre.
+sor de
+Herir (Ex): una herida producida por el tentaculo desgarre
+ll F 8
+una sanguijuelandante sangra durante los posteriores 3 puntos de da
+ño adicionales por asalto. Las heridas múltiples de dichos ataques se
+traducen en una perdida de sangre acumulada (dos heridas 6 puntos
+de daño por asalto y asi sucesivamente). La hemorragia puede ser de
+tenida sólo por medio de una prueba de Sanar con éxito (CD 10), opor
+la aplicación de un conjuro de curar, o algún otro conjuro curativo (sá
+nar, chulo cumativo o similares)
+Visión todo alrededor (Ex): una sanguijuelandante puede ver
+todo, en todas direcciones v al mismo tiempo. Debido a esta aptitud,
+na un bonificador racial +4 en las pruebas de Buscar y Avistar, y no
+se le puede flanquear.
+Inmunidades: debido a las sabandijas que cubren su cuerpo,
+una sanguijuelandante se lleva la mitad del daño de armas con
+tundentes. No está sujeta al daño atenuado, daño de caracteris
+Ca, Consuncioón de caracteristica O muerte por daño masivo.
+Rasgos de sabandija: una sanguijuelandante es inmune a todos los efectos enajenadores hecl siones, lantasmagonpu
+rías, pautas y efectos de moral), También posee visión en la oscuri
+dad (60' de distancia)
+SEMIINFERNAL
+Ajeno Mediano (maligno, legal)
+Dados de golpe: 5d8+10 (32 pg
+Iniciativa: +6
+Velocidad:
+CA: 13 (+2 Des, +1 natural), toque 12, desprevenido 11
+Ataques: 2 garras +7 c/c y mordisco +2 c/c y barba 42 0/6
+Daño: garra 1d6+2, mordisco 1d6+1, barba 1d3+1 más veneno
+Frente/Alcance: 5x 5/5 |
+Ataques especiales: barba, veneno, aptitudes sortilegas
+Cualidades especiales: resistencia al ácido 20, resistencia al
+frio 20, visión en la oscuridad 120, RD 10/+1, rasgos duérgar,
+resistencia a la electricidad 20, resistencia al fuego
+20, inmunidades, sensibilidad a la luz, rasgos de ajeno, RC 15
+Salvaciones: Fort +6, Ref=+6, Vol +4
+Caracteristicas: Fue 15, Des 14, Con 15, Inr 14, Sab 11, Caré
+Habilidades: Averiguar intenciones +8, Avistar +11, Buscar +10,
+Diplomacia +3, Escuchar +11, Mov sigilo, +14, Tasación +10
+Dotes: Alerta (A), Ataque poderoso , Iniciativa mejorada
+Terreno/Clima: subterrineo/cualquiera '
+Organización: solitario, equipo (1 más 2-4 duergar), escuadra (1
+más 11-20 duérgar) o clan (1 más 30-100 duérgar)
+Jalor de desafio: 4
+Tesoro: doble estandar
+Alineamiento: legal maligno (normalmente)
+Avance: según clase de personaje
+Un durzagón es el resultado del cruce secreto entre un diablo y un
+duergar que no sospecha nada. De vez en cuando, unos diablos poderosos, disfrazados de enanos grises, se infiltran en la sociedad
+duérgar, en busca de las mejores parejas para engendrar un hijo
+durzagón. La mayoria de los duérgar no saben que han llamado le
+atención de las fuerzas diabólicas. El nacimiento de un durzagón
+20 infernal
+semiinfernal es motivo de celebración en el re
+Un durzagon es ligeramente más alto y delgado que los enanos
+grises, llegando a medir unos 5”. El semiinfernal es calvo, pero
+posee una barba gris muy fuerte, reñida de listas rojas. Su piel, co
+lor oxido, irradia un calor muvw evidente V sus dedos terminan en
+unas garras terriblemente afiladas.
+Los durzagones hablan enano e infracomún. Aquellos educa:
+dos por sus diabólicos antepasados, también hablan infernal.
+COMBATE
+Aunque los durzagones disfruran del combare físico, normal:
+mente prefieren utilizar sus aptitudes sorrilegas, tras la protec
+5 dur
+ción de sus guardias duérgar. En la lucha cuerpo a cuerpo |
+zagones no muestran el menor miedo; prefieren luchar a muerte
+antes que rendirse ante un enemigo.
+Barba (Ex): si un durzagon golpea a un solo oponente con ambos
+ataques de garras, automáticamente también le golpea con su barba
+Veneno (Ex): el veneno de un durzagón (salvación de Fortale
+za CD14) ¡un fluido sulfúrico, emana en cada ataque de barba con
+éxito. El daño inicial es de 1d4 puntos de Daño a la fuerza, y el de |
+ño secundario es 1d2 puntos de consunción de Fuerza,
+Aptitudes sortilegas: 3/ dia—oscuridad, 1/ dia—profanar,
+agrandar (sólo a sí mismo), invisibilidad, azote sacrilego. Nivel de
+Lanzador 10, salvación CD 9 nivel del conjuro,
+Rasgos duérgar: un durzagón gana un bonificador en tiradas
+de ataque +1 contra orcos y trasgoides, un bonificador +2 en sal:

@@ -1,0 +1,94 @@
+una Menude
+PRERREQUISITOS
+Para poder convertirse en maestro de múltiples formas, un ya10%, la de
+personaje ha de reunir las siguientes características: Un maest
+Dotes: Aguante, Alerta. diario adicic
+Especial: rasgo de clase forma salvaje. de clase que
+Habla d
+HABILIDADES DE CLASE formas con'
+iples formas (y la característica clave de cada
+'ma)son Artesanía (cualquiera) (Eng), Avistar (Sab),
+Concentración (Con), Diplomacia (Car), Disfrazarse
+(Car), Esconderse (Des), Escuchar (Sab), Nadar
+(Fue), Saber (Naturaleza) (Eng), Saltar (Fue), con
+Sipervivencia (Sab), Trato con animales (Car) E
+y¡Ttepar (Fue) un:
+Puntos de habilidad en cada nivel: 4 + i
+modif. de Int.
+RASGOS DE CLASE
+los siguientes son los rasgos de la clase de
+prstigio maestro de múltiples formas:
+Competencia con armas y armaduras: los
+'mestros de múltiples formas no adquieren ningina competencia con armas ni armaduras.
+Forma salvaje perfeccionada (Sb): un
+muestro de múltiples formas sabe cómo usar
+suaptitud de forma salvaje para asumir un
+ibanico más amplio de formas. A 15" nivel,
+puede tomar una forma humanoide con ella. Más
+adelante gana la aptitud adoptar la de un gigante (a
+nivel), un humanoide monstruoso (a 3:*nivel),
+nafata (a 45), una sabandija (a 5), una aberración (a 65),
+a planta (a 73), un cieno (a 82), un elemental
+Ellímite del tamaño de las formas que
+puede asumir también aumenta a medida
+que gana niveles. A 22, puede adoptar la
+forma de una criatura Grande; a 4: la de
+1112-17: EL MAESTRO DE MÚLTIPLES FORMAS
+Ataque Side S.de  S.de
+Nil base Fort Ref Vol Especial
+1 +0 +2 +2 +0 Forma salvaje perfeccionada
+Galatea, una maestra de múlti
+, + +3 +3 +0 Forma salvaje perfeccionada
+, +2 +3 +3 +1 Forma salvaje rápida, forma :
+, +3 +4 +4 + Forma salvaje perfeccionada
+; +3 +4 +4 +1 Forma salvaje perfeccionada
++4 +5 +5 +2 Forma salvaje perfeccionada
+; +5 +5 +5 +2 Forma salvaje extraordinaria
+5 +6 +6 +6 +2 Forma salvaje perfe
+9 +6 +6 +6 +3 Forma salvaje perfe
+1 +7 +7 +7 +3 Forma salvaje perfeccionada
+¿2 6, la de una Enorme; a 8, la de una Diminuta;
+una Gargantuesca.
+ro de múltiples formas también obtiene un uso
+nal de su aptitud de forma salvaje por cada nivel
+gane.
+21 cambiante (Ex): un maestro de múltiples
+serva su capacidad de hablar con normalidad
+cluyendo los componentes verbales de conjuros)
+n importar la forma que adopte. Además, puede
+municarse con otras criaturas del mismo tipo
+¡tras permanezca en la forma salvaje, siempre y
+lo éstas puedan hacerlo normalmente las unas
+las otras a través de medios naturales.
+orma salvaje rápida (Ex): a partir del 3-* nivel,
+naestro de múltiples formas puede utilizar su
+ud de forma salvaje como una acción de movito, en vez de una estándar.
+rma salvaje extraordinaria (Ex): comenzando
+nivel, un maestro de múltiples formas obtiene las
+lidades especiales extraordinarias de cualquier
+forma que adopte con forma salvaje.
+Forma siempre cambiante: a 10? nivel un maestro de múltiples formas ha alcanzado el pináculo
+de su capacidad cambiaformas. Gana el subtipo de
+cambiaformas y se vuelve inmune a cualquier efecto
+de transmutación a menos que desee aceptarlo.
+Además, tampoco sufre los penalizadores a
+características por envejecimiento y no está sujeto
+al envejecimiento mágico, aunque cualquier penalizador de este tipo que ya tuviera sigue en activo.
+Los bonificadores, sin embargo, sí que se acumulan,
+; aun así, un maestro de múltiples formas muere
+de viejo cuando le llega el momento.
+EJEMPLO DE MAESTRO
+DE MULTIPLES FORMAS
+Galatea: elfa Drd 5/Mm£ 2; VD 7,
+humanoide Mediano; DG 7d8+7; pg
+ples formas
+(humanoide), habla del cambiante
+(gigante; Grande)
+salvaje perfeccionada (humanoide monstruoso)
+(fata; Menudo)
+(sabandija)
+(aberración; Enorme)
+forma salvaje perfeccionada (planta)
+(cieno; Diminuto)
+(elemental)
+(dragón; Gargantuesco), forma siempre cambiante

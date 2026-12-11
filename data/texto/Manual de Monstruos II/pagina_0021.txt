@@ -1,0 +1,88 @@
+t/ogro + (su “clase de monstruo”), y suma 1d12 (por su DG de bár- presa como el
+baro) a sus puntos de golpe totales. Una criatura con uno o menos vo). Este núm
+DG cambia su DG como monstruo por el de primer nivel de cla- clase para det
+se de personaje. Por tanto, usará sólo su nivel de personaje (para Por ejemplo
+obtener más detalles, ver Monstruos como razas' en el capítulo 2 nivel de +5 y 1
+de la Guía del Duscron Master). En ese caso, la criatura mantiene nivel tiene un
+todos sus ajustes y beneficios de raza (como los bonificadores de nivel 16. Lacn
+raza al uso de habilidades), pero no gana dotes o puntos de habili medio fuera 1
+dades por su clase de monstruo. Los DG extra debidos a la clase de person ajes de
+personaje nunca pueden afectar al tamaño de la criatura.
+La clase de monstruo de una criatura es siempre su clase
+predilecta, y la criatura nunca sufre penalizadores a los PX
+por ella. El texto desc
+Nivel efectivo de personaje: algunas criaturas de este li monstruo: que
+bro son capaces de tener niveles en una clase; cuando ocurre ble acerca de é
+asi, son significativamente más poderosas que las razas descri- mo combate l:
+tas en el Manual del jugador. Esta diferencia de potencial se ex y cualidades e
+EJEMPLO DE AVANCE DE UN MONSTRUO
+El acechador de las dunas es un ajeno Mediano con un avance de 7-12 DG (Mediano) y 13-18 DG
+con 13 DG, requiere de los siguientes ajustes.
+Estadísticas antiguas Estadísticas nuevas
+Tipo/ Tamaño: Ajeno Mediano Ajeno Grande
+Iniciativa: +4 +3
+desprevenido 17
+Ataques: golpetazo +9 eje golpetazo +20 c/c
+Daño: golpetazo 14344 golpetazo 2d6+10
+Frente/Alcance: EX O 5x5/M0'
+Ataques especiales: — beso de muerte, alarido beso de muerte, alarido
+Cualidades especiales: rasgos de ajeno, rastreo rasgos de ajeno, rastreo mejorado,
+mejorado, RD10/+1, RC 20, salta, RDI0/+1, RE 22, salto
+Salvaciones: Fort +7, Ref+5, Vol +7 Fort +12, Ref +7, Val +70
+Caracteristicas: Fue 16, Des 10, Con 14, Fue 24, Des 8, Con 18,
+Habilidades: Avistar +8, Buscar 47, Equilibrio +6, Avistar +19, Buscar +16, Equilibrio +8,
+Esconderse +6, Escuchar +9, Esconderse +10, Escuchar +19,
+intimidar +4, Moverse intimidar +4, Moverse
+sigilosamente +9, Piruetas +9, sigilosamente +10, Piruetas +15,
+Saber (naturaleza) +4, Saltar +5, Saber (naturaleza) +4, Saltar +21,
+Trepar +19 Trepar +25
+Dotes: Alerta, Iniciativa mejorada Alerta, Ataque poderoso, Iniciativa
+mejorada, Soltura con un arma
+[golpetazo)
+Valor de Desafio: El v
+ajuste de nivel de la cnatura (ua Nuimero positl
+o y los DG de la criatura se suman a su nivel de
+erminar su nivel efectivo de personaje (NEP)
+, un personaje jugador avolakia tiene un ajuste de
+0 DG; por tanto, un hechicero avolakia de prime,
+NEP de 16, y es el equivalente de un personaje de
+atura encajaría bien en un grupo en el que el nivel
+6, pero seria demasiado poderosa en Un grupo de
+nivel más bajo
+TEXTO DESCRIPTIVO
+iptivo comienza con una breve descripción del
+hace, qué aspecto tiene, y qué es lo más destaca
+L Las secciones siguientes del texto describen có-
+¡erlatura y proporcionan detalles acerca de ataques
+speciales, habilidades y dotes.
+[Grande]. Crear un acechador de las dunas más poderoso,
+Notas
+Muevo tamaño debido a sus 13 DG.
+Su Con pasa de 14 a 18 por convertirse en Grande
+Su Destreza pasa de 10 a 8 por convertirse en Grande
+No hay cambios.
+Su armadura natural se incrementa, pero sufre nuevos
+penalizadores por tamaño y Destreza.
+El ataque base para un ajeno con 13 DG es+13, Los ajustes
+son +7 (por Fue 24), 1 (por Grande) y 41 (por Soltura con
+un arma), obteniendo así un ataque base de +20.
+Cada d8 se convierte en 296; la Fuerza 24 concede un
+bonificador de daño de +7.
+Alcance incrementado debido a su tamaño Grande,
+Lá CD para el TS contra el beso de muerte de la criatura
+sube de 15 a 20 (+3 por la mitad de sus DGA
+redondeando hacia abajo, y +2 porque su modificador
+de Con pasa de +2 a +4).
+La RC aumenta en 1 por cada punto adicional de Valor
+de Desafio
+Con 13 DG, los TS buenos tienen un bonificador de +8;
+seajustan todas las salvaciones según las nuevas
+caracteristicas.
+La Fuerza aumenta en 3, la Constitución en 4, |
+Destreza disminuye en 2.
+Añadir 7 DG eleva el rango máximo de habilidad a 16 y
+concede 63 puntos de habilidad más.
+313 DG concede otras dos dotes
+El VD aumenta en 2, ya que los DG del acechador de las
+dunas se han doblado (ver 'Monstruos más duros", en
+el capítulo 4 de la Guía del Dunceon MasTER).

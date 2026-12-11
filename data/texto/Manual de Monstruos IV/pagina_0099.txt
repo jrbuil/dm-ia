@@ -1,0 +1,62 @@
+YARSHAG, REY DE LA GARRA OSCURA
+El rey de los Garras oscuras se alza ante vosotros, con una brillante
+coraza hecha con escamas de dragón del color del ónice. Su figura
+parece aún mayor a causa de su armadura y el
+yelmo con cuernos que luce. El escudo que cuelga
+de su brazo parece de brillante ébano, e incluso su
+espada curva es de un lustroso color negro. Tras él se
+escurre un enorme escarabajo astado de caparazón parduzco.
+YARSHAG VD 1
+Varón hombre lagarto Gue 1/Drd 5/Csb* 4
+*Cuidador de sabandijas (clase de prestigio de La Infraoscuridad)
+Humanoide Mediano (reptiliano) NM
+Inic +0; Sentidos Avistar +5, Escuchar +5
+Idiomas común, dracónico
+CA 28, toque 10, desprevenido 28 (+9 armadura, +4 escudo, +5
+natural)
+Inmune veneno
+Fort +13, Ref +6, Vol +16; +4 contra aptitudes sortílegas de las
+fatas
+Vel 20” (4 casillas) con armadura completa; base 30'; zancada
+forestal
+€/C cimitarra +1 +9 (1d6+1/18-20 más veneno) y mordisco +6
+€/C 2 garras +8 cada una (1d4) y mordisco +6 (1d4)
+Atq base +8; Prs +8
+Opciones de ataque Lucha a ciegas, veneno (avispa gigante,
+Acciones especiales forma de sabandija o forma salvaje 3/día
+(5 horas), lanzamiento de conjuros espontáneo (convocar
+aliado natural)
+Equipo de combate 10 dosis de veneno de avispa gigante, 3
+pociones de curar heridas graves, 5 frascos de fuego de
+alquimista, 3 piedras del trueno, ahumadera
+Conjuros de druida preparados (NL 9):
+5»: crecimiento animal (CD 20), plaga de insectos
+4? sabandijas gigantes, tormenta de hielo (2) :
+3: llamar al relámpago (CD 18), muro de viento, dl
+protección contra la energía, veneno (toque c/c +8, CD 18)
+2: convocar plaga, fuerza de toro, nube brumosa, piel
+robliza, resistencia de oso
+1.2: curar heridas leves (2), enmarañar (2) (CD 16), fuego
+feérico, zancada prodigiosa
+0: curar heridas menores, detectar magia, detectar
+veneno, guía, purificar comida y bebida, resistencia
+Características Fue 10, Des 10, Con 14, Int 11, Sab 20, Car 14
+CE compañero animal, compañero sabandija, compartir
+conjuros, contener la respiración (56 asaltos), empatía con
+las sabandijas, empatía salvaje +9 (+5 con bestias mágicas),
+pisada sin rastro, trato con sabandijas, vínculo con el
+compañero
+Dotes Ataque múltiple, Fabricar armas y armaduras mágicas,
+Fabricar constructo, Fabricar objeto maravilloso, Forma
+salvaje adicional*, Lucha a ciegas”, Voluntad de hierro
+Habilidades Artesanía (alquimia) +10, Avistar +5, Concentración
++9, Equilibrio +2, Escuchar +5, Montar +2, Nadar +2, Saber
+(Naturaleza) +12, Saltar -3, Supervivencia +12 (+14 en
+entornos naturales al aire libre), Tasación +0 (+2 alquimia),
+Trato con animales +10
+Posesiones equipo de combate más armadura completa de piel
+de dragón negro +1, escudo de maderaoscura +2, cimitarra +1,
+presea de Sabiduría +2, capa de resistencia +1, anillo de nadar, 5
+ramitas yesqueras, joyas por valor de 1.000 po
+Garras oscuras (de arriba a abajo):
+Jinete de avispa, campeón, soldado y chamán.

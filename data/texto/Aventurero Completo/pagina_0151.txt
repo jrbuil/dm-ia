@@ -1,0 +1,123 @@
+Componentes: V, S Alcance: personal
+Tiempo de lanzamiento: 1 acción Objetivo: tú
+rápida
+Alcance: personal
+Objetivo: tú
+Duración: 1 asalto
+Duración: 1 asalto/nivel (D)
+Tiro de salvación: ver texto
+Resistencia a conjuros: ver texto
+Atacas con un grito que refuerza tu valc
+e intimida a tus enemigos. Como cons:
+Cuerpo a cuerpo, tanto las naturalescomo cuencia deste conjuro, obtienes un boni
+las que noloson,se vuelven fantasmales — de moral de +2a las tiradas de ataque y d
+y Casi transparentes durante un breve daño,ouno de +4 a estas mismas tirada
+tiempo. Mientras golpe incorporal esté — realizadas como parte de una carga.
+en efecto, tus ataques cuerpo a cuerpo Siinflinges daño con un ataque: cuerpi
+se resuelven como si fueran de toque acuerpo, tu enemigo debe tener éxito er
+cuerpo a cuerpo en vez de cuerpo a unTS de Voluntad o queda despavoridc
+cuerpo normales. durante 1 asalto (la resistencia a conjuro:
+se aplica a este efecto). Un oponente que
+consiga superar con éxito un TS contra este
+efecto no puede serafectado de nuevo por
+el mismo lanzamiento de gro de guerra.
+Cuando lanzas este conjuro, tus armas
+GOLPE SEPULCRAL
+Adivinación [bueno]
+Nivel: Clr 1, Pal 1
+Componentes: V, FD
+Tiempo de lanzamiento: 1 acción HIMNO DE ALABANZA
+rápida Evocación [bueno, sónico]
+Alcance: personal Nivel: Brd 3
+Objetivo: tú
+Componentes: V, $
+Duración: 1 asalto
+Tiempo de lanzamiento: 1 acción
+estándar
+Alcance: intermedio (100' + 10/nivel)
+Área: emanación de forma esférica
+Mientras este conjuro esté en efecto, tienes
+una conexión especial con las fuerzas
+de la luz y la energía positiva. Durante 1 con un radio igual al alcance,
+asalto, puedes realizar ataques furtivos centrada en ti
+contra muertos vivientes como si no Duración: 1 asalto/nivel (D)
+fueran inmunes a éstos. Para atacara una — Tiro de salvación: Voluntad niega
+criatura muerta viviente de esta manera, — Resistencia a conjuros: sí
+noobstante, debes cumplircon el resto de
+requisitos para realizar un ataque furtivo.
+Este conjuro sólo se aplica al daño
+por ataque furtivo. No te proporciona
+ninguna capacidad para afectar a los
+muertos vivientes con golpes críticos, ni
+confiere ninguna aptitud especial para
+superar la RD u otras defensas de este
+tipo de criaturas.
+Puedes entonar una inspiradora canción
+llena de vigor que aumenta temporal:
+mente en 2 el nivel de lanzador efectivo
+de todos los lanzadores de conjuros divinos de alineamiento bueno quese hallen
+dentro del alcance. Este incremento no
+confiere acceso a conjuros adicionales,
+pero mejora todos los efectos de conjuros
+que dependan del nivel de lanzador.
+Además, himno de alabanza imita el
+efecto de un sacralizar en lo que respecta
+aexpulsaro reprender muertos vivientes.
+Dentro de suárea, todos los lanzadores de
+conjuros divinos de alineamiento bueno
+ganan un bonificadorsagrado de +42 las
+pruebas de Carisma para expulsar muer-
+GRITO DE GUERRA
+Encantamiento (compulsión)
+[enajenador, sónico]
+Nivel: Brd 4
+Componentes: V, $
+Tiempo de lanzamiento: 1 acción
+rápida
+tos vivientes, y todos los de alineamiento
+maligno sufren un penalizador sagrado
+de -4 a las de Carisma para reprender
+muertos vivientes.
+IMPACTO CRÍTICO
+xr Adivinación
+Nivel: Asn 1, Hcr/Mag 1
+Componentes: V
+e Tiempo de lanzamiento: 1 acción
+S rápida
+Alcance: personal
+> Objetivo: tú
+, Duración: 1 asalto
+Mientras este conjuro esté en efecto,
+tus ataques cuerpo a cuerpo tienen más
+probabilidades de alcanzar un punto vital
+detu enemigo. Siempre que lleves acabo
+un ataque cuerpo a cuerpo contra un
+enemigo flanqueado o al que se le haya
+denegado su bonificador de Destreza,
+infliges 1d6 puntos de daño adicional,
+el rango de amenaza de tu arma se
+dobla (como si estuviera bajo el efecto
+de afiladura) y obtienes un bonificador
+introspectivo de +4 alas tiradas realizadas
+para confirmar golpes críticos. El rango
+de amenaza aumentado que este conjuro
+confiere no se apila con cualquier otro
+efecto que incremente el de tuarma. Las
+criaturas inmunes a los ataques furtivos
+no son vulnerables al daño adicional
+infligido por tus ataques.
+IMPROVISACIÓN
+Transmutación
+Nivel: Brd 5
+Componentes: V, S, M
+Tiempo de lanzamiento: 1 acción
+estándar
+Alcance: personal
+Objetivo:
+Duración: 1 asalto/nivel (D)
+Ganas acceso a una “reserva” de suerte,
+la cual se manifiesta como puntos
+adicionales que puedes utilizar como
+desees para aumentar tus probabilidades
+de éxito en diversas tareas. Esta reserva
+adicional consiste en 2 puntos por nivel

@@ -1,0 +1,109 @@
+Subtipo bueno: por regla general este subtipo sólo se aplica a
+los ajenos originarios de los planos Exteriores de alineamiento
+bueno. La mayoría de las criaturas de este subtipo también
+tienen alineamientos buenos; no obstante, si su alineamiento
+cambiase, retendrían su subtipo. Cualquier efecto que dependa
+del alineamiento afectará a una criatura de este subtipo como si
+fuese buena, sin importar su verdadero alineamiento. La criatura
+también sufrirá los efectos relacionados con su alineamiento
+real. Una criatura con el subtipo bueno superará las reducciones
+de daño de sus enemigos como si sus armas naturales, así como
+cualquiera que empuñe, fuesen de alineamiento bueno (consulta
+Reducción de daño”, más atrás).
+Subtipo caótico: por regla general este subtipo sólo se aplica a
+los ajenos originarios de los planos Exteriores de alineamiento
+caótico. La mayoría de las criaturas de este subtipo también
+tienen alineamientos caóticos; no obstante, si su alineamiento
+cambiase, retendrían su subtipo. Cualquier efecto que dependa
+del alineamiento afectará a una criatura de este subtipo como
+si fuese caótica, sin importar su verdadero alineamiento. La
+criatura también sufrirá los efectos relacionados con su alineamiento real. Una criatura con el subtipo caótico superará las
+reducciones de daño de sus enemigos como si sus armas naturales, así como cualquiera que empuñe, fuesen de alineamiento
+caótico (consulta Reducción de daño”, más atrás).
+Subtipo cambiaformas: un cambiaformas posee la aptitud
+sobrenatural de asumir una o más formas alternativas. Gran
+cantidad de efectos mágicos permiten alguna clase de cambio
+de forma, por lo que no todas las criaturas que puedan cambiar
+de forma pertenecerán a este subtipo.
+Rasgos: un cambiaformas posee los siguientes rasgos (a menos
+que se indique lo contrario en la descripción de la criatura).
+— Competencia con sus armas naturales, con todas las armas
+sencillas y con cualquiera que se mencione en su descripción.
+— Competencia con el tipo de armadura (ligera, intermedia
+o pesada) que aparezca en su descripción, así como con todos
+los tipos más ligeros. Los cambiaformas en cuya descripción no
+figure ninguna armadura no serán competentes con ninguna.
+Los cambiaformas serán competentes con los escudos si lo son
+con algún tipo de armadura.
+Subtipo constructo viviente: un constructo viviente es un
+nuevo subtipo de constructo, un ser creado con consciencia y
+libre albedrío mediante poderosos y complejos encantamientos
+de creación. Los constructos vivientes combinan aspectos tanto
+de los constructos como de las criaturas vivas, como se indica
+a continuación.
+Aspectos: un constructo viviente obtiene sus DG, progresión
+de ataque, TS y puntos de habilidad de la clase que elija.
+Rasgos: un constructo viviente posee los siguientes rasgos (a menos
+que se indique lo contrario en la descripción de la criatura).
+— Al contrario que otros constructos, un constructo viviente
+tiene puntuación de Constitución. Un constructo viviente no
+gana pg adicionales por tamaño como los constructos, pero gana
+(o pierde) pg adicionales debido al bonificador (o penalizador)
+de Constitución, igual que las demás criaturas vivas.
+— Al contrario que otros constructos, un constructo viviente
+no posee visión en la penumbra ni visión en la oscuridad.
+— Al contrario que otros constructos, un constructo viviente
+no es inmune a los efectos enajenadores.
+— Inmunidad al veneno, efectos de sueño, parálisis, enfermedad, náusea, fatiga, agotamiento y consunción de energía.
+— Un constructo viviente no puede curarse el daño de forma
+natural.
+— Al contrario que otros constructos, los constructos vivientes sufren los efectos de los golpes críticos, efectos que requieran
+un TS de Fortaleza, muerte por daño masivo, daño no letal,
+aturdimiento, daño y consunción de característica y efectos de
+muerte o nigromancia.
+— Al contrario que otros constructos, un constructo viviente
+puede emplear acciones de correr.
+—Los constructos vivientes pueden ser afectados por conjuros que tengan por objetivo a constructos. El daño sufrido porun
+constructo viviente se puede curar mediante conjuros de curar
+heridas o reparar daños, por ejemplo, además de ser vulnerable
+al conjuro dañar. Sin embargo, los conjuros de la subescuela de
+curación sólo tienen la mitad de su efecto con un constructo
+viviente.
+— Un constructo viviente reacciona de manera algo distinta
+a otras criaturas cuando queda reducido a 0 pg. Un constructo
+viviente con 0 pg quedará incapacitado, igual que una criatura
+viva; sólo podrá realizar una acción de movimiento o estándar por asalto, pero un esfuerzo intenso no provoca riesgo de
+daños mayores. Cuando sus pg estén entre -1 y -10, el constructo
+viviente quedará inerte. Está inconsciente e indefenso y no
+puede realizar ningún tipo de acción. Sin embargo, un constructo viviente inerte no pierde pg adicionales a menos que
+sufra más daño, igual que una criatura estable.
+— No puede ser resucitado o revivido.
+— No necesita comer, dormir ni respirar, pero aún se puede
+beneficiar de los conjuros y efectos mágicos consumibles, como
+pociones o un festín de los héroes.
+— AA pesar de no necesitar dormir, debe descansar ocho horas
+antes de preparar sus conjuros.
+Subtipo extraplanario: este subtipo se aplicará a una criatura
+cuando esté en un plano distinto al suyo de origen. Una criatura
+que viaje por los planos podría obtener o perder este subtipo a
+medida que vaya pasando de uno a otro. Este libro presupone
+que todos los encuentros con las criaturas aquí descritas tendrán
+lugar en el plano Material, por lo que toda criatura no nativa
+de dicho plano tendrá el subtipo extraplanario (pero lo perdería si estuviese en su plano natal). Cada criatura extraplanaria
+mencionada en este libro posee un plano natal, indicado en
+su descripción. Estos planos están extraídos de la cosmología
+de la Gran rueda del DézD (consulta el Capítulo 5 de la Guía
+del Dungeon Master). Si tu campaña emplea una cosmología
+distinta, deberás asignar otros planos natales a las criaturas
+extraplanarias.
+Las criaturas no clasificadas como extraplanarias son originarias del plano Material, por lo que obtendrían el subtipo
+extraplanario si lo abandonasen. Ninguna criatura obtendrá
+el subtipo extraplanario al hallarse en un plano Transitivo; los
+planos Transitivos de la cosmología de D8zD son el Astral, el
+Etéreo y el de la Sombra.
+Subtipo frío: una criatura con el subtipo frío poseeinmunidad
+al frío. También sufre vulnerabilidad al fuego, lo cual significa
+que sufre la mitad más de daño (+50%) de lo normal frente al
+fuego, independientemente de si se permite un TS o si su salvación tiene éxito.
+Subtipo fuego: una criatura con el subtipo fuego posee inmunidad al fuego. También sufre vulnerabilidad al frío, lo cual
+significa que sufre la mitad más de daño (+50%) de lo normal

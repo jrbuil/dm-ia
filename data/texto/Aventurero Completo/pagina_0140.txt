@@ -1,0 +1,87 @@
+NUEVOS CONJUROS DE DRUIDA
+CONJUROS DE DRUIDA (1. NIVEL)
+Descanso reparador: los receptores se curan al doble de la
+velocidad normal.
+Golpe de enredadera: rápido. Puedes afectar con tu ataque
+furtivo a criaturas vegetales durante 1 asalto.
+Ojo de halcón: aumenta el incremento de distancia en un 50%,
++5 a las pruebas de Avistar.
+CONJUROS DE DRUIDA (22 NIVEL)
+Abrazar lo salvaje: ganas los sentidos de un animal
+durante 10 min/nivel.
+Adiestrar animal: el animal afectado gana 1 truco adicional por
+cada 2 niveles de lanzador
+durante 1 hora/nivel.
+Escalada arbórea: obtienes un
+bonificador de capacidad de
++10 a las pruebas de Trepar
+enárboles y puedes braquiar 7
+a través de bosques.
+Facilitar camino: puedes abrir temporalmente una senda a través
+de cualquier tipo de maleza.
+Favor de la naturaleza: el animal
+tocado obtiene un bonif. de suerte a
+las tiradas de ataque y de daño de >
++1/3 niveles. E
+Llamamiento al saber auditivo: ganas +4 a las
+pruebas de Escuchar, además de sentido ciego o vista ciega
+si tienes 5 o más rangos en Escuchar.
+Llamamiento al saber curativo: si tienes 50 más rangos en
+Sanar, puedes eliminar estados adversos mediante conjuros
+de conjuración (curación).
+Llamamiento al saber estable: obtienes un bonificador
+de +4 a las pruebas de Equilibrio y puedes mantener el
+equilibrio sobre superficies impracticables si tienes 5 o
+más rangos en esa habilidad.
+Postura de dagaconjuro: rápido. Ganas un bonificador
+introspectivo de +2 al ataque y al daño si realizas un ataque
+completo, RD 5 + el nivel del lanzador si luchas a la defensiva, y RD 5/magia si usas la acción de defensa total.
+Toque atormentador: inflinges 1d6 +1/nivel de daño; también infliges daño de ataque furtivo si lo tienes.
+CONJUROS DE DRUIDA (3. NIVEL)
+Bastón enredador: rápido. Un bastón gana agarrón mejorado
+y puede constreñir a los enemigos apresados.
+Volar rápido: rápido. Obtienes velocidad de vuelo de 60'
+durante 1 asalto.
+CONJUROS DE DRUIDA (4.2 NIVEL)
+Mezclarse con los bosques: obtienes un bonificador de
+capacidad de +20 a las pruebas de Esconderse y Moverse
+sigilosamente en un tipo de terreno.
+CONJUROS DE CLÉRIGO (5: NIVEL)
+Capa marina: obtienes contorno borroso, libertad de moviment
+y respiración acuática mientras estás en el agua.
+NUEVOS CONJUROS
+> CONJUROS DE EXPLORADOR
+(e NIVEL)
+S Abrazar lo salvaje: ganas los sentidos de un animal durante 10
+min/nivel.
+Búsqueda instantánea:
+rápido. Realiza una pruebe
+de Buscar con +2 como una
+acción gratuita.
+Disparo concienzudo: tuarma
+a distancia confirma automáticemente los golpes críticos contra enemigos
+predilectos.
+Disparo de francotirador: rápido. No tienes límite ala
+distancia en tu siguiente ataque furtivo.
+Disparo dirigido: rápido. Ignoras los penalizadores por
+distancia con tus ataques a distancia durante 1 asalto.
+Escalada arbórea: obtienes un +10 a las pruebas de Trepar
+en árboles y puedes braquiar a través de bosques.
+Facilitar camino: puedes abrir temporalmente una senda
+a través de cualquier tipo de maleza.
+Golpe de enredadera: rápido. Puedes afectar con tu ataque
+furtivo a criaturas vegetales durante 1 asalto.
+Llamamiento al saber curativo: si tienes 5 0 más rangosen
+Sanar, puedes eliminar estados adversos mediante conjuros
+de conjuración (curación).
+Mente de flecha: inmediato. Amenazas las casillas cercanascon
+tu arco y disparas sin provocar ataques de oportunidad.
+Movimiento acelerado: rápido. Equilibrio, Mov sigilosamente
+o Trepar a velocidad normal sin penalizador a la prueba.
+Ojo de halcón: aumenta el incremento de distancia enun
+50%, +5 a las pruebas de Avistar.
+Sabueso: obtienes un nuevo intento inmediato si fallas une
+prueba de Supervivencia mientras rastreas.
+CONJUROS DE EXPLORADOR (2. NIVEL)
+Acelerar rápido: rápido. Te mueves más deprisa, 4 alos
+ataques, la CA y las salvaciones de Reflejos.

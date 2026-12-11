@@ -1,0 +1,118 @@
+Alineamiento: neutral (normalmente) Características: Fue
+Avance: 9-12 DG (Grande); 13-24 DG (Enorme) Habilidades: Avistar
+O Ajustedenivel: +6 Saber (naturaleza)
+Dotes: Alerta, Viraje |
+Esta criatura tiene el aspecto de una aglomeración de hojas y plantas trepadoras Entorno: bosques ter
+con una forma, por lo general, humana. Tiene un cuerpo rechoncho con brazos Organización: solita,
+¿alargados y viscosos y no parece que tenga cabeza. Valor de desafío: 3
+) L Tesoro: ninguno
+¡La broza movediza (también llamada masa bamboleante) parece un Alineamiento: neutr
+¿montón de vegetación en descomposición. En realidad, se trata de una Avance: 5-8 DG (Grar
+¿planta carnívora inteligente.
+¡El cerebro y los órganos sensoriales de una broza movediza se encuen-
+¿tran en la parte superior de su cuerpo.
+Ajuste de nivel: +2 (
+Los búhos o lechuzas ¿
+En su entorno natural, la broza movediza es casi totalmente invisible capacidad para cazar y
+| y silenciosa, y a menudo coge desprevenidos a sus oponentes, Puede aunque desconfiados pi
+permanecer parcialmente sumergida en un cenagal poco profundo, espe- Atacan a las criatur
+| zando pacientemente a que alguna criatura se adentre en él. Esta criatura llas que intentan asalt:
+¿también se mueve con facilidad a través del agua, y es conocida por entrar venden a buen precio
+“+ sigilosamente de noche en los campamentos de los viajeros confiados, pueden ser domados y
+1 Los aventureros cuentan historias acerca de brozas movedizas trasla- Un búbo gigante típi
+1 dándose durante intensas tormentas eléctricas sin preocuparse demasiado de hasta 20 y sólo se dif
+porlos impactos directos de relámpagos.
+El cuerpo de esta criatura tiene una circunferencia de 8, y mide unos 6'
+dealto cuando está erguida. Una broza movediza pesa unas 3.800 lb. COMBATE
+El búho gigante ataca pl
+COMBATE
+¡La broza movediza golpea o constriñe a sus
+¡Oponentes con dos enormes apéndices
+¡parecidos a brazos.
+. Agarrón mejorado (Ex): para uti- A Búbo gigante A
+¡lizar esta aptitud, la broza debe acertar XA :
+¡con sus dos ataques de brazo. Entonces — *
+¿puede intentar efectuar una presa como > N
+¡acción gratuita sin provocar un ataque ,
+de oportunidad. Si tiene éxito en la 1
+prueba de presa resultante inmovilizará
+asu oponente y podrá constreñir.
+Constreñir (Ex): una broza movediza
+inflige 2d6+7 puntos de daño con una ==
+prueba con éxito de Presa, =
+Inmunidad a la electricidad (Ex): la broza EE
+movediza no sufre daño por electricidad. En su =
+lugar, todo ataque eléctrico (como contacto electrizante o rayo
+telampagueante) lanzado contra esta criatura le otorgará 1d4 puntos
+de Constitución temporales, que perderá a razón de 1 por hora.
+Habilidades: una broza movediza posee un bonificador racial de
+++a las pruebas de Esconderse, Escuchar y Moverse sigilosamente. :
+"Además, obtiene un bonificador de +12 a las pruebas de Escon-
+¿derse cuando se encuentra en una zona pantanosa o boscosa.
+Los búhos gigantes
+Bestia mágica Grande
+Iniciativa: +3
+Velocidad: 10' (2 casillas), Vl 70' (regular)
+toque 12, desprevenido 12
+Ataque base/Presa: +4/+12
+¡Ataque completo: 2 garras +7 c/c
+| lacio mordisco +2 c/c (1d8+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+¡Cualidades especiales: visión superior en la
+penumbra
+Salvaciones: Fort +5, Ref +7, Vol +3
++10, Escuchar +17, Moverse sigilosamente +8"
+Orusco
+nplados
+io, pareja o compañía (3-5)
+al bueno (normalmente)
+llegado)
+igantes son aves nocturnas de presa, temidas por su
+atacar prácticamente en silencio, Son inteligentes y,
+Y naturaleza, a veces se asocian con criaturas buenas,
+15 que parecen una amenaza, especialmente aquewr su nido para coger los huevos o las crías, que se
+en muchas zonas civilizadas. Los búhos jóvenes
+convertidos en monturas aéreas apreciadas.
+co mide unos 9 de alto, tiene una envergadura de alas
+rencia de sus primos más pequeños en el tamaño.
+hablan común y silvano.
+aneando silenciosamente sólo unos pies por encima
+de su presa y lanzándose en picado para
+golpearla cuando está
+' directamente sobre ella,
+CAS Normalmente, un búho
+y gigante solitario estará cazando
+y patrullando en las cercanías de
+/ su nido e ignorará, por regla general,
+a las criaturas que no parezcan una
+amenaza. Una pareja combatirá unida,
+luchando hasta la muerte para defender
+sus nidos o crías. Algunas veces, varias de
+estas criaturas operan como una compañía
+para conseguir un propósito específico,
+como expulsar a un grupo de humanoides
+malignos.
+Visión superior en la penumbra (Ex): un búho gigante puede
+ver cinco veces más lejos que un
+humano con luz débil.
+Habilidades: los búhos gigantes
+e He poseen un bonificador racial de +8
+a las pruebas de Escuchar y de +4 a las
+de Ayistar. “Cuando vuelan, obtienen un
+bonificador de +8 a las pruebas de Moverse
+sigilosamente.
+E CÓMO DOMAR A UN
+BÚHO GIGANTE
+Aunque sea una criatura inteligente,
+n búho gigante necesita ser domado antes de
+evar a un jinete al combate, Para poder domarlo,
+debe tener una actitud amistosa hacia su domador, lo que se conseguirá mediante una prueba
+., con éxito de Diplomacia. Domar a un búho
+i gigante amistoso requiere seis semanas
+trabajo y una prueba de Trato con animales
+con CD 25. Para poder montar a una de estas
+criaturas se necesita una silla de montar exótica.
+búho gigante puede luchar cuando lleva a un
+¡nete, pero este último no podrá atacar si no tiene
+éxito en una prueba de Montar.

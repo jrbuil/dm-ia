@@ -1,0 +1,117 @@
+bertura a las criaturas Medianas o mayores. Las criaturas más pequeñas a,
+tienen cobertura mejorada (bonificador +8 a la CA, bonificador +4 en las tiradas de Reflejos). S
+Las criaturas Medianas o mayores pueden agazaparse cc como una acción de movimiento para obtener esta cobertura mejorada. Las criaturas con cobertura mejorada tienen un penaliza-
+¡dor=10 en los ataques contra criaturas que no estén en el agua.
+Las casillas de estanque profundo suelen estar agrupadas y
+lrodesdas por un anillo de casillas de estanque poco profundo.
+¡Tanto los estanques poco profundos como los profun- k
+¡dos imponen un penalizador de circunstancia —2 en las
+pruebas de Moverse sigilosamente,
+¿Estanques especiales: sea por un accidente o por designio, los
+estanques pueden ser mejorados mágicamente. En alguna ocasión un estanque o.una fuente gana la aptitud de lanzar magia
+beneficiosa a quien bebe de él (curación, modificación de pun-
+¡tuaciones de característica, transmutación o incluso cosas espec-
+¡taculares como un deseo). La mayoría de las veces, sin embargo,
+lun estanque encantado suele maldecir a quien bebe de él cau-
+Isándole una pérdida grave de salud, un polimorfar no deseado o
+alguna aflicción de importancia. En general, el agua de un estanque mágico pierde su poder si se saca fuera de él durante Un estanque con una fuente tenebrosa
+más de una hora, más o menos. L
+Muchos estanques tienen fuentes y, ocasionalmente, éstas sólo son de- Piedras o 1
+corativas, pero pueden ser el foco de una trampa o de las habilidades má- una habitación
+gicas del estanque. tando que esca
+¡La mayoría de los estanques están hechos de agua, pero todo es posible en baje azonas m:
+lun dungeon; pueden contener sustancias desagradables como sangre, vene- ¿das las paredes
+Ino, aceite o magma, e incluso si un estanque contiene agua, puede ser agua ¿controladas po
+bendita, agua salada o agua contaminada con una enfermedad (ver pág. 292 proyectarse fu
+¡para algunas enfermedades posibles). A a una habitación
+TABLA 3-11: RASGOS Y MOBILIARIO 32 Cortina
+PRINCIPALES al 33 Cuadra o redil
+d%  Mueblefrasgo 334 Cúpula d
+01 Agujero L 135 Doncella de hierro
+02 Agujero (de una explosión) O! 136 Diván... he
+03 Alero | 37. Escalera de mano
+04 Alfombra + : 138 Escalones mul
+05 Altar 39  Escombros
+107 Animal disecado 41 Estanque
+103.._._Aplique z 42 Estantería
+109 Arco 43 Estatua
+110 Área inundada 44 Estatua (caída)
+¡11 Armario 45 Estufa
+2. Armero 46 Forja
+13 Aspillera o saetera (en los muros) /techo 47 Fuente
+aspillerado (en el techo) 48 Fuste
+4 Balcón 49 Gong
+5 Banco 50  Grieta
+6 Banco de trabajo E 51 Grilletes
+17 Barril 52  Guardarropa.
+118 Barrotes an, 53 Hogar
+119 Baúl 54 Hornacina
+120 Biombo 55 Horno
+2 Brasero 56 Hoya
+12 Cabgstrante 57 Hoyo'o foso (poco profundo)
+2 Caja Í 58 Hueco escondido
+24  Cajonera. 59 Idolo
+25 Caldero 60 Jaula
+26 Cama _- 61 Lámpara de araña
+17 Capazo 62 Librería
+218 Cascotes 63 Mesa (grande)
+29 Cofre 64 Mesa (pequeña)
+30. Colgador.. 65 Mirilla
+31. Corral | ¿66 Mobiliario (roto)
+=s: en lugar de las escaleras, o además de ellas, los elevadores ;
+(esencialmente algo más grandes que los montacargas que sir- |
+y Yen para subir y bajar comida entre diferentes niveles) son |
+usados por los habitantes de un dungeon para ir de un nivel |
+tro, Estos elevadores pueden ser mecánicos (con mecanismos
+le ruedas dentadas, poleas y tornos) o mágicos (como un conjuro de levitar lanzado sobre una superficie plana movible). Un
+elevador mecánico puede ser una pequeña plataforma que sólo puede contener a un personaje cada vez, o tan grande co- /
+mo una habitación entera que sube y baja. Un constructor 4
+cauto puede diseñar una habitación en forma de elevador que |
+se mueya arriba o abajo sin que sus ocupantes. se enteren, con
+el fin de precipitarlos a una trampa, o una que parezca que se
+ha movido cuando en realidad sigue en el mismo sitio. /
+Un elevador típico asciende o. desciende 10' por.asalto |
+al comienzo del turno del operador (oa cuenta de iniciativa 0 si está en marcha, sin importar cuántas criaturas estén sobre él) Los elevadores pueden estar cubiertos, pue- /
+den tener barandillas o paredes bajas, o sencillamente,
+pueden ser traicioneras plataformas flotantes.
+Escaleras de mano: sean sueltas o peldaños colocados en la pared, una escalera de mano requiere una prueade Trepar de CD.O para subir o bajar por ella.
+aredes móviles: pueden cortar el acceso a un pasadizo o a
+, atrapando a los ayentureros en un.callejón sin salida o evipen al exterior. Las paredes móviles pueden obligara que se
+ás peligrosas o evitar que se entre en áreas especiales. No to-/
+móviles tienen que tener trampas y, por ejemplo, piedras.
+r placas a presión, contrapesos o una palanca secreta pueden ]
+ra de la pared y convertirse en una escalera que lleve hacia |
+Secreta. ,
+l 167. Montón de basura
+! 168 Montón de estiércol
+69 Mosaico
+70. Pared derrumbada
+71 Pasarela
+72 Pedestal
+73 Pesebre
+74 Picota
+175 Piedras caídas
+177 Pila de heno
+78 Pilar
+79 Pileta
+80 Pinturas
+81 Plataforma
+82 Potro
+83 Pozo
+$4. Puerta (rota) ]
+85 Rampa )
+86 Rastrillo
+87 Relieve
+88 Rueca
+89 Santuario
+90 Silla
+91 Símbolo maligno
+92 Taburete
+93 Talla
+94 Tapiz
+95 Techo semiderruido
+96 Telar
+97 Tina
+98  Tobogán
+99 Trípode
+100 Trono

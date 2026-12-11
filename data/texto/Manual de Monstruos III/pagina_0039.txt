@@ -1,0 +1,106 @@
+BLASFEMIA VIVIENTE
+Cieno Enorme (maligno)
+Iniciativa: +2
+Velocidad: 20' (4 casillas)
+CA: 17 (tamaño —2, Destreza +2, desvío +5), toqu
+desprevenido 15
+Ataque base/Presa: +9/+20
+Ataque: golpetazo +10 c/c (1d8+4 más efectos d
+Ataque completo: golpetazo +10 c/c (1d8+4 mí
+conjuro)
+Frente/Alcance: 15/10'
+Ataques especiales: blasfemia, envolver
+Cualidades especiales: rasgos de cieno, RC 23
+vista ciega 60'
+Tiros de salvación: Fort +14, Ref +13, Vol +13
+Características: Fue 17, Des 14, Con 17, Int=, S
+Habilidades: —
+Dotes: —
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 13
+Tesoro: no
+Alineamiento: siempre neutral maligno
+Avance: —
+Ajuste de nivel: —
+Una columna de completa oscuridad de 15'
+altura, similar a un obelisco, se arrastra hacia t:
+Su lado oscuro refleja con perversidad imágenes
+distorsionadas del entorno.
+Una blasfemia viviente permanece como u1
+prueba de las hazañas oscuras hechas en nombre
+mal. Antaño un simple conjuro de blasfemia lanz
+por un clérigo maligno, la blasfemia viviente ab
+es una criatura terriblemente maligna. No t
+ningún propósito en la vida y sólo busca la dest:
+ción de otras criaturas a las que se encuentra.
+Combate
+Una blasfemia viviente ataca golpeando a su presa
+con su cuerpo y envolviendo sus enemigos.
+Blasfemia (Sb): una criatura no maligna
+impactada por el ataque de golpetazo de
+una blasfemia viviente sufre ciertos efectos dependiendo de cuantos DG posea,
+como se muestra en la tabla siguiente.
+No sólo eso, una criatura extraplanaria
+no maligna golpeada o envuelta debe
+realizar con éxito un TS de Voluntad
+CD 20 con una penalización de -4 ó será
+enviada de vuelta a su plano natal y no
+podrá regresar en 24 horas. La CD de la
+salvación se basa en el Carisma.
+DG del objetivo Efecto
+13 Atontado -
+9-12 Debilitado
+4-8 Paralizado
+<3 Muerto
+Atontado: la criatura no podrá realizar acciones durante 1
+asalto, aunque se defiende con normalidad.
+Debilitado: la puntuación de Fuerza de la criatura se reduce en
+2d6 puntos durante 2d4 asaltos.
+Paralizado: la criatura queda paralizada e indefensa durdinte
+Muerto: una criatura viva muere. Los muertos vivientes son
+destruidos.
+2l conjuro) Los efectos son acumulativos y concurrentes.
+s efectos del Envolver (Ex): una blasfemia viviente puede echarse encima
+de las criaturas que se encuentren en su casilla como una acción
+estándar. No puede realizar su ataque de golpetazo en.los asaltos en
+que envuelva a un oponente. La blasfemia viviente solamente tiene
+, RD 10/magia, que ponerse sobre sus enemigos, afectando a cuantos pueda con su
+movimiento. Los oponentes podrán efectuar ataques de oportunidad contra la blasfemia viviente, pero, en tal caso, no tendrán dereab 14, Car 17 cho a realizar un TS. Los que no efectúen ataques de oportunidad
+tendrán que realizar un TS de Reflejos (CD 20) o serán envueltos.
+Con un éxito, serán empujados hacia atrás o hacia un lado (a elección
+del propio oponente) a medida que el conjuro viviente avance. Las
+criaturas envueltas están sujetas al efecto de conjuro de la blasfemia
+viviente cada asalto durante el turno de la blasfemia viviente y se
+consideran apresadas y atrapadas dentro de su cuerpo.
+Máxima viviente
+El cubo de cieno gris y liso se desliza directamente hacia ti. Cada
+lado mide 15” de ancho y sus ángulos perfectos contradicen su
+de forma gelatinosa.
+Una máxima viviente tiene las mismas estadísticas y características que una blasfemia viviente, pero lugar del descriptor maligno tiene el descriptor legal y sólo afecta a
+12 criaturas no legales.
+DG del objetivo Efecto
+13 Ensordecido
+9-12 Ralentizado
+4-8 Paralizado
+<3 Muerto
+Ensordecido: la criatura queda
+ensordecida durante 1d4 asaltos.
+Ralentizado: la criatura queda
+ralentizada, igual que el conjuro
+ralentizar, durante 2d4 asaltos.
+Paralizado: la criatura queda
+paralizada e indefensa durante
+1d10 minutos.
+Muerto: una criatura viva muere.
+Los muertos vivientes son destruidos.
+Los efectos son acumulativos y
+concurrentes.
+Palabra del caos viviente
+Una columna de gelatina vagamente
+cilíndrica, de una altura gigantesca, se
+tambalea ante ti. Transparente en su
+mayor parte, letras de varios alfabetos aparecen aleatoriamente
+en su cuerpo y desaparecen en
+la nada.
+Blasfemia viviente

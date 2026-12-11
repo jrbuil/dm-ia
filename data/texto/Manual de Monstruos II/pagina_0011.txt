@@ -1,0 +1,115 @@
+que puede cubrir.en una acción de movimiento). Si la criarura
+tiene otras formas de desplazamiento, éstas figurarán tras el epi
+grafe principal. Salvo que se indique lo contrario, estas modali
+dades de movimiento son naturales, no mágicas. Estas formas de
+desplazamiento especiales se detallan a continuación,
+Excavar [Ecl: la criatura puede hacer túneles en la tierra, pero no a
+través de la roca, a menos que se especifique en el texto descriptivo. Estas criaturas no pueden utilizar la acción de correr mientras excavan.
+Nadar [Nd]: las criaturas con velocidad de nado pueden desplazarse por el agua a esa velocidad sin realizar pruebas de Nadar
+1 incluido en su modifica
+Reciben un bonificador racial de +8
+dor de Nadar) en todas las pruebas de Nadar para realizaracciones
+especiales o evitar peligros. Siempre pueden elegir 10, incluso si
+están nadando a toda prisa o siendo amenazadas mientras nadan.
+Estas criaturas pueden utilizar la acción de correr mientras nadan,
+siempre que estén nadando en línea recta,
+Trepar [Te]: las criaturas que tengan una velocidad trepando
+poseen Trepar como habilidad clásea, y reciben un bonificador
+racial de +8 (ya incluido en su modificador de Trepar) en todas
+las pruebas de esta habilidad. Aun así, deben realizar una prueba
+de Trepar siempre que tengan que escalar una pared o pendiente
+con una CD superior a 0, pero siempre pueden elegir 10 (ver
+Pruebas sin tirada', en el capitulo 4 del Manual del jugador), aun
+que estén escalando a toda prisa o siendo amenazadas mientras
+lo hacen. La criatura se mueve a la velocidad indicada cuando
+trepa. Si opta por una escalada acelerada (ver Trepar”, en el capia, más adelante) se moverá
+tulo 9 del Manual del jugador, y “E
+al doble de la velocidad indicada (o a su velocidad terrestre nor
+mal, la que sea menor) y deberá realizar una sola prueba de Treparcon un penalizador de —S. Estas criaturas no pueden utilizar
+su acción de correr mientras trepan. Mantienen su bonificador
+de Destreza a la CA (si lo tienen) cuando trepan, y sus oponentes
+no reciben ningún bonificado: especial a sus ataques por ello,
+Volar [VI]: la criatura puede volar a la velocidad indicada,
+siempre que no lleve más que una carga ligera (ver Carga transportable', en el capítulo 9 del Manual del jugador, y Fuerza, más
+adelante), La velocidad de vuelo incluye siempre una nota entre
+paréntesis indicando la capacidad de maniobra de la criatura
+Perfecta: la criatura puede realizar prácticamente cualquier ma
+niobra aérea que desee. Se mueve por el aire tan bien como un
+humano sobre suelo liso.
+Buena:
+1 crafira es muy agil en el aire, Y vuela tan bien como
+tuna mosca común o un colibrí, si bien no puede cambiar de dirección tan fácilmente como las que poseen maniobrabilidad perfecta.
+Regular: la criarura puede volar tan hábilmente como un pája
+ro pequeño
+Mala: la criatura vuela tan bien como un pájaro de gran tamaño,
+Torpe: la criatura apenas puede volar.
+Las criaturas voladoras pueden realizar ataques en picado. Este tipo
+des
+2que funciona como una carga, pero la criatura que lo realiza debe desplazarse un mínimo de 30, Sólo podrá atacar con las garras, peéstas infligirán el doble de daño. Estas criaturas pueden usar la acción de correr muentras vuelan, siempre que lo hagan en línoa recta,
+Para obtener mas información, ver Movimiento aéreo táctico,
+enel capitulo 3 de la Guía del Duscron MAsTER.
+CLASE DE ARMADURA
+Esta linea indice
+la CA de la criatura en combate normal, e in
+lores que
+clye, entre parentesis, una mencion Ge 105 madif
+treza y armadura
+contribuven a ella (habitualmente: tamaño, |
+natural), También se indican la CA de la criatura frente a los ata
+ques de toque y cuando está desprevenida
+El bonil icador de armadura natural de una cnatura depende del
+material con el que esté cubierto su cuerpo: si su piel es semejante
+le un humano, enano, o elfo, no recibe bonificador de armadu
+ra natural: si su piel es gruesa o está cubierta de pelo, recibe un bonificador que varía entre 41 (como el gt imalkin) y +3 (como el si
+mio san
+un bonif
+mo) «1 posee una piel exa pcionalmente dura recibirá
+lor de 44 (como el loxoj o superior. Algunas criaturas,
+como 21 OTTO!
+inchud: 3, poseen un bonificador de armadu a na
+tural muy alto (+10 en este caso) debido a su fuerte y rigido exoes:
+queleto. En otras criaturas, como el vaporigu, este bonificador (+11
+en este Cí
+0) indica que la criatura poste 11 cuerpo maleable y
+amorfo, en el que resulta dificil impactar con efectividad
+Las escamas d ecu de dgon le proporcionan tn bonitl o
+armadura natural que suele Ser+5 046 para una cría, Y qué pue
+de llegar a +38 6 239 en una gran sierpe. Para obtener más deta:
+lles, ver el epigrale correspondiente 5 drapones.
+Ataques
+Esta línea indica todos los ataques fisicos de las criaturas, ya sea con al
+mas naturales o manuficruradas Si la cñatura puede hacer varios ata:
+ques (
+1 sea usando la misma forma de ataque varias veces, o diferentes
+formas de ataque), aquí se indican también sus bonificadores de ata
+que. Estos bonificadores incluyen todos los modificadores aplicables.
+secuencia d : ataque: muchas Ha ca 1alacar de más
+is puede
+de una torma, o con diferentes combinaciones de armas.
+diferentes secuencias en el apartado de Ataque están separadas por
+0, Se indica una secuenc a modalidad de
+ataque. Las
+comas: por ejemplo, enele pigrafe de Ataque del roc del caos Í gu
+ataques de garra y el mordisco componen una secuencia de ataque, y los dos araques de aletazo, otra. Una ceriatura con varias secuencias de ataque no puede Usar Mas de Lina de pu las enun asalto.
+Unasecuencia de ataque puecie incluir tun ataque con tin arma
+manutacrurada ademas de un ataque con arma arural
+atras, lentaculós y del
+Armas naturales: incluyen dientes,
+El epígrafe indica el número de ataques y el tipo de arma (2 garras,
+por ejemplo), el bonificador de ataque y la forma de ataque "c/c", es
+decir, cue rpo a cuerpo, o "dl
+ancia'). La primera de la lista corresponde ra principal de la criatura, e incluye el bonificador de ata
+que con sus modificadores de tamaño, Fuerza, Destreza, la dote de
+Soltura con un arma, o cualquier otra. cosa que afecte al bonificad
+El de
+sufren un penalizador de ataque de —5, no importa cuántos atá-
+=sto de las armas (si existen) se con
+ndarias y
+ques secundarios tenga la criatura. Las criaturas que posean la
+dote Ataque múltiple (ver Dotes de las criaturas', más adelante)
+sólo sufri
+1 un penalizador de —2 en sus ataques secundarios,
+redil
+Todo lo anterior presupone que la criaro aun
+completo (ver Acciones de ataque, en el « apírulo 8 del Manual del
+jugador) y que emplea todas sus armas naturales, Si en lugar de eso

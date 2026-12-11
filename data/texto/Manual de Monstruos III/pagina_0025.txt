@@ -1,0 +1,107 @@
+El guerrero cambiante que se presenta continuación tiene las
+siguientes características cuando cambia: Pr +3; Atq.+3c/c(1d8+2/3,
+hacha de batalla) o +2 a distancia (1d6+2, hacha arrojadiza); Atq. completo +3 c/c (1d8+2/x3, hacha de batalla) y -2 c/c (1d6+1, mordisco); o
++2 a distancia (1d6+2, hacha arrojadiza); Fue 15; Trepar +3, Saltar +3.
+Rasgos raciales del cambiante (Ex): todos los cambiantes
+tienen los siguientes rasgos raciales.
+— Destreza +2, Inteligencia -1, Carisma -2.
+— Tamaño Mediano.
+— Velocidad táctica terrestre del cambiante 30:
+— Visión en la penumbra.
+— Bonificador racial +2 a las pruebas de Equilibrio, Trepar y
+Saltar.
+— Idiomas automáticos: común. Idiomas adicionales: élfico, gnomo, mediano y silvano.
+— Clase predilecta: explorador.
+El guerrero cambiante descrito aquí tiene
+las siguientes puntuaciones de característica antes de los ajustes raciales: Fue 13,
+RASGOS DE
+CAMBIANTE
+Cadacambiante tiene un rasgo especial entre
+los que aparecen descritos a continuación.
+Pelaje bestial (Sb): cuando cambia, un
+cambiante con pelaje bestial tiene un bonificador +2 a su Constitución y una armadura
+natural que le proporciona un +2 a su CA.
+Trepamuros (Sb): cuando cambia, un cambiante trepamuros o tiene un bonificador +2 a su
+Destreza y gana un movimiento de 20' trepando.
+Amplias zancadas (Sb): cuando cambia, un
+cambiante con amplias zancadas tiene un
+bonificador +2 a su Destreza y un bonificador de +10' a su velocidad base terrestre. pS
+Colmillos largos (Sb): cuando cambia, un ad
+cambiante con colmillos largos tiene un bonificador +2 a la
+Fuerza y le crecen colmillos que pueden ser utilizados como arma
+natural, la cual inflige 1d6 puntos de daño (además de un +1
+adicional por cada cuatro niveles que posea el personaje) con Cam
+cada mordisco con éxito. No podrá atacar más de una vez por
+asalto con estos colmillos, incluso aunque tenga un ataque base quee
+permita realizar ataques múltiples. Podrá emplear el mordisco como
+ataque secundario (con un —S al ataque) mientras empuña un arma.
+Garras afiladas (Sb): cuando cambia, un cambiante con
+garras afiladas tiene un bonificador +2 a su Fuerza y le crecen
+garras que podrá utilizar como arma natural. Estas garras causan
+1d4 puntos de daño (además de un +1 adicional por cada cuatro
+niveles que posea el personaje). Puede atacar con una garra como
+acción estándar o con las 2 como acción de ataque completo
+(como arma natural principal). No puede atacar más de una vez
+por asalto con cada garra, ni siquiera si su ataque base le permite
+realizar ataques múltiples. Puede atacar con una garra como si
+llevase un arma ligera en la mano torpe mientras empuña otro
+arma en la mano principal, pero todos sus ataques de se asalto
+sufren un penalizador -2.
+Cazador salvaje (Sb): cuando cambia, un cambiante cazador
+salvaje tiene un bonificador +2 a su Constitución y la actitud de
+olfato. Esta aptitud permite al cambiante detectar a los enemigos
+próximos, encontrar enemigos ocultos y rastrear mediante el
+empleo de su olfato. Un cambiante cazador salvaje puede identificar olores familiares con la misma facilidad con que un humano
+reconoce una escena conocida.
+Un cambiante cazador salvaje puede detectar a los rivales'a 30'
+mediante su olfato. Si el rival está contra el viento, este alcance
+aumentará a 60) si está a favor del viento del alcance se,reduce
+a 15. Los aromas fuertes, como el humo o la basura podrida,
+pueden detectarse al doble del alcance indicado anteriormente.
+Los aromas abrumadores, como el de una mofeta o el hedór de un
+troglodita, pueden ser detectados al triple del alcance. Los olores
+más fuertes tapan a los más débiles, por lo que veces se pueden
+emplear para anular o entorpecer este rasgos de los cambiantes.
+Cuando un cambiante cazador salvaje detectar un olor,no sabe
+la ubicación exacta de la fuente, sólo su presencia en algún lugar
+dentro del alcance. El cambiante puede emplear una acción de
+movimiento para discernir la dirección de la fuente. Cuando
+el cambiante entra en un radio de 5' de la fuente del olor,
+puede precisar con exactitud su ubicación.
+Cuando cambia, un cambiante cazadof salvaje
+que posea la dote Rastrear puede seguir rastros
+por medio de su olfato, realizando pruebas de
+Supervivencia para encontrarlos o seguirlos. La CD habitual para un rastro fresco es
+10 (sin importar la superficie sobre la cual
+se encuentre el aroma). Esta CD aumenta o
+disminuye dependiendo de la intensidad del
+aroma de la presa, el número de criaturas que
+lo estén produciendo y el tiempo que tenga el
+olor. Por cada hora que el rastro se “enfríe” la
+CD aumenta en 2 puntos. Por lo demás,
+esta aptitud sigue las mismas reglas que
+la dote Rastrear. Los cambiantes que
+rastrean por medio de su olfato ignoran
+los efectos de las condiciones de la superficie de
+terreno y la mala visibilidad.
+Aún sin haber cambiado, un cambiante
+cazador salvaje tiene un bonificador +2 a
+sus pruebas de Supervivencia debido a los
+efectos residuales de su aptitud olfativa.
+biene LASOCIEDAD
+DE LOS CAMBIANTES
+Los cambiantes normalmente viven entre los humanos, elfos
+o criaturas silvanas, no en asentamientos propios. Prefieren las
+zonas rurales y salvajes, aunque un número significativo de
+ellos viven en las barriadas marginales de las ciudades humanas,
+agrupándose juntos a menudo en bandas criminales. Muchos
+cambiantes se ganan la vida como tramperos, cazadores, pescadores, rastreadores, guías y batidores militares.
+Los cambiantes normalmente se congregan en grupos familiares. Estos grupos incluyen aproximadamente un 30% de no combatientes, principalmente niños. Unos pocos ancianos gobiernan
+el grupo, bajo el liderazgo de un jefe que suele ser el miembro
+más anciano del grupo. Algunos cambiantes son solitarios, ya que
+prefieren las soledad de las tierras salvajes a la sociedad humana o
+incluso a la compañía de los que su propia raza.
+La mayoría de los cambiantes sienten una inclinación hacia
+la religión druídica más que venerar a una deidad específica.
+Creen en el poder divino de la misma tierra, los elementos y las
+criaturas de la tierra.

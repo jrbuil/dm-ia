@@ -7,20 +7,6 @@ __pycache__/
 
 # Material con derechos de autor y contenido derivado
 data/pdfs/
-data/texto/
-data/reglas_clave/
-data/indice.db
-data/monstruos/
-data/imagenes/
-data/campana*.md
-data/campana_notas/
-data/aventura/pasos/
-data/aventura/zonas/
-data/aventura/premisa.md
-data/aventura/ambientacion_p*.md
-data/aventura/reglas_p*.md
-data/aventura/indice.json
-data/aventura/titulos_libro.txt
 
 # Partidas guardadas
 saves/partida*.json

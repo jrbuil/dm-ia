@@ -1,0 +1,71 @@
+Terreno/Clima: terrestre o subterráneo/cualquiera
+Organización: solitario, pareja o compañía (3-5)
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 6-10 DG (Mediano), 11-15 DG (Grande)
+Un guardia aterrador parece un muerto viviente con armadura,
+que aún lleva las armas y escudo que llevara en vida. En realidad,
+es una armadura animada, no muy diferente de un góler. Los
+que crean guardias aterradores suelen hacerlo para tener guardianes para sus fortalezas: guardianes que nunca pueden ser sobornados, v sólo rara vez engañados.
+Un guardia aterrador obedece órdenes simples de su creador,
+pero éstas están limitadas a uno o dos conceptos rudimentarios.
+incluyen: “Quédate en esta habitación y ataca
+Las órdenes típic
+a todo el que entre excepto a mí” o “Mata a todo el que abra este
+cofre, a menos que yo te diga lo contrario”,
+El guardia aterrador no habla, pero entiende órdenes en el
+idioma de su creador.
+COMBATE
+Los guardias aterradores atacan mecánicamente con sus armas.
+En combare, son directos y poco sutiles.
+Rasgos de constructo: el guardia aterrador es inmune a los
+efectos enajenadores, de dormir, muerte y nigrománticos, asi co
+mo a los venenos, la parálisis, el aturdimiento y la enfermedad;
+a cualquier efecto que requiera una salvación de Fortaleza, a me
+nos que el efecto también funcione en objetos, No puede resulte
+afectado por golpes críticos, daño atenuado, daño de caracteris
+ca, consunciones de caracteristica o energía, o muerte por dañs
+masivo. No puede curarse por si mismo, si bien puede ser sanado
+mediante la reparación, No puede ser revivido o resucitado, Un
+guardia aterrador posee visión en la oscuridad hasta 60'
+Se puede construir un guardia aterradora partir de cualquier a
+madura pesada de gran calidad. Un guardia aterrador de tamaío
+Mediano podrá empuñar cualquier arma marcial Medianao
+Grande, Uno Grande podrá empuñar cualquier arma mar
+Grande o Enorme.
+Crear un guardia aterrador cuesta 40.000 po. Esta cantidad ir
+cluye el coste de una armadura pesada de gran calidad y, si se de
+sea, de un escudo de gran calidad, Se necesita también uni
+ma marcial, aunque no tiene por qué ser de gran calidad
+Montar el cuerpo requiere una tirada con éxito de Ant
+(fabricación de armaduras) con CD 25.
+El creador debe ser, al menos, de 15; nivel, y capazde
+lanzar conjuros arcanos. La realización del ritual conse
+me 800 PX del creador y requiere los conjuros elabonr
+geaslempeño y polumorfar cualquier cosa,
+Constructo Grande
+Dados de golpe: 17d10 (93pg)
+Iniciativa: +1
+Velocidad: 30'
+CA: 28 —1 tamaño, +1 Des, +18 narural), toque 10, desprevenido Y
+Ataques: golpetazo +18/+13/+8 c/c
+Daño: golpetazo 2d8+10 más golpe aturdidor
+Frente/Alcance: 5 x 5/10
+Ataques especiales: conjuros rúnicos, golpe aturdidor
+Cualidades especiales: rasgos constructo, RD 30/+3, curación
+rápida 10, encontrar al amo, guardia, escudar al amo, teleportar
+sn error
+Salvaciones: Fort +5, Ref +6, Vol 45
+Características: Fue 24, Des 13, Con—, Int—, Sab 11, Car 1
+Terreno/Clima: terrestre o subterráneo/cualquiera
+Organización: solitario
+Valor de desafío: 10
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 18-25 DG (Grande); 26-51 DG (Enorme)
+Los guardianes rúnicos son constructos parecidos a los guardianes
+escudo (ver Manual de monstruos), pero con unas aptitudes magic
+y fisicas muy superiores. Los guardianes rúnicos son especialmen:
+te célebres entre los enanos y los gigantes, aunque los lanzador
+de conjuros de todas las razas los encuentran muy útiles,

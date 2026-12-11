@@ -1,0 +1,99 @@
+Gigante de la escarcha
+| Gigante Grande (frío)
+Iniciativa: 1
+Velocidad: 40' (8 casillas)
+CA: 21 (1 tamaño, —1 Des, +9 natural, +4 camisote de
+| toque 8, desprevenido 21
+Ataque base/Presa: +10/+23
+Ataque: gran hacha Enorme +18 c/c (3d6+13/x3) o golpet
+Ataque completo: gran hacha Enorme +18/+13 c/c (3d6+13/x3) o
+L 2 golpetazos +18 c/c (1d4+9) o roca +9 a distancia
+Espacio/Alcance: 10/10
+Ataques especiales: lanzar rocas
+Cualidades especiales: — atrapar rocas, inmunidad al frío, visión en la penu
+vulnerabilidad al fuego
+Salvaciones: Fort +14, Ref +3, Vol +6
+Características: Fue 29, Des 9, Con 21,
+Habilidades: Artesanía (una cualquiera) +6, Avistar +12, Intimi
+Saltar +17, Trepar +13
+Dotes: Arrollar mejorado, Ataque poderoso, Gran hende
+Hendedura, Romper arma mejorado
+| Entorno: montañas frías
+| Organización: solitario, banda (2-5), partida (6-9 más 35% de no
+: combatientes más 1 adepto o clérigo de 10221
+expedición de caza/saqueo (6-9 más 1 adepto o he
+de 3:* - 5% nivel más 2-4 lobos invernales y 2-3 ogr
+o tribu (21-30 más 1 adepto, clérigo o hechicero d
+nivel más 12-30 lobos invernales, 12-22 ogros, y 1dragones blancos jóvenes)
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: caótico maligno (a menudo)
+Avance: según clase de personaje
+Ajuste de nivel: +4
+dejar las riquezas en sus guaridas. Las posesiones de un gigante de la  l
+tormenta suelen ser sencillas (sino directamente primitivas), pero están
+bien hechas y cuidadas.
+Combate
+_Los gigantes de la tormenta utilizan armas y aptitudes sortílegas en lugar
+¡de lanzar rocas. Sus inmensos arcos largos compuestos poseen un incre-
+¡mento de distancia de 180".
+Aptitudes sortílegas: 1 al día: llamar al relámpago (CD 15) y relámpago
+zigzagueante (CD 18) como un lanzador de conjuros de 152 nivel. 2 al día:
+controlar el clima y levitar como un lanzador de conjuros de 20.. La CD de la
+salvación utiliza el bonificador de Carisma. F
+Libertad de movimiento (Sb): los gigantes de la tormenta poseen una
+aptitud de libertad de movimiento continua, como el conjuro lanzado por un
+lanzador de 20” nivel. El efecto puede ser disipado, pero el gigante de la tormenta puede crearlo de nuevo en el próximo turno como una acción gratuita. (
+Respiración acuática (Ex): el gigante de la tormenta puede respirar
+¿bajo el agua indefinidamente y utilizar libremente sus aptitudes sortílegas
+¿mientras está sumergido.
+| Habilidades: un gigante de la tormenta posee un bonificador racial de
++8 a cualquier prueba de Nadar para efectuar cualquier acción especial o
+_ evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso
+siestá distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en línea recta. “Los gigantes de la tormenta
+ignoran todas las penalizaciones por peso transportado cuando nadan.
+Jarl de los gigantes de la escarcha, guardia negro de 8.* nivel
+Gigante Grande (frío)
+30' con armadura completa +2 (6 casillas), velocidad base 40'
+mallas), 29 (1 tamaño, +1 Des, +9 natural, +10 armadura completa +2),
+toque 10, desprevenido 28
+azo +18 — gran hacha +2 congeladora +30 c/c (3d6+18/x3 más 1d6 frío) o
+distancia (2d6+11)
+ataque furtivo +2d6, castigar al bien, lanzar rocas
+mbra, atrapar rocas, aura de desesperación, aura de maldad, bendición
+oscura, comandar muertos vivientes, detectar el bien, empleo de
+venenos, inmunidad al frío, visión en la penumbra, resistencia al
+fuego 10, vulnerabilidad al fuego
+dar +6, Ayvistar +5, Esconderse +2, Montar +11, Saber (religión) +2, Saltar
+lura, Ataque poderoso, Desenvainado rápido, Gran hendedura,
+Hendedura, Iniciativa mejorada, Reflejos rápidos, Romper arma
+mejorado, Voluntad de hierro
+montañas frías
+solitario o con una tribu
+vel),
+chicero
+estándar
+caótico maligno (siempre)
+según clase de personaje
+a sociedad de los gigantes de la tormenta
+Los gigantes de la tormenta viven en castillos construidos sobre picos de
+montaña o bajo el agua y obtienen su sustento en las inmediaciones de sus
+propias guaridas. Cuando la cosecha natural no basta para mantenerlos,
+crean y cultivan cuidadosamente grandes jardines, campos y viñedos. No
+crían animales para alimentarse de ellos, pues prefieren cazarlos. Los que
+viven en tierra suelen llevarse bien con sus vecinos dragones de cobre y
+gigantes de las nubes de alineamiento bueno, cooperando con ellos para
+una defensa mutua. Los acuáticos mantienen relaciones similares con los
+sirénidos y los dragones de bronce.
+'ersonajes gigantes de la tormenta
+En torno al 20% de los adultos son hechiceros o clérigos. Los clérigos
+eligen dos de los siguientes dominios: Bien, Caos, Guerra y Protección.
+¡IGANTE DE LAS COLINAS
+Gigante Grande
+Iniciativa: -1
+Velocidad: 30' en armadura de pieles (6 casillas); velocidad base 40"
+CA: 20 (1 tamaño, —1 Des, +9 natural, +3 armadura de pieles), toque 8,
+desprevenido 20
+Ataque base/Presa: +9/+20
+distancia (2d6+7)

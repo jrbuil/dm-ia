@@ -1,0 +1,82 @@
+Muerto viviente Enorme
+Iniciativa: —1
++ Velocidad: 40' (8 casillas)
+CA: 23 (tamaño —2, Destreza —1, natural +16), toque 7,
+desprevenido 23
+Ataque base/Presa: +8/+26
+Ataque: golpetazo +16 c/c (1d8+10 más plaga)
+Ataque completo: 2 golpetazos +16 c/c (1d8+10 más plaga)
+Frente/Alcance: 15/15
+Ataques especiales: plaga, vomitar plaga de ratas
+Cualidades especiales: rasgos de muerto viviente, RD 10/
+cortante, visión en la oscuridad 60'
+Tiros de salvación: Fort +5, Ref +4, Vol +11
+Características: Fue 31, Des 9, Con —, Int—, Sab 12, Car 16
+Habilidades: —
+Dotes: —
+Entorno: subterráneo
+Organización: solitario o pareja más 2d4 plagas de ratas
+Valor de desafío: 10
+Tesoro: estándar
+Alineamiento: siempre neutral maligno
+Avance: 17-32 DG (Enorme); 33-48 DG (Gargantuesco)
+Ajuste de nivel: —
+Miles de bultos se mueven bajo la piel de esta enorme y horr
+lante criatura de aspecto humanoide. Su aspecto demacrad
+consumido le hace parecer un cadáver.
+Estas criaturas muertas vivientes carentes de mente se muex
+pesadamente, buscando matar a cualquier criatura vivie
+excepto ratas y sabandijas. Si un vomitador de plaga encuentr:
+una manera de llegar hasta una zona civilizada con las plagas
+de ratas que lleva, puede acabar con la población de una
+ciudad.
+La mayor amenaza de un vomitador de plaga es la
+devastadora enfermedad que porta. Al contrario que
+muchas enfermedades, ésta se propaga por el mero contacto. De esta manera, aquellos que buscan ayudar a las
+víctimas acaban convirtiéndose ellos mismos en víctimas.
+Los vomitadores de plaga miden 22 de alto y pesan 10 tonelad:
+COMBATE
+Los vomitadores de plaga odian a casi todas las criaturas
+vivientes y se lanzarán rápidamente al combate, atacando
+implacablemente al enemigo más cercano. Los vomitadores
+de plaga atacan sin argucias o engaños. Sólo desean golpear
+y aplastar las criaturas vivas. Periódicamente y cuando no
+pueden alcanzar fácilmente a un enemigo, vomitan plagas
+de ratas.
+Plaga (Sb): enfermedad sobrenatural: golpetazo,
+Fortaleza CD 21, periodo de incubación 1 minuto; daño :
+2d4 Des y 2d4 Con. La CD de la salvación se base enel
+Carisma.
+La enfermedad se transmite por contacto y no
+requiere herida.
+Al contrario que las enfermedades normales, la plaga continuará hasta que la víctima llegue a Constitución O (y muera)
+o hasta que un conjuro de quitar enfermedad o magia similar se
+aplicado (consulta Enfermedades, en la Guía del Dungeon Mas
+AN Una criatura de tamaño Enorme o mayor que sea afectada y
+muera debido a la plaga, resucitará como un vomitador de plagas
+en 1d4 días.
+Vomitar plaga de ratas (Sb): como una acción de asalto
+completo, un vomitador de plagas puede escupir una plaga de
+ratas (consulta el Manual de monstruos). Puede vomitar una plaga
+de ratas 4 veces al día.
+LOS VOMITADORES DE PLAGA
+EN EBERRON
+Al menos un vomitador de plaga acecha en las mazmorras debajo
+de Sharn y se sabe que hay otros que habitan las tierras Enlutadas
+así como algunas de las antiguas ruinas dhakaani que salpican el
+paisaje de Khorvaire. Sin embargo, es más habitual encontrar a los
+vomitadores de plagas en Xen'drik, donde se rumorea que son los
+restos muertos vivientes de los gigantes, que fueron maldecidos
+con una terrible plaga por los grandes dragones de Argonnessen.
+LOS VOMITADORES DE PLAGA
+EN FAERUN
+Los vomitadores de plaga han infestado con sus plagas de ratas ciudades como Puerta del Oeste, Marsémber y Urmlaspyr. El hecho
+de que casi todos los vomitadores de plaga se hayan encontrado
+a lo largo de la costa del Dragón, ha avivado los rumores de un
+“culto a las plagas”. Aunque los aventureros en Puerta del oeste y
+Urmlaspyr han ayudado a las fuerzas policiales locales a combatir
+pi-  contralas poblaciones de ratas sin precedentes que se encuentran
+0 Y en esas ciudades, encontrando y destruyendo a los vomitadores de plaga responsables, los intentos de localizar a
+un vomitador de plaga bajo las calles de Maren sémber han resultado infructuosos hasta
+nte ahora.
+ter). Vomitador de plaga

@@ -1,0 +1,86 @@
+Bestia mágica Grande
+Dados de golpe: 3d10+9 (25 pg)
+Iniciativa: +2
+Velocidad: 50' (10 casillas), VI 100' (regular)
+CA; 15 (1 tamaño, +2 Des, +4 natural), toque 11, desprevenido 13
+taque base/Presa: +3 / +11
+¿Ataque completo: 2 garra +6 c/c (1d4+4) y mordisco +1 c/c (1d8+2)
+alvaciones: Fort +6, Ref +5, Vol +2
+Características: Fue 18, Des 15, Con 16, Int 2, Sab 13, Car 8
+Habilidades: Avistar +8, Escuchar +4 ,
+Dotes: Esquiva, Viraje brusco
+Entorno: colinas templadas
+¿Organización solitario, pareja o escuadrilla (7-12)
+pralor de desafío: 2
+oro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 4-6 DG (Grande); 7-9 DG (Enorme)
+Ajuste de nivel: —
+Esta bestia posee el torso y los cuartos traseros de un
+caballo y las patas delanteras, alas y cabeza de un
+Águila gigante.
+hipogrifo es una agresiva criatura voladora que
+combina rasgos de caballo y de águila gigante. Es un
+_omnívoro voraz, tan dispuesto a cazar criaturas humanoides como cualquier otro alimento. '
+| Estas bestias son muy territoriales, y defienden con
+¿ferocidad inusitada sus territorios de cazas y zonas de
+¡pastos preferidos contra los intrusos. Sus territorios suelen extenderse unas
+'5d10 millas desde sus nidos, en los que permanecen los jóvenes mientras los
+adultos cazan. Sin embargo, nunca dejarán a las crías indefensas: descubrir el
+nido de un hipogrifo implica encontrarse con criaturas adultas.
+Las medidas típicas de esta bestia son: 9 de largo, una envergadura de
+alas de 20' y un peso de 1.000 lb.
+COMBATE
+El hipogrifo se lanza en picado sobre su presa y golpea con las garras de sus
+patas delanteras. Cuando no puede precipitarse sobre su víctima, intenta
+cortar con las garras y el pico.
+Las parejas y escuadrillas de estas criaturas atacan en grupo,
+cayendo en picado repetidas veces para ahuyentar o matara £
+los intrusos. Los hipogrifos luchan hasta la muerte para
+defender sus nidos y sus polluelos, que son preciados $
+¡como monturas aéreas y alcanzan muy buen precio en f
+¿muchas zonas civilizadas.
+Habilidades: los hipogrifos poseen un bonificador
+racial de +4 a las pruebas de Ayistar.
+CÓMO DOMAR A UN HIPOGRIFO
+Aunque sea una criatura inteligente, un hipogrifo necesita ser
+domado antes de poder llevar a un jinete al combate. Para y
+poder domarlo, un hipogrifo debe tener una actitud amistosa £Í
+hacia su domador, lo que se conseguirá
+Mediante una prueba con éxito de «¿$
+Diplomacia. Domar a un hipogrifo +
+¡amistoso requiere seis semanas trabajo
+y una prueba de Trato con
+¡animales con CD 25. Para poder
+montar a una de estas criaturas se
+necesita una silla de montar exótica. ¿2 al 3
+El hipogrifo puede luchar cuando z
+Hipogrifo
+lleva a un jinete, pero
+este último no podrá atacar
+si no tiene éxito en una prueba
+de Montar.
+Los huevos de esta criatura valen 2.000
+po cada uno en el mercado libre, mientras
+que los polluelos alcanzan las 3.000 po cada uno. Los
+domadores profesionales cobran 1.000 po por criar o domar a una de estas
+criaturas.
+Carga transportable: para un hipogrifo, la carga ligera llega hasta las 300
+libras; la mediana va de 301 a 600 lb. y la pesada, de 601 a 900 lb.
+/, Humanoide Mediano (reptiliano)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+>, CA: 15 (+5 natural) o 17 (+5 natural, +2 escudo pesado), toque
+%, Ataque base/Presa: +1 / +2
+2, jabalina +1 a distancia (1d6+1)
+ED) Ataque completo: garra +2 c/c (1d4+1) y mordisco
+c/c (1d4); o jabalina +1 a distancia (1d6+1)
+Ataques especiales: —
+Cualidades especiales: contener la
+respiración
+Espacio/Alcance: 5' / 5'
+Salvaciones: Fort +1, Ref +3, Vol +0
+Características: Fue 13, Des 10,
+Habilidades: Equilibrio +4, Nadar
+P Dotes: Ataque múltiple
+Hombre lagarto Entorno: marjales templados

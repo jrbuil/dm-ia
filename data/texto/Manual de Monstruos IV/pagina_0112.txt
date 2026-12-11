@@ -1,0 +1,102 @@
+Un gigante mole sanguínea es una versión más grande y dura
+del guerrero. Puede absorber cantidades absurdas de daño, lo
+cual lo convierte en el guardián o guardaespaldas ideal. Los
+nigromantes, clérigos malignos y demás lanzadores de conjuros de baja catadura moral emplean a estos gigantes moles
+sanguíneas para mantener a raya a sus enemigos, mientras ellos
+emplean su magia.
+APLASTADOR MOLE SANGUÍNEA
+Una figura deforme e hinchada, del tamaño del torreón de un castillo,
+se alza sobre vosotros. Su cuerpo tumefacto está cubierto por venas
+gruesas como maromas, que palpitan con sangre viscosa. Su mirada
+desciende y posa sobre vosotros sus vacíos ojos.
+APLASTADOR MOLE SANGUÍNEA VD 3
+Muerto viviente Enorme siempre NM
+Inic -2; Sentidos visión en la oscuridad 60", visión en la penumbra;
+Avistar +0, Escuchar +0
+Idiomas comprende las órdenes de su creador
+CA 14, toque 6, desprevenido 14 (-2 tamaño, -2 Des, +8 natural)
+Inmune inmunidades de muerto viviente
+Debilidades frágil
+Vel 30' (6 casillas)
+Espacio 15'; Alcance 15'
+Características Fue 43, Des 6, Con -, Int -, Sab 10, Car 1
+CE atiborrado de sangre, rasgos de muerto viviente
+Dotes —
+Habilidades Avistar +0, Escuchar +0
+Avance ver texto
+Frágil (Ex): como el guerrero mole sanguínea.
+Atiborrado de sangre (Ex): como el guerrero mole sanguínea.
+La versión más poderosa de estos muertos vivientes es el aplastador mole sanguínea, una auténtica máquina de destrucción. Los
+clérigos malignos las emplean como máquinas de guerra andantes. Su tremendo aguante y gran fuerza les permiten echar abajo
+portones de castillos, derribar edificios y aplastar a las criaturas
+más pequeñas.
+ESTRATEGIAS Y TÁCTICAS
+Una mole sanguínea puede absorber una cantidad ingente de
+castigo, aunque su vulnerabilidad a las armas perforantes y
+cortantes puede dar a los aventureros una ventaja sobre ella.
+Este autómata hinchado y sin mente se bambolea siguiendo sin
+dudar las órdenes de su creador. Debido a su carencia absoluta
+de inteligencia, las instrucciones dadas a una mole sanguínea
+recién creada deben ser muy sencillas, como “Mata a todo el
+que entre aquí”.
+Se pueden encontrar moles sanguíneas solas o en grupo, dependiendo de las manías de su creador o sus planes. Su tremenda
+fuerza y la capacidad de aguantar mucho daño las convierte en
+guardianas perfectas, más duras que los zombis pero sin llegar
+a ser tan caras o complejas como los gólem de carne. Las moles
+sanguíneas suelen ir acompañadas de otros muertos vivientes
+menores, en la guardia de un nigromante o en algún templo de
+un dios de la muerte maligno.
+La mayoría de lanzadores de conjuros malignos que hacen
+uso de estos seres los emplean como guardaespaldas. Mientras la mole sanguínea bloquea el paso de los aventureros, su
+amo puede lanzar una lluvia de conjuros y ataques a distancia
+contra ellos. La durabilidad de la mole sanguínea también le
+dará la posibilidad de lanzar conjuros de área sobre ella, si con
+ello alcanza a un mayor número de enemigos. En la mayoría de
+casos, este muerto viviente aguantará los efectos mucho mejor
+que sus rivales.
+“Me llevó un momento darme cuenta de qué era aquel
+horror. Habíamos perdido a Inthord en un ataque de
+muertos vivientes hacía algunas semanas, y nunca
+llegamos a encontrar su cuerpo. Sólo pude reconocerlo por
+la marca de nacimiento de su mejilla”.
+Rous, explorador
+ENCUENTROS DE EJEMPLO
+Lo más probable es que los aventureros se topen con las moles
+sanguíneas como guardianes de segunda fila, ya sea de forma
+individual o en grupo.
+Individuo (NE 4-8): una mole sanguínea solitaria suele actuar
+como guardián destinado a retrasar a los intrusos, mientras se da
+la alarma y llegan refuerzos.
+NE 4: un guerrero mole sanguínea vigila la entrada a un
+templo de Erythnul, oculto en un dungeon. Si avista a los
+intrusos, caminará hasta un gran gong de bronce y lo hará sonar
+cada asalto a menos que sea atacado, en cuyo caso responderá
+a la agresión. El sonido del gong alertará a los habitantes del
+templo.
+Patrulla (NE 6-10): cuando actúan en grupo, las moles
+sanguíneas forman una impresionante línea de defensa casi
+impenetrable.
+NE 9: un par de gigantes moles sanguíneas bloquea un corredor
+de 40' de ancho en un dungeon. Las moles sanguíneas vigilan
+este acceso para evitar que los aventureros, o algún monstruo
+errante, molesten a un nigromante gran trasgo y sus ayudantes.
+El nigromante y sus compinches se encuentran excavando una
+tumba oculta en el complejo del dungeon.
+CONOCIMIENTO SOBRE LAS MOLES
+SANGUINEAS
+Los personajes con rangos en Saber (religión) pueden aprender
+más cosas sobre las moles sanguíneas. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores,
+Saber (religión)
+CD Resultado
+10+VD Setrata de una mole sanguínea, un tipo de muerto
+viviente sin mente. Puede soportar una cantidad
+asombrosa de castigo físico, Este resultado revela
+todos sus rasgos de muerto viviente.
+15+VD Una mole sanguínea se crea en un ritual impío que
+satura la carne de una criatura con la sangre de
+víctimas sacrificadas.
+20+VD Una mole sanguínea está llena a reventar de sangre.
+Cuando sufre daño de armas con filo o punzante,
+su carne se rasga.

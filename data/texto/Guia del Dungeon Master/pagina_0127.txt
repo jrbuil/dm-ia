@@ -1,0 +1,86 @@
+TABLA 4-22: PN) PÍCARO
+Cuerpo Pts. habilida:
+Nivel Pg CA a cuerpo A distancia F/R/V Dotes
+Pertenencias: armadura de cuero de gran calidad, broquel de gran calidad, da-
+| ga de gran calidad, arco corto de gran calidad, 10 flechas normales, 5 flechas de
+¿hierro frío, 5 flechas argentadas, capa de resistencia +1, 6 pociones de curar heridas lelves, 2 pociones de neutralizar veneno, herramientas de gran calidad para ladrón.
+Ejemplo de PNJ pícaro de nivel 10:: trasgo Per 10; VD 10; humanoide Pequeño (trasgoide); DG 10d6+10; pg 47; Inic +8; Vel 30; CA 21, toque
+16, desprevenido 21; Atq base +11; Prs +7; Atq +13 cuerpo a cuerpo
+(1d4/18-20, estoque +1 Pequeño) o +13 a distancia (1d4/X3, arco corto +1 Pequeño); Atq completo +13/+8 cuerpo a cuerpo (1d4/18-20, estoque +1 Pe-¿
+queño) 0.+13/+8 a distancia (1d4/<3, arco corto +1 Pequeño); AE ataque fur]
+tivo +5d6; CE encontrar trampas, esquiva asombrosa, esquiva asombrosa |
+mejorada, evasión, evasión mejorada, sentido de las trampas +3; AL N;TS4
+Habilidades y dotes: Abrir cerraduras +12, Avistar +6, Buscar +8, Equilibrio +12, Esconderse +20, Escuchar +8, Inurilizar mecanismo +10, Montar (wargo) +10, Moverse sigilosamente +14, Piruetas +12, Saltar +2, Tasación +10, Usar objeto mágico +4; Disparo.a bocajarro, Esquiva, Iniciativa
+mejorada, Sutileza con un arma.
+Encontrar trampas (Ex): este pícaro puede valerse de la habilidad de Buscar
+¿para localizar trampas cuando la tarea tenga una CD superior a 20. Encontrar
+Luna trampa que no sea mágica tiene, como mínimo, una CD de 20, y si está
+¡bien oculta es aún mayor. Dar.con una trampa mágica tiene una CD de 25 +
+el nivel del conjuro empleado para crearla, Los pícaros pueden utilizar la habilidad de Inutilizar mecanismo para desarmar las trampas mágicas. Desactivar una trampa mágica suele tener.una CD de 25 + el nivel del conjuro que
+empleado para crearla, Por lo general, un pícaro que supere la CD de una
+trampa en 10 o más con una prueba de Inurilizar mecanismo, puede estudiarla, deducir cómo funciona y eludirla (con.su grupo) sin desarmarla.
+Esquiva asombrosa (Ex): este pícaro es capaz de reaccionar ante el peligro
+antes de lo que sus sentidos le permitirían hacerlo normalmente, Mantie-
+¿ne su bonificador de Des.en la CA incluso cuando está desprevenido.
+¡ — Esquiva asombrosa mejorada (Ex); no se puede flanqueara este pícaro, ex-
+¡cepto silo hace otro pícaro que tenga, como mínimo, nivel 14;,
+| Evasión (Ex); si este pícaro se ve afectado por un efecto que normal-
+¡mente permite un TS de Reflejos para la mitad de daño, no recibirá daño
+alguno si consigue superar el TS. |
+Evasión mejorada (Ex): esta aptitud funciona igual que evasión, excep-.
+tuando que, aunque el pícaro sigue sin recibir daño si supera la salvación ,
+Equipo :
+cuero tachonado dgc, cuerpo a cuerpo dgc, a distancia dgc, 100 po l
+como en 1: nivel, excepto 1.200 po
+cuero tachonado dgc, broquel dgc, cuerpo a cuerpo dgc, a distancia dgc, 1 500 po.|
+como en 3." nivel, excepto 2.300 po
+como en 3* nivel, excepto 3,000 po
+como en 3." nivel, excepto 4.600 po
+cuero tachonado +1, broquel +1, cuerpo a cuerpo dgc, a distancia dgc, 4.200 po
+como en 7; nivel, excepto 6.400 po
+cuero tachonado +1, broquel +1, cuerpo a cuerpo +1, a distancia +1, 5.000 po
+broquel +2, brazaletes de armadura +2, anillo de protección +1, cuerpo a cuerpo
+como en 10. nivel, excepto 6.000
+broquel +2, amuleto de armadura natural +1, brazaletes +2, anillo +1, cuerpo a
+cuerpo +1, a distancia +1, guantes de destreza +2, 6.000 po
+como en 12; nivel, excepto cuerpo a cuerpo +2 y 8.000 po
+como en 12*nivel; excepto-cuerpo'a cuerpo +2 y 18.000 po
+amuleto +1, brazaletes +4, anillo +2, cuerpo a cuerpo +2, a distancia +1, guantes
+como en 15.2 nivel, excepto 36.000 po
+amuleto +1, brazaletes +5, anillo +2, cuerpo a cuerpo +2, a distancia +2, guantes
+como en 17.2 nivel, excepto 62.000 po
+amuleto +1, brazaletes +5, anillo +2, cuerpo a cuerpo +3, a distancia +2, guantes |
+como 192 nivel, excepto cuerpo a cuerpo +3 y 112.000 po |
+de Reflejos contra conjuros como bola de fuego o armas de aliento, ahora.
+sólo sufre la mitad de daño aunque la falle.
+Sentido de las trampas (Ex): este pícaro posee un sentido intuitivo que le alex]
+ta de la amenaza de trampas, otorgándole un bonificador de +3 en las salvacio- |
+nes de Reflejos y otro de +3 de esquiva en la CA contra los ataques de trampas.
+Pertenencias: broquel +2, brazaletes de armadura +2, anillo de protección +1,
+estoque +1 Pequeño, arco corto +1 Pequeño, 20 flechas, 5 flechas argentadas,
+poción de curar heridas graves, herramientas de gran calidad para ladrón.
+AJUSTES DE PNJ, SEGÚN LA RAZA O
+ESPECIE DE CRIATURA.
+Añade los ajustes que siguen a las estadísticas de cada clase. Añade y apli-
+¡ca todos los ajustes, como.en el caso de los ajustes de características. Por
+ejemplo, un mediano gana un modificador racial +2 a la Destreza (y, por
+tanto, un bonificador +1 a la Des) y. un +1 a todas sus salvaciones, lo que
+significa que el personaje, ya finalizado, tiene un +2 a la salvación por Reflejos. Si una dote está duplicada, elige una nueva.
+Consulta el Manual del jugador y la Guía del Dungeon Master para conocer más rasgos por raza o especie de criatura (los rasgos raciales que afectan siempre a las pruebas de habilidades ya están añadidos en los ajustes
+de los totales de los bonificadores de habilidad).
+Explicaciones y definiciones
+Las anotaciones siguientes explican.o definen ciertos términos empleados en la lista de ajustes...
+3 rangos/ habilidad: resta 3 a cada modificador de habilidad que el PNJ
+tenga en su descripción a 1: nivel (el PNJ posee DG como monstruo y, por
+lo tanto, no consigue el cuádruple de sus rangos de habilidad en 1." nivel).
+Competencia con un arma: sin tener en cuenta la clase, el PNL es. com-.
+petente, al menos, en las armas sencillas y en las armas listadas en el Ma- |
+nual de monstruos para su especie de criatura. a
+Grande: los bonificadores de ataque y CA del PNJ son 1 punto nícuo| 4
+|res, y sufre un penalizador de —4 en las pruebas de Esconderse, El arma]
+del PNJ.es de mayor tamaño, lo que aumenta el daño (consulta la 0
+28), La criatura tiene un alcance de 10”,
+_ Lento; la velocidad terrestre base del PNJ es de 20' en lugar de 30. |
+[ Pequeño: los bonificadores de ataque y CA del PNJ son 1 punto superiores,
+ly gana un bonificador de +4 en las pruebas de Esconderse. El arma del PNJ
+es de menor tamaño, lo que reduce el daño (consulta la página 28).

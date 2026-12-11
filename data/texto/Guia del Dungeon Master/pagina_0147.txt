@@ -1,0 +1,97 @@
+TABLA 5-5: ARMAS MODERNAS
+Armas exóticas (armas de fuego) Daño (P) Daño (M)
+Armas a distancia a una mano
+Pistola automática 2d4 2d6
+Revólver 2d6 2d8
+Armas a distancia a. dos manos
+Fusil de caza 2d8 2d10
+Fusil automático 2d6 2d8
+Escopeta 2d6 2d8
+Mortero 1 1
+1 Dispara granadas de fragmentación o de humo (consultar la tabla de explosivos
+¡Explosivos' Daño A Radio de explo
+Dinamita 3d6' ge
+Granada de fragmentación 4d6 20'
+Granada de hurno Humo 20'
+Y Para utilizar dinamita o granadas no es.necesario poseer competencia.
+2 Consulta la descripción.
+TABLA 5—6: ARMAS FUTURISTAS
+Armas exóticas (armas de fuego) Daño (P) Daño (M)
+Armas a distancia a una mano
+Pistola láser 3d4 3d6
+Armas a distancia a dos manos
+Fusil antimateria 6d6 6d8
+Fusil láser 3d6 3d8
+Lanzallamas 3d4! 3d6!'
+¡1 Consulta la descripción.
+¡El nuevo Juego de Rol d20 Moderno, compatible con D$D. y diseñado
+| para jugar aventuras en la época actual, incluye una información mucho
+más exhaustiva sobre las armas de fuego y otro equipo de alta tecnología.
+Armas de fuego modernas: las armas de fuego deberían tratarse como las
+¡demás armas de proyectiles a distancia. La dote Competencia con arma exótica
+(armas de fuego) garantiza a una criatura competencia con todas las armas de
+fuego; de no tenerla, sufrirá un penalizador de 4 en todas las tiradas de ataque,
+Munición: las armas de fuego modernas utilizan balas muy parecidas a
+las que empleaban las renacentistas. Diez balas pesan 1 1b,, y un cargador,
+de balas para pistola automática pesa 1/2 1b, SS A
+Las nuevas armas de la tabla 5-5: armas modernas, se describen a.con-+
+tinuación.
+Pistola automática: una automática puede disparar 15 veces antes de tener
+que ser recargada y es posible atacar más.de una vez por asalto con ella, si
+quien la usa es capaz de realizar múltiples ataques. Sacar un cargador vacío
+e insertar otro nuevo se considera una acción de movimiento.
+Revólver. un revólver puede disparar cinco veces antes de tener que ser
+recargado (lo que requiere una acción de asalto completo).
+¿Fusil de caza: un fusil de caza puede disparar seis veces antes de tener
+| que ser recargado (lo que requiere una acción de asalto completo).
+¿Fusil automático: un fusil automático puede disparar 30 veces antes de te-
+¿ner que ser recafgado, Sacar un cargador vacío e insertar otro nuevo se considera una acción de movimiento, Como ataque, un fusil automático puede
+optar por lanzar una ráfaga de diez balas en una zona de 10'. Si el atacante
+logra una tirada de ataque contra CA.10, todos los que se encuentren en dicha zona tendrán que superar una salvación de Reflejos contra CD 15 o sufrir el daño del arma.
+Escopeta: este tipo de arma funciona mejor en la corta distancia. En los
+ataques con éxito se sufre un penalizador de 1 en la tirada de daño por cada incremento de distancia con el que se haya efectuado el ataque, Puede
+¿disparar seis veces (NAC: entonces, es una escopeta de corredera, no-de.caza) an-
+¡tes de tener que ser recargada (lo que requiere una acción de asalto com-
+¿pleto). El arma utiliza cartuchos de escopeta, que son de forma cilíndrica y
+¿llevan incorporado un percutor en la base, Contienen una mezcla de pólvora y pequeñas bolas de plomo (NAC: perdigones). j
+Mortero; 11m mortero puede lanzar granadas de fragmentación o de humo /
+utilizando sualcance como distancia de tiro, pero debe ser recargado cada vez].
+que dispara (lo que requiere una acción estándar). Este arma se compone de |
+Crítico Incremento de distancia ....Peso Tipo de daño
+x2 40 A Perforante
+2 30' 3 lb Perforante
+x2 80' 8 lb Perforante
+x2 30' 8 lb Perforante
+x2 30' 7 lb Perforante
+que hay a continuación). ==
+sión Incremento de distancia Peso Tipo de daño
+10' 1 Ib. Contundente
+Crítico Incremento de distancia Peso Tipo de daño
+un tubo sujeto a un trípode metálico y equipado con una mira. Una sola gra: 4
+nada de fragmentación o.de humo se desliza fácilmente dentro del tubo. |
+Explosivos modernos: estas “armas” deflagradoras funcionan exacta: |
+mente igual que las renacentistas (consultar más atrás) a la hora de deter-;
+minar su utilización y lo que sucede si fallan su objetivo.
+Dinamita: estos cilindros cortos y delgados de material explosivo.
+cuentan con una mecha que debe encenderse antes de lanzarlos o colocarlos. Encender un cartucho de dinamita es una acción de movimiento,
+y el estallido se produce en el mismo asalto o algún tiempo después (según la longitud de la mecha). El explosivo tiene un radio de explosión de
+5' einflige 2d6 puntos de daño contundente. Los que se encuentren den-
+¿tro del radio de la explosión pueden llevar a cabo una salvación de Reflejos (CD. 15) para mitad del daño... 7
+Es posible unir varios cartuchos de dinamita para que estallen al mismo tiempo. Cada cartucho adicional aumenta el daño en 1d6 (máximo
+10d6).y.el radio de explosión en 5' (máximo 20”).
+Granada de fragmentación: una granada de fragmentación se parece a un huevo grande, que a veces se coloca sobre un mango de 1' de largo con pequeñas
+aletas. Si se lanza, se utiliza su incremento de distancia, pero si se dispara desde
+un mortero, utiliza el incremento de distancia del arma. Las granadas de fragmentación son explosivos antipersonales avanzados que causan daño cortante
+enunradio de 20 Los quese encuentren dentro del radio de explosión pueden :
+hacer una salvación de Reflejos de CD.15 para mitad del daño.
+Granada de humo: una granada de humo se parece a un cilindro achaparrado, que a veces se. coloca sobre un mango de 1' de largo con pequeñasaletas. Si se lanza se utiliza suincremento de distancia, pero si se dispara desde un mortero, utiliza el incremento de distancia del arma. Un .
+asalto después de aterrizar o golpear a su objetivo, este explosivo inocuo ;
+emite una nube de humo (como el conjuro de nube brumosa) en un radio |
+de 20. Un viento moderado (211 mph) dispersa el humo en 4 asaltos,.|
+¿mientras que uno fuerte (221 mph) lo hará en 1 asalto.
+¡Armas futuristas: las armas futuristas son tratadas igual que: cual-|
+quier otra arma de proyectiles a distancia, pero el tipo de. daño que infli-
+¿gen es especial. La dote Competencia con arma exótica (futurista) da al
+Luna criatura competencia con todas las armas futuristas; de no tenerla, se |
+[sufrirá un penalizador de -4 en todas las tiradas de ataque.
+| Las nuevasarmas que aparecen enla tabla 5-6: armas futuristas, se describen a continuación.

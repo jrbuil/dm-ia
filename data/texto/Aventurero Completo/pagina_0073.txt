@@ -1,0 +1,99 @@
+ThsLa 2-20: EL OLLAM
+Ataque Side  S.de  S.de
+Nel base Fort Ref Vol Especial Conjuros d
+39 +1 +4 +1 3 Inspirar gran aptitud——+1 nivel en
+59 +2 E] + +4 Infundir entereza =
+RASGOS DE CLASE +3. Consulta el ra:
+Manual del jugador.
+Si un ollam ya
+bardo, puede gasta
+bonificador de cap
+Infundir enter
+aprenden a afronta
+brantables. Un oll:
+estándar p
+poder, c
+bonific:
+Los siguientes son los rasgos de la clase de
+prestigio ollam:
+Competencia con armas y armaduras:
+losollam tienen competencia con todas las
+armas simples, así como con todas las
+armaduras y los escudos.
+Conjuros diarios/conocidos: a22, 35*y
+42nivel, un ollam obtiene nuevos conjuros
+diarios (y conjuros conocidos, de ser aplicable) como si también hubiese adquirido
+un nivel en una clase lanzadora de
+una ollam
+conjuros a la que perteneciera antes de
+añadir la clase de prestigio. Sin embargo,
+roobtiene ningún otro de los beneficios que
+hubiese conseguido un personaje de aquella clase.
+Sitiene más de una de éstas antes de convertirse en
+ollam, debe decidir a cuál de ellas añade el nuevo nivel
+para determinar los conjuros diarios y los conocidos.
+Siunollam no tenía niveles en una clase lanzadora
+de conjuros antes de adoptar la de prestigio, a
+2nivel gana las aptitudes de lanzamiento de
+conjuros de un clérigo cuyo nivel de lanzador
+esuno inferior a su nivel de clase.
+Conocimiento (Ex): un ollam posee la
+capacidad de recordar leyendas o información
+acerca de varios temas, del mismo modo que los
+hardos con conocimiento de bardo. Consulta el rasgo de clase bardo, páginas
+28 y 29 del Manual del jugador. Un
+lam suma su nivel de clase y !
+sumodificador de Inteligencia +
+asus pruebas de conocimiento. - €
+Siel personaje tiene una aptitud
+similar procedente de otra clase (como cono- (1d8/19-2
+timiento de bardo), sus niveles de ollam se apilan +7/42 c/c (1d8+1/
+con los de la otra clase para determinar el éxito de la prueba (1d8/19—20, ballest:
+deconocimiento. vivientes 5/día (+4,
+Inspirar gran aptitud (Sb): un ollam de 3: nivel o aptitud, rasgos de <
+siperior puede utilizar la oratoria para ayudar a un aliado Fort+10*(+12 cont
+allevar a cabo con éxito una tarea. Este último obtiene un Con16,Int12,Sab
+honificador de capacidad de +2 a las pruebas con una habilidad Habilidades y dot
+«nparticular. Si éste es un enano, el bonificador aumentaa +15, Reunirinform
+¡arios/conocidos
+una clase lanzadora de conjuros existente
+una clase lanzadora de conjuros existente
+una clase lanzadora de conjuros existente
+go de clase música de bardo, pág. 29 del
+¡ene inspirar gran aptitud de música de
+y un uso diario de ésta para aumentar el
+acidad a +4 (o +6 si el aliado es un enano).
+eza (Sb): desde edad temprana, los enanos
+r la vida con resolución y entereza inque-
+,m de 5? nivel puede emplear una acción
+ara utilizar la oratoria y hacer uso de este
+onfiriendo a un único aliado enano un
+ador de capacidad de +4 a las pruebas de
+¡tución y las salvaciones de Fortaleza, así
+omo una RD de 5/-. Éste debe encontrarse
+130'o menos del ollam y poder verle y oírle.
+Este último también debe ser capaz de ver
+al aliado. El efecto dura mientras el ollam
+perore y, tras esto, durante 1 minuto más.
+Losaliados que no
+sean enanos ganan
+un bonificador
+de capacidad de
++2 alas pruebas de
+Constitución y a las
+salvaciones de Fortaleza, pero
+no la RD, y quedan fatigados al
+término de la duración (los enanos no
+sufren ningún efecto perjudicial).
+JEMPLO DE OLLAM
+viff Forigril: enana Clr 7/Olm 3; VD 10;
+umanoide Mediano; DG 10d8+30;pg76; Inic
+2; Vel 20; CA 20, toque 10, desprevenida 20;
+martillo de guerra +1) o +6 a distancia
+» ballesta ligera de gran calidad); Atq compl
+3, martillo de guerra +1) o +6 a distancia
+ligera de gran calidad); AE expulsar muertos
+2d6+9, 77); CE conocimiento +4, inspirar gran
+mano, visión en la oscuridad 60; AL LB; TS
+Concentración +10, Interpretar (oratoria)
+ación +8, Saber (historia) +11, Saber (religión)

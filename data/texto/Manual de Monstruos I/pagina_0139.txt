@@ -1,0 +1,121 @@
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Este humanoide es ligeramente más alto que un human
+el cuerpo peludo y su cabeza es como la de las hienas, co!
+color gris rojizo.
+Los gnolls son humanoides malignos con cabeza de h
+tribus independientes.
+La mayoría de los gnolls tienen un pelaje de color gris ro
+Son carnívoros nocturnos, prefiriendo alimentarse
+base de criaturas inteligentes porque gritan más. Los 1
+gnolls tienden a pensar con el estómago, y todas las
+alianzas que forjan (normalmente, con osgos, grandes
+trasgos, ogros, orcos o trolls) a menudo suelen quedar
+desbaratadas cuando les entra hambre. Sienten aversión por los gigantes y la mayoría de humanoides, y
+desprecian el trabajo manual.
+Un gnoll mide cerca de 7
+1/2 de altura y pesa 300 1b.
+Los gnolls hablan gnoll.
+COMBATE
+A los gnolls les gusta atacar
+cuando cuentan con ventaja
+numérica, utilizando tácticas
+de horda y su gran fuerza para
+superar y aplastar a sus oponentes.
+Muestran poca disciplina cuando luchan,
+a no ser que tengan un líder fuerte, en cuyo caso
+pueden mantener la cohesión y luchar como una
+unidad. Aunque normalmente no preparan trampas, utilizan las emboscadas e intentan atacar por los
+flancos o por la retaguardia. Debido a sus escudos, el
+modificador a las pruebas de Esconderse (habilidad
+no entrenada) de los gnolls es de —2; por tanto, siem- í
+pre pondrán especial cuidado en buscar las condiciones
+más favorables cuando preparen emboscadas (como la
+oscuridad, una buena cobertura o alguna otra forma d
+ocultamiento).
+LA SOCIEDAD DE LOS GNOLLS
+Una tribu de gnolls es dirigida por el miembro más
+fuerte del grupo, que utiliza el miedo, la intimidación y la fuerza para mantenerse en el poder.
+Si un jefe es asesinado, los miembros más
+fuertes de la tribu luchan para convertirse
+en el nuevo líder; si estos enfrentamientos dul
+mueren varios combatientes, la tribu debe dividirse en :
+seguirán caminos separados, Los gnolls reverencian las f:
+la mayoría de las tribus no tienen verdaderos sacerdotes.
+Toda partida o tribu incluye el mismo número de jóver
+que de adultos. Sus guaridas son campamentos fortificado
+bien complejos subterráneos. Los gnolls hacen prisioner
+en esclavos, y cada guarida tendrá como mínimo uno de
+adultos. Los esclavos suelen ser humanos, orcos o grande
+sufren un gran desgaste a causa de los apetitos de los gnol
+Su deidad tutelar especial es el señor demoníaco Yee
+un gnoll demacrado. La mayoría de estas criaturas sirv
+Yeenoghu, antes que adorar a una deidad.
+PERSONAJES GNOLLS
+La clase predilecta del gnoll es la de explorador, y es la
+sus líderes. Los clérigos de esta raza suelen adorar a E
+matanza.
+LOS GNOLLS COMO PERSONAJES ]
+Cazadores implacables, los personajes gnolls a menudo comienzan susaven::
+turas siguiendo el rastro de una presa en el mundo de la raza humana. Allí.
+ellos desempeñan el papel de cazadores de recompensas y mercenarios.
+Los personajes gnolls poseen los rasgos raciales siguientes.
+o. Tiene la piel gris, — +4 Fuerza, +2 Constitución, -2 Inteligencia, -2 Carisma.
+1 una melena de un — Tamaño Mediano ¡
+— La velocidad táctica terrestre de un gnoll es de 30".
+— Visión en la oscuridad hasta 60.
+iena, que vagan en — Dados de golpe raciales: un gnoll comienza con 2 niveles de huma-:
+noide monstruoso, lo que le proporciona 2d8 DG, un ataque base de +1, y.
+jizo o amarillo sucio. unos bonificadores a los tiros de salvación base de Fort +3, Ref+0, y Vol +0,
+— Habilidades raciales: los niveles de humanoide monstruoso
+de un gnoll le proporcionan una cantidad de puntos de
+habilidad igual a 5 x (2 + modificador de Int). Sus habili-.
+dades de clase (o cláseas) son: Avistar y Escuchar.
+— Dotes raciales: los niveles de humanoide
+monstruoso de un gnoll le proporcionan 1
+dote.
+— Bonificador de armadura natural de +1,
+—- Idiomas automáticos: gnoll. Idiomas adiciona-.
+les: común, dracónico, élfico, orco, trasgo.
+— Clase predilecta: explorador.
+— Ajuste de nivel: +1,
+Este humanoide mide de alto poco más de la.
+mitad que un humano. Tiene una complexión
+compacta, piel color marrón oscuro, cabello!
+rubio y ojos grandes.
+Los gnomos son exploradores, estafadores e.
+inventores empedernidos, y poseen un don
+tanto para la ilusión como para la alquimia.
+Miden entre 3' y 3 1/2' de alto, y pesan entre
+40 y 45 lb. Su color de piel va del moreno oscuro
+al marrón leñoso, su pelo es rubio y sus ojos
+pueden ser de cualquier tonalidad azul.
+: Los varones prefieren las barbas
+cortas y cuidadosamente arregladas. Por regla general visten
+con tonos de color cuero o
+tierra, aunque decoran sus ropas
+con intrincados bordados o joyería
+fina. Los gnomos alcanzan la mayoría
+de edad a los 40 años, y viven unos 350,
+aunque algunos pueden llegar casi a los 500.
+Es una raza curiosa a la que le gusta aprender por experiencia personal.
+an demasiado o A veces, incluso son temerarios. Su curiosidad los convierte en diestros
+varias manadas que ingenieros, ya que siempre prueban nuevas formas de construir cosas, Á
+ses de la luna, pero veces, un gnomo gasta una broma sólo para ver cómo reacciona la gente
+que se encuentre a su alrededor.
+es no combatientes Los gnomos hablan su propio idioma, el gnomo. La mayoría de los que
+s, en la superficie, o viajan fuera de sus tierras, como los comerciantes, pícaros o aventureros,
+s para convertirlos conocen el común, mientras que los combatientes de las poblaciones
+ellos por cada diez gnomas suelen aprender trasgo. |
+s trasgos, y sus filas La mayoría de los gnomos que se encuentran fuera de su hogar son!
+ls. combatientes; la información del bloque de estadísticas corresponde a!
+noghu, que parece uno de 1.:* nivel ]
+en y reverence ian a
+COMBATE
+Los gnomos prefieren la desorientación y el engaño en lugar de la con-|
+frontación directa, Preferirían desconcertar o avergonzar a sus enemigos
+que suelen seguir (que no sean trasgoides o kóbolds) en vez de acabar con ellos. Hacen un
+rythnul, dios de la abundante uso de la magia de ilusión y preparan con cuidado emboscadas
+y trampas siempre que pueden.

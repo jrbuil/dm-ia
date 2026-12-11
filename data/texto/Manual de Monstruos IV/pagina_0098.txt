@@ -1,0 +1,98 @@
+El chamán de la Garra oscura descrito aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales y los
+incrementos de característica por DG: Fue 8, Des 10, Con 13, Int
+Estrategias y tácticas
+La partida de guerra típica de la Garra oscura incluye un
+chamán, que emplea conjuros como nube brumosa para cubrir
+a sus tropas. Llamar al relámpago es muy útil contra enemigos
+voladores y objetivos demasiado duros para que los soldados los
+venzan con rapidez. El chamán conservará enmarañar y niebla
+de oscurecimiento para cubrir su retirada o aturdir a un enemigo
+tenaz. Otros conjuros aumentarán la potencia en combate del
+chamán.
+JINETE DE AVISPA DE LA GARRA
+OSCURA
+Una gigantesca avispa, del tamaño de un caballo, zumba en vuestra
+dirección. Sobre su lomo monta un humanoide reptiliano, que apunta
+su lanza a la altura de vuestro pecho.
+JINETE DE AVISPA DE LA GARRA OSCURA VD 2
+Humanoide Mediano (reptiliano) NM
+Inic +2; Sentidos Avistar +0, Escuchar +0
+Idiomas común, dracónico
+CA 20, toque 12, desprevenido 18 (+2 Des, +3 armadura, +5
+natural)
+Vel 30' (6 casillas)
+C/C lanza de caballería de gran calidad +4 (148+3/x3) y mordisco
+A distancia jabalina +3 (1d6+2) o
+A distancia honda +3 (1d4+2)
+Atq base +1; Prs +3
+Equipo de combate poción de gracia felina, 2 pociones de curar
+heridas moderadas, 5 frascos de fuego de alquimista
+Características Fue 15, Des 15, Con 16, Int 10, Sab 10, Car 8
+CE contener la respiración (64 asaltos)
+Dotes Competencia con arma marcial (lanza de caballería)
+Habilidades Avistar +0, Equilibrio +7, Escuchar +0, Montar +7,
+Nadar +9, Saltar +7
+Posesiones equipo de combate más armadura de cuero de gran
+calidad, lanza de caballería de gran calidad, 3 jabalinas, honda
+con 20 balas, montura avispa gigante
+Los jinetes de avispa son elegidos por sus reflejos excelentes, y
+reciben un entrenamiento especial con la lanza de caballería. El
+jinete de la Garra oscura descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales: Fue 13,
+Estrategias y tácticas
+Los jinetes de avispa forman la primera oleada de un ataque
+de la Garra oscura. Estos guerreros “ablandan” al enemigo con
+sus andanadas de proyectiles, antes de la llegada del cuerpo
+principal del ejército. Una vez que la partida de guerra se trabe
+con sus rivales, los jinetes de avispa patrullarán el cielo atentos
+ante la llegada de refuerzos enemigos, para cazar a los adversarios que huyan y para aprovecharse de cualquier objetivo que
+quede expuesto.
+MONTURA AVISPA GIGANTE VD 3
+Sabandija Grande N
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +9, Escuchar +1
+CA 14, toque 10, desprevenida 13 (-1 tamaño, +1 Des, +4 natural)
+Inmune inmunidades de sabandija
+Vel 20' (4 casillas), VI 60' (buena)
+C/C aguijón +6 (1d3+6 más veneno)
+Opciones de ataque veneno (CD 14, 1d6 Des/1d6 Des)
+Espacio 10'; Alcance 5'
+Atq base +3; Prs +11
+Características Fue 18, Des 12, Con 14, Int—, Sab 13, Car 11
+CE rasgos de sabandija
+Dotes —
+Habilidades Avistar +9, Escuchar +1, Supervivencia +1 (+5 para
+orientarse)
+SOLDADO DE LA GARRA
+OSCURA
+Este enorme humanoide reptiliano posee escamas teñidas de negro.
+Empuña una clava descomunal.
+SOLDADO DE LA GARRA OSCURA VD 2
+Humanoide Mediano (reptiliano) NM
+Inic +1; Sentidos Avistar +1, Escuchar +1
+Idiomas común, dracónico
+CA 19, toque 11, desprevenido 18 (+1 Des, +3 armadura, +5
+natural)
+Vel 30' (6 casillas)
+C/C maquahuitl de gran calidad +5 (1d10+4/x3) y mordisco -1
+A distancia jabalina +2 (1d6+3)
+Atq base +1; Prs +4
+Opciones de ataque Lucha a ciegas
+Equipo de combate poción de fuerza de toro, 2 pociones de curar
+heridas moderadas
+Características Fue 17, Des 13, Con 16, Int 8, Sab 12, Car 8
+CE contener la respiración (64 asaltos)
+Dotes Lucha a ciegas
+Habilidades Avistar +1, Equilibrio +6, Escuchar +1, Nadar +7,
+Saltar +7
+Posesiones equipo de combate más armadura de cuero de gran
+calidad, maquahuitl de gran calidad (consulta la página 101),
+5 jabalinas
+El proceso alquímico de Yarshag hace más fuerte, duro y malo a
+uno de cada tres hombres lagarto de la Garra oscura. Estas tropas
+reciben un entrenamiento especial con la gran clava.
+El soldado de la Garra oscura descrito aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales: Fue
+Estrategias y tácticas
+Los soldados de la Garra oscura practican la lucha entre la niebla
+y sobresalen a la hora de combatir en condiciones de visión limitada. Emplean órdenes susurradas en dracónico para mantener
+el contacto entre sí.

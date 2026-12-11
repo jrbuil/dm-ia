@@ -1,0 +1,85 @@
+Gorro rojo joven
+Fata Pequeña
+Dado de golpe: 4d6+8 (22 pg)
+Iniciativa: +5
+Velocidad: 30 (6 casillas)
+CA: 13 (Destreza +1, natural +1, tamaño +1),
+toque 12, desprevenido 12
+Ataque base/Presa: +2/+4
+Ataque: guadaña Mediana +3 c/c (2d4+7/x4)*
+u honda Mediana +5 a distancia (1d6+3)
+Ataque completo: guadaña Mediana +3 c/c (2d4+7/x4)* u
+honda Mediana +5 a distancia (1d6+3)
+Frente/Alcance: 5/5
+Ataques especiales: constitución poderosa, piedra sobrenatu:
+Cualidades especiales: RD 5/hierro frío, visión en la penumbra
+Tiros de salvación: Fort +3, Ref +5, Vol +5
+Características: Fue 14, Des 13, Con 14,
+Habilidades: Avistar +8, Escuchar +8, Esconderse +12,
+Intimidar +8, Moverse sigilosamente +8,
+Supervivencia +8
+Dotes: Ataque poderoso, Iniciativa mejorada
+Entorno: colinas templadas
+Organización: solitario, banda (3 o 5) o partida (7, 9, u 11
+Valor de desafío: 2
+Tesoro: solo 1/2 monedas (más 1 diente de gorro
+Alineamiento: siempre caótico maligno
+Avance: 5-20 DG (Pequeño)
+Ajuste de nivel: +4
+“Incluye los ajustes por la dote Ataque poderoso.
+brote a su espalda, como si fuese una joroba, durante seis meses
+antes de que este caiga y le crezcan brazos y piernas. El gorro l
+rojo que acaba de brotar debe arreglárselas solo inmediatamente y desarrolla rápidamente un comportamiento voraz
+y horrible. Se desarrolla totalmente al cabo de un año de su
+nacimiento.
+Los gorros rojos tienen sus propias supersticiones arraigadas.
+Creen que los ríos contienen espíritus del agua que pueden
+atrapar sus almas, por lo que solamente se bañan en aguas sin
+corrientes. Tampoco les gustan los números pares, por eso
+siempre viajan en grupos impares y ningún gorro rojo llevará
+un número par de monedas en su bolsillo. Los gorros rojos no  L
+devoran a criaturas, pero aquellos que viven cerca de asentamientos humanos a veces veneran a Erythnul, el dios de las
+matanzas. Los gorros rojos adeptos son raros y los clérigos más
+raros aún.
+EL DIENTE DE UN GORRO ROJO
+Cuando un gorro rojo muere, deja tras de si un simple diente. Cualquiera que lleve este diente gana un bonificador por circunstancia
++2 a las pruebas de Carisma cuando trata con fatas y un bonificador
+por circunstancia +4 cuando trata con otros gorros rojos.
+Transmutación leve; NL 6% no puede ser construido; Precio
+Gorro rojo venerable
+Fata Pequeña
+30' (6 casillas) E
+21 (tamaño +1, natural +5, Destreza +5), toque 16,
+desprevenido 16
+guadaña Mediana +11 c/c (2d4+13/x4)* u honda
+Mediana +13 a distancia (1d6+7) ú
+guadaña Mediana +11/+6 c/c (2d4+13/x4)* u honda
+Mediana +13 a distancia (1d6+7) ;
+ral constitución poderosa, piedra sobrenatural
+RD 5/hierro frío, visión en la penumbra
+Avistar +18, Escuchar +18, Esconderse +24, Intimidar +16,
+Moverse sigilosamente +20, Supervivencia +16 *
+Alerta, Ataque poderoso, Hendedura, Iniciativa mejorada,
+Rastrear
+colinas templadas
+) solitario, banda (1 más 2 o 4 gorros rojos jóvenes) o
+partida (2 más 3, 5, 7 0 9 gorros rojos jóvenes)
+ojo) solo 1/2 monedas (más 1 diente de gorro rojo)
+siempre caótico maligno
+13-20 DG (Pequeño)
+OS GORROS ROJOS EN EBERRON
+Las bandas homicidas de gorros rojos merodean por las colinas de
+Khorvaire, abarcando desde las faldas de las montañas Byeshk en
+Droaam en el oeste, hasta las estribaciones de las montañas Capa
+de escarcha en los principados de Lhazaar al este. Los gorros
+rojos se pueden encontrar en grandes números en los páramos de
+Mror, donde sienten en odio visceral hacia los enanos. Los gorros
+rojos que pasan su tiempo cazando enanos cerca de la brecha de
+Goradra se llaman a si mismos “revientaenanos”.
+OS GORROS ROJOS EN FAERÚN
+Los gorros rojos se encuentran por todo Faerún, aunque se
+llevan peor con los medianos de Luiren. En muchos cuentos de
+los medianos, los gorros rojos son descritos como medianos que
+fueron maldecidos con una rabia homicida como castigo por
+algún horrible acto de traición. Sin embargo, esos relatos no son
+más que cuentos.

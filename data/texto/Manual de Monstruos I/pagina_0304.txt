@@ -1,0 +1,102 @@
+Capítulo 6: habilidades
+y dotes de monstruos
+Este capítulo proporciona descripciones de una habilidad, Control de
+forma, y de una serie de dotes que de manera típica solamente son utilizadas por monstruos.
+APRESURAR APTITUD SORTÍLEGA [GENERAL]
+La criatura puede utilizar una aptitud sortílega con gran rapidez.
+Prerrequisito: aptitud sortilega a 102 nivel de lanzador o mayor.
+Beneficio: elige una de las aptitudes sortilegas de la criatura, teniendo en
+cuenta las restricciones descritas más adelante. La criatura puede utilizar esa
+aptitud como una aptitud sortilega apresurada tres veces al día (o menos si la
+aptitud normalmente sólo puede usarse una o dos veces al día).
+Usar una aptitud sortílega apresurada es una acción libre que no
+provoca ataques de oportunidad. La criatura puede realizar otra acción
+(incluso otra aptitud sortílega) en el mismo asalto en que utiliza una aptitud sortílega apresurada. La criatura solamente puede utilizar una aptitud
+sortilega apresurada por asalto.
+La criatura solamente puede seleccionar una aptitud sortílega apresurada que duplique un conjuro menor o igual a la mitad de su nivel de
+lanzador (redondeado hacia abajo) —4. Para orientación, consulta la tabla
+que figura a continuación. Por ejemplo, una criatura que use sus aptitudes
+sortilegas a 15% nivel de lanzador sólo puede apresurar aptitudes sortílegas
+que dupliquen conjuros de 3:* nivel o menos. De forma adicional, una
+aptitud sortílega que duplique un conjuro con un tiempo de lanzamiento
+mayor a 1 asalto completo no puede ser apresurada.
+Normal: habitualmente el uso normal de las aptitudes sortílegas precisa una acción estándar y provoca un ataque de oportunidad, excepto si se
+indica lo contrario.
+Especial: esta dote puede obtenerse varias veces, pero cada vez que la
+criatura la escoja se aplicará a otra de sus aptitudes sortílegas.
+APTITUD SORTÍLEGA APRESURADA Y POTENCIADA
+Nivel de Nivel de Nivel de
+conjuro lanzador a potenciar lanzador a apresurar
+ARMADURA NATURAL MEJORADA [GENERAL]
+La armadura natural de la criatura es más gruesa y más dura que la de otras
+de su misma especie,
+Prerrequisitos: armadura natural, Con 13.
+Beneficio: la armadura natural de la criatura se incrementa en 1.
+Especial: una criatura puede obtener esta dote varias veces. Cada vez
+que la criatura adquiera la dote, su bonificador de armadura natural se
+incrementará en otro punto.
+ATAQUE EN VUELO [GENERAL]
+La criatura puede atacar mientras vuela.
+Prerrequisito: velocidad de vuelo.
+Beneficio: cuando vuela, la criatura puede realizar una acción de movimiento (incluyendo un ataque en picado) y otra acción estándar en cualquier
+punto del movimiento. La criatura no podrá llevar a cabo una segunda acción
+de movimiento durante un asalto en que esté realizando un ataque en vuelo.
+Normal: sin esta dote, la criatura llevaría a cabo una acción estándar
+bien antes o bien después de su movimiento.
+ATAQUE MULTIPLE [GENERAL]
+La criatura es experta en utilizar todas sus armas naturales a la vez.
+Prerrequisito: tres armas naturales o más.
+Beneficio: los ataques secundarios que efectúe la criatura con sus
+armas naturales sufrirán solamente un penalizador 2.
+Normal: sin esta dote, los ataques secundarios de la criatura sufren un
+penalizador =S.
+ATAQUE NATURAL MEJORADO [GENERAL]
+Los ataques naturales de la criatura son más peligrosos de lo que en otro
+caso estipularían su tamaño y tipo.
+Prerrequisitos: ataque natural, ataque base +4.
+Beneficio: escoge una de las formas de ataque natural de la criatura. El daño
+de esta arma de ataque natural se incrementa en un grado, como si se hubiera
+incrementado el tamaño de la criatura en una categoría: 142, 1d3, 1d4, 1d6, 1d8,
+2d6, 3d6, 4d, 6d, 8d6, 12d6. Un arma o ataque que inflija 1d10 puntos de daño
+se incrementa del modo siguiente: 1d10, 2d8, 3d8, 4d8, eds, eds, 12d8.
+COMBATE CON MÚLTIPLES ARMAS [GENERAL]
+Una criatura con tres manos o más puede combatir con un arma en cada una. La
+criatura podrá realizar un ataque adicional por asalto con cada arma adicional.
+Prerrequisitos: Des 13, tres O más manos.
+Beneficio: las penalizaciones por combatir con múltiples armas se ven
+reducidas en 2 en la mano hábil y en 6 en las manos torpes.
+Normal: una criatura sin esta dote sufrirá un penalizador 6 en los ataques que realice con la mano hábil y un penalizador 10 en los que efectúe
+con las manos torpes (tendrá una mano hábil y todas las demás se considerarán torpes). Consulta Atacar con dos armas', en el Manual del jugador.
+Especial: esta dote sustituye a la de Combate con dos armas para las
+criaturas con más de dos brazos.
+CONTROL DE FORMA (SAB)
+Todo personaje que haya contraído la licantropía y sea consciente de ello
+podrá aprender Control de forma como habilidad clásea (un licántropo
+infectado que aún no sea consciente de su condición puede intentar pruebas de Control de formas como habilidad no entrenada). Esta habilidad
+determinará en qué medida un licántropo infectado es capaz de controlar
+voluntariamente su forma. Un licántropo nacido no necesita esta habilidad, debido a que posee un control absoluto sobre su forma.
+Prueba (cambio involuntario): para resistirse a adoptar su forma
+animal de forma involuntaria, el personaje afectado deberá realizar una
+prueba al aparecer la luna cada noche de luna llena. Los personajes heridos
+también deberán realizar la prueba para evitar un cambio involuntario en
+cuanto hayan acumulado un daño igual a una cuarta parte de sus puntos
+de golpe, y cada cuarta parte adicional que pierdan.
+Cambio involuntario CD de Control de forma
+Resistirse a un cambio involuntario 25
+Al fallar una prueba, el personaje deberá permanecer en forma animal
+hasta el siguiente amanecer, momento en que recuperará automáticamente la forma anterior. Un personaje consciente de su condición puede
+realizar un intento para volver a forma humanoide (ver a continuación),
+pero si falla, permanecerá en forma animal hasta el siguiente amanecer.
+Reintentar (cambio involuntario): realiza una nueva prueba para
+resistirse a un cambio involuntario cada vez que ocurre un acontecimiento desencadenante.
+Prueba (cambio voluntario): de forma adicional, un licántropo infectado consciente de su condición puede intentar utilizar esta habilidad de
+manera voluntaria a fin de cambiar a forma animal, asumir una forma
+híbrida, o recuperar su forma humanoide, sin tener en cuenta el estado de
+la luna o si ha sido herido.
+Cambio voluntario CD de Control de forma
+Asumir forma híbrida 15
+Realizar un cambio voluntario a forma animal (con luna llena) 10
+Realizar un cambio voluntario a forma animal (sin luna llena) 15
+Recuperar la forma humanoide (con luna llena”) 25
+Recuperar la forma humanoide (sin luna llena) 20
+*A efectos de juego, la luna llena durará tres días cada mes.

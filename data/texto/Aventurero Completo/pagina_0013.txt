@@ -1,0 +1,96 @@
+Acrobacias (Ex): comenzando en el 6*nivel, un ninja gana
+unbonificador de +2 alas pruebas de Piruetas, Saltar y Trepar.
+Éste aumenta a +4 al alcanzar el 12? nivel y a +6 en el 182.
+Esquiva mediante ki (Sb): desde el 6? nivel, un ninja
+puede utilizar un uso diario de su poder del ki para hacer
+que un ataque dirigido contra él falle cuando normalmente
+lealcanzaría. Siempre que activa esta aptitud, su contorno se
+vuelveborroso, lo que le otorga ocultación (20% de posibilidad
+de fallo) contra todos los ataques durante 1 asalto. Utilizar
+estaaptitud es una acción rápida que no provoca ataques de
+oportunidad.
+Verlo invisible no tiene efecto sobre la ocultación otorgada
+porla aptitud de esquiva mediante hi, pero visión verdadera
+anula la posibilidad de fallo. Esta ocultación no se apila con
+Looriginada por otros efectos que también la otorguen o por
+conjuros como intermitencia o desplazamiento.
+Carrera vertical (Ex): un ninja de 7? nivel o superior puede
+treparo descender por muros y pendientes a gran velocidad.
+Puede escalar a su velocidad como una acción de movimiento
+sinpenalización alguna; sin embargo, debe comenzar y termimrelasalto sobre una superficie horizontal (como el suelo o
+unaazotea). De no conseguirlo cae, sufriendo daño por caída
+según sea la distancia a la que se encuentre del suelo.
+Un ninja sólo necesita una mano libre para utilizar esta
+aptitud, si bien puede ser usada únicamente por uno que no
+leve armadura y su carga no sea superior a ligera.
+Golpe fantasmal (Sb): a 82 nivel y posteriores, un ninja
+puede emplear un uso diario de su poder ki para golpear a
+criaturas incorporales y etéreas como si fuesen corpóreas.
+También puede utilizar esta aptitud para impactar a enemigos
+enel plano Material con normalidad mientras está etéreo (por
+ejemplo, mientras utiliza su aptitud de paso fantasmal).
+Activar la aptitud de golpe fantasmal es una acción de
+"movimiento que no provoca ataques de oportunidad. Afecta al
+siguiente ataque llevado a cabo por el ninja, siempre y cuando
+serealice antes del final de su próximo turno.
+Empleo de venenos mejorado (Ex): comenzando a 92
+nivel, un ninja puede aplicar veneno a un arma como una
+acción de movimiento (normalmente, hacer esto es una acción
+estándar, como aplicar un aceite).
+Evasión (Ex): a partir del 12"nivel, un ninja puede evitar
+el daño de ciertos ataques mediante una salvación con éxito
+de Reflejos (consulta el rasgo de clase de monje, pág. 51 del
+Manual del jugado»). El uso de la aptitud de evasión por parte
+deunninja difiere un poco de la del monje, ya que el primero
+sólo puede utilizarla si no lleva armadura y una carga no
+superiora ligera.
+Mente fantasmal (Sb): en el 14: nivel, un ninja obtiene
+unaresistencia especial contra conjuros de la subescuela de
+escudriñamiento. Para detectarle o verle con uno de estos
+conjuros, el lanzador debe realizar una prueba de nivel de
+lanzador (CD 20 + el nivel de clase del ninja). En el caso de
+conjuros de escudriñamiento (como ojo arcano) que pueden
+explorar la zona en la que se halla el ninja, fallar la prueba
+indica que el conjuro funciona pero que éste no es detectado.
+Los intentos de escudriñar específicamente al ninja no
+funcionan en absoluto si se falla la prueba.
+Visión fantasmal (Sb): a 162 nivel o superior, un ninja
+puede ver a criaturas invisibles y etéreas con la misma facilidad que contempla objetos y criaturas materiales.
+Esquiva mediante ki mayor (Sb): al llegar al 18* nivel,
+la aptitud de esquiva mediante ki de un ninja le otorga una
+ocultación total (50% de posibilidad de fallo).
+Paseo fantasmal (Sh): en el 202 nivel, un ninja puede
+utilizar dos usos diarios de su poder ki para entrar en el plano
+Etéreo durante un período prolongado. Esta aptitud funciona
+como el conjuro excursión elérea con un nivel de lanzador igual
+al nivel de clase del ninja
+(NT: este poder se tradujo como “Forma fantasmal” en la Dragon,
+pero ya existe un conjuro de forma fantasmal, por lo que hemos
+decidido cambiarlo por “Paseo fantasmal”).
+CONJUNTO INICIAL DEL NINJA
+HUMANO
+Armadura: ninguna (velocidad 30).
+Armas: kama (1d4, ligera, 2 lb, cortante).
+Arco corto (1d6, crit. x3, inc. de distancia 60) 2 1b, perforante).
+20 shuriken (1d2, inc. de distancia 10, 1/2 lb, perforante).
+Selección de habilidades: escoge una cantidad de habilidades igual a 7 + tu modificador de Int.
+Penalizador
+Habilidad Rangos Caract. de armadura
+Abrir cerraduras 4 Des =
+Avistar 4 Sab =
+Buscar 4 Int =
+Equilibrio 4 Des +0
+Esconderse 4 Des +0
+Escuchar 4 Sab —
+Inutilizar mecanismo 4 Int +0
+Moverse sigilosamente 4 Des +0
+Piruetas 4 Des +0
+Dote: Disparo a bocajarro.
+Dote adicional: Disparo preciso.
+Equipo: mochila con odre de agua, raciones de viaje para
+un día, petate, saco, pedernal y acero. Linterna con capucha,
+3 pintas de aceite. Carcajcon 20 flechas.
+Oro: 4d4 po.
+=_  ROBACONJUROS
+Los robaconjuros utilizan sus habilidades y la magia arcana
+para absorber las aptitudes de sus oponentes y volver los

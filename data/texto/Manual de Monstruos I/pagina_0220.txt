@@ -1,0 +1,110 @@
+AASIMAR
+Aasimar, combatiente de 1*" nivel
+Ajeno Mediano (nativo)
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +4
+Velocidad: 20' en cota de escamas (4 casillas); velocidad base 30'
+CA: 16 (+4 cota de escamas, +2 escudo pesado), toque 10, desprevenido 16
+Ataque base/Presa: +1/+2
+Ataque: espada larga +2 /c (1d8+1/19-20) o ballesta ligera +1 a distancia
+Ataque completo: espada larga +2 /c (1d8+1/19-20) o ballesta ligera +1
+Espacio/Alcance: 5'/5'
+Ataques especiales: luz del día
+Cualidades especiales: resistencia al ácido 5, a la electricidad 5 y al frío
+5, visión en la oscuridad hasta 60'
+Salvaciones; Fort +3, Ref +0, Vol +0
+Características: Fue 13, Des 11, Con 12, Int 10, Sab 11,
+Car 10
+Habilidades: Avistar +3, Escuchar +1, Montar +1, Saber
+(religión) +1, Sanar +1
+Dotes: Iniciativa mejorada
+Entorno: llanuras templadas
+Organización: solitario, pareja o equipo (3-4)
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: cualquiera bueno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Este ser tiene la apariencia de un humano bien parecido,
+rasgos serenos y tranquilos, y un brillo interior que resplandece
+en su rostro.
+Los aasimar, que han sido bendecidos con un toque
+sagrado, por regla general suelen ser altos, bien parecidos
+y agradables. Algunos poseen rasgos físicos menores que
+sugieren su herencia, como cabello plateado, ojos dorados
+o una mirada antinaturalmente intensa.
+La mayoría de ellos son decididamente de alineamiento bueno.
+Luchan contra las causas malignas
+eintentan influir en los demás para
+que hagan lo correcto. De vez en
+cuando, asumen el papel crítico y
+vengativo de sus antepasados celestiales, pero esto sucede en muy pocas
+ocasiones. Rara vez se les encuentra
+desempeñando posiciones de liderazgo,
+y con frecuencia acostumbran a vivir en
+soledad debido a su absoluta dedicación
+a la causa del bien. Otros son menos
+fanáticos y encajan a la perfección en la
+sociedad humana normal.
+Combate
+A los aasimar suelen gustarles los enfrentamientos justos y directos. Sin embargo,
+cuando se trate de un enemigo particularmente maligno, combatirán con total
+convicción y hasta la muerte.
+Luz del día (St): una vez al
+día los aasimar pueden utilizar luz del día, como el conjuro lanzado por un lanzador de
+conjuros de 1.* nivel o de sus mismos
+niveles de clase, lo que sea mayor.
+Habilidades: los aasimar poseen un bonificador racial de +2 a las pruebas de Avistar y Escuchar.
+El combatiente aasimar que te presentamos aquí posee las puntuaciones
+de característica siguientes, antes de los ajustes raciales: Fue 13, Des 11,
+Los aasimar como personajes
+Los personajes aasimar poseen los rasgos raciales siguientes.
+— +2 Sabiduría, +2 Carisma.
+— Tamaño Mediano
+— La velocidad táctica terrestre de un aasimar es de 30",
+—-Visión en la oscuridad hasta 60.
+— Habilidades raciales: los aasimar poseen un bonificador racial de +2
+a las pruebas de Avistar y Escuchar.
+—- Dotes raciales: un aasimar obtiene dotes de acuerdo con sus niveles
+de clase.
+— Ataques especiales (ver más arriba): luz del día.
+— Cualidades especiales (ver más arriba): resistencia al ácido 5, a la
+electricidad 5 y al frío 5.
+—- Idiomas automáticos: común, celestial. Idiomas adicionales: dracónico, élfico, enano, gnomo, mediano, silvano.
+— Clase predilecta: paladín.
+— Ajuste de nivel: +1.
+TIFLIN
+Tiflin, combatiente de 1.:* nivel
+Ajeno Mediano (nativo)
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 15 (+1 Des, +3 armadura de cuero tachonado, +1 escudo ligero),
+toque 11, desprevenido 14
+j Ataque base/Presa: +1/+2
+ballesta ligera +2 a distancia (1d8/
+Ataque completo: estoque
+ligera +2 a distancia (1d8/19-
+Espacio/Alcance: 5'/5'
+Ataques especiales: oscuridad
+Cualidades especiales:
+resistencia a la electricidad 5,
+al frío 5, y al fuego 5, visión
+en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref
+Características: Fue 13,
+Habilidades: Engañar +4,
+Esconderse +5, Juegos de manos
++1, Moverse sigilosamente +1
+Dotes: Soltura con un arma (estoque)
+Entorno: llanuras templadas
+Organización: solitario, pareja o
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: cualquiera
+¿maligno (normalmente)
+y 2 Ayance: según clase
+de personaje
+Ajuste de nivel: +1
+Aasimar
+Planodeudos

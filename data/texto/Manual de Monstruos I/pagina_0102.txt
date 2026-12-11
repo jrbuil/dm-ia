@@ -1,0 +1,94 @@
+cc ccoo
+Estas criaturas no pueden alejarse más de 180' de la masa de agua de la Empapar (Ex): el toqu
+' que hayan sido conjurados. linternas descubiertas y der
+Los elementales de agua hablan acuano, aunque rara vez deciden uti- siempre que éstas posean tar
+'lizarlo. Cuando lo hacen, sus voces suenan como el romper de las olas en el fuego mágico que toque c
+una costa rocosa o el ulular de una tempestad marina. lanzador de nivel igual al tot
+Maestría del agua (Ex); «
+Combate ataque y al daño si tanto él con
+El elemental de agua prefiere combatir en una gran masa de agua en la que enemigo estuviera en tierra, e
+e eda desaparecer bajo las olas y surgir de repente detrás de sus oponentes. | y al daño (estos modificadore
+Elemental de aire Pequeño Elemental de aire Mediano
+Elemental Pequeño (aire, extraplanario) Elemental Mediano (aire, extraplanaric
+VI 100 (perfecta) (20 casillas) VÍ 100 (perfecta) (20 casillas)
+toque 14, desprevenido 14 desprevenido 13
+Ataque: golpetazo +5 c/c (1d4) golpetazo +8 c/c (1d6+1)
+“Ataque completo: 2 golpetazos +5 c/c (1d4) 2 golpetazos +8 c/c (1d6+1)
+Espacio/Alcance: 5/5 5/5
+“Ataques especiales: maestría del aire, torbellino maestría del aire, torbellino
+Cualidades especiales: rasgos de elemental, visión en la rasgos de elemental, visión en la oscurida
+oscuridad hasta 60' hasta 60'
+Avistar +3, Escuchar +2 Avistar +4, Escuchar +3
+Ataque en vuelo, Iniciativa mejorada*, Ataque en vuelo, Esquiva, Iniciativa
+Sutileza con las armas? mejorada*, Sutileza con las armas?
+plano Elemental del aire plano Elemental del aire
+Organización: solitario solitario
+Valor de desafío: 1 3
+Tesoro: ninguno ninguno
+“Alineamiento: neutral (normalmente) neutral (normalmente)
+Avance: 3 DG (Pequeño) 5-7 DG (Mediano)
+“Ajuste de nivel: == —
+Elemental de aire Enorme Elemental de aire mayor
+Elemental Enorme (aire, extraplanario) Elemental Enorme (aire, extraplanario)
+Iniciativa: +13 +14
+Velocidad: V1 100' (perfecta) (20 casillas) Vl 100' (perfecta) (20 casillas)
+toque 17, desprevenido 12 toque 18, desprevenido 16
+taque completo: 2 golpetazos +19 c/c (2d8+4) 2 golpetazos +23 c/c (2d8+5)
+ques especiales: maestría del aire, torbellino maestría del aire, torbellino
+alidades especiales: rasgos de elemental, RD 5/-, visión en la rasgos de elemental, RD 10/-, visión en
+] oscuridad hasta 60' la oscuridad hasta 60'
+Características: Fue 18, Des 29, Con 18, Fue 20, Des 31, Con 18,
+Habilidades: Avistar +12, Escuchar +11 Avistar +14, Escuchar +14
+Dotes: Ataque elástico, Ataque en vuelo, Ataque elástico, Ataque en vuelo, Esquiva,
+Esquiva, Iniciativa mejorada*, Movilidad, Iniciativa mejorada%, Lucha a ciegas,
+Reflejos de combate, Sutileza con Movilidad, Reflejos de combate, Sutileza
+las armas? con las armas, Voluntad de hierro
+plano Elemental del aire plano Elemental del aire
+a : solitario solitario
+or de desafío: 7 9
+ninguno ninguno
+Alineamiento: neutral (normalmente) neutral (normalmente)
+Avance: 17-20 (Enorme) 22-23 DG (Enorme)
+Ajuste de nivel: = —
+e del elemental apaga las antorchas, fogatas,
+nás llamas desprotegidas de origen no mágico,
+naño Grande o menor. La criatura podrá disipar
+mo un conjuro de disipar magia lanzado por un
+al de DG del elemental.
+l elemental de agua gana un bonificador de +1 al
+10 su enemigo están en contacto con el agua. Si su
+l elemental sufriría un penalizador de +4 al ataque
+no están incluidos en el bloque de estadísticas).
+Elemental de aire Grande
+) Elemental Grande (aire, extraplanario)
+V1 100' (perfecta) (20 casillas)
+20 (A tamaño, +7 Des, +4 natural), toque
+16, desprevenido 13
+maestría del aire, torbellino
+d rasgos de elemental, RD 5/-, visión en la
+oscuridad hasta 60'
+Avistar +6, Escuchar +5
+Ataque en vuelo, Esquiva, Inic. mejorada?,
+Ref. de combate, Sutileza con las armas?
+plano Elemental del aire
+solitario
+ninguno
+neutral (normalmente)
+9-15 DG (Grande)
+Elemental de aire anciano
+Elemental Enorme (aire, extraplanario)
+V1 100 (perfecta) (20 casillas)
+27 (2 tamaño, +11 Des, +8 natural), toque
+19, desprevenido 16
+maestría del aire, torbellino
+rasgos de elemental, RD 10/-, visión en la
+oscuridad hasta 60'
+Avistar +29, Escuchar +29
+Araque elástico, Ataque en vuelo, Esquiva,
+Hendedura, Iniciativa mejorada”, Lucha
+a ciegas, Movilidad, Reflejos de combate.
+Sutileza con las armas”, Voluntad de hierro
+plano Elemental del aire
+solitario
+ninguno
+neutral (normalmente)

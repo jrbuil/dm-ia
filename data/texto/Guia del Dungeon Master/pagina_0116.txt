@@ -1,0 +1,66 @@
+Ejemplo de PNJ clérigo de 10/ nivel: humano Clr 10; VD 10; humaprevenido 22; Atq base +7; Prs +8; Atq +8 cuerpo a. cuerpo (1d8+2,maza de
+armas +1) o +6 a distancia (1d8+1/19-20, ballesta ligera con virotes de ballesta +1); Atq completo +8/+3.cuerpo a cuerpo (1d8+2, maza de armas +1),
+0+6 a distancia (1d84+1/19-20, ballesta ligera con virotes de ballesta +1); AE,
+¡expulsar muertos vivientes 4 /día; CE +; AL NB; TS Fort +9, Ref +4, Vol
+| Habilidades y dotes: Concentración +15, Conocimiento de conjuros+13,.)
+¿Escuchar +17; Conjurar en combate, Elaborar poción, Inscribir rollo de
+¡pergamino, Reflejos rápidos, Soltura con un arma (maza de armas)...
+Conjuros de clérigo preparados (6/6/6/5/5/3; salvación CD 14 + nivel del
+conjuro): O: detectar magia, luz, orientación divina (2), resistencia (2); 1;: bendecir (2), escudo de la fe, perdición (2), santuario*; 2.%: auxilio divino, curar heridas
+moderadas”, explosión de sonido, fuerza de toro (2), inmovilizar persona; 3:: círculo mágico contra el mal, disipar magia (2), luz abrasadora, protección contra la
+¡gnergía?; 4; arma mágica mayor, inmunidad a conjuros”, poder divino, restable-
+¡cimiento (2);.5.”: descarga flamigera, resistencia a conjuros*, visión verdadera. |
+“Conjuro de dominio. Dominios: Curación (lanza conjuros de curación |
+¡conun +1 en el nivel de lanzador), Protección (custodia protectora que otor- |
+ga un bonificador de resistencia de +10 en la siguiente salvación, 1/día).
+Pertenencias: armadura completa +1, escudo pesado de acero +1, anillo de protección +4, presea de sabiduría +2, maza de armas +1, ballesta ligera, 10 virotes
+TaBLA 4-14: PN] cLÉRIGO
+¡Nivel pg CA Cuerpo a cuerpo A distancia F/R/V
+*Incluye los conjuros de dominio. Debes escoger un conjuro de los dominios a
++1,2 rollos de pergamino de curar heridas leves, símbolo sagrado de made-,
+ra, 6 antorchas.
+PNJ DRUIDA
+| Puntuaciones de característica iniciales: Fue 10, Des 14, Con 13,
+¡ Puntuaciones de característica incrementadas: 4;, Sab 16; 8:, Sab
+| Ejemplo de PNJ druida de 5.” nivel: hombre lagarto Drd 5; VD 6;.
+humanoide Mediano (reptiliano); DG 748+14; pg 50; Inic +2; Vel 30; CA
+19, toque 12, desprevenido 17; Atq base +3; Prs +4; Atq +5 cuerpo a cuerpo (1d4+1, 2 garras) y +3 cuerpo a cuerpo (1d4, mordisco); o +6 cuerpo a,
+cuerpo (1d6+2/18-20, cimitarra +1); o +7 a distancia (1d6,.honda de gran
+calidad); Atq completo +5/+5 cuerpo a cuerpo (1d4+1, 2 garras) y. +3 cuer-
+¿po.a cuerpo (1d4, mordisco); o +6 cuerpo a cuerpo (1d6+2/18-20, cimita-
+¿rra +1); o +7 a distancia (1d6, honda de gran calidad); AE -; CE compañe-
+¡ro animal, compartir conjuros, empatía salvaje, forma salvaje (animal
+¡Pequeño o Mediano 1/día), pisada sin rastro, resistir la atracción de la naturaleza, sentido de la naturaleza, vínculo con el compañero, zancada forestal, aguantar la respiración; AL N; TS Fort +6, Ref +6, Vol +7; Fue 12,.
+Pts. habilidad/Dotes Conjuros por día* Equipo
+3/3 armadura laminada, escudo pesado de acero,
+cuerpo a cuerpo dgc, a distancia normal, 300 po
+4/4 armadura de placas y mallas, escudo pesado de acero,
+cuerpo a cuerpo dec, a distancia normal, 1.000 po
+4/4/3 armadura completa, escudo pesado de acero,
+cuerpo a cuerpo dgc, a distancia normal, 600 po
+5/5/5/4 armadura pesada +1, escudo pesado de acero,
+cuerpo a cuerpo dec, a distancia normal, 3.600 po
+6/6/5/5/3 armadura pesada +1, escudo pesado de acero +1,
+cuerpo a cuerpo.dgc, a distancia normal, 6.200 po
+6/6/6/5/3/2 armadura pesada +1, escudo pesado de acero +1,
+anillo de protección +1, cuerpo a cuerpo dgc, a
+distancia normal, 7.000 po
+6/6/6/5/5/3 armadura pesada +1, escudo pesado de acero +1,
+anillo +1, cuerpo a cuerpo dgc, a distancia
+normal, presea de sabiduría +2, 11.500 po
+6/3/6/6/5/5/3 armadura pesada +1, escudo pesado de acero +1,
+amuleto de armadura natural +1, anillo +1, cuerpo...
+a cuerpo +1, a distancia normal, presea +2, 14.000 po
+6/8/7/6/6/5/3/2 armadura pesada +1, escudo pesado de acero +1,
+amuleto +1, anillo +1, cuerpo a cuerpo +1, a
+distancia normal, guantes de destreza +2,
+6/8/3/6/6/5/5/3 armadura pesada +1, escudo pesado de acero +1,
+amuleto +1, anillo +1, cuerpo a cuerpo +1,.a
+distancia normal, guantes +2, presea +4, 16.000 po
+6/8/8/7/6/6/5/4/3 armadura pesada +2, escudo pesado de acero +2,
+amuleto +1, anillo +1, cuerpo a cuerpo +1, a
+distancia normal, guantes +2, presea +4, 41.000 po
+6/8/8/8/7/6/6/5/3/2 armadura pesada +2, escudo pesado de acero +2,
+amuleto +1, anillo +1, cuerpo a cuerpo +1, a
+distancia normal, guantes +2, presea +6, 44.000 po
+propiados por cada nivel de conjuro,

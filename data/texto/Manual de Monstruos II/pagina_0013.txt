@@ -1,0 +1,106 @@
+Las aptitudes especiales pueden 5er extraordina rias, sortilegas
+osobrenarurales, o pueden no tener clasificación, en cuyo caso la
+aptitud se considera natural.
+Extraordinaria (Ex): estas aptitudes no son mágicas, no de
+saparecen en un campo antimagia, y no son afectadas por nada
+que interrumpa la magia. Si no se indica lo contrario, usar una
+aptitud extraordinaria se considera como una acción graruita
+Sortilega (St): estas aptitudes son mágicas y funcionan igual
+que los conjuros; si bien no lo son, y por tanto carecen de com
+ponentes verbales, somáticos, materiales, de toco o de PX. Estos
+efectos desaparecen en un campo antimagia y pueden ser afecta
+dos por la resistencia a conjuros. Suele haber un límite al núme
+ro de veces que puede usarse una aptitud sorrilega, pero si se indica “siempre activa" o "a voluntad” no hay limites de uso.
+Una criatura con aptitudes sortilegas tiene un nivel de lanzador
+efectivo, que marca la dificultad para disipar sus efectos sortilegos y
+define las variables que dependen del nivel, tales como alcance y
+duración, Este nivel de lanzador efectivo no afecta a las aptitudes
+sortlegas que la criatura puede poseer, a veces el nivel de lanzador
+es inferior al que tun personaje lanzador de conjuros necesitaria pará lanzar el conjuro del mismo nombre, De la misma manera, una
+criatura no necesita tener un nivel en una clase particular de lanzador de conjuros para poder utilizar una aptitud sortilega que se parezca a un conjuro de esa clase, El tiro de salvación (si lo hay) para
+resistirse o negar el efecto de una aptitud sortilega tiene una CD de
+10+el nivel del conjuro al que se asemeja o que duplica la aptitud
+en cuestión (el nivel más bajo posible, si varia según la clase) + el
+modificador de Carsma de la crnatura.
+Sino se indica lo contrario, usar una aptitud sortilega se consi
+dera una acción estándar, y emplearla mientras se es amenazado
+dará lugar a un ataque de oportunidad, Las aptitudes sortilegas pueden ser interrumpidas igual que los conjuros, pero no pueden ser
+utilizadas a modo de contraconjuro ni ser contrarrestadas, si bien si
+pueden ser utilizadas defensivamente igual que los conjuros (ver la
+descripción de la habilidad Concentración, en el capítulo 4 del
+Manual del jugador).
+Sobrenatural (Sb): las aptitudes sobrenaturales son mágicas y de
+Sparecen en un campo antimagia, pero no resultan a fecradas por la LE
+sistenciaa conjuros. Á menos que se diga lo contrario, usar una aptitud
+sobrenatural se considera una acción estándar. Al igual que las aptitu
+des sortilegas, pueden tener un limite de usos o pueden usarse a voluntad. Sin embargo, las aptitudes sobrenaturales no dan lugar a ataques de oportunidad y nunca requieren pruebas de Concentración.
+ATAQUES ESPECIALES
+Está línea indica los ataques especiales de la criatura (si no los tiene, esta linea se omitirá). A continuación se detallan los ataques es
+peciales más comunes, Cuando se indique una CD específica para
+los tiros de salvación contra ataques especiales, ésta se referirá a
+una criatura con los DG y puntuaciones de caracteristicas indicados en el bloque principal de estadisticas. Puede encontrarse in
+formación adicional en los textos descriptivos de las criaturas.
+Agarrón mejorado (Exj: si la criatura logra impactar con un
+arma Cuerpo a Cuerpo (normalmente, garra o mordisco), infligirá
+daño normal e intentará iniciar una presa como acción gratuita,
+sin provocar con ello un ataque de oportunidad (ver “Presa,
+capítulo 8 del Manual del jugador). No sera necesario un at:
+toque inicial, y las criaturas Menudas o Pequeñas ho sufrirán 1
+penalizador especial de tamaño, sino que utilizarán su modifica
+dor de tamaño habitual, A menos que se indique lo contrario, el
+agar 1 mej rado lunciona sólo contra criaturas que esten; pul lo
+menos) una categoría de tamaño por debajo de la criatura
+La criatura puede realizar la presa normalmente, O sencillamente
+usar la parte del cuerpo empleada en el agarrón mejorado para in
+movilizar a su oponente. Si decide hacer esto último, la criatura su
+frirá un penalizador de -20 en las pruebas de presa hasta el siguiente
+alto (en el cual decidirá si seg 1alizador
+ro no asumiendo ese per
+de -20), pero no se considerara bajo la presa durante ese periodo: no
+perdera su bontficador de Destreza a la CA, seguirá amenazando su
+zona, y podra usar sus restantes ataques de tormá norma
+normal, una inmovilización con éxito
+aparte del que ya infligiera el arma
+Al contrario que una pre
+no inflige ningún daño adicional
+en el primer asalto (a menos que se indique lo contrario: por ejem
+plo, la aptitud de constreñir inflige daño en el mismo asalto). Si la
+criatura posee alguna aptitud que le permita infligir daño extra, cada prueba con éxito que realice en asaltos sucesivos infligirá el daño
+ndicado para el ataque que causara la inmovilización, $1 no es asi, in-
+Migirá también el daño de todos los ataques especiales aplicables (la
+¿ ntidad de daño se indica en el texto descriptivo de la coattra
+Cuando una er
+tura consigue una inmovilización mediante un
+ataque dle agarron mejorado, arrastra al oponente hasta su espacio.
+mir el -20 a las
+1és de oporl unidad 51 la ecnarura decic é asu-
+O no provoca ata
+2 MOVerse
+uebas de presa, pu (proba bleme te,
+llevándose a su oponente), siempre que pueda cargar con el peso
+Arma de aliento (Sb): los ataques de arma de aliento suelen in
+fioir daño, y a menudo están basados en algún tipo de energia (como el fuego). Se permite una salvación de Reflejos para sufrir sólo
+la mitad del daño; la CD es 105 1/2 DG de la criatura + modificador
+de Construcion de la criatura. Á menos que sE diga lo contrario, la
+criatura es inmune asu propia arma de aliento, y también a las de
+otros de su misma especie,
+Conjuros: algunas criaturas pueden ejecutar sortilegios arcanos
+o divinos igual que hacen los miembros de las clases lanzadoras de
+conjuros ( y activar objetos mágicos según corresponda). Estas criaturas están sujetas a las mismas reglas de lanzamiento de conjuros
+que los personajes. El número de conjuros diarios y los conjuros
+concretos de una criatura están anotados en el bloque principal de
+estadisticas
+lmente a
+Las cnaturas lanzadoras de conjuros no pertenecen rea
+ninguna clase, a menos que su entrada así lo indique, y por tanto no
+obtienen aptitudes o dotes de clase, Por ejemplo, una criatura que
+pueda lanzar conjuros arcanos como un hechicero no puede tener
+un familiar. Una criatura que lance sortilegios de clérigo pero no
+tenga un nivel de clerigo efectivo tendrá que preparar
+confuros
+de la torma normal vno recibirá conjuros de dominio adiciona
+si bien puede ser capaz de elegir conjuros de dominios concretos.
+En cualquier caso, una criatura de este tipo no tendrá acceso a los
+poderes concedidos de un dominio,
+Constreñir (Ex): tras una prueba de presa con éxito (ver Presa,
+en el capitulo 8 del Manual del jugador), este ataque especial estruja

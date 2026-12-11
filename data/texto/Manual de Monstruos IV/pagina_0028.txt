@@ -1,0 +1,78 @@
+su alrededor resplandece con fulgor propio. La parte baja de su cuerpo
+no es más que un caudal de llamas, que se enrolla a sus espaldas como
+la cola de una serpiente.
+DiscíPULO DEL HOLOCAUSTO VD 15
+Elemental Grande (extraplanario, fuego) siempre NM
+Inic +9; Sentidos visión en la oscuridad 60'; Avistar +23, Escuchar +23
+Idiomas común, dracónico, ígnaro, térraro
+CA 21, toque 14, desprevenido 16 (+5 Des, -1 tamaño, +7 natural)
+pg 221 (26 DG); curación rápida 5; RD 10/mágico
+Inmune fuego, inmunidades de elemental
+Debilidades vulnerabilidad al frío
+Vel 30' (6 casillas), VI 40' (perfecta)
+C/C proyectil ígneo +24 toque (8d6 fuego/19-20)
+A distancia proyectil Ígneo +24 toque (8d6 fuego/19-20)
+Espacio 10'; Alcance 10'
+Opciones de ataque impacto mágico
+Acciones especiales oleada de llamas
+Aptitudes sortílegas (NL 18)
+A voluntad: bola de fuego (CD 19), escudo de fuego (sólo cálido,
+3/día: muro de fuego
+1/día: tromba de meteoritos (CD 25)
+Características Fue 21, Des 21, Con 19, Int 14, Sab 20, Car 22
+CE gracia elemental, rasgos de elemental
+Dotes Alerta, Conjurar en combate, Crítico mejorado (proyectil
+ígneo), Gran fortaleza, Iniciativa mejorada, Reflejos rápidos,
+Soltura con un arma (proyectil ígneo), Soltura con una aptitud
+(oleada de llamas), Voluntad de hierro
+Habilidades Avistar +23, Concentración +24, Conocimiento de
+conjuros +20, Escuchar +23, Saber (arcano) +18, Saber (los
+Planos) +18, Supervivencia +5 (+7 en otros planos), Trepar +21
+Avance 27-40 DG (Grande)
+Aura de calor (Sb): al final de cada uno de sus turnos, las criaturas
+a 15” o menos de un discípulo del holocausto deberán superar
+CONOCIMIENTO SOBRE LOS DISCIPULOS DEL
+HOLOCAUSTO
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los discípulos del holocausto. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo
+los de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+15 Esta criatura compuesta de fuego es, obviamente, un
+elemental. Este resultado revelará todos sus rasgos de
+elemental y el subtipo de fuego.
+25 Esta criatura es un discípulo del holocausto. Sirve a Imix,
+príncipe de los elementales de fuego malignos. Puede
+inundar la zona circundante con una letal oleada de llamas.
+30 La abrasadora aura del discípulo puede hacer que las
+criaturas que se acerquen a él queden fatigadas y
+exhaustas.
+35 Un discípulo del holocausto ataca a los objetivos más
+vulnerables con sus proyectiles ígneos. Uno de estos
+ataques puede aniquilar incluso al guerrero más duro.
+Discípulo del holocausto
+un TS de Fortaleza contra CD 27, o quedar fatigadas. Un TS
+con éxito niega este efecto. Una criatura fatigada que falle
+otro TS quedará exhausta. Cada criatura tendrá que realizar
+este TS cada asalto que esté dentro del área de efecto, sin
+importar si ha superado sus salvaciones anteriores o no.
+Una criatura que tenga resistencia o inmunidad al fuego será
+inmune a este efecto, así como cualquier otra que no sea
+vulnerable por cualquier razón a los efectos del calor extremo.
+Las condiciones de fatiga y exhausto terminarán 1 minuto
+después de abandonar el área de efecto. La CD del TS se basa
+en Constitución.
+Proyectil ígneo (Sb): un discípulo del holocausto puede disparar
+un proyectil de fuego a un objetivo, como ataque de toque
+en cuerpo a cuerpo o a distancia. El ataque de toque a
+distancia tiene un alcance máximo de 200' sin incrementos de
+distancia.
+Oleada de llamas (Sb): una vez por asalto, como acción estándar,
+un discípulo del holocausto puede generar una oleada de
+fuego desde su propio cuerpo. Cualquier criatura a 60' o
+menos del discípulo deberá superar un TS de Reflejos contra
+CD 29, o sufrir 13d6 puntos de daño por fuego. Un TS con
+éxito reducirá el daño a la mitad. La CD del TS se basa en
+Constitución.
+El daño de la oleada de llamas aumenta en 1d6 adicional
+por cada 2 DG más que tenga el discípulo del holocausto.

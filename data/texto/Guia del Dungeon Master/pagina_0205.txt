@@ -1,0 +1,97 @@
+Búho Mediano (familiar): VD >; bestia mágica Mediana; DG 2; pg 13
+prevenido 13; Atq base +1; Prs +3; Atq +2 cuerpo a cuerpo (1d4+2, garras);
+Atq completo +2 cuerpo a cuerpo (1d4+2, garras) y +0 cuerpo a cuerpo
+(1d6+1, mordisco); Espacio/Alcance 5'/5', AE >; CE aptitudes concedidas,.,
+evasión mejorada, visión en la penumbra; AL cualquiera; TS Fort +4, Ref;
+Habilidades y dotes: Avistar +14, Escuchar +14, Moverse sigilosamente |
+1+19; Ataque múltiple (consulta el Manual de monstruos). )
+Cuervo Pequeño (familiar): VD >; bestia mágica Pequeña; DG 1; pg 1/2!
+¿de los del amo; Inic +1; Vel 10',V140' (regular); CA 13, toque 12, despreveni-
+¿do 12; Atq base +0; Prs -7; Atq +2 cuerpo a cuerpo (1d3-3, garras); Atq completo +2 cuerpo a cuerpo (1d3-3, garras); Espacio/Alcance 5/5; AE; CE aptitudes concedidas, evasión mejorada, visión en la penumbra; AL cualquiera;
+Habilidades y dotes: Avistar +6, Escuchar +6; Sutileza con un arma.
+¡ —Glotón (familiar): VD +; bestia mágica Mediana; DG 3; pg 25 6 1/2 de |
+Arq base +2; Prs +4; Atq +4 cuerpo a cuerpo (1d4+2, garra); Atq completo +4 |
+cuerpo a cuerpo (1d4+42, 2 garras) y —1 cuerpo a cuerpo (1d6+1, mordisco);
+Alcance/Espacio 5/5 AE furia; CE aptitudes concedidas, evasión mejorada, olfato, visión en la penumbra; AL cualquiera; TS Fort +7, Ref +5, Vol +2;
+Habilidades y.dotes: Avistar +6, Escuchar +6, Trepar +10; Alerta, Dureza,
+¿Rastrear.
+Furia (Ex): si un glotón sufre daño en combate, en el siguiente asalto
+¡adquirirá +4 en Fuerza, +4 en Constitución, y —2 en la CA; este familiar
+¿puede finalizar su furia voluntariamente como acción gratuita.
+Lagarto Gigante (familiar): VD + bestia mágica Mediana; DG 3; pg 22
+,6.1/2 de los del amo; Inic +2; Vel 30', Nd 30CA 16, toque 12, desprevenido
+114; Atq base +2; Prs +5; Atq +5 cuerpo a cuepro (1d8+4, mordisco); Atq completo +5. cuerpo a cuerpo (1d8+4, mordisco); CE aptitudes concedidas, evasión mejorada, visión en la penumbra; AL cualquiera; TS Fort +6, Ref +5,
+Habilidades: Avistar +4, Escuchar +4, Esconderse +7 (+15. en zonas. bosco-)
+sas o cubiertas), Moverse sigilosamente +6, Trepar +9; Alerta, Gran fortaleza.
+Leopardo (familiar): VD; bestia mágica Mediana; DG 3;pg 196 1/2 de los |
+del amo; Inic +4; Vel 40, Tr 20, CA 16, toque 14, desprevenido 12; Atq base +2;
+Prs +5; Atq +6 cuerpo a cuerpo (1d6+3, mordisco); Atq completo +6 cuerpo a
+cuerpo (1dé +3, mordisco) y +1 cuerpo a cuerpo (1d3+1, 2 garras); Espacio/Alcance 5/5, AE abalanzarse, agarrón mejorado, desgarramiento 1d3+1; CE aptitudes concedidas, evasión mejorada, olfato, visión en la penumbra; AL cual-
+Habilidades y dotes: Avistar +6, Equilibrio +12, Escuchar +6, Esconderse +9
+1 (+17 en zonas de hierba alta o maleza densa), Moverse sigilosamente +8, Sal-
+¡tar +7, Trepar +11 (o las del amo, si son mejores): Alerta, Sutileza con un arma.
+Abalanzarse (Ex): si un leopardo carga contra un enemigo, podrá efectuar un ataque completo, incluyendo dos maniobras de desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el leopardo debe acertar con su ataque de mordisco. Si gana la prueba de presa, podrá desgarrar.
+Desgarramiento (Ex): bonif. de ataque +6 cuerpo a cuerpo, daño 1d3+1.
+Rata terrible (familiar): VD > bestia mágica Pequeña; DG 1; pg 1/2 de los
+del amo; Inic +3; Vel 40', Tr 20'; CA 16, toque 14, desprevenido 13;.Atq base +0;
+Prs 4; Atq +4 cuerpo a cuerpo (1d4 más enfermedad, mordisco); Atq comple-
+¿to +4 cuerpo a cuerpo (1d4 más enfermedad, mordisco); AE enfermedad; CE
+¡aptitudes concedidas, evasión mejorada, olfato, visión en la penumbra; AL cual-
+¿Habilidades y dotes: Esconderse +8, Escuchar +4, Moverse sigilosamen-
+Lte +4, Trepar+11; Alerta, Sutileza con un arma, !
+Enfermedad (Ex): fiebre de la mugre; mordisco, Fortaleza CD 12, periodo de incubación 1d3 días, daño 1d3 Destreza y 1d3 Constitución (con-|
+sulta “Enfermedades”, en la página 292).
+Serpiente víbora Mediana (familiar): VD —; bestia mágica Media]
+toque 13, desprevenido 14; Atq base +1; Prs +0; Atq +4 cuerpo a.cuerpo..
+(1d4-1 más veneno, mordisco); Atq completo +4 cuerpo a cuerpo (1d4-1|
+- ¿más veneno, mordisco); Espacio/Alcance 5'/5 AE veneno; CE aptitudes
+concedidas, evasión mejorada, olfato; AL cualquiera; TS Fort +3, Ref +6,
+|. Habilidades y dotes: Avistar +5, Equilibrio +11, Escuchar: SE Esconderse.
++12, Nadar +7, Trepar +11; Sutileza con un arma.
+- ¿Veneno (Ex): herida, Fortaleza CD 11, daño inicial y secundario 1d6.Con.|
+sa MONTURAS
+Cuidar, alimentar, proteger y proporcionar cobijo.a un animal que te sirve de;
+montura únicamente entre las aventuras, puede resultar muy caro. Siun per-!
+sonaje dedica gran parte de su tiempo a los asuntos relacionados con. sumon-.
+_¿tura, los demás miembros del grupo pueden resentirse por el tiempo y el es
+| fuerzo empleados en un caballo. Una solución para este problema es contratar ;
+¿aun reducido número de personas, quizás a una sola, para que actúe como caballerizo y guarda de las monturas mientras los personajes exploran un dunge-
+' on (consulta la tabla 4-1: precios de los servicios de los empleados, página 105). ;
+MONTURAS INUSUALES. a
+Si los PJs viven más aventuras en campo abierto que. en el interior de,
+dungeons, las monturas pueden ser parte integrante del grupo, y puede.
+que te incluso te pidan alguna distinta a un caballo, Puede que los druidas.
+y exploradores atraigan compañeros animales con el tamaño suficiente!
+¿como para servir de monturas. Quizás los paladines. quieranalgo un poco.
+¿más poderoso que el típico caballo de guerra pesado o.poni de guerra. $4
+Monturas apropiadas: a ti te corresponde la decisión final sobre qué
+puede ser una montura adecuada y qué no. En relación asus puntos fun-,
+damentales, una montura debería poseer las siguientes características
++ Ser capaz de transportar a su jinete de la forma habitual y estar dis-/
+puesta a ello (un camello es capaz y está dispuesto; un tigre puede ser
+capaz, pero no estar dispuesto; un gigante puede estar dispuesto, pero.
+no ser realmente capaz).
++ Tener, como mínimo, una categoría de tamaño superior al personaje. Además, una montura voladora únicamente puede transportar una carga ligera.
++ El VD de la montura debería ser como mucho 3 niveles por debajo del
+nivel del personaje que ha de utilizarla, Caso de que vuele, como mucho 4 niveles por debajo. IA
+En las tablas de este apartado (una para los jinetes Medianos y otra para los Pequeños) se muestran las características básicas de las criaturas
+que pueden emplearse como monturas.
+Si la montura inusual es para un paladín, podrá adquirir aptitudes especiales a un ritmo distinto del que siguen el caballo o el poni de guerra.
+Además, algunas monturas especiales solamente están disponibles para
+un paladín en niveles superiores.
+Un paladín de 6: nivel o superior puede utilizar un caballo de guerra .
+celestial pesado, un lobo terrible, un hipogrifo, una araña monstruosa ;
+Grande, un tiburón Grande, un unicornio, un poni de guerra celestial, un
+murciélago terrible, un tejón terrible, una comadreja terrible o un lagarto gigante como montura. —
+EnZ/ nivel, también se ponen asu disposición el jabalí terrible, el glotón terrible, el águila gigante, el búho gigante, el pegaso, el rinoceronte y..
+el león marino, da al E
+En 8. nivel, un paladín puede optar por un león terrible o un grifo.co- |
+mo montura. sd 1 iltcibrdA
+Consulta la tabla que hay a continuación para comprobar cuándo gana ana)
+¿una montura inusual de paladín las aptitudes especiales, Si la Inteli
+cia o la armadura natural de la montura son superiores a la cifra señal;
+¿emplea esos valores, en lugar de los dados (y. consulta Monturas inteli-
+_¿gentes', más adelante). Si la montura posee una RC natural, no la pierde |.
+lantes de que el paladín alcance el nivel en el que todas las monturas inu-
+| dquieren dicha aptitud, es más, la montura continuará empleando su RC natural a partir del citado nivel, si su valor es superior.

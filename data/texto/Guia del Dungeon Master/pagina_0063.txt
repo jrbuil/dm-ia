@@ -1,0 +1,119 @@
+Puertas atrancadas: cuando los personajes tratan de echar abajo una
+puerta atrancada, lo que importa es la calidad de la tranca, noel material
+del que esté hecha la puerta. Se necesita una prueba de Fuerza de CD 25
+para romper una puerta con una tranca de madera, y una prueba de Fuerza con CD 30 si la tranca está hecha de hierro. En vez de eso, los persona- +,
+jes pueden atacar la puerta y destruirla, dejando la tranca colgando.en el ;
+¡umbral recién abierto, 3
+Sellos mágicos: además de las trampas mágicas (descritas en la sec-|
+| ción de trampas), los conjuros como cerradura arcana pueden hacer difícil
+¡pasar una puerta. Una puerta.con.un conjuro de cerradura arcana. se con-¿
+¡sidera cerrada con llave incluso si no tiene una cerradura física. Se nece- .
+¡sita de un conjuro de apertura, disipar.magia,.o una prueba con éxito de
+Fuerza (CD igual a 10 + el valor de la tabla 3-17: tipos de puertas aleatorios, pág. 78) para poder atravesar este tipo de puertas.
+Bisagras: muchas puertas tienen bisagras. Obviamente, las puertas
+correderas no las tienen (éstas, en vez de bisagras tienen unas guías o ca-
+¿nales de manera que pueden deslizarse hacia un lado).
+Normales: estas bisagras son de metal y unen el borde de la puerta con la |
+¡pared o con el marco, Recuerda que el movimiento de la puerta es hacia el
+!lado donde están las bisagras (o sea, que si las bisagras están en el lado del PJ, 4
+ésta se abrirá hacia él y si no, se abrirá en sentido contrario). Los aventureros |.
+pueden quitar las bisagras con una prueba con éxito de Inutilizar mecanismo (suponiendo, claro está, que las bisagras estén en su lado). Esta tarea tiene una CD de 20, dado que muchas están oxidadas y bien fijadas. Romper
+una bisagra es muy difícil, Muchas tienen dureza 10 y 30 puntos de golpe.
+La CD para romper una cerradura es la misma para romper la puerta en la
+¿que está (consulta la tabla 3-17: tipos de puertas aleatorios, en la pág. 78).
+Encajadas: este tipo de bisagras es mucho más complejo y sólo se en-
+| cuentra en áreas de una excelente calidad de construcción, como una ciu-
+¡dadela enana, Estas bisagras están construidas en el interior de la pared y
+¡permiten que la puerta se abra en cualquier sentido, Los PJs.mo podrán
+¿llegar hasta ellas a no ser que rompan el marco de la puerta o la pared. Las
+¿bisagras encajadas generalmente se encuentran en puertas de piedra, pe-
+Lro es posible encontrarlas en puertas de madera y de hierro.
+Pivotes: los pivores.mo son realmente bisagras; son simples protuberancias
+que salen de arriba y de debajo de la puerta y. que le permiten dar vueltas. La
+ventaja de los pivotes es que no pueden ser desmantelados como las bisagras .
+y son más fáciles de construir. La desventaja es que, dado que la puerta pivo- +
+ta sobre su centro de gravedad (generalmente en el medio), nada másancho |
+que la mitad de la puerta puede pasar a través de ella. Las puertas con pivo- 4
+tes generalmente son de piedra y suelen ser bastante anchas para solucionar /
+este problema. Otra solución es poner los pivotes hacia un lado y que ese lado sea muy grueso y el otro lado sea mucho más delgado: así se abrirá de una
+manera más parecida a una puerta normal. Las puertas secretas situadas en
+paredes muchas veces piyotan, dado que la carencia de bisagras hace más fácil que se pueda esconder su presencia. Los pivotes permiten que objetos como una librería puedan usarse como puertas secretas.
+. Puertas especiales: una faceta muy interesante de un dungeon puede
+|ser una puerta cerrada con llave que sea demasiado fuerte para ser derri-
+¡bada. Esa puerta puede que sólo se abra mediante el uso de interruptores
+¡secretos o de unas palancas escondidas que están en otro lugar. Los constructores más astutos hacen que el uso de interruptores y palancas sea más
+complicado, requiriendo que se usen de una manera especial y concreta.
+Por ejemplo, una puerta concreta sólo se puede abrir si una serie de cuatro
+palancas se mueve a una posición determinada (dos hacia arriba y dos hacia abajo). Si una de las palancas se sitúa en una posición equivocada, se
+disparará una trampa. Ahora imagínate lo difícil que puede llegar a ser si
+hay una docena o más de palancas, con múltiples posiciones, repartidas
+por todo el dungeon. Encontrar la manera de abrir una puerta especial
+¡(quizá la que conduce a la cámara protegida, a la guarida del vampiro o al
+¡templo secreto de los dragones) puede ser.una aventura en sí misma.
+| Ayeces una puerta es especial por su propia construcción; una puerta
+¡sellada con plomo, por ejemplo, da cobertura contra los conjuros de detección, Una puerta pesada de hierro puede estar construida de forma
+¿circular, girando a un lado sobre unas guías una vez ha sido abierta. Una
+puerta mecánica conectada con elevadores y palancas puede que no se |
+abra hasta activarse el mecanismo adecuado. Este tipo de puertas muchas |
+veces se esconden en el suelo, suben hasta el techo, bajan como un puen:,
+te levadizo o. se deslizan hacia el interior de la pared en vez de abrirse co.
+mo puertas normales.
+Puertas secretas; tanto si está escondida como parte de una pared (del
+¿suelo o del techo), o. en una librería, o.como una chimenea o una fuente, una.
+¿puerta secreta lleva hasta un pasaje o: una habitación. Un examen de la habi
+¿tación descubrirá la puerta si alguien pasa una prueba con éxito de Buscar
+¡(CD 20 para una puerta secreta típica y CD 30 para las puertas mejor escon-'
+didas). Recuerda que los.elfos tienen una posibilidad (por simple casual
+¿dad) de encontrarlas sólo con echar un vistazo en la zona. Muchas p
+¡secretas requieren una manera especial de abrirlas, como apretar un ..
+presionar una roca que sobresale. Las puertas secretas se pueden abrir como;
+las puertas normales o pueden pivotar, deslizarse, esconderse, eleyarse on
+cluso bajarse como un puente levadizo para permitir el acceso a su interio
+Los constructores pueden poner una puerta secreta en la parte baja de una!
+pared, cerca del suelo o arriba, cerca del techo, haciendo que sea más difícil'
+_¿Jlegar a ella. Los magos tienen un conjuro llamado puerta en fase. que les per
+[mite crear puertas secretas que sólo ellos pueden usar.
+ertas mágicas; estas puertas fueron. encantadas por sus construc:
+¿tores y pueden hablar con los aventureros para decirles que se vayan. Es.
+tán protegidas contra todo tipo de daño, habiéndose incrementado sus!
+puntos de golpe, su dureza y provisto de un TS mejorado contra el conjro desintegrar y.similares. Una puerta mágica puede no lleyar died
+tea donde uno se espera, sino que en vez de eso puede ser un portal aun,
+lugar lejano o incluso hacia otro plano de existencia. Otros.tipos de puertas mágicas necesitarán algún tipo de clave, o llaves especiales para abrir,
+las (la pluma de la cola de un águila maligna, una nota tocada en un. E.
+o un cierto estado de humor).Tu imaginación es el único límite que ti
+¿nes a la hora de crear puertas mágicas. is
+Puertas con trampas: mucho más que cualquier otra faced)
+dungeon, las puertas.son las que están más protegidas por trampas. La mu
+zón es bien sencilla: una puerta abierta significa un intruso, Una
+mecánica puede estar conectada por unas placas de metal o por reso:
+que la activan cuando alguien abre la puerta, y que dispara una flecha, suel-.
+ta una nube de gas, abre una trampilla, libera a un monstruo, desploman,
+bloque muy pesado sobre los intrusos o cualquier otra cosa. Las trampas
+mágicas como el glifo custodio se lanzan directamente sobre la puerta, des
+truyendo a los intrusos con llamaradas u otros efectos mágicos.
+Rastrillos: estas puertas especiales están hechas de gruesas barras,
+bien de hierro bien de madera reforzada con hierro, que descienden des
+¿de un hueco a una entrada. en forma de arco. Algunas veces hay unas ba:
+rras horizontales que ayudan a crear una rejilla, otras veces no. General:
+mente los eleva la acción de una palanca o un cabestrante, pero pueden
+bajar con gran rapidez y. acaban en unas púas que desaniman a cualquiera
+a quedarse debajo (o de colarse por debajo mientras desciende). Una vez
+que ha descendido, el rastrillo se bloquea, aunque de todos modos es tan
+grande que ninguna persona normal podría levantarlo. En cualquier mo:
+mento, levantar un rastrillo típico requiere una prueba de Fuerza (CD 25),
+HABITACIONES a
+Las habitaciones en los dungeons varían mucho en forma y tamaño. Aun-,
+que pueden ser simples en aspecto y construcción, en algunas habitaciones particularmente interesantes hay múltiples niveles unidos por escaleras, rampas. o escaleras de mano; o bien, estatuas, altares, pozos, puentes
+y muchas más cosas. a
+Debes Tener en mente tres puntos importantes cuando debes una.
+habitación de un dungeon: decoración, soporte del techo y salidas...
+Una gran cantidad de tipos de criaturas inteligentes suelen decorar susca:!
+sas. Debería ser bastante común encontrar relieves o pinturas en las paredes
+de una habitación de un dungeon. Los aventureros exploradores much
+¡ces encontrarán estatuas y bajorrelieves, así como mensajes, marcas y. mapa
+hechos por otros que hicieron este camino antes.que ellos. Muchas de esta
+¿marcas serán poco más que un graffiti (“Robilar estuvo aquí”), mientras que
+otros serán más útiles para unos aventureros que se los miren más de cerca!
+¡Las habitaciones que están bajo tierra son propensas a derrumbarse, por
+¿lo tanto muchas,.sobre todo las más grandes, tienen arcos en el techo o co:
+"lumnas que ayudan.a soportar el peso de las rocas que tienen encima,

@@ -1,0 +1,94 @@
+Estos luchadores nunca descansan; han presenciado tanta
+o más violencia y depravación que cualquier aventurero de
+dungeons y han sobrevivido porque nunca han bajado la
+guardia. En vez de volverles desconfiado o consumitles, esta
+experiencia ha forjado su mente y su cuerpo convirtiéndoles
+en enjutos combatiente de rápido pensamiento capaces de
+aprovechar cualquier ventaja en una lucha.
+La mayoría de los luchadores callejeros son guerreros /pícaros
+que han tenido que sobrevivir en peligrosos ambientes urbanos
+durante todas sus vidas. Quizás los más extraños de todos son los
+bárbaros y los exploradores que adoptan estos entornos como sus
+hogares. Estos hombres y mujeres salvajes buscan los desafíos que
+presentan las callejuelas para probarse a símismos y su experiencia adquirida en el amplio mundo contra los despabilados de las
+calles y el habla sin rodeos de la ciudad. Muy pocos lanzadores
+de conjuros poseen la suficiente bravuconería o capacidad de
+combate cuerpo a cuerpo para convertirse en uno de ellos.
+Adaptación: con unos pocos cambios sencillos, la clase de
+prestigio luchador callejero puede utilizarse para representar
+a cualquier grupo de combatientes oportunistas. Simplemente
+cambia la descripción de la clase y entonces podría estar asociada
+a una academia de lucha gladiatoria en una patrulla urbana de
+élite de la ciudad. Añadir las dotes de Soltura con un arma o
+Sutileza con las armas a los prerrequisitos también podría ocasionar grandes cambios en el estilo de la clase. Soltura con un
+arma (daga) convierte a un luchador callejero en un combatiente
+de cuchillos, mientras que Sutileza con las armas (estoque) hace
+que ésta sea adecuada para una escuela de esgrimistas.
+Dado de golpe: ds.
+PRERREQUISITOS
+Para poder convertirse en luchador callejero, un personaje
+ha de reunir las siguientes características:
+Ataque base: +5.
+Habilidades: Engañar 5 rangos, Intimidar 5 rangos, Saber
+(local) 5 rangos.
+Dotes: Finta mejorada, Pericia en combate.
+HABILIDADES DE CLASE
+Las habilidades de clase del luchador callejero (y la característica clave de cada una) son Abrir cerraduras (Des), Avistar
+(Sab), Buscar (Int) Engañar (Car), Esconderse (Des), Escuchar
+(Sab), Intimidar (Car), Inutilizar mecanismo (Int), Montar
+(Des), Moverse sigilosamente (Des), Piruetas (Des), Saber
+(local) (Int), Saltar (Fue) y Trepar (Fue).
+Puntos de habilidad en cada nivel: 4 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio luchador
+callejero:
+Competencia con armas y armaduras: los luchado
+callejeros no adquieren ninguna competencia con armasti
+armaduras.
+Conocimiento de las calles (Ex): un luchador callejen
+sabe cómo sobrevivir en zonas urbanas peligrosas; obtiene
+un bonificador de capacidad de +2 a las pruebas de Reuni
+información y Saber (local).
+Siempre preparado (Ex): un luchador callejero sabe qu
+un ataque puede venir desde cualquier dirección y queun:
+conversación inofensiva puede convertirse en una pele
+mortífera en un instante. Por lo tanto, gana un bonificador
+de capacidad de +1 a las pruebas de iniciativa. Éste aument
+Mantenerse firme (Ex): la dureza de un luchador callejen
+ha sido puesta a punto por años de vida difícil y luchas nade
+limpias. A partir del 29nivel, puede mantenerse firme unawez
+al día. En caso de que vaya a sufrir daño en combate (porun:
+arma u otro tipo de golpe, pero no por un conjuro o aptitud;
+especial), puede intentar librarse del daño. Para ello, debe
+realizar un TS de Fortaleza contra una CD igual a los puntos
+de daño causados. Si lo supera, no sufre daño letal porel
+golpe, sino daño no letal igual a la mitad del que éste le habría
+infligido. Si, por el contrario, la salvación falla, sufre el daño
+de la forma habitual. No es necesario que sea consciente del
+ataque inminente para utilizar esta aptitud.
+Alalcanzar el 4*nivel, un luchador callejero puede utilizar
+esta aptitud 2 veces al día.
+Ataque furtivo (Ex): comenzando en el 3: nivel, un
+luchador callejero inflige 1d6 puntos de daño adicionl
+cuando flanquea a un oponente o siempre que su objetivo,
+no puede beneficiarse de su bonificador de Destreza. Este
+daño adicional se aplica a los ataques a distancia si el objetivo
+se encuentra a 30' o menos. Consulta el rasgo de la clase del
+pícaro, pág. 57 del Manual del jugador. Si un luchador callejero
+consigue un bonificador de ataque furtivo de otra fuente
+(como teniendo niveles de pícaro), los bonificadores al daño
+se apilan.
+Esquiva asombrosa (Ex): a 5"nivel, a un luchador callejero
+no se le puede coger desprevenido y reacciona ante el peligro
+antes de lo que sus sentidos le permitirían normalmente:
+Consulta el rasgo de de la clase de bárbaro, pág. 26 del Mamul
+del jugador.
+Si un luchador callejero ya posee esquiva asombrosa de
+una clase diferente, en su lugar obtiene esquiva asombro
+mejorada. Consulta el rasgo de de la clase de bárbaro, pág. %
+del Manual del jugador.
+EJEMPLO DE LUCHADOR CALLEJERO
+Barsh “el Rojo” Tiempojovial: mediano Gue 3/Pcr3/Lca3;
+VD 9; humanoide Pequeño; DG 3d10+6 más 3d6+6 más 3d8+%;
+pg 63; Inic +6; Vel 20 CA 23, toque 16, desprevenido 19;Aty

@@ -1,0 +1,87 @@
+Aullador mortal
+Muerto viviente Mediano (incorporal
+Iniciativa: +11
+Velocidad: V1 40' (buena) (8 casillas)
+CA: 28 (Destreza +7, desvío +5, profano +6),
+toque 28, desprevenido 21
+Ataque base/Presa: +9/-
+Ataque: toque incorporal +16 c/c (1d4 Car)
+Ataque completo: toque incorporal +16/+11 c/c (1d4 Car)
+Frente/Alcance: 5/5
+Ataques especiales: desesperación, grito del moribundo,
+vibración mortal
+Cualidades especiales: gracia de la muerte, rasgos de incorporal,
+rasgos de muerto viviente, resistencia a
+la expulsión +4, visión en la oscuridad 60,
+vulnerabilidad al silencio
+Tiros de salvación: Fort +8, Ref +13, Vol +15
+Características: Fue -—, Des 25, Con-—,
+Habilidades: Avistar +17, Buscar +12, Escuchar +17,
+Esconderse +17, Intimidar +19
+Dotes: Alerta, Dureza mejorada, Gran fortaleza,
+Iniciativa mejorada, Reflejos de combate,
+Soltura con una habilidad
+(grito del moribundo), Voluntad de hierrc
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 15
+Tesoro: estándar
+Alineamiento: siempre caótico maligno
+Avance: 19-30 DG (Mediano)
+Ajuste de nivel: —
+Vulnerabilidad al silencio (Ex): los aulladores mortales L
+no pueden soportar el silencio y son dañados por este. Incluso E
+para entrar dentro del radio de un conjuro de silencio, un aullador mortal debe realizar un TS de Voluntad (CD 12 + nivel del
+lanzador). Cada asalto que un aullador mortal permanece dentro
+del área del conjuro de silencio, sufre 1d10 puntos de daño (TS de
+Voluntad mitad).
+AULLADOR MORTAL AVANZADO
+Las batallas verdaderamente cataclísmicas a veces producen
+aulladores mortales de increíble poder. Estos seres terroríficos L
+son como sus parientes menores, pero mucho más agresivos y E
+terribles.
+El aullador mortal avanzado presentado aquí ajusta las estadísticas de la criatura base progresando sus DG y añadiendo
+incrementos de característica basados en sus DG.
+Combate
+La CD de la salvación para la consunción de Carisma (CD 27),
+la vibración mortal (CD 27) y el grito del moribundo (CD 29) de
+estos aulladores avanzados están ajustados para sus DG mejorados. Por lo demás utilizan las mismas tácticas de combate que los
+aulladores mortales normales.
+Aullador mortal avanzado
+) Muerto viviente Mediano (incorporal)
+Vl 40' (buena) (8 casillas)
+31 (Destreza +8, desvío +5, profano +8), toque 31,
+desprevenido 23
+toque incorporal +20 c/c (1d4 Car)
+toque incorporal +20/+15/+10 c/c (1d4 Car)
+desesperación, grito del moribundo, vibración mortal ,
+gracia de la muerte, rasgos de incorporal, rasgos de muerto
+viviente, resistencia a la expulsión +4, visión en la
+oscuridad 60' vulnerabilidad al silencio
+Avistar +17, Buscar +20, Escuchar +22,
+Esconderse +23, Intimidar +22
+Alerta, Dureza mejorada, Esquiva, Gran fortaleza,
+Iniciativa mejorada, Reflejos de combate,
+Reflejos rápidos, Soltura con una habilidad
+€ (grito del moribundo), Voluntad de hierro
+cualquiera
+solitario
+estándar
+siempre caótico maligno
+26-30 DG (Mediano)
+OS AULLADORES MORTALES
+N EBERRON
+Los aulladores frecuentan las llanuras azotadas por batallas de las
+tierras Enlutadas. También abundan junto a las escarpadas costas
+de los yermos Demoníacos, en las cuales muchos barcos y sus
+tripulaciones han encontrado su perdición. Uno de los Señores
+del polvo, un poderoso rakshasa, habita un lugar frecuentado
+por aulladores mortales y según dicen, encuentra “relajantes”
+sus gritos infernales.
+OS AULLADORES MORTALES
+N FAERUN
+Los aulladores mortales han plagado Faerún desde la era de
+los Trastornos, un periodo de gran confusión y sufrimiento
+que terminó con la destrucción de muchos dioses. También
+frecuentan la tierra que rodea la gran sima negra que antaño
+fue la ciudad de Tilverton y otras ruinas de temor y desesperación.

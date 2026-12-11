@@ -1,0 +1,125 @@
+Ataque completo: golpetazo +11 c/c (1d6+9 más consunción de
+energía) o cadena armada +1 +13 c/c (2d4+12) o arco corto de gran
+calidad +9 a distancia (1d6/x3)
+Espacio/Alcance: 5'/5' (10' con cadena armada)
+Ataques especiales: absorción de sangre, consunción de energía,
+crear engendro, dominación, hijos de la noche
+Cualidades especiales: curación rápida 5, debilidades de los vampiros,
+forma alternativa, forma gaseosa, rasgos de muerto viviente,
+reducción del daño 10/plateada y mágica, resistencia a la electricidad
+10 y al frío 10, trepar cual arácnido, visión en la oscuridad hasta 60'
+Salyaciones: Fort +4, Ref +6, Vol 44
+Características: Fue 22, Des 17, Con —, Int 12, Sab 16, Car 12
+Habilidades: Averiguar intenciones +11, Avistar +17, Buscar +9,
+Engañar +9, Esconderse +10, Escuchar +17, Montar +11, Moverse
+sigilosamente +10, Trepar +10
+Dotes: Alerta*, Ataque poderoso, Competencia con arma exótica
+(cadena armada), Especialización en armas (cadena armada), Esquiva?,
+Iniciativa mejorada”, Lucha a ciegas, Movilidad, Reflejos de combate”,
+Reflejos rápidos”, Soltura con un arma (cadena armada)
+Entorno: llanuras templadas
+Organización: solitario
+Valor de desafío: 7
+Tesoro: doble estándar
+Alineamiento: cualquiera maligno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +5
+Combate
+El ataque de golpetazo de este vampiro se considera como un arma
+mágica para los efectos de sobreponerse a la reducción del
+daño. -
+La CD de la salvación de Volun- DE Vampiros
+tad contra la aptitud de dominación
+de este vampiro es de 13, igual que la de
+la salvación de Fortaleza para eliminar un
+nivel negativo causado por su consunción
+de energía.
+EJEMPLO DE VAMPIRO
+DE ELTTE
+Este ejemplo utiliza un semielfo
+monje de 92 nivel, danzarín
+sombrío de 4? nivel como
+criatura base,
+Vampiro de élite,
+semielfo monje de
+9*nivel, danzarín
+sombrío de 4* nivel
+Muerto viviente Mediano
+(humanoide agrandado)
+Dados de golpe: 13d12 (90 pg)
+Iniciativa: +8
+Velocidad: 60' (12 casillas)
++6 Sab, +1 intrínseco,
+brazales de armadura +3, anillo
+de protección +2), toque 23,
+desprevenido 32
+Ataque base/Presa: +9/+14
+Ataque: impacto sin
+más consunción de
+energía) o 2 kama +2
+afilada +16 c/c (1d6+7) o honda
++1 congeladora +14 a distancia
+Ataque completo: impacto sin arma +14/+14/+9 c/c (1d10+5 más
+consunción de energía) o 2 kama +2 afilada +16/+16/+11 c/c |
+(1d6+7) o honda +1 congeladora +14 a distancia (1d4+1 más 1d6 frío) |
+Espacio/Alcance: 5'/5
+Ataques especiales: absorción de sangre, consunción de energía,
+convocar sombra, crear engendro, dominación, hijos de la noche,
+ilusión sombría, impacto ki (mágico), ráfaga de golpes
+Cualidades especiales: curación rápida 5, debilidades de los
+vampiros, esconderse a simple vista, esquiva asombrosa
+(Bonificador de Des a la CA), evasión mejorada, forma alternativa, |
+forma gaseosa, mente en calma, plenitud corporal, pureza |
+corporal, ralentizar caída 40', rasgos de muerto viviente, rasgos de
+semielfo, reducción del daño 10/plateada y mágica, resistencia ala
+electricidad 10 y al frío 10, salto sombrío 20', trepar cual arácnido,
+visión en la oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +16, Vol +13
+Características: Fue 20, Des 19, Con -, Int 12, Sab 22, Car 12
+Habilidades: Averiguar intenciones +14, Avistar +16, Buscar
++9, Equilibrio +22, Esconderse +28, Escuchar +16, Interpretar
+(instrumentos de viento) +7, Moverse sigilosamente +28, Piruetas
+Dotes: Alerta, Ataque elástico, Desarme mejorado, Desviar flechas”, Cl
+Esquiva, Iniciativa mejorada, Lucha a ciegas, Movilidad, Puñetazo
+aturdidor”, Reflejos de combate, Reflejos rápidos
+Entorno: bosques templados l
+Organización: solitario
+Valor de desafío: 15 | l
+Tesoro: doble estándar
+Alineamiento: cualquiera maligno | l
+(siempre) :
+Avance: según clase de personaje
+Ajuste de nivel: +8 y l
+QU Combate h
+Los impactos sin arma de este vampiro y
+se consideran como un arma mágica pia
+del daño.
+La CD de la salvación de Voluntad 1
+ontra la aptitud de dominación de E
+este vampiro es de 17, igual que la de ;
+la salvación de Fortaleza para elimi- ;
+nar un nivel negativo causado por su t
+consunción de energía. a
+Caída ralentizada (Ex): un monje
+con una pared a su alcance sufre daño
+como si la caída fuera 40' más corta delo 1
+que verdaderamente ha sido. 1
+Convocar sombra (St): convocar una sombra
+como compañero, que no puede ser expulsada
+' reprendida o comandada por otros. Si la | A
+sombra es destruida o deshecha, el danzarín E
+sombrío deberá tener éxito en una salvación de l
+Fortaleza CD 15 o perderá 800 PX (400 PX con |
+una salvación con éxito). No se podrá
+convocar una nueva sombra hasta
+pasado 1 año y 1 día.
+Esconderse a simple vista (Sb): puede
+utilizar su habilidad de Esconderse incluso mientras.
+está siendo observado con tal de que se encuentre a menos,
+de 10' de una sombra.
+Evasión mejorada (Ex): si el vampiro efectúa un TS de Rele
+jos contra un ataque que normalmente infligiría mitad de daño con.
+una salvación con éxito, en su lugar no sufre daño alguno. Adicional. |
+(A). oz ——mente, solamente sufte mitad de daño con un TS fallado.
+Ilusión sombría (St): crea ilusiones visuales a partir de las sombras
+como imagen silenciosa 1 vez al día. dl

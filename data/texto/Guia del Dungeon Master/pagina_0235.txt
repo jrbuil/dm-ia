@@ -1,0 +1,121 @@
+* Convocar enjambre (1 carga)
++ Plaga de insectos (3 cargas)
+Conjuración moderada. NL 9. Fabricar bastón, convocar enjambre, plaga
+de insectos. Precio 24.750 po.
+Escarcha: con dos diamantes deslumbrantes en cada uno de sus extre- |
+mos, este bastón cubierto de runas permite el uso de los conjuros siguientes: |
+¡+ Tormenta de hielo (1 carga) J
+[+ Muro de hielo (1 carga) |
+|». Cono de frío (2 cargas) J
+Evocación moderada. NL 10. Fabricar bastón, tormenta de hielo, muro de !
+hielo, cono de frío. Precio 56.250 po. - |
+| Evocación: generalmente pulido y esculpido a partir de nogal, sauce
+'otejo, este bastón permite usar los siguientes conjuros:
+«  Proyectil mágico (1 carga)
++ Estallar (1 carga)
+» Bola de fuego (1 carga)
+¡+ Tormenta de hielo (2 cargas)
++ Muro de fuerza (2 cargas) j
+[+ Relámpago zigzagueante (3 cargas) uk
+| Evocación fuerte. NL 13. Fabricar bastón, proyectil mágico, estallar; bola de |
+fuego, tormenta de hielo, muro de fuerza, relámpago zigzagueante. Precio 65.000 po. |
+Fuego: fabricado en madera broncínea con incrustaciones de oropel,
+este bastón permite el uso de los conjuros siguientes:
++» Manos ardientes (1 carga)
++ Bola de fuego (1 carga)
++ Muro de fuego (2 cargas)
+| Evocación moderada. NL 8. Fabricar bastón, manos ardientes, bola de fue-
+| go, muro de fuego. Precio 17.750 po. ! !
+| Hechizador: hecho de madera retorcida a la que se le ha dado una for-
+| ma muy vistosa y llena de tallas, este bastón permite el uso de los conjuros siguientes:
+¡+ Hechizar persona (1 carga)
+|« Hechizar monstruo (2 cargas)
+Encantamiento moderado, NL 8. Fabricar bastón, hechizar persona, hechizar monstruo. Precio 16.500 po.
+Iluminador: este bastón suele estar
+chapado en plata y decorado con soles |
+llameantes. Permite el uso de los si-)
+guientes conjuros: a
+«Luces danzantes (1 carga) ]
+Llamarada (1 carga)
+z del día (2 cargas)
+gplosión solar (3 cargas)
+ón fuerte. NL 15. Fabricar bas-
+0 1 otra madera oscura y esculpido con una
+forma intrincadamente retorcida, estriada o en
+espiral. Permite usar los siguientes conjuros:
+»  Disfrazarse (1 carga)
++ Imagen duplicada (1 carga)
+* Imagen mayor (1 carga)
++ Pauta iridiscente (2 cargas)
++= Imagen persistente (2 cargas)
++ Doble engañoso (3 cargas)
+Ilusión fuerte. NL 13. Fabricar bastón, disfrazarse, imagen duplicada, imagen mayo», pauta iridiscente,
+imagen persistente, doble engañoso. Precio 65.000 po.
+Nigromancia: este bastón está construido
+con ébano u otra madera oscura y esculpido con
+imágenes de huesos y calaveras. Permite usar los
+siguientes conjuros:
++  Causar miedo (1 carga)
++ Toque de necrófago (1 carga)
+WAastón detierra *  Detenermuertos vivientes (1 carga) "
+y piedra + Enervación (2 cargas)
+» Círculo de muerte (3 cargas)
++ Nigromancia fuerte. NL 13.
+Fabricar bastón, causar miedo, toque
+de necrófago, detener muertos vivientes,
+_Jenervación, olas de fatiga, círculo de
+¿muerte; Precio de mercado: 65.000
+Paso: este potente objeto pe:
+te el uso de los conjuros siguientes:
+¡+ Puerta dimensional (1 carga) 4
+|» Pasamiento (1 carga) :
++» Puerta en fase (2 cargas)
++ Teleportar mayor (2 cargas)
++ Proyección astral (2 cargas) :
+Varía, fuerte. NL 17; Fabricar bastón, puerta dimensional, pasamiento,
+puerta en fase, teleportar mayor, proyec-
+[ción astral. Precio 170.500 po.
+Poder: el bastón de poder es un objeto:
+[mágico muy potente, con aptitudes defen
+Isivas y ofensivas. Suele estar rematado por
+una gema resplandeciente y su mango es muy yy
+recto y pulido. Tiene los siguientes poderes: Y E
++  Proyectil mágico (1 carga) gp
++ Rayo de debilitamiento (intensificado a 5 nivel) (1 carga)
++ Llama continua (1 carga) EPM (E
++  Levitar(1 carga) NA |
+_)* Rayo relampagueante (intensificado a 57 nivel) (1 carga) luna lo yA
+¡+ Bola de fuego (intensificada a 5* nivel) (1 carga) e ]
++ Cono de frío (2 cargas).
++»  Inmovilizar monstruo (2 cargas) ? ¿Al
++ Muro de fuerza (sólo en una semiesfera de 10' de diámetro alrededor del |
+lanzador) (2 cargas) bi pe
+«Globo de invulnerabilidad (2 cargas) 07 |
+El portador de un bastón de poder gana un bonificador +2 de suerte ala CA
+y alos TS. El bastón es también un bastón +2 y su propietario puede utilizarlo para castigar a sus oponentes. Si se utiliza una carga (como acción gratuita) el bastón causa doble daño (x3 en un golpe crítico) durante 1 asalto.
+Un bastón de poder puede usarse para infligir un impacto de represalia,
+para lo cual su portador ha de romperlo (si la rotura del bastón es inten-
+¿cionada y declarada por el portador, puede realizarse como una acción estándar que no requiere que su dueño haga una prueba de Fuerza).
+Todas las cargas que queden en ese momento en el bastón son liberadas
+instantáneamente en un radio de 30 Todos aquellos a menos de 2 casillas del
+bastón roto sufren tantos puntos de daño como 8 veces el número de cargas
+restantes, aquellos entre 3 ó 4 casillas 6 veces, y aquellos entre 56 6 casillas 4
+veces. Un TS de Reflejos (CD 17) con éxito reduce el daño sufrido a la mitad.
+El personaje que rompa el bastón tiene un 50% de probabilidades de viajara otro plano de existencia, pero si no lo hace, la onda explosiva del conjuro le destroza. Sólo ciertos objetos, incluyendo el bastón de los magos (página
+278) y el bastón de poder son capaces de realizar un impacto de represalia. |
+Después de haber gastado todas las cargas, sigue siendo un bastón +2 (una
+vez vacío de cargas no puede usarse para infligir un impacto de represalia).
+Varía, fuerte. NL 15. Fabricar bastón, Fabricar armas y armaduras mágicas,
+proyectil mágico, rayo de debilitamiento intensificado, llama continua, levitar, bola
+de fuego intensificada, mayo relampagueante intensificado, cono de frío, inmovili- |
+zar monstruo, muro de fuerza, globo de invulnerabilidad. Precio 211.000po._/
+Tierra y piedra: este bastón lleva en su tope una esmeralda del tama- |
+ño de un puño que irradia un poder latente. Permite el uso de los conju- |
+ros siguientes: ¡e Za]
+»  Pasamiento (1 carga) ] ab al
++ Remover tierra (1 carga) A AE
+Transmutación moderada. NL 11. Fabricar bastón, pasamiento, remover |
+| tierra. Precio 80.500 po. % pro
+| Transmutación: este bastón suele estar esculpido a partir de madera
+| petrificada o decorada con ella, y permite usar los siguientes conjuros:
++ Retirada expeditiva (1 carga)

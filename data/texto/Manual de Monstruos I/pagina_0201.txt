@@ -1,0 +1,102 @@
+Dotes: Abstención de materiales”, Alerta, Conjurar en combate,
+Reflejos rápidos
+Entorno: acuático templado
+Organización: solitaria o. nido (2-4)
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+¿Avance: 8-10 DG (Grande); 11-21 DG (Enorme)
+Ajuste de nivel: —
+Esta hermosa criatura parece una serpiente con una cabeza débilmente
+humana y con dibujos reticulados de color verde esmeralda recorriéndole todo
+el cuerpo. De su columna vertebral sobresalen.unas espinas de colores rojo y
+naranja encendidos.
+Con frecuencia, las nagas acuáticas demuestran tener mal carácter o ser
+traviesas, aunque por regla general no atacan a matar salvo que se sientan
+amenazadas.
+Las espinas de una naga acuática se erizan cuando ésta se enfada.
+Las nagas acuáticas hablan acuano y común.
+Combate
+Generalmente, la naga acuática prefiere quedarse escondida en el agua
+mientras lanza un ataque de conjuro.
+Conjuros: las nagas acuáticas lanzan conjuros como los hechiceros de
+72 nivel, pero nunca emplean conjuros de fuego.
+Conjuros de hechicero conocidos habituales (6, 7,7, 4; CD de la salvación 12 +
+nivel de conjuro): 0: abrir/cerrar, atontar, detectar magia, leer magia, luz, mano
+del mago, salpicadura de ácido; 1: escudo, impacto verdadero, niebla de obscurecimiento, proyectil mágico, retirada expeditiva; 2.: flecha ácida de Melf, imagen
+múltiple, invisibilidad; 32. protección contra la energía, sugestión.
+Veneno (Ex): herida, salvación Fortaleza (CD 17); daño inicial y secundario
+1d8 Constitución. La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: una naga acuática posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar un
+peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraída o en peligro. Puede utilizar la acción de correr mientras esté nadando,
+siempre que lo haga en una línea recta.
+NAGA ESPIRITUAL
+Aberración Grande
+Dados de golpe: 9d8+36 (76 pg)
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 16 (1 tamaño, +1 Des, +6 natural), toque 10, desprevenido 15
+Ataque base/Presa: +6/+14
+Ataque: mordisco +9 c/c (2d6+6
+más veneno) E
+Ataque completo:
+mordisco +9 c/c
+(2d6+6 más veneno)
+Espacio/Alcance: 10'/5'
+Ataques especiales: conjuros, mirada ET
+hechizadora, veneno
+Cualidades especiales: visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +6, Vol +9
+Características: Fue 18, Des 13,
+Habilidades: Avistar +14,
+Concentración +13,
+Conocimiento de conjuros +10,
+Escuchar +14
+Dotes: Abstención de materiales, Alerta, Conjurar en combate, reflejos
+rápidos, Soltura con una aptitud (mirada hechizadora)
+Entorno: marjales templados
+Organización: solitaria o nido (2-4)
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: 10-13 DG (Grande); 14-27 DG (Enorme)
+Ajuste de nivel: —
+Esta serpiente abominable tiene el cuerpo negro con franjas de un carmesf bi
+llante. Su cabeza es vagamente humana, con un pelo hebroso. El olora cama,
+impregna el aire a su alrededor.
+Las nagas espirituales reciben su nombre por su hábito de morar en ug; U
+res ruinosos y tétricos; son completamente malignas y buscan hacer daño
+siempre que pueden.
+Las nagas espirituales hablan abisal y común.
+Combate Y
+La naga espiritual se enfrenta de forma atrevida a sus enemigos para poder.
+utilizar su ataque de mirada al máximo, deslizándose hacia delante con.
+rapidez para morder a los que desvían los ojos para evitar su mirada.
+Veneno (Ex): herida, salvación Fortaleza (CD 18); daño inicial y secundario,
+1d8 Constitución. La CD de la salvación utiliza el bonificador de Constitución.
+Mirada hechizadora (Sb): como hechizar persona, 30, salvación de
+Voluntad (CD 17). La CD de la salvación utiliza el bonificador de Carisma.
+Conjuros: la naga espiritual lanza conjuros como un hechicero de:
+72 nivel; además, puede ejecutar sortilegios de clérigo y de los dominio
+de Caos y Mal como si fueran conjuros arcanos, por lo que la criaturano
+necesita un foco divino para lanzarlos. '
+Conjuros conocidos habituales (6, 7, 7, 5; CD de la salvación 13 + niveld
+conjuro): 0: abrir/cerrax atontar, curar heridas menores, detectar magia, ler)
+magia, mano del mago, rayo de escarcha; 1: curar heridas leves, escudo delaf
+favor divino, hechizar persona, proyectil mágico; 22. convocar plaga, gracia felina,
+invisibilidad; 3:: bola de fuego, desplazamiento. |
+NAGA GUARDIANA
+Aberración Grande
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 18 (1 tamaño, +2 Des, +7 natural), toque 11, desprevenida 16
+Ataque base/Presa: +8/+17
+Ataque: mordisco +12 c/c (2d6+7 más veneno) o escupir +9 a distancia
+(veneno)
+espiritual |
+Ataque completo: mordisco +12 c/c (2d6+7 más veneno) o escupir+) l
+a distancia (veneno)
+Espacio/Alcance: 10/5'
+Ataques especiales: conjuros, escupir, veneno

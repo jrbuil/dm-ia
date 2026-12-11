@@ -1,0 +1,103 @@
+“Las criaturas vegetales tienen un vínculo con la naturaleza; hasta
+cierto punto, se han convertido en criaturas vegetales. Estas criaturas tienen una mentalidad extraña, similar a la de un ent. Están
+* en completa y total armonía con la naturaleza y consigo mismo.
+EJEMPLO DE VEGETAL
+Este ejemplo usa un lagarto gigante como criatura base
+Lagarto gigante vegetal
+Animal Mediano
+Dado de golpe: 3d8+9 (22 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Nd 30'
+CA: 22 (natural +10, Destreza +2), toque 12, desprevenido 20
+Ataque base/Presa: +2/+5
+Ataque: mordisco +5 c/c (1d8+4) o golpetazo +5 a distancia
+Ataque completo: mordisco +5 c/c (1d8+4) o golpetazo +5 a
+distancia (1d6+4)
+Frente/Alcance: 5/5'
+Ataques especiales: aptitudes sortílegas
+Cualidades especiales: rasgos de planta, RD 5/cortante,
+visión en la penumbra, vulnerabilidad al fuego
+Tiros de salvación: Fort +8, Ref +5, Vol +2
+Características: Fue 17, Des 15, Con 17, Int 1, Sab 12, Car 2
+Habilidades: Avistar +4, Esconderse +6*, Escuchar +4,
+Moverse sigilosamente +6*, Nadar +11
+Dotes: Alerta, Gran fortaleza
+Entorno: bosques cálidos
+Organización: solitario
+Valor de desafío: 4
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Este gran lagarto de 4' de longitud
+tiene una piel parecida a la
+corteza y sus escamas tienen el
+color y la forma de hojas.
+El lagarto gigante vegetal se
+puede encontrar a veces en
+la profundidad de los bosques
+_ donde habitan los ent.
+Combate
+Los lagartos gigantes vegetales pueden ser
+agresivos, utilizando sus poderosas mandíbulas para desgarrar a su presa o a sus enemigos. También ataca a cualquiera que amenace
+su hábitat.
+Aptitudes sortílegas: 1/día: convocar
+aliado natural II, enmarañar (CD 7).
+Habilidades: un lagarto gigante vegetal
+tiene un bonificador racial +8 a cualquier
+prueba de Nadar para realizar cualquier
+acción especial o evitar un peligro. Siempre puede
+elegir 10 en una prueba de Nadar, incluso si esta
+distraído o amenazado. Puede utilizar la acción de
+correr mientras nada, siempre y cuando lo haga en línea recta.
+Los lagartos gigantes tienen un bonificador racial +4 a las pruebas de Esconderse y Moverse sigilosamente. *En áreas naturales de la superficie, el bonificador a Esconderse aumenta hasta
++12 y el bonificador de Moverse sigilosamente aumenta a +8.
+EJEMPLO DE VEGETAL
+Este ejemplo usa un humano druida de 9 nivel como criatura base
+Otoño, druida humana de 9* nivel
+Humanoide Mediano (humana)
+Dado de golpe: 9d8+9 (49 pg)
+Iniciativa: +3
+Velocidad: 30' (6 casillas)
+CA: 28 (natural +7, Destreza +3, armadura de cuero +2 +4, escudo
+pesado de madera +2 +4), toque 13, desprevenido 25
+Ataque base/Presa: +6/+7
+Ataque: cimitarra +1 +9 c/c (1d6+2/18-20) o golpetazo +7 c/c
+golpetazo +2 c/c (1d6+1)
+Frente/Alcance: 5/5'
+Ataques especiales: aptitudes sortílegas, conjuros
+Cualidades especiales: compañero animal, empatía
+salvaje, forma salvaje 3/día, inmunidad al veneno, pisada
+sin rastro, rasgos de planta, RD 5/cortante, resistir la
+atracción de la naturaleza, sentido de la naturaleza, visión
+en la penumbra, vulnerabilidad al fuego, zancada forestal
+Tiros de salvación: Fort +7, Ref +8,
+Características: Fue 12, Des 16,
+Habilidades: Avistar +15, Esconderse
++2*, Escuchar +15, Montar +5, Moverse
+sigilosamente +2*, Saber (naturaleza)
++13, Supervivencia +15 (+17 en
+entornos naturales de la superficie),
+Otoño obtiene un bonificador
++4 en las pruebas de Ocultarse
+y Moverse sigilosamente
+en entornos naturales de la
+superficie,
+Trato con animales +11 (+15 con
+compañero)
+Dotes: Alerta, Rastrear, Reflejos
+rápidos, Soltura con un arma
+(cimitarra), Voluntad de hierro
+Entorno: bosques cálidos
+Organización: solitario
+Valor de desafío: 11
+Tesoro: estándar
+Alineamiento: neutral bueno
+Avance: según clase de personaje
+Ajuste de nivel: +3
+4.  Contemplas una amalgama de mujer y planta. Su piel
+parece corteza y entre su pelo crecen hojas. Lleva una cimitarra y una onda y viste con ropas simples llena de
+to gigante hojas engarzadas.
+getal
+Los humanos vegetales a veces se pueden encontrar
+en bosques remotos. Normalmente la criatura es un druida o

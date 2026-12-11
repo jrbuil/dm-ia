@@ -1,0 +1,85 @@
+INCURSOR DE LA PROGENIE NEGRA
+Esta criatura humanoide posee una piel de negras escamas negras con
+destellos verdosos. Dos cuernos salen de los laterales de su cabeza, curvándose hacia delante alrededor de su cráneo. Empuña un alfanjón.
+ÍNCURSOR DE LA PROGENIE NEGRA VD 4
+Humanoide monstruoso Mediano (sangre
+dracónica) siempre CM
+Inic +6; Sentidos visión en la oscuridad 60', visión
+en la penumbra; Avistar +6, Escuchar +6
+Idiomas común, dracónico
+CA 15, toque 12, desprevenido 13; Esquiva (+2 Des,
++3 natural) A
+pg 60 (8 DG); RD 5/mágico o bueno A
+Inmune ácido, parálisis, sueño .
+Vel 40' (3 casillas)
+A distancia jabalina +10 (1d6+2)
+Espacio 5'; Alcance 5”
+Atq base +8; Prs +10
+Opciones de ataque Ataque poderoso
+Acciones especiales arma de aliento
+Equipo de combate aceite de arma mágica, poción de curar heridas
+moderadas, 2 pociones de invisibilidad, poción de saltar, poción
+de pasar sin dejar rastro, poción de protección contra el bien
+Características Fue 14, Des 15, Con 16, Int 10, Sab 11, Car 8
+Dotes Ataque poderoso, Iniciativa mejorada, Rastrear
+Habilidades Avistar +6, Escuchar +6, Saltar +6, Supervivencia +10
+Avance por clase de personaje; Clase predilecta ninja (El
+aventurero completo); ver texto
+Posesiones equipo de combate más alfanjón, 2 jabalinas, cuerda
+de seda (50'), 5 joyas ojo de gato (10 po cada una)
+Arma de aliento (Sb): línea de 40', una vez cada 1d4 asaltos, 4d4
+por ácido, Reflejos CD 17 mitad. El daño del arma de aliento
+aumenta 1d4 cada 2 DG adicionales.
+Los incursores de la progenie negra son cazadores sádicos. Se
+enorgullecen de ser descendientes de Tiamat y se deleitan cumpliendo su voluntad.
+Estrategias y tácticas
+Los incursores de la progenie negra prefieren atacar en emboscadas y actuar en grupos de caza, normalmente de entre dos y cuatro
+individuos. Juntos, buscarán un buen lugar para quedara la espera.
+Si su objetivo esinteligente, emplearán ciertas estratagemas: uno
+de ellos atacará con un arma a distancia y después aparentará huir,
+llevando a la presa hacia la emboscada.
+Al inicio de la emboscada, los incursores de la progenie negra
+se mostrarán astutos e incluso cooperarán en sus ataques. Suelen
+concentrarse en los enemigos que puedan ser rodeados con facilidad, en los extremos del grupo. Una vez se hayan sumido en el
+fragor del combate, no obstante, su naturaleza competitiva interferirá con sus planes. Agresivas y sanguinarias por naturaleza, estas
+criaturas persiguen su gloria personal y siempre buscan motivos
+para poder jactarse de su superioridad. Así pues, cada uno querrá
+matar al rival más grande y de aspecto más duro.
+Los dragones buenos son la presa predilecta de los incursores
+y, en caso de formar parte de un grupo mixto, su primer objetivo.
+El deseo de los incursores de la progenie negra por matar dragones buenos supera a cualquier competitividad natural, y siempre
+trabajarán en equipo al enfrentarse a dichas criaturas. En estas
+situaciones, se concentrarán en su enemigo hasta que esté muerto
+o agonizante, para después pasar al siguiente.
+Incursor de la progenie
+negra
+Exterminador
+de la progenie
+negra
+Esta criatura humanoide posee una piel de
+negras escamas y dos cuernos
+que sobresalen de los laterales de su cabeza. Una tela oscura cubre su
+rostro. Sus armas consisten en una espada corta y un arco corto.
+EXTERMINADOR DE LA PROGENIE NEGRA VD 10
+Hembra incursora de la progenie negra Nnj* 6
+*Clase descrita en El aventurero completo
+Humanoide monstruoso Mediano (sangre dracónica) CM
+Inic +10; Sentidos visión en la oscuridad 60', visión en la
+penumbra; Avistar +14, Escuchar +14
+Idiomas común, dracónico
+CA 22, toque 19, desprevenida 16; esquiva ki (+6 Des, +3 natural,
+pg 83 (14 DG); RD 5/mágico o bueno
+Inmune ácido, parálisis, sueño
+Vel 40 (3 casillas)
+A distancia arco corto compuesto +1 +19/+14/+9 (146+4/x3 más
+veneno)
+Opciones de ataque Ataque poderoso, Hendedura, impacto
+repentino +3d6, veneno (residuo de hoja de cativera, CD 16,
+Acciones especiales arma de aliento
+Equipo de combate 2 bolsas de abrojos, 3 dosis de residuo de hoja de
+cativera, aceite de arma mágica, poción de curar heridas moderadas,
+2 pociones de invisibilidad, poción de protección contra el bien, 2
+dosis de veneno de gusano púrpura (CD 24, 1d6 Fue/2d6 Fue)
+Características Fue 16, Des 22, Con 14, Int 10, Sab 14, Car 11
+CE empleo de venenos, encontrar trampas, gran salto, paso
+fantasmal, poder ki 5/día

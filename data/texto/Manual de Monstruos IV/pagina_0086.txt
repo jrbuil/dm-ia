@@ -1,0 +1,103 @@
+Dotes Conjurador de batalla githyanki?, Disparo a quemarropa”,
+Disparo preciso*, Inscribir rollo de pergamino”, Lanzador de
+conjuros veterano*, Reflejos rápidos, Voluntad de hierro
+2 Dote descrita en la página 203
+3 Dote descrita en El arcano completo
+Habilidades Avistar +3, Concentración +10, Conocimiento de
+conjuros +11, Escuchar +3, Intimidar +4, Montar +7, Saber
+(arcano) +9, Saber (los Planos) +6
+Posesiones equipo de combate más camisote de malla +1,
+espadón de gran calidad, arco largo compuesto de gran
+calidad (bonif. +2 Fue) con 20 flechas, 2 dagas, diadema de
+intelecto +2, anillo de protección +1
+Libro de conjuros conjuros preparados más 0: todos excepto de
+ilusión y nigromancia; 1:: dormir, grasa, manos ardientes; 2.:
+oscuridad, trepar cual arácnido, ver lo invisible; 3: disipar magia
+Los gish son los magos de guerra de los githyanki y lideran a
+otros en combate.
+La gish descrita aquí posee las siguientes puntuaciones de
+característica, antes de los ajustes raciales, aumentos de puntuaciones de característica por DG y bonificadores por equipo: Fue
+Estrategias y tácticas
+Los gish suelen liderar pequeñas partidas de soldados, o actuar
+como apoyo de los capitanes githyanki (consulta más arriba).
+Aunque son competentes tanto en el combate cuerpo a cuerpo
+como a distancia, prefieren dirigir los combates desde la retaguardia, donde podrán dar mejor uso a sus conjuros en apoyo de
+sus camaradas.
+Un gish empleará acelerar al principio del combate, para
+mejorar la defensa y ataque de sus aliados. El siguiente asalto,
+lanzará partículas rutilantes con la esperanza de cegar a algunos
+enemigos. Después atacará a cualquier combatiente en cuerpo
+a cuerpo que no esté cegado con inmovilizar persona o rayo de
+debilitamiento.
+Si tiene la oportunidad, antes del combate un gish usará su
+contorno borroso y empleará su varita de fuerza de toro para potenciar
+el poder de sus soldados y capitán.
+SOLDADO GITHYANKI
+Este humanoide tiene el tamaño aproximado de un humano, pero
+parece delgado y huesudo; la descolorida piel de la criatura le da un
+aspecto esquelético. Su cabello es largo y del color de la sangre seca,
+peinado en gruesas trenzas adornadas con cuentas de colores. También viste una elaborada coraza, aunque perfectamente funcional, y
+empuña un espadón ¡igualmente adornado pero letal.
+SOLDADO GITHYANKI VD 4
+Varón githyanki Gue 3
+Humanoide Mediano (extraplanario) LM
+Inic +2; Sentidos visión en la oscuridad 60”; Avistar +2, Escuchar +2
+Idiomas githyanki
+CA 19, toque 13, desprevenido 17; Esquiva (+2 Des, +6 armadura,
++1 desvío)
+Vel 20” (4 casillas) con coraza; base 30'
+C/C espadón de gran calidad +7 (2d6+3/19-20) o
+A distancia arco largo compuesto de gran calidad +6 (1d8+2/x3)
+Atq base +3; Prs +5
+Opciones de ataque Ataque poderoso, Disparo a quemarropa
+Equipo de combate bolsa de maraña, piedra del trueno
+Aptitudes sortílegas (NL 3):
+3/día: atontar (CD 9), contorno borroso, mano de mago
+Características Fue 15, Des 15, Con 16, Int 10, Sab 10, Car 8
+Dotes Ataque poderoso, Disparo a quemarropa”, Esquiva, Soltura
+con un arma (espadón)*
+Habilidades Avistar +2, Escuchar +2, Intimidar +3
+Posesiones equipo de combate más coraza +1, espadón de gran
+calidad, arco largo compuesto de gran calidad (bonif. +2 Fue)
+con 20 flechas, daga, anillo de protección +1
+Los soldados githyanki ejemplifican la sombría actitud de su raza.
+Cumplen sus cometidos con eficacia implacable.
+El soldado githyanki descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales: Fue 15, Des
+Estrategias y tácticas
+Los soldados githyanki son combatientes con recursos, que desprecian los ataques frontales. Prefieren luchar según sus reglas
+y en el momento que mejor les convenga. Antes de una pelea,
+CONOCIMIENTO SOBRE LOS GITHYANKI
+Los personajes con rangos en Saber (los Planos) o Saber (religión)
+pueden aprender más cosas sobre los githyanki. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo
+los de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+12 Esta criatura es un githyanki, un humanoide habitante
+del plano Astral. Este resultado revela todos los rasgos
+de humanoide y el subtipo extraplanario.
+17 Los githyanki suelen mostrarse hostiles hacia
+cualquiera que no sea de su raza, pero albergan un
+odio especial hacia los azotamentes, ya que
+descienden de los esclavos que se rebelaron contra los
+ilícidos. También muestran una hostilidad especial
+hacia los githzerai, otra raza descendiente de los
+esclavos originales.
+22  Losgithyanki disponen de un gran abanico de poderes
+psiónicos y una pequeña resistencia a la magia. Una de
+las aptitudes innatas de estos seres los hace muy
+difíciles de ubicar.
+27 Otra aptitud de los githyanki los transporta al instante
+de un punto a otro del campo de batalla. Los githyanki
+de nivel alto también pueden viajar entre planos.
+32  Laespada plateada de un githyanki puede cortar el
+cordón de plata de un viajero astral (MM, página 136).
+Los githyanki perseguirán sin tregua a cualquiera que
+no sea de su raza y logre hacerse con una de estas
+espadas.
+Saber (religión)
+CD Resultado
+17 Los githyanki desprecian la religión y no tienen
+clérigos.
+22 Los githyanki adoran a una reina liche como líder
+mundano y espiritual, de quien se dice que destruye a
+cualquier githyanki que se vuelva demasiado poderoso.

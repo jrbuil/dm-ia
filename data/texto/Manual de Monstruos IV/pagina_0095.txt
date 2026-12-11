@@ -1,0 +1,114 @@
+Una forma voluminosa y bestial surge amenazadoramente de las
+sombras. Parece un animal salvaje, pero su forma es irregular y antinatural. La criatura se alza sobre sus cuartos traseros ¡y súbitamente
+el aire se llena de púas!
+GÓLEM, COLMILLOS VD 6
+Constructo Grande siempre N
+Inic +3; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +0, Escuchar +0
+Idiomas comprende las órdenes de su creador
+CA 20, toque 12, desprevenido 17 (-1 tamaño, +3 Des, +8 natural)
+pg 74 (8 DG); RD 5/adamantita o contundente
+Inmune inmunidades de constructo, magia
+Debilidades sonido (ver inmunidad a la magia)
+Vel 30' (6 casillas)
+C/C 2 garras +9 cada una (2d6+4)
+A distancia púas +8 (2d6+4)
+Atq base +6; Prs +14
+Opciones de ataque saturación vegetal
+Acciones especiales púas
+Características Fue 19, Des 17, Con -, Int -, Sab 11, Car 1
+CE rasgos de constructo
+Dotes —
+Habilidades Avistar +0, Escuchar +0
+Avance 9-15 DG (Grande); 16-30 DG (Enorme)
+Inmunidad a la magia (Ex): un gólem de colmillos es inmune a
+cualquier conjuro o aptitud sortílega que permita resistencia
+a conjuros, excepto alarido, alarido mayor, o cualquier conjuro
+de orbe de sonido (El arcano completo).
+Cualquier ataque mágico contra un gólem de colmillos
+que cause daño por frío le curará 1 punto de daño por cada
+3 puntos que hubiese causado normalmente. Si la cantidad
+de curación hace que el gólem supere sus pg máximos
+habituales, obtendrá el exceso como pg temporales, hasta un
+máximo del doble de su total habitual. Estos pg temporales
+durarán 1 hora. Un gólem de colmillos no obtiene ningún TS
+contra los ataques mágicos que causen daño por frío.
+Saturación vegetal (Sb): cualquier criatura impactada por el
+ataque en cuerpo a cuerpo del gólem o sus púas, sufrirá un
+penalizador -2 a sus TS contra los efectos de cualquier conjuro
+de druida o conjuro o aptitud de una fata. Este efecto dura 1
+minuto.
+Púas (Ex): un gólem de colmillos puede lanzar una andanada
+de púas hasta 80”, sin incremento de distancia. Todos los
+objetivos deben estar a 30' uno de otro. El gólem podrá
+emplear esta aptitud hasta 5 veces en cada periodo de 24
+horas.
+Espasmos mortales (Ex): cuando muere, un gólem de colmillos
+estalla en una explosión de 20' de radio, que causa 8d6
+puntos de daño perforante a todas las criaturas en su área
+de acción (Reflejos CD 14 mitad). La CD del TS se basa en
+Constitución.
+Un gólem de colmillos es la horrenda creación de algún druida
+chiflado, que lo ha construido con el aspecto de una bestia
+salvaje a base de garras, colmillos y cuernos. Estos druidas
+suelen crear a estos seres para vigilar arboledas profanas, pero
+otros liberan a los gólem de colmillos cerca de las poblaciones
+vecinas para aterrorizarlas y hacer que se alejen de las zonas
+vírgenes naturales. Algunos gólem de colmillos siguen vagando
+tras la muerte de sus creadores, habiendo olvidado sus metas
+originales. Las fatas poderosas a veces construyen estos seres
+para obtener una amenaza física que complemente sus propias
+aptitudes mágicas.
+ESTRATEGIAS Y TÁCTICAS
+Los gólem de colmillos son tenaces en combate y muy fuertes. Al carecer de mente, no harán nada sin órdenes directas
+de sus creadores. Seguirán tales mandatos al pie de la letra y
+serán incapaces de realizar alguna estrategia por su cuenta.
+Totalmente impávidos en combate, no pueden ser provocados
+ni intimidados.
+El creador de un gólem de colmillos puede darle órdenes si la
+criatura está a 60' y puede ver y escuchar a su amo. Si no recibe
+órdenes, el gólem tenderá a seguir su última instrucción lo mejor
+que pueda, aunque si es atacado responderá. El creador puede
+dar al gólem una orden sencilla para que actúe en su ausencia,
+e incluso ordenarle que obedezca a otra persona (que, a su vez,
+puede poner el gólem bajo las órdenes de un tercero). Recuperar
+el control del gólem es tan sencillo como ordenarle que vuelva a
+obedecer únicamente a su creador.
+Un gólem de colmillos suele acompañar a su amo druida o
+fata. Sin un controlador, ejecutará sin pausa su última orden. A
+veces un druida maligno protegerá su arboleda con varios de estos
+horrores, y una compañía aventurera podría encontrarse con él
+y sus dos guardaespaldas gólem de colmillos. El druida azuzará a
+sus constructos contra sus enemigos para después lanzar llamar
+al relámpago y descarga flamígera al medio de la refriega, ya que sabe
+que su magia no podrá dañar a los gólem.
+ENCUENTROS DE EJEMPLO
+Los gólem de colmillos deben ser creados y ubicados en algún
+lugar. Una vez situados, no abandonarán la zona a menos que su
+amo les dé una orden directa.
+Guardián de las fatas (NE 8): dos pixis malévolos y un gólem
+de colmillos, con una forma similar a la de un oso, patrullan
+los bosques. Los pixis van por delante, intentando sorprender
+a cualquier criatura con la que se topen. Atacarán desde algún
+escondite con sus flechas adormecedoras, para después ordenar
+al gólem que cargue y acabe primero con las criaturas dormidas.
+Tras el inicio del combate, los pixis usarán sus flechas contra los
+CONOCIMIENTO SOBRE LOS GOLEM
+DE COLMILLOS
+Los personajes con rangos en Saber (arcano) pueden aprender más
+cosas sobre los gólem de colmillos. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores. También se puede emplear Saber (Naturaleza), pero
+en ese caso la CD de las pruebas aumentará 5 puntos.
+Saber (arcano)
+CD Resultado
+16  Estees un gólem de colmillos, un tipo de constructo
+creado por druidas infames para actuar como su
+guardián. Este resultado revela todos sus rasgos de
+constructo.
+21 Un gólem de colmillos puede lanzar una andanada de
+afiladas púas contra varios objetivos.
+26 Los gólem de colmillos son inmunes a la mayoría de
+tipos de energía y pueden sobrevivir en entornos muy
+peligrosos para otras criaturas. Pero son vulnerables a
+ciertos efectos sónicos.

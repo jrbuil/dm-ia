@@ -1,0 +1,113 @@
+— Idiomas automáticos: gigante. Idiomas adicionales: común, dracónico, élfico, orco, trasgo.
+— Clase predilecta: bárbaro.
+— Ajuste de nivel: +4.
+IGANTE DE LAS NUBES
+te Enorme (aire)
+iciativa: +1
+locidad: 50' (10 casillas)
+CA: 25 (-2 tamaño, +1 Des, +12 natural, +4 camisote de mallas), toque 9,
+desprevenido 24 l
+que base/Presa: +12/+32
+Ataque: maza de armas Gargantuesca +22 c/c (4d6+18) o golpetazo +22
+¿Ataque completo: maza de armas Gargantuesca +22/+17/+12 c/c (4d6+18)
+¿Espacio/Alcance: 15'/15'
+ques especiales: aptitudes sortilegas, lanzamiento de rocas
+Cualidades especiales: arma descomunal, atrapar rocas, olfato, visión
+en la penumbra
+Salvaciones: Fort +16, Ref +6, Vol +10
+Características: Fue 35, Des 13, Con 23, Int 12, Sab 16, Car 13
+Habilidades: Artesanía (una cualquiera), Averiguar intenciones +9,
+Avistar +15, Diplomacia +3, Escuchar +15, Interpretar (arpa) +2,
+Intimidar +11, Trepar +19
+Dotes: Arrollar mejorado, Ataque poderoso, Embestida mejorada, F
+“Golpe demoledor, Hendedura, Voluntad de hierro
+Entorno: montañas templadas
+Organización: solitario, banda (2-4), familia (2-4 más 35% de no
+combatientes más 1 hechicero o clérigo de 4% a 7? nivel más 2-5
+grifos o 2-8 leones terribles), o partida (6-9 más 1 hechicero o clérigo
+de 4%a72 nivel más 2-5 grifos o 2-8 leones terribles) (
+Valor de desafío: 11
+Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: neutral bueno o neutral maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: —
+Este gigante tiene una complexión humanoide musculosa y posee rasgos hermosos y bien definidos. Su piel es de un blanco lechoso teñido de azul, y su
+cabello es de un color blanco plateado.
+Los gigantes de las nubes consideran que están por encima de todos los
+demás, a excepción de los gigantes de la tormenta, a los que consideran
+susiguales. Son creativos, aprecian las cosas bellas y son grandes estrategas
+enla batalla.
+_ Su color de piel va desde el blanco pálido con cierto matiz azulado hasta
+el brillante azul celeste. Su cabello es blanco plateado o del color del oropel,
+>| y sus ojos son de un tono azul iridiscente. Los varones adultos tienen unos
+18 de estatura y pesan en torno a 5.000 lb. Las mujeres son algo más bajas y
+delgadas. Los gigantes de las nubes pueden vivir hasta los 400 años.
+Estos gigantes visten las mejores prendas que pueden encontrar y se
+ponen joyas. Para muchos de ellos, el aspecto marca la posición social:
+cuanto mejores sean las ropas y más bellas las joyas, más importante será
+el que las lleve puestas. También aprecian la música, y casi todos saben
+| interpretar uno o más instrumentos (su favorito es el arpa).
+Al contrario que la mayoría de las demás variedades de gigantes, los de
+las nubes dejan sus riquezas en sus guaridas. Sus bolsas contienen comida,
+1d4+1 rocas arrojadizas, 3d4 objetos mundanos, una modesta cantidad de
+Minero (no más de 10d10 monedas) y un instrumento musical. Las pose-
+| siones de estos gigantes suelen estar bien hechas y cuidadas.
+mbate
+| ¡Los gigantes de las nubes combaten en unidades bien organizadas,
+poniendo en práctica planes de batalla cuidadosamente desarrollados. Prefieren combatir desde una posición más elevada que la de sus oponentes.
+Su táctica favorita es rodear al enemigo, acosándolo con sus rocas mientras
+los gigantes con aptitudes mágicas les lanzan sus conjuros.
+Aptitudes sortílegas: 3 al día: levitar (a sí mismos más + 2000 lb.) y
+niebla de obscurecimiento; 1 al día: nube brumosa. Estas aptitudes son como
+los conjuros lanzados por un lanzador de conjuros de 15* nivel.
+Arma descomunal (Ex): un gigante de las nubes puede blandir una
+gran maza de armas a dos manos (lo suficientemente grande como para
+criaturas Gargantuescas) sin penalización.
+Lanzar rocas (Ex): el incremento de distancia para las rocas lanzadas
+por un gigante de las nubes es de 140".
+a sociedad de los gigantes de las nubes
+La mayoría de los gigantes de las nubes habitan en picos de montaña envueltos por nubes, guareciéndose en toscos castillos. Viven en grupos reducidos,
+pero conocen la ubicación de 1d8 grupos más y se reúnen con varios de ellos
+para celebrar fiestas, combatir contra un enemigo o comerciar,
+Los gigantes de las nubles de alineamiento bueno comercian con
+comunidades humanoides para obtener comida, vino, joyas y ropa. Algunos mantienen tan buenas relaciones con ellas que acuden a ayudarlas
+cuando corren peligro. Los gigantes de las nubes malignos saquean poblaciones para obtener aquello que desean.
+Las leyendas hablan de gigantes de las nubes fuera de lo común que
+construyen castillos en islas-nube mágicas, aislándose incluso de los
+demás gigantes de las nubes. Se cuenta que las islas-nube son lugares
+fantásticos con jardines de árboles frutales a escala gigante.
+'ersonajes gigantes de las nubes
+La mayoría de grupos de gigantes de las nubes incluyen hechiceros o
+clérigos. Los clérigos buenos tendrán acceso a dos cualesquiera de los
+siguientes dominios: Bien, Curación, Fuerza y Sol. Los malignos, a dos
+cualesquiera de los siguientes: Mal, Muerte y Superchería,
+¡¿IGANTE DE PIEDRA
+Gigante Grande (tierra)
+Iniciativa: +2
+Velocidad: 30' en armadura de pieles (6 casillas); velocidad base 40”
+CA: 25 (1 tamaño, +2 Des, +11 natural, +3 armadura de pieles), toque
+11, desprevenido 23
+Ataque base/Presa: 10'/10'
+a distancia (2d8+12)
+Ataque completo: gran clava +17/+12 c/c (2d8+12) o 2 golpetazos +17
+Espacio/Alcance: 10'/10'
+Ataques especiales: lanzar rocas
+Cualidades especiales: atrapar rocas, visión en la oscuridad hasta 60,
+visión en la penumbra
+Salvaciones: Fort +13, Ref +6, Vol +7
+Características: Fue 27, Des 15, Con 19, Int 10, Sab 12, Car 11
+Habilidades: Avistar +12, Esconderse +6*, Saltar +11, Trepar +11.
+Dotes: Ataque poderoso, Disparo a bocajarro, Disparo preciso, Reflejos
+de combate, Voluntad de hierro
+Entorno: montañas templadas
+Organización: solitario, banda (2-5), partida (6-9 más un 35% de no
+combatientes) expedición de caza/saqueo/comercio (6-9 más 1
+anciano), o tribu (21-30 más un 35% de no combatientes más 1-3
+ancianos y 3-6 osos terribles)
+Valor de desafío: $ (anciano 9)
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +4 (anciano +6)
+Este gigante se parece a un humano flaco y musculoso. Su carne dura y sin vello
+es suave y gris. Tiene rasgos faciales huesudos y unos ojos negros y profundamente hundidos que le hacen parecer sombrío.

@@ -1,0 +1,108 @@
+Hay ataques que reducen las puntuaciones de característica, causando
+daño o consunción de característica. Los puntos perdidos a consecuencia
+del daño de característica se recuperan a razón de 1 por día (o el doble si
+el personaje goza de un descanso completo en cama) en cada característica afectada; además, los conjuros restablecimiento y restablecimiento menor.
+también contrarrestan el daño temporal. Sin embargo, las consunciones. ;
+¿son permanentes, aunque el conjuro restablecimiento permite recuperar.
+¿incluso estos puntos de característica perdidos,
+Aunque cualquier pérdida debilita, perder todos los puntos en una,
+¿puntuación de característica puede ser devastador: )
+¡». Fuerza 0 significa que el personaje no puede moverse en absoluto. |
+¡Queda tendido en el suelo, indefenso.
+,*. Destreza O significa que el personaje no puede moverse en absoluto.
+Se queda de pie sin poderse mover, indefenso y rígido.
+» Constitución O significa que el personaje está muerto.
+* Inteligencia O significa que el personaje es incapaz de pensar. Se queda inconsciente en una especie de letargo comatoso, e indefenso.
+y* Sabiduría O significa que el personaje se sume en un profundo sueño |
+; —inundado de pesadillas, indefenso. /
+¿+ Carisma 0 significa que el personaje se sume en estado de coma cata: ,
+tónico, e indefenso, ,
+No hace falta lleyar la cuenta de los puntos de característica por debajo de cero, ya que una puntuación no puede ser inferior a cero.
+Tener 0 en una característica no es lo mismo que carecer de ella. Un incorpóreo no tiene la característica de Fuerza, pero eso no significa que
+tenga Fuerza 0; un gólem de barro no tiene característica de Inteligencia
+¿y_no significa que su Inteligencia sea O. El incorpóreo se puede mover,
+¿pero no puede interactuar físicamente con otros objetos. El gólem no es-
+¿tá en letargo, ni indefenso, pero no piensa ni tiene memoria.
+¿Algunos conjuros o aptitudes imponen una pérdida de característica
+¿efectiva, que es diferente de la pérdida de puntos, Estas. reducciones de-
+¡saparecen al terminar la duración del conjuro o de la aptitud, y la caracte-
+¿Kística vuelve a gozar de los puntos que tenía anteriormente.
+Si un personaje pierde puntos de Constitución, perderá 1 punto de golpe por DG por cada punto de menos en su modificador de Constitución.
+Por ejemplo, siendo de 7. nivel, Tordek es víctima de un veneno que hace
+que su Constitución baje de 16 a 13. Su modificador de Constitución baja.
+de +3 a +1, así que pierde 14 puntos de golpe (2 por nivel o DG). Un mi- ;
+nuto después, el veneno le causa otros 8 puntos de daño a la Constitución, |
+haciendo que se quede en 5 puntos, y que su modificador pase de +1 a =3.|
+Pierde otros 28 puntos de golpe, que hacen un total de 42 debido a una.
+pérdida total de 6 puntos.en su modificador de Constitución.
+No obstante, los puntos de golpe no pueden verse reducidos a menos
+de 1 por DG mediante daño a la Constitución. En 7. nivel, si Mialee está
+totalmente curada tiene 22 puntos de golpe. Aunque sus puntos de Constitución bajen a 5.0 menos, aún tendrá 7 puntos de golpe como mínimo
+(a no ser que haya sufrido daño).
+La aptitud de algunas criaturas de consumir puntuaciones de caracte-
+Lrística (como las sombras, que consumen Fuerza o las lamias, que consu-
+¡men Sabiduría) es sobrenatural y requiere algún tipo de ataque. Estas
+¿criaturas nunca consumen las características de sus enemigos cuando sus
+adversarios las golpean, ni con sus propias manos ni con armas normales.
+CONSUNCIÓN DE ENERGÍA Y NIVELES
+NEGATIVOS
+Un incorpóreo, un muerto viviente, golpea a una aventurera y ésta empieza a sentir frío a medida que se va debilitando y el incorpóreo, por su
+A A A
+¿VARIANTE: PERDIDA. DE PUNTUACIONES POR SEPARADO
+A algunos jugadores.no les. gusta llevar la cuenta de las puntuaciones de caracterís:
+| tica que bajan porque les parece dificil volver a calcular los valores basados en sus
+¿nuevos modificadores. Para esos jugadores puede ser más fácil llevar la cuenta de
+¿pérdidas en puntuaciones de característica separadamente, de forma similar al
+funcionamiento del daño no letal. Con esta variante, por cada 2 puntos de daño. de
+parte, se mueye con más vigor que antes. Al golpearla otra vez, ella se debilita aún más, como si se le escapara su fuerza vital. Sus amigos ven co-|
+mo su.cara pierde el color y como su piel se apergamina poco a poco. Con |
+el tercer golpe, la aventurera cae al suelo: es un cuerpo marchito. Otro
+¿aventurero que la acompañaba ha sido alcanzado por el incorpóreo, pero
+¿ha sobrevivido al encuentro, Al día siguiente, su espíritu se recupera y ex-
+¿pulsa la fuerza devoradora que le arañaba el alma.
+Algunas criaturas, especialmente los muertos vivientes, tienen la horrible aptitud sobrenatural de consumir los niveles de sus adversarios ca- ,
+¿da vez que les impactan. La criatura que consume la energía arrebata a su,
+víctima un poco de su fuerza vital. )
+Para funcionar, la mayoría de los ataques de consunción de energía requieren que se supere una tirada de ataque cuerpo.a cuerpo (el mero contacto físico no es suficiente). Los monjes, por ejemplo, pueden golpeara.es- ;
+tas criaturas con los puños desnudos sin poner en peligro. su energía vital.
+Cada ataque de consunción de energía otorga al oponente uno o más
+¿niveles negativos. Una criatura sufre las siguientes penalizaciones por ca-
+¿da nivel negativo obtenido:
+11 en todas las pruebas de habilidad y de característica
+1 en las tiradas de ataque y los TS
+=5 puntos de golpe
+—1 nivel efectivo (cada vez que se utilice el nivel de la criatura en una .
+tirada o cálculo, réstale 1 por cada nivel negativo)
+Si la víctima lanza conjuros, pierde acceso. a un conjuro, como si ya hubiera lanzado el conjuro del nivel más alto a su disposición en el momento (si tiene varios conjuros en su nivel más alto, puede elegir cuál
+pierde). Además, cuando prepare conjuros o gane espacios de conjuro, |
+¿perderá un espacio en su nivel de conjuros más alto.
+Los niveles negativos permanecen 24 horas o hasta que un conjuro los elimina, por ejemplo: rstablecimiento. Transcurridas 24 horas, la criatura afecta- |
+da debe realizar una salvación de Fortaleza (CD 10 + 1/2 DG del atacante + |
+modificador de Car del atacante; la CD se da en la descripción del atacante). |
+Si se supera la salvación, el nivel negativo desaparece sin más consecuencias...
+La criatura afectada realiza un TS separado por cada nivel negativo que se le
+haya impuesto. Si se falla, el nivel negativo desaparece pero el nivel de la criatura se reduce en uno (consulta Pérdida de nivel, en la página 295).
+Un personaje con un número de niveles negativos igual al de su nivel
+actual, o a quien le han consumido niveles por debajo del primer nivel,
+muere instantáneamente. Dependiendo de la criatura que le ha matado,
+la noche siguiente es posible que se alce con la forma de esa criatura. Si
+no se especifica, se alza en forma de tumulario.
+Una criatura gana 5 puntos de golpe temporales por cada nivel negativo que inflija (pero no sucede así si el nivel negativo está causado por un
+conjuro o efecto similar).
+CURACIÓN RÁPIDA
+Una criatura con curación rápida cuenta con la aptitud extraordinaria de
+recuperar puntos de golpe a una velocidad excepcional. Exceptuando lo
+descrito en este apartado, la curación rápida es como la curación natural
+(consulta el Manual del jugador).
+Al principio de cada uno de los. turnos de la criatura, se le curan un cierto número de puntos de golpe (el número exacto aparece en la descripción).
+A diferencia de la regeneración (página 297), la curación rápida no
+permite que las partes del cuerpo perdidas vuelvan a crecer o se vuelvan
+a colocar en su lugar.
+Una criatura que haya sufrido tanto daño letal como no letal, cura primero el daño no letal. |
+A ÑO REE EA
+característica, el personaje sufre un penalizador de —1 a las pruebas relacionadas con /
+esa característica. Si la pérdida en la característica iguala o supera.su puntuación,.el 4
+personaje sufre los mismos efectos que describíamos anteriormente cuando la carac- |
+terística.está a.0,.El daño de característica se recupera a razón. de 1. punto por día.
+¿ Esta variante produce, aproximadamente, los mismos resultados que la fórmula
+normal.

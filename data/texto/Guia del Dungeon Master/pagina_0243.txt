@@ -1,0 +1,110 @@
+29-30  Enervación 700 po
+31-33 Escudo de fuego 700 po
+34-35  Escudriñamiento 700 po
+36-37 Esfera elástica de Otiluke 700 po
+38 Geas menor 700 po
+39-41 Globo menor 700 po
+de invulnerabilidad /
+42 Hablar con las plantas 1.000 po
+43-45 Hechizar monstruo 700 po;
+46-48  Invisibilidad mayor 700 po.
+49-50 Lanzar maldición 700 po:
+51-53 Libertad de movimiento 1.000 po
+54 Localizar criatura 700 po;
+57 Mnemotecnia de Rary 700 po
+58 Modificar recuerdo 1.000 po
+59-61 Muro de fuego 700 po
+62-64 Muro de hielo 700 po
+65-66 Muro ilusorio 700 po
+67 Neutralizar veneno 1.000 po
+74-75 Pauta iridiscente 700 po:
+76-77  Polimorfarse 700 po;
+78-81 Puerta dimensional 700 po!
+82-83  Reanimar a los muertos 1.050 po;
+84-85 Reducir persona en grupo 700 po!
+86 Repeler sabandijas 1.000 po
+87-89 Quitar maldición E 700 po
+90-91  Tentáculos negros de Evard 700 po
+92-93 Terreno alucinatorio 700.po
+94-95 Tormenta de hielo 700 po
+96-97 Trampa de fuego 725.po
+98-99 Transformar piedra 700 po;
+100 Zona de silencio 700. po!
+Conjuros arcanos de nivel 5 a:
+d% Conjuro Precio de mercado
+05 Canción de discordia 1.625 po
+06 Cofre secreto de Leomund 1,125 po
+10-11... Contactar con. otro plano 1,125 po
+12-13 Convocar monstruo V 1.125 po
+14-15 Creación mayor 1.125 po
+16-17 Crecimiento animal 1.125 po
+18 Curar heridas leves en grupo 1.625 po
+19-20 Debilidad mental 1.125 po
+21-23  Disipar magia mayor 1.625 po
+24-25 Dominar persona 1.125 po
+28-29 Espejo arcano 1.125 po
+35-36 Imagen persistente 1.125 po
+37-40 Inmovilizar monstruo 1.125 po
+41-42 Ligadura de los planos, menorl.125. po
+43-44 Mano interpuesta de Bigby 1.125 po;
+45-46. Mastín fiel de Mordenkainen 1.125.po
+47 Mensaje onírico 1.125 po
+54-55... Nube aniquiladora 1.125 po
+56-57  Ofuscar videncia 1.375 po
+62-64  Pasamiento 1,125 po 89 Símbolo de miedo 2.650 po
+65 Permanencia 10.125 po! 90 Símbolo de persuasión 6.650 po
+68-70  Polimorfar funesto 1.125 po 93-94 Transformación de Tenser 1.950 po
+74-75  Sanctasanctórum privado 1.125 po (SERES Vibración sintonizada 1.650 po ,
+de Mordenkainen | 98-100 Visión verdadera — 1,900 po;
+76 Símbolo de dolor 2.125 po a
+77 Símbolo de sueño 2.125 po Conjuros arcanos de nivel 7 z
+78-79 Similitud > 1.125 po d%. Conjuro Precio de mercado |
+83-87 _ Teleportar E 1.125 po explosión retardada )
+88-89  Telecinesia 1.125 po 04-06 Conjuración sombría mayor 2.275 po..
+90 Transmigración 1.125 po 07-09 Controlar el clima 2.275 po
+91-92  Transmutar barro en roca 1.125 po 10-12... Controlar muertos vivientes 2.275 po
+93-94  Transmutar roca en. barro... 1.125 po 13-14  Convocaciones instantáneas 3.275 po
+95-96 Vínculo telepático de Rarp 1.125 po de Drawmij
+97-100 Vuelo de largo recorrido 1.125 po 15-17 Convocar monstruo VII 2.275 po
+Y Incluye el coste en puntos de experiencia hasta 18-20 Dedo de la muerte 2.275 po
+24 Deseo limitado 3.775 po!
+Conjuros arcanos de nivel 6 25-27 Desplazamiento de plano 2.275 po
+4% Conjuro Precio de mercado 28-31  Destierro 2.275 po
+01-03 Analizar esencia mágica 1.650 po 32-34  Escudriñamiento mayor 2,275.po
+__04 Animar objetos 2.400 po 35-37 Espada de Mordenkainen 2.275 po
+05-07  Astucia de zorro en grupo 1.650 po 38-39 Estatua End 1 2215 po
+10-12 Caminar por la sombra 1.650 po 44-47... Inmovilizar persona.en.grupo 2.275 po
+13-15 Campo antimagia 1.650 po ¡ 48-50 Invertir gravedad 2.275 po
+16-17 Círculo de muerte 2.150 po! 1 51-54 Invisibilidad en grupo 2.275 po
+18 Conocimiento de leyendas 1.900 po: 55-57. Jaula de fuerza 3.775. po
+19 Contingencia 1.650 po. 58-59 Magnífica mansión 2.275 po
+20-21 Controlar las aguas 1.650 po! | de Mordenkainen
+22-23 Convocar monstruo VI 1.650 po | 60-62 Mano aferradora de Bigby 2.275 po
+2% Crear muertos vivientes 2,350 po. | 63-65 Olas de agotamiento 2.275 po
+25 Curar heridas moderadas 2.400 po. 66-68 Palabra de poder cegador 2.275 po
+en grupo ! 69-71 Proyectar.imagen 2.280 po
+a la muerte 73-80 Retorno de conjuros 2.275 po
+30-32 Dela piedra.a.la carne 1.650 po 181-384  Rociada prismática 2.275 po
+33-35  Desintegrar 1.650 po. 85 Símbolo de aturdimiento 7.275 po
+36-39  Disiparmagia mayor 1,650 po: | 36 Símbolo de debilidad 7.275 po
+42 Elucubración de 1.650 po 88-92  Teleportar mayor 2.275 po
+Mordenkainen 93-95  Teleportar objeto 2.275 po
+44-45 Esfera congelante de Otiluke 1.650 po . 98-100 Vista arcana mayor 2.275 po ,
+46-48 Esplendor de águila en grupo 1.650 po 1 Se supone que el coste del componente
+49 Festín de los héroes 2.400 po ¡material no supera las 1.000 po y que el coste |
+50-52 Fuerza de toro en grupo 1.650 po en PX no supera los 300 PX. J
+53 Geas/empeño 1.650 po 2 Se supone que no tiene coste en PX si supera
+55-56 Globo de invulnerabilidad 1.650 po las 1,000 po.
+57-59 Gracia felina en grupo 1.650 po
+60 Guardas y custodias 1.650 po Conjuros arcanos.de nivel 8
+61-62  Heroísmo, mayor 1.650 po d% Conjuro Precio de mercado
+63-64 Imagen permanente 1.650 po 01-03  Alarido mayor 3.000 po
+65-66 Imagen programada 1.675 po 04-05  Antipatía 3.000 po
+67-68  Ligadura de los planos 1.650 po 06-08  Atrapar el alma 13.000 po!
+69-70 Mano forzuda de Bigby 1.650 po 09-11 Baile irresistible de Otto 3.000 po
+71-72 Mirada penetrante 1.650 po 12-14 Cerradura dimensional 3.000 po
+76-77 Rechazo 1.650 po 16-18 Convocar monstruo VII! 3.000 po
+78-80 Relámpago zigzagueante 1,650 po 19-21 Crear muerto viviente mayor 3.000 po
+81-82 Remover tierra 1.650 po 22-24 Cuerpo de hierro 3.000 po
+83-85 Resistencia de oso en grupo 1.650 po 25-28  Discernir ubicación 3.000 po
+86-88 Sabiduría de búho en grupo 1.650 po 29-32 Esfera telecinética de Otiluke 3.000 po

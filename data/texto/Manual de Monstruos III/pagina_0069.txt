@@ -1,0 +1,102 @@
+Elemental de la tormenta, Pequeño
+Elemental Pequeño
+(aire, extraplanario)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), Vl 40' (perfecto)
+CA: 14 (natural +1, Destreza +2,
+tamaño +1), toque 13,
+desprevenido 12
+Ataque base/Presa: +1/3
+Ataque: golpetazo +4 c/c
+(1d4 más 1d4 electricidad)
+Ataque completo: golpetazo +4 c/c
+(1d4 más 1d4 electricidad)
+Frente/Alcance: s/5
+Ataques especiales: descarga, truenos y relámpagos
+Cualidades especiales: curación eléctrica y sónica,
+maestría del aire, rasgos de elemental
+visión en la oscuridad 60'
+Tiros de salvación: Fort +1, Ref +5, Vol +0
+Características: Fue 10, Des 15, Con 12,
+Habilidades: Avistar +5, Escuchar +3
+Dotes: Alerta, Sutileza con un arma*
+Entorno: plano Elemental del aire
+Organización: solitario
+Valor de desafío: 2
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: 3 DG (Pequeño)
+Ajuste de nivel: -
+Elemental de la tormenta, enorme
+Elemental Enorme
+(aire, extraplanario)
+Iniciativa: +3
+Velocidad: 50' (10 casillas), VÍ 100' (perfecto)
+CA: 17 (natural +10, Destreza —1,
+tamaño —2), toque 7, desprevenido 17
+Ataque base/Presa: +12/+30
+Ataque: golpetazo +20 c/c (2d6+10
+más 2d6 electricidad)
+Ataque completo: 2 golpetazos +20 c/c (2d6+10
+más 2d6 electricidad)
+Frente/Alcance: 15/15
+Ataques especiales: descarga, truenos y relámpagos
+Cualidades especiales: curación eléctrica y sónica,
+maestría del aire, rasgos
+de elemental, RD 5/-,
+visión en la oscuridad 60'
+Tiros de salvación: Fort +11, Ref +11, Vol +5
+Características: Fue 30, Des 9, Con 22,
+Habilidades: Avistar +12, Escuchar +11
+Dotes: Alerta, Ataque poderoso,
+Hendedura, Iniciativa mejorada,
+Luchar a ciegas, Reflejos rápidos
+Entorno: plano Elemental del aire
+Organización: solitario
+Valor de desafío: 8
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: 17-20 DG (Enorme)
+-. Ajuste de nivel: —
+, Elemental de la tormenta, Mediano Elemental de la tormenta, Grande
+Elemental Mediano Elemental Grande
+(aire, extraplanario) (aire, extraplanario)
+30' (6 casillas), Vl 60' (perfecto) 40' (8 casillas), VÍ 80' (perfecto)
+15 (natural +4, Destreza +1), 16 (natural +7, tamaño -1), toque 9,
+toque 11, desprevenido 14 desprevenido 16
+golpetazo +5 c/c golpetazo +11 c/c
+(1d6+2 más 1dé electricidad) (1d8+6 más 1d8 electricidad)
+golpetazo +5 c/c 2 golpetazos +11 c/c
+(1d6+2 más 1d6 electricidad) (1d8+6 más 1d8 electricidad)
+descarga, truenos y relámpagos descarga, truenos y relámpagos
+curación eléctrica y sónica, maestría curación eléctrica y sónica, maestría
+, del aire, rasgos de elemental, visión del aire, rasgos de elemental,
+en la oscuridad 60' RD 5/-, visión en la oscuridad 60'
+Avistar +6, Escuchar +5 Avistar +8, Escuchar +7
+Alerta, Iniciativa mejorada Alerta, Luchar a ciegas,
+Iniciativa mejorada
+plano Elemental del aire plano Elemental del aire
+solitario
+no no
+normalmente neutral normalmente neutral
+5-7 DG (Mediano)
+Elemental de la tormenta, mayor Elemental de la tormenta, anciano
+Elemental Enorme Elemental Enorme
+(aire, extraplanario) (aire, extraplanario)
+desprevenido 22 tamaño —2), toque 9, desprevenido 23
+más 2d6 electricidad) más 2d6 electricidad)
+más 2d6 electricidad) más 2d6 electricidad)
+descarga, truenos y relámpagos descarga, truenos y relámpagos
+curación eléctrica y sónica, maestría curación eléctrica y sónica, maestría
+del aire, rasgos de elemental, RD 10/-, del aire, rasgos de elemental, RD 10/-,
+visión en la oscuridad 60' visión en la oscuridad 60'
+Avistar +14, Escuchar +14 Avistar +29, Escuchar +29
+Alerta, Ataque natural mejorado Alerta, Ataque natural mejorado
+(golpetazo), Ataque poderoso, (golpetazo), Ataque poderoso, Crítico
+Gran hendedura, Hendedura, mejorado (golpetazo), Gran hendedura,
+Iniciativa mejorada, Luchar a ciegas, Hendedura, Iniciativa mejorada,
+Reflejos rápidos Luchar a ciegas, Reflejos rápidos
+plano Elemental del aire plano Elemental del aire
+solitario solitario
+no no
+normalmente neutral normalmente neutral

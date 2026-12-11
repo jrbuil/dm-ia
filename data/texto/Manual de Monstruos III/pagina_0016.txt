@@ -1,0 +1,96 @@
+—ARROLLADOR ACORAZADO
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 22 (natural +7, Destreza +1, tamaño —1, armadura +5), toque
+10, desprevenido 21
+Ataque base/Presa: +15/+30
+Ataque completo: garra +26 c/c (2d6+11) y mordisco +20 c/c
+Frente/Alcance 10/5' (garras hasta 10”)
+Ataques especiales: agarrón mejorado, aura enfermiza, pisotear
+Cualidades especiales: armadura insertada, fortificante ligera,
+visión en la penumbra, visión en la oscuridad 60,
+Tiros de salvación: Fort +14, Ref +10, Vol +6
+Características: Fue 14, Des 16, Con 16, Int 11, Sab 11, Car 13
+Habilidades: Avistar +10, Escuchar +10
+Dotes: Ataque natural mejorado (garra), Ataque natural mejorado (mordisco), Ataque poderoso, Gran
+hendedura, Hendedura, Soltura p .
+con un arma (garra)
+Entorno: cualquiera
+Organización: solitario o :
+escuadra (2-5)
+Valor de desafío: 9
+Tesoro: no
+Alineamiento: normalmente
+neutral maligno
+Avance: 16-30 DG (Grande);
+Ajuste de nivel: —
+Esta criatura parece un oso terrible fuerte y enorme, con grandes
+placas metálicas insertadas en su
+piel. Su piel peluda es gruesa, incluso
+alrededor de las placas de metal insertadas, y su rostro es una enfurecida
+máscara salvaje llena de furia.
+Los arrolladores acorazados son bestias terribles creadas mágicamente para
+aplastar formaciones de tropas enemigas.
+Cargan sin miedo alguno incluso contra
+grandes grupos de enemigos y poseen la
+fuerza y el tamaño suficientes para diezmara grandes grupos de humanoso criaturas de tamaño similar. Aunque grandes fuerzas Arrollad,
+mágicas crearon a los arrolladores acorazados,
+estos viven ahora en las regiones salvajes, tras escaparse
+o sobrevivir a sus creadores. Los pocos que aún quedan en manos de
+líderes militares se encuentran entre las máquinas de guerra más temibles de las naciones civilizadas. De hecho, son tan valiosos que apenas
+volverán a ser arriesgados en una guerra declarada.
+Aunque los arrolladores acorazados antaño fueron osos
+terribles, las dos especies han crecido aparte y no pueden producir descendencia entre sí. En casos muy raros, un arrollador
+acorazado asumirá el liderato de una manada de osos terribles,
+empujando a los ya de por si feroces osos terribles a que realicen
+actividades más crueles y violentas.
+Los poderosos miembros de un arrollador acorazado terminan
+en unas garras largas y mortales y su rostro es la versión retorcida
+y salvaje del rostro de un oso normal. Un arrollador acorazado
+típico mide unos 12' de largo y pesa alrededor de 9.000 1b., incluyendo el peso de su armadura insertada.
+COMBATE
+Como su nombre indica, los arrolladores acorazados fueron
+creados específicamente para la guerra. Por ello, disfrutan con
+el combate y se lanzan contra el enemigo sin piedad. A los arrolladores acorazados nada les gusta más que utilizar su tamaño y
+su fuerza para aplastar las formaciones de criaturas más débiles,
+pero también les gustan los duelos cuerpo a cuerpo con criaturas de igual poder. Al contrario que los animales normales, los
+arrolladores acorazados nunca huyen de una lucha. Su ferocidad
+innata y las fuerzas mágicas utilizadas para crearlos les empujan a
+luchar hasta la muerte en cada combate. Aunque sólo poseen una
+inteligencia animal, los arrolladores acorazados instintivamente
+pisotean grupos de criaturas más pequeñas que se encuentren
+cerca unos de otros.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un arrollador acorazado debe impactar con su ataque de
+garra. Entonces, puede comenzar
+una presa como acción gratuita
+sin provocar ataques de oportunidad.
+Aura enfermiza (Sb): un arrollador acorazado está rodeado
+por un campo de energía negativa. Cualquier criatura que se
+acerque a menos de 10' de un
+arrollador acorazado debe realizar un TS de Fortaleza CD
+22 o quedará indispuesto. Este
+estado dura 1 hora. Las criaturas
+que realicen con éxito el TS son
+inmunes al aura de esta criatura
+durante 24 horas.
+Los muertos vivientes y los
+constructos son inmunes a esta
+aura. La CD de la salvación se
+basa en la Constitución.
+Pisotear (Ex): Reflejos CD 28
+mitad. La CD de la salvación se basa
+en la Fuerza.
+Armadura insertada (Ex): los
+arrolladores acorazados llevan una
+armadura que ha sido insertada mágicamente
+en sus cuerpos. Esta armadura proporciona una
+protección importante en combate y no impone un
+bonificador máximo de Destreza, ni impide el movimiento, ni
+posee fallo de conjuro arcano. Otras criaturas, incluyendo otros
+arrolladores acorazados, no pueden llevar una armadura de arrollador acorazado.
+Fortificante ligera (Ex): la armadura insertada de un arrollador acorazado protege sus zonas vitales y le hace más resistente
+contra el daño adicional de los impactos críticos y los ataques furtivos. Cuando un arrollador acorazado sufra un impacto crítico
+o un ataque furtivo, tiene un 25% de posibilidades de resistir el
+daño adicional.
+r acorazado

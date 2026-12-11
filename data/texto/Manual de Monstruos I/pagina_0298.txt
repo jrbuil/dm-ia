@@ -1,0 +1,111 @@
+Ajeno: los ajenos pueden ser rápidos y ágiles de una manera sobrenatural, a pesar de su tamaño. Los ajenos tienen el ámbito de Destreza de una
+criatura tres veces más pequeña que su tamaño real.
+Bestia mágica: frecuentemente las bestias mágicas poseen puntuaciones
+altas de Destreza para su tamaño.
+Cieno: con frecuencia los cienos tienen puntuaciones bajas de Destreza
+y altas de Constitución para su tamaño.
+Elemental: a menudo los elementales de aire y fuego poseen puntuaciones altas de Destreza para su tamaño; con frecuencia los elementales de
+tierra y agua tienen puntuaciones de Constitución altas.
+Fata: frecuentemente las fatas poseen puntuaciones altas de Destreza
+para su tamaño.
+Gigante: con frecuencia los gigantes tienen puntuaciones altas de
+Fuerza y Constitución para su tamaño.
+Muerto viviente: a menudo los muertos vivientes tienen puntuaciones
+altas de Fuerza y Destreza para su tamaño,
+Planta: frecuentemente las plantas tienen puntuaciones bajas de Destreza y altas de Constitución para su tamaño.
+DG mínimos: las criaturas de tamaño Pequeño o mayor deberían
+tener asignada una cierta cantidad de DG como un mínimo que reflejara
+su masa. Una criatura Gargantuesca de 2 DG sería más grande que un elefante, pero tendría los puntos de golpe de un lobo.
+DG máximos: las criaturas de tamaño Menudo o menores no deberían
+tener una gran cantidad de DG, sencillamente porque carecen de la masa
+corporal necesaria para poseer la clase de resistencia innata que indicaría
+una gran cantidad de DG raciales. Si quieres crear criaturas muy pequeñas
+con montones de DG, harías mejor manteniendo los DG raciales bajos y
+asignarles en su lugar una cantidad de niveles de personaje.
+Golpetazo o tentáculo: el valor del daño sugerido para cualquier
+ataque contundente que pueda poseer la criatura (puñetazo, constricción,
+manotazo o similares).
+Mordisco: el valor del daño sugerido para cualquier ataque que la criatura realice con su boca o dientes.
+Garra o aguijón: el valor del daño sugerido para cualquier ataque que
+la criatura realice arañando, despedazando, desgarrando, o atizando con
+una extremidad.
+Cornada o coletazo: el valor del daño sugerido para cualquier ataque
+que la criatura realice con sus cuernos, astas o testuz. Un coletazo o un
+latigazo con la cola también entrarían dentro de esta categoría,
+SUBTIPO
+Un monstruo relacionado con un elemento, forma de energía, o similar también obtiene un subtipo entre paréntesis. La aplicación de un subtipo puede
+indicar un subgrupo dentro de un tipo más grande, tal como muerto viviente
+(incorporal). Algunos subtipos relacionan criaturas que comparten características, como sucede en humanoide (trasgoide). Otros subtipos clasifican en categorías miembros de diferentes tipos que comparten características comunes.
+Por ejemplo, los dragones blancos y los gigantes de la escarcha pertenecen respectivamente a los tipos dragón y gigante, pero también son del subtipo río.
+A continuación describimos brevemente algunos subtipos comunes
+que afectan a las aptitudes de una criatura. Te los explicamos más detalladamente en el 'Capítulo 7: glosario,
+Acuático: la criatura respira agua en vez de aire.
+Agrandado: el tipo de la criatura ha sido cambiado por una plantilla.
+Agua: la criatura (por lo general un ajeno o un elemental) posee un
+vínculo innato con el plano Elemental del agua.
+Aire: la criatura (por lo general un ajeno o un elemental) posee un
+vínculo innato con el plano Elemental del aire.
+Ángel: la criatura pertenece a alguna de las razas de los ángeles y comparte características comunes con los demás ángeles.
+Arconte: la criatura pertenece a alguna de las razas de los arcontes y
+comparte características comunes con los demás arcontes.
+Baatezu: la criatura es un diablo que pertenece a la raza de los baatezu
+y comparte características comunes con los demás baatezu.
+Bueno: la criatura (por lo general un ajeno) posee un vínculo innato
+con los planos Exteriores de alineamiento bueno, lo que determina cómo
+se ve afectada por algunos conjuros.
+Cambiaformas: la criatura posee una aptitud innata para cambiar de
+forma o adoptar una forma alternativa.
+Caótico: la criatura (por lo general un ajeno) posee un vínculo innato
+con los planos Exteriores de alineamiento caótico, lo que determina cómo
+se ve afectada por algunos conjuros.
+Eladrín: la criatura es un celestial que pertenece a la raza de los eladrines y comparte características comunes con los demás eladrines.
+Extraplanario: la criatura (por lo general un ajeno o un elemental) no
+es nativa del plano Material, lo que determina cómo se ve afectada por los
+conjuros que exorcizan o destierran a las criaturas extraplanarias.
+Frío: la criatura tiene inmunidad al frío, pero es vulnerable a los ataque
+de fuego.
+Fuego: la criatura tiene inmunidad al fuego, pero es vulnerable a los
+ataque de frío.
+Guardinal: la criatura es un celestial que pertenece a la raza de los guar
+dinales y comparte características comunes con los demás guardinales.
+Incorporal: la criatura es completamente intangible en el plano Material y puede pasar a través de objetos sólidos.
+Legal: la criatura (por lo general un ajeno) posee un vínculo innato con
+los planos Exteriores de alineamiento legal, lo que determina cómo se ve
+afectada por algunos conjuros.
+Maligno: la criatura (por lo general un ajeno) posee un vínculo innato
+con los planos Exteriores de alineamiento maligno, lo que determina
+cómo se ve afectada por algunos conjuros.
+Nativo: a pesar de su tipo de “ajeno, la criatura realmente es natural del
+plano Material.
+Plaga: la criatura es en realidad un enjambre u horda de miles de criaturas muy pequeñas.
+Reptiliano: la criatura es un humanoide con características reptilianas.
+Tana ri: la criatura es un demonio que pertenece a la raza de los tana ri
+y comparte características comunes con los demás tana'ri,
+Tierra: la criatura (por lo general un ajeno o un elemental) posee un
+vínculo innato con el plano Elemental de la tierra.
+Trasgoide: la criatura pertenece a una de las razas trasgoides.
+DADOS DE GOLPE
+Este apartado del bloque de estadísticas proporciona la cantidad y tamaño
+(el número de caras) de DG y cualesquiera puntos de golpe adicionales. El
+tamaño del DG se deriva del tipo de la criatura. La cantidad de puntos de
+golpe adicionales dependen de los DG de la criatura y de su puntuación
+de Constitución.
+A continuación de la cifra de DG figuran, entre paréntesis, los puntos de
+golpe promedio de la criatura. Para calcular los puntos de golpe promedio de
+una criatura, toma el valor promedio de cada DG, aplica el modificador de
+Constitución de la criatura (una criatura siempre tiene al menos 1 punto de
+golpe por DG), multiplicalo por el número de DG, y redondea hacia abajo.
+VALOR PROMEDIO DEL DG
+Tamaño del dado Promedio
+DG y VD objetivo: por lo general, los DG de una criatura deberían
+ser iguales o más grandes que el VD objetivo que has calculado para ella,
+pero no más de tres veces el VD objetivo. Por ejemplo, si estás diseñando
+un monstruo de VD 5, probablemente deberías asignar al menos 5 DG,
+pero no más de 15 DG. Si tu monstruo tiene pocos DG para su VD, no
+tendrá un poder de enfrentamiento comparable al de otros monstruos de
+ese mismo VD. Si tu monstruo tiene demasiados DG, no solamente tendrá
+más puntos de golpe de los que debería tener una criatura de ese VD, sino
+que tendrá también un bonificador de ataque y TS mejores de lo esperado,
+debido a que esas cifras se determinan mediante los DG de la criatura.
+Obviamente, muchos monstruos no cumplen esta regla, la mayoría
+de veces quedándose cortos en 1 o 2 DG por debajo de su VD. Esto es

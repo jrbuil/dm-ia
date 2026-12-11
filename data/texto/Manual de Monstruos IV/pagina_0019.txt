@@ -1,0 +1,109 @@
+Este arácnido monstruoso parece estar compuesto en su totalidad de
+magma. De sus colmillos gotea lava ardiente, y sus ocho ardientes ojos
+carecen de toda expresión.
+ARAÑA DEL INFIERNO VD 8
+Elemental Grande (extraplanario, fuego) siempre N
+Inic +7; Sentidos visión en la oscuridad 60', sentido de la
+vibración 60'; Avistar +6, Escuchar +6
+Idiomas ígnaro
+CA 22, toque 12, desprevenida 19; Esquiva, Movilidad (-1 tamaño,
++3 Des, +10 natural)
+Inmune fuego, inmunidades de elemental
+Debilidades vulnerabilidad al frío
+Vel 40' (8 casillas), Tr 40” Ataque elástico
+€/C mordisco +14 (2d6+7 más veneno cáustico)
+A distancia telaraña ardiente +12 toque a distancia (2d6 por fuego
+más enmarañar)
+Espacio 10'; Alcance 5”
+Acciones especiales Reflejos de combate, escudo de fuego,
+veneno cáustico (CD 21, 3d6 fuego/3d6 fuego)
+Características Fue 20, Des 16, Con 18, Int 6, Sab 11, Car 11
+CE rasgos de elemental
+Dotes Alerta*, Ataque elástico, Esquiva, Iniciativa mejorada”,
+Movilidad, Reflejos de combate, Voluntad de hierro
+Habilidades Avistar +6, Esconderse +8, Escuchar +6, Saltar +9,
+Trepar +13
+(Gargantuesca)
+Telaraña ardiente (Ex): las arañas del infierno pueden lanzar una
+telaraña flamígera hasta ocho veces al día. Se trata de un
+ataque similar al de una red, pero con un alcance máximo
+de 100', un incremento de distancia de 20, y efectivo contra
+objetivos de hasta una categoría de tamaño mayores que la
+propia araña. La tela dejará al objetivo inmovilizado en su
+sitio, sin permitirle ningún movimiento. Cada asalto, al final
+del turno de la araña del infierno, cada criatura enmarañada
+por la telaraña sufrirá 2d6 puntos de daño por fuego.
+Una criatura enmarañada puede escapar mediante una
+prueba de Escapismo contra CD 21 o rasgar la tela con una
+prueba de Fuerza contra CD 25. Las CD de las pruebas se
+basan en Constitución, y la CD de la prueba de Fuerza incluye
+un bonificador +4 racial. La telaraña tiene 12 pg y dureza 5. Si
+cualquier parte de la telaraña ardiente sufre 5 o más puntos de
+daño por frío, sus llamas se extinguirán y la tela quedará fría
+y quebradiza, lo que reducirá la dificultad de las pruebas de
+Escapismo a CD 16 y las de Fuerza a CD 20.
+Escudo de fuego (Sb): del cuerpo de una araña del infierno emana
+un calor tremendo. Cualquier criatura que la golpee o toque
+con su cuerpo o un arma, o que se atreva a apresarla, sufrirá
+de inmediato 1d6 puntos de daño por fuego. Una criatura sólo
+podrá sufrir daño a causa de esta aptitud una vez por turno.
+Habilidades: las arañas del infierno tienen un bonificador +8
+racial a sus pruebas de Trepar. Además, siempre podrán
+elegir 10 en dichas pruebas, aunque estén apresuradas o
+amenazadas.
+Las arañas del infierno, cuyos colmillos arden con furia elemental, son depredadoras letales. Estas cazadoras a veces se alían con
+sacerdotes de dioses del fuego o grupos de astutas salamandras,
+empleando sus aptitudes para complementar las de los demás.
+ESTRATEGIAS Y TÁCTICAS
+Las arañas del infierno cazan y se alimentan de criaturas más
+débiles que ellas. Emplean sus ardientes telarañas para capturar a
+las presas que demuestren ser demasiado ágiles o rápidas. En combate, las arañas del infierno tratarán de enmarañar a sus objetivos
+con sus telas, para después morderlos con sus colmillos venenosos. Á pesar de poseer una inteligencia limitada, estas arañas
+demuestran ser cazadoras astutas y tenaces, que harán buen uso
+de su Ataque elástico para entrar y salir del combate.
+ENCUENTRO DE EJEMPLO
+Las arañas del infierno pueden ser halladas en compañía de elementales de fuego, salamandras o clérigos de dioses del fuego.
+Estas arañas son lo bastante inteligentes como para acatar órdenes
+sencillas, así como para comprender los beneficios de aliarse con
+criaturas más poderosas.
+Guardianas del templo (NE 13): en el interior de un volcán
+remoto, Kaerlak, un clérigo pirómano de nivel 10 de Obad-Hai,
+ha subyugado a dos arañas del infierno para que actúen como
+guardianas de su templo. Kaerlak encontró a las arañas en las
+cavernas volcánicas que hay bajo la estructura, así como a un
+grupo de cuatro salamandras estándar. Las arañas del infierno
+vagan libremente por los pasadizos del templo, en busca deintrusos, mientras que Kaerlak y las salamandras buscan añadir más
+criaturas de fuego a su retén. Aunque el clérigo y sus lacayos no
+buscan causar una destrucción irracional, sus incendiarios viajes
+por los bosques cercanos y sus intentos por avivar las llamas del
+volcán, han llamado la atención de un pequeño grupo de druidas
+devotos de Ehlonna. Ahora estos druidas desean preservar su
+hogar forestal frente a la amenaza del templo de Kaerlak.
+ECOLOGÍA
+Depredadoras voraces, incluso comparadas con otras de su
+especie, las arañas del infierno llevan vidas solitarias en el plano
+Elemental del fuego. Los habitantes más débiles del lugar suelen
+aborrecerlas, y las arañas también evitan todo contacto con otros
+integrantes de su especie.
+Una vez en su vida, normalmente cuando haya avanzado de
+tamaño con el paso de los años, una araña del infierno buscará
+RETA ATRAS
+CONOCIMIENTO SOBRE LAS ARAÑAS
+DEL INFIERNO
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre las arañas del infierno. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+18 Setrata de una araña del infierno, un tipo de elemental
+de fuego. Este resultado revela todos los rasgos de
+elemental y el subtipo de fuego.
+23 Las arañas del infierno lanzan filamentos de seda
+ardiente para inmovilizar a sus presas. Compuestas de
+una sustancia flamígera, estas telarañas son bastante
+vulnerables al frío.
+28 El mordisco de una araña del infierno inyecta un veneno
+ardiente que quema a sus víctimas desde dentro.
+33 Las arañas del infierno pueden ser convocadas, por
+aquellos que aprendan el procedimiento adecuado.

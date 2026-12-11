@@ -1,0 +1,110 @@
+La curación rápida no permite recuperar los puntos de golpe perdidos
+por causa de hambre, sed o asfixia,
+La curación rápida no aumenta el número de puntos de golpe a recuperar cuando una criatura es objeto de polimorfar.
+ENFERMEDADES |
+¡Cuando un personaje es víctima de un ataque contagioso (como el golpe-
+Lazo de una momia, que puede transmitir putridez de momia), toca un |
+L objeto untado con alguna sustancia dañina o ingiere comida o agua in-1
+¿fectadas, debe realizar un TS de Fortaleza inmediatamente. Si lo supera, la
+¡enfermedad no tiene efecto (su sistema inmunológico resistió la infec-
+¿ción). Si falla, sufrirá el daño tras un período de incubación. A partir de
+entonces, deberá realizar un TS de Fortaleza diario para evitar que se repita el daño, Dos salvaciones con éxito de forma consecutiva indican que
+se ha superado la enfermedad y que se recuperará sin sufrir más daños.
+Puedes ser tú quien realice los TS de Fortaleza para que el jugador no
+¿sepa si ha contraído la enfermedad o no.
+Descripción de las enfermedades /
+¿Las enfermedades tienen varios síntomas y se transmiten de varias for-,
+mas. Las características de las enfermedades más típicas aparecen resu-|
+midas en la tabla 8-2: enfermedades, y después se las define.
+Enfermedad: las enfermedades cuyos nombres aparecen en la tabla en
+cursiva son de naturaleza sobrenatural; el resto son extraordinarias.
+Infección: el medio de transmisión de la enfermedad (ingestión, inhalación, herida o contacto). Ten en cuenta que algunas enfermedades pue-
+¡den contraerse a través de una herida tan pequeña como la picadura de
+Luna pulga y que la mayoría de enfermedades que se transmiten por inha-
+¿lación también se pueden transmitir por ingestión (y viceversa).
+CD: la Clase de dificultad de los TS de Fortaleza para evitar contraerlas
+| (si el personaje se ha visto expuesto), para prevenir cada etapa de la infec-
+¡ción y para recuperarse de la enfermedad.
+Período de incubación: el tiempo que transcurre entre que una criatura
+¡ha sido infectada y la aparición de los efectos.
+Efectos: el daño de características que sufre el personaje después del período de incubación y cada día posterior.
+Tipos de enfermedad: éstas son algunas de las enfermedades más
+corrientes: ml
+Ascua mental: es como si te ardiese el cerebro. Causa estupor. 1
+Dolor carmesí: la piel enrojece, se hincha y se calienta. J
+Escalofríos diabólicos: los barbazu y los diablos de la sima los transmiten...
+Se necesitan tres TS consecutivos, en lugar de dos, para recuperarse de esta enfermedad.
+Fiebre de la mugre: la transmiten las ratas terribles y los otyugh. Un personaje herido en una zona llena de suciedad también puede contraerla.
+Fiebre demoníaca: la transmiten las sagas nocturnas. Puede ocasionar
+consunciones de característica permanentes,
+Fiebre hilarante: los síntomas son, entre otros, fiebre alta, desorientación
+| y arrebatos frecuentes de risa. También se conoce como “la carcajada”.
+Mal de ceguera: se transmite a través de agua en mal estado.
+Muerte viscosa: la víctima se va convirtiendo, de dentro hacia fuera, en
+una sustancia pegajosa e infecciosa. Puede ocasionar consunciones de característica permanentes.
+Putridez de momia: la trasmiten las momias. Los TS no hacen que el personaje se recupere (aunque evitan el daño de forma normal).
+Temblequeo: causa espasmos involuntarios, temblores y ataques similares a los epilépticos.
+Curación de una enfermedad. ==
+¿El uso de la habilidad de Sanar puede ser de ayuda para un personaje en-
+¡fermo, Cada vez que el afectado realiza un TS contra los efectos de la en-
+¡fermedad, el sanador lleva a cabo una prueba. El enfermo puede usar el
+¿resultado del sanador en lugar del suyo si la prueba de Sanar es más alta.
+¡El sanador tiene que estar cuidando al enfermo y éste tiene que haber
+¡descansado las 8 horas anteriores.
+Los personajes recuperan puntos perdidos por daño de característica |
+al ritmo de 1 por día en cada característica dañada, incluso cuando la en-;
+TABLA 8-2: EN FERMEDADES
+Enfermedad Infección CD Incubación Efectos j
+Ascua mental Inhalación 12 1día 1d4 Int J
+Dolor carmesí Herida 15  1d3 días 1d6 Fue
+¿Escalofrios diabólicos? Herida 14  1d4 días 1d4 Fue
+|Fiebre de la mugre Herida —. 12  1d3 días 1d3 Des, 1d3 Con
+¿Fiebre demoníaca Herida 18 1 día 1d6 Con?
+Fiebre hilarante Inhalación 16 1 día 1d6 Sab
+Mal de ceguera Ingestión 16 1d3 días 1d4 Fuel J
+¿Muerte viscosa Contacto Miiidiiaa 1d4 Con?
+¡Putridez de momia? Contacto 20 1 día 1d6 Con )
+Temblequeo Contacto 13 1 día 1d8 Des
+1 Cada vez que la víctima pierde 2 puntos o más por culpa de la
+enfermedad, tiene que superar otra salvación de Fortaleza-o quedarse
+ciego para siempre. E
+2 Cuando sufre los efectos, el personaje debe superar ctra salvación 01
+, punto de daño se convierte en una consunción permanente.
+19 La víctima tiene que tener éxito en tres TS de Fortaleza consecutivos para
+) recuperarse de los escalofríos diabólicos, 4
+4 Superar los TS no hace que el personaje se recupere. Sólo una curación
+mágica puede salvar al personaje,
+fermedad aún no ha desaparecido. Eso significa que un personaje que haya contraído una enfermedad de poca importancia puede conseguir resistirla sin recibir daño alguno. E into
+ETEREIDAD A. j
+¿Sin previo aviso aparece una araña del tamaño de un caballo: y pica aMia-;
+¿Jee. Lidda se vuelve para apuñalarla, pero ya se ha ido. Los aventureros sa-,
+ben que la araña de fase está cerca, en algún lugar, escondida en el plano:
+Etéreo, observándoles y esperando.
+Las arañas de fase y muchas otras criaturas pueden existir en el plano]
+Etéreo (consulta la página 152). Mientras está en este plano, a una criatu-.
+ra se la denomina etérea. A diferencia de las incorporales, las criaturas
+etéreas no se encuentran en el plano Material. ci sE
+Las criaturas etéreas son invisibles, inaudibles, insustanciales e inodoras para las criaturas del plano Material. Incluso la mayoría de ataques
+mágicos son inofensivos para ellas. Los conjuros ver lo invisible y visión verdadera permiten ver a las criaturas etéreas,
+Una criatura etérea puede ver y oír lo que pasa en el plano Material hasta
+¿un radio de 60, aunque los objetos materiales impiden la visión y la audición
+de forma normal (una criatura etérea no puede ver a través de una pared material, por ejemplo). Si una criatura etérea está situada dentro de un objeto del
+plano Material no puede ver nada, Las cosas en el plano Material, sin embargo, aparecen grises, indistintas y fantasmagóricas. Una criatura etérea no es
+capaz de afectar al plano Material, ni siquiera utilizando la magia, pero interactúa con las otras criaturas y objetos etéreos de la misma forma que una
+criatura del plano Material interactúa con las criaturas y objetos materiales.
+Aunque una criatura del plano Material sea capaz de ver a un ser etéreo (por ejemplo, mediante ver lo invisible), éste último sigue estando en
+otro plano. Únicamente los efectos de fuerza (como proyectil mágico) pue- .
+den afectar a las criaturas etéreas. Por otro lado, si ambos seres son etéreos pueden interactuar entre sí con normalidad.
+Un efecto de fuerza que se origine en el plano Material se extiende
+también al Etéreo, así, un muro de fuerza bloquea a una criatura etérea, y
+un proyectil mágico puede golpearla (siempre y cuando el lanzador sea capaz de ver al objetivo etéreo). Los efectos de mirada y los conjuros de ab-.
+juración también se extienden desde el plano Material al Etéreo. Ningu- +
+no de estos efectos se transmite del plano Etéreo al Material.
+Las criaturas etéreas pueden moverse en cualquier dirección (hacia arri-
+¿ba y hacia abajo incluido) sin ningún problema. No necesitan estar en con-)
+tacto con el suelo para desplazarse y los objetos materiales no les impiden 1
+¿el paso (aunque no ven cuando sus ojos están dentro de materia sólida)...
+po Los fantasmas tienen un poder llamado manifestación que les permi-
+| te entrar en el plano Material como criaturas incorporales. Aun así, si-
+|guen estando en el Etéreo y una criatura etérea puede interaccionar de la
+forma normal con un fantasma en el momento de usar ese poder.

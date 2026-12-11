@@ -1,0 +1,119 @@
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+Esta criatura alada tiene la apariencia de un humano pequeño delgado, con
+una piel grisácea y una expresión entristecida.
+Los méfit de polvo provienen del plano Elemental del aire.
+Estas criaturas miden unos 4' de alto y pesan aproximadamente 2 lb.
+Los méfit de polvo hablan común y aurano.
+Combate
+Aptitudes sortílegas: una vez por hora, el méfit de polvo puede rodearse
+de un penacho de polvo que reproduzca los efectos de un conjuro de
+contorno borroso lanzado por un lanzador de 3." nivel. Una vez al día puede
+crear una masa de polvo ondulante que reproduzca el efecto de muro de
+viento (CD 15) como el conjuro lanzado por un hechicero de 62 nivel, La
+CD de la salvación utiliza el bonificador de Carisma.
+Arma de aliento (Sb): cono de partículas irritantes de 10, daño 1d4,
+CD de Reflejos 12 para mitad de daño. La CD de la salvación utiliza el
+bonificador de Constitución e incluye un bonificador racial de +1.
+Curación rápida (Ex): el méfit de polvo sólo se cura cuando se
+encuentra en un ambiente árido y polvoriento.
+MÉFIT DE SAL
+Ajeno Pequeño (extraplanario, tierra)
+Dados de golpe: 3d8+9 (19 pg)
+Iniciativa: —1
+Velocidad: 30 (6 casillas), Vl 40' (regular)
+CA: 16 (+1 tamaño, —1 Des, +6 natural), toque 10, desprevenido 16
+Ataque base/Presa: +3/+2
+Ataque: garra +7 c/c (1d3+3)
+Ataque completo: 2 garras +7 c/c (1d3+3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+Cualidades especiales: curación rápida 2, RD 5/mágica, visión. en la
+oscuridad hasta 60'
+Salvaciones: Fort +4, Ref +2, Vol +3
+Características: Fue 17, Des 8, Con 13, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +5, Esconderse +9, Escuchar +6, Moverse
+sigilosamente +5, Uso de cuerdas —1 (+1 con ataduras)
+Dotes: Ataque poderoso, Dureza
+Entorno: plano Elemental de la tierra
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Ayance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+Esta criatura alada tiene el aspecto de un humano en miniatura con ojos rojos
+y legañosos y carne cristalina.
+Los méfit de sal provienen del plano Elemental de la tierra.
+Son criaturas sarcásticas que aborrecen todo tipo de agua y humedad.
+Miden unos 4' de alto y pesan aproximadamente 80 ]b.
+Los méfit de sal hablan común y térraro,
+Combate
+Aptitudes sortílegas;: una vez por hora, el méfit de sal puede utilizar partículas rutilantes(C.D 14), como el conjuro lanzado por un lanzador de 3.* nivel.
+Una vez al día, puede absorber la humedad de un área de 20' de radio, centrada en sí mismo. Las criaturas vivas que se encuentren dentro del alcance suftirán 2d8 puntos de daño (CD de Fortaleza 14 para mitad de daño). Este efectoes,
+especialmente devastador para las criaturas acuáticas y las criaturas vegetales, que |
+recibirán un penalizador de 2 a sus TS. Esta aptitud es equivalente aun e
+de 2? nivel La CD de la salvación utiliza el bonificador de Carisma.
+Arma de aliento (Sb): cono de cristales de sal de 10,daño 1d4, CD de Rele
+jos 13 para mitad de daño. Las criaturas vivas que fallen su salvación sufrirán
+picor de piel y escozor de ojos. Esto les impondrá un penalizador de + alaCA
+y un penalizar 2 a las tiradas de ataque durante 3 asaltos. La CD de la salvación:
+utiliza el bonificador de Constitución e incluye un bonificador racial de+1.
+Curación rápida (Ex): el méfit de sal sólo se cura cuando se encuentra.
+en un ambiente árido.
+MÉFIT DE TIERRA
+Ajeno Pequeño (extraplanario, tierra) +
+Dados de golpe: 3d8+9 (19 pg)
+Iniciativa: —1
+Velocidad: 30' (6 casillas), Vl 40' (regular)
+CA: 16 (+1 tamaño, —1 Des, +6 natural), toque 10, desprevenido 16
+Ataque base/Presa: +3/42
+Ataque: garra +7 c/c (1d3+3)
+Ataque completo: 2 garras +7 c/c (1d3+3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+Cualidades especiales: cambiar de tamaño, curación rápida 2, RD 5/
+mágica, visión en la oscuridad hasta 60'
+Salvaciones: Fort +4, Ref +2, Vol +3
+Características: Fue 17, Des 8, Con 13, Int 6, Sab 11, Car 15 4
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar), —/
+Engañar +8, Escapismo +5, Esconderse +9, Escuchar +6, Intimidar +4.
+Moverse sigilosamente +5, Uso de cuerdas -1 (+1 con ataduras)
+Dotes: Ataque poderoso, Dureza y)
+Entorno: plano Elemental de la tierra E
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o)
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+Esta criatura alada tiene el aspecto de un enano fuerte y rocoso, casi sin pelo.
+Los méfit de tierra provienen del plano Elemental de la tierra.
+Estas criaturas miden unos 4' de alto y pesan unas 80 lb.
+Los méfit de tierra hablan común y térraro.
+Combate
+Aptitudes sortílegas: 1 al día: ablandar tierra y piedra, como el conjuro
+lanzado por un lanzador de 6. nivel. La CD de la salvación utiliza el boni:
+ficador de Carisma.
+Arma de aliento (Sb): cono de esquirlas de roca y guijarros de 15, daño.
+1d8, CD de Reflejos 13 para mitad de daño. La CD de la salvación utiliza el
+bonificador de Constitución e incluye un bonificador racial de +1.
+Cambiar de tamaño (St): 1 yez por hora, un méfit de tierra puede cambiar
+su tamaño de manera mágica. Esto funciona de forma parecida al conjuro
+agrandar persona, excepto que el poder solamente funciona en el méfit de.
+tierra. Esta aptitud es equivalente a un conjuro de 2? nivel. ¿
+Curación rápida (Ex): el méfit de tierra sólo se cura cuando. se.
+encuentra en un lugar subterráneo o enterrado hasta la cintura. al
+MEFIT DE VAPOR |
+Ajeno Pequeño (extraplanario, fuego)
+Dados de golpe: 3ds (13 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas), Vl 50' (perfecta)
+CA; 16 (+1 tamaño, +1 Des, +4 natural), toque 12, desprevenido 15
+Ataque base/Presa: +3/—1

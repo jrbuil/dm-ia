@@ -1,0 +1,111 @@
+TABLA 7-31: OBJETOS MALDITOS ESPECÍFICOS.
+d% Objeto Precio. de mercado
+01-05 Incienso de obsesión 200 po
+06-15 Anillo de torpeza 500 po
+16-20 Amuleto de localización ineludible 1.000 po .
+| 26-30 Brazales de indefensión 1.200 po
+1 31-35 Guanteletes de pifa 1.300.po_|
+44-46 Medallón de proyección del pensamiento 1.800 po .
+¿47-52 Frasco de maldiciones 2.100 po
+. 53-54 Polvo de estornudar y atragantarse 2.400 po
+55 Yelmo de alineamiento opuesto 4.000 po
+56-60 Poción de veneno 5.000 po
+61 Escoba de ataque animado 5.200 po
+¿62-63 Túnica de la impotencia 5.500 po
+¿64 Grimorio de la. necedad 6.000 po 1
++ 65-68 Lanza traidora maldita 7.500 po 4
+¿69-70 Armadura atraeflechas 9.000 po 4
+71-72 Red enredadora 10.000 po
+73-75 Bolsa devoradora -
+76-80 Maza sangrienta 16.000 po
+81-85 Túnica de las sabandijas 16.500 po
+86-83 Presea de nefasta putrefacción 17.000 po
+89-92 Espada bersérker 17.500 po
+97 Bola de cristal hipnótica Acá -
+98 Collar estrangulador 60.000 po
+99 Capa venenosa 2 62.000 po
+100 Escarabeo de la muerte 80.000 po
+¿Un conjuro de identificar sólo tiene un 1% de posibilidades por nivel de
+¡lanzador de revelar las auténticas propiedades de un objeto maldito, incluyendo el hecho de estar maldito. Analizar esencia mágica revela la auténtica naturaleza del objeto maldito.
+Amuleto de localización ineludible: este eliana suele Jevarse colgado de una cadena o como broche. Aparenta servir, bajo inspección má-,
+gica, para evitar la localización, el escudriñamiento (visión mediante una)
+bola de cristal y cosas por el estilo) o la detección o la influencia mediante |.
+detectar pensamientos o telepatía. Parece serun amuleto contra detección. y lo-4
+calización, y en realidad impone al portador un penalizador -10 en todas
+las salvaciones contra conjuros de adivinación.
+Abjuración moderada, NL 10. Fabricar objeto maravilloso, lanzar maldición. Precio 1.000 po.
+Anillo de torpeza: este anillo funciona exactamente igual que un anillo de caída de pluma. Sin embargo, también hace al portador muy torpe.
+¿Sufre un penalizador —4 a la Destreza y tiene una probabilidad de un 20%
+| de fallo de conjuro para todos los conjuros arcanos que requieran un
+TRAS EL TELON: SITUAR OBJETOS MALDITOS
+EN TU PARTIDA
+Algunos DMs deciden no utilizar objetos malditos porque complican el
+proceso de descubrimiento, ya que todo el mundo se pone nervioso con la
+idea de utilizar un nuevo objeto mágico. Otros DMs los incluyen debido a
+una variante del mismo razonamiento: descubrir nuevos objetos mágicos se
+hace más excitante, porque siempre hay una mínima posibilidad de peligro.
+Los objetos con requisitos e inconvenientes obligan a los jugadores a tomar
+decisiones difíciles, lo que puede llevar a interesantes oportunidades de interpretación: “¿Quiero tener la lanza traidora aunque de vez en cuando me ataque a mí?”
+No des una gran cantidad de objetos mágicos de los cuales los personajes no
+puedan desprenderse (eso sólo se convierte en una molestia para los jugadores).
+Mientras que algunos objetos malditos están pensados para incordiar un poco,
+demasiadas molestias pueden hacer que desaparezca la diversión de la partida.
+componente somático. Nota: esta probabilidad de fallo de conjuro se api-,
+la con cualquier otra probabilidad de fallo de conjuro arcano. /
+Transmutación fuerte. NL 15; Forjar anillo, caída de pluma, lanzar dll
+dición. Precio. 500. po. ——
+_ Armadura atraeflechas: el análisis mágico indica que esta Góntos]
+les una armadura completa +3 normal. Sin embargo, está maldita. Funciona
+¡normalmente en lo referente.a ataques cuerpo a cuerpo, pero también sir-
+| ye para atraer las armas a distancia. El portador sufre un penalizador-15.a
+la CA contra cualquier ataque de un arma a distancia. La verdadera natu-+
+_iraleza de la armadura no se revela hasta que alguien dispara sobre ella en,
+Iserio, no bastan los experimentos sencillos (tirar piedras, por ejemplo)...
+Abjuración fuerte. NL 16. Fabricar armas y armaduras mágicas, lanzar.,
+maldición. Precio 9.000 po. El
+Armadura de furia: esta armadura es similar en apariencia a una ar-,
+madura de mando y funciona como una armadura completa +1. Sin embar: |
+go, cuando es llevada, hace que el personaje sufra un penalizador-4 al Ca-
+_risma. Todas las criaturas malintencionadas a menos de 300" tienen un
+¿bonificador +1 de moral a sus ataques contra él. El efecto no es percibido ;
+_jpor.el portador o aquellos afectados; en otras palabras, el portador no.se.,
+¿da cuenta inmediatamente que llevar la armadura es la causa de sus problemas, ni los enemigos entienden la razón de su profunda animosidad. .
+Nigromancia fuerte. NL 16. Fabricar armas y armaduras mágicas, lan-,
+zar maldición. Precio 1.600. po.__———.
+Bola de cristal hipnótica: este objeto maldito. esindistinguible de una
+bola de cristal normal. Sin embargo, cualquiera que intente utilizar el objeto
+de escudriñamiento queda fascinado durante 1d6 minutos y una sugestión ,
+telepática queda implantada en su mente (Voluntad niegaa CD 19). 4
+El usuario del objeto cree ver la criatura o. escena deseada, pero. real.
+mente está bajo la influencia de un mago poderoso, un liche o incluso de ;
+algún poder o ser de otro plano (el DM debería escoger.al controlador.
+que mejor se adapte a su campaña). Cada uso posterior hace que el obser-,
+vador de la bola de. cristal hipnótica caiga más y más bajo la influencia del,
+controlador, como sirviente o como instrumento. El DM decide si con-;
+cluir el proceso inmediata o gradualmente, de acuerdo con las condicio-.
+nes y circunstancias que envuelvan el descubrimiento de la bola de cristal
+hipnótica y al personaje que la descubra. Date cuenta que durante todo ese
+tiempo, el usuario no se da cuenta de que está subyugado.————
+Adivinación moderada. NL 17; es un artefacto menor y no puede ser
+¿creado. Precio n/a. E
+Bolsa devoradora: esta bolsa aparefita ser ur un saco ordinario. La detec-
+¿ción en busca de propiedades mágicas. indica que se trata de una bolsa de
+contención. La bolsa es, sin.embargo, el escondrijo utilizado por una criatura extradimensional; de hecho, es uno de sus orificios de alimentación.
+Cualquier sustancia de naruraleza animal o vegetal es susceptible de “ser
+engullida”, si se introduce en el saco. Existe una probabilidad del 90% de
+que la bolsa devoradora ignore una intrusión inicial, pero en cualquier momento posterior en la que perciba carne viva en su interior (como cuando
+alguien meta la mano en su interior para sacar algo), hay una probabilidad
+del 60% de que se cierre alrededor del miembro transgresor e intente in-
+A A S
+Una vez que un jugador ha averiguado que su personaje tiene un objeto maldito,
+la mayor parte de las veces simplemente debería ser capaz de desprenderse de él.
+Y por supuesto, algunos objetos malditos no son realmente tan malos. El
+polvo de estornudar y atragantarse, una vez identificado, puede ser un arma
+potente. Algunos jugadores, que identifican objetos malditos por lo que realmente son, intentarán pensar algún uso para ellos. Algunos DMs suponen que
+los jugadores se desprenden automáticamente de los objetos malditos, lo que
+no siempre es cierto. Supón que la mayoría lo hará, pero no coartes la creatividad de aquellos que piensen algún uso ingenioso para un objeto maldito.
+Algunos de los objetos que aparecen en las tablas de objetos mágicos normales tienen inconvenientes o limitaciones. No se citan en esta sección porque, o el
+objeto sigue siendo tan bueno que nadie se lo pensaría dos veces a la hora de
+usarlo, o es demasiado interesante como para excluirlo automáticamente de una
+campaña, incluso una en la que no se empleen los objetos malditos.
+A A A

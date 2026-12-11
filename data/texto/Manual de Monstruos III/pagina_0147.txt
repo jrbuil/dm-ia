@@ -1,0 +1,86 @@
+P NT
+Animal Diminuto (plaga)
+Iniciativa: +9
+Velocidad: 40' (8 casillas)
+CA: 19 (natural +2, tamaño +2, Destreza +5), toque 17,
+desprevenido 14
+Ataque base/Presa: +8/-
+Ataque: plaga (3d6)
+Ataque completo: plaga (3d6)
+Frente/Alcance: 10/0'
+Ataques especiales: distracción, herir
+Cualidades especiales: sufren la mitad de daño de armas
+cortantes y perforantes, olfato, rasgos de plaga, visión en la
+penumbra
+Tiros de salvación: Fort +9, Ref +14, Vol +4
+Características: Fue 2, Des 21, Con 15, Int 2,
+Habilidades: Avistar +7, Escuchar +7, Esconderse +18",
+Moverse sigilosamente +10
+Dotes: Alerta, Iniciativa mejorada, Reflejos rápidos, Sigiloso
+Entorno: bosques cálidos
+Organización: solitario, banda (2-4 plagas) o manada
+sedentaria (5-8 plagas)
+Valor de desafío: 6
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Esta oleada de pequeños dinosaurios de brillantes colores, gorgojea y silva mientras se precipita corriendo por todo el suelo.
+Llamados así por sus increíbles colmillos afilados, los dinosaurios dientes de aguja son depredadores extremadamente
+peligrosos que cazan en enormes manadas, desgarrando a
+los animales terrestres de la misma manera que las pirañas
+devoran a su presa. Las manadas de dientes de aguja, siempre
+hambrientas, merodean por el sotobosque de las junglas y no
+les importa lo que comen. Son curiosos, intrépidos y superan
+rápidamente cualquier nerviosismo o precaución que sientan
+hacia bestias extrañas o inusuales que pueden aparecer en su
+territorio.
+Los dinosaurios dientes de aguja son cazadores laboriosos y
+pacientes que acecharán y acosarán a una presa durante millas
+antes de acercarse para matarla. Son conocidos por su trinar
+agudo, que puede parecer inofensivo, incluso casi bonito, hasta
+que una plaga de ellos desciende sobre su objetivo.
+Los dinosaurios dientes de aguja miden 1' de altura y pesan
+dos Ib.
+COMBATE
+Una plaga de dientes de aguja siempre busca rodear y atacar a
+cualquier presa viviente que se encuentra. Una plaga inflige 3d6
+puntos de daño a cualquier criatura cuyo espacio ocupe al final
+de su movimiento.
+Distracción (Ex): cualquier criatura viviente vulnerable al
+daño de una plaga de dientes de aguja, que comience su turno
+con una plaga en su casilla está mareado durante 1 asalto; un TS
+de Fortaleza CD 17 anula este efecto. Incluso después de un TS
+con éxito, el lanzamiento de conjuros o concentrarse en conjuros
+Plaga de dientes de aguja
+dentro del área de una plaga de dientes de aguja requiere una
+prueba de Concentración (CD 20 + nivel del conjuro). Utilizar
+habilidades que requieran paciencia y concentración requiere
+una prueba de Concentración CD 20. La CD de la salvación se
+basa en la Constitución.
+Herir (Ex): cualquier criatura viviente dañada por una plaga
+de dientes de aguja continua desangrándose, perdiendo 1 punto
+de golpe cada asalto posterior. Heridas múltiples no causan una
+pérdida acumulativa de sangre. La hemorragia se puede tener
+con una prueba de Sanar CD 10 o aplicando un conjuro de sanar
+o cualquier otro tipo de magia curativa.
+Habilidades: *Las plagas de dientes de aguja ganan un
+bonificador racial +4 a las pruebas de Esconderse cuando se
+encuentran en áreas de vegetación espesa, jungla o sotobosque
+denso.
+LAS PLAGAS DE DIENTES DE AGUJA
+EN EBERRON
+Las plagas de dientes de aguja azotan las junglas y ruinas de
+Qbarra, especialmente dentro y alrededor de la antigua ciudad
+de Haka'torvhak. También se les puede encontrar en Dajar
+Orioth (las junglas de las Dagas) en Aerenal. Una variedad de
+plaga de dientes de aguja encontrada en las junglas meridionales
+de Xen'drik, trasmite la enfermedad del dolor carmesí (consulta
+la Guía del Dungeon Master).
+LAS PLAGAS DE DIENTES DE AGUJA
+EN FAERUN
+Las plagas de dientes de aguja se pueden encontrar en las junglas
+de Khult y en las junglas Negras. Algunas variedades de plagas
+de dientes de aguja son venenosas (Fortaleza CD 17, daño inicial
+y secundario 1d3 Des) y tienen un VD 7. La CD de la salvación
+del veneno se basa en la Constitución.

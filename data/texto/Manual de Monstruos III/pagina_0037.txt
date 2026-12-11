@@ -1,0 +1,80 @@
+——— CIENO COPO DE NIEVE
+Cieno Mediano (frío)
+Iniciativa: —5
+Velocidad: 15 (3 casillas), Tr 5
+CA: 5 (Destreza —5), toque 5, desprevenido 5
+Ataque base/Presa: +4/+9
+Ataque: golpetazo +9 c/c (1d8+7 más 2d4 +frío)
+Ataque completo: golpetazo +9 c/c (1d8+7 más 2d4 +frío)
+Frente/Alcance: 5/5'
+Ataques especiales: agarrón mejorado, aura de frío, constreñir
+1d8+7 más 2d4 frío
+Cualidades especiales: división, inmunidad al frío,
+insustancial, rasgos de cieno, vista ciega 60', vulnerabilidad
+al fuego
+Tiros de salvación: Fort +7, Ref -3, Vol -3
+Características: Fue 20, Des 1, Con 20, Int—, Sab 1, Car 1
+Habilidades: Esconderse -5*, Trepar +13
+Dotes: —
+Entorno: montañas frías
+Organización: solitario
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 7-9 DG (Mediano); 10-18 DG (Grande)
+Ajuste de nivel: —
+Lo que a primera vista parecía ser un simple montón de nieve es
+de hecho una criatura tendida, de aspecto delicado, que se asemeja a un enorme copo de nieve con una estructura compleja.
+El cieno copo de nieve, uno de los cienos más bonitos, habita los
+climas fríos y en las profundidades de cavernas o túneles donde
+se puedan encontrar formaciones naturales de hielo. Se mueve
+lentamente por un área, buscando criaturas de sangre caliente
+para congelarlas,
+Un cieno copo de nieve puede crecer hasta un diámetro de
+unos 10' con un grosor de unas 4”, pero se puede comprimir hasta
+que su cuerpo pueda atravesar pequeñas grietas incluso de 1” de
+ancho. Un espécimen típico pesa unas 250 lb.
+COMBATE
+Un cieno copo de nieve utiliza tácticas directas, intentando apresar y constreñir a sus presas.
+Constreñir (Ex): un cieno copo de nieve inflige automáticamente daño por golpetazo y daño por frío si realiza con éxito
+una prueba de presa.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un cieno
+copo de nieve debe impactar con su ataque de golpetazo. A
+continuación puede intentar comenzar una presa como acción
+gratuita sin provocar ataques de oportunidad. Si gana la prueba
+de presa, establece un agarre y puede constreñir.
+Insustancial (Ex): debido a que la fisiología del cieno
+copo de nieve se compone sobre todo de un montón de espacio vacío en su interior, es difícil saber dónde golpearle. Cualquier ataque cuerpo a cuerpo perforante o ataque a distancia
+dirigido contra el cieno tiene unas probabilidades de fallo del
+20% (el golpe o el proyectil simplemente pasa a través de los
+huecos de la criatura sin causarle daño). Incluso un efecto de
+visión verdadera es inútil para determinar dónde y cómo golpear
+a la criatura.
+Aura de frío (Ex): un cieno copo de nieve irradia frío. Cualquier criatura que se encuentra 5' o menos de 1 sufre 1dé6 puntos
+de daño por frío (CD 18 Fortaleza mitad). La CD de la salvación
+se basa en la Constitución. .
+División (Ex): las armas contundentes no infligen daño a ún
+cieno copo de nieve. Por el contrario, la criatura se divide en dos
+cienos copo de nieve idénticos, cada uno con la mitad de los puntos
+de golpe actuales del original (redondeando hacia abajo). Un cieno
+copo de nieve con 10 puntos de golpe o menos no se puede dividir
+más y muere si queda reducido a O puntos de golpe.
+Habilidades: un cieno copo de nieve tiene un bonificador
+racial +8 a las pruebas de Trepar y siempre puede elegir 10 en
+una prueba de Trepar, incluso si está amenazado o acelerado.
+“Cuando se encuentren una zona con nieve o hielo, un cieno
+copo de nieve ganó un bonificador racial +12 a las pruebas de
+Esconderse.
+LOS CIENOS COPO DE NIEVE
+EN EBERRON
+Los cienos copo de nieve habitan en las montañas de los baluartes
+de Mror, el norte de Karrnath y en las tierras continentales septentrionales de los principados de Lhazaar. Existen rumores de
+que la isla devastada por el frío llamada Farlen (ubicada en el mar
+de Lhazaar), regida por una reina liche alberga varias docenas de
+estas criaturas. Los especímenes mayores cazan a los visitantes de
+la tundra Tashana (en Sarlona) y del Yermohelado.
+LOS CIENOS COPO DE NIEVE
+EN FAERUN
+Los cienos copo de nieve atacan a los viajeros desde el valle del
+Viento helado hasta Narfell. También se sabe que habitan cavernas que son utilizadas como guaridas por los dragones blancos.
+Cieno copo de nieve

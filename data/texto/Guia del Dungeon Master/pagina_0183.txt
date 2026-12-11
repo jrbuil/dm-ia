@@ -1,0 +1,100 @@
+Competencia con armas: ha de ser competente con
+marciales.
+Conjuros: aptitud para lanzar conjuros arcanos de 3.
+Habilidades de clase
+Las habilidades de clase del caballero arcano (y.la caracte
+cada una) son: Artesanía (Int), Ayeriguar intenciones ($
+¡ción (Con), Conocimiento de conjuros (Int), Descifrar
+Montar (Des), Nadar (Fue), Saber (arcano) (Int), Saber (nc
+¿(Int) y Saltar (Fue). Consulta el capítulo 4 del Manual del
+descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 2 + modificador
+Rasgos de clase
+Estos son los rasgos de la clase de prestigio caballero arca:
+Competencia con armas y armaduras: los caballero
+¿canos no. adquieren ninguna competencia con armas ni a
+¡maduras.
+Dote adicional: en 1:' nivel, un caballero arcano
+¡puede escoger una dote adicional de la lista de las que
+hay disponibles para guerreros. Esta dote es independiente de las que un personaje de cualquier clase adquiere normalmente cada res :
+niveles, pero tiene que seguir
+cumpliendo los prerrequisitos que exija, incluj- ES a
+dos los cuatro nive- ve
+les como guerrero
+para acceder a la o
+¡dote de Especializa- . $:
+¡ción en armas.
+Conjuros diarios: a partir
+de 2* nivel, cuando adquiere un nuevo nível de caballero arcano, el personaje obtiene
+nuevos conjuros diarios, como si también hubiera adquirido un nivel en una clase lanzadora de
+conjuros arcanos a la que perteneciese antes de adquir
+de prestigio, Sin embargo, no ganará ningún otro be:
+que un personaje de esa clase pudiera obtener (nuevas d
+metamágicas o de creación de objetos, etc.). Básicament
+esto significa que el personaje suma el nivel de caballero arcano a una clase lanzadora de conjuros arcanos |
+que posea, y así determina los conjuros diarios y el mivel de lanzador.
+Si un personaje posee más de una clase lanzadora de conjuros arcanos antes de conyertirse en caballero arcano, debe
+decidir a cuál de ellas
+¡suma los nive-
+¡les de caballero arcano, a
+efectos de determinar los conjuros diarios.
+TABLA 6-6: EL CABALLERO ARCANO
+Ataque Salv. Salv.
+Nivel Base Fort Ref
+todas las es CAMINANTE DEL HORIZONTE
+El caminante del horizonte es un viajero incansable que visita los lugares |
+nivel, más peligrosos del universo. A medida que su camino le lleva de un lugara |
+otro, se adapta para hacerse uno con el entorno. Con el tiempo, desarrolla ;
+¿una conexión mística con el suelo que pisa, pero eso no implica que se enrística claye de y | cuentre atado a ninguna zona en particular; sus pasos le conducen ince-
+11), Concentra- santemente hacia el horizonte, donde nuevas aventuras le aguardan.
+escritura (Int), Sorprender o impresionar a un caminante del horizonte no resulta senbleza y realeza). cillo, pues han contemplado innumerables maravillas durante sus viajes. Es ,
+jugador para las | ¿habitual que estos personajes muestren un cierto desdén: “ya lo he visto, ya,
+lo he hecho”, pero les acucia una insaciable sed nómada, que hace que siem- |
+de Int. pre se encuentren en pleno viaje o planeando el siguiente, Mientras viajan,
+los caminantes desarrollan una sintonía sobrenatural con el terreno que les
+rodea, lo que les convierte en guías y exploradores sin igual, Cuando algún
+10. peligro se cruza en su camino también son oponentes formidables, capaces |
+sar- de emplear a su favor el terreno que conocen con tanta precisión,
+r- ¿Los exploradores y bardos emprenden la senda del caminante del horizonte
+j [con más frecuencia que el resto de personajes, pero esto se debe a que disfrutan
+) | con una existencia nómada, no porque esta senda sea demasiado especializada. ,
++ ¿Un buen número de caminantes del horizonte fueron bárbaros que se alejaron
+de sus tiérras natales, o pícaros que descubrieron que sus aptitudes resultan útiles en el camino. De vez en cuando, un druida
+¿puede adoptar esta clase de prestigio, aunque lama-
+* 4 yoríasonreaciosa hacerlo, ya que supone dejar de
+= ayanzar en sus aptitudes conjuradoras.
+Cuando viajes, puede que tu senda se cruce
+con la de algún caminante del horizonte, o quizás]
+terencuentres con él en zonas tan remotas que incluso |
+carecerán de caminos. No suelen permanecer mucho |
+tiempo en un lugar, y siempre anhelan emprender.
+una nueva expedición (cuanto más exótico y le- |
+jano sea su destino, mejor).
+Dado de golpe: ds.
+Prerrequisitos
+Para convertirse en caminante del
+horizonte, un personaje ha de reunir
+las siguientes características:
+Habilidades: Saber (geografía) 8 rangos.
+Dotes: Aguante.
+Habilidades de clase
+Las habilidades de clase del caminante del horizonte (y la característica clave de cada una) son: Avistar (Sab), Diplomacia (Car), Equilibrio (Des), Esconderse
+(Des), Escuchar (Sab), Hablar un idioma (ninguna), Montar (Des), Moverse sigilosamente
+(Des), Oficio (Sab), Saber (geografía) (Int), Supervivencia (Sab), Trato con animales (Car) y Tre-
+12H par (Fue). Consulta el capítulo 4 del Manual del juir la clase
+neficio
+lotes
+Dama arcana gador para las descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 4 + modificador de Int.
+Salv.
+Vol Especial
++0 Dote adicional
++0 +1 nivela una clase lanzadora de conjuros arcanos existente
++1 +1 nivel a una clase lanzadora de conjuros arcanos existente
++1 +] nivel a una clase lanzadora de conjuros arcanos existente
++1 +1 nivel a una clase lanzadora de conjuros arcanos existente
++2 +1 nivel auna clase lanzadora de conjuros arcanos existente
++2 +1 nivel a una clase lanzadora de conjuros arcanos existente
++2 +1 nivel a una clase lanzadora de conjuros arcanos existente
++3 +1 nivel a una clase lanzadora de conjuros arcanos existente
++3 +1 nivel a una clase lanzadora de conjuros arcanos existente

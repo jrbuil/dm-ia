@@ -1,0 +1,98 @@
+Este conjuro funciona igual que acelerar poco garantiza su cooperación cuando
+ler pág. 196 del Manual del jugador), — se le ordene llevar a cabo los trucos
+salvo por lo anteriormente indicado. recién aprendidos.
+CORDE DISONANTE ALLEGRO
+Evocación [sónico] Transmutación
+Nivel: Brd 3 Nivel: Brd 3
+Componentes: V, $ Componentes: V, S, M
+Tiempo de lanzamiento: 1 acción Tiempo de lanzamiento: 1 acción
+estándar estándar
+Alcance: 10' Alcance: 10
+'Área: explosión de 10' de radio Área: explosión de 10' radio, centrada
+centrada en ti enti
+Duración: instantánea Duración: 1 minuto/nivel (D)
+Tiro de salvación: Fortaleza mitad Tiro de salvación: Fortaleza niega
+Resistencia a conjuros: sí (inofensivo)
+Resistencia a conjuros: sí
+Emites una terrible nota aguda. Las (inofensivo)
+criaturas (a excepción de ti) que se
+encuentren en el área afectada sufren — Este conjuro os hace a ti y a tus com-
+1d8 puntos de daño sónico por cadados — pañeros extraordinariamente veloces.
+niveles de lanzador (máximo 5d8). Cada criatura dentro del área del
+conjuro obtiene un bonificador de
+DIESTRAR ANIMAL mejora de 30 a la velocidad terrestre,
+'Encantamiento (hechizo) hasta un máximo del doble de la velo-
+[enajenador] cidad terrestre de la criatura. Aquellas
+Nivel: Drd 2, Exp 2 afectadas lo siguen estando hasta que la
+Componentes: V, S, FD duración del conjuro finaliza, incluso
+Tiempo de lanzamiento: 10 si dejan el área original.
+minutos Componente material: una pluma de
+Alcance: toque la cola de un ave de presa.
+Objetivo: animal tocado
+Duración: 1 hora/nivel ARMA ESPECTRAL
+Tiro de salvación: Voluntad niega Ilusión (sombra)
+(inofensivo) Nivel: Asn 3, Brd 4, Hcr/Mag 3
+Resistencia a conjuros: sí Componentes: V, S
+(inofensivo) Tiempo de lanzamiento: 1 acción
+rápida
+'Aumentas de manera temporal el — Alcance: personal
+fúmero de trucos que un animal Objetivo: tú
+conoce. Mientras este conjuro esté en Duración: 1 asalto/nivel (D)
+efecto, el animal bajo su influencia gana — Tiro de salvación: Voluntad parcial;
+'unnúmero adicional de trucos igual a la ver texto
+mitad de tu nivel de lanzador (máximo Resistencia a conjuros: sí; ver texto
+cinco). Para más información referente a
+trucos y animales adiestrados, consulta Utilizando material del plano de la
+la descripción de Trato con animales, — Sombra, puedes dar forma a un arma
+pág. 102 de este libro, y las páginas 82 y cuasi real de cualquier tipo con el
+83 del Manual del jugador. que tengas competencia. Esta arma
+Este conjuro no modifica la actitud espectral aparece en tu mano y funciona
+que un animal tiene hacia ti, ni tam- como una normal de su tipo, con dos
+excepciones. Primera, resuelves los
+ataques con ésta como ataques de toque
+cuerpo a cuerpo en vez de cuerpo a
+cuerpo normales. Segunda, cualquier
+enemigo al que impactes tiene derecho
+a un TS de voluntad para reconocer la
+naturaleza sombría del arma. Si tiene
+éxito, ese oponente sólo sufre 1/5
+parte del daño normal por el arma en
+ese ataque y todos los posteriores, y
+tiene una posibilidad únicamente del
+20% de sufrir cualquiera de los efectos
+especiales de tus ataques (como uno
+mortal asestado con el arma).
+Tan sólo puedes mantener un arma
+espectral al mismo tiempo, y únicamente
+tú puedes empuñarla. El arma se disipa
+cuando la dejas ir o cuando expira la
+duración del conjuro, lo que suceda
+primero.
+ARMA SÓNICA
+Transmutación [sónico]
+Nivel: Brd 2, Hcr/Mag 2
+Componentes: V
+Tiempo de lanzamiento: 1 acción
+estándar
+Alcance: toque
+Objetivo: arma tocada
+Duración: 1 minuto/nivel (D)
+Este conjuro envuelve temporalmente
+un arma en energía sónica. Mientras
+esté en efecto, el arma objetivo inflige
+1d6 puntos de daño sónico adicional en
+cada ataque con éxito. La energía sónica
+no daña asu portador. Losarcos, ballestas
+y hondas afectados por este conjuro conferen esta energía a sus proyectiles.
+AZOTE DE ENEMIGOS
+Evocación
+Nivel: Exp 4
+Componentes: V, S
+Tiempo de lanzamient:
+acción
+estándar
+Alcance: toque
+Objetivo: arma tocada
+Duración: 1 asalto/nivel (D)
+Tiro de salvación: Voluntad niega
+(inofensivo, objeto)

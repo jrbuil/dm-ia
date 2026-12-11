@@ -1,0 +1,101 @@
+Organización: solitario, pareja o familia (3-5) 1
+Valor de desafío: 1/2
+Avance: 2 DG (Pequeño)
+Ajuste de nivel: —
+El tejón es un animal peludo con un cuerpo rechoncho y poderoso. Sus
+¡fuertes patas traseras estás armadas con largas garras para Ec. Un tejón
+ladulto mide de 2 a 3' de alto y pesa entre 25 y 35 lb.
+Combate
+'Los tejones atacan con sus afiladas garras y dientes.
+| Furia (Ex): el tejón que sufra daño en combate entra en una furia bersér-
+'ker en el siguiente turno, arañando y mordiendo como un loco hasta que él
+o su oponente estén muertos, El animal adquiere +4 a Fuerza, +4 a Constitución y 2 a la CA. La criatura no puede poner fin a su furia voluntariamente.
+Habilidades: un tejón posee un bonificador racial de +4 a las pruebas
+¡de Escapismo.
+TIBURON
+¿Estos peces carnívoros son agresivos, y propensos a atacar sin provocación
+poa cualquier cosa que se ponga a su alcance,
+Los tiburones más pequeños miden entre 5 y 8' de largo y no suelen ser
+peligrosos para las criaturas a las que no consideran su presa. Los Grandes
+pueden alcanzar los 15' de longitud y suponen una seria amenaza.
+Los tiburones Enormes son verdaderos monstruos, como los grandes
+tiburones blancos, que pueden superar los 20' de longitud.
+Combate
+¡Los tiburones nadan en círculos y observan a su víctima potencial; des-
+¡pués, se lanzan a por ella y la muerden con sus mandíbulas poderosas.
+Olfato agudo (Ex): un tiburón puede advertir la presencia de una criatura por su olfato en un radio de 180', y detectar la sangre que pueda haber
+en el agua hasta una distancia de una milla.
+Sentido ciego (Ex); un tiburón pude localizar criaturas bajo el agua
+dentro de un radio de 30". Esta habilidad solamente funciona cuando el
+tiburón está sumergido.
+Habilidades: un tiburón posee un bonificador racial de +8 a cualquier prueba de Nadar para efectuar cualquier acción especial o eyitar
+un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si
+está distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en línea recta.
+Tiburón Mediano Tiburó:
+Animal Mediano (acuático) Anima!
+Iniciativa: +2 +6
+Velocidad: Nd 60 (12 casillas) Nd 60
+desprevenido 13 toque 1
+Ataque: mordisco +4 c/c (1d6+1) mordis
+Ataque completo: mordisco +4 c/c (1d6+1) mordis
+Espacio/Alcance: 5/5 10/5'
+Ataques especiales:  — -—
+Cualidades especiales: olfato agudo, sentido ciego olfato a
+Salvaciones: Fort +4, Ref +5, Vol +2 Fort +8,
+Características: Fue 13, Des 15, Con 13, Fue 17,
+Habilidades: Avistar +6, Escuchar +6, Nadar +9 Avistar
+Dotes: Alerta, Sutileza con las armas Alerta,
+Entorno: acuático frío acuátici
+Organización: solitario, banco (2-5) o manada (6-11) solitari.
+Valor de desafío: 1 2
+Avance: 4-6 DG (Mediano) 8-9 DG
+Ajuste de nivel: — —
+IGRE
+Animal Grande
+Dados de golpe: 6d8+18 (45 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 14 (1 tamaño, +2 Des, +3 natural), toque 11, desprevenido 12
+Ataque base/presa: +4/+14
+Ataque: garra +9 c/c (1d8+6)
+Ataque completo: 2 garras +9 c/c (1d8+6) y mordisco +4 c/c (2d6+3)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +7, Vol +3
+Características: Fue 23, Des 15, Con 17, Int 2, Sab 12, Car 6
+Habilidades: Avistar +3, Equilibrio +6, Esconderse +3*, Escuchar +3,
+Moverse sigilosamente +9, Nadar +11
+Dotes: Alerta, Ataque natural mejorado (garra), Ataque natural mejorado
+(mordisco)
+Entorno: bosques cálidos
+Organización: solitario
+Valor de desafío: 4
+Avance: 7-12 DG (Grande); 13-18 (Enorme)
+Ajuste de nivel: —
+Estos grandes felinos miden más de 3' de alto hasta la cruz y unos * de
+largo. Pesan entre 400 y 600 lb.
+combate
+Abalanzarse (Ex): si un tigre carga contra un enemigo, puede efectuar
+un ataque completo, incluyendo dos ataques de desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el tigre debe acertar
+con su ataque de mordisco. Entonces puede intentar efectuar una presa
+como acción gratuita sin provocar un ataque de oportunidad. Si tiene
+éxito en la prueba de presa resultante inmoviliza a su oponente y puede
+efectuar un ataque de desgarramiento.
+Desgarramiento (Ex): bonificador de ataque +9 c/c, daño 1d8+3.
+Habilidades: un tigre posee un bonificador racial de +4 a las pruebas
+de Equilibrio, Esconderse y Moverse sigilosamente. *En zonas de hierba
+alta o maleza densa, el bonificador a Esconderse aumenta a +8.
+n Grande Tiburón Enorme
+| Grande (acuático) Animal Enorme (acuático)
+12 casillas) Nd 60' (12 casillas)
+amaño, +2 Des, +4 natural), 15(-2 tamaño, +2 Des, +5 natural), toque
+1, desprevenido 13 10, desprevenido 13
+gudo, sentido ciego olfato agudo, sentido ciego
++7, Escuchar +8, Nadar +11 Avistar +10, Escuchar +10, Nadar +13
+Gran fortaleza, Iniciativa mejorada Alerta, Gran fortaleza,
+Iniciativa mejorada, Voluntad de hierro
+> frio acuático frío
+(Grande) 11-17 DG (Enorme)

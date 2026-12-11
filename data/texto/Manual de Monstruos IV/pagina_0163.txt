@@ -1,0 +1,49 @@
+Los ejércitos de Tiama
+ligera a efectos de las dotes Combate con dos armas y Sutileza
+con las armas.
+Daño (P) Daño (M) Crítico Peso' Tipo
+o x4 (C) cortante
+' El peso es el de un arma Mediana. Las armas Pequeñas
+pesan la mitad y las Grandes el doble.
+Los tajos del dragón no son armas dobles. El usuario podrá elegir
+si usa el filo perforante para tener un mayor rango de amenaza de
+crítico, o si ataca con el filo cortante con la esperanza de obtener
+un devastador daño crítico cuádruple.
+Los furtivos de la progenie verde en Eberron
+Los furtivos de la progenie verde se ven a sí mismos como los
+descendientes predilectos de los dragones verdes, una idea que
+muchos de éstos ponen en entredicho. Aún así, los furtivos
+adoran a los dragones verdes y desean servir exclusivamente
+a estas criaturas. Los dragones buenos suelen rechazar esta
+servidumbre; los furtivos se toman este rechazo con filosofía y
+buscan a otro a quien adorar.
+Los furtivos de la progenie verde en Faerún
+Los furtivos de la progenie verde viven sin ser descubiertos
+en muchos bosques y pantanos de Faerún. Evitan las zonas
+con grandes poblaciones de elfos u otras criaturas buenas que
+puedan informar sobre su presencia. Existen grandes comunidades en el bosque Acecho, el estero de los Hombres muertos,
+el Gran páramo, el pantano de Tun, el bosque del Invierno, los
+pantanos de Ocre y la jungla de Mhaír, pero hay cientos de
+tmarchan a la guerra
+tribus más pequeñas en muchas otras localizaciones secretas.
+Los recientes ataques de dragones renegados han encendido
+las esperanzas entre los furtivos de una nueva Furia de los dragones, y escrutan con atención el cielo nocturno en busca de la
+estrella que los elfos llaman Matarreyes, ya que creen que será
+la señal de que la guerra santa de Tiamat por fin ha empezado.
+No confían en los humanos, por lo que nunca cooperan con el
+Culto del dragón.
+SALTADOR DE LA PROGENIE VERDE
+El sonido de ramas rotas y garras arañando madera se acerca. De
+pronto podéis ver a una criatura dracónica de escamas verdes,
+trepando por la parte inferior de la gruesa rama de un árbol. Del
+tamaño aproximado de un enano, se trata a todas luces de un depredador aclimatado a la vida en los árboles.
+SALTADOR DE LA PROGENIE VERDE VD 2
+Bestia mágica Mediana (sangre dracónica) siempre NM
+Inic +4; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +2, Escuchar +2
+Idiomas —
+CA 18, toque 14, desprevenido 14 (+4 Des, +4 natural)
+inmune ácido
+Espacio 5'; Alcance 5' (10' con coletazo)
+Atq base +3; Prs +6
+Acciones especiales estallido venenoso

@@ -1,0 +1,121 @@
+Los camellos son conocidos por su capacidad para recorrer grandes distancias
+«sincomida ni agua. Las estadísticas que te presentamos aquí son para el dromedario (o camello de una joroba) que vive en desiertos cálidos. Los dromedarios
+miden unos 7 de alto hasta la cruz, con una joroba que les suma 1' más.
+El camello de dos jorobas (o bactriano) es mejor para zonas más frescas y
+rocosas. Es más achaparrado, más lento (velocidad 40”) y tiene una mejor pun-
+¡tuación de Constitución (16).
+Carga transportable: para un camello, la carga ligera llega hasta las 300 lb,
+pora va de 301 a 600; y la pesada, de 601 a 900. Puede arrastrar 4.500 Ib,
+Combate
+El mordisco del camello lo trataremos como un ataque secundario y sumaremos
+solamente la mitad del bonificador de Fuerza del camello a la tirada de daño.
+CETÁCEO
+Algunos de estos mamíferos marinos figuran entre las criaturas más
+¡grandes conocidas. Los cetáceos relativamente pequeños, tales como la
+¡orca que aquí te presentamos, pueden ser depredadores crueles, atacando
+rácticamente a cualquier cosa que detectan.
+p Contener la respiración (Ex): un cetáceo puede contener su respiración
+durante una cantidad de asaltos igual a 8 x su puntuación de Constitución
+antes de que corra riesgo de ahogarse.
+Vista ciega (Ex): los cetáceos pueden “ver” emitiendo sonidos de
+alta frecuencia, inaudibles para casi todas las demás criaturas, lo que les
+permite localizar objetos y criaturas que se encuentren hasta a 120”. Un
+conjuro de silencio niega este efecto y obligará al cetáceo a depender de su
+¡visión que, aproximadamente, es tan buena como la de los humanos.
+A Habilidades: un cetáceo posee un bonif. racial de +84 cualquier prueba
+Ide Nadar para efectuar cualquier acción especial o evitar un peligro. Siemlo puede elegir 10 en una prueba de Nadar, incluso si está distraído o en
+Ipeigro. Puede utilizar la acción de correr mientras esté nadando, siempre
+¡que lo haga en línea recta.
+¿“Un cetáceo posee un bonificador racial de +4-a las pruebas de Ayistar y
+¡Escuchar. Estos bonificadores se pierden si se niega su vista ciega.
+Ballena
+Animal Gargantuesco
+Iniciativa: +1
+Velocidad: Nd 40' (8 casillas)
+CA: 16 (—4 tamaño, +1 Des, +9 natural), toque 7, desprevenida 15
+Ataque base/presa: +9/+33
+Ataque: coletazo +17 c/c (1d8+18)
+Ataque completo: coletazo +17 c/c (1d8+18)
+Espacio/Alcance: 20'/15'
+Ataques especiales; -
+Cualidades especiales: contener la respiración, visión en la penumbra,
+vista ciega a 120'
+¡Salvaciones: Fort +14, Ref +9, Vol +5
+¡Características: Fue 35, Des 13, Con 22, Int 2, Sab 12, Car 6
+¡Habilidades: Avistar +14*, Escuchar +15*, Nadar +20
+Dotes: Aguante, Alerta, Dureza (2), Duro de pelar
+Entorno: acuático cálido.
+Organización: solitaria
+Valor de desafío: 6
+Avance: 13-18 DG (Gargantuesca); 19- 36 (Colosal)
+Ajuste de nivel: —
+Las estadísticas que te presentamos aquí describen a una ballena comedora
+¿de plancton, de entre 30 y 60' de longitud, tales como la ballena gris, la joro-
+¿bada y la ártica (NAT: más conocida entre nosotros como ballena franca o vasca).
+Estas enormes criaturas son muy nobles. Si se las acosa o provoca, existen las
+as posibilidades de que huyan como de que respondan a la agresión.
+Cachalote
+Animal Gargantuesco
+Iniciativa: +1
+Velocidad: Nd 40' (8 casillas)
+CA: 16 (4 tamaño, +1 Des, +9 natural), toque 7, desprevenido 15
+Ataque base/presa: +9/433
+¿Ataque: mordisco +17 c/c (4d6+12)
+Ataque completo: mordisco +17 c/c (4d6+12) y coletazo +12 c/c (1d8+6)
+¡Espacio/Alcance: 20/15
+Ataques especiales: —
+| Cualidades especiales: contener la respiración, visión en la penumbra,
+vista ciega a 120'
+Salvaciones: Fort +15, Ref +9, Vol +6
+Características: Fue 35, Des 13, Con 24, Int 2, Sab 14, Car 6
+Habilidades: Avistar +14*, Escuchar +15*, Nadar +20
+Dotes: Aguante, Alerta, Ataque natural mejorado (mordisco), Dureza,
+Duro de pelar
+Entorno: acuático templado
+¿Organización: solitario o grupo (6-11)
+|. Valor de desafío: 7
+¡Ayance: 13-18 DG (Gargantuesco); 19-36 DG (Colosal)
+¡Ajuste de nivel: —
+Estas criaturas, también conocidas como “ballenas con dientes”, pueden
+medir hasta 60' de largo. Se alimentan de calamares gigantes.
+Orca
+Animal Enorme
+Dados de golpe: 9d8+48 (88 pg)
+Iniciativa: +2
+Velocidad: Nd 50' (10 casillas)
+CA: 16 (2 tamaño, +2 Des, +6 natural), toque 10, desprevenida 14
+Ataque base/presa: +6/+22
+Ataque: mordisco +12 c/c (2d6+12)
+Ataque completo: mordisco +12 c/c (2d6+12)
+Espacio/Alcance: 15'/10'
+Ataques especiales: -
+Cualidades especiales: contener la respiración, visión en la penumbra,
+vista ciega a 120'
+Salvaciones: Fort +11, Ref +8, Vol +5
+Características: Fue 27, Des 15, Con 21, Int 2, Sab 14, Car 6
+Habilidades: Avistar +14*, Escuchar +14*, Nadar +16
+Dotes: Aguante, Alerta, Correr, Dureza
+Entorno: acuático frío -
+Organización: solitaria o grupo (6- 11)
+Valor de desafío: 5
+Avance: 10-13 DG (Enorme); 14-27 DG (Gargantuesca)
+Ajuste de nivel: —
+Estas feroces criaturas miden unos 30' de largo; comen peces, calamares,
+focas y otras ballenas.
+COCODRILO
+Animal Mediano
+Dados de golpe: 3d8+9 (22 pg)
+Iniciativa: +1
+Velocidad: 20' (4 casillas), Nd 30'
+CA: 15 (+1 Des, +4 natural), toque 11, desprevenido 14
+Ataque base/presa: +2/+6
+Ataque: mordisco +6 c/c (1d8+6) o coletazo +6 c/c (1d12+6)
+Ataque completo: mordisco +6 c/c (1d8+6) o coletazo +6 c/c (1d12+6)
+Espacio/Alcance: 5/5
+¡Ataques especiales: agarrón mejorado
+Cualidades especiales: contener la respiración, visión en la penumbra |
+Salvaciones: Fort +6, Ref +4, Vol +2
+Características: Fue 19, Des 12, Con 17, Int 1, Sab 12, Car 2
+Habilidades: Avistar +4, Esconderse +7*, Escuchar +4, Nadar +12
+Dotes: Alerta, Soltura con una habilidad (Esconderse)
+Entorno: marjales cálidos

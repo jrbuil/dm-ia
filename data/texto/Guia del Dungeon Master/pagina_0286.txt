@@ -1,0 +1,117 @@
+TABLA 7-33: CÓMO ESTIMAR EL VALOR EN PIEZAS DE ORO DE L
+¿Efecto Precio base
+Bonificador de característica (mejora) Bonificador al cuadrado
+Bonificador de armadura (mejora) Bonificador al cuadrado
+Conjuro adicional Nivel del conjuro al cua:
+Bonificador CA (desvío) Bonificador al cuadrado
+Bonificador CA (otro)! Bonificador al cuadrado
+Bonificador de armadura natural (mejora) Bonificador al cuadrado
+Bonificador de salvación (resistencia) Bonificador al cuadrado
+Bonificador de salvación (otro)! Bonificador al cuadrado
+Bonificador de habilidad (capacidad) Bonificador al cuadrado
+¡Resistencia a conjuros 10,000 po por punto sot
+| Bonificador de arma (mejora) Bonificador al cuadrado
+Efecto de conjuro Precio base
+Un solo uso, finalización de conjuro Nivel de conjuro x nivel
+Un solo uso, activación por uso Nivel de conjuro X nivel
+50 cargas, desencadenante de conjuro Nivel de conjuro x nivel
+Palabra de mando Nivel de conjuro x nivel
+Activación por uso o continuo Nivel de conjuro x nivel
+Especial Ajuste al precio base
+Cargas por día 5 x cargas por día
+Limitación de espacio inusual? Multiplica todo el coste
+¿No hay limitación de espacio? Multiplica todo el coste
+Varias aptitudes diferentes Multiplica el coste más.
+Cargado (50 cargas) 1/2 el precio base si fue
+¡Componente Coste adicional
+¿Armadura, escudo o arma Suma el coste del objetc
+¡El conjuro tiene coste en componente material Súmalo directamente al
+¡El conjuro tiene coste en PX Suma 5 po por 1 PX por
+| Nivel del conjuro: un conjuro de nivel O cuenta como la mitad (1/2) que un conj
+|T'Como los bonificadores profanos, sagrados, introspectivos y de suerte,
+2 Si un objeto continuo tiene un efecto basado en un conjuro con una duración
+minuto/nivel, multiplica el coste por 2, y si es de 10.minutos/nivel, multiplica
+coste por la mitad.
+3 Consulta la tabla lateral 'Afinidades de los espacios corporales!
+4 Consulta 'Objetos mágicos en el cuerpo”, pág. 214, Básicamente, un objeto ql
+5 Si un objeto es continuo o ilimitado, sin cargas, determina el coste como si tuviera
+Con un ataque con éxito con un arma argentada, el portador sufre un penali- |
+zador—1 a la tirada de daño (con el mínimo normal de 1 punto de daño). El pro- ;
+ceso de argentado alquímico no puede aplicarse en objeto no metálicos, y no
+funciona con metales inusuales como la adamantita, el hierro frío o el mithril.
+La plata alquímica tiene 10 puntos de golpe por pulgada de grosor y
+dureza 8.
+Tipo de objeto de plata alquímica Modificador al coste del objeto
+Munición +2 po
+¿Arma ligera +20 po
+| Arma a una mano, o una cabeza de un arma doble +90 po
+¿Arma a dos manos, o ambas cabezas de un arma doble +180 po
+CREACIÓN DE ARMADURAS
+Para crear una armadura mágica, un personaje necesita una fuente de calor y
+herramientas para trabajar el hierro, la madera y el cuero. También necesita
+ciertos materiales, siendo los más obvios una armadura o las piezas de la armadura que será ensamblada. La armadura que deba ser encantada tiene que
+ser una armadura de gran calidad y su coste se añade al coste total del encantamiento para determinar su valor final de mercado, Los costes adicionales
+por los materiales han sido sumados al coste de creación de la armadura má-
+¿gica (la mitad del precio de mercado listado en las tablas de este capítulo).
+| — Lacreación de una armadura mágica tiene un prerrequisito especial: el nivel de lanzador del creador debe ser de al menos 3 veces el del bonificador de
+¿mejora de la armadura. Así, un creador de 6” nivel puede fabricar una comza
+| +2, un creador de 9: nivel puede crear la misma coraza pero hacerla +3, y un
+creador de 15 nivel puede hacerla +5. Sin objeto tiene a la vez un bonificador de mejora y alguna aptitud especial (como resistencia al frío), ha de satis- |
+facerse el más alto de los dos requisitos en lo que respecta al nivel de lanzador. ;
+OS OBJETOS MÁGICOS
+Ejemplo
+x 1.000 po Guantes de Destreza +2
+x 1.000 po Cota de mallas +1
+Jrado x 1,000 po Perla de poder
+x 2.000 po Anillo de protección +3
+x 2.500 po Piedra loun, prisma rosa turbio
+Xx 2.000 po Amuleto de armadura natural +17
+x 1.000 po Capa de resistencia +5
+Xx 2,000 po Piedra de la buena suerte
+x 100 po Capa élfica
+re RC 12; mínimo RC 13 Toga de resistencia a conjuros
+Xx 2.000 po Espada larga +1
+Ejemplo
+de lanzador x 25 po Rollo de pergamino de acelerar
+de lanzador x 50 po Poción.de curar heridas leves
+de lanzador x 750 po Varita de bolas de fuego
+de lanzador x 1.800 po Manto del saltimbanqui
+de lanzador x 2.000 po? Linterna de revelación
+Ejemplo
+Botas de teletransporte
+por 1,5 Yelmo de teletransporte
+por 2 Piedra loun
+alto de objeto por 2 Yelmo de fulgor
+“a de uso ilimitado Anillo ariete
+Ejemplo
+) de gran calidad Arco largo compuesto +1
+precio del objeto (por cada carga)? Varita de piel pétrea
+carga? Anillo de tres deseos
+uro de nivel 1.en lo referente a la determinación del precio.
+medida en asaltos, multiplica el coste por 4. Si la duración del conjuro es 1
+el coste por ] 1/2, Si el conjuro tiene una duración de 24 horas o más, divide el
+le no cuente para ocupar uno de estos espacios limitados cuesta el doble.
+100 cargas. Si tiene algún límite diario, determina el coste como si tuviera 50 cargas.
+Una armadura mágica o un escudo mágico deben tener al menos un bonificador +1 de mejora para que puedan tener alguna de las aptitudes listadas en
+la tabla 7-5: aptitudes especiales de las armaduras o la tabla 7-6: aptitudes especiales de los escudos. Un personaje no puede crear, sin más ni más una cota de
+mallas de las sombras, por ejemplo. Para que tenga una aptitud mágica especial, la
+cota de mallas primero necesita tener un bonificador de mejora deal menos+1,
+Si hay conjuros involucrados en los prerrequisitos para fabricar la armadura, el creador debe haber preparado los conjuros que han de ser lanzados (o debe conocerlos, en el caso de un hechicero o un bardo) y además es necesario
+que gaste los componentes materiales o de foco que necesite el conjuro y los
+costes en PX inherentes de un conjuro que sea prerrequisito cuando proceda
+a la creación del objeto. El acto de trabajar en la armadura desencadena los
+conjuros preparados, haciendo que nosea posible lanzarlos durante todos los
+días que dure la creación de la armadura; esto es, esos espacios de conjuro se
+pierden del total de conjuros preparados, como si hubieran sido lanzados.
+La creación de alguna armadura puede demandar otros prerrequisitos que
+vayan más allá del mero lanzamiento de conjuros o sean diferentes. Consulta las descripciones individuales en las páginas 217 a 221 para los detalles.
+La fabricación de armaduras mágicas requiere un día por cada 1.000 po:
+del precio base, Una cota de mallas +1 tiene un coste de objeto de 300 po y
+un precio base de 1.000 po, Se tarda un día en construir. '
+Dote de creación de objeto requerida: Fabricar armas y armaduras ¿
+¿Iágicas.
+CREACIÓN DE ARMAS MÁGICAS
+| Para crear un arma mágica, un personaje necesita una fuente de calor y
+| herramientas para trabajar el hierro, la madera y el cuero. También nece-
+|sita ciertos materiales, siendo los más obvios el arma o las piezas del arma
+que será ensamblada, Sólo un arma de gran calidad puede ser encantada

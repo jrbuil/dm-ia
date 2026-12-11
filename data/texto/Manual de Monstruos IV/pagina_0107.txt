@@ -1,0 +1,109 @@
+—MERODEADOR DE CALAMITA
+Esta temible criatura se mueve sobre cuatro enormes patas. Su piel
+parece estar hecha de un metal mate, cubierto de púas oxidadas.
+MERODEADOR DE CALAMITA VD 9
+Aberración Grande normalmente N
+Inic +5; Sentidos visión en la oscuridad 60”; Avistar +8, Escuchar +8
+Idiomas —
+CA 24, toque 10, desprevenido 23; defensa magnética (-1 tamaño,
++1 Des, +14 natural)
+Resiste estabilidad (+4 contra embestidas y derribos)
+Espacio 10'; Alcance 10'
+Atq base +8; Prs +19
+Opciones de ataque Ataque poderoso
+Acciones especiales atracción magnética, repulsión magnética
+Características Fue 24, Des 13, Con 22, Int 2, Sab 12, Car 8
+CE defensa magnética, estabilidad
+Dotes Ataque múltiple, Ataque poderoso, Iniciativa mejorada,
+Soltura con un arma (mordisco)
+Habilidades Avistar +8, Escuchar +8, Trepar +15
+Avance 12-20 DG (Grande)
+Defensa magnética (Sb): un merodeador de calamita obtiene un
+bonificador +4 de desvío a su CA, contra todos los ataques
+realizados con objetos confeccionados parcial o totalmente
+de metal.
+Estabilidad (Ex): un merodeador de calamita dispone de un
+bonificador +4 a sus pruebas de característica realizadas para
+evitar una embestida o derribo, siempre que esté sobre una
+superficie firme (pero no trepando, volando o en cualquier
+otra situación en la que no se apoye sobre suelo firme).
+Atracción magnética (Sb): un merodeador de calamita puede
+crear un impulso de energía magnética, en una emanación de
+30 de radio, que hará que todos los objetos mágicos salgan
+disparados hacia él. Una criatura afectada que lleve uno de
+estos objetos, deberá superar un TS de Reflejos (CD 21) o
+dejar caer el objeto en su espacio. Los objetos que estén
+bien sujetos, como una armadura correctamente colocada,
+superarán automáticamente su TS. A opción del merodeador,
+los objetos sostenidos o desatendidos que fallen este TS serán
+atraídos hacia él en línea recta. Estos objetos se adherirán
+a su cuerpo y sólo podrán ser retirados tras la muerte del
+merodeador o mediante una prueba de Fuerza contra CD 21.
+Las CD del TS y prueba se basan en Constitución.
+Repulsión magnética (Sb): esta aptitud funciona igual que la
+atracción magnética, salvo porque la repulsión aleja los
+objetos del merodeador en una explosión de 30' de radio.
+Una criatura afectada que lleve uno de estos objetos, deberá
+superar un TS de Reflejos (CD 21) o dejar caer el objeto en su
+espacio. Todas las criaturas que lleven armadura o escudos de
+metal en el área de efecto, deberán superar un TS de Reflejos
+contra CD 21 o quedar tumbadas en el suelo. La CD del TS se
+basa en Constitución.
+Habilidades: los merodeadores de calamita disfrutan de un
+bonificador +8 racial a sus pruebas de Trepar. Un merodeador
+siempre puede elegir 10 en estas pruebas, incluso aunque
+esté apresurado o amenazado.
+Los merodeadores de calamita son peligrosas aberraciones con
+apetito insaciable por la carne y el metal. A veces son entrenados
+como guardianes para cámaras fuertes, armerías u otros lugares
+importantes.
+ESTRATEGIAS Y TÁCTICAS
+Un merodeador de calamita no es una criatura sutil. Sabe que
+sus armas más formidables son sus aptitudes magnéticas y las
+empleará para mantener a sus rivales aturdidos y desarmados. Un
+merodeador de calamita hambriento emitirá primero una onda
+de repulsión magnética y después activará la atracción. Cuando
+las criaturas hostiles se acerquen a él, las azotará con sus temibles
+garras y colmillos.
+“El merodeador excavó hasta la armería hace casi una
+semana. Nuestros guerreros fueron lanzados al aire como
+muñecos de trapo y nadie pudo acercarse lo suficiente como
+para siquiera tocar a la bestia. Uno de nuestros corredores
+de túneles nos informó de que el monstruo fue visto por
+última vez dándose un festín con los estantes de las armas”
+—Magda Ambrichter, intendente
+ENCUENTROS DE EJEMPLO
+Un merodeador de calamita suele aparecer en solitario. Aterroriza una región hasta que se haya saciado y se vaya en busca de
+otro lugar.
+Individuo (NE 9): la mayoría de merodeadores de calamita son
+amenazas solitarias, atraídas a lugares con grandes cantidades de
+metal o criaturas que lleven objetos metálicos.
+NE 9: un merodeador de calamita maduro se ha mudado hace
+poco a una baronía modesta. Se siente atraído por la gran cantidad
+de acero que allí se guarda, a causa de los preparativos del barón
+para iniciar una campaña militar,
+Pareja estable (NE 11): los merodeadores de calamita a veces
+buscan pareja, llegando a convivir en alguna guarida.
+NE 11: Sahn Ilmat, un poderoso nigromante, creó a dos merodeadores de calamita para proteger su laboratorio. Las criaturas,
+que llegaron a formar una pareja estable, huyeron de su cautiverio
+y ahora vagan libres en busca de comida y un lugar donde vivir.
+ECOLOGÍA
+Los merodeadores de calamita son el resultado de la experimentación mágica y no tienen lugar en el mundo natural. Fueron
+CONOCIMIENTO SOBRE LOS MERODEADORES
+DE CALAMITA
+Los personajes con rangos en Saber (dungeons) pueden aprender
+más cosas sobre los merodeadores de calamita. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo
+los de las CD inferiores.
+Saber (dungeons)
+CD Resultado
+19 Esta criatura es un merodeador de calamita, una
+extraña aberración. Este resultado revela todos sus
+rasgos de aberración.
+24 Los merodeadores de calamita comen objetos de
+metal y poseen la habilidad de atraer o repeler cosas
+metálicas.
+29 Las armas metálicas son menos efectivas contra los
+merodeadores de calamita. Estas criaturas tienen
+algún tipo de campo deflector.
+34 Los merodeadores de calamita son lo bastante listos
+como para ser entrenados como guardianes.

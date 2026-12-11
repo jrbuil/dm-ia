@@ -1,0 +1,86 @@
+laluna, de una antorcha y demás situaciones en que haya una
+iluminación escasa. Cuando se encuentra en tales condiciones,
+conserva la capacidad de distinguir colores y detalles.
+Siyatienevisión en la penumbra proporcionada por otra fuente
+(tomosuraza), ésta mejora, permitiéndole verel triple de bien que
+los humanos en situaciones similares de escasa iluminación.
+Olfato (Ex): a 8? nivel, un señor de las bestias obtiene la
+aptitud olfato (ver pág. 309 del Manual de monstruos).
+EJEMPLO DE SEÑOR DE LAS BESTIAS
+Lina de las malas calles: humana Exp 5/Sbt 2; VD 7; humanoide Mediano; DG 5d8+15 más 2d10+6; pg 58; Inic +5; Vel
+degran calidad); AE enemigo predilecto aberraciones +2, enemigo predilecto humanoides (humanos) +4; CE beneficios del
+compañero animal, compañero animal (rata terrible), empatía
+salvaje +8 (+4 bestias mágicas); ALNB; TS Fort-+10, Ref+8; Vol
+Habilidades y dotes: Avistar +12, Esconderse +7, Escuchar +12,
+Moverse sigilosamente +7, Supervivencia +9, Trato con animales
++42, Trepar +9; Aguante?, Alerta*, Combate con dos armas”,
+Defensacon dos armas, Desenvainadorápido, Iniciativa mejorada,
+Rastrear”, Soltura con una habilidad (Trato con animales).
+Idioma: común.
+Compañero animal (Ex): Lina tiene una rata terrible
+llamada Manster como compañero animal. Las aptitudes y
+características de Manster se resumen más adelante.
+Beneficios del compañero animal: Lina y Manster compar
+tenlas cualidades especiales de vínculo y compartir conjuros.
+Compartir conjuros (Ex): Lina puede hacer que cualquier
+conjuro que lance sobre sí misma afecte también a su compañero animal si éste está a S' o menos en el momento de
+hacerlo. Además, puede lanzar un conjuro con un objetivo
+de*tú” sobre su rata terrible.
+Vínculo (Ex): Lina puede controlar a Manster como una
+acción gratuita. Además, gana un bonificador de +4 de
+circunstancia a todas las pruebas de empatía salvaje y Trato
+conanimales realizadas con relación a su rata terrible,
+Enemigo predilecto (Ex): Lina gana un bonificador de
++2asus pruebas de Averiguar intenciones, Avistar, Engañar,
+Escuchar y Supervivencia cuando utiliza estas habilidades
+contra aberraciones. También obtiene el mismo bonificador
+enlas tiradas de daño con armas.
+Contra humanos, obtiene un bonificador de +4 en las pruebas de esas habilidades y las tiradas de daño con armas.
+Conjuros de explorador preparados (2: nivel de lanzador): 1%:
+zancada prodigiosa.
+Posesiones: camisote de mallas +1, cimitarra +1, espada corta
+degran calidad, guanteletes de fuerza de ogro.
+Manster, compañero rata terrible: VD -; animal Pequeño;
+desprevenido 16; Atq base +3; Pre +0; Atq o Atq compl +8
+c/c (1d4+1 más enfermedad, mordisco); AE enfermedad; CE
+devoción, evasión, olfato, trucos adicionales (2), visión en la
+penumbra; ALN; TS Fort +4, Ref+6; Vol +4; Fue 12, Des 19,
+Habilidades y dotes: Avistar +4, Esconderse +11, Escuchar
++4, Moverse sigilosamente +9, Nadar +12, Trepar-+12; Alerta,
+Sigiloso, Sutileza con las armas*.
+Devoción (Ex): la devoción de Manster por Lina es tan completa
+que obtiene un bonificador de +4 de moral en las salvaciones
+de Voluntad contra conjuros y efectos de encantamiento.
+Enfermedad (Ex): fiebre de la mugre: mordisco, TS de Fortaleza CD 11, periodo de incubación 1d3 días, daño 1d3 Des
+y 1d3 Con. La CD del TS está basada en la Constitución.
+Evasión (Ex): de verse sometido a un ataque que normalmente permite un TS de Reflejos para medio daño, Manster
+no sufre ninguno si realiza la salvación con éxito.
+Trucos: ataca, busca, quieto.
+Habilidades: bonificador racial de +8 a las pruebas de Nadar
+y a las de Trepar y siempre puede elegir 10 en estas últimas,
+incluso si está apresurado o amenazado. Manster utiliza su
+modificador de Destreza para las pruebas de Trepar y Nadar.
+SEÑOR DE LOS ANIMALES (Soa)
+Para un señor de los animales, una forma humanoide es
+simplemente una tara de nacimiento. Su espíritu pertenece
+ala manada de lobos salvajes, al rebaño de caballos o al banco
+de peces danzarines. Su forma humanoide casi sin pelo y
+bípeda es un obstáculo para ser uno con su verdadera gente,
+pero es un impedimento que puede superar.
+Cada señor de los animales forma un lazo con un grupo de
+animales. Señores de los simios, señores de los osos, señores
+de las aves, señores de los felinos, señores de equinos, señores
+de los tiburones, señores de los ofidios y señores de los lobos,
+todos ellos existen. Los animales de su grupo elegido le aceptan
+como hermano y líder. Ellos le ofrecen su apoyo y él a su vezles
+protege.
+Cada señor de los animales en particular enfoca de manera
+distinta su vocación. Unos son simplemente defensores de
+su gente, satisfechos de vivir como parte del ciclo natural de
+depredador y presa, mientras que otros, creyendo que las criaturas de la naturaleza han sido creadas para proteger y en última
+instancia mejorar este mundo, utilizan sus dones para hacer el
+bien. Algunos de ellos, no obstante, dirigen a sus hermanos y
+hermanas animales por el camino del egoísmo o la venganza.
+Los bárbaros, exploradores y druidas son los personajes con
+inclinación a adoptar esta clase. Los primeros prefieren las
+opciones más poderosas físicamente, incluyendo al señor de

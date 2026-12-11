@@ -1,0 +1,116 @@
+Capítulo 2: animales
+Este capítulo proporciona las estadísticas y la información básica de diversos tipos de animales corrientes. Por regla general, estas criaturas actúan
+por instinto, empujadas por necesidades básicas tales como la comida y
+la reproducción. La mayoría de los animales, incluso los depredadores, no
+atacan salvo que se amenace a ellos o a sus crías. Los animales no son capaces de pensar racionalmente, aunque con la habilidad de Trato con animales es posible domar a un animal y enseñarle a realizar algunos trucos.
+Habitualmente, algunos animales herbívoros no utilizan sus armas
+naturales para atacar. En estos casos, trataremos sus armas naturales como
+ataques secundarios. Los apartados de ataque y daño reflejarán este hecho,
+con una anotación aclaratoria.
+Rasgos de los animales: un animal posee los rasgos siguientes (salvo
+que se indique lo contrario en la ficha de una criatura).
+— Puntuación de Inteligencia 1 ó 2 (ninguna criatura con una Inteligencia de 3 o mayor puede ser un animal).
+— Visión en la penumbra.
+— Alineamiento: neutral siempre. Los animales no se rigen por un sentido humano de la moralidad.
+— Tesoro: ninguno. Los animales nunca poseen tesoro.
+ÁGUILA
+Animal Pequeño
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +2
+Velocidad: 10' (2 casillas), Vl 80' (regular)
+CA: 14 (+1 tamaño, +2 Des, +1 natural), toque 13, desprevenida 12
+Ataque base/presa: +0/-4
+Ataque: garra +3 c/c (1d4)
+Ataque completo: 2 garras +3 c/c (1d4) y mordisco —-2 c/c (1d4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +3, Ref +4, Vol +2
+Características: Fue 10, Des 15, Con 12, Int 2, Sab 14, Car 6
+Habilidades: Avistar +14, Escuchar +2
+Dotes: Sutileza con las armas
+Entorno: montañas templadas
+Organización: solitaria o pareja
+Valor de desafío: 1/2
+Avance: 2-3 DG (Mediano)
+Ajuste de nivel: —
+Estas aves de presa habitan prácticamente en cualquier terreno y clima,
+aunque prefieren los lugares altos y solitarios para anidar.
+Un águila típica mide unos 3' de alto y tiene una envergadura de alas
+aproximada de 7. Las estadísticas que aquí te presentamos podrían servir
+para cualquier otra ave de presa diurna de tamaño parecido.
+Combate
+Las águilas atacan a sus presas picando desde lo alto, desgarrando con sus
+poderosas garras.
+Habilidades: las águilas poseen un bonif racial de +8 a sus pruebas de Avistar.
+BISONTE
+Animal Grande
+Dados de golpe: 5d8+15 (37 pg)
+Iniciativa: +0
+Velocidad: 40' (8 casillas)
+CA: 13 (1 tamaño, +4 natural), toque 9, desprevenido 13
+Ataque base/presa: +3/+13
+Ataque: cornada +8 c/c (1d8+9)
+Ataque completo: cornada +8 c/c (1d8+9)
+Espacio/Alcance: 10'/5'
+Ataques especiales: estampida
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +7, Ref +4, Vol +1 |
+Características: Fue 22, Des 10, Con 16, Int 2, Sab 11, Car 4 |
+Habilidades: Avistar +5, Escuchar +7 l
+Dotes: Aguante, Alerta l
+Entorno: llanuras templadas
+Organización: solitario o rebaño (6-30)
+Valor de desafío: 2
+Avance: 6-7 DG (Grande)
+Ajuste de nivel: —
+Estos animales de rebaño pueden ser muy agresivos cuando protegen a los,
+jóvenes o se encuentran en la estación de apareamiento pero, por lo general,
+prefieren huir a luchar. Un bisonte mide más de 6' de altura hasta la cruz, y
+entre 9 y 12 de largo. Su peso oscila entre las 1.800 y 2.400 libras. Sus estadísti-,
+cas pueden utilizarse para casi todos los animales grandes de rebaño.
+Combate
+Estampida (Ex): un rebaño de bisontes asustado huye en grupo en
+una dirección al azar, pero siempre lejos del origen del peligro que les ha,
+asustado. Literalmente, atropellan todo aquello que se cruce en su camino
+y sea de tamaño Grande o inferior, infligiendo 1d12 puntos de daño por,
+cada cinco bisontes incluidos en el rebaño (CD de Reflejos18 reduce el
+daño a la mitad). La CD de la salvación utiliza el bonificador de Fuerza.
+BUHO
+Animal Menudo | q
+Dados de golpe: 1d8 (4 pg) ]
+Iniciativa: +3 E
+Velocidad: 10' (2 casillas), Vl 40' (regular) ]
+CA: 17 (+2 tamaño, +3 Des, +2 natural), toque 15, desprevenido 14
+Ataque base/presa: +0/-11 ]
+Ataque completo: garras +5 c/c (1d4-3) |
+Espacio/Alcance: 2 1/2/0'
+Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +2, Ref +5, Vol +2
+Características: Fue 4, Des 17, Con 10, Int 2, Sab 14, Car 4
+Habilidades: Avistar +6*, Escuchar +14, Moverse sigilosamente +17
+Dotes: Sutileza con las armas
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 1/4
+Avance: 2 DG (Pequeño)
+Ajuste de nivel: —
+Las estadísticas que te presentamos aquí describen aves de presa nocturnas
+(NAC: búhos y lechuzas sobre todo) de entre 1 y 2 de largo, con una envergadura de alas de hasta 6'. Combinan ambas garras en un único ataque.
+Habilidades: los búhos poseen un bonificador racial de +8 a las pruebas
+de Escuchar, y uno de +14 a las de Moverse sigilosamente. “Reciben un bonificador racial de +8 a las pruebas de Avistar al anochecer y en la oscuridad.
+BURRO
+Animal Mediano |
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 13 (+1 Des, +2 natural), toque 11, desprevenido 12
+Ataque base/presa: +1/+1 ]
+Ataque: mordisco +1 c/c (1d2)
+Ataque completo: mordisco +1 c/c (1d2)
+Espacio/Alcance: 5/5 |
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +4, Ref +4, Vol +0
+Características: Fue 10, Des 13, Con 12, Int 2, Sab 11, Car 4

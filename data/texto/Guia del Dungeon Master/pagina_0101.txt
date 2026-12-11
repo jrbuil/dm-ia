@@ -1,0 +1,110 @@
+dor de incremento de distancia, y los modificadores apropiados de la sección
+inferior de la tabla 3-26. Si tiene éxito, la piedra de la catapulta acierta en la casilla hacia la que iba dirigida, infligiendo el daño indicado a cualquier objeto o
+personaje que esté en ella, Los personajes que tengan éxito en una salvación
+de Reflejos (CD 15) sufren la mitad del daño. Cuando una piedra de catapulta |.
+acierta en una casilla, los siguientes tiros aciertan en lamisma casilla a no serj.
+| que vuelva a apuntarse o el viento. cambie de dirección o de velocidad. bl
+Sila prueba fracasa, tira 1d8 para decidir dónde aterriza. Esto determi-|
+Ena la desviación del tiro, donde 1 significa que vuelve a la catapulta y de 21
+¡a 8 significa alrededor de la casilla objetivo, en el sentido de las agujas del |.
+¡reloj.(ver el diagrama del Manual del jugador). Después, cuenta 3 casillas a |
+| partir de la casilla objetivo por cada incremento de distancia del ataque.
+_ Cargar la catapulta y prepararla para disparar requiere una serie de acciones
+de asalto completo. Se necesita una prueba de Fuerza (CD 15) para hacer bajar el
+brazo lanzador; la mayoría de las catapultas tienen ruedas para permitir que dos
+miembros de la dotación presten ayuda al operador principal del cabestrante en
+¡estaacción. Una prueba de Oficio (ingeniero de asedio) CD 15 pone el brazo en
+¿SU sitio, y después otra prueba de Oficio (ingeniero de asedio) CD 15 carga la
+munición de la catapulta, Se necesitan cuatro acciones de asalto ponia
+l apuntar una catapulta pesada (varios miembros de la dotación pueden realizar |
+estas acciones de asalto completo en el mismo asalto, por lo que se necesitaría |.
+una dotación de cuatro personas para apuntar la catapulta en 1 asalto).
+Una catapulta pesada ocupa un espacio de 15' de lado a lado.
+Catapulta ligera: es una versión más pequeña y ligera de la catapulta
+pesada. Funciona como una catapulta pesada, excepto que se necesita una
+prueba de Fuerza (CD 10) para poner el brazo en su sitio, y sólo dos ac-
+| ciones de asalto completo para apuntarla,
+Una catapulta ligera ocupa un espacio de 10 de lado a lado.
+| Balista: la balista es, en esencia, una ballesta pesada Enorme fijada en un si-
+| tio. Sutamaño hace muy dificil a la mayoría de las criaturas apuntar con ella, co-
+| mo se describe en “Tamaño de arma, en el Manual del jugador. Así, una criatura
+| Mediana sufre un 4 en las tiradas de ataque cuando.usa una balista, y una criatura Pequeña sufre un penalizador—6. A una criatura Mediana o menorle cues-
+L ta dos asaltos completos cargar y apuntar la balista después de disparar.
+Una balista ocupa un espacio de 5' de ladoa lado.
+Ariete; este pesado poste está suspendido. de un andamio móvil que permite a la dotación balancearlo hacia adelante y hacia atrás contra el objetivo. .
+Como acción de asalto completo, el personaje que esté más cerca de la parte
+frontal del ariete hace una tirada de ataque contra la CA de la construcción |.
+aplicando el penalizador de 4 por la falta de competencia (no es posible te- ¿ner competencia con este aparato), Además del daño indicado en la tabla 3-¿
+26, hasta nueve personajes más que sostengan el ariete pueden añadir su
+modificador de Fuerza al daño de éste, si dedican una acción de ataque para
+hacerlo. Por ejemplo, diez gnolls (cadauno.con Fue 15, modificador Fue +2)
+que sostengan. un ariete infligirán 3d8+20 puntos de daño si aciertan. Hace
+falta al menos una criatura de tamaño Enorme o mayor, dos criaturas Grandes, cuatro criaturas Medianas u ocho criaturas Pequeñas para mover un
+¿ariete (las criaturas Menudas o más pequeñas no pueden usarlo).
+| Unariete suele tener 30' de longitud. En una batalla, las criaturas que
+¡Jleven el ariete suelen formar. en dos columnas de la misma longitud, una
+la cada lado del ariete.
+TABLA 3-26: MÁQUINAS DE ASEDIO
+Objeto Coste Daño
+Catapulta pesada 800 po 6d6
+Catapulta ligera 550. po 4d6
+Balista 500 po 3d8
+Torre de asedio 2.000 po —
+*Ver descripción para reglas especiales,
+MODIFICADORES DE ATAQUE DE LAS CATAPULTAS
+Condición
+Sin línea de visión hasta la casilla objetivo
+Disparos sucesivos (la dotación puede ver dónde han caído los disparos fallidos
+Disparos sucesivos (la dotación no puede ver dónde han caído los disparos falli
+pero un observador está dando instrucciones)
+Torre de asedio: es una torre grande de madera sobre ruedas. o
+llos, que puede hacerse avanzar hasta llegar a una muralla, para peueaiias
+los atacantes escalar la torre y llegar hasta la parte superior del
+¿tando a cubierto. Las paredes de madera suelen tener 1' de grosor. y
+Una torre de asedio típica ocupa un espacio de 15' de lado a lado, Las:
+¿criaturas que estén. en su interior la empujan con una velocidad de 10' (y
+una torre de asedio no puede correr). Las ocho criaturas que la empujan
+| desde el suelo tienen cobertura total, y las que están en los pisos superiores,
+consiguen cobertura mejorada y pueden disparar a través de las aspilleras.
+Las calles de la ciudad aa
+Las calles de ciudad típicas son estrechas y con recodos. La mayoría de ellas,
+tienen una media de 15' a 20' de ancho [(1d4+1)Xx 5)], mientras que los ca-.
+llejones yan desde los 10' de anchura hasta sólo 5, Los adoquines en buenas,
+condiciones permiten el movimiento normal, pero aquellos cuyo manteni-|
+miento es precario, o las calles llenas de baches y mugre se consideran es-,
+ros leves, aumentando 2 la CD de las pruebas de Equilibrio y Piruetas.
+— Algunas ciudades no tienen vías públicas, sobre todo las ciudades que;
+crecido de forma gradual a partir de asentamientos pequeños hasta
+¿convertirse en ciudades grandes. Las ciudades que están planificadas, o
+| que tal vez han sufrido un incendio de importancia que ha permitido a
+las autoridades construir calzadas nuevas a través de zonas previamente,
+habitadas, podrían tener unas. cuantas calles más grandes que las atravie-|
+sen. Estas calles principales tienen 25 de anchura, ofreciendo sitio para,
+que los.carros se crucen, y disponen de aceras de.5' de ancho a cada lado.
+Multitudes: las calles de una ciudad suelen estar llenas de gente. En,
+la mayoría de los casos, no es necesario poner a. todos Jos plebeyos de 4
+_jnivel en el mapa cuando estalla una pelea en. h
+¿basta con que indiques qué casillas del mapa contienen multitudes. Si
+ven algo peligroso, las multitudes se moverán en SC
+por asalto en el momento de iniciativa 0. A
+Se necesitan 2 casillas de movimiento para entrar en una casi
+multitudes. Las multitudes proporcionan cobertura a cualquiera, permi-/
+tiendo una prueba de Esconderse y proporcionando un bonificador ala!
+CA y a las salvaciones de Reflejos. +
+Multitudes dirigidas: se necesita una prueba de Diplomacia de CD-150
+una prueba de Intimidar de CD 20 para convencer a una multitud para
+que se mueva en una dirección en particular, y ésta debe ser capaz de ver
+u oír al personaje que haga el intento, Se necesita una acción de asalto
+completo para hacer la prueba de Diplomacia, pero sólo una acción gra-
+_¿tuita para la prueba de Intimidar.__——————
+Si dos. o más personajes estánintentando dirigir a una multitud en direcciones distintas, realizan pruebas enfrentadas de Diplomacia e Intimidar para determinar a cuál escucha la multitud, que ignora a todos aquellos cuyo resultados de las pruebas no supere la CD.
+Por encima. y por debajo de las calles
+Los aventureros a menudo persiguen a figuras sombrías a través de la ciudad, y
+muchos PJs pasan algún tiempo siendo perseguidos por la guardia. Para cuando
+una persecución conduzca desde las calles de la ciudad hacia arriba o haciaabe-,
+jo, aquí tienes algunos trucos para hacer que las cosas sean emocionantes. ;
+Crítico. Incremento de distancia Dotación típica
+= Ae A
+_————Modificador nl
+más recientes) +2 acumulativo por error previo (máximo +10)...._——
+Jos más recientes, +1 acumulativo por error previo (máximo +5)

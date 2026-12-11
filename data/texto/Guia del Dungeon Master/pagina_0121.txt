@@ -1,0 +1,67 @@
+PNJ HECHICERO
+Puntuaciones de característica iniciales: Fue 8, Des 14, Con 13, Int
+Puntuaciones de característica incrementadas: 47, Car 16; 8”, Car
+| Ejemplo de PNJ hechicero de nivel 5.: kóbold Hch 5; VD 5; humanoi- |
+¡desprevenido 13; Atq base +2; Prs -2; Atq +3 cuerpo a cuerpo (1d4/x3, media |
+¡lanza) o +6 a distancia (1d6/19-20, ballesta ligera de gran calidad); Atq com- |
+¡pleto +3 cuerpo a cuerpo (1d4/x3, media lanza) o +6 a distancia (1d6/19-20,
+¿ballesta ligera de gran calidad); AE CE compartir conjuros, familiar serpiente víbora Menuda, sensibilidad a la luz, vinculo de empatía; AL CM; TS
+Habilidades y dotes: Artesanía (fabricación de trampas) +1, Avistar +3, Buscar
+¡+1, Concentración +4, Conocimiento de conjuros +3, Engañar +6, Esconder-
+¡se-t6, Escuchar +3, Oficio (minero) +3; Alerta, Dureza, Iniciativa mejorada. | y
+| Compartir conjuros (Sh): este hechicero puede hacer que cualquier con- 4.
+| juro que lance sobre sí mismo afecte también a su familiar, si en ese mo- |
+mento se encuentra a menos de 5”. El amo también es capaz de lanzar so- |
+bre su familiar un conjuro que tenga “tú” como objetivo.
+Familiar serpiente víbora Menuda: al amo de esta criatura obtiene un bonificador de +3 en las pruebas de Engañar. Si se encuentran a menos de 5'
+de distancia, también gana Alerta. El familiar utiliza las mejores salvaciones base de entre las suyas propias y las de su. amo, Las aptitudes y carac-
+|terísticas de la criatura se resumen a continuación.
+Familiar serpiente víbora Menuda: VD -; bestia mágica Menuda;
+TABLA 4-18: PN] HECHICERO
+Cuerpo Pts. habilidad/
+Nivel pg CA a cuerpo A distancia F/R/V Dotes
+CONJUROS CONOCIDOS POR NIVEL
+Nivel Conjuros Nivel  Conjuros
+Atq.completo +5 cuerpo a cuerpo (veneno, mordisco); Espacio/Alcan-|
+ce 2 1/2'/0; AE veneno; CE evasión mejorada, hablar con el amo, olfa-|
+to, transmitir conjuros de toque; AL CM; TS Fort +2, Ref +5, Vol +1;/
+Habilidades y dotes: Avistar +6, Equilibrio +11, Esconderse +15, Escuchar +6, Nadar +5, Trepar +11; Sutileza con un arma,
+Veneno (Ex): herida, Fortaleza CD 11, 1dé Con daño inicial y secundario.
+Evasión mejorada (Ex): cuando se ve afectada por un ataque que nor-,
+malmente permite un TS de Reflejos para sufrir la mitad de daño, esta,
+| criatura no sufre daño alguno si supera la salvación, y la mitad si la falla. |
+Olfato (Ex): puede percibir enemigos que se acercan, descubrir ad:
+versarios ocultos mediante el olfato, y rastrear gracias a este sentido.
+Sensibilidad a la luz (Ex): los kóbolds son sensibles a la luz y sufren un,
+penalizador de circunstancia de —1 en las tiradas de ataque al encontrarse!
+bajo una luz solar intensa o dentro del área de un conjuro de luz del día..
+|. Vínculo de empatía (Sb): este hechicero puede comunicarse telepáticamen-
+¿te con su familiar, si se encuentra a menos de 1 milla de distancia. El amo,
+comparte la misma conexión que tenga el familiar con un objeto o lugar.
+| Conjuros de hechicero conocidos (6/7/5; salvación CD 13 + nivel del con-
+'juro): 0: Atontar, leer magia, mano del mago, rayo de escarcha, sonido fantasma, ,
+toque de fatiga; 1; armadura de mago, causar miedo, dormir, proyectil mágico;
+2.2: contorno borroso, esfera flamigera. a |
+Pertenencias: brazaletes de armadura +1, media lanza de gran calidad, ba-,
+llesta ligera de gran calidad, 10 virotes, poción de acelerar, poción de contorno |
+borroso, poción de curar heridas moderadas, 2 rollos de pergamino de flecha,
+ácida de Melf, 2 rollos de pergamino de invisibilidad, 2 rollos de pergamino /
+¡de telaraña, daga. — NS
+Conjuros por día Equipo...
+5/4 cuerpo a cuerpo normal, a distancia dgc, 550 po
+6/5 como en 1." nivel, excepto 1.650 po
+6/6 como en 1." nivel, excepto 2.150 po
+6/7/4 brazaletes de armadura +1, cuerpo a cuerpo normal,
+a distancia dgc, 950 po |
+6/7/7/5 brazaletes +1, anillo de protección +1, cuerpo a cuerpo |
+normal, a distancia dgc, 3.900 po |
+6/7/7/7/4 brazaletes +2, anillo +1, cuerpo a cuerpo normal, 1
+a distancia dgc, 5.700 po ñ
+6/7/7/7/6/4 amuleto de armadura natural +1, brazaletes +2, anillo *
++1, cuerpo a cuerpo normal, a distancia dgc, 12.700 po
+6/8/7/7/7/6/3 amuleto +1, brazaletes +2, anillo-+2;cuerpo a cuerpo
+normal, a distancia dgc, capa de-carisma +2, 9.700 po
+6/8/7/7/7/7/4 amuleto +1, brazaletes +3, anillo +2, cuerpo a cuerpo
++1, a distancia dgc, capa +2, 9.300 po
+6/8/8/7/7/7/7/6/4 amuleto +2, brazaletes +4, anillo +2, cuerpo a cuerpo
+Nivel Conjuros Nivel Conjuros r

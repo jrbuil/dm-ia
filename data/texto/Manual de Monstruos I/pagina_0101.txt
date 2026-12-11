@@ -1,0 +1,91 @@
+Los elementales son encarnaciones de los elementos que com
+existencia. Son tan salvajes y peligrosos como las fuerzas qu
+engendrado.
+COMBATE
+Los elementales poseen aptitudes y tácticas de combate varia
+todos ellos poseen las mismas cualidades elementales.
+Elemental de agua Pequeño
+Elemental Pequeño (agua, extraplana:
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas), Nd 90'
+toque 11, desprevenido 17
+Ataque base/Presa:  +1/4
+Ataque: golpetazo +4 c/c (1d6+3)
+Ataque completo: golpetazo +4 c/c (1d6+3)
+Espacio/Alcance: S/5
+Ataques especiales: — empapar, maestría del agua, vorágine
+Cualidades especiales: rasgos de elemental, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +4, Ref +0, Vol +0
+Características: Fue 14, Des 10, Con 13,
+Habilidades: Avistar +3, Escuchar +2
+Dotes: Ataque poderoso
+Entorno: plano Elemental del agua
+Organización: solitario
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (normalmente)
+Avance: 3 DG (Pequeño)
+Ajuste de nivel: o
+Elemental de agua Enorme
+Elemental Enorme (agua, extraplanari
+Iniciativa: H
+Velocidad: 30' (6 casillas), Nd 120'
+toque 12, desprevenido 17
+Ataque base/Presa:  +12/+27
+Ataque: golpetazo +17 c/c (2d10+7)
+Ataque completo: 2 golpetazos +17 c/c (2d10+7)
+Espacio/Alcance: 15/15
+Ataques especiales: — empapar, maestría del agua, vorágine
+Cualidades especiales: rasgos de elemental, RD 5/-, visión en
+la oscuridad hasta 60'
+Salvaciones: Fort +15, Ref +9, Vol +7
+Características: Fue 24, Des 18, Con 21,
+Habilidades: Avistar +12, Escuchar +11
+Dotes: Alerta, Ataque poderoso, Embestida
+mejorada, Gran hendedura, Hendedura,
+Voluntad de hierro
+Entorno: plano Elemental del agua
+Organización: solitario
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: neutral (normalmente)
+Avance: 17-20 (Enorme)
+Ajuste de nivel: o.
+ELEMENTAL DE AGUA
+TAL
+ponen la Un torbellino de agua gira sobre el suelo, aunque nunca parece que vaya a des-.
+> los han hacerse o perder su forma. Sus ondas caen como una cascada, precipitándose.
+alrededor de un remolino central con figura humanoide, con apéndices acuáticos que golpean con la fuerza de un temporal oceánico.
+das, pero Un elemental de agua puede ser tan feroz y poderoso como un mar
+revuelto,
+Elemental de agua Mediano Elemental de agua Grande
+io) Elemental Mediano (agua, extraplanario) Elemental Grande (agua, extraplanario)
+desprevenido 18 11, desprevenido 18
+empapar, maestría del agua, vorágine empapar, maestría del agua, vorágine
+rasgos de elemental, visión en la oscuridad rasgos de elemental, RD 5/-., visión en la
+hasta 60' oscuridad hasta 60'
+Avistar +4, Escuchar +3 Avistar +6, Escuchar +5
+Ataque poderoso, Hendedura Ataque poderoso, Gran hendedura,
+Hendedura
+plano Elemental del agua plano Elemental del agua
+solitario solitario
+ninguno ninguno
+neutral (normalmente) neutral (normalmente)
+5-7 DG (Mediano) 9-15 DG (Grande)
+Elemental de agua mayor Elemental de agua anciano
+>) Elemental Enorme (agua, extraplanario) Elemental Enorme (agua, extraplanario)
+toque 13, desprevenido 17 14, desprevenido 17
+empapar, maestría del agua, vorágine empapar, maestría del agua, vorágine
+rasgos de elemental, RD 10/-,, visión en rasgos de elemental, RD 10/- visión en la
+la oscuridad hasta 60' oscuridad hasta 60'
+Avistar +14, Escuchar +14 Avistar +29, Escuchar +29
+Alerta, Ataque poderoso, Embestida Alerta, Ataque poderoso, Crítico mejorado
+mejorada, Gran hendedura, Hendedura, (golpetazo), Embestida mejorada, Gran
+Reflejos rápidos, Romper arma mejorado, hendedura, Hendedura, Reflejos rápidos,
+Voluntad de hierro Romper arma mejorado, Voluntad de hierro
+plano Elemental del agua plano Elemental del agua
+solitario solitario
+ninguno ninguno
+neutral (normalmente) neutral (normalmente)

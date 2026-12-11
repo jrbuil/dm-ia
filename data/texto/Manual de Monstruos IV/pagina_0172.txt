@@ -1,0 +1,116 @@
+Los gritos y gemidos que lleváis oyendo algún tiempo parecen provenir
+de la piedra bajo vuestros pies. De pronto, una forma grisácea emerge
+del suelo. Su musculosa silueta parece sólida y fuerte, pero su cabeza
+sin rasgos definidos está rodeada por muchos rostros fantasmales.
+Cuando lanza uno de sus grandes puños contra vosotros, una de las
+caras trepa por su brazo.
+ROBARROSTROS VD 6
+Muerto viviente Mediano siempre NM
+Inic +2; Sentidos visión en la oscuridad 60”, sentido de la
+vibración 60; Avistar +15, Escuchar +15
+Idiomas comprende las órdenes de su creador
+Aura lamento pavoroso (60”)
+CA 19, toque 12, desprevenido 17; Esquiva, Movilidad (+2 Des, +7
+natural)
+Inmune inmunidades de muerto viviente
+Vel 30' (6 casillas); Ataque elástico, atravesar la tierra
+C/C 2 golpetazos +10 cada uno (1d8+4 más posesión aturdidora)
+Espacio 5'; Alcance 5'
+Atq base +5; Prs +9
+Opciones de ataque posesión aturdidora
+Acciones especiales robar rostro
+Características Fue 18, Des 15, Con -, Int 7, Sab 13, Car 14
+CE rasgos de muerto viviente
+Dotes Ataque elástico, Esquiva, Movilidad, Soltura con un arma
+(golpetazo)
+Habilidades Avistar +5, Escuchar +15
+Avance —
+Lamento pavoroso (Sb): los rostros que levitan alrededor de la
+cabeza de un robarrostros gimen y aúllan sin cesar. Este ruido
+se puede oír a través de tierra y piedra con tanta facilidad
+como a través del aire. Un robarrostros no puede detener
+estos lamentos. Cualquier criatura que los oiga y esté a 60' o
+menos de un robarrostros quedará estremecida de inmediato.
+Se trata de un efecto de miedo, enajenador y sónico.
+Atravesar la tierra (Ex): un robarrostros puede moverse a través
+piedra y tierra, pero no metales, con tanta facilidad como un
+pez nada en el agua. Su excavación no deja túnel ni hoyos, ni
+crea ondulaciones en la superficie ni ningún otro signo de su
+avance (aunque sí se podrá escuchar su lamento pavoroso).
+Posesión aturdidora (Sb): una criatura con Inteligencia 3 o superior,
+que sea alcanzada por el golpetazo de un robarrostros, deberá
+superar un TS de Voluntad contra CD 17 o quedar aturdida
+durante 1 asalto. La CD del TS se basa en Carisma.
+Mientras la víctima esté aturdida, su cara adoptará los
+rasgos de una de las víctimas anteriores del robarrostros
+y gritará pidiendo ayuda en alguno de los idiomas que
+conociese en vida. Cuando termine el efecto, el rostro
+fantasmal volverá al robarrostros.
+Robar rostro (Sb): si el ataque de golpetazo de un robarrostros
+mata a una criatura con Inteligencia 3 o superior, o si el
+robarrostros toca el cuerpo de tal criatura a menos de
+24 horas de su muerte, podrá robar su cara como acción
+inmediata. Esta acción borrará físicamente cualquier rasgo
+distintivo de la faz del fallecido, incluida la estructura ósea, la
+boca y los dientes, dejando sólo una superficie de piel lisa y
+suave. Los intentos por emplear hablar con los muertos con la
+víctima de uno de estos ataques fracasarán.
+Esta profanación del cadáver también atrapará el alma de la
+víctima en el cuerpo del robarrostros, que se convertirá en una
+de las gimientes caras que orbitan alrededor de su cabeza. El
+alma no podrá alcanzar el más allá, pero tampoco convertirse
+en un muerto viviente; el cuerpo físico tampoco podrá ser
+revivido ni resucitado. Sólo la destrucción del robarrostros
+podrá devolverle la cara al cadáver y liberar su alma.
+Durante un día tras haber robado un rostro, el semblante sin
+rasgos del robarrostros adoptará los de su víctima, de la misma
+forma que ocurre con una criatura afectada por su posesión
+aturdidora. Este efecto terminará antes si el robarrostros emplea
+su aptitud para atravesar la tierra, cosa que será reacio a hacer a
+menos que crea que le servirá para robar otro rostro ese día.
+Si un robarrostros ha sustraído la cara de una criatura
+matándola y resulta destruido antes de que hayan pasado
+24 horas, su víctima volverá a la vida (estable, con O pg) si
+su cuerpo sigue básicamente intacto. Su rostro también
+regresará. Esta vuelta a la vida no conlleva ninguna pérdida de
+nivel ni consunción de característica.
+Un robarrostros se alza cuando un lanzador de conjuros crea un
+ser muerto viviente a partir del cuerpo de un doppelgánguer, u
+otra criatura capaz de asumir el rostro de otro. Torturados por su
+incapacidad para seguir imitando otras formas, los robarrostros
+despojan las caras de sus víctimas o de otros muertos recientes,
+atrapando sus almas al profanar sus cuerpos.
+ESTRATEGIAS Y TÁCTICAS
+Un robarrostros suele atacar desde debajo del suelo, empleando
+Ataque elástico para atravesar la tierra hasta los pies de su enemigo,
+atacarlo y luego volver a desaparecer bajo el suelo. Cuando aturda a
+una criatura, el robarrostros saldrá a la superficie para realizar un
+ataque completo, con la esperanza de mantenerla paralizada, matarla
+y quedarse con su cara (literalmente). En cuanto logre hacerse con
+un rostro nuevo, las ansias del robarrostros lo llevarán a huir a pie
+para poder conservar la cara de su víctima durante todo el día.
+Los lanzadores de conjuros malignos emplean a estas criaturas como guardianes, usando su lamento pavoroso para crear
+ambiente y como una especie de sistema de alarma. Si el lamento
+se desplaza significa que el robarrostros está atacando a alguien,
+por lo que su amo podrá tomar las medidas pertinentes. Cuando
+viajen junto a su creación, estos lanzadores de conjuros emplearán un conjuro de silencio sobre el robarrostros para suprimir el
+sonido de los lamentos, sobre todo si desean pasar desapercibidos
+o no son inmunes al miedo.
+“Una vez creé un robarrostros. Grave error”.
+—Orthal el Negro, nigromante humano
+ENCUENTRO DE EJEMPLO
+Un robarrostros suele acompañar al lanzador de conjuros que lo
+creó, quizá junto a algún otro lacayo muerto viviente.
+Un robarrostros sin alguien que lo controle podría hallarse en
+compañía de otros muertos vivientes incorporales, atraídos por
+sus lamentos. Aunque el robarrostros no se comunica con otros
+muertos vivientes, no le molestará que lo sigan y cooperará con
+ellos a la hora de atacar a los vivos.
+Guardaespaldas (NE 14): un mago liche de nivel 11 (MM,
+página 180) emplea a dos robarrostros y dos bodak como guardaespaldas. Los robarrostros atacarán a sus enemigos para aturdirlos
+y evitar que se acerquen al liche, mientras que los bodak permanecerán al lado de su amo y dejarán que su mirada letal haga el
+trabajo. El liche lanzará su magia tras la cobertura de los bodak.
+ECOLOGÍA
+Como seres muertos vivientes que se alimentan únicamente de vida
+inteligente, los robarrostros no contribuyen en absoluto a la ecología
+de un área. Aún así, tienen un fuerte impacto en la región. Un roba-

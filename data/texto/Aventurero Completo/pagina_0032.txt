@@ -1,0 +1,91 @@
+tiene una duración de 1 hora por nivel de clase o hasta que
+revierta a su forma original. Los niveles de la clase de prestigio cambiante dagaconjuro se apilan con los de druida para
+edeserminar da diración. máxima de.la antirud fnrma.salyaje.
+pero no para otros propósitos (como el tamaño y el tipo de
+criatura en la que se puede transforman).
+Además, obtiene un uso diario adicional de su aptitud de
+forma salvaje a 1", 52 y 10% nivel.
+A 22 nivel, es capaz de usar esta aptitud para adoptar la
+forma de un animal Menudo y a 4:, la de uno Grande.
+a partir del 22 nivel, un
+cambiante dagaconjuro obtiene nuevos conjuros diarios
+Conjuros diarios/conocido:
+(y conjuros conocidos, de ser aplicable) como si también
+hubiese adquirido un nivel en una clase lanzadora de conjuros
+divinos a la que perteneciera antes de añadir la de prestigio.
+Sin embargo, no obtiene ningún otro de los beneficios que
+hubiese conseguido un personaje de aquella clase. Si tiene
+más de una de éstas antes de convertirse en cambiante dagaconjuro, debe decidira cuál de ellas añade el nuevo nivel para
+determinar los conjuros diarios y los conocidos.
+Garras como dagas: cuando un cambiante dagaconjuro
+$ de 29nivel o superior utiliza forma salvaje, añade a los ataques
+S naturales de su nueva forma cualquier propiedad mágica que
+X tuvieran las dagas que empuñaba en cada mano, La magia de
+3 cada una de las dagas afecta únicamente a los ataques naturales
+53 realizados con el miembro correspondiente en su forma animal,
+3 noatodossusataques. Por ejemplo, un cambiante dagaconjuro
+É — de2*nivel que empuña una daga flamígera +1 en una mano y  É
+una daga afilada +2 en la otra se transforma en un leopardo. Las Í
+dagas afectan a los ataques de garra de su nueva forma de la
+siguiente mane
+de ataque y de daño, así como la aptitud especial de flamígera,
+y la otra uno de +2 las tiradas de ataque y de daño y la aptitud
+especial de afilada. Si la forma que asume no tiene ataques de
+garra o golpetazo con un miembro que se corresponda con las
+extremidades naturales del cambiante, esta aptitud no tiene
+efecto. Los bonificadores proporcionados por esta aptitud
+una obtiene un bonificador de +1 alas tiradas
+duran mientras la forma salvaje esté en efecto. Cuando utiliza
+esta aptitud, sus armas naturales en forma animal superan la
+RD exactamente como lo harían las dagas que esté empuñando
+cuando se transforma. Siguiendo con el ejemplo anterior, el
+cambiante sería capaz de superar la RD de un enemigo como
+sisus dos armas naturales fueran mágicas.
+Ataque furtivo (Ex): comenzando a 3:* nivel, un cambiante dagaconjuro inflige 1d6 puntos de daño adicional
+cuando flanquea a un oponente o siempre que su objetivo no
+puede beneficiarse de su bonificador de Destreza. Este daño
+adicional se aplica a los ataques a distancia si el objetivo se
+encuentra a 30' o menos y se incrementa a 2d6 puntos en el 6?
+nivel y a 3d6 en el 10. Consulta el rasgo de la clase de pícaro,
+pág. 57 del Manual del jugador. Si un cambiante dagaconjuro
+consigue un bonificador de ataque furtivo de otra fuent
+(como teniendo niveles de pícaro), los bonificadores al dañ
+se apilan.
+-FormasalyaierónidalEx! desde.el 7?nivel.un cambian
+dagaconjuro puede utilizar su aptitud de forma salvaje como
+una acción de movimiento en vez de una estándar.
+Forma salvaje mejorada (Sh): a partir del 8? nivel, un
+cambiante dagaconjuro puede conservar las mejoras físicas
+proporcionadas por su equipo incluso en forma salvaje. Siempre que utilice esta aptitud, conserva todos los bonificadores
+de mejora a Fuerza, Destreza o Constitución facilitados por
+cualquier equipo que lleve puesto, incluso si normalmente
+no pudiera llevar éste en su nueva forma.
+Ráfaga de dagaconjuros (Ex): a 10?nivel, un cambiante
+dagaconjuro puede combinar el lanzamiento de conjuros con
+una ráfaga de ataques de daga. Cuando utiliza esta aptitud,
+puede apresurar un conjuro como parte de un ataque completo con sus dagas. Esto no influye en el nivel efectivo del
+conjuro. Para ello, debe tener al menos un ataque cuerpo a
+cuerpo en cualquier asalto en el que utilice esta aptitud, y no
+puede llevar a cabo ninguno con nada que no sea una daga
+(aunque si un conjuro lanzado junto con esta aptitud requiere
+una tirada de ataque, puede realizar el de éste).
+Un cambiante dagaconjuro puede utilizar esta aptitud un
+número de veces al día igual a su bonificador de Destreza
+(mínimo 1).
+.JEMPLO DE CAMBIANTE
+JAGACONJURO
+Zaadi Akanthas: humana Drd 5/Pcr 1/Cdj 4; VD 10; humanoide Mediano; DG 5d8 más sd6; pg 43; Inic +2; Vel 30; CA
+15, toque 12, desprevenida 13; Atq base +6; Pre +7; Atq +9 c/c
+AE ataque furtivo +2d6, conjuros, dagaconjurar, garras como
+dagas; CE beneficios del compañero animal, compañero animal
+(guepardo), empatía salvaje +8 (+4 bestias mágicas), encontrar
+trampas, forma salvaje 2/día, pisada sin rastro, resistir la atracción de la naturaleza, zancada forestal; AL CN; TS Fort +5, Ref
+Habilidades y dotes: Avistar +7, Concentración +8, Esconderse +4, Escuchar +7, Moverse sigilosamente +4, Piruetas
++6, Saber (Naturaleza) +9, Sanar +7, Supervivencia +11 (+13
+en terreno natural), Trato con animales +7; Ataque elástico,
+Combate con dos armas, Esquiva, Movilidad, Soltura con un
+arma (daga).
+Idiomas: común; druídico.
+Ataque furtivo (Ex): Zaadi inflige 3d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Des-

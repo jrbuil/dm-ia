@@ -1,0 +1,110 @@
+Fata Menuda
+Dado de golpe: 1d6+2 (5 pg)
+Iniciativa: +9
+Velocidad: 15' (3 casillas), VI 60' (buena)
+CA: 17 (tamaño +2, Destreza +5), toque 17, despreveni:
+Ataque base/Presa: +0/-12
+Ataque completo: daga +7 c/c (1d2-4/19-20)
+Frente/Alcance: 2 1/2/0'
+Ataques especiales: canciones de sueño
+Cualidades especiales: RD S5/hierro frío, visión en l:
+penumbra
+Tiros de salvación: Fort +2, Ref +7, Vol +2
+Características: Fue 3, Des 20, Con 15, Int 15, Sab 10,
+Habilidades: Artesanía (arreglos florales) +6, Avistar
+Escapismo +9, Esconderse +17, Escuchar +4, Movers
+sigilosamente +9, Piruetas +9, Saber (naturaleza) +6
+Dotes: Iniciativa mejorada, Sutileza con un arma?
+Entorno: bosques templados
+Organización: solitario, pareja, ramillete (3-6) o jardía
+más 2-6 espinos)
+Valor de desafío: 1
+Tesoro: estándar
+Alineamiento: normalmente neutral bueno
+Avance: 2-3 DG (Menudo)
+Ajuste de nivel: +2 (allegado)
+Delante de ti hay un pequeño grupo de diminutas
+humanoides vestidas con trajes hechos con hojas, flo
+el aire gracias a sus alas similares a pétalos. Su piel «
+maravillosos hace que uno piense que
+las flores han cobrado vida.
+Cantan una dulce y
+deliciosa canción.
+Estas diminutas fatas
+suelen actuar como sirvientes, mensajeros o
+criados para fatas más
+grandes o prestigiosas,
+incluyendo dríadas y
+duendes. Cuando no
+se encuentran al servicio de otra fata suelen
+reunirse cerca de
+alguna criatura vegetal
+más poderosa (como un
+ent) para protegerse.
+Aunque los que no A
+son fatas pueden conside- Ni
+rar a los pétalos como incordios traviesos, los pétalos saben que sólo están hacienda
+lo que es correcto y adecuado. Cada viajero y aventurero
+el beneficio de un sueño reparador. Todos deberían le
+refrescados y rodeados de belleza.
+Como medio para llevar a cabo esta filosofía, los
+cantan a los viajeros para que se duerman. Entonces «
+armadura, las armas y el equipo de sus víctimas, colc
+cerca (los pétalos nunca roban nada; para un pétalo, hace
+una acción mala). Una vez que han despojado a un viaje
+equipo, visten al individuo con ropas hechas con hojas
+ALO adornándole con maravillosas guirnaldas. A continuación los
+pétalos abandonan a su víctima, para que se despierte refrescada
+y en un entorno idílico.
+Aunque las acciones de los pétalos pueden ser inocentes, los
+aventureros pueden darse cuenta de que el peligro real*ho se
+lo 12 encuentra en los propios pétalos, sino en las criaturas peligrosas
+que pueden habitar la zona. Los depredadores y los carentes de
+escrúpulos se alegran bastante de la oportunidad que les proporcionan los pétalos.
+El color de la piel de un pétalo se parece el color de ina flor,
+abarcando desde los colores pastel pálido hasta los amarillos o
+' rojos vibrantes. En lugar de pelo en su cabeza, tienen flores. Estas
+suelen tener una coloración o un tono distinto que el color de la
+piel. A menudo, las flores tienen diferentes matices, a veces con
+Car18 puntas o centros más pálidos, a veces con motas o franjas. Sus alas
++4, tienen los mismos tonos y dibujos que sus flores. Un pétalo típico
+e mide 1 1/2' de altura y pesa 3 lb.
+Los pétalos hablan silvano y común.
+COMBATE
+1 (7-10 Los pétalos utilizan sus canciones de sueño desde lejos para
+hacer dormir a los viajeros. Evitan el combate cerrado.
+Canciones de sueño (Sb): los pétalos pueden cantar dos tipos
+de canciones que no causan daño pero pueden inducir a una
+criatura a un estado de relajación o sueño.
+Nana: cualquier criatura a menos de 20' que falle un TS de
+Voluntad CD 14 queda afectada como si estuviese bajo los efectos
+del conjuro nana. Una criatura que realice con éxito su TS no
+criaturas puede volver a ser afectada durante 24 horas por la nana de ese
+tando en pétalo. La CD de la salvación se basa en el Carisma.
+le colores Sueño: esta canción requiere 2 o más pétalos distintos, que no
+estén separados a más de 100' de distancia,
+para qué canten al unísono. Cualquier criatura a menos de 100' de
+cualquiera de los pétalos
+cantantes que esté escuchando la canción debe
+realizar con éxito un TS
+de Voluntad CD 14 o
+quedará afectado como si
+estuviese bajo el efecto de
+un conjuro de sueño. Los
+pétalos adicionales que se
+encuentren a menos de
+100' del objetivo pueden
+unir sus voces a la canción, aumentando e
+incrementando la CD
+, de la salvación en 1 por
+Pétalo Leza
+cada cantante adicional.
+) Una criatura que tenga éxito en su TS puede volver a ser
+necesita afectada durante 24 horas por la canción de sueño. La CD de la
+vantarse salvación se basa en el Carisma.
+pétalos LOS PÉTALOS EN EBERRON
+juitan la Lospétalos habitan los bosques silvanos y los campos de flores de
+cándolo  Aundair. Allí, van más allá de su papel tradicional de bondadosos
+rlo sería duendes que procuran el descanso. Defienden activamente sus
+ro de su tierras virginales contra el mal invasor, utilizando sus canciones
+y flores, de sueño como herramientas ofensivas.

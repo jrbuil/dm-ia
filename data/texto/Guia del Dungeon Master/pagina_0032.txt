@@ -1,0 +1,121 @@
+TABLA 2-5: CLASES DE DIFICULTAD DE EJEMPLO
+CD Ejemplo
+-10. Oír el fragor de una batalla
+0. Seguir el rastro en el barro de 10 gigantes de las colinas
+5 Trepar por una cuerda con nudos
+5 Ofruna conversación tras la puerta
+10. Correr o cargar por unas escaleras empinadas
+10. Seguir el rastro de 15 orcos en terreno firme
+10. Revolver un cofre lleno de trastos y encontrar un mapa
+10... Hacer un buen nudo
+0. Enterarse de los últimos rumores
+11 Evitar.que un lobo te derribe con el cuerpo
+2 Calcular el valor de un collar de plata
+3 Resistir el conjuro orden imperiosa
+3 Echarabajo de un empujón una puerta normal de madera
+5 Estabilizar a un amigo moribundo
+5. Convertir en amistosa a gente indiferente
+5 Saltar 10' (con carrerilla)
+15 Derribar a un enemigo
+5" Hacer tragar una mentirijilla a un guardia espabilado
+6 Identificar un conjuro de 1.* nivel en el momento de lanzarlo
+P — Resistir la mirada dominadora de un vampiro de 10.* nivel
+18 — Echarabajo una buena puerta de madera
+8 Lanzar una bola de fuego mientras te disparan una flecha
+,20.  Percibir una puerta secreta típica
+20. Percibir un sensor de escudriñamiento
+20 Percibir que hay una criatura invisible moviéndose cerca
+20. Forzar una cerradura muy sencilla
+20. Descubrir qué clase de crímenes ha cometido. la hija del barón
+20. Evitar caer en una trampa de foso
+20 Andar por la cuerda floja
+21 Criar a un cachorro de lobo terrible
+21 Sobrepasar furtivamente a un felino del infierno que se encuentra a 50'
+227 Escapar de las garras de un oso lechuza
+23"  Agarrar la lanza de un guardia y arrebatársela
+24 Resistir el conjuro lamento de la banshee
+24% Disparar a un guardia con armadura desde una saetera
+25  Percatarse de que algo va mal con.un amigo bajo
+el control de un vampiro
+25 Convencer al dragón que te ha capturado de que
+dejarte ir sería una buena idea
+25 Descubrir quién.es el poder tras el trono gracias
+alos habitantes de la ciudad
+26 Saltar sobre la cabeza de un orco (con carrerilla)
+28 Desactivar un glifo custodio
+28 Echar abajo una puerta de hierro
+29 Amansar a un oso lechuza hostil
+30 Percibir una puerta secreta bien escondida
+30 Trepar con prisa por una resbaladiza pared de ladrillos
+30 Forzar una cerradura de calidad
+43 Seguir el rastro sobre rocas de un.trasgo que pasó hace
+una semana, habiendo nevado el día anterior
+' Este número es en realidad el resultado medio de la tirada del oponente e
+prueba enfrentada, más que un número fijo.
+lla CD final podría ser mayor o menor dependiendo del lanzador.o del :
+emplea la aptitud.
+Este valor. es la CA.del objetivo. con ajustes.
+CD: el número necesario para tener éxito.
+Ejemplo: ejemplo de una tarea con esa CD.
+Tirada (característica clave): la tirada que hace el personaje; normalmente es ¡
+Tirada (carac. clave) Quién podría hacerlo
+Escuchar (Sab) Una persona corriente al otro lado de una pared de piedra
+Buscar (Int) El tonto del pueblo silbando y moviéndose a
+toda velocidad en medio de la noche
+Trepar (Fue) Un humano normal, llevando un saco de 75 lb.
+Escuchar (Sab) Un sabio despistado y ensimismado
+Equilibrio (Des) Un pícaro de primer nivel
+Buscar (Int) Un plebeyo de primer nivel
+Buscar (Int) Un plebeyo de primer nivel
+Uso de cuerdas (Des) Un plebeyo de primer nivel
+Reunir información(Car) Un plebeyo de primer nivel
+— (Fue o Des) Un plebeyo de primer nivel
+Tasación (Int) Un pícaro de primer nivel
+Salvación de Voluntad (Sab) Un mago de primer nivel. o.un guerrero de bajo nivel
+— (Fue) Un guerrero
+Sanar (Sab) Un clérigo de primer nivel
+Diplomacia (Car) Un paladín de primer nivel
+Saltar (Fue) Un guerrero de primer nivel
+Piruetas (Des) Un monje de nivel bajo
+Engañar (Car) Un pícaro de primer nivel
+Conocimiento de conjuros(Int) Un mago (pero no alguien no entrenado en conjuros).
+Salvación de Voluntad (Sab) Un monje de nivel bajo o un guerrero de nivel alto
+— (Fue) Un semiorco bárbaro furibundo
+Concentración (Con) Un mago de nivel bajo
+Buscar (Int) Un astuto semielfo pícaro de primer nivel
+Escudriñar (Int) Un mago de nivel bajo. (y sólo alguien con Int 12 o más)
+Avistar (Sab) Un explorador de nivel bajo
+Abrir cerraduras (Des) Un mediano con gran Destreza, pícaro de primer nivel
+(pero no alguien no entrenado en Abrir cerraduras)
+Reunir información (Car) Un bardo de nivel bajo
+Salvación de Reflejos (Des) Un pícaro de nivel medio o un paladín de nivel alto
+Equilibrio (Des) Un pícaro de nivel bajo
+Trato con animales (Car) Un explorador de nivel medio
+Moverse sigilosamente (Des) Un pícaro de nivel bajo
+Escapismo (Des) Un pícaro de nivel bajo
+Ataque cuerpo a cuerpo (Fue) Un guerrero de nivel medio
+Salvación de Fortaleza (Con) Un guerrero de nivel alto
+Ataque a distancia (Des) Un guerrero de nivel alto
+Averiguar intenciones (Sab) Un pícaro de nivel medio
+Diplomacia (Car) Un bardo de nivel alto
+Reunir información (Car) Un bardo de nivel alto
+Saltar (Fue) Un explorador de nivel 20 con armadura ligera o un
+bárbaro de nivel medio con armadura ligera (en
+realidad sólo necesitará 22 porque su velocidad es o]
+Inutilizar mecanismo (Int) Un pícaro de nivel alto (pero.no alguien de una clase
+distinta a ésta)
+— (Fue) Un gigante del fuego
+Empatía salvaje (Car) Un druida de nivel alto (sólo druidas o exploradores)
+Buscar (Int) Un pícaro de nivel alto
+Trepar (Fue) Un bárbaro de nivel alto
+Abrir cerraduras (Des) Un pícaro de nivel alto
+Supervivencia (Sab) Un explorador de nivel 20 que ha maximizado su habilidad
+de Supervivencia y ha luchado contra trasgoides teniéndolos
+como enemigos predilectos desde primer nivel
+n la prueba de habilidad, aunque algunas veces es un TS, una prueba de caracteirística,. o incluso.una tirada de ataque. La característica que modifica la prueba,
+que se encuentra entre paréntesis. Un“—” implica.que la prueba es de caracterís-;
+tica y no son aplicables rangos de habilidad, salvaciones base. o ataques base.
+Quién podría hacerlo: personaje de ejemplo que contaría. con una probabilidad
+¡del 50% de tener éxito. Cuando este apartado nombra a un personaje por su
+iclase, supón que cuenta con la habilidad en cuestión (otros personajes
+una; podrán tener mejores o peores probabilidades de éxito).

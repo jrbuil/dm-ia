@@ -1,0 +1,94 @@
+replegarse, sentido de las trampas +2, sentido de las trampas
+enequipo +1, visión en la penumbra; AL LN; TS Fort +5, Ref
+413; Vol +8 (+10 contra encantamientos); Fue 14, Des 18, Con
+Habilidades y dotes: Abrir cerraduras +17, Avistar +18, Buscar
++15, Esconderse +17, Escuchar +18, Inutilizar mecanismo
++13, Moverse sigilosamente +17, Trepar +15; Alerta, Inic
+tiva mejorada, Soltura con un arma (daga), Sutileza con las
+armas.
+Idiomas: común, elfo.
+Ataque furtivo (Ex): Raelia inflige 4dó puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Desreza. Este daño adicional se aplica a los ataques a distancia
+siel objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+'nosonvulnerables a éste. Raelia puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Encontrar trampas (Ex): Raelia puede encontrar, desar-
+'maro desactivar trampas con una CD de 20 0 superior, Puede
+utilizarla habilidad de Buscar para localizar trampas mágicas
+yla de Inutilizar mecanismo para desactivarlas (CD de 25 +
+¿lnivel del conjuro utilizado para crearlas). Si su resultado
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+odesarmarla.
+Esquiva asombrosa (Ex): Raelia conserva su bonificador
+de Destreza a la CA incluso aunque la cojan desprevenida o
+seratacada por un enemigo invisible (a pesar de ello, seguirá
+perdiéndolo en el caso de quedar inmovilizada).
+Evasión (Ex): de verse sometida a un ataque que normalmente permite un TS de Reflejos para medio daño, Raelia no
+sufre ninguno si realiza la salvación con éxito.
+Infiltración en equipo (Ex): Raelia puede estudiar una
+zona pequeña (por lo general de hasta 10' cuadrados, como una
+entrada o un puesto de guardia) como paso previo ainfiltrarse
+enella. Si pasa 1 hora observando la zona desde una distancia
+nosuperior a 60) gana un bonificador de capacidad de +2 a las
+pruebas de Abrir cerraduras, Buscar, Equilibrio, Esconderse,
+Inutilizar mecanismo, Moverse sigilosamente, Piruetas y
+Trepar que realice en esa zona durante las siguientes 24 horas.
+“odos los aliados que se encuentren a 30' o menos de Raelia
+obtienen el mismo bonificador en esa zona (no es necesario
+quelos aliados estén presentes mientras ella la estudia).
+Pisada sin rastro (Ex): Raelia no deja huella cuando
+se mueve por entornos naturales, por lo que no puede ser
+rastreada.
+Postura estable (Ex): a Raelia no se la considera desprevenida esté en equilibrio o escalando y suma +3 a las pruebas
+de Equilibrio o Trepar para permanecer en el sitio cuando
+sufra daño.
+Rasgos de elfo: los elfos poseen inmunidad a los conjuros
+y efectos mágicos de dormir. Cuando un elfo pase a 5'o menos
+de una puerta secreta u oculta, tendrá derecho a una prueba
+de Buscar para advertir su presencia como si la estuviera
+buscando activamente.
+Replegarse (Ex): Raelia gana un bonificador de esquiva
+de +4a la CA en cualquier asalto durante el que no haga nada
+excepto moverse. Puede conceder esta aptitud a un aliado
+que se halle a 30' o menos como una acción rápida. Tiene una
+duración de 1 asalto.
+Sentido de las trampas en equipo (Ex): Raclia tiene
+un bonificador de +1 a las salvaciones de Reflejos realizadas
+para evitar trampas y uno de esquiva de +1 a la CA contra los
+ataques realizados por éstas. Todos los aliados que se hallen
+a 30” o menos de ella también ganan estos bonificadores
+(incluso si ya tienen sentido de las trampas procedente de
+otro rasgo de clase).
+Posesiones: armadura de cuero tachonado +2, anillo de protección
++1, rodela +2, daga +1, daga de plata +1, capa de resistencia +1.
+INQUISIDOR AZOTE
+_DE SOMBRAS (laz)
+Ataviados con armadura de blanco hueso y coronados con su
+justa convicción, los inquisidores azote de sombras luchan
+incesantemente contra el mal en cualquier forma que adopte.
+Todos ellos pertenecen a una cofradía de caballeros religiosos llamada la Orden de la iluminación (ver pág. 182). La
+orden es partidaria del ataque sin piedad contra el mal, y sus
+miembros se entrenan para detectar y destruir a criaturas e
+individuos malignos. Lleno de fervor, un inquisidor conoce
+tan sólo una solución a una infestación del mal: la espada.
+Las llamas purificadoras y el limpio corte de un filo sagrado
+son sus herramientas.
+Junto con sus camaradas (tal y como los miembros de la
+orden se denominan los unos a los otros) los acechadores
+azote de sombras, los inquisidores encuentran y confrontan
+al mal allá donde se esconda. No obstante, a diferencia de los
+acechadores, ellos ponen énfasis en la purga del mal en lugar
+de en encontrarlo. Su celo implacable y la abrumadora creencia que tienen en su propia rectitud les permiten extirpar
+el mal limpiamente, incluso a costa de las vidas de algunas
+criaturas benignas, sin la duda moral que podría plagar a
+otros caballeros. La Orden de la iluminación expone que es
+mejor sacrificar un pueblo que oculta a un poderoso demonio
+que arriesgarse a dejarle escapar o a que el mal se extienda.
+Si bien los inquisidores permanecen consagrados a la causa
+del bien, esta convicción les permite usar sus aptitudes contra
+enemigos sin reparar en su alineamiento.

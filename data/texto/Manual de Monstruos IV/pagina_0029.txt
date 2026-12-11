@@ -1,0 +1,110 @@
+Gracia elemental (Sb): un discípulo del holocausto gana un
+bonificador a sus TS igual a su bonificador de Carisma, ya
+incluido en las estadísticas anteriores.
+Un discípulo del holocausto es un avatar elemental creado por
+Imix, príncipe de los elementales de fuego malignos. Esta temible
+criatura impregna el área que la rodea con un calor asfixiante.
+Estrategias y tácticas
+Los discípulos del holocausto se deleitan causando miseria y
+destrucción con sus ardientes llamas, y emplean su considerable
+inteligencia únicamente con tal fin. En batalla, un discípulo hará
+gala de tácticas brillantes para abrasar a sus enemigos minimizando los riesgos para su integridad; por ejemplo, puede volar
+sobre sus rivales y lanzarles una lluvia de fuego. Prefiere cooperar
+con gigantes de fuego o dragones rojos, confiando en que estas
+poderosas criaturas se trabarán con sus enemigos en combate
+cuerpo a cuerpo, mientras él será libre de inundar toda la zona
+con incendios indiscriminados.
+Las llamas de un discípulo del holocausto afectan alas criaturas
+lejanas tanto como a las cercanas. Puede lanzar proyectiles ígneos
+auna distancia de 200,0 anegar la zona circundante en una oleada
+de llamas. Además, el aire a su alrededor está caliente en extremo,
+lo cual puede agotar la resistencia del guerrero más aguerrido en
+un instante.
+Encuentro de ejemplo
+Los discípulos del holocausto suelen asociarse con gigantes de
+fuego. Mientras éstos se lanzan la combate cerrado,
+se quedan atrás y ofrecen apoyo a distancia.
+NE 16: cuatro gigantes de fuego protegen a un discípulo del
+holocausto, que lidera una incursión para destruir los pueblos
+y villas de los humanos. Cuando los gigantes se traben con un
+enemigo, el discípulo lanzará una oleada de llamas sobre el combate. Después volará sobre el campo de batalla para atacar con sus
+proyectiles ígneos.
+los discípulos
+Ecología
+Los discípulos del holocausto son seres antinaturales de fuego
+destructor. La presencia de uno de ellos en una zona esinconfundible; las llamas y la destrucción se extienden por todas partes.
+Imix envía a estas criaturas para ayudara los sacerdotes del fuego
+inmersos en alguna campaña. La criatura tiene una gran inteligencia malsana, pero su atención rara vez se centra en otra cosa
+que no sea causar una gran devastación.
+Entorno: los discípulos del holocausto son nativos del plano Elemental del fuego, pero suelen acompañar a los sacerdotes del fuego
+errantes del Ojo elemental arcano. A veces alguno se asienta en
+un nodo de fuego, pero su sed de destrucción constante les vuelve
+irritables si permanecen demasiado tiempo en el mismo sitio.
+Características físicas típicas: un discípulo del holocausto
+se alza a 16' de altura y pesa unas 4 lbs.
+Alineamiento: como creación de Imix, un discípulo del holocausto siempre es Neutral maligno.
+Tesoro típico
+Un discípulo del holocausto tiene el tesoro estándar para su VD,
+alrededor de unas 22.000 po. Los discípulos del holocausto prefieren los objetos que puedan soportar bien un calor extremo,
+como gemas u objetos mágicos. También les encanta coleccionar E
+monedas, para fundirlas y reforjarlas como objetos de arte de
+formas extrañas. Los coleccionistas que se especialicen en objetos
+extraplanarios pueden llegar a pagar muy bien por una de estas
+piezas terminadas.
+TRISKELION DE ROCA NEGRA
+CAVATAR DE TIERRA)
+Un pilar viviente de roca negra se alza sobre el suelo ante vosotros.
+Su anguloso cuerpo está cubierto de púas y filos aguzados. Lentamente estira tres largos brazos, cada uno terminado en una punta de
+peligroso aspecto: dos de ellos se inclinan levemente hacia delante,
+mientras que el tercero sobresale del centro de su espalda y se cierne
+sobre su cabeza. Tres patas cortas y recias lo mantienen estable como
+un trípode.
+TRISKELION DE ROCA NEGRA VD 18
+Elemental Grande (extraplanario, tierra) siempre NM
+Inic -1; Sentidos visión en la oscuridad 60', sentido de la vibración
+60'; Avistar +13, Escuchar +13
+Idiomas térraro
+CA 30, toque 8, desprevenido 30 (-1 Des, -1 tamaño, +22 natural)
+Pg 377 (26 DG); curación rápida 5; RD 10/adamantita y mágico
+Inmune inmunidades de elemental
+Resistencia soportar el dolor, estabilidad
+derribos); RC 23
+Debilidades vulnerabilidad al sonido
+A distancia 6 púas +17 cada una (1d8+11/x3)
+Opciones de ataque Ataque poderoso, Gran hendedura,
+Hendedura, impacto mágico, impacto metálico
+Espacio 10'; Alcance 10'
+(+8 contra embestidas o
+Características Fue 33, Des 8, Con 31, Int 5, Sab 12, Car 8
+CE rasgos de elemental
+Dotes Alerta, Ataque poderoso, Crítico mejorado (brazo
+perforante), Gran fortaleza, Gran hendedura, Hendedura,
+Reflejos rápidos, Soltura con un arma (brazo perforante),
+Voluntad de hierro
+Habilidades Avistar +13, Escuchar +13, Trepar +20
+Avance 27-40 DG (Grande)
+Soportar el dolor (Ex): cuando un triskelion de roca negra falle
+un TS de Reflejos o Voluntad contra un efecto que cause
+daño, sufrirá sólo la mitad de dicho daño si supera un TS de
+Fortaleza contra la misma CD. Este TS adicional sólo afecta
+al daño, no a cualquier otra condición que pueda aplicarse a
+causa del fallo en la salvación.
+Estabilidad (Ex): un triskelion de roca negra es excepcionalmente
+estable cuando permanece en pie. Obtiene un bonificador
++8 a sus pruebas de característica realizadas para resistir
+cualquier embestida o derribo, siempre que permanezca en
+pie sobre el suelo (no si está trepando, volando, sobre una
+montura o en cualquier otra situación en la que no se alce
+sobre terreno firme).
+Impacto metálico (Ex): los ataques naturales de un triskelion de
+roca negra se consideran de adamantita, hierro frío y plata, a
+efectos de superar cualquier reducción de daño.
+Un triskelion de roca negra es una poderosa criatura elemental
+creada por Ogremoch, el príncipe de los elementales de tierra
+malignos. Aplasta a sus enemigos con tres poderosos brazos que
+perforan carne y armadura como picos gigantescos.
+strategiías y tácticas
+Los triskelion de roca negra operan bajo la estrecha supervisión de los clérigos de tierra más poderosos del Ojo elemental
+bloqueando cualquier ataque que pueda interrumpir
+los conjuros de sus amos. Una secta podría dejar una de estas
+arcano,

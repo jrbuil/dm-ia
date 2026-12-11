@@ -1,0 +1,113 @@
+gas, por ejemplo, vale un 40% del pao de da
+(con 50 cargas). Para un objeto que tiene alguna utilidad además de la de
+sus cargas, sólo se basa parte del valor del objeto en el número de cargas
+que le quedan (a discreción del DM).
+Algunos objetos, como las flechas, palitos de incienso, pizcas de polvo o.
+mágico y pociones, son de un solo uso y reemplazables, Estos objetos se en- |
+¡cuentran a menudo en juegos o grupos. Por ejemplo, es común encontrars
+¿con una bolsa con más de una pizca de polvo de desaparición, o un frasco :
+imúltiples dosis de 1 oz. de una poción de curar heridas leves. Este tipo de obje- +
+¡tos aparecen valorados y medidos en las tablas aleatorias de manera. indivi
+¡dual, pero puedes permitir más de un objeto de ese tipo cuando te salgan. |
+|Por ejemplo, si en el tesoro se indica que aparecen tres objetos mágicos me-
+¿nores y obtienes incienso de meditación en la primera tirada, podrías decidir
+que los tres objetos son palitos de incienso. Este tipo de asignación produce
+tesoros más lógicos y hallazgos más útiles para los aventureros.
+- ————— DESCRIPCIONES
+¿Enlas siguientes secciones, cada tipo general de objeto mágico, como ar- |
+maduras y pociones, dispone de una descripción a grandes rasgos segui- |
+da de las descripciones de los objetos específicos.
+Las descripciones generales incluyen notas sobre activación, generación aleatoria y otros materiales. La CA, dureza, puntos de golpe y la CD
+para romper se listan para los ejemplos usuales de algunos tipos de obje-
+:tos mágicos. En la CA se da por supuesto que el objeto está desatendido e
+lincluye un penalizador —5 por la Destreza efectiva del objeto de 0. Si una
+[criatura sujeta el objeto, utiliza el modificador de Destreza de la criatura
+¡sn vez del penalizador =S. ¡Ea
+| Algunos objetos individuales, sobre todo. aquellos que: simplemente al- :
+¡macenan di y nada más, no obtienen descripciones completas.
+¡Simplemente consulta la descripción del conjuro.en el Manual del jugador
+¡para los detalles, modificados por la forma del objeto (poción, rollo de perh ¡gamino, varita y demás). Supón que el conjuro se lanza al nivel mínimo re-
+[querido para lanzarlo, a menos que escojas aumentarlo por alguna razón
+(lo que aumenta el coste del objeto; consulta la tabla 7-33: cómo estimar el .
+valor en piezas de oro de los objetos mágicos). La principal razón para ha- .
+cerlo mayor, desde luego, sería la de incrementar el poder del conjuro, Es-¿
+ta decisión es común para los conjuros que dependen del nivel, SOMO Una,
+bola de fuego, para la cual el daño lo es todo, o convocar monstruo, en el quela |
+duración puede incrementar el poder del conjuro de forma espectacular. / 4
+Los objetos con descripciones completas tienen detallados sus pode- |
+res, y cada uno de los apartados siguientes estará referido de forma abreviada al final de la descripción...
++ Aura: la mayoría de las veces, un conjuro de detectar magia revelará la
+escuela de magia asociada con el objeto mágico y la potencia del aura
+que éste emite, Esta información (cuando es aplicable) se proporciona
+¿al principio del apartado de notación. como una frase, por ejemplo
+| “transmutación fuerte”. Ver la descripción del conjuro detectar magia
+¡en el Manual del jugador para los detalles,
+¡+ Nivel de lanzador: lo siguiente que se encuentra en el apartado de notación proporciona el nivel de lanzador del objeto, el cual indica su poder
+relativo (igual que el nivel de un lanzador de conjuros mide el poder de
+éste). El nivel de lanzador determina los bonificadores a los TS del objeto, así como. el alcance y otros aspectos de los poderes del objeto que dependen del nivel (si es variable). También determina el nivel con el que
+se enfrenta el objeto si éste pudiera caer bajo el efecto de un conjuro de
+disipar magia o situación similar. Esta información se suministra con la
+forma “NL x”, donde “NI esuna abreviatura para nivel de lanzador, y “x”
+¿ esun número ordinal que representa el nivel de lanzador en sí.
+¡—— Paralas pociones, rollos de pergamino y varitas, el creador puede im-
+| poner el nivel de lanzador para el objeto hasta cualquier número lo sufi- .
+_cientemente grande como para poder lanzar el conjuro almacenado y
+1 nomás grande que su propio nivel de lanzador. Por ejemplo,.a 5/-nivel, |
+Mialee podría inscribir un rollo de pergamino de invisibilidad a un nivel |
+de lanzador 3 (haciendo que dure 3 minutos), un nivel de lanzador 4 (4.1
+minutos), o un nivel de lanzador 5 (5 minutos). Para otros objetos mági-,
+cos, el nivel de lanzador está determinado por el objeto en sí mismo, En |
+este caso, el nivel de lanzador del creador debe ser al menos tan elevado |
+como el mínimo nivel de lanzador del objeto (y los prerrequisitos po- |
+drían imponer un mínimo mayor al nivel del creador). j
+*  Prerrequisitos: se deben cumplir ciertos requisitos para que un personaje cree un objeto. Estos incluyen dotes, conjuros y requisitos va-
+| rios, como el nivel, alineamiento, y la raza o clase. Los prerrequisitos
+para la creación de un objeto se proporcionan inmediatamente después del nivel de lanzador del objeto.
+Cuando un conjuro.es un prerrequisito, éste puede ser obtenido me- |
+diante un personaje que haya preparado el conjuro (o que sepa el conju- |
+ro, en el caso de hechiceros o bardos), a través del uso de un objeto mágico de finalización de conjuro o desencadenante de conjuro, o
+mediante una aptitud sortílega que produzca el efecto sortílego deseado. |
+Por cada día que transcurra en el proceso de creación, el creador debe |
+gastar un objeto de finalización de conjuro (como un rollo de pergami-
+_no) o una carga de un objeto desencadenante de conjuro (como una varita), si alguno de estos objetos es utilizado para suplir el prerrequisito,
+) — Esposible que más de un personaje coopere en la creación deunob-..
+| jeto, con cada participante supliendo uno o más de los prerrequisitos.
+En algunos casos, la cooperación podría ser incluso necesaria, como ;
+cuando un personaje sabe algunos de los conjuros requeridos para cre-,
+ar un objeto y el otro personaje sabe el resto. ____—
+Si dos o más personajes cooperan para crear un objeto, deben estar
+de acuerdo sobre quién será considerado el creador a efectos de determinar el nivel del creador cuando sea necesario (se acepta generalmente, aunque no es obligatorio, que el personaje de nivel más alto sea |
+considerado el creador [NAC: como quiera que muchos efectos suelen au- |
+mentar con el nivel del creador, sería del género bobo designar.como creador al. |
+de más bajo nivel]), El personaje designado como creador paga los PX,
+requeridos para construir el objeto. = h
+Normalmente, una lista de prerrequisitos incluye una dote y uno o,
+más conjuros (o algún otro requisito añadido a la dote). Cuando dos.
+sortilegios al final de la lista están separados por *o”, se requiere uno de
+ellos además de cualquier otro conjuro mencionado antes de esos dos.
+Por ejemplo, los prerrequisitos para un anillo de tres deseos son “Forjar
+anillo, deseo o milagro”, lo que significa que es necesario un deseo o un
+milagro además de la dote Forjar anillo.
++ Precio de mercado: este valor en piezas de oro, suministrado a continuación de la palabra “Precio”, representa el precio que se supone que
+tendrá que pagar un personaje que quiera comprar el objeto. El precio
+de mercado de un objeto que pueda ser construido mediante las dotes
+de creación de objeto suele serigual al precio base más el precio de cada uno de sus componentes (materiales o PX).
+e Coste de creación: la siguiente parte del apartado de notación es el coste en po y PX para crear el objeto, que se proporciona a continuación de
+la palabra “Coste”. Esta información aparece sólo para los objetos con
+componentes (materiales o PX), lo que hace que sus precios de mercado
+sean mayores que sus precios base, El coste de creación incluye los costes
+derivados del coste base más los costes de sus componentes. Los objetos
+sin componentes no tienen un apartado de “Coste”. Para estos, el precio
+de mercado y el precio base es el mismo. El coste en po es la mitad del
+precio de mercado y el coste en PX.es 1/25 del precio de mercado.
++» Peso: el apartado de notación para los objetos maravillosos termina
+con el peso del objeto. Cuando no se proporciona una cifra, el objeto
+no tiene un peso que valga la pena tener en cuenta (a efectos de determinar cuánto puede cargar un personaje),
+NOMBRES DE OBJETOS MÁGICOS |
+Los objetos que almacenan conjuros (principalmente las pociones y vari-,
+|tas) tienen nombres que simplemente reflejan el conjuro almacenado en |
+ellos, como una varita de holas de fuego. o una poción de acelerar. En el mun-!
+¿do del juego, podrían ser remplazados por nombres más sofisticados o |
+Jevocadores. Que los nombres de los objetos que almacenan conjuros selan tan directos ayuda a distinguirlos de objetos más poderosos, y con
+L nombres: más interesantes, como un bastón de poder, la túnica del archimago
+o.una espada vengadora sagrada.

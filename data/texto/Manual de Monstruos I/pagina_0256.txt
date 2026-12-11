@@ -1,0 +1,106 @@
+Unicornio
+Bestia mágica Grande
+Iniciativa: +3
+Velocidad: 60' (12 casillas)
+desprevenido 15
+Ataque base/Presa: +4/+13
+Ataque: cuerno +11 c/c (1d8+8)
+Ataque completo: cuerno +11 c/c (1d8+8) y 2 pezuñas +3 (1d4+
+Espacio/Alcance: 10/5
+Ataques especiales: o
+. Cualidades especiales: — aptitudes sortílegas, círculo mágico contra el
+mal, empatía salvaje, inmunidad al veneno,
+hechizo y compulsión, olfato, visión en la
+oscuridad hasta 60”, visión en la penumbra
+Salvaciones: Fort +9, Ref +7, Vol +6
+Características: Fue 20, Des 17, Con 21,
+Habilidades: Avistar +11, Escuchar +11, Moverse
+sigilosamente +9, Saltar +21,
+Supervivencia +8*
+Dotes: Alerta, Soltura con una habilidad
+(Supervivencia)
+Entorno: bosques templados
+Organización: solitario, pareja o manada (3-6)
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: caótico bueno (siempre)
+| Ayance: 5-8 DG (Grande)
+Ajuste de nivel: +4 (allegado)
+Círculo mágico contra el mal (Sb): esta aptitud reproduce continuamente los efectos del conjuro. El unicornio no puede suprimirla.
+Empatía salvaje (Ex): este poder funciona igual que el rasgo de
+clase de druida del mismo nombre, excepto en que un unicornio posee
+un bonificador racial de +6 a la prueba.
+Habilidades: un unicornio posee un bonificador racial de +4 a las
+pruebas de Moverse sigilosamente.
+*Los unicornios obtienen un bonificador de competencia de +3 a
+las pruebas de Supervivencia dentro de los límites de su bosque.
+CORCEL CELESTIAL
+Un unicornio celestial es un campeón del bien, enemigo feroz de los
+seres malignos que querrían destruir las tierras boscosas y a sus habitantes. Esta criatura sigue fielmente a Ehlonna.
+El corcel celestial que te describimos aquí es un unicornio celestial
+¡de 8 DG con 7 niveles de clérigo.
+Combate
+La CD de la salvación para la aptitud de neutralizar veneno (CD 20)
+está ajustada a su mayor cantidad de DG y puntuación alterada de
+Carisma.
+Las armas naturales de un unicornio se consideran como armas
+mágicas para los efectos de sobreponerse a la reducción del daño.
+Castigar al mal (Sb): 1 vez al día, un corcel celestial puede efectuar
+un ataque normal cuerpo a cuerpo que inflige 15 puntos de daño adicionales contra un enemigo maligno.
+Conjuros de clérigo preparados habituales (6, 7, 6, 5, 4; CD de la salvación
+18 + nivel de conjuro): 0: detectar magia, detectar veneno (2), luz, virtud (2);
+11.2: bendecir (2), calmar animales”, escudo de la fe, niebla de obscurecimiento,
+¡quitar miedo, santuario; 2.*: animal mensajero, auxilio divino* (2), escudar a
+votro, quitar parálisis, restablecimiento menor; 3.0: luz abrasadora (2), plegaria,
+protección contra la energía, quitar maldición; 4: caminar por el aire, castigo
+divino*, poder divino, restablecimiento.
+* Conjuro de dominio. Dominios: Animal y Bien.
+Corcel celestial, clérigo de 72 nivel
+Bestia mágica Grande
+24 (1 tamaño, +4 Des, +6 natural, +5 brazales de armadura +5), toque 13,
+desprevenido 20
+castigar el mal, conjuros, expulsar muertos vivientes 13 al día
+aptitudes sortílegas, círculo mágico contra el mal, empatía salvaje,
+inmunidad al veneno, hechizo y compulsión, olfato, reducción del daño
+10/mágica, RC 20, resistencia al ácido 10, a la electricidad 10 y al frío 10,
+visión en la oscuridad hasta 60', visión en la penumbra
+Avistar +15, Concentración +11, Conocimiento de conjuros +5, Escuchar
++15, Moverse sigilosamente +12, Saber (naturaleza) +9, Saber (religión) +8,
+Supervivencia +15 (+14 a campo abierto)*
+Alerta, Conjurar en combate, Correr, Expulsión incrementada, Expulsión
+mejorada, Soltura con una habilidad (Supervivencia)
+los siete montes de Celestia
+solitario
+ninguno
+caótico bueno (siempre)
+según clase de personaje
++8 (allegado)
+Anclados siempre a sus ataúdes y a la tierra sacrílega de sus tumbas,
+estos depredadores nocturnos maquinan constantemente para hacerse
+más poderosos e inundar el mundo con su horrible progenie.
+Los vampiros conservan el mismo aspecto que tuvieron en vida,
+aunque sus rasgos suelen ser más duros y crueles, mostrando la mirada
+depredadora de los lobos. Al igual que los liches, suelen adoptar el uso
+de ropas lujosas y decadentes, y pueden asumir la apariencia de gente
+de la nobleza. A pesar de su apariencia humana, los vampiros pueden
+ser reconocidos fácilmente, ya que no proyectan sombras ni se reflejan
+en los espejos.
+Los vampiros hablan los idiomas que conocieran en vida.
+EJEMPLO DE VAMPIRO
+Este guerrero de aspecto siniestro tiene la piel pálida, ojos rojos hechiceros
+y un tono feroz en sus rasgos. Lleva cota de mallas y sostiene una cadena
+armada entre sus manos terminadas en garras.
+En este ejemplo, la criatura base ha sido un humano guerrero de 52
+nivel.
+Vampiro, guerrero humano de 5 nivel
+Muerto viviente Mediano
+(humanoide agrandado)
+Dados de golpe: 5d12 (32 pg)
+Iniciativa: +7
+Velocidad: 30' (6 casillas)
+CA: 23 (+3 Des, +6 natural, +4 camisote de mallas de gran calidad),
+toque 13, desprevenido 20
+Ataque base/Presa: +5/+11
+Ataque: golpetazo +11 c/c (1d6+9 más consunción de energía) o
+cadena armada +1 413 c/c (2d4+12) o arco corto de gran calidad +9
+a distancia (1d6/x3)

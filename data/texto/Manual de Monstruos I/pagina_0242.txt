@@ -1,0 +1,117 @@
+Habilidades: Avistar +8, Esconderse +8, Escuchar +8, Moverse
+sigilosamente +12, Saltar +15, Trepar +15
+Dotes: Ataque múltiple, Esquiva, Movilidad
+Entorno: el caos cambiante del Limbo
+Organización: solitario, pareja, banda (3-5) o manada (6-10)
+Valor de desafío: 7
+Tesoro: estándar
+¡Alineamiento: caótico neutral (normalmente)
+Avance: 8-10 DG (Grande); 11-21 DG (Enorme)
+¡Ajuste de nivel: +6
+¡Esta criatura tiene la apariencia de un sapo de piel rojiza apenas huma-
+.noíde, sin apenas cuello y con una cabeza enorme y aplanada. Es bípedo,
+con manos y pies terminados en garras, y sus manos y dedos son especialmente largos. Un humano apenas llegaría a los hombros de la criatura.
+¿Los slaad rojos, que son los más débiles de todos, vaga- Slaad az
+¡bundean en solitario, instalando a menudo gua-
+¡ridas secretas en otros planos. La mayoría
+¡tratan de escapar de los otros slaad, más
+poderosos y, a veces, también más
+crueles.
+Un slaad rojo mide cerca de 8' de
+altura y pesa aproximadamente
+650 lb. Como su nombre indica,
+un slaad rojo es prácticamente de
+¡ese color, más oscuro en la espalda
+¡y más claro en su vientre.
+A estas criaturas se las puede
+¡encontrar en grupos cuando
+¡trabajan para algún poder
+¡superior que haya logrado
+¡dominarlas, pero ni siquiera
+¡entonces coordinan sus accio-
+¡nes demasiado bien.
+Combate
+Por regla general, los slaad $
+rojos solamente atacan
+cuando están hambrientos O nerviosos. Sin
+embargo, una vez se
+excitan, combaten hasta
+lamuerte.
+Abalanzarse
+(Ex): si un slaad rojo
+carga contra un ene- i
+.migo, puede efectuar Wi)
+¡un ataque completo en el Ñ
+mismo asalto.
+Convocar slaad (St): 1 vez al
+día, un slaad rojo puede intentar convocar a otro slaad rojo con un
+40% de posibilidades de éxito. Esta aptitud Suadde
+es equivalente a un conjuro de 3.“ nivel. muerte
+Croar aturdidor (Sb): 1 vez al día, un slaad rojo puede
+emitir un fuerte croar. Toda criatura (excepto los slaad) en un radio de
+20' debe tener éxito en una prueba de Fortaleza (CD 16) o quedará aturdida durante 1d3 asaltos. La CD de la salvación utiliza el bonificador de
+Constitución.
+Implantación (Ex): cuando un slaad rojo alcanza con sus garras
+lal enemigo, puede inyectarle un huevecillo en el cuerpo. La criatura
+lafectada debe tener éxito en una salvación de Fortaleza (CD 16) para
+¡evitar la implantación. La CD de la salvación utiliza el bonificador de
+Constitución.
+A menudo, estas criaturas implantan los huevos en criaturas
+inconscientes o indefensas por alguna otra razón, por lo que no tienen
+derecho a TS alguno. El huevo se gesta durante una semana antes de
+eclosionar, dejando libre a un slaad azul que se abre paso desde el interior devorando y matando a la víctima. Ésta caerá gravemente enferma
+(410 a todas las puntuaciones de característica, con un mínimo de 1)
+24 horas antes de que el huevo madure por completo. Un conjuro de
+quitar enfermedad librará a la víctima del huevecillo, igual que hará una
+prueba con éxito de Sanar (CD 25) realizada por alguien que posea la
+habilidad. Si falla en la prueba, el sanador podrá repetir la tirada, pero
+cada nuevo intento (tenga éxito o no) infligirá 1d4 puntos de daño al.
+paciente.
+Si el anfitrión es un lanzador de conjuros arcanos, el huevecillo
+eclosionará dejando paso a un slaad verde.
+SLAAD AZUL
+Ajeno Grande (caótico, extraplanario)
+Dados de golpe: 8d8+32 (68 pg)
+774 Iniciativa: +2
+Velocidad: 30' (6 casillas)
+toque 11, desprevenido 18
+Ataque base/Presa: +8/+18
+Ataque completo: 4 garras +13
+(2d8+3 más enfermedad)
+Espacio/Alcance: 10'/10'
+Ataques especiales: aptitudes
+sortilegas, convocar slaad,
+fiebre slaad
+Cualidades especiales:
+curación rápida 5, inmunidad
+a los ataques sónicos,
+resistencia al ácido 5, a la
+electricidad 5, al frío 5 y al
+fuego 5, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +10, Ref +8,
+Vol +4
+Características: Fue 23, Des
+Habilidades: Avistar +9,
+Esconderse +9, Escuchar +9,
+Moverse sigilosamente
+Dotes: Ataque múltiple,
+Esquiva, Movilidad
+Entorno: el caos
+wY cambiante del
+Limbo
+Organización:
+solitario, pareja, banda
+Valor de desafío: 8
+la Tesoro: estándar
+Alineamiento: caótico neutral (normalmente)
+Avance: 9-12 DG (Grande); 13-24 DG (Enorme)
+Ajuste de nivel: +6
+Esta criatura gigantesca tiene la apariencia de un sapo humanoide de
+piel azulada, robusto y grande como un ogro, sin apenas cuello y con una
+cabeza enorme y aplanada. Es bípedo, con manos y pies terminados en
+garras, y en el dorso de sus manos posee unos garfios óseos de aspecto
+perverso.
+Los slaad azules se reúnen para luchar en batallas horribles contra
+otras sociedades y contra la suya propia. Son matones que sólo valoran
+la fuerza y el poder.

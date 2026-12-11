@@ -1,0 +1,102 @@
+GÓLEM PRISMÁTICO
+Constructo Grande (extraplanario, bien, incorpóreo)
+Iniciativa: +11
+Velocidad: VÍ 50' (perfecto) (10 casillas)
+desprevenido 25
+Ataque base/Presa: +15/-
+Ataque: toque incorporal +25 c/c (toque prismático)
+Ataque completo: 2 toques incorporales +25 c/c
+(toque prismático)
+Frente/Alcance: 10/5
+Ataques especiales: cuerpo prismático, toque
+prismático
+Cualidades especiales: código moral, inmunidad a
+la magia, rasgos de constructo, rasgos de incorporal,
+RD 10/mal, visión en la oscuridad 60, visión en la
+penumbra, vista ciega 60'
+Tiros de salvación: Fort +6, Ref +17, Vol +6
+Características: Fue —, Des 33, Con—, Int—, Sab 11, Car 11
+Habilidades: —
+Dotes: —
+Entorno: los Prados benditos del Elíseo
+Organización: solitario
+Valor de desafío: 18
+Tesoro: no
+Alineamiento: siempre neutral bueno
+Avance: 21-30 DG (Grande); 31-40 DG (Enorme)
+Ajuste de nivel: —
+Una esfera de 10' de diámetro de luces multicolores oscilante
+flota silenciosamente hacia ti.
+Un gólem prismático es un constructo de luz pura recogida
+de la luminiscencia del
+plano del Elíseo. Los
+lanzadores de conjuros celestiales, persiguiendo siempre el
+arte de la perfección,
+descubrieron que
+con la luz compactada en su esencia
+se podía crear un
+sirviente radiante.
+Un gólem prismático no tiene peso y
+no puede hablar, aunque
+puede asentir para reconocer una orden válida.
+Gólem
+Combate
+Cuando se le da la orden, un gólem prismático se mueve hasta
+un enemigo y le golpea con sus tentáculos. El gólem es increíblemente rápido y esquivo, por lo que nunca se preocupa de mantener la distancia frente aquellos que le pueden dañar.
+Cuerpo prismático (Sb): el cuerpo de un gólem prismático
+esta compuesto de colores oscilantes. Las criaturas con menos de
+8 DG que se encuentren a 20' o menos de un gólem prismático
+quedan cegadas durante 2d4 asaltos por los destellos luminosos
+(sin salvación). Cualquier criatura que toque a un gólem prismático se considera como si el gólem lo hubiese impactado con su
+ataque de toque prismático. Un gólem prismático puede ser visto
+a millas de distancia y emite continuamente la misma iluminación que el conjuro luz del día. e
+Toque prismático (Sb): un gólem prismático ataca con los
+tentáculos luminosos que surgen de su cuerpo. El color de un
+tentáculo es aleatorio, ya que el gólem carece de inteligencia para
+elegir por si mismo los colores. El efecto de un ataque de toque
+se basa en el color del tentáculo, como se muestra en la tabla
+siguiente. La CD de la salvación se basa en el Carisma.
+d8 Color Efecto >
+1 rojo 5d6 puntos de daño por fuego ¿
+2 naranja 5d6 puntos de daño por ácido
+3 amarillo 5d6 puntos de daño por electricidad
+4 verde 10d6 puntos de daño (igual que el conjuro
+desintegrar; Fortaleza CD 20 mitad)
+azul 5d6 puntos de daño por frío
+6 añil locura (como el conjuro; Voluntad CD 20
+niega)
+7 violeta  5d6 puntos de daño por sonido
+8 blanco  5d6 puntos de daño por fuerza
+Inmunidad a la magia (Ex): un gólem prismático es inmune a
+todos los conjuros, aptitudes sortílegas y efecto sobrenaturales que
+permitan RC. Además, algunos conjuros efectos funcionan de manera
+diferente contra la criatura, tal y como se indica continuación.
+Una rociada prismática cura al gólem 3d8 puntos de daño +1
+por nivel de lanzador (máximo 3d8+15). Entrar en contacto con
+un muro prismático o una esfera prismática también cura al gólem
+y finaliza los efectos del conjuro.
+Código moral: aunque carentes de inteligencia, los gólem
+prismáticos tienen impreso el código moral
+de su creador. Dejarán de funcionan en
+nombre de su creador si se les da
+cualquier instrucción que entre
+en conflicto con su código
+moral, sinimportar el cambio
+ético de su creador
+Construcción
+Fabricado a partir de
+gemas expuestas a la
+luz gloriosa del Elíseo,
+el cuerpo de un gólem
+prismático cuesta 50.000
+po construirlo. Ensamblarel cuerpo requiere una
+prueba de Artesanía (escultura) CD 22 y una prueba de
+Saber (los Planos) CD 22.
+prismático NL 177, Fabricar constructo
+(consulta la página 207), esfera prismática, deseo, geas/
+empeño, ligadura mayor de los planos, polimorfar cualquier objeto, el
+lanzador debe ser de alineamiento bueno y tener al menos 17 nivel.
+LOS GÓLEM PRISMÁTICOS EN EBERRON
+En el escenario de campaña de Eserron, los gólem prismáticos
+son creados en el plano de Syrania, el Cielo azur, y a menudo son
+conocidos como gólem syranios.

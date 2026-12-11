@@ -1,0 +1,113 @@
+najes que, por desgracia, se topan con ellos en medio de la oscuridad, y pueden complicar mucho un combate que tenga lugar cerca de ellos.
+Los fosos tapados son mucho más peligrosos. Pueden ser detectados con
+una prueba de Buscar (CD 20), pero sólo si el personaje se toma su tiempo parmexaminar detenidamente el área antes de cruzarla. El personaje que falla en
+suintento de detectar el foso cubierto aún tiene derecho a un TS de
+Reflejos (CD 20) para evitar caerse. De todas maneras, siesta- ,
+¡ba corriendo o moviéndose de forma imprudente, no
+[tiene derecho aTS y cae automáticamente,
+Lo que cubre los fosos puede ser cualquier cúmulo de desechos (paja, hojas,
+palos, basura), una alfombra grande o
+¿una trampilla camuflada para que.
+parezca parte del suelo. Las trampillas se abren cuando hay suficiente peso encima de
+ellas (generalmente entre
+lso y 80 1b,), Los construc-
+¡tores muchas veces dise-
+¡ñan trampillas que, después de abrirse, se
+cierran de nuevo y quedan a punto para atra- a
+par a una nueva víctima. Una variante de
+ésta es la que blo-
+¿quea la trampilla me-
+¡diante un resorte una
+¡vezha vuelto asu posi- K
+¡ción inicial, encerrando
+así de forma definitiva al
+personaje. Abrir este tipo
+¡de trampilla es tan difícil
+[como abrir una puerta
+normal (suponiendo que LH
+el personaje pueda llegar e
+hasta ella) y se necesita
+una prueba de Fuerza
+(CD 13) con éxito para
+mantener abierta una
+trampilla con resorte.
+Los fosos-trampa muchas veces tienen en el fondoalguna cosa más peligrosa que un simple suelo
+llano. En las trampas pue- Y
+den ponerse estacas,
+monstruos, ácido, lava o in-
+¡cluso agua (si la víctima sabe
+¡nadar, igualmente puede
+¡llegara cansarse y a ahogarse si está mucho tiempo
+dentro).
+Las estacas del fondo de
+una trampa pueden llegar
+a empalar a los personajes
+con mala suerte. Las estacas hacen daño como dagas
+con un + 10 al bonificador de
+¡Ataque y con un bonificador
+¡+1 al daño por cada 10' de
+¡caída (hasta un bonifica-
+¡dor máximo al daño de +5).
+¡Si hay varias estacas, la yíctima
+que cae en la trampa es atacada por
+1d4 de ellas. Naturalmente, todo este daño se suma al daño de la propia |
+caída,
+COS
+Ayeces hay monstruos que habitan en fosos; si la trampa está colocada en un |
+lugar de mucho tránsito, los cienos y gelatinas que se aposenten en ella se en- |
+contrarán con que es la comida la que va a su encuentro en lugar de al revés, |
+Cualquier monstruo que quepa en el foso puede ser situado en él por el creador |
+de la trampa, o quizá simplemente la criatura caiga en ella ymo
+sea capaz de salir, En este último caso, o hay algo que la alimente o no durará mucho tiempo. Si el foso contiene
+agua, su constructor puede haber puesto peces carníyoros pequeños. Las mejores elecciones para ha- |
+bitar estas trampas son aquellos monstruos |
+que no precisan ningún tipo de sustento, |
+como los muertos vivientes y los constructos,
+También puede haber una se- ;
+gunda trampa, mágica o me- |
+bh cánica, en el fondo de la
+iS. primera. La segunda
+trampa, activada por la
+víctima, ataca al persona- ,
+je que ya está herido. En el
+Y fondo de un agujero podemos
+encontrar trampas de flecha, .
+Y llamaradas, rociadas de ácido,
+conjuros de símbolo, glifos custodios o.incluso dispositivos de
+convocar monstruo,
+Trampas de ataque a distan- |
+cía: estas trampas disparan dar- |
+E. dos, flechas, lanzas u otros ob-
+¡ jetos a cualquiera que las!
+FI > active. El constructor deter |
+E) mina el bonificador de ataque. |
+Una trampa de ataque a distan-
+'s cia puede configurarse para
+simular el efecto de un arco
+compuesto con un índice de fuerza
+alto (ver el Manual del jugador), que
+proporciona a la trampa un bonifi-
+_cador de daño igual a su valor de
+fuerza.
+ES Trampas de ataque cuerpo a
+Í. cuerpo: estas trampas incluyen
+E, cuchillas afiladas que surgen
+> de los muros y desplomes de
+rocas desde el techo. Nuevamente, el constructor determina el bonificador de ataque.
+Daño/Efecto
+El efecto de una trampa es sencillalx _mente lo que le sucede a aquellos
+$ que la activan. Normalmente esto
+UN viene en forma de daño o efecto de
+) un conjuro, pero algunas trampas
+tienen resultados especiales,
+Fosos: Caer en un foso causa 1d6
+puntos de daño por cada 10' de
+profundidad.
+Trampas de ataque a distanl cia: estas trampas causan el daño que
+su munición haría normalmente, Así,
+una trampa que dispare flechas causa- /
+ría 1d8 puntos de daño por impacto. Si
+una trampa. se construye con un índice de fuerza alto, tiene un
+bonificador equivalente al daño. Por ejemplo, una trampa (bonif. +4
+de Fue) de ataque a distancia que disparase lanzas cortas causaría 1d8+4
+puntos. de daño por cada acierto.

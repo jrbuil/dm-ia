@@ -1,0 +1,117 @@
+Espacio/Alcance: 5'/5'
+“Ataques especiales: hechizar persona
+Cualidades especiales: anfibio, empatía salvaje, RD 5/hierro frío, RE
+16, respiración acuática, visión en la penumbra
+Salvaciones: Fort +0, Ref +5, Vol +3
+Características: Fue 7, Des 16, Con 11, Int 12, Sab 13, Car 18
+Habilidades: Artesanía (una cualquiera) +5, Ayeriguar intenciones +5,
+wistar +6, Buscar +3, Engañar +8, Escapismo +6, Esconderse +7*,
+Escuchar +6, Interpretar (cantar) +7, Nadar +6, Trato con animales +8
+es: Esquiva?, Sutileza con las armas
+intorno: acuático templado
+Yalor de desafío: 1
+Tesoro: monedas no; bienes 50% (solamente metal o piedra); objetos
+50% (pergaminos no)
+“Alineamiento: neutral (siempre)
+vance: 2-3 DG (Pequeño)
+juste de nivel: +3
+ese se parece en algunas cosas a un elfo pequeño. Posee piel verde, dedos |
+- palmeados, orejas puntiagudas y grandes ojos plateados.
+Los nixis son duendes acuáticos que habitan y protegen estanques y lagos
+prístinos. Son incluso más solitarios que la mayoría de las fatas y tienden a
+tratara los intrusos con suspicacia y hostilidad.
+La mayoría son delgados y bellos, con la piel verde pálida, ligeramente escamosa, y el cabello verde oscuro. A menudo, las hembras entrelazan conchas
+y perlas en su cabello y se visten con mantos tejidos con coloridas algas. Los
+hombres visten taparrabos de esos mismos materiales. Pueden respirar tanto
+laguacomo aire y viajar por tierra, pero prefieren no abandonar sus lagos.
+Un nixi mide unos 4' de alto y pesa unas 45 lb.
+Los nixis hablan acuano y silvano. Algunos también hablan común.
+Combate
+Los nixis confían en su aptitud de hechizar persona para disuadir a sus
+enemigos, entrando en combate solamente para protegerse a sí mismos
+0asus territorios,
+Anfibio (Ex): aunque los nixis son acuáticos, pueden sobtenivir de.
+forma indefinida en tierra firme. A. !
+Respiración acuática (St): una vez al día, el nixi puede utilizar respi- |
+ración acuática como si fuera el conjuro lanzado por un hechicero de 62,
+nivel (suele conferir esta capacidad a aquellos que ha hechizado).
+Hechizar persona (St): el nixi puede utilizar hechizar persona tres
+veces al día como si fuera el conjuro lanzado por un lanzador de 4? nivel.
+Los afectados deben tener éxito en una salvación de Voluntad (CD 15) o
+quedarán hechizados durante 24 horas, llevando a cabo trabajos pesados,
+tareas de guardia y otras tareas onerosas para la comunidad nixi. Poco antes
+¿de que el efecto desaparezca, el nixi escoltará a la criatura hechizada hasta
+lugar alejado y le ordenará seguir caminando. La CD de la salvación
+iliza el bonificador de Carisma.
+Habilidades: un nixi posee un bonificador racial de +8 a cualquier
+-prueba de Nadar para efectuar cualquier acción especial o evitar un
+peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está
+distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en una línea recta.
+*Los nixis poseen un bonificador racial de +5 a las pruebas de Esconderse cuando están en el agua.
+p XI
+¿ata Pequeña
+Dados de golpe: 1d6 (3 pg)
+liciativa: +4
+elocidad: 20' (4 casillas), Vl 60' (buena)
+A: 16 (+1 tamaño, +4 Des, +1 natural), toque 15, desprevenido 12
+'Ataque base/Presa: +0/-6
+¡Ataque: espada corta +5 c/c (1d4-2/19-20) o arco largo +5 a distancia
+Ataque completo: espada corta +5 c/c (1d4-2/19-20) o arco largo +5 a
+distancia (1d6-2/x3)
+Espacio/Alcance: 5'/5
+Ataques especiales: aptitudes sortílegas, flechas especiales
+Cualidades especiales: invisibilidad mayor, RD 10/hierro frío, RC 15,
+visión en la penumbra
+Salvaciones: Fort +0, Ref +6, Vol +4
+Características: Fue 7, Des 18, Con 11, Int 16, Sab 15, Car 16
+Habilidades: Averiguar intenciones +6, Avistar +8, Buscar +9,
+Concentración + 4, Engañar +7, Escapismo +8, Esconderse +8,
+Escuchar +8, Moverse sigilosamente +8, Montar +8
+Dotes: Esquiva?, Sutileza con las armas
+Entorno: bosques templados
+Organización: banda (2-4), partida (6-11) o tribu (20-80)
+Valor de desafío: 4 (5 con baile irresistible de Otto)
+Tesoro: monedas no; bienes 50%; objetos 50%
+Alineamiento: neutral bueno (siempre)
+Ayance: 2-3 DG (Pequeño)
+Ajuste de nivel: +4 (+6 con baile irresistible de Otto)
+Este ser se asemeja a un elfo muy pequeño, pero con orejas más largas y alas
+muy finas.
+Los pixis son alegres bromistas que disfrutan extraviando a los viajeros.
+Sin embargo, pueden mostrar una cólera sorprendente cuando tratan
+con criaturas malignas. A estos duendes les encanta estafar a los avaros.
+No codician tesoros, pero los utilizan para burlarse de la gente avariciosa
+y frustrarla. Si la víctima de las bromas del pixi no muestra codicia o, por
+otro lado, demuestra un buen sentido del humor, el bromista puede permitirle escoger una recompensa de su tesoro escondido.
+Visten ropas brillantes que, a menudo, incluyen un gorro y zapatos con
+punteras puntiagudas y en bucle.
+Los pixis miden unos 2 1/2 de altura y pesan unas 30 lb.
+Estas criaturas hablan silvano y común, y también pueden conocer
+otros idiomas.
+Combate
+Los normalmente despreocupados pixis atacan con ferocidad a las criaturas malignas y a los intrusos no deseados. Se aprovechan de la ventaja de su
+invisibilidad y demás aptitudes para acosar y ahuyentar a sus oponentes.
+Invisibilidad mayor (Sb): el pixi permanece invisible incluso cuando
+ataca. Esta aptitud es constante, pero el duende puede suprimirla o reanudarla como acción gratuita.
+Aptitudes sortílegas: 1 al día: confusión menor (CD 14), detectar el bien,
+detectar el caos, detectar el mal, detectar la ley, detectar pensamientos (CD 15),
+disipar magia, enmarañar (CD 14), imagen permanente (CD 19, sólo elementos visuales y audibles), luces danzantes y polimorfar (solamente a sí mismo).
+Estas aptitudes son como los conjuros lanzados por un lanzador de 82
+nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Un pixi de cada diez puede utilizar baile irresistible de Otto (82 nivel de
+lanzador) una vez al día.
+Flechas especiales (Ex): a veces, los pixis emplean flechas que no
+infligen daño pero pueden borrar la memoria de una criatura o dormirla.
+Pérdida de memoria: cualquier oponente alcanzado por la flecha debe tener
+éxito en una salvación de Fortaleza (CD 15) o perderá toda la memoria. La
+CD de la salvación utiliza el bonificador de Carisma e incluye un bonificador racial de +2. El receptor conservará sus habilidades, idiomas y aptitudes
+de clase, pero olvidará todo lo demás hasta que reciba un conjuro de sanar o
+su memoría sea restablecida mediante un deseo, deseo limitado o milagro.
+Dormir: cualquier oponente alcanzado por la flecha (sin tener en cuenta
+sus Dados de golpe), debe tener éxito en una salvación de Fortaleza (CD
+15) o sufrirá un efecto similar al del conjuro dormir. La CD de la salvación
+utiliza el bonificador de Carisma e incluye un bonificador racial de +2.
+Los pixis como personajes
+¡Un personaje pixi cambia su 1 DG de fata por su primer nivel de clase, por
+lo que un hechicero pixi de 1: nivel tiene 1d4 como DG, un ataque base

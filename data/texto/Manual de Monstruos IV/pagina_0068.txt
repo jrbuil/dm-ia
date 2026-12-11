@@ -1,0 +1,60 @@
+Aparecidos por primera vez en el Manual de monstruos, los drow
+son la progenie subterránea y depravada de los elfos. Los siguientes ejemplos presentan cuatro arquetipos que pueden servir como
+encuentros perfectos: una asesina silenciosa, un ágil arquero, un
+guerrero lanzador de conjuros y una temible clériga de Lolth.
+AGUIJÓN DE LOLTH
+Una elfa de piel oscura salta desde las sombras, austera con su pelo
+blanco y el acero en sus manos, dejándose ver durante un instante
+antes de desvanecerse.
+AGUIJÓN DE LOLTH VD 5
+Hembra drow Nnj* 4
+*Clase descrita en El aventurero completo
+Humanoide Mediano (elfo) NM
+Inic +3; Sentidos visión en la oscuridad 120”; Avistar +11, Escuchar +11
+Idiomas común, élfico, infracomún, lenguaje de los signos drow
+CA 18, toque 15, desprevenida 15 (+3 Des, +3 armadura, +2 Sab)
+inmune sueño
+Fort +3, Ref +7, Vol +3 (+5 con reserva ki) (+5/+7 contra conjuros y
+aptitudes sortílegas)
+Debilidad ceguera ante la luz
+Vel 35” (7 casillas)
+C/C estoque de gran calidad +7 (1d6+1/18-20 más veneno)
+A distancia daga +6 (1d4+1/19-20 más veneno)
+Atq base +3; Prs +4
+Opciones de ataque impacto repentino +2d6, veneno (veneno
+drow, CD 13, inconsciente 1 minuto/inconsciente 2d4 horas)
+Drow: un aguijón de Lolth, un frar
+Equipo de combate 3 dosis de veneno drow, 2 bolsas de abrojos,
+2 ahumaderas, elixir de ocultación, elixir de furtividad, poción de
+curar heridas moderadas
+Aptitudes sortílegas (NL 4):
+1/día: fuego feérico, luces danzantes, oscuridad
+Características Fue 12, Des 17, Con 14, Int 12, Sab 14, Car 10
+CE capaz de detectar puertas secretas u ocultas, empleo de
+venenos, encontrar trampas, gran salto, paso fantasmal,
+poder del ki 4/día
+Dotes Carrera*, Sutileza con las armas
+*Dote descrita en El combatiente completo
+Habilidades Averiguar intenciones +9, Avistar +11, Buscar +3,
+Diplomacia +4, Disfrazarse +0 (+2 actuando), Engañar
++7, Esconderse +10, Escuchar +11, Intimidar +2, Moverse
+sigilosamente +10, Piruetas +10, Saltar +7
+Posesiones equipo de combate más armadura de cuero +1,
+estoque de gran calidad, daga, amuleto de salud +2
+Ceguera ante la luz (Ex): la exposición repentina a una luz
+brillante (como la de un cetro solar o un conjuro de luz del
+día) ciega a los drow durante 1 asalto. Además, sufrirán un
+penalizador -1 de circunstancias a sus tiradas de ataque TS y
+pruebas mientras deban actuar bajo luz brillante.
+Impacto repentino (Ex): un ataque furtivo, pero que no causa
+daño adicional al flanquear. El aventurero completo.
+Gran salto (Sb): siempre realiza las pruebas de Saltar como si
+hubiese tomado carrerilla con la dote Correr. El aventurero
+completo.
+Poder del ki (Sb): gasta un uso diario para activar las aptitudes
+basadas en él (paso fantasmal o esquiva ki); bonificador +2 a
+los TS de Voluntad mientras le quede al menos un uso diario.
+El aventurero completo.
+Paso fantasmal (Sb): acción rápida, un uso del poder del ki,
+invisibilidad durante 1 asalto. El aventurero completo.
+cotirador oscuro y un guardia arcano

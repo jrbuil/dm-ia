@@ -1,0 +1,118 @@
+Dotes: Apresurar aptitud sortílega (azote sacrílego), Ataque poderoso,
+Desarme mejorado, Hendedura, Iniciativa mejorada, Pericia en
+combate, Reflejos de combate
+Entorno: plano de la Sombra
+Organización: solitario, pareja o banda (3-4)
+Valor de desafío: 16
+“Tesoro: estándar
+Alineamiento: caótico maligno (siempre)
+Avance: 22-31 DG (Enorme); 32-42 DG (Gargantuesco)
+juste de nivel: —
+a.criatura tiene la apariencia de un humanoide gigante, más alto que una
+esa y compuesto de oscuridad absoluta. No lleva ropas, tiene una piel lampiña
+y suave y no posee rasgos que indiquen su sexo.
+Estascriaturas son horrores con forma humana que acechan en la oscuridad.
+- Elnoctámbulo mide unos 20' de alto, y pesa aproximadamente 12.000 Ib.
+Los noctámbulos acechan en zonas oscuras donde casi siempre pueden
+"sorprender a los incautos.
+Las armas naturales de un noctámbulo se consideran como armas
+mágicas en lo referente a sobreponerse a la RD.
+Aplastar objeto (Sb): el noctámbulo puede destruir cualquier arma u objeto
+detamaño Grande o inferior (incluso los mágicos, pero no los artefactos) cogiéndolo y aplastándolo entre sus manos como acción estándar. La criatura debe
+er éxito en un ataque de desarme para agarrar un objeto que obre en poder
+un oponente. Al objeto se le permite una salvación de Fortaleza (CD 34) para
+istirla destrucción. La CD de la salvación utiliza el bonificador de Fuerza.
+Aptitudes sortílegas: a voluntad: acelerar, azote sacrílego (CD 18), contagio
+¡(CD 18), detectar magia, disipar magia mayor, oscuridad profunda, ver lo invisible; 3
+¡veces al día: confusión (CD 18), inmovilizar monstruo (CD 19), invisibilidad; 1 vez
+al día: cono de frío (CD19), dedo de la muerte (CD 21), desplazamiento de plano. Estas
+aptitudes son como los conjuros lanzados por un lanzador de conjuros de 212
+"nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Convocar muerto viviente (Sb): un noctámbulo puede convocar a
+criaturas muertas vivientes una vez cada noche: 7-12 sombras, 2-5 sombras
+mayores, o 1-2 incorpóreos aterradores. Los muertos vivientes llegan en
+1d10 asaltos y sirven durante 1 hora o hasta ser liberados.
+Mirada maligna (Sb): miedo, 30'. Una criatura que reciba la mirada
+del noctámbulo deberá tener éxito en una salvación de Voluntad (CD 24)
+o se quedará paralizada de miedo durante 1d8 asaltos. Tenga o no éxito la
+salvación, esa criatura no podrá ser afectada otra vez por la mirada de ese
+mismo noctámbulo durante 24 horas. Éste es un efecto enajenador. La CD
+de la salvación utiliza el bonificador de Carisma.
+Habilidades: “cuando se oculta en una zona oscura, el noctámbulo
+obtiene un bonificador racial de +8 a las pruebas de Esconderse.
+Tácticas asalto por asalto
+¡El noctámbulo es un enemigo extremadamente inteligente que hace el
+¡mejor uso de todas sus aptitudes. Prefiere utilizar sus aptitudes sortílegas
+para dividir e incapacitar a sus enemigos, y luego entrar al combate cuerpo
+a cuerpo con los oponentes que hayan quedado aislados de sus aliados.
+Antes del combate: el noctámbulo mantiene su aptitud de ver lo invisible
+activa la mayor parte del tiempo. Utiliza acelerar e invisibilidad para prepararse para la batalla.
+15” asalto: moverse hasta 30' para utilizar su ataque de mirada o golpear
+con confusión o inmovilizar monstruo, asociados a un azote sacrílego apresurado.
+22 asalto: atacar a un lanzador de conjuros con dedo de la muerte y otro
+azote sacrílego apresurado.
+3." asalto: moverse hacia delante para entrar en combate con el enemigo
+_eintentar desarmar a un guerrero enemigo.
+4 asalto: aplastar el arma arrebatada, o utilizar el ataque de mirada si
+falló en el intento de desarmar.
+52 asalto: ataque completo contra el oponente desarmado, o contra un
+lanzador de conjuros cercano.
+NOCTORUGA
+Muetto viviente Gargantuesco (extraplanario)
+Iniciativa: +4
+Velocidad: 30' (6 casillas); Ec 60'
+CA: 35 (4 tamaño, +29 natural), toque 6, desprevenido 35
+Ataque base/Presa: +12/445
+Ataque: mordisco +29 c/c (4d6+21)
+Ataque completo: mordisco +29 c/c (4d6+21/19-20) y aguijón +24 c/c
+Espacio/Alcance: 20/15
+Ataques especiales: aptitudes sortílegas, aura de profanación,
+consunción de energía, convocar muertos vivientes, engullir, veneno
+Cualidades especiales: aversión a la luz del día, inmunidad al frío, rasgos
+de muerto viviente, RC 30, RD 15/plateada y mágica, sentido de la
+vibración hasta 60), telepatía hasta 100, visión en la oscuridad hasta 60'
+Salvaciones: Fort +12, Ref +10, Vol +23
+Características: Fue 48, Des 10, Con —, Int 20, Sab 20, Car 18
+Habilidades: Averiguar intenciones +23, Avistar +33, Buscar +33,
+Concentración +32, Conocimiento de conjuros +35, Diplomacia +6,
+Esconderse +6, Escuchar +33, Moverse sigilosamente +28, Saber
+(arcano) +33, Supervivencia +5 (+7 a seguir rastros)
+Dotes: Apresurar aptitud sortílega (cono de frío), Ataque poderoso,
+Conjurar en combate, Crítico mejorado (aguijón), Crítico mejorado
+(mordisco), Gran fortaleza, Iniciativa mejorada, Lucha a ciegas,
+Voluntad de hierro
+Entorno: plano de la Sombra
+Organización: solitaria o pareja
+Valor de desafío: 18
+Tesoro: estándar
+Alineamiento: caótico maligno (siempre)
+Avance: 26-50 DG (Colosal)
+Ajuste de nivel: —
+La criatura tiene la apariencia de un gusano inmenso, cubierto con placas de
+armadura quitinosa de un color negro mortecino. Sus fauces cuajadas de dientes son más anchas que lo que un humano es de alto, y sus dientes y gaznate
+también son negros.
+La noctoruga es una criatura gigantesca, similar a un gusano púrpura,
+aunque completamente negra.
+Mide unos 7' de diámetro y 100' de largo desde las fauces, repletas de dientes, hasta la punta del aguijón de su cola, y pesa aproximadamente 55.000 Ib.
+Combate
+La noctoruga ataca excavando a través del suelo y emergiendo para golpear.
+Las armas naturales de una noctoruga se consideran como armas mágicas
+en lo referente a sobreponerse a la RD.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la noctoruga debe
+tener éxito con su ataque de mordisco. Entonces puede intentar efectuar
+una presa como acción gratuita sin provocar un ataque de oportunidad.
+Si tiene éxito en la prueba de presa resultante inmoviliza a su oponente y
+podrá intentar engullir al oponente en el asalto siguiente.
+Aptitudes sortílegas: a voluntad: acelerar, azote sacrílego (CD 18), contagio
+(CD 18), detectar magia, disipar magia mayor, invisibilidad, oscuridad profunda, ver lo
+invisible; 3 veces al día: confusión (CD 18), cono de frío (CD19), inmovilizar monstruo
+(CD 19); 1 vezal día: dedo de la muerte (CD 21), desplazamiento de plano, inmovilizar
+monstruo en grupo (CD 23). Estas aptitudes son como los conjuros lanzados por
+un lanzador de conjuros de 257 nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Consunción de energía (Sb): las criaturas vivas que se encuentren
+en el estómago de la noctoruga perderán 1 nivel por asalto. La salvación
+de Fortaleza para eliminar cada nivel negativo tendrá CD 26. La CD de
+la salvación utiliza el bonificador de Carisma. Por cada nivel negativo, la
+noctoruga obtendrá 5 puntos de golpe temporales.
+Convocar muerto viviente (Sb): una noctoruga puede convocar a
+criaturas muertas vivientes una vez cada noche: 9-16 sombras, 3-6 sombras

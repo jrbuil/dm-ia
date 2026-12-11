@@ -1,0 +1,107 @@
+Indice de ts.
+m ate TÍ a S Bienes y ServiCiOS ....0oooooooococccoocoooos
+Introducción ....ooooocccccccncccccinnos 4 El tablero de combate ...oooooooonncoc.o..oo
+Cómo funciona el combate ................
+Resumen de la creación de personajes ... 6 Estadísticas de combate. .oooonnicccccccoo
+Conceptos básicos del combate ............
+Capítulo 1: característicaS.......ooommmo.o.. 7 IniciatiVa.ioonnnninocnnna anar
+Puntuaciones de característiCa.......oooommmm... 7 Ataques de oportunidad ..0ooocoocccoc co...
+Las caracterÍStiCaS ....ooooonooccocccconcononos 8 Acciones en el COMbAtE ...oooooo.ooooo.oo.o....
+Cambiar las puntuaciones ...oooooociocccco.o 10 Heridas y MUETÍO ..oooooccccccccccnccncnos
+Movimiento, posición y distancia..........
+Capítulo 2: 1aZaS ....ooooooocccconocccoo 11 Modificadores de COMbate........o.........
+Cómo elegir UNA TAZA. ...oooooccncccccncnoso 11 Ataques especiales ....0ooocooocioncconocooo
+Cualidades raciales .....ooooonoccccccccoo 11 Acciones especiales de iniciativa...........
+TÁUMAMOS ¿coccoccc conca conan nana nn 12
+EIÍOS coooooccnccccnccno non conan cnc nina 14 Capítulo 9: aventuraS ....oooooococccco..
+ENANOS ..oooococccnccon nro ncr rre 15 Carga transportable...oooooonnnnnnnnnccccoo
+OOMOS o ccocca coa nonccn conan cra 16 MOVIMieMtO ..oococccccoccnccnccncnnonos
+MedIAMOS ¿ooococcnccnccnconcn rra crnnns 18 Exploración. ...oooooooccoccccccccccnccncnos
+SemmielfosS ...oooooccoccnconconcncrnncnrnins 18 TOSOL O. coooccconcccnccncco nc cnn
+SOIMÍOLCOS o oooccoccnccnnoncnconccnnrn rn 19 Otras TeCOMPLNSAS. ..oococccccccccncnnnos
+Capítulo 3: clases......ooooooccconoccoo.o 21 Capítulo 10: magia.....oooooccccccccoo.
+Las ClaSeS. ooo cococccoroonrconrro rc rrrn nos 21 Lanzamiento de COMJUTOS ...00ooooccoccc oo.
+Bonificadores de clase y nivel ...oooo.m.m.m.<... 21 Descripciones de los COMJULOS ......0.......
+Beneficios dependientes del nivel............ 22 COMJULOS ALCAMOS ¿0ooccoccnconcncnccnnos
+Descripción de las ClaSES ...oooonooccccccoso 23 Comjuros dividOS ..0ocoooiocccccccnccncnos
+BÁLDALO cooooocccanccoroonrconcr arcanos 24 Aptitudes especiales ....oooooociocccoccc ooo
+BAÓO oooccocconcnncnccn conan ranas 26
+CléLiBO .ooooncocccccconco nico ninonannns 30 Capítulo 11: cONjuroS......ooo.ooom.....
+DIUIAA cooococcoccoccnconco non nr anciano 33 Conjuros de bardo
+ExploradOT...oooooccocccconcoccnncn nono 37 Comjuros de cléri2O...oooooncoccocccccnos
+CON 40 Dominios de ClérigO ...ooooooccoccocccccnns
+Hechicero. .ooooccoccccccconcncnncnncnnns 42 Comjuros de dUidA ..ooooocccccccc
+MagO.oocoocccnnccnnccn cnn nr nr 46 Conjuros de exploradOT...oooooonconcccooo
+MONjO. coocconcaccn no nccn conca rra nn 49 Conjuros de hechicero/mag0....oo........
+Paladín rr rn 52 Conmjuros de paladÍO ooo
+PÁCAO cococconcaccnncnccn conan nrnncn cnn 55 COMQUITOS co coococconcnncn no nconccncnnrnns
+Personajes multiclaSE....oooooooocoonicccaoos 59 Nota a la traducción: pesos y medidas ..
+Capítulo 4: habilidades ................. 61 Apéndice: guías generales y glosario...
+Adquisición de TaMgosS ...0oooooccccccccncooos 61 Índice alfabéticO.......00oooooooocoo coo
+Uso de las habilidades... 62
+Descripción de las habilidades ............... 66 Hoja de personaje....oooooocccccnoccooo
+Capítulo 5: dotes .....oooooocccconancco oo 87 Lista de las tablas numeradas
+Adquisición de dOt8S ....ooooocccccoccnconos 87 Tabla 1-1: modificadores de característica y
+PrerrequisitOS ....ooooccoconcoccnccnconcinnos 87 conjuros adicionalesS.......ooo..o..o........
+Tipos de dOteS....oooococconcaccnncanonnnoos 87 Tabla 2-1: ajustes raciales a las característica
+Descripción de las dOt8S....oooonnnccocoo.... 89 Tabla 3-1: salvación base y ataque base .....
+Tabla 3-2: experiencia y beneficios
+Capítulo 6: descripción ................ 103 dependientes del nivel...
+Alineamiento ..oooococcoccncocconcnncnconos 103 Tabla 3-3: el DÁrbarO ooo... c.oo.o...o
+ReligiÓN ..oooonncccicccoccncoccnccnnonnnos 106 Tabla 3-4: el bardo ...ooooonnnnicciocccco co
+Estadísticas esenciales .......oooooooccoco.o... 109 Tabla 3-5: conjuros conocidos por el bardo.
+Aspecto, personalidad y trasfondo .......... 110 Tabla 36: el cléri2O ..ooooonnn..ooc.oo.o...o
+Personajes a tu Medida. ...oooooooncocncccco. 110 Tabla 3-7: deidades. ...oooonn.onnoccoco oo
+Tabla 3-8: el druida. ...ooooo.o.o.oo.n.o...o....
+Capítulo 7: equipo ..0ooooocccccccnccooo 111 Tabla 3-9: el explorador ...ooooooococcccco
+Cómo equipar a tu personaje. .....ooo........ 111 Tabla 3-10: enemigos predilectos
+Riqueza y diNOTO ..ooocooccncoccoccnconccnos 112 delexplorador ..ooooooocioccconcconccnoo
+112 Tabla 3—1 1: el guerrero
+122 Tabla 3-12: el hechicero
+126 Tabla 3-13: conjuros conocidos
+porel hechicero. ...oooooocococccorccncccos 4
+133 Tabla 3-14: el MagO ..oooonnnniccccccnccnoo 46
+133 Tabla 3-16: daño de los monjes
+133 Pequeños y GrandeS ..ooococccccnconccno no 51
+135 Tabla 3-17: el paladíO ooo. 53
+136 Tabla 3-18: el pic. ..oooononocccccccnccncono 56
+137 Tabla 4—1: puntos de habilidad por nivel ..... 62
+138 Tabla 4-2: habilidades ......ooooo.oooo.ooo.o. oo. 63
+145 Tabla 43: ejemplos de Clases de dificultad. .. 64
+146 Tabla 4-4: ejemplos de pruebas enfrentadas .. 64
+154 Tabla 46: ejemplos de pruebas
+160 de caracterÍStiCa....ooooooooccccccconconc oo 66
+Tabla SL: dOteS ooo 90-91
+161 Tabla 6-1: alineamientos según clase,
+161 Taza y CIIQÍUTA. .oooooccnccccocccncnninons 104
+168 Tabla 6-5: efectos del envejecimiento....... 109
+Tabla 6-6: altura y peso aleatorios ........... 109
+169 Tabla 7-2: MONEAAS .oooocncccconcnconcnos 112
+177 Tabla 7-4: daño de armas
+179 Menudas y Grandes ....oocooccocccccccoso 114
+180 Tabla 73: MAS .oooccccccccccninnoo 116-117
+183 Tabla 8—1: modificadores de tamaño ........ 134
+191 Tabla 8-4: tamaño y escala de las criaturas. ... 149
+191 Tabla 8-5: modificadores
+195 ala tirada de ataque .ooooonnnnncccccccoo 151
+304 Tabla 8-8: penalizadores por combatir
+COM AOS ALMAS co coocccccncccccncnnni 155
+305 Tabla 8-9: expulsión de muertos vivientes .. 157
+Tabla 8—10: dureza y puntos de golpe
+316 de las armas, armaduras y
+escudos COTTIEMtesS ....ooooocccccccononoo 160
+Tabla 9-2: carga transportada. ....oooo.om.m..... 162
+Tabla 9-3: movimiento y distancia........... 162
+Tabla 9-4: movimiento obstaculizado ....... 163
+...8 Tabla 9$: terreno y movimiento terrestre .. 164
+..22 Tabla 97: fuentes de luz e iluminación ..... 165
+Tabla 9-8: dureza y puntos de golpe de las
+..22 armas, armaduras y escudos corrientes .. 166
+..25 Tabla 9-9: dureza y puntos de golpe
+..27 de materlales ...oooocnnnnnccccccaccnrio 166
+..31 Tabla 9—1 1: dureza y puntos de golpe
+..32 de ObjEtOS. .ooccoccocccccncccccccnnninos 166
+..35 Tabla 9-12: CD para derribar
+..38 O TOMPer ObjetOS...oooocnccccccccccnccoo 166
+Tabla 10—1: objetos afectados
+..39 por ataques IMÁgICOS ...0ooooccocccconcoso 177

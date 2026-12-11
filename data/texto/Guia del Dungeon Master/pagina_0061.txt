@@ -1,0 +1,114 @@
+TABLA 3-9: PAREDES
+Espesor CD de
+Tipo de pared típico rotura Dureza.
+Albañilería dE 35 8
+Albañilería (calidad sup,) 1” 35 8
+Albañilería reforzada Y 45 3
+¡Piedra excavada A 50 38
+¿Piedra natural Ss 65 8
+¿Papel Papel (delgado) 1 =
+¿Tratada mágicamente? — +20 x2
+2 Estos modificadores pueden aplicarse a cualquiera de las at
+3 Ó 50, lo que sea mayor.
+¿gura tras la pared. Los arqueros reciben 9/10 de coberti
+¿un +8 a la CA, un bonificador +4 en las salvaciones de ]
+¡y los beneficios del rasgo de clase de evasión mejora
+Suelos
+Como las paredes, el suelo de los dungeons puede ser
+de diferentes tipos.
+Enlosados: al igual que las paredes de albañilería, los
+suelos enlosados están compuestos de piedras convenientemente encajadas entre sí. Generalmente están rotas en di-
+¿ferentes grados y el limo y el moho aparecen en estas rotu
+Lras. Á veces se encuentra agua que corre en forma d
+L riachuelos entre las losas o crea pequeños charcos de agua e
+'tancada. Este tipo de suelos es el más común en los dungeor
+Enlosados con desniveles: con el tiempo, estos sue!
+¡necesario hacer una prueba de Equilibrio (CD 10) cuand
+| se intente correr o cargar sobre estas superficies. Los que f
+llen esta prueba no podrán moverse durante ese asalto, E
+tos suelos traicioneros deberían ser la excepción, no la reg
+Excavados en piedra: rugosos e irregulares, los sue
+excavados en piedra suelen estar cubiertos de grava, s
+ciedad, piedras sueltas y otros escombros. Es necesaric
+hacer una prueba de Equilibrio (CD 10) cuando se inte:
+gar sobre estas superficies. Los que fallen esta prueba ;
+rante ese asalto, pero no podrán correr ni cargar,
+Escombros leves: pequeños pedazos de roca cubre
+combros leves añaden 2 a la CD de las pruebas de Equ
+Escombros densos: el suelo está cubierto con escor
+tamaños, Cuesta dos casillas de movimiento entrar en 1
+combros densos, Los escombros densos añaden 5 ala CI
+¿Equilibrio y Piruetas, y 2 a la CD de las pruebas de Move
+De piedra pulida: trabajados y a veces pulidos, estos
+¡cuentran en dungeons creados por constructores habili
+¡ca de que un dungeon ha sido creado por enanos). A vec
+mosaicos mostrando imágenes y otras veces sólo hay
+De piedra natural: los suelos de las cavernas son ásp
+redes. La cavernas rara vez tienen grandes superficies lla
+los suelos tienen diferentes niveles. Dos superficies de
+pueden variar en la altura por un solo pie, y por lo tanto
+otro no es más difícil que subir unas escaleras, pero en ot
+Las paredes de piedra, las de hierro y las puertas de hierro su:
+gruesas como para bloquear la mayoría de conjuros de dete
+pensamientos; las paredes de madera, las puertas de madera
+suelen serlo, Aun así, una puerta secreta de piedra construida
+grosor de la pared y al menos de 1') bloquea la mayoría de cor
+dla lo puede bajar de golpe o elevarse de forma brusca muchos pies, requi-!
+_Puntos CD de riendo pruebas de Trepar para pasar de una superficie a otra. A no ser que|
+de golpe! trepar el camino esté muy gastado y bien señalizado sobre el suelo de una cueya|
+90pg 15 natural, cuesta 2 casillas de movimiento entrar en una casilla con el suelo;
+90 pg 20 _1  -¿depiedra natural, y la CD de las pruebas de Equilibrio y Piruetas aumenta
+180pg 15 J 15. Es imposible correr y realizar una carga, excepto sobre un sendero.
+540pg 22 + | Especiales: existe un gran número de detalles y características de los
+900pg 20 | suelos que pueden hacer que el dungeon sea un lugar más interesante..
+90pg 25) Resbaladizo: agua, hielo, limo o sangre pueden hacer que cualquier tipo de,
+1 pg 300 suelo de dungeon descrito en esta sección se vuelva más traicionero. Los
+60pg 21  Isuelosresbaladizos aumentan 5 la CD de la pruebas de Equilibrio y Piruetas,
+x23 = Rejillas: las rejillas tapan agujeros o zonas más pequeñas que la superf:
+cie del suelo. Generalmente son de hierro, pero las rejillas más grandes
+tteriores categorías, pueden estar hechas de grandes vigas. Muchas rejillas tienen bisagras pa-.
+ra permitir el acceso a su interior (las rejillas pueden cerrarse con llave co,
+mo sucede con las puertas), mientras que otras son permanentes y no se.
+ira obteniendo así —— pueden mover. Una rejilla típica de 1” de ancho tiene 25 puntos de
+golpe, dureza 10 y una CD de 27 en las pruebas de Fuerza para,
+sql romperla o limarla.
+Cornisas: las cornisas permiten que las criaturas se muevan por
+zonas elevadas. A veces rodean agujeros, o transcurren siguiendo,
+corrientes subterráneos, o surgen desde balcones y rodean grandes,
+disparar sobre los enemigos que están debajo. Las. cornisas cid
+chas (de 12” de ancho o menos) requieren que en todo movi
+miento que se haga se superen pruebas de Equilibrio (consultal,
+. descripción de esta habilidad en el Manual del jugador para las CD).
+Un fallo implica que el personaje va a caer desde la cornisa.
+"obtienen un bonificador de circunstancia +5. en las pruebas de Equi-|
+librio para moverse por ella. Un personaje que esté al lado de una be!
+8h. randilla obtiene un bonificador de circunstancia +2 en su prueba e,
+frentada de Fuerza para evitar que le empujen por el borde. Y
+“ Lascornisas también pueden tener paredes bajas de 2'6 3' de.
+altura a lo largo de sus bordes, que proporcionan cobertura.
+" contra los atacantes que estén a menos de 30' del otro lado de
+- lapared, mientras el blanco esté más cerca de la pared baja que
+el atacante.
+Í Suelos transparentes; están hechos de cristal reforzado o de ma:
+nte correr o car-]. teriales mágicos (incluso un muro de fuerza), y permiten ver lugaodrán actuar du- ¿ ¿res peligrosos desde una posición segura. A menudo se sitúan encima de la-
+| gunas de laya, arenas, guaridas de monstruos o salas de tortura. Pueden ser
+n el suelo. Los es- usados por los defensores para vigilar, desde arriba, que no entren intrusos.
+ilibrio y Piruetas. Deslizantes: son más bien un tipo de trampilla secreta, dado que nornbros de todos los malmente revelan algo que está debajo. Generalmente se abren de forma
+ma casilla con es- tan lenta que cualquiera que esté encima puede evitar fácilmente caer en
+) de las pruebas de el agujero que hay debajo, suponiendo que tenga algún lugar donde morse sigilosamente. verse. Si este suelo se desliza con suficiente rapidez hay una posibilidad
+suelos solo se en- de que un personaje caiga encima de lo que haya escondido debajo: un
+dosos (son la mar- agujero con estacas, un caldero con aceite hirviendo, una laguna llena de.
+es, en el suelo hay tiburones; en dicho caso, es una trampa (ver pág. 67). |
+r mármol pulido. Falsos: están diseñados para convertirse, por sorpresa, en algo muy
+eros como sus pa- peligroso. Con poner un mínimo de peso o empujando alguna palanca
+nas. En vez de eso, que esté cerca, aparecen púas del suelo o chorros de vapor, o surgen llasuelo adyacentes maradas desde agujeros ocultos, o el suelo entero se inclina. Estos suelos
+moverse de uno a tan extraños generalmente se encuentran en los fosos de combate y están
+ros lugares el sue- diseñados para hacer que los combates sean más interesantes y peligro-.
+sos. Construye estos suelos tal como lo harías con cualquier otra trampa.
+JETECTAR ¿Las puertas en los dungeons son algo más que meras. adas Ñi csalidós, Mel
+len ser lo bastante .chas veces pueden ser un encuentro en sí mismas. Después de todo, to
+ctar, como detectar ¿aquello que pueda activar una trampa desagradable, pueda ofrecerte una 5
+y las de piedra no ¿ta, te destruya con un conjuro o simplemente bloquee tu camino, merece to-|
+en la pared (con el da la atención de un explorador de dungeons. Las puertas de entrada pueden
+juros de detectar. — . ¡ser 'sólo aberturas con un dintel o pueden estar decoradas con tallas (gárgolas
+== o.caras de mirada lasciva), aunque muchas veces estas tallas son palabras que

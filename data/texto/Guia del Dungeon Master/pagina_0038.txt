@@ -1,0 +1,103 @@
+te ante un minotauro dormido y.se. deslizaal interior de una cámara mágica. ¿Ha superado el encuentro del minotauro? Si su objetivo era entrar
+en la cámara y el minotauro era un mero guardián, probablemente la respuesta sea sí. La decisión depende de ti.
+Sólo los personajes que toman parte en un encuentro deberían S
+recompensados. Los.que murieron o quedaron incapacitados antes.
+¡encuentro no ganan nada, incluso si más tarde son revividos o se 5]
+Par determinar el valor de un encuentro en PX, sigue los paños os)
+tes; A
+L Determina el nivel del grupo.(no olvides tener en cuenta eL NEBÍ
+onstruos como razas, página 172) si cualquiera de los personajes
+_Jesde una raza poderosa. bs
+2. Determina el VD de cada monstruo por separado para
+cuando sea derrotado.
+3. Usa la Tabla 2-6: recompensa en puntos de
+¡experiencia (un solo monstruo) y_ obtén la
+ecompensa en PX cruzando el nivel
+4, Divide el total de PX entre
+todos los personajes que iniciaron el encuentro (incluso si
+quedaron sin sentido, todos aquellos que
+tomaron parte en un encuentro ganarán experiencia por él),
+5. Suma los premios en PX de cada. 9
+onstruo derrotado y calcula la recompensa ——.—— <>
+tenida por.el grupo. A
+6. Repite el proceso con cada personaje...
+No des PX por criaturas que los enemigos convoquen o.enrolen en sus 3
+¿las mediante la magia. La habilidad de un enemigo para convocar o enropa esas criaturas ya forma parte del VD del enemigo.(no le das.a un PJ
+VARIANTE: CONVOCAR MONSTRUOS
+CONCRETOS
+Cuando un personaje lanza un conjuro de convocar monstruo o convocar aliado
+natural, consigue aleatoriamente una criatura típica de la clase que ha escogido. Como variante para tu campaña, puedes dictaminar que cada personaje
+consiga criaturas individuales específicas en lugar de aleatorias. Esta variante
+hace que los jugadores hagan más suyas las criaturas que convocan, aunque
+conlleva algunos problemas. Por este motivo, no lo permitas sin antes
+haberlo considerado cuidadosamente.
+Criaturas específicas: cada vez que un lanzador de conjuros convoca una sola
+criatura de una determinada clase, la criatura siempre es la misma. Un jugador
+puede tirar las características y puntos de golpe de cada criatura que convoque
+el personaje: su criatura específica puede estar por encima o por debajo de la
+media. Deja que el jugador pueda quedarse con valores medios en lugar de tirar
+los dados para evitar el riesgo de tener que arrastrar una criatura penosa por
+culpa de malas tiradas (no existe la regla “volver a tirar criatura desastrosa” s
+las puntuaciones de característica son malas). El jugador podría ponerle
+nombre a cada una de estas criaturas y definir incluso rasgos diferenciales.
+Varias criaturas: siempre que el lanzador de conjuros convoque más criaturas, la primera es siempre la misma, y cada una de las siguientes también.
+Así, si Mialee puede convocar hasta tres águilas celestiales de nombre Kulik,
+Skitky y Kliss, siempre acude Kulik cuando convoca una águila celestial, Kulik
+y Skitky cuando convoca dos, y las tres cuando convoca tres. El jugador puede
+tirar las puntuaciones de característica y los puntos de golpe de las tres.
+El lanzador de conjuros siempre obtiene las mismas criaturas sin importar qué versión del conjuro use. Mialee consigue a Kulik con convocar monstruo 1) y a Kulik más (posiblemente) Skitky y Kliss con convocar monstruo 111.
+Limitaciones a convocar: acceder una y otra vez a la misma criatura inteligente confiere a quien convoca ciertas ventajas. Puede, por ejemplo, enviar a
+la criatura a rastrear el terreno durante el tiempo que dure el conjuro y entonmás PX si un drow clérigo lanza azote sacrílego sobre ellos, así que no les.,
+des más si lo.que decide lanzar es convocar monstruo IV).
+Ejemplo: un grupo de cinco PJs derrota a dos monstruos de VD2yaun.
+¿monstruo de VD 3. El grupo consiste de un personaje de 3." nivel, tres.!
+¿personajes de 4* nivel, y un personaje de 5* nivel. El personaje de 3." ni-
+¿vel gana 600 PX por cada monstruo de VD 2 y 900 PX por el monstruo de
+¿VD 3. O sea, 2.100 PX, que al dividirlo entre 5 (el número de personajes
+¡del grupo) reporta una recompensa de experiencia de 420.PX. Los perso-
+Monstruos con VD inferior a 1
+; Algunos monstruos tienen fracciones da Le en nel VD.
+Por ejemplo, un solo orco no supone un buen desafío ;
+ni para un grupo de 1“ nivel, aunque dos sí podrían |
+serlo, Se puede conceder a un orco un VD
+de 1/2. En estos casos, calcula los PX.como
+si la criatura tuviese VD 1 y divide en-.
+tonces el resultado por dos. 4
+> Valor de desafío en
+las PNJs._
+e Un PNJ con una clase de PJ tiene un VD!
+_£____ igual al nivel del PNJ Así, un hechicero de 8;
+nivel es un. encuentro de 8? nivel Como regla general, doblar el número de enemigos suma 2 niveles al nivel del encuentro. Por tanto, dos guerreros de nivel 8 suponen un NE]
+¿de 10. Un grupo de cuatro PN]Js personajes a ap
+Jde NE 12,
+Algunas criaturas de gran poder podrían sepresentár un y desafío mayor de lo que su nivel sugiere. Por ejemplo, un drow dispone de resis-;
+tencia a conjuros (RC) y.otras aptitudes, con lo que su VD es igual a su.
+nivel +1. A
+ces, convocarla otra vez para que le explique lo que ha hallado. Si matan a la
+criatura (y, por tanto, la envían de regreso a su casa) o resulta disipada, no
+podrá ser convocada otra vez hasta pasadas 24 horas. Además se convoca
+una criatura menos de ese tipo porque la criatura no disponible ocupa aún el
+“espacio”. Así, si Kulik muere y ese mismo día Mialee convoca dos águilas
+celestiales, sólo acude Skitky (en lugar de Kulik y Skitky).
+Si la criatura que un personaje convoca es destruida verdaderamente (no sólo
+“muerta” mientras está convocada), ya no puede ser recuperada y el lanzador se
+queda con una criatura menos de ese tipo. Al acceder a un nuevo nivel, no
+obstante, el lanzador puede reemplazar la criatura destruida (ver a continuación).
+Reemplazo de criaturas: cada vez que un lanzador de conjuros gana un nivel
+en una clase con conjuros, puede abandonar una de sus criaturas y tirar por otra
+que ocupe su “espacio”. Por ejemplo, a nivel 5, Mialee puede convocar a Kulik,
+Skitky y Kliss con convocar monstruo [1/. Cuando alcanza el nivel 6, puede “dejar
+marchar” a una de sus criaturas y reemplazarla por una nueva. Si Kulik tiene unas
+características bajas o si ha muerto permanentemente, puede cambiarla por una
+nueva criatura al azar, que ocupará el espacio de la “primera águila celestial”.
+Mejora de las criaturas: los lanzadores de conjuros pueden hacer mejorar
+sus criaturas. Lo más habitual es hacerlo otorgándoles objetos mágicos u
+otros objetos especiales. El truco está en que una criatura convocada no
+puede llevarse nada de regreso a su casa. Cuando una criatura convocada
+desaparece, deja todas aquellas cosas que obtuviera mientras permaneció en
+el plano Material. Mialee no puede convocar a Kulik y darle una capa de resistencia. Tendría que viajar a su plano o traerla realmente al plano Material
+antes de poder darle nada que pudiese conservar para sí. La forma de conseguir traer realmente una criatura al plano Material es mediante aliado menor
+de los planos, aliado de los planos, aliado mayor de los planos, ligadura menor de
+los planos, ligadura de los planos, ligadura mayor de ps o umbral, puesto
+que éstos son todos conjuros de llamada que traen regálmente a la criatura en
+todo su ser hasta el lanzador de conjuros.

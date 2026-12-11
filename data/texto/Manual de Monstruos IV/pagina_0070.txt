@@ -1,0 +1,117 @@
+CA 18, toque 14, desprevenido 15; Esquiva, (+3 Des, +4 armadura,
++1 desvío)
+inmune sueño
+Fort +5, Ref +4, Vol +4 (+6 contra conjuros y aptitudes sortílegas)
+Debilidad ceguera ante la luz
+Vel 30' (6 casillas)
+A distancia ballesta de mano de gran calidad +8 (144/19-20 más
+veneno)
+Alcance 5' (10' con cadena armada)
+Atq base +4; Prs +5
+Opciones de ataque veneno (veneno drow, CD 13, inconsciente 1
+minuto/inconsciente 2d4 horas)
+Equipo de combate 3 dosis de veneno drow, poción de acelerar,
+poción de curar heridas graves, poción de resistencia de oso,
+varita de proyectiles mágicos (NL 5, 25 cargas)
+Conjuros de mago preparados (NL 5; probabilidad de fallo arcano 10%):
+3: manos ardientes potenciado (CD 14), volar
+22: invisibilidad, rayo abrasador (toque a distancia +7), ver lo
+invisible
+12: escudo, impacto verdadero, proyectil mágico, rayo de
+debilitamiento (toque a distancia +7)
+O: detectar magia, resistencia, sonido fantasma (CD 13), toque
+de fatiga (toque c/c +5, CD 13)
+Aptitudes sortílegas (NL 7):
+1/día: fuego feérico, luces danzantes, oscuridad
+Características Fue 13, Des 16, Con 12, Int 17, Sab 10, Car 10
+CE capaz de detectar puertas secretas u ocultas
+Dotes Competencia con arma exótica (cadena armada), Esquiva,
+Iniciativa mejorada, Inscribir rollo de pergamino*, Potenciar
+conjuro*, Soltura con un arma! (cadena armada), Sutileza con
+las armas?
+Habilidades Avistar +7, Buscar +5, Concentración +10,
+Conocimiento de conjuros +11, Escuchar +6, Intimidar +4,
+Saltar +6, Trepar +6
+Posesiones equipo de combate más camisote de mithril, cadena
+armada +1, ballesta de mano de gran calidad con 20 virotes,
+anillo de protección +1, 12 po
+Libro de conjuros conjuros preparados más 0: todos; 1. alarma,
+animar una cuerda, identificar, imagen silenciosa; 2.: telaraña,
+trepar cual arácnido; 3: toque vampírico
+Ceguera ante la luz (Ex): como el aguijón de Lolth.
+Los guardias arcanos son varones drow de talento combinado,
+que emplean el acero y la magia en combate. No son lo bastante
+poderosos como para continuar con sus estudios de magia, pero comprenden el funcionamiento de las instituciones arcanas lo bastante
+bien como para que los magos y hechiceros drow más poderosos
+consientan su presencia. Los guardias arcanos también han recibido
+entrenamiento marcial, combinándolo con sus estudios mágicos.
+El guardia arcano descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales, aumentos
+de característica por DG y bonificadores por equipo: Fue 12, Des
+Estrategias y tácticas
+Si tiene tiempo para prepararse, un guardia arcano lanzará escudo
+y volar antes del combate. Después tratará de alzarse por encima
+del alcance de sus enemigos, para sacar provecho al mayor alcance
+de su cadena armada. Usará su poción de acelerar si necesita realizar
+más ataques por turno.
+Si se encuentra volando, el guardia arcano tratará de reducir la
+amenaza de los combatientes en cuerpo a cuerpo de aspecto más
+capaz mediante rayos de debilitamiento. Después intentará situarse a
+10' de un lanzador de conjuros o algún otro personaje que emplee
+ataques a distancia, atacándolo con una combinación de conjuros
+y ataques con su cadena armada.
+En grupo, los guardias arcanos concentran sus conjuros sobre
+los objetivos más peligroso o los curanderos rivales, si llegan a
+convertirse en un problema.
+SACERDOTISA DROW
+Esta humanoide posee una suave piel negra, y cabello de un color plata
+pálido. Es algo más baja y delgada que un humano. Viste una coraza
+ennegrecida con una araña de cabeza humana grabada en ella; el
+escudo que sujeta luce una decoración similar.
+SACERDOTISA DROW VD 9
+Hembra drow Clr 8
+Humanoide Mediano (elfo) NM
+Inic +3; Sentidos visión en la oscuridad 120”; Avistar +6, Escuchar +6
+Idiomas común, élfico, infracomún, lenguaje de los signos drow
+CA 22, toque 14, desprevenida 19; (+3 Des, +6 armadura, +2
+escudo, +1 desvío)
+inmune sueño
+Fort +7, Ref +5, Vol +10 (+6 contra conjuros y aptitudes sortílegas)
+Debilidad ceguera ante la luz
+Vel 20' (4 casillas) con coraza; base 30'
+C/C daga de gran calidad +8/+3 (1d4+1/19-20 más veneno) o
+Atq base +6; Prs +7
+Opciones de ataque castigo 1/día (+4 al ataque, +8 a daño),
+veneno (veneno drow, CD 13, inconsciente 1 minuto/
+inconsciente 2d4 horas)
+Acciones especiales lanzamiento de conjuros espontáneo
+(infligir), reprender muertos vivientes 3/día (+0, 2d6+8, 8.)
+Equipo de combate 2 dosis de veneno drow, varita de curar heridas
+moderadas (34 cargas)
+Conjuros de clérigo preparados (NL 8, 1420+10 para superar RC):
+42: azote sacrílego” (CD 18, NL 9), caminar por el aire, convocar
+monstruo IV, libertad de movimiento
+3.2: círculo mágico contra el bien? (NL 9), convocar monstruo
+111, disipar magia, lanzar maldición (toque c/c +8, CD 17),
+purgar la invisibilidad
+22: campanas fúnebres (CD 16, NL 9), convocar monstruo ll,
+curar heridas moderadas, estallar? (CD 16), explosión de
+sonido (CD 16)
+1%: convocar monstruo l, curar heridas leves, escudo de entropía,
+fatalidad (CD 15), infligir heridas leves” (toque c/c +8),
+perdición
+0: curar heridas menores (2), detectar magia, detectar veneno,
+guía, resistencia
+D: conjuro de dominio; Deidad: Lolth. Dominios: Destrucción, Mal.
+Aptitudes sortílegas (NL 8):
+1/día: fuego feérico, luces danzantes, oscuridad
+Características Fue 13, Des 16, Con 12, Int 12, Sab 19, Car 10
+CE capaz de detectar puertas secretas u ocultas
+Dotes Aumentar convocación, Conjurar en combate, Conjuros
+penetrantes
+Habilidades Avistar +6, Buscar +3, Concentración +12,
+Conocimiento de conjuros +12, Diplomacia +5, Escuchar +6,
+Saber (religión) +4, Saber (los Planos) +4
+Posesiones equipo de combate más coraza +1, escudo ligero
+de acero +1, daga de gran calidad, maza ligera, guantes de
+Destreza +2, presea de Sabiduría +2, anillo de protección +1
+Ceguera ante la luz (Ex): como el aguijón de Lolth.

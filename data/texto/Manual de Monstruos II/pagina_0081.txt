@@ -1,0 +1,77 @@
+puede moverse ni realizar ninguna acción. La cerradura mental
+puede negar varias formas especiales de movimiento, y la criatupuede resultar dañada por ello, Por ejemplo, una criarura voladora se caería al no poder batir las alas, y una criatura nadadora
+podría ahogarse al no poder mover las extremidades. El efecto
+dura 20 asaltos, pero puede ser disipado antes.
+Borrado mental (Sb): mediante un ataque de toque cuerpo a
+ruerpo con éxito, un doppelgánguer etéreo puede borrar todo remuerdo de su existencia de la mente de un oponente. No hay tiro
+de salvación.
+| Curación rápida (Ex): un doppelgánguer etéreo recupera los
+¿puntos de golpe perdidos a un ritmo de 3 por asalto. La curación
+| sípida no recupera los puntos perdidos a causa de la inanición, la
+o sdola asfixia, y no permite al doppelgánguer etéreo regenerar o
+1 jolvera unir partes del cuerpo perdidas.
+Desplazamiento de plano (St): el doppelgánguer etéreo puede
+usar desplazamiento de plano (nivel 207 de lanzador; salvación de
+Voluntad CD 17).
+o DRAGON GEMA
+los dragones gema son una subcategoría de dragones que pasa
+gran parte de su tiempo en los planos Interiores. Todos son psiótitamente poderosos, aunque, para la mayor parte de los observadores, sus talentos psíquicos son indistinguibles de la hechicetía. Los dragones gema tienden a ser distantes, solitarios y
+Í egocéntricos,
+Todos los dragones se vuelven más poderosos a medida que entejecen. Su longitud varía desde algunos pies al salir del cascarón
+hasta más de 100' al llegar a la categoría de gran sierpe.
+UITEGORÍAS DE EDAD DE LOS DRAGONES
+Categoría Edad (años)
+md Muy joven 6-15
+WE Joven 16-25
+El Juvenil 26-50
+5 Joven adulto 51-100
+¡ Adulto maduro 201-400
+Gran sierpe (gran wr) 1.201+
+Alvivir principalmente en los planos Interiores, los dragones gemhan desarrollado dietas inusuales. Aunque disfrutan de la vanedad en las comidas, pueden subsistir indefinidamente consutiendo materia elemental. Los dragones gema no son nativos de
+lsplanos Interiores, y se puede encontrar todo tipo de ellos en
+1 todos los planos, si bien prefieren ciertos entornos.
+Como todos los dragones, los dragones gema son increíblementecodiciosos, Acaparan riquezas, apilando montones de monedas y
+reuniendo tantas gemas, joyas y objetos mágicos como les es posifia Los que reúnen grandes tesoros se vuelven ligeramente paramicos, y sólo se aventuran fuera de sus guaridas para patrullar las
+cercanías o conseguir comida. Para los dragones, todos los tesoros
+del mundo no bastan: se regocijan mirándolos, y disfrutan de su
+resplandor, A los dragones les gusta hacer sus lechos en sus tesoros,
+dando forma a los huecos y montones para acomodar sus cuerpos.
+Para cuando el dragón llega a la categoría de eran sierpe, cientos de
+gemas y monedas ya han quedado incrustadas en su piel.
+Todos los dragones hablan dracónico.
+TAMANO
+El frente y alcance de los dragones se van incrementando con su
+tamaño, según la siguiente tabla.
+FRENTE Y ALCANCE DE LOS DRAGONES
+Tamaño Frente Alcance
+Pequeño 5x5 Se
+Mediano 5x5 5
+Crande 5x10 19
+Cargantuesco 20 x 40 15
+*Alcance superior al normal para una criatura de este tamaño.
+COMBATE
+Cuando es más Joven, el dragón ataca con sus poderosas garras y
+mordiscos, Á medida que va envejeciendo y creciendo, adquiere
+otras formas de ataque (ver Ataques de los dragones', más adelanre). Además puede usar un arma de aliento, y asimismo puede te
+ner acceso a varias aptitudes especiales, dependiendo de su tipo
+(ver descripciones individuales).
+El dragón suele preferir el combate en vuelo, manteniéndose
+fuera del alcance del enemigo hasta que lo ha agotado con ataques a distancia. Los dragones más viejos e inteligentes son ex
+pertos en evaluar a sus oponentes y eliminar a los más peligrosos
+primero (o bien evitarlos mientras eliminan a los más débiles),
+La siguiente tabla describe los ataques físicos que el dragón va
+adquiriendo a medida que aumenta de tamaño, Las dos últimas fi
+as de la tabla indican los modificadores de ataque y de daño p:
+cada ataque, El dragón obtiene su bonificador de ataque completo para el ataque de mordisco, que siempre es su ataque principal.
+Los ataques de garra, aletazo y coletazo son todos secundarios, de
+modo que se efecrúan con un penalizador de —5. Los ataques de
+aplastamiento y barrido son ataques especiales que no requieren
+tirada de ataque (ver más adelante). Para determinar el bonificador de daño para cada ataque, multiplica el valor indicado en la
+última fila por el bonificador de Fuerza del dragón,
+ÁTAQUES DE LOS DRAGONES
+Tamaño Mordisco Garra Aletazo Coletazo Aplasta. Barrido
+Pequeño dé 1d4
+Gargantuesco 4d6 2d3 2d6 2d8 ád6 2d6
+Bonif. de
+ataque completo  -5 5 5 salv. Ref salv. Ref
+Bonificador

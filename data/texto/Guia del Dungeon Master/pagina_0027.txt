@@ -1,0 +1,107 @@
+que la prepara pero que, llegado el momento,.no la realiza. Tienes dos
+opciones:
++ Permitir que el personaje siga con la siguiente acción a expensas de
+perder la acción preparada.
++ Permitir que haga una prueba de Sabiduría (CD 15) para evitar lle- ,
+var a cabo la acción. Así, si un personaje cubre una puerta con una /
+ballesta, puede hacer una prueba de Sabiduría para evitar disparar-1
+la cuando un amigo la cruza. Una prueba. con éxito implica que no.;
+dispara, y sigue preparado para disparar al necrófago que persigue a,
+su amigo. Un fallo implica que completa la acción preparada y dis-.
+| para a la primera criatura que cruza la puerta: su amigo.
+¡Los jugadores despiertos pronto aprenderán que es mejor ser con-
+¿creto que hacer afirmaciones generales. Si un personaje cubre una
+puerta con una ballesta, podría decir: “Disparo al primer enemigo que
+cruce la puerta”, Aunque los jugadores pueden beneficiarse al ser concretos en sus afirmaciones, deberías decidir cuándo son demasiado
+concretos. “Cubro la puerta y disparo al primer necrófago no herido
+¿que la cruce” sería demasiado específico. Teniendo en cuenta que todo.
+¿ocurre en un momento, no parece fácil distinguir “un necrófago no he-!
+rido” de uno herido. Depende de ti, en última instancia. ¿
+No permitas alos jugadores que usen las acciones preparadas fuera,
+del combate. Mientras que los ejemplos dados arriba son aceptables en
+medio de un encuentro, un personaje no puede usar una acción preparada para cubrir una puerta con su ballesta fuera del combate. Está
+bien que un jugador diga que cubre la puerta, pero eso sólo significa
+que si algo la atraviesa, difícilmente será tomado por sorpresa. Si quien
+¡entra no es consciente de su presencia, el personaje que cubre la puer-
+Lta tendría una acción parcial puesto que ha sorprendido al que entra,
+¡pudiendo por ello disparar su arma. De otro modo, tendría que tirar
+¿iniciativa normalmente.
+TIRADAS DE ATAQUE
+¿Tirar un d20 para ver si un ataque tiene éxito es el pan nuestro de cada
+¡día en los encuentros de combate. Es la tirada más común en toda campaña. Por.eso, corre el riesgo de convertirse en algo aburrido. Cuando
+una tirada tan excitante e importante como aquella de la que depende
+el éxito o fracaso en el combate se vuelve tediosa, tienes que ponerle
+remedio como sea. !
+Las tiradas de ataque se vuelven aburridas cuando el jugador siente!
+que no son más que un desenlace esperado, o que su personaje no tie- |.
+ne posibilidad alguna de tener éxito. Una de las formas en que las. re-,
+glas tratan este problema es mediante el uso de los bonificadores decrecientes en los ataques múltiples. Aun cuando el primer ataque de
+TRAS EL TELÓN: GOLPES CRÍTICOS
+Los golpes críticos existen en el juego para ofrecer momentos de emocionante tensión. No obstante, los críticos son mortales. Los P]s, durante el
+transcurso de una sola sesión de juego, por no hablar de una campaña, son
+objeto de muchas más tiradas de ataque que cualquier PNJ, pues se ven involucrados en todas las luchas mientras que los PNJs sólo en una (en la que
+son derrotados por los Ps). Así, se van a descargar más críticos sobre cada
+PJ] que sobre cada PN] (aunque el PN] no conseguirá sobrevivirlos).
+Cualquier P] tiene más posibilidades de sobrevivir a un encuentro, aunque un
+crítico contra el personaje puede cambiarlo todo. Ten siempre en cuenta este
+hecho potencial y decide cómo vas a tratar el tema en el futuro.
+La razón por la que los críticos multiplican el daño, más que la propia
+tirada, es que a niveles altos adquieren relevancia. Cuando un guerrero de
+nivel alto suma un +5 a su daño por magia y un +10 por su Fuerza aumentada también mágicamente, el resultado de 1d8 de la espada larga se
+convierte en algo trivial, incluso si se dobla con un crítico. Es al multiplicar
+todo el daño, tanto dado como bonificadores, cuando el crítico se vuelve
+peligroso. De hecho, si se dan uno o dos críticos, pueden decidir el curso
+de la lucha. Por eso hacen el juego más interesante y a la vez más incontrolable.
+un personaje siempre lo acierte todo, esto no tiene por qué ser verdad,
+en el segundo o.en el tercero. j
+La descripción visual es un buen antídoto contra el muermo en el |
+caso de las tiradas de ataque. No es sólo un golpe, sino un corte sobre,
+¿el cuello del dragón que deja. escapar una gota de hediondo icor. Busca.
+¿más adelante consejos acerca de las descripciones.
+Golpes GFCOS 2
+Cuando alguien obtiene un 20 en una tirada de ataque, debes asegu-¿.
+,rarte de que queda claro que eso significa una amenaza de crítico, no,
+Lun crítico. Si llamamos a esta tirada “amenaza”, aumentaremos las ex-|
+pectativas ante la tirada que confirmará el hecho. Cuando se consigue,
+un crítico, una parte vital de la criatura es golpeada. Es tu oportunidad
+de ofrecer una imagen narrativa con todo lujo de detalles que manten-;
+ga la tensión al más alto nivel: “El mazazo alcanza al orco de pleno en!
+un lado de su enorme cabeza (deja escapar un tosco gemido).a la vez.
+que sus rodillas se doblan a causa del impacto”. EA
+E Algunos seres son inmunes a los críticos porque no tienen órganos;
+¿vitales, puntos débiles o diferencias entre una parte del cuerpo y otra...
+¿Un gólem de piedra es una masa de piedra compacta y con forma hu-.
+manoide. Un fantasma es todo vapor insustancial, Un cieno gris no tie-:
+ne una parte frontal, una central o una trasera. -- az ]
+DAÑO
+Puesto que el combate es una parte importante del juego, el empleo)
+del daño. es también una parte importante cuando se.es DM. )
+Daño no letal. ARTO Ad
+Cuando tenga lugar un combate, asegúrate de que describes: de: forma]
+diferente el daño leral y. el no letal. La distinción debería ser clara!
+tanto en la imaginación de los jugadores como en las hojas de los personajes. a
+Usa el daño no letal en tu beneficio. Es una herramienta muy valio-,
+sa si tus planes de aventura incluyen la captura o derrota de tus P]s y.
+no quieres arriesgarte a matarlos. No obstante, si los oponentes de los.
+PJs acaban inflingiéndoles daño no letal con demasiada frecuencia, los
+jugadores empezarán a perder el sentimiento de que sus personajes están en peligro. Usa el daño no letal con mucha moderación, pero con
+animo ceca E SS ET E
+Los jugadores, por lo general, odian que sus personajes sean captu-
+¿rados. Cuando tus PNJs. comiencen a causar daño no letal sobre los
+personajes, puede que los PJs.se preocupen más que si estuviesen recibiendo daño normal. SS
+Recuerda, un crítico parece que produzca una cantidad ingente de daño
+pero la diferencia entre el daño doblado de un crítico y un golpe no es mayor
+que la diferencia entre un fallo y un golpe. El crítico triple, no obstante, es
+como dar golpes de más dos veces, y un cuádruple es como golpear tres
+veces más.
+Las armas del Manual del jugador están equilibradas teniendo la
+siguiente idea en mente: las armas que pueden triplicar el daño con críticos, sólo lo hacen con el 20 natural. Las que doblan el daño, lo hacen sobre
+19-20. Las hachas son grandes y pesadas. Son, sin duda, difíciles de utilizar
+con eficacia, pero cuando se hace así, el efecto es devastador. Un verdugo
+usa el hacha por esa razón. Las espadas son más precisas (los espadachines dan golpes decisivos más a menudo, aunque no son tan definitorios
+como aquellos asestados por las hachas). Se han tenido en consideración
+algunos otros factores (el alcance, la habilidad de usar un arma como arrojadiza y otros), pero ésta es, en su mayor parte, la regla básica que viene de
+la experiencia. Sería un error añadir a la lista nuevas armas que produjeran
+críticos con triple daño al obtener 19-20 (estos resultados se pueden
+conseguir a través de la magia o dotes, pero no deberían ser algo intrínseco
+del arma).

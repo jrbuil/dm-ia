@@ -1,0 +1,95 @@
+CA: el bonificador de armadura natural cambia por un número ba:
+en el tamaño del zombi:
+Menudo o más pequeño +0
+Pequeño +1
+Mediano +2
+Grande +3
+Enorme +4
+Gargantuesco +7
+Colosal +11
+Ataque base: un zombi posee un ataque base igual a 1/2 de
+Ataques: un zombi conserva todas sus armas naturales, ataques
+armas manufacturadas, y las competencias con armas de la cria
+base. Un zombi también obtiene un ataque de golpetazo.
+Daño: las armas naturales y manufacturadas infligen daño nor
+mente. Un ataque de golpetazo inflige daño dependiendo del tam
+del zombi. Si la criatura poseía uno, utiliza el que sea mejor de los
+Minúsculo 1
+Diminuto 1d2
+Menudo 1d3
+Pequeño 1d4
+Mediano 1d6
+Grande 1d8
+Enorme 2d6
+Gargantuesco 2d8
+Colosal 4d6
+Ataques especiales: un zombi no conserva ninguno de los ata:
+especiales de la criatura base.
+Cualidades especiales: un zombi pierde la mayoría de las cua
+des especiales de la criatura base. Conserva cualquier cualidad esp:
+extraordinaria que mejore sus ataques cuerpo a cuerpo o a distal
+Un esqueleto obtiene la cualidad especial siguiente.
+Zombi, kóbold
+Muerto viviente Pequeño
+Dados de golpe: 2d12+3 (16 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas; no puede correr)
+desprevenido 13
+Ataque base/Presa: +1/4
+Ataque: lanza +1 c/c (1d6-1/x3) o golpetazo +1 c/c
+(1d4-1) o ballesta ligera +1 a distancia
+Ataque completo: lanza +1 c/c (1d6-1/x3) o golpetazo +1 c/c
+(1d4-1) o ballesta ligera +1 a distancia
+Espacio/Alcance: 5/5
+Ataques especiales: =
+Cualidades especiales: rasgos de muerto viviente, reducción
+del daño 5/cortante, solamente acciones
+únicas, visión en la oscuridad hasta 60'
+Salvaciones: Fort +0, Ref+0, Vol +3
+Características: Fue 8, Des 11, Con—,
+Int— Sab 10, Car 1
+Habilidades: —
+Dotes: Dureza
+Entorno: bosques templados
+Organización: cualquiera
+Valor de desafío: 1/2
+Tesoro: ninguno
+Alineamiento: neutral maligno (siempre)
+Avance: ninguno
+Ajuste de nivel: o
+sado Solamente acciones únicas (Ex): los zombis tienen malos reflejos ys
+mente pueden efectuar una única acción de movimiento o acciónd
+ataque por asalto. Un zombi puede moverse hasta el máximo de suy
+dad y atacar en el mismo asalto, pero solamente si intenta cargar.
+Salvaciones: los bonificadores a las salvaciones base son Fort+14'
+Características: la Fuerza de un zombi se incrementa en +2,
+Destreza se reduce en 2, no tiene puntuaciones de Constitucióne
+Inteligencia, su Sabiduría cambia a 10 y su Carisma cambiaa1.
+sus Habilidades: un zombi no tiene habilidades. E
+Dotes: un zombi pierde todas las dotes de la criatura base y obtiers,
+con Dureza. —
+tura Entorno: cualquiera terrestre o subterráneo.
+Organización: cualquiera.
+mal- Valor de desafío: según sus DG, como sigue.
+¡año
+dos. Dados de golpe Valor de desafio
+ques
+Tesoro: ninguno.
+lida- Alineamiento: neutral maligno (siempre). J
+cial Avance: como la criatura base, pero con el doble de DG (máximo) |
+1cia. o: si la criatura avanzaba según clase de personaje. J |
+Ajuste de nivel: — —Á:
+Zombi, plebeyo humano Zombi, saurión |
+Muerto viviente Mediano Muerto viviente Mediano [
+30' (6 casillas; no puede correr) 30 (6 casillas; no puede correr) o
+desprevenido 11 desprevenido 16
+golpetazo +2 c/c (1d6+1) o clava +2 c/c gran clava +3 c/c (1d10+1) o mordisco
+rasgos de muerto viviente, reducción rasgos de muerto viviente, reducción
+del daño 5/cortante, solamente acciones del daño 5/cortante, solamente
+únicas, visión en la oscuridad hasta 60' acciones únicas, visión en la oscuridad
+Dureza Dureza
+cualquiera subterráneo
+cualquiera cualquiera |
+ninguno ninguno 4
+neutral maligno (siempre) neutral maligno (siempre)
+ninguno ninguno

@@ -1,0 +1,107 @@
+Trampa de flecha simple: VD 1; mecánica disparador de proximidad;
+rearme manual; Atq +10 a distancia (1d6/X3, flecha); Buscar (CD 20); Inutilizar mecanismo (CD 20). Precio de mercado: 2,000. po.. bas
+Trampa de foso oculto; VD 1; mecánica; disparador de localización; rearme manual; TS Reflejos (CD 20) evita; 10' de profundidad (1d6, caída); Bus-+
+car (CD 24); Inutilizar mecanismo (CD 20). Precio de mercado; 1.800 po... —+
+¡ Trampa de foso profundo; VD 1; mecánica; disparador de localiza-
+Isión; rearme manual; desactivación por interruptor oculto (Buscar [CD.
+125)), TS Reflejos (CD 15) evita; 20' de profundidad (2d6, caída); blancos
+¡múltiples (el primer blanco en. cada. una de dos casillas de 5' adyacentes).
+[Buscar (CD 20); Inutilizar mecanismo (CD 23). Precio de mercado: 1.300 po. |
+| Trampa de hoja en el muro; VD 1; Mecánica; disparador de contacto;
+rearme automático; desactivación por interruptor oculto (Buscar [CD 25));
+Atq +10 cuerpo a cuerpo (2d4/X4, guadaña); Buscar (CD 22); Inutilizar mecanismo (CD 22). Precio mercado; 2.500 po.
+Trampa de hoja segadora: VD 1; mecánica; disparador de localización;
+¡rearme automático; Atq +8 cuerpo a. cuerpo (1d8/X3); Buscar (CD 21); Inuyilizar mecanismo (CD 20). Precio mercado: 1.700 po.
+1; mecánica; disparador de localización; rearm
+jnual; Atq+12a distancia (1d8/x3, lanza); Buscar (CD 20); Inutilizar mecanismo. |
+(CD20). Nota: 200' de alcance máximo, el objetivo se determina aleatoriamente |
+entre todos los que estén en su trayectoria. Precio mercado: 1.200 po.
+Trampa de rastrillo: VD 1; mecánica; disparador de localización; rearme manual; Atq +10 c/c (3d6); Buscar (CD 20); Inut. mec. (CD 20). Nota: el daño sólo se
+aplica alos que están debajo del rastrillo. Bloquea el paso. Precio de mercado: 1.400 po.
+Trampa de roca rodante: VD 1; mecánica; disparador de localización;
+|rearme manual; Atq +10 cuerpo a cuerpo (2d6, roca); Buscar (CD 20); Inupr mecanismo (CD 22). Precio de mercado: 1.400 po...
+Tlampas. de VD2 py A
+¡Cadena de derribo: VD 2; mecánica; disparador de localización; rearme auto-
+¿mático; trampas múltiples (derribar y ataque cuerpo a.cuerpo); Atq +15 cuerpo
+¡cuerpo de toque (derribo), Atq +15 cuerpo a cuerpo (2d4+2, cadena armada);
+¡Buscar (CD 15); Inutilizar mecanismo (CD 18), Precio de mercado; 3,800 po.
+| Nota: En realidad esta trampa es una trampa de VD 1 que derriba y una
+segunda trampa de VD 1 que ataca con una cadena armada, Si el ataque de .
+derribo tiene éxito, se aplica un bonificador de +4 al ataque de la cadena ar:
+mada, ya que el oponente está en el suelo, LA
+Caja de moho marrón: VD 2; mecánica; disparador de contacto
+la caja); rearme automático; aura de frío de 5' (3d6, frío no letal); Buscar
+(CD 22); Inutilizar mecanismo (CD 16). Precio de mercado: 3.000 po.
+Ladrillos desde el techo: VD 2; mecánica; disparador de contacto; rearme por reparación; Atq +12 cuerpo.a cuerpo (2d6, ladrillos); blancos múltiples (todos los blancos en dos casillas de 5 adyacentes); Buscar (CD 20);
+Inutilizar mecanismo (CD 20). Precio. de mercado: 2.400 po,
+Trampa de aguja envenenada: VD 2; mecánica; disparador de contacto;
+rearme por reparación; desactivación por cerradura (Abrir cerraduras [CD
+30); Atq +17 cuerpo a cuerpo (1 más veneno, aguja); veneno (hiñito azul, TS
+¿Joraleza [CD 14] resiste (sólo yeneno), 1 Con/inconsciencia); Buscar (CD
+122); Inutilizar mecanismo (CD 17). Precio de mercado: 4.720 po.
+| Trampa de foso: VD 2; mecánica; disparador de localización; rearme
+manual; TS Reflejos (CD 20) evita; 40' de profundidad (4d6, caída); Buscar
+(CD 20); Inutilizar mecanismo (CD 20). Precio de mercado: 2.000 po.
+Trampa de foso con estacas: VD 2; mecánica; disparador de localización; rearme automático; TS Reflejos (CD 20) evita; 20' de profundidad (2d, caída); blancos múltiples (el primer blanco en cada una de dos casillas de 5 adyacentes); estacas de foso (Atq +10 cuerpo a cuerpo, 1d4 estacas por blanco para 1d4+2 cada
+una); Buscar (CD 18); Inutilizar mecanismo (CD 15). Precio de mercado: 1.600 po.
+Trampa de foso muy oculto: VD 2; mecánica; disparador de localización;
+¡Tearme por reparación; TS Reflejos (CD 20) evita; 10' de profundidad (1d6, caí-
+¡da); Buscar (CD 27); Inutilizar mecanismo (CD 20). Precio de mercado: 4.400 po. .
+Trampa de foso oculto; VD 2; mecánica; disparador de Jocalización; rear-.
+ual; TS Reflejos (CD 20) evita; 20 de profundidad (2d6, caída); blancos
+múltiples (el primer blanco en cada una de dos casillas de 5' adyacentes); Bus- :
+¡car(CD 24); Inutilizar mecanismo (CD 19). Precio de mercado: 3.400 po.
+Trampa de infligir heridas leves: VD 2; dispositivo mágico; disparador del
+contacto; rearme automático; efecto de conjuro (infligir heridas leves, clérigo;
+de 15 nivel, TS Voluntad [CD 11] mitad de daño, 1d8+1); Buscar (CD 26);.,
+Inutilizar mecanismo (CD 26). Coste: 500 po, 40 PX.
+Trampa de jabalina; VD 2, mecánica; disparador de localización; rear- |
+me manual; Atq +16 a distancia (1d6+4, jabalina); Buscar (CD 20); Inutili- |
+¿zar mecanismo (CD 18). Precio. de mercado: 4.800 po.
+.¿-— Trampa de manos ardientes; VD 2; dispositivo mágico; disparador de
+¡proximidad (alarma); rearme automático; efecto de conjuro (manos ardien-
+| tes, mago de 1." nivel, TS Reflejos [CD 11] mitad de daño, 1d4 fuego); Buscar (CD 26); Inutilizar mecanismo (CD 26). Coste: 500. po, 40.PX. |
++ Trampa de red grande; VD 2; mecánica; disparador de localización; re-,
+Larme manual; Atq +5 c/c (yer nota); Buscar (CD 20); Inutilizar mecanismo |
+(CD 25). Nota: en una casilla de 10', la red (Fue 18) apresa alos personajes que
+fallen una salvación de Reflejos (CD 14). Precio de mercado: 3.000 po.
+Trampas de VD 3_
+Bloques de roca desde el techo: VD 3; mecánica; disparador de Jocalización; |
+rearme por reparación; Atq +10 cuerpo a cuerpo (4d6, bloques de roca); Bus-
+¿car (CD 25); Inutilizar mecanismo (CD 20). Precio de mercado: 5.400 po.
++) —Péndulo en el techo: VD 3; mecánica; disparador temporal; rearme au-,
+Ltomático; Atq +15 cuerpo a cuerpo (1d12+8/X3, gran hacha); Buscar (CD
+15); Inurilizar mecanismo (CD 27). Precio de mercado; 14,100 po. j
+Salva de agujas: VD 3; mecánica; disparador de localización; rearme ,
+ee Atq +20 a distancia (244); Buscar (CD 22); Inutilizar mecanismo |
+Doa de flecha ácida de Melf VD 3; dispositivo: mágico; disparador de proximidad (alarma); rearme automático; Atq +2 de toque a distancia; efecto de
+conjuro (flecha ácida de Melf, mago de 31" nivel, 2d4 ácido/asalto durante 2 asal- |
+tos); Buscar (CD 27); Inutilizar mecanismo (CD.27). Coste; 3.000 po,.240 PX. |
+Trampa de flecha envenenada: VD 3; mecánica; disparador de contacto; |
+rearme manual; desactivación por cerradura (Abrir cerraduras [CD 30]; Atg..
++12 a distancia (1d8 más veneno, flecha); veneno (veneno de escorpiónmons- |
+truoso Grande, TS Fortaleza [CD 14] resiste, 1d4 Con/1d4 Con); Buscar (CD |
+19); Inutilizar mecanismo (CD 15). Precio de mercado: 2.900 po, j
+Trampa de foso: VD 3; mecánica; disparador de localización; rearme
+manual; TS Reflejos (CD 20) evita; 60” de profundidad (6d6, caída); Buscar
+(CD 20); Inutilizar mecanismo (CD 20). Precio de mercado; 3.000 po,
+Trampa de foso con estacas: VD 3; mecánica; disparador de localización; rearme manual; TS Reflejos (CD 20) evita; 20' de profundidad (2d6,
+caída); blancos múltiples (el primer blanco en cada una de dos casillas de $
+adyacentes); estacas de foso (Atg +10 cuerpo a cuerpo, 1d4 estacas por blanco para 1d4+2 cada una); Buscar (CD 21); Inutilizar mecanismo (CD 20).
+Precio de. mercado; 3.600. po.
+Trampa de foso oculto; VD 3; mecánica; ¿disparador de localización; rearme manual; TS Reflejos (CD 20) evita; 30' de profundidad (3d6, caída); blancos múltiples (el primer blanco en cada una de dos casillas adyacentes); Buscar (CD 24); Inutilizar mecanismo (CD 18). Precio de mercado: 4.800 po,
+Trampa de fuego: VD 3; conjuro; disparador por conjuro; sin rearme; efecto de conjuro (trampa de fuego, druida de 3." nivel; TS Reflejos [CD 13] mitad de daño, 1d4+3 fuego); Buscar (CD 27); Inutilizar mecanismo (CD 27).
+Coste: 85 po por contratar a un PNL lanzador de conjuros.
+Trampa de manos ardientes: VD 3 dispositivo mágico; disparador de proximidad (alarma); rearme automático; efecto de conjuro (manos ardientes,
+mago de 5; nivel, TS Reflejos [CD 11] mitad de daño, 5d4 fuego); Buscar
+(CD 26); Inutilizar mecanismo (CD 26), Coste: 2.500 po, 200 PX.
+Trampa de perdición prolongado; VD 3; dispositivo mágico; disparador
+de proximidad (detectar el bien); rearme automático; efecto de conjuro (perdición prolongado, clérigo de 3.” nivel, TS Voluntad [CD 13] niega); Buscar |
+(CD 27); Inutilizar mecanismo (CD 27). Coste: 3.500 po, 280 PX, l
+Trampa de toque de necrófago: VD 3; dispositivo mágico; disparador de pro- |
+ximidad; rearme automático; efecto de conjuro (toque de necrófago, mago de 3."
+¿nivel, TS Fortaleza [CD 13] niega); Buscar (CD 27); JInutilizar mecanismo(CD
+Trampas de VD di
+Desplome de columna: VD 4 mecánica; disparador de contacto (uni-
+¿do);. sin rearme; Atg +15 cuerpo a cuerpo (6d6, bloques de roca); Buscar
+(CD 20); Inutilizar mecanismo (CD 24). Precio de mercado: 8.800 po.

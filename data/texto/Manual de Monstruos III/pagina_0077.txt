@@ -1,0 +1,108 @@
+Muerto viviente Mediano
+Dado de golpe: 12d12 (78 pg)
+Iniciativa: +1
+Velocidad: 20' (4 casillas)
+CA: 20 (natural +4, Destreza +1, desvío +5), toque
+desprevenido 19
+Ataque base/Presa: +6/+3
+Ataque: garra +3 c/c (1d4-3 más consunción de
+energía)
+Ataque completo: 2 garras +3 c/c (1d4-3
+más consunción de energía)
+Frente/Alcance: 5/5'
+Ataques especiales: aptitudes
+sortílegas, consunción de energía
+Cualidades especiales: gracia Z
+sacrílega, rasgos de muerto $
+viviente, visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +9, Ref
+Características: Fue 4, Des 13,
+Habilidades: Averiguar
+intenciones +14,
+Concentración +19 (+23
+conjurando a la defensiva),
+Conocimiento de conjuros +18,
+Diplomacia +25, Engañar +19,
+Intimidar +21, Reunir información +17,
+Saber (arcano) +18, Saber (los Planos) +18,
+Trato con
+animales +14
+Dotes: Aumentar convocación, Conjurar
+en combate, Negociador, Persuasivo,
+Soltura con una escuela de magia
+(conjuración)
+Entorno: cualquiera
+Organización: solitario más 1 monstruo
+de la lista de convocar monstruo VI
+Valor de desafío: 11
+Tesoro: doble estándar
+Alineamiento: siempre legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: +3
+Este humano marchito y envejecido crepita con u
+una luz que parece que le mantiene unido. Sus
+que han encogido, al igual que los músculos, q
+sostenerle.
+Los extraños lúgubres son antiguos humanoides,
+marchitados y paranoicos debido al contacto que +
+el plano de Energía negativa. Utilizan esta energía
+protecciones, alzando los espíritus del infierno s
+para sus frágiles y apenas móviles cuerpos.
+Un extraño lúgubre nunca está solo. Cuando
+tre, ya habrá convocado al menos un monstruc
+lúgubre nunca descansa por lo que siempre pue
+energía para convocar un aliado. Es esta demand
+que convierte a los extraños lúgubres en criatur
+SUBRE en los planos de los cuales convocan criaturas. A pesar de esto,
+los extraños lúgubres son uno de los seres más carismáticos que
+existen. Pueden engañar, influir, amenazar y chantajear a seres
+de todos los tipos para que les consigan los objetos y la información que desean. E
+16, Un extraño lúgubre es más o menos un pie más bajo que
+cuando era humano, ya que sus músculos y tendones se han .
+atrofiado por la exposición a la energía negativa.
+Pesan menos de 100 lb. Hablan los idiomas que
+conocían en vida, aunque pueden haber aprendido unos pocos para comunicarse con sus
+esclavos.
+COMBATE
+Un extraño lúgubre detesta el más
+mínimo pensamiento de entablar un
+combate cuerpo a cuerpo y por ello
+siempre interpone al menos un monstruo entre él y cualquiera a quien se
+encuentre. Si un extraño lúgubre
+entra en combate hará cualquier
+cosa para salir de este.
+Consunción de energía (Sb): un
+extraño lúgubre puede infligir un
+nivel negativo si realiza con éxito un
+ataque de garra, cause daño o no. El
+TS de Fortaleza para quitar un nivel
+negativo tiene una CD de 21; esta CD
+de la salvación se basa en el Carisma.
+Aptitudes sortílegas: 1/día: disipar
+magia, protección contra el caos/mal/bien/ley.
+1/5 asaltos: ligadura menor de los planos (CD
+20), convocar monstruo VI (sólo criaturas
+malignas). Nivel de lanzador 12.. Debido a su
+dote de A aumentar convocación, todas las criaturas convocadas por el extraño lúgubre ganan
+un +4 a Fuerza y +4 a Constitución.
+Gracias sacrílega (Sb): un extraño lúgubre añade como bonificador su modificador
+de Carisma a todos sus TS y como bonificador
+de desvío a su CA.
+TÁCTICAS
+Un extraño lúgubre normalmente comienza el combate
+enviando por delante a sus secuaces convocados, lo que le proporciona tiempo para evaluar a sus enemigos y elegir otra criatura a
+na luz oscura, la que convocar.
+huesos parece Antes del combate: utiliza protección contra el bien y convocar
+ue no pueden monstruo VI. Unas buenas opciones para convocar monstruo Vi
+del extraño lúgubre son el diablo encadenado, el rinoceronte
+infernal, la araña monstruosa infernal Enorme y el ciempiés
+Extraño lúgubre
+ahora débiles, monstruoso infernal Gargantuesco. A menos que sepas espeantenidocon  cíficamente cuándo convocó a su último monstruo el extraño
+paraconvocar lúgubre, considera que a la duración del conjuro le restan todavía
+¡es necesario,  2d6 asaltos cuando empieza el combate.
+Asalto 1: utiliza disipar magia para eliminar los efectos defensise le encuen- vos de un oponente.
+. Un extraño Tan pronto como sea posible: convoca otro monstruo utilizando
+de dedicar su convocar monstruo VI. Si el extraño lúgubre necesita una ruta de
+a constante la escape, convocará la mayor criatura que puede interponer entre
+as repudiadas él y sus enemigos.

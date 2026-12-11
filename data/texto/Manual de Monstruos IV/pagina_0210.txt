@@ -1,0 +1,114 @@
+Habilidad de clase (o clásea): cualquier habilidad en la que el
+monstruo haya adquirido un rango o en la que la criatura posea
+un bonificador racial se considerará de clase (o clásea) para ella.
+Algunos monstruos, como los dragones auténticos, tienen sus
+habilidades de clase listadas de forma explícita. Puedes determinar las habilidades de clase de otros monstruos consultando
+sus bloques de estadísticas.
+Las criaturas con velocidad de nado siempre tendrán Nadar
+como habilidad de clase, así como aquellas que posean una velocidad de trepada tendrán Trepar. Las habilidades indicadas en
+un bloque de estadísticas a causa de la sinergia no se consideran
+habilidades de clase. Por ejemplo, las habilidades de clase de un
+demonio susurrante son Averiguar intenciones, Avistar, Concentración, Conocimiento de conjuros, Diplomacia, Engañar,
+Escuchar, Saber (historia), Saber (local), Saber (los Planos) y
+Saber (nobleza). Posee otros modificadores de habilidad, como
+en Disfrazarse, Intimidar y Supervivencia, debido a beneficios
+de sinergia proporcionados por otras habilidades. El bloque de
+estadísticas de la araña del infierno también incluye un bonificador a Saltar debido a su velocidad, aunque esta habilidad no
+es de clase para la criatura.
+Impacto mágico: los ataques con armas naturales realizados
+por una criatura con esta aptitud se consideran mágicos, a efectos de superar las reducciones de daño. Cuando sea pertinente,
+las palabras “impacto mágico” aparecerán en la sección de Opciones de ataque del bloque de estadísticas de la criatura.
+Inmunidad: una criatura que posea inmunidad a un efecto
+nunca será dañada (ni beneficiada) por él. La criatura no podrá
+anular a voluntad su inmunidad para poder recibir un efecto
+beneficioso.
+Miedo (Sb o St): los ataques de miedo pueden tener varios
+efectos.
+Aura de miedo (Sb): el uso de esta aptitud es una acción gratuita.
+El aura puede dejar clavado a un rival (como la desesperación de
+una momia) o actuar como el conjuro miedo (igual que el aura de
+un liche), o tener otro efecto diferente. Un aura de miedo es un
+efecto de área. La descripción de la criatura indicará el tamaño
+de dicho área.
+Cono (St) o rayo (Sb) de miedo: estos efectos suelen funcionar
+como el conjuro miedo.
+Cuando un efecto de miedo permita TS, será uno de Voluntad
+contra CD 10 + 1/2 de los DG raciales del atacante + el modif.
+de Carisma del atacante (la CD exacta aparecerá indicada en la
+descripción de la criatura). Todos los ataques de miedo se consideran efectos enajenadores de miedo.
+Mirada (Sb): un ataque de mirada tiene lugar cuando los
+rivales miran a los ojos de la criatura. Este ataque puede tener
+casi cualquier efecto: petrificación, muerte, hechizo, etc. Su
+alcance típico es de 30”, pero cada ficha de criatura indicará
+más detalles.
+El tipo de salvación para este tipo de ataque varía de uno a
+otro, pero por regla general es de Voluntad o Fortaleza. La CD
+es 10 + 1/2 de los DG raciales del atacante + el modif. de Carisma
+del atacante (la CD exacta aparecerá indicada en la descripción
+de la criatura). Un TS con éxito negará el efecto. El ataque de
+mirada de un monstruo aparecerá descrito de forma abreviada
+en su descripción.
+Cada rival que se encuentre dentro del alcance del ataque
+de mirada deberá realizar un TS por asalto, al comienzo de su
+turno y por orden de iniciativa. Sólo serán vulnerables aquellos
+rivales que estén mirando directamente a la criatura que posea
+este tipo de ataque. Las víctimas tienen dos formas de librarse
+de hacer este TS si no miran a la criatura:
+Desviar la mirada: el oponente evita mirar al rostro de la
+criatura, centrando su atención en su sombra, siguiendo su
+movimiento a través de superficies reflectantes, etc. Cada asalto,
+el rival tendrá un 50% de probabilidades de librarse del TS contra
+el ataque de mirada. No obstante, la criatura con el ataque de
+mirada disfrutará de ocultación contra este sujeto.
+Llevar una venda sobre los ojos: el rival no podrá ver en absoluto
+a la criatura; este efecto también se puede lograr dándole la
+espalda al monstruo o cerrando los ojos con fuerza. La criatura
+con ataque de mirada disfrutará de ocultación total contra este
+sujeto.
+Una criatura con esta aptitud puede “mirar activamente” como
+acción de ataque, sólo con elegir a un rival que se encuentre a
+su alcance. La víctima tendrá que realizar un TS, aunque podrá
+evitarlo de una de las dos formas descritas anteriormente. Por
+tanto, es posible tener que salvar dos veces contra la mirada de
+una criatura en un mismo asalto: una vez antes de su acción y
+otra durante el turno del monstruo.
+Los ataques de mirada pueden afectar a los rivales etéreos. Si
+no se especifica lo contrario, todas las criaturas serán inmunes
+al ataque de mirada de las de su propia especie. Pero los aliados
+de una criatura con ataque de mirada sí pueden ser afectados. Se
+considera que todos los aliados de un monstruo con esta aptitud
+desvían la mirada de él, por lo que cada asalto tienen un 50% de
+probabilidades de evitar el TS contra este ataque. La criatura
+también puede taparse los ojos, lo que anularía por completo
+su ataque de mirada.
+Modalidades de movimiento: las criaturas pueden poseer
+otras modalidades de movimiento, aparte de caminar y correr.
+A menos que se especifique lo contrario en la descripción de
+un monstruo, las modalidades de movimiento que posea serán
+naturales, no mágicas.
+Excavar (Ec): una criatura con velocidad excavadora puede
+atravesar la tierra, pero no la roca a menos que la descripción
+especifique lo contrario. Estas criaturas no pueden cargar ni
+correr mientras excavan. La mayoría de las criaturas excavadoras no dejan un túnel tras de sí que otros puedan utilizar (ya
+sea porque amontonan tras su cuerpo el material que apartan,
+o porque realmente no desplazan ningún material al moverse).
+Consulta las descripciones individuales de cada criatura para
+más detalles al respecto.
+Nadar (Nd): las criaturas con una velocidad de nado pueden
+desplazarse por el agua a la velocidad indicada, sin necesidad de
+realizar pruebas de Nadar. Además, obtendrán un bonificador
++8 racial en las pruebas de Nadar para realizar alguna acción
+especial o evitar un peligro. Siempre podrán elegir 10 en dichas
+pruebas, aunque estén nadando apresuradas o estén amenazadas.
+Estas criaturas podrán emplear una acción de correr mientras
+nadan, siempre y cuando sea en línea recta.
+Trepar (Tr): toda criatura que posea una velocidad trepadora
+obtendrá un bonificador +8 racial a sus pruebas de Trepar. La
+criatura tendrá que realizar una prueba de Trepar cada vez que
+ascienda por una pared o pendiente con una CD superior a
+0, pero siempre podrá elegir 10 (consulta Pruebas sin tirada,
+página 65 del Mdj) aunque lo haga a toda prisa o esté siendo
+amenazada. Al trepar, la criatura se desplazará a la velocidad indicada. Si opta por una escalada acelerada (consulta la habilidad
+de Trepar, página 84 del Mdj), se moverá al doble de la velocidad
+indicada (o su velocidad terrestre normal, la que sea menor)
+mediante una única prueba de habilidad con un penalizador-S.

@@ -1,0 +1,109 @@
+Una criatura regeneradora que quede inconsciente a consecuencia del daño no letal sufrido podrá ser despachada mediante
+un golpe de gracia (consulta el Manual del jugador, página 152).
+Este ataque no puede ser de algún tipo que la criatura considere
+daño no letal de forma automática.
+Las formas de ataque no inflijan daño haciendo perder pg
+(como por ejemplo, la mayoría de venenos) ignoran esta aptitud
+de regeneración. Esta aptitud tampoco sirve para recuperar los
+puntos perdidos a causa de inanición, sed o asfixia.
+Las criaturas regeneradoras pueden recuperar porciones perdidas de su cuerpo y reimplantarse extremidades o fragmentos
+corporales sueltos; los detalles al respecto seindicarán en la ficha
+de la criatura. Los fragmentos cercenados que no se reimplanten
+se pudrirán y morirán de forma natural.
+Una criatura debe tener puntuación de Constitución para
+poder poseer esta aptitud.
+Resistencia a conjuros [RC] (Ex): una criatura con RC puede
+evitar los efectos de los conjuros y aptitudes sortílegas que la
+afecten de una manera directa. Para determinar si un conjuro
+o aptitud sortílega funciona, el lanzador de conjuros deberá realizar una prueba de nivel de lanzador (1d20 + nivel de lanzador).
+Si el resultado es igual o superior al valor de la RC de la criatura,
+el sortilegio funcionará con normalidad, aunque el objetivo
+seguirá teniendo derecho a su TS (si ha lugar).
+Resistencia a la energía [RE] (Ex): una criatura con esta cualidad especial ignora parte del daño del tipo indicado cada vez
+que se le inflinga (lo habitual es que sea por ácido, frío, fuego
+o electricidad). La ficha del ser indicará el tipo y la cantidad de
+daño ignorado. Por ejemplo, un engendro atormentado posee
+RE 5 (fuego), por lo que ignorará los primeros 5 puntos de daño
+que se le causen en cada ataque con ese tipo de energía.
+Resistencia a la expulsión (Ex): una criatura con esta aptitud
+especial (por regla general, un muerto viviente) es más difícil de
+afectar por clérigos y paladines (consulta “Expulsar y reprender
+muertos vivientes, en la página 156 del Manual del jugador). A la
+hora de resolver un intento de expulsar, reprender, comandar o
+reforzar muertos vivientes, añade el bonificadorindicadoal total
+de DG: de la criatura. Por ejemplo, un bebedor vítreo tiene 14 DG
+y posee resistencia a la expulsión +6. Los intentos de expulsar,
+reprender, comandar o reforzar a un bebedor vítreo se harían
+como si tuviese 20 DG, aunque sea una criatura de 14 DG para
+cualquier otro propósito.
+Sentido ciego (Ex): mediante la utilización de otros sentidos
+que no sean la vista, como olfato u oído agudos, la criatura con
+sentido ciego puede detectar cosas que no puede ver. Habitualmente, quien la posea no necesita realizar pruebas de Avistar
+o Escuchar para localizar a una criatura con precisión dentro
+del alcance de su aptitud de sentido ciego. Cualquier oponente
+al que la criatura no pueda ver disfrutará de ocultación total
+frente a ella, y ésta sufrirá las probabilidades de fallo normales
+al atacar a un rival con ocultación. La visibilidad sigue afectando
+al movimiento de la criatura. Una criatura con sentido ciego
+seguirá perdiendo su bonificador por Destreza a la CA contra
+ataques que no pueda ver.
+Sentido de la vibración (Ex): una criatura con sentido de la
+vibración es sensible a las vibraciones del suelo, y puede localizar
+de forma automática la ubicación de cualquier cosa que esté en
+contacto con la misma superficie que ella. Las criaturas acuáticas
+que posean esta aptitud también podrán detectar la ubicación de
+las criaturas que se muevan por el agua. El alcance de esta aptitud
+estará especificado en el texto descriptivo de la criatura.
+Subtipo acuático: las criaturas acuáticas siempre poseen
+velocidades de nado y pueden moverse por el agua sin realizar
+pruebas de Nadar. Una criatura acuática puede respirar bajo el
+agua, pero no podrá respirar aire a menos que posea la cualidad
+especial de anfibia.
+Subtipo agua: este subtipo suele emplearse para elementales
+y ajenos con una conexión con el plano Elemental de agua. Las
+criaturas de agua siempre poseen velocidad de nado y pueden
+moverse por el agua sin realizar pruebas de Nadar. Una criatura
+de este subtipo puede respirar bajo el agua y, normalmente,
+también respirar aire.
+Subtipo aire: este subtipo suele emplearse para elementales
+y ajenos con una conexión con el plano Elemental de aire. Las
+criaturas de aire siempre poseen velocidades de vuelo y suelen
+disfrutar de maniobrabilidad perfecta (consulta Modalidades
+de movimiento en la página 209).
+Subtipo arconte: el plano de Celestia es el hogar de una raza
+de ajenos buenos conocidos como arcontes.
+Rasgos: un arconte posee los siguientes rasgos (a menos que
+se indique lo contrario en la descripción de la criatura).
+— Visión en la oscuridad a 60' y visión en la penumbra.
+— Aura amenazadora (Sb): un aura de rectitud rodea a los
+arcontes cuando luchan o se enfadan. Cualquier criatura hostil
+en un radio de 20' del arconte deberá superar un TS de Voluntad para resistir sus efectos. La CD varía en función al tipo del
+arconte, se basa en Carisma e incluye un bonificador +2 racial.
+Quienes fallen su salvación sufrirán un penalizador-2 a sus ataques, CA y TS durante 24 horas, o hasta que golpeen con éxito
+al arconte que generó el aura. Una criatura que se haya resistido
+o anulado este efecto no podrá volver a ser afectada por el aura
+del mismo arconte durante 24 horas.
+— Inmunidad a la electricidad y petrificación.
+— Bonificador +4 racial a los TS contra veneno.
+— Círculo mágico contra el mal (Sb): un efecto de círculo
+mágico contra el mal rodea constantemente al arconte (NL igual
+alos DG: del arconte). Los beneficios defensivos de esta aptitud
+no se incluyen en el bloque de estadísticas de la criatura.
+— Teleportar (Sb): los arcontes pueden hacer uso de teleportar
+mayor a voluntad, igual que el conjuro (NL 14), excepto porque
+sólo pueden teleportarse a sí mismos y un máximo de 50 lb. en
+objetos.
+— Don de lenguas (Sb): todos los arcontes pueden hablar
+con cualquier criatura que posea un idioma, como si empleasen
+el conjuro don de lenguas (NL 14). Esta aptitud siempre está
+activa.
+Subtipo aumentado: una criatura recibe este subtipo cuando
+ocurra algo que cambie su tipo original. Algunas criaturas (aquellas con una plantilla heredada) nacen con este subtipo; otras lo
+adquieren a la vez que alguna plantilla. El subtipo aumentado
+siempre aparece a continuación del tipo original de la criatura.
+Por ejemplo, el familiar cuervo de un mago es una bestia mágica
+(animal aumentado). Una criatura con el subtipo aumentado
+suele poseer los rasgos de su tipo actual, pero conservando los
+aspectos de su tipo original. Por ejemplo, el familiar cuervo
+del mago tendría los aspectos de un animal y los rasgos de una
+bestia mágica.

@@ -1,0 +1,107 @@
+Del tamaño de un perro grande, esta criatura insectoide holgazanea
+en el aire entre el zumbido de sus alas. Un aguijón largo y de aspecto
+peligroso sobresale de su abdomen.
+QUANLOS VD 6
+Bestia mágica Pequeña siempre N
+Inic +4; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +4, Escuchar +4
+Idiomas —
+CA 21, toque 15, desprevenido 17; Esquiva (+1 tamaño, +4 Des,
++6 natural)
+Vel 30” (6 casillas), VI 60' (buena)
+C/C aguijón +11 (1d8 más aguijón controlador o larvas
+devoradoras) y mordisco +6 (1d4)
+Espacio 5'; Alcance 5'
+Atq base +6; Prs +2
+Opciones de ataque aguijón controlador, larvas devoradoras
+Características Fue 10, Des 19, Con 15, Int 1, Sab 12, Car 6
+Dotes Ataque natural mejorado (aguijón)*, Esquiva, Soltura con
+una aptitud (aguijón controlador), Sutileza con las armas
+Habilidades Avistar +4, Esconderse +11, Escuchar +4
+Avance 7-9 DG (Pequeño); 10-15 DG (Mediano)
+Aguijón controlador (Sb): igual que el conjuro dominar monstruo;
+3/día; Fort CD 19 niega; NL 10. La CD del TS se basa en
+Constitución e incluye un bonificador +2 racial.
+En lugar de depositar sus larvas (ver más adelante),
+un quanlos puede elegir inyectar una potente toxina a su
+víctima. Este veneno anula la voluntad de la criatura y la hace
+susceptible a las compulsiones mentales del quanlos, si bien
+el triste intelecto del quanlos evita que el control ejercido
+sobre sus esclavos sea muy rígido. La criatura carece de la
+sofisticación necesaria para ordenar a un grupo de artesanos
+enanos que construya un castillo para ella, u ordenar a un
+mago elfo que emplee un conjuro concreto para protegerla.
+En lugar de ello, se limitará a una serie de órdenes básicas:
+ataca, defiende, recolecta comida, etc.
+Un quanlos puede controlar a la vez a un número de
+criaturas igual a sus DG. Si ejerce control sobre una criatura
+más, deberá elegir a uno de sus esclavos anteriores y
+“liberarlo” de su servicio. Las criaturas esclavizadas quedan
+libres de inmediato tras la muerte del quanlos que las
+emponzoñó.
+Larvas devoradoras (Ex): cuando un quanlos impacta a una
+criatura Pequeña o mayor con su aguijón, le inyecta un
+pequeño número de larvas. El objetivo debe superar un TS de
+Fortaleza contra CD 17, o quedar infectado con las larvas que
+lo irán devorando desde dentro. La CD de esta aptitud se basa
+en Constitución e incluye un bonificador +2 racial.
+Considera estas larvas como un veneno que causa 1d6
+puntos de daño como efecto inicial y secundario. Las larvas
+causarán su daño inicial de la forma habitual, y el secundario
+una vez por asalto. Un TS con éxito no pone fin al efecto. La
+criatura infectada deberá seguir superando sus salvaciones
+hasta que muera, reciba un conjuro de neutralizar veneno
+o quitar enfermedad, o sea la beneficiaria de una prueba de
+Sanar contra CD 20 para extraerle las larvas.
+Si un quanlos sufre más de 15 puntos de daño por frío en
+un solo ataque, no podrá emplear sus larvas devoradoras
+durante 24 horas.
+Un quanlos es una monstruosidad insectoide que acecha en
+los pantanos y marismas tropicales. Es una criatura solitaria,
+increíblemente territorial y que emplea su sutil veneno para
+controlar a otros seres. Los esclavos de un quanlos defienden su
+territorio, cazan para él y actúan como anfitriones de sus huevos;
+literalmente, trabajan para el quanlos hasta la muerte. Los jóvenes quanlos escarban en la carne de su anfitrión, comiéndole
+desde dentro hasta alcanzar la madurez.
+Debido a su macabro sistema de reproducción y su veneno
+enajenador, los quanlos reciben a veces el nombre de avispas
+infernales y se los identifica (incorrectamente) con algún tipo de
+infernal.
+ESTRATEGIAS Y TÁCTICAS
+Los quanlos evitan mezclarse con los de su propia especie. En
+lugar de ello, cada uno confía en sus esclavos para defenderlo,
+patrullar su territorio y acabar con los intrusos. Un quanlos
+típico controla a varios animales de voluntad débil, nativos de
+su territorio, como lobos, osos o similares. Cuando se enfrente
+aalgún intruso, ordenará a estos guardianes que ataquen y contemplará la batalla desde algún escondite. Si es posible, tratará
+de hacerse con el control de un atacante y volverlo contra los
+demás.
+Un quanlos suele evitar el conflicto directo. Emplea sus larvas
+para minar la fuerza de sus rivales u obligarlos a abandonar su
+territorio en busca de otro más seguro. No obstante, un quanlos
+sin esclavos será excepcionalmente agresivo. Buscará de forma
+activa víctimas potenciales, con predilección por las criaturas
+solitarias a las que pueda atraer a un lugar tranquilo y sin interferencias.
+CONOCIMIENTO SOBRE LOS QUANLOS
+Los personajes con rangos en Saber (arcano) pueden aprender
+más cosas sobre los quanlos. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores.
+Una prueba con éxito de Saber (los Planos) contra CD 15
+servirá para desmentir el mito de que los quanlos son criaturas
+infernales.
+Saber (arcano)
+CD Resultado
+16 Los quanlos son bestias mágicas que se parecen a
+insectos. Este resultado revela todos sus rasgos de
+bestia mágica.
+21 Los quanlos son bastante duros para su tamaño. Se
+necesitan varios golpes bien dados para acabar con
+uno.
+26 El veneno de los quanlos tiene propiedades de control
+mental, que la criatura usa para obtener huéspedes
+para sus larvas.
+31 Una infestación de larvas de quanlos es
+potencialmente letal, pero la magia que cure
+enfermedades puede aliviarla. El daño por frío también
+anula este ataque del quanlos.

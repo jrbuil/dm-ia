@@ -1,0 +1,97 @@
+tienen una CD de 10 + el nivel del conjuro + el modificador de
+Car del vigilante. Cuando gana O conjuros diarios de un nivel
+determinado (por ejemplo, conjuros de nivel 12 a 1:* nivel),
+únicamente obtiene los conjuros adicionales de ese nivel que
+le corresponden por su puntuación de Carisma. La lista de
+conjuros de esta clase se incluye más adelante. Un vigilante
+lanza conjuros igual que lo hace un bardo.
+La selección de conjuros de un vigilante es extremadamente limitada. Comienza el juego conociendo dos conjuros
+de nivel 1* de su elección. En la mayoría de nuevos niveles de
+clase, gana uno o más conjuros nuevos tal como se indica en
+la tabla 2-27: conjuros conocidos por el vigilante (a diferencia
+de los conjuros diarios, éstos no resultan afectados por su
+puntuación de Carisma).
+Alalcanzar 6? nivel, y a cada nivel par posterior, un vigilante
+puede elegir aprender un nuevo conjuro en lugar de uno ya
+conocido. Esto funciona de manera idéntica a la aptitud que
+el bardo posee para reemplazar un conjuro antiguo por uno
+nuevo (ver pág. 28 del Manual del jugador)
+La lista de conjuros de vigilante incluye todos los de la de
+bardo pertenecientes a las siguientes escuelas: abjuración,
+adivinación, ilusión, nigromancia y transmutación. La que
+ofrecemos más adelante incluye todos los que cumplen
+estos criterios del Manual del jugador y de este libro (trata
+los conjuros de nivel O de bardo como si fueran conjuros de
+vigilante de nivel 13).
+Conocimiento de las calles (Ex): un vigilante sabe cómo
+sobreviviren zonas urbanas peligrosas. Obtiene un bonificador de capacidad de +2 a las pruebas de Reunir información
+y Saber (local).
+A 7? nivel, este bonificador mejora a +4.
+Detectar el mal (St): un vigilante puede utilizar detectar
+el mal a voluntad. Consulta el conjuro, pág. 230 del Manual
+del jugador.
+Castigar al culpable (Sb): a partir del 2*nivel, un vigilante
+puede infligir un castigo a alguien al que haya visto personalmente cometiendo un delito en su ciudad. Puede utilizar esta
+aptitud una vez al día. Suma su bonificador de Carisma (de
+tener alguno) a su tirada de ataque cuerpo a cuerpo e inflige
+1 punto de daño adicional por nivel de vigilante.
+El ataque debe llevarse a cabo hasta un máximo de tres
+días después de que se cometiera el delito; de lo contrario, los
+beneficios de esta aptitud dejan de aplicarse. Un vigilante puede
+utilizar esta aptitud varias veces contra el mismo bribón y en
+respuesta al mismo incidente, siempre y cuando todos estos usos
+se realicen dentro del límite de tiempo. De intentar castigar
+erróneamente a alguien que no sea culpable del delito presenciado, los beneficios no se aplican, pero el intento, no obstante,
+cuenta en lo que respecta a los usos diarios permitidos.
+Un vigilante puede utilizar esta aptitud dos veces al día a
+nivel y tres veces diarias a 102.
+Buscar rápido (Ex): comenzando a 3" nivel, un vigilante
+puede buscar en una zona de 5x5” o en un volumen de mer
+cancías de 5' de lado como una acción de movimiento, en vez
+de una de asalto completo.
+Hablar con los muertos (St): al alcanzar el 4? nivel, un
+vigilante puede utilizar hablar con los muertos una vez al día
+Su nivel de lanzador es igual al de su clase.
+Esconderse rápido (Ex): a S*nivel y superior, un vigilante
+Puede utilizar Engañar para crear una distracción que le
+permite esconderse como una acción de movimiento, envez
+de una estándar. Además, obtiene un bonificador de +4 alas
+pruebas de Engañar realizadas a este efecto.
+Ancla dimensional (St): a partir del nivel, un vigilante
+puede utilizar ancla dimensional una vez al día. Su nivel de
+lanzador es igual al de su clase.
+Entereza (Ex): comenzando a 9: nivel, la determinación
+absoluta de un vigilante le permite ignorar efectos mágicos
+que de lo contrario le dañarían. Si realiza con éxito un TS
+de Voluntad o Fortaleza que de manera habitual reduciría el
+efecto del conjuro (como cualquiera con una anotación del$
+de Voluntad parcial o Fortaleza mitad), en vez de ello niegael
+efecto. Un vigilante inconsciente o que esté durmiendo mo,
+gana los beneficios de entereza.
+CONJUROS DE VIGILANTE
+Nivel 1): abrir/cerrar, alarma, alineamiento indetectable,
+animar una cuerda, aura mágica de Nystul, boca mágica, bora
+caída de pluma, causar miedo, comprensión idiomática, conocerla
+dirección, cuchichear mensaje, detectar magia, detectar puertas secre
+tas, disfrazarse, distorsionar hablaf, identificar, imagen silenciosa,
+leer magia, mano del mago, movimiento aceleradof, obscurcer
+objeto, prestidigitación, quitar miedo, remendan, resistencia, rei
+rada expeditiva, retirada expeditiva rápidat, ruido gozosot sonido
+fantasma, toque del maestrot, ventriloquia.
+Nivel 2:: alterar el propio aspecto, arma sónicaj; astucia dezomy,
+ceguera/sordera, contorno borroso, desorientar; detectar pensamientos
+don de lenguas, entramado de filosj; espantar, esplendor de águila,
+gracia felina, imagen meno», imagen múltiple, invisibilidad, invis
+bilidad rápidaj; localizar objeto, pauta hipnótica, pirotecnia, precisión
+tácticaf silencio, silencio férreoj; viento susurrante, volar rápidoj
+Nivel 3: acelerar allegro; clariaudiencia/clarividencia, despls
+zamiento, disipar magia, escritura ilusoria, escudriñamiento, esculpir
+sonido, esfera de invisibilidad, forma gaseosa, hablar con los animales
+imagen mayor, intermitencia, labia, miedo, página secreta, quitar
+maldición, ralentizar, unir conversaciónt, ver lo invisible.
+Nivel 4;: arma espectrali, conjuración sombría, conocimiento
+de leyendas, detectar escudriñamiento, hablar con las plantas
+invisibilidad mayor; libertad de movimientos, localizar criatura,
+moneda escuchaf, pauta iridiscente, repeler sabandijas, romper
+encantamiento, terreno alucinatorio, zona de silencio.
+Nuevo conjuro descrito en el Capítulo 5.

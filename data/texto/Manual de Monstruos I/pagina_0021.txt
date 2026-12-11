@@ -1,0 +1,121 @@
+COMBATE
+En combate cerrado, las aquerenas arremeten con dos de
+nas y muerden con su poderoso pico. Hacen un uso freci
+de Ataque elástico para golpear con rapidez y retirarse «
+alcance antes de que un enemigo pueda contraatacar.
+Las armas naturales de una aquerena, así como cual
+pueda blandir, se consideran como de alineamiento legal
+referente a sobreponerse a la RD.
+Nube negra (Ex): esta criatura puede emitir una subs t
+tres veces al día. Todo el que se encuentre en un radio de 10 (;
+rena), sufrirá de forma instantánea 2d6 puntos de daño. Las
+deberán tener éxito en una salvación de Fortaleza (CD 15) o:
+durante 3 horas como si un hechicero de 16 nivel les hubier
+juro de locuna. La CD de la salvación utiliza el bonificador de €
+ARAU
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 30' (6 casillas), Vl 60' (buena)
+sorprendido 13
+Ataque base/Presa: +4/+13
+Ataque: aguijón +8 c/c (1d8+5 más veneno)
+Ataque completo: aguijón +8 c/c (1d8+5 más
+veneno) y mordisco +3 c/c (1d8+2)
+Espacio/Alcance: 10/5
+Ataques especiales: implantación, veneno
+Cualidades especiales: libertad de movimiento, olfato,
+visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +9, Ref +5, Vol +2
+Características: Fue 21, Des 13, Con 21, Int 2, Sab 12, Car
+Habilidades: Avistar +11, Escuchar +10
+Dotes: Alerta, Esquiva
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 5-12 DG (Enorme)
+Ajuste de nivel: —
+Esta bestia se parece a un avispón enorme con dos patas, ur
+extremidades delanteras y enormes alas de murciélago.
+Un aracnófago tiene un temperamento en concordancia
+agradable. Sin embargo, estos depredadores son aprecie
+turas voladoras. Una compañía de bandidos montados
+puede ser realmente temible. Esta criatura debe su nomb
+de librarse de las telarañas y su hábito de poner huevo
+paralizados de criaturas enormes, a menudo arácnidos.
+Un aracnófago mide unos 10' de largo y 4 de alto, y tie
+dura de alas de unos 20', llegando a pesar unas 4.000 lb.
+COMBATE
+El aracnófago ataca con su aguijón venenoso y sus poder
+Su táctica habitual es clavar el aguijón y a continuación :
+neciendo fuera de alcance hasta que el veneno surte ef
+renunciar a su presa, y los enemigos que lo acosan con cc
+a distancia provocan un enérgico contraataque.
+Implantación (Ex): las hembras implantan sus hue
+criaturas paralizadas de tamaño Grande o superior. Las crí
+semanas más tarde, devorando literalmente al anfitrión d
+Libertad de movimiento (Sb): los aracnófagos poseer
+de movimiento, igual que el conjuro (12. nivel de lanzado,
+tura sirve de montura, este efecto no se extiende a su jineti
+Veneno (Ex): mordisco, salvación Fortaleza (CD 17); daño inicial
+sus cuatro pier- ninguno; daño secundario parálisis durante 1d8+5 semanas. La CD de la
+1ente de su dote salvación utiliza el bonificador de Constitución.
+lespués fuera de Habilidades: un aracnófago posee un bonificador racial de +4 a las
+pruebas de Avistar y Escuchar,
+quier arma que
+y maligno enlo. CÓMO DOMAR A UN ARACNÓFAGO
+Unaracnófago necesita ser domado antes de poder llevara un jinete al combate.
+óxica negra hasta Domara un aracnófago requiere seis semanas trabajo y una prueba de Trato con .
+/no sea una aque- animales con CD 25. Para poder montar a un aracnófago se necesita una silla de |
+víctimas también montar exótica. El aracnófago puede luchar cuando lleva a un jinete, pero este | >
+se verán afectadas último no podrá atacar si no tiene éxito en una prueba de Montar. ;
+a lanzado un con- Los huevos de aracnófago valen 2.000 po cada uno en el mercado libre,
+'onstitución. mientras que las crías alcanzan las 3.000 po cada una. Los domadores profesionales cobran 3.000 po por criar o domar a uno de estos monstruos.
+- Carga transportable: para un aracnófago, la carga ligera llega hasta las
+== ARANA
+Aracnó/ago
+Bestia mágica Mediana (cambiaformas) fc
+Dados de golpe: 3d10+6 (22 pg) h
+Iniciativa: +6 si
+Velocidad: 50' (10 casillas), Tr 25
+CA: 13 (+2 Des, +1 natural), toque 12, desprevenida 11 E
+Ataque base/Presa: +3/+3 u
+Ataque: mordisco +5 c/c (1dé más veneno) o Ó
+telaraña +5 a distancia ¿Si
+Ataque completo: mordisco +5 c/c (1d6 más p
+veneno) o telaraña +5 a distancia Y
+Espacio/Alcance: 5'/5' |
+Ataques especiales: conjuros, telaraña, veneno 16
+-10 Cualidades especiales: cambiar forma, visión en la ¿h
+oscuridad hasta 60', visión en la penumbra n
+Salvaciones: Fort +5, Ref +5, Vol +4
+Características: Fue 11, Des 15, Con 14, Int 14, Sab 3
+Habilidades: Avistar +6, Concentración +8, Escuchar
++6, Escapismo +5, Saltar +13, Trepar +14 d
+Dotes: Iniciativa mejorada, Sutileza con las armas?, a
+Voluntad de hierro
+Entorno: bosques templados s
+Organización: solitaria o colonia (3-6) h
+par de pequeñas Valor de desafío: 4 a
+Tesoro: monedas estándar; bienes doble; objetos estándar n
+Alineamiento: neutral (normalmente) I
+a su aspecto des- Ayance: según clase de personaje
+idos como mon- Ajuste de nivel: +4 (
+¿en aracnófagos 1
+re a su capacidad La criatura parece ser una araña monstruosa, pero posee dos pequeños brazos d
+s en los cuerpos humanoides debajo de sus mandíbulas. É
+ne una enverga- Esta criatura es una araña cambiaformas inteligente, dotada de poderes sortile- E
+gos. En su forma natural, una aranea se parece a una gran araña, con un cuerpo d
+jorobado un poco más grande que un torso humano. Posee un par de mandíbulas como una araña normal, y bajo éstas hay dos pequeños brazos, cada uno v
+osas mandíbulas. de aproximadamente 2' de largo. Cada brazo tiene una mano con cuatro dedos, d
+¡partarse, perma- dotados de numerosas articulaciones, y un pulgar con dos articulaciones. d
+cto. No le gusta Una aranea pesa cerca de 150 lb. La joroba que tiene en su espalda 1
+)Mjuros o ataques alberga su cerebro, S
+Las araneas hablan común y silvano. e
+10s dentro de las c
+as salen unas seis. COMBATE C
+esde dentro. Las araneas evitan el combate físico y utilizan sus telarañas y conjuros
+siempre libertad cuando pueden. En un combate, intentan inmovilizar o distraer en primer
+), Cuando la cria- lugar a los oponentes más agresivos. A menudo, las araneas capturan a sus
+E oponentes para cobrar rescate.

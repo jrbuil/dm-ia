@@ -1,0 +1,105 @@
+Ps no pueden saber y evita describir emociones de Jos PJs (del tipo “Te
+acobardas...”). Estaría bien que incluyeras pistas como el comentario de las
+telarañas en el texto sombreado del área 1 que encontrarás más adelante,
+pero hazlo de manera que no destaque. Lo mejor para escribir un texto
+sombreado sobre lo que percibirán los personajes cuando entren en un hu,
+pares imaginarte qué verías, oirías, olerías o sentirías si fueras tú quien en
+trara en él, de manera que puedas. anotar la información de forma concisa.
+ABODEGA DEL MONASTERIO El
+onasterio,. que fue destruido hace unos 20 años cuando lo ata:
+osgnolls, ahora no son más que ruinas ennegrecidas por el fuego. La par- |
+cn está bajo tierra, en las bodegas y las criptas que hay bajo las
+ruinas, Los personajes han viajado hasta el monasterio y, después de investigar un poco, han descubierto una escalera que desciende hacia la oscuridad. Cuando descienden, se encuentran en el área 1.
+Il, Cámara de entrada (NE 3)
+Í Esta húmeda habitación tiene un techo abovedado de 20' de altura ]
+en su parte central. Las paredes son de albañilería (bloques de piedra
+trabajada) y el suelo es de toscas baldosas. Hay pequeñas telarañas
+que ocultan el techo.
+Para representar esta cámara, usa la habitación de 4 por 4 casillas de la parte izquierda del mapa de dungeon (la habitación que está al lado de la habitación de 4
+¿por casillas). Puedes usar los recortables que se encuentran en las últimas páginas
+¡de este libro para marcar la ubicación del mobiliario específico, como pueden ser las
+ttas y.el tesoro. Para empezar, coloca uno de.los recortables de escalera en el cotredor de 2 casillas de ancho que se extiende desde la pared norte de esta habitación
+lleignora la pared que hay entre la habitación y.el corredor). La. aventura comien-
+¡za cuando los personajes descienden por la escalera y. se encuentran.en el interior de
+¿la habitación. Además de lo que saben los personajes por el texto-en gris, la habita-
+¿tión tiene otras características que serán evidentes para.los PJs a.medida que inveslsiguen.el lugar. Una de las primeras cosas que verán es una puerta en la pared este
+¿lcoloca un recorte de puerta sobre cualquier casilla.que se encuentre en la pared que
+hay entre. esta habitación y la del este. También advertirán enseguida un montón .
+de basura en. el centro del suelo y otro en la esquina noroeste; puedes usarlos recortables que representan los escombros para mostrar la ubicación de ambas cosas...
+Hay un montón de vainas, pieles, huesos, cáscaras de araña y mugre
+amontonados de forma repugnante en medio de la habitación. Hace falta;
+pasar una prueba de Avistar (CD 22) para detectar las criaturas (una araña |
+y sus crías; lee más adelante) que se. esconden en la telaraña. El montón
+de basura del centro de la sala contiene el tesoro. 5
+La CD para Ayistar la araña al acecho. es intencionadamente difícil, pero no está fuera del alcance de los PJs a los que va dirigido (en este caso,
+todos de 1: nivel). a
+Hay diez sacos de harina y grano llenos de mobo, apilados en la esqui-
+Ina noroeste. La tela de los sacos se rasga fácilmente, mostrando su conte-
+¡nido echado a perder. Uno de los sacos contiene la trampa.
+¡- La sólida puerta de roble que hay al este no está cerrada con llave, pero
+sí atascada (CD 16 para abrirla). Cualquiera que esté por aquí y pase una
+prueba con éxito de Escuchar (CD 12) oirá un sonido aullante que asciende y desaparece, En realidad es solamente una fuerte brisa que inunda el
+área 2, Tan pronto como se abra la puerta, la corriente de aire irrumpirá en
+forma de una ráfaga en la nueva estancia, apagando todas las antorchas y,
+posiblemente (50% de posibilidades), también las linternas. Las antorchas
+no se pueden encender de nuevo mientras la puerta esté abierta.
+La baja CD de la prueba de Escuchar está puesta intencionadamente
+¿(te interesa que los PJs escuchen el aullido y se asusten pensando que se
+¡trata de un fantasma o algo similar). Acuérdate también de anotar la CD
+' puerta atascada o. cerrada con Jlaye, A
+Criaturas; en el interior de la telaraña que hay en el techo de la sala hay .
+¿Una araña monstruosa Pequeña y sus seis crías Menudas. Silos. PJs novena :
+¡la araña Pequeña, ésta se dejará caer encima de cualquier personaje que es :
+té en el centro de la sala (una acción de movimiento). Una tirada de ataque l.
+de toque con éxito indica que la araña se posa encima del personaje. Las ara)
+ñas Menudas se quedan en la telaraña y comen de los pequeños alimentos .
+que se han quedado atrapados en ella. Sólo descienden de la telaraña cuan- |
+do hay.comida que ya ha sido inmovilizada por la araña más grande,
+Silos PJs.queman la telaraña, las seis arañas jóvenes morirán y laadul-:
+¿ta (si está en ella) sufrirá 1d6 puntos de daño y arderá durante 8 asaltos.
+¡ Araña monstruosa Pequeña (1): pg 7.
+Arañas monstruosas Menudas (6): pg 2 cada una,
+Tesoro: esparcidas. en medio del montón de basura que hay en medio
+de la habitación hay 19 pp.y una calavera de trasgo con un granate de 50.
+¿po en su interior. Sólo se darán cuenta de la existencia de la gema si pasan.
+Luna prueba de Buscar (CD 15). ]
+Trampa: uno de los sacos que hay en la esquina suroeste tiene moho
+amarillo en su interior. Si se le molesta estallará y. todos los que estén en
+un radio de 10' deberán pasar un TS de Fortaleza (CD-15) o sufrirán 1d6 ;
+puntos. de daño de Constitución. Un minuto después,.todos los que se |
+hubieran expuesto a la explosión inicial deberán pasar un nuevo TS
+¿(igual CD) o sufrirán 2d6 puntos de daño de Constitución, hayan sufrido
+¿ono daño en la exposición inicial.
+No es necesario escribir todas las reglas, tal y como hemos hecho con el,
+¿moho amarillo. Puedes añadir este hivel de detalle en tus descripciones si es
+' que lo necesitas, o simplemente anotar el libro y la página donde está descrito.
+2. Habitación del agua —
+Hay una corriente de agua de unos 3' a 5' de profundidad que fluye
+con rapidez; entra por un pasadizo situado al norte de esta habitación, toscamente excavada, y sale por otro que hay al sur. Hacia el sur
+forma un estanque de unos 4' de profundidad en el borde y unos 7 de
+profundidad en el centro. Su interior es el hogar de un grupo de peces ciegos de color blanco y en las rocas cercanas se pueden ver algunos cangrejos ciegos, también blancos.
+Un buen ejemplo de lo que no se incluye en una descripción es el hecho
+de que el agua está muy fría, pues no hay manera de que los personajes lo
+puedan saber con un simple vistazo desde la puerta. Los personajes que
+simplemente den una ojeada y se vayan no descubrirán el esqueleto que
+está sumergido y mucho menos los útiles objetos que hay debajo de éste,
+¿Esta cámara se encuentra representada en la habitación de 4 por $ casillas adyacente al área donde comienza la aventura. El estanque ocupa la zona de 2 por 2 casillas de la esquina suroeste de la. cámara...
+La única manera de salir de esta habitación, aparte de la puerta por la que han
+entrado los PJs, es una puerta secreta de la pared sur en la esquina suroeste de
+la cámara. Localizarla requiere una prueba de Buscar de CD 18 (no pongas un
+recorte en el mapa para representar esta puerta hasta que los PJs la descubran).
+Los monjes que una vez vivieron aquí trabajaron en esta caverna natural para ampliarla. Una corriente de aire muy fuerte impide que las antorchas puedan iluminar el lugar. La habitación se usaba para recoger
+agua para el monasterio y. aquí quedan ocho barriles podridos alineados a
+lo largo. de la pared oeste. También hay algunos cubos aquí y allá.
+En unas ruinas es complicado saber para qué servía una habitación, y
+más aún si ahora se usa para algo distinto (o no se usa). Tus descripciones
+pueden ayudar a hacerse una idea de para qué servía, de manera que se recuerda a los personajes que este lugar tiene su propia historia y que no es |
+solamente un lugar de aventuras.
+to de cal, Si no se pasa con éxito una prueba de Avistar (CD 15), parecerá |
+¡una formación mineral inusual. Entre los dedos, el esqueleto sostiene |
+una pieza enrollada de vitela o pergamino. Si se tocan los restos, la. acción 4
+¿hará que un tubo al lado del esqueleto se desprenda de suposición, que se |
+¿Mevará la corriente a no ser que un personaje se tire inmediatamente al
+¿agua helada para cogerlo. Para hacer esto se requiere una prueba de Nadar
+1(CD.13) y una tirada de ataque contra la CA del tubo (CA 14, modificada
+por el tamaño y,.en este caso concreto, por la velocidad). Si los personajes

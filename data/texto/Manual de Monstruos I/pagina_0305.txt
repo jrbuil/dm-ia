@@ -1,0 +1,116 @@
+Reintentar (cambio voluntario): un personaje puede reintentar los
+cambios voluntarios a forma animal o híbrida tan a menudo como desee.
+Cada intento es una acción estándar. Sin embargo si falla, el personaje
+deberá permanecer en forma animal o híbrida hasta el siguiente amanecer, en que recuperará de manera automática su forma humanoide.
+Especial: un licántropo infectado no puede intentar un cambio voluntario hasta que sea consciente de su condición (consulta La licantropía
+como enfermedad' en la página 178).
+ENGARRO [GENERAL]
+La criatura puede hacer presa más fácilmente con sus garras o mordisco.
+Prerrequisito: tamaño Enorme o mayor,
+Beneficio: una criatura que posea esta dote y alcance a un oponente con
+un ataque de garra o mordisco puede intentar iniciar una presa, como si
+tuviera el ataque especial Agarrón mejorado. Si la criatura inmoviliza a un oponente tres o más categorías de tamaño menor que ella, la estrujará infligiendo
+daño automático de garra o mordisco cada asalto. Un oponente inmovilizado
+por el mordisco de una criatura no tiene derecho a realizar una salvación de
+Reflejos contra el arma de aliento de la criatura, si ésta posee una.
+La criatura puede dejar caer a la víctima del engarro como acción gratuita, o utilizar una acción estándar para arrojarla a un lado. Un oponente
+arrojado viaja 1d6 x 10', y sufre 1dé puntos de daño por cada 10' recorridos. Si la criatura arroja a una víctima del engarro mientras está volando, el
+oponente sufrirá el daño indicado o el de la caída, lo que sea mayor.
+FABRICAR CONSTRUCTO
+[CREACIÓN DE OBJETOS]
+La criatura puede fabricar gólems y demás autómatas mágicos que obedecen sus órdenes.
+Prerrequisitos: Fabricar armas y armaduras mágicas, Fabricar objeto
+maravilloso.
+Beneficio: una criatura con esta dote puede fabricar cualquier constructo
+cuyos prerrequisitos reúna. Encantar un constructo requiere un día por cada
+1.000 po de su precio de mercado. Para encantar un constructo, un lanzador
+de conjuros debe gastar 1/25 del precio de mercado en PX y utilizar materias
+primas que cuesten la mitad de su precio (consulta las fichas de monstruo del
+gólem, el guardián escudo y el homúnculo para más detalles al respecto).
+Una criatura que posea esta dote puede reparar constructos que hayan
+sufrido daño, La criatura puede reparar en un día de trabajo hasta 20
+puntos de daño gastando 50 po por punto de daño reparado.
+Un constructo recién construido tiene los puntos de golpe promedio
+de sus DG.
+FLOTAR [GENERAL]
+La criatura puede detener su movimiento mientras vuela en medio del aire,
+Prerrequisito: velocidad de vuelo,
+Beneficio: mientras vuela, la criatura puede detener su movimiento
+hacia delante y flotar donde esté como una acción de movimiento. Luego
+puede volar en cualquier dirección, incluyendo hacia arriba o hacia abajo,
+ala mitad de su velocidad, sin tener en cuenta su maniobrabilidad.
+Si una criatura empieza su turno flotando, puede flotar donde esté
+durante el turno y utilizar una acción de asalto completo. Una criatura que
+flote no puede atacar con sus alas, pero puede atacar con todas las demás
+extremidades y apéndices que podría utilizar en un ataque completo. En
+lugar de eso, la criatura puede utilizar un arma de aliento o lanzar un conjuro en vez de efectuar ataques físicos, si normalmente es capaz de ello.
+Si una criatura de tamaño Grande o mayor flota a 20' o. menos del suelo
+en una zona llena de escombros sueltos, la corriente generada por sus alas
+creará una nube semiesférica de 60' de radio, El viento generados de este
+modo podrá apagar antorchas, pequeños fuegos de campamento, linternas
+desprotegidas, y otras llamas pequeñas y descubiertas de naturaleza no
+mágica. La visión dentro de la nube queda limitada a 10', Las criaturas
+obtienen ocultación entre 15' y 20 (20% de posibilidad de fallo). A 25 o más
+obtienen ocultación total (50% de posibilidad de fallo, y los oponentes no
+pueden utilizar la vista para localizar a la criatura).
+Aquellos atrapados dentro de la nube deberán tener éxito en una prueba de
+Concentración (CD 10+ 1/2 de los DG de la criatura) para lanzar un conjuro.
+Normal: sin esta dote, una criatura debe continuar moviéndose mientras vuele salvo que tenga maniobrabilidad perfecta.
+GOLPE DEMOLEDOR [GENERAL, GUERRERO]
+La criatura puede descargar golpes que hagan que sus oponentes más
+pequeños salgan volando como bolos.
+Prerrequisitos: Fue 25, Ataque poderoso, Embestida mejorada,
+tamaño Grande o mayor.
+Beneficio: como acción estándar, la criatura puede restar 4 de su tirada de
+ataque cuerpo a cuerpo y descargar un golpe demoledor. Si la criatura golpeaa
+un oponente corporal más pequeño que ella misma con un golpe demoledor,
+su contrincante deberá tener éxito en una salvación de Reflejos (CD = daño
+infligido) o saldrá volando 10' en una dirección de la elección de la criatura
+atacante y quedará abatido. La criatura atacante solamente puede empujar asu
+oponente en línea recta, y a resultas del golpe el oponente no puede moverse
+más cerca de la criatura atacante de la casilla donde se encontraba al principio. ¡
+Si un obstáculo impide la finalización del movimiento del oponente que ha
+salido volando, tanto el obstáculo como el oponente sufrirán 1d6 puntos de
+daño, y éste se detendrá en el espacio adyacente al obstáculo.
+POTENCIAR APTITUD SORTÍLEGA [GENERAL]. '
+La criatura puede utilizar una aptitud sortílega con un efecto mayor de
+lo normal.
+Prerrequisito: aptitud sortílega a 6? nivel de lanzador o mayor.
+Beneficio; escoge una de las aptitudes sortílegas de la criatura '
+teniendo en cuenta las restricciones que se comentan más adelante. La
+criatura puede utilizar esa aptitud como una aptitud sortílega potenciada
+tres veces al día (o menos, si sólo puede usarse una o dos yeces al día).
+Cuando una criatura utiliza una aptitud sortílega potenciada, todos los efectos numéricos variables de la aptitud se incrementan en una mitad. Una aptitud
+sortílega potenciada inflige la mitad más de daño, cura la mitad más de puntos.
+de golpe, afecta a la mitad más de objetivos y hace lo mismo con todos los factores apropiados. Por ejemplo, la aptitud potenciada de proyectil mágico de una saga
+marina inflige 1 1/2 veces el daño normal (tira 1d4+1 y multiplica el resultado '
+por 1 1/2 para cada proyectil). Los tiros de salvación y las tiradas enfrentadas
+(como las que se hacen cuando un personaje lanza un disipar magia) no resultan
+afectadas. Las aptitudes sortílegas sin variables aleatorias no se ven afectadas.
+La criatura solamente puede seleccionar una aptitud sortílega que
+duplique un conjuro con un nivel menor o igual a la mitad de su nivel
+de lanzador de conjuros (redondeado hacia abajo), -2. Para un resumen,
+consulta la tabla que figura en la descripción de la dote Apresurar aptitud
+sortílega, Por ejemplo, una criatura que utilice sus aptitudes sortílegas
+como un lanzador de 137 nivel sólo puede potenciar aptitudes sortílegas '
+que dupliquen conjuros de 4? nivel o inferior,
+Especial: esta dote puede elegirse varias veces, pero cada vez que la
+criatura la escoja debe aplicarse a otra de sus aptitudes sortílegas.
+SOLTURA CON UNA APTITUD [GENERAL] |
+Elige uno de tus ataques especiales para que se convierta en más potente
+de lo normal.
+Prerrequisito: ataque especial,
+Beneficio: suma +2 a la CD de todos los TS contra el ataque especial y
+con el que tienes soltura.
+Especial: una criatura puede obtener esta dote varias veces, pero sus
+efectos no se apilan, sino que cada vez que la escoge se aplica a un ataque
+especial diferente. 7
+VIRAJE BRUSCO [GENERAL]
+La criatura puede cambiar de forma brusca de dirección en pleno vuelo,
+Prerrequisito: velocidad de vuelo. |
+Beneficio: una criatura voladora que posea esta dote puede cambiar
+bruscamente de dirección una vez por asalto como una acción gratuita,
+Esta dote le permite girar hasta 180% independientemente de su manio- |
+brabilidad, de forma adicional a los demás giros que le estuvieran normalmente permitidos, Una criatura no puede ganar altitud en un asalto en el
+que ejecute un viraje brusco, pero sí puede lanzarse en picado. El cambio
+de dirección consume 10' de movimiento volador.

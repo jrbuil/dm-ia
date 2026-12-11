@@ -1,0 +1,101 @@
+COMPAÑEROS PSEUDODRAGONES
+En muy raras ocasiones, se puede encontrar al pseudodragón en compañía
+de humanoides. Acecha a un candidato en silencio durante días, leyendo
+sus pensamientos y juzgando sus acciones. Si lo considera prometedor, se
+presenta como un compañero potencial y observa la reacción del otro. Si
+el candidato parece complacido y promete cuidarlo bien, el pseudodragón
+¡aceptará. Si no es así, se irá volando,
+pa personalidad del pseudodragón se ha comparado con la de un gato,
+veces, parecerá arrogante, exigente y nada amable, pero estará dispuesto
+¡aservir, siempre que lo alimenten y cuiden bien, y reciba muchas atencio- C
+pues Sucompañero debe mimarlo y hacerlo sentir lo más importante de su
+¡vida Si el pseudodragón es maltratado o insultado, se marchará o, lo que es
+peor, gastará bromas pesadas cuando menos se espere. A estas criaturas les
+desagrada la crueldad, y no servirán a amos desalmados.
+Un huevo de pseudodragón puede alcanzar un precio de hasta 10.000 po,
+y una cría puede llegar a las 20.000 po. Viven de 10 a 15 años, y, al igual que
+los dragones, se sienten atraídos por los objetos brillantes y relucientes.
+o QUIMERA
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 30' (6 casillas), Vl 50' (mala)
+CA: 19 (-1 tamaño, +1 Des, +9 natural), toque 10, desprevenido 18
+Ataque base/Presa: +9/+17
+Ataque: mordisco +12 c/c (2d6+4)
+¡Ataque completo: mordisco +12 c/c (2d6+4) y mordisco +12 c/c
+'Espacio/Alcance: 10'/5'
+¡Ataques especiales: arma de aliento
+¡Cualidades especiales: olfato, visión en la oscuridad hasta 60', visión
+en la penumbra
+¡Salvaciones: Fort +9, Ref +7, Vol +6
+¡Características: Fue 19, Des 13, Con 17, Int 4, Sab 13, Car 10
+Habilidades: Avistar +9, Esconderse +1*, Escuchar +9
+Dotes: Alerta, Ataque múltiple, Flotar, Voluntad de hierro
+Entorno: colinas templadas
+Organización: solitario, manada sedentaria (3-5) o escuadrilla (6-13)
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: 10-13 DG (Grande); 14-27 DG (Enorme)
+Ajuste de nivel: +2 (allegado)
+Esta criatura tiene los cuartos traseros de una gran cabra y los delanteros de un
+- gran león. Posee alas de dragón y tiene las cabezas de una
+cabra con cuernos, un
+La quimera es un grotesco depredador de tres cabezas que caza tanto en el
+suelo como en el aire. Puede derrotar incluso al oponente más duro con
+un ataque frenético de garras y colmillos.
+Esta criatura mide unos S' de alto hasta la cruz, casi 10' de largo y pesa
+4.000 lb. aproximadamente. La cabeza de dragón de una quimera puede
+ser azul, blanca, negra, roja o verde,
+Las quimeras pueden hablar dracónico, pero rara vez lo hacen, salvo
+cuando quieren dar coba a otras criaturas más poderosas.
+OMBATE
+La quimera, un enemigo mortal, prefiere sorprender a su presa. A
+menudo, se abalanza desde el cielo o se mantiene oculta hasta que carga.
+La cabeza de dragón puede vomitar exhalar su arma de aliento en vez de
+morder. Varias de estas criaturas atacarán en grupo.
+Arma de aliento (Sb): el arma de aliento de una quimera depende del
+color de su cabeza de dragón, como reflejamos en la tabla que incluimos a
+continuación.
+Sin que importe el tipo, una quimera puede utilizar su arma de aliento
+1 vez cada 1d4 asaltos, inflige 3d8 puntos de daño (del tipo que sea) y permite una salvación de Reflejos (CD 17) para mitad de daño. La CD de la
+salvación utiliza el bonificador de Constitución,
+Para determinar al azar el color de la cabeza y el arma de aliento de una
+quimera, tira 1d10 y consulta la tabla siguiente.
+1d10 Color de la cabeza Arma de aliento
+1-2 Azul Línea de relámpago de 40'
+3-4 Blanca Cono de frío de 20'
+5-6 Negra Línea de ácido de 40'
+7-8 Roja Cono de fuego de 20'
+9-10 Verde Cono de gas de 20'
+Habilidades: las tres cabezas de la quimera le proporcionan un bonificador racial de +2 a las pruebas de Avistar y Escuchar.
+*En zonas de monte bajo o maleza, una quimera obtiene un bonificador
+racial de +4 a las pruebas de Esconderse.
+Carga transportable: para una quimera, la carga ligera llega hasta las
+OOOO RAKSHASA
+Ajeno Mediano (nativo)
+Dados de golpe: 7d8+21 (52 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 21 (+2 Des, +9 natural), toque 12, desprevenido 19
+Ataque base/Presa: +7/+8
+Ataque: garra +8 c/c (1d4+1)
+Ataque completo: 2 garras +8 c/c (1d4+1) y mordisco +3 (1d6)
+Espacio/Alcance: 5'/5'
+Ataques especiales: detectar pensamientos, conjuros
+Cualidades especiales: cambiar forma, reducción del daño 15/buena y
+perforante, RC 27, visión en la oscuridad hasta 60'
+Salvaciones: Fort +8, Ref +7, Vol +6
+Características: Fue 12, Des 14, Con 16, Int 13, Sab 13, Car 17
+Habilidades: Averiguar intenciones +11, Avistar +11, Concentración
+, +13, Diplomacia +7, Disfrazarse +17 (+19 a actuar)", Engañar +17*,
+1. Escuchar +13, Interpretar (oratoria) +12, Intimidar +5, Moverse
+sigilosamente +13
+Dotes: Alerta, Conjurar en combate, Esquiva
+Entorno: bosques cálidos
+Organización: solitario
+“o, Valor de desafío: 9
+3 Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: legal maligno (siempre)
+<>, Avance: según clase de personaje
+ke o: Ajuste de nivel: +7

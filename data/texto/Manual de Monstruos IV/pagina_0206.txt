@@ -1,0 +1,108 @@
+GLOSARIO
+Esta sección del Manual de monstruos IV ofrece definiciones
+y descripciones de las aptitudes de los monstruos. Si a lo largo
+de este libro te has topado con algún término que no te resulte
+familiar, éste es el lugar indicado donde buscarlo.
+Abalanzarse (Ex): cuando una criatura con este ataque
+especial efectúe una carga, podrá terminarla con un ataque
+completo, incluido el de desgarramiento si también posee
+dicha aptitud.
+Acción inmediata: algunos monstruos poseen aptitudes especiales que pueden emplear mediante una acción inmediata. De
+forma muy similar a una acción rápida (vera continuación), una
+acción inmediata consume una fracción de tiempo minúscula,
+pero representa un mayor gasto de energía o esfuerzo que una
+acción gratuita. A diferencia de una acción rápida, una acción
+inmediata puede llevarse a cabo en cualquier momento; incluso
+aunque no sea el turno de la criatura.
+Cuando una criatura emplee una acción inmediata en su
+turno, se considerará como si hubiese usado una acción rápida
+(y contará como su uso de acción rápida para dicho turno). La
+criatura no podrá emplear otra acción inmediata o rápida hasta
+después de su siguiente turno si la ha empleado en el turno de
+otra criatura. Una criatura tampoco puede emplear una acción
+inmediata si está desprevenida.
+Acción rápida: algunos monstruos poseen aptitudes especiales que pueden emplear mediante una acción rápida. Una
+acción rápida consume una fracción de tiempo minúscula, pero
+representa un mayor gasto de energía o esfuerzo que una acción
+gratuita. Una criatura puede llevar a cabo una acción rápida por
+turno sin que afecte a su capacidad para realizar otras acciones.
+En ese aspecto, una acción rápida es igual que una acción gratuita. No obstante, sólo podrá llevar a cabo una acción rápida por
+turno, sin importar el resto de acciones que realice.
+Agarrón mejorado (Ex): si una criatura con esta aptitud especial logra golpear con un arma cuerpo a cuerpo (normalmente,
+un ataque de garra o mordisco), infligirá daño normal e intentará
+iniciar una presa como acción gratuita sin provocar ataques de
+oportunidad (consulta Realizar una presa' en el Mdj, pag. 158).
+No será necesario un ataque de toque inicial.
+Si no se especifica lo contrario, el agarrón mejorado sólo
+funcionará contra rivales que sean una o más categorías de
+tamaño menores que la de la criatura. Esta tendrá la opción de
+conducir la presa de forma normal, o limitarse a inmovilizar a
+su oponente usando la parte de su cuerpo empleada en el agarrón mejorado. Si elige hacer esto último, la criatura sufrirá un
+penalizador -20 a sus pruebas de presa, pero no se considerará
+que esté participando en la misma; no perderá su bonificador
+de Destreza a la CA, seguirá amenazando su área y podrá dirigir
+sus demás ataques contra otros enemigos.
+Una inmovilización con éxito no infligirá ningún daño adicional, a no ser que la criatura también tenga la aptitud especial
+de constreñir. Si la criatura no constriñe, cada prueba de presa
+con éxito que realice en turnos posteriores causará automáticamente el daño indicado para el tipo de ataque que inició la presa.
+Si dispone de la aptitud de constreñir, también causará ese daño
+(la cantidad exacta se indicará en la descripción).
+Cuando una criatura consiga inmovilizar a un rival tras un
+agarrón mejorado, lo arrastrará hasta su espacio. Esta acción no
+provoca ataques de oportunidad. Incluso podrá moverse (muy
+seguramente, llevándose a su presa) si puede con el peso de su
+víctima.
+Ajuste de nivel: algunos monstruos pueden ser utilizados como
+base para personajes jugadores interesantes y válidos. La descripción de estas criaturas contiene un ajuste de nivel, que es una
+cantidad que se obtiene a sus DG para obtener su Nivel efectivo
+de personaje (NEP). Una criatura con varias aptitudes especiales
+es más poderosa que un PJ de lo que sus simples DG podrían
+dar a entender. Por ejemplo, un drow dispone de resistencia a
+conjuros, bonificadores a sus puntuaciones de característica y
+aptitudes sortílegas. Su ajuste de nivel +2 indica que un mago
+drow de nivel 1 sería el equivalente a un personaje de nivel 3.
+La línea de ajuste de nivel de algunas criaturas incluye la
+palabra “(allegado)”. Aunque estas criaturas pueden resultar problemáticas como PJs, son buenos compañeros para un personaje
+que haya adquirido la dote Liderazgo. Algunas otras criaturas
+no han sido pensadas para que se conviertan en P]s o allegados,
+pero pueden convertirse en compañeros mediante la utilización
+de la dote Familiar mejorado. En estos casos la línea de ajuste
+de nivel incluirá una barra separadora, seguida de las palabras
+“(familiar mejorado)”.
+El ajuste de nivel de una criatura no es lo mismo que un ajuste
+al VD debido a algunas cualidades especiales que pueda poseer.
+El VD refleja lo difícil que sería combatir contra un rival en una
+cantidad limitada de encuentros. El ajuste de nivel muestra lo
+poderosa que es una criatura como PJ o allegado en una campaña. Por ejemplo, un drow obtiene un +1 a su VD debido a sus
+aptitudes especiales, indicando que es más duro en combate de
+lo que podrían sugerir sus DG, pero su ajuste de nivel es de +2
+para equilibrar sus aptitudes cuando se juega a largo plazo.
+Alineamiento: este apartado de la descripción del monstruo
+indica el alineamiento más probable de la criatura. Cada línea
+incluye un calificativo que indicará cómo de aplicable es ese
+alineamiento a la especie en su conjunto.
+Siempre: la criatura nace con el alineamiento indicado. Puede
+que tenga una predisposición hereditaria hacia él, o que proceda
+de un plano que lo determine. Nada impide que un espécimen
+cambie de alineamiento, pero tales individuos suelen ser únicos
+o excepcionales.
+Normalmente: la mayoría (más del 50%) de estas criaturas posee
+el alineamiento indicado. Esto puede deberse a fuertes influencias culturales o al legado del origen de la criatura. Por ejemplo,
+la mayoría de los elfos ha heredado el alineamiento caótico
+bueno de su creador: la deidad llamada Corellon Larethian.
+A menudo: ya sea por naturaleza o por crianza, la criatura
+tiene tendencia a ser del alineamiento indicado, aunque tal
+inclinación no es muy fuerte. Una mayoría relativa (40-50%) de
+los individuos poseen ese alineamiento, pero son comunes las
+excepciones.
+Aptitudes extraordinarias (Ex): las aptitudes extraordinarias no son mágicas, no desaparecen en un campo antimagia
+y no resultan afectadas por ningún efecto que interrumpa la
+magia. Salvo que se especifique lo contrario, utilizar una aptitud
+extraordinaria se considera acción gratuita.
+Aptitudes sobrenaturales (Sb): las aptitudes sobrenaturales
+son mágicas y desaparecen en un campo antimagia, pero no
+resultan afectadas por la RC de sus objetivos. A menos que se
+especifique lo contrario, utilizar una aptitud sobrenatural se
+considerará una acción estándar. Al igual que las sortílegas,
+estas aptitudes pueden poseer un límite de usos o disponer de
+uso a voluntad. Sin embargo, las aptitudes sobrenaturales no

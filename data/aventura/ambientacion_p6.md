@@ -1,0 +1,1 @@
+(sin ambientación específica en el libro)

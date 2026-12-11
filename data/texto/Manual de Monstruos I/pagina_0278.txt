@@ -1,0 +1,119 @@
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Tr 30'
+CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenido 12
+Ataque base/presa: +0/-12
+Ataque: mordisco +4 c/c (1d3-4)
+Ataque completo: mordisco +4 c/c (1d3-4)
+¡Espacio/Alcance: 2 1/2'/0'
+¡Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+¡Salyaciones: Fort +2, Ref +4, Vol +1
+¡Características: Fue 3, Des 15, Con 10, Int 2, Sab 12, Car 5
+¡Habilidades: Avistar +3, Equilibrio +10, Esconderse +10, Escuchar +3, Trepar +10
+_Dotes; Sutileza con las armas
+Entorno: bosques cálidos
+Organización: tropel (10-40)
+Valor de desafío: 1/6
+¡Ayance: 2-3 DG (Pequeño)
+¡Ajuste de nivel: —
+¡Las estadísticas que te presentamos aquí pueden describir a cualquier mono
+arbóreo que no sea mayor que un gato doméstico, como el colobo o el
+capuchino.
+Combate
+Por regla general, los monos huyen a la seguridad de los árboles, pero si se
+ven acorralados pueden luchar ferozmente.
+_ Habilidades: los monos poseen un bonificador racial de +8 a las
+¿pruebas de Equilibrio y Trepar. También siempre pueden elegir 10 en las
+¡pruebas de Trepar, incluso si están apresurados o amenazados. Utilizan su
+¡modificador de Destreza en vez del de Fuerza en las pruebas de Trepar.
+MULO
+¡Animal Grande
+¡Dados de golpe: 3d8+9 (22 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 13 (1 tamaño, +1 Des, +3 natural), toque 10, desprevenido 12
+Ataque base/presa: +2/+9
+Ataque: pezuña +4 c/c (1d4+3)
+Ataque completo: 2 pezuñas +4 c/c (1d4+3)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref +4, Vol +1
+Características: Fue 16, Des 13, Con 17, Int 2, Sab 11, Car 6
+Habilidades: Avistar +6, Escuchar +6
+Dotes: Aguante, Alerta
+Entorno: llanuras cálidas
+Organización: domesticado
+¡Valor de desafío: 1
+Avance: —
+Ajuste de nivel: —
+Los mulos son cruces estériles de burros y caballos. El mulo es similar a un
+caballo ligero, pero algo más fuerte y ágil.
+Carga transportable: para un mulo, la carga ligera llega hasta las 230 1b,;
+la media va de 231 a 460; y la pesada, de 461 a 690. El mulo puede arrastrar
+Habilidades: los mulos poseen un bonificador racial de +2 a las prue-
+¿bas de Destreza para evitar resbalar o caer.
+MURCIELAGO
+¡Animal Diminuto
+¡Dados de Golpe: 1/4 d8 (1 pg)
+Iniciativa: +2
+Velocidad: 5' (1 casilla), VI 40' (buena)
+CA: 16 (+4 tamaño, +2 Des), toque 16, desprevenido 14
+Ataque base / presa: +0/-17
+Ataque: —
+Ataque completo: —
+Espacio / Alcance: 1'/0'
+Ataques especiales: -
+Cualidades especiales: sentido ciego a 20”, visión en la penumbra
+Salvaciones: Fort +2, Ref +4, Vol +2
+Características: Fue 1, Des 15, Con 10, Int 2, Sab 14, Car 4
+Habilidades: Avistar +8*, Esconderse +14, Escuchar +8*, Mov. sigilos. +6
+Dotes: Alerta
+Entorno: desiertos templados
+Organización: colonia (10-40) o turba (10-50)
+Valor de desafío: 1/10
+Avance: —
+Ajuste de nivel: —
+Los murciélagos son mamiferos voladores nocturnos. Las estadísticas que
+aquí te presentamos describen a los pequeños murciélagos insectívoros.
+Combate
+Sentido ciego (Ex): los murciélagos perciben y localizan criaturas a 20.
+Los oponentes todavía pueden tener ocultación 100% contra una criatura con
+Sentido ciego.
+Habilidades: “un murciélago recibe un bonif. racial de +4 a las pruebas
+de Avistar y Escuchar. Estos bonificadores se pierden si se les niega el sentido ciego.
+OSO NEGRO
+Animal Mediano
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 13 (+1 Des, +2 natural), toque 11, desprevenido 12
+Ataque base/presa: +2/+6
+Ataque: garra +6 c/c (1d4+4)
+Ataque completo: 2 garras +6 c/c (1d4+4) y mordisco +1 c/c (1d6+2)
+Espacio/Alcance: 5/5
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +4, Vol +2
+Características: Fue 19, Des 13, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +4, Escuchar +4, Nadar +8, Trepar +4
+Dotes: Aguante, Correr
+Entorno: bosques templados
+Organización: solitario o pareja
+Valor de desafío: 2
+Avance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Eloso negro es un habitante del bosque omnívoro que no suele resultar peligroso,
+a no ser que un intruso amenace a sus oseznos o a su comida. Pueden ser totalmente negros, rubios o de color canela, y no suelen medir más de 5' de largo.
+Combate
+Los osos negros desgarran a sus presas con sus garras y colmillos.
+Habilidades: un oso negro posee un bonificador racial de +4 a las
+pruebas de Nadar.
+OSO PARDO
+Animal Grande
+Dados de golpe: 6d8+24 (51 pg)
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +1 Des, +5 natural), toque 10, desprevenido 14
+Ataque base/presa: +4/+16
+Ataque completo: 2 garras +11 c/c (1d8+8) y mordisco +6 c/c (2d6+4)

@@ -1,0 +1,69 @@
+TABLA 6-5: EL BRIBÓN ARCANO
+Nivel de Atq. Salv. Salv. Salv.
+clase base For Ref Vol
+aquella clase (aumento de las posibilidades de controlar o reprender
+muertos vivientes, dotes metamágicas o de creación de objetos, puntos
+¡de golpe aparte de los que reciba por la clase de prestigio, etc), excepto el
+¡aumento del nivel efectivo de lanzamiento de conjuros. Si un personaje |
+[tiene más de una clase de lanzador de conjuros antes de convertirse en 1
+Ibribón arcano, debe decidir a qué clase añade el nuevo nivel para deter-¿
+minar los conjuros por día.
+Juego de manos a distancia: usando sus talentos únicos, el bribón
+arcano puede realizar una de las siguientes habilidades cláseas hasta una
+distancia de 30: Abrir cerraduras, Inutilizar mecanismo o Juego de manos. Trabajar a distancia aumenta la CD normal de la prueba de habilidad
+en 5, y el bribón arcano no puede elegir 10 en ella, Cualquier objeto mainipulado de este modo debe pesar 5 libras o menos.
+| Inicialmente, un bribón arcano puede usar el juego una vez al día, dos
+lal alcanzar 5.* nivel y tres a partir de 9”. Puede realizar dicha prueba de ha-
+"bilidad a distancia sólo si tiene al menos un rango.en la habilidad que es-
+¡rá utilizando.
+Ataque furtivo: esto es exactamente igual que la habilidad de pícaro
+¡del mismo nombre, El daño adicional infligido aumenta en +1dé por ca-
+Ida distinto nivel (25, 4:, 6, 82, 105). Si el bribón arcano consigue un modificador al ataque furtivo de otra fuente (como niveles de pícaro), los bonificadores se apilan.
+Bribón arcano
+Especial Conjuros diarios
+Juego de manos a distancia 1/día +1 nivel de clase existente
+Ataque furtivo +1d6 +1 nivel de clase existente
+Ataque furtivo improvisado 1/día +1 nivel de clase existente
+Ataque furtivo +2d6 +1 nivel de clase existente
+Juego de manos a distancia 2/día +1 nivel de clase existente
+Ataque furtivo +3d6 +1 nivel de clase existente
+Ataque furtivo improvisado 2/día +1 nivel de clase existente
+Ataque furtivo +4d6 +1 nivel de clase existente
+Juego de manos a distancia 3/día +1 nivel de clase existente
+Ataque furtivo +5d6 +1 nivel de clase existente
+Ataque furtivo improvisado: a partir de 35 nivel, una vez al día, un .
+bribón arcano puede declarar que un ataque cuerpo a cuerpo oa distancia
+gue realice, será un ataque furtivo (el objetivo no puede estar a más de 30
+de distancia si el ataque furtivo improvisado es un ataque a distancia). El
+objetivo del ataque perderá cualquier bonificador de Destreza a la CA, pe-,
+ro sólo contra ese ataque, El poder puede utilizarse contra cualquier objetivo, pero las criaturas que no estén sujetas a golpes críticos no sufrirán
+daño adicional (aunque sí que perderán cualquier bonificador de Destre- .
+za ala CA contra el ataque).
+En 7? nivel, un bribón arcano puede usar esta aptitud dos veces al día.
+ABALLERO ARCANO
+Estudioso de las artes marciales, así como de las arcanas por igual, el ca- |
+ballero arcano es un luchador flexible que puede lanzar una bola de fue- |
+go a sus enemigos o cargar contra ellos espada en mano, El caballero ar- |
+cano se enorgullece de la habilidad que posee para aplicar la técnica
+adecuada en cada momento: conjuros para enfrentarse a enemigos físi- |
+camente poderosos, y la fuerza de las armas contra oponentes que em- |
+plean conjuros. |
+Estos caballeros reparten su tiempo entre el entrenamiento físico, que
+les lleva a convertirse en mejores luchadores, y el estudio arcano, para
+aprender conjuros más poderosos. Suelen ser personas emprendedoras,
+pues se necesitan un tiempo y un tesón inmensos para perfeccionar simultáneamente las habilidades combativas y conjuradoras. Los caballeros arcanos nunca terminan de encajar del todo entre lanzadores de conjuros arcanos o luchadores de élite, por lo que muchos se mueven
+erráticamente entre escuelas de magia y unidades de mercenarios, pasando por grupos de aventureros.
+Todo aspirante a caballero arcano ha de demostrar su dominio con una
+amplia variedad de armas, al igual que su maestría en los principios fundamentales del lanzamiento de conjuros arcanos. Por lo tanto, la mayoría
+de los miembros de esta clase son personajes multiclase de antemano,
+siendo guerrero/mago la combinación más habitual. Un escaso número
+de caballeros arcanos fueron bardos en el pasado, e incluso se ha oído hablar de paladines/hechiceros.
+Es posible encontrar caballeros arcanos allí donde tenga lugar un .
+buen combate, o exista la promesa de secretos arcanos. Consideran que
+los guerreros y magos de nivel superior poseen gran interés, y algunos y
+caballeros arcanos suelen convertirse en aprendices durante un tiem- |
+¡po para perfilar los detalles de las técnicas arcanas o las habilidades
+marciales. |
+a Dado de golpe: de.
+'rerrequisitos
+|Para convertirse en caballero arcano, un personaje ha de reunir las siguientes características:

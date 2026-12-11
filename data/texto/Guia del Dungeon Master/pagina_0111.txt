@@ -1,0 +1,82 @@
+TABLA 4-6: EL PLEBEYO
+Nivel Ataque S, de S, de S..de
+de PN] base Fort _Ref. Vol
+Jus ESTADISTICAS E EN
+| Esta sección provee estadísticas de guía para PNJs de todas las clases es-
+Ltándar y atodos los niveles, desde 1” hasta 20:, con reglas de cómo ajustar
+lestas estadísticas a diversas razas y tipos de monstruos, Comenzando sim-
+Iplemente con el nivel del PNJ (o con suVD, que es lo mismo), puedes ge-
+Enerar un PNJ aleatorio, o puedes trabajar con los datos como te conven-
+|ga. Las reglas lo cubren todo, desde un típico enano guerrero, hasta un
+¡hechicero minotauro semiinfernal.
+Las estadísticas te proporcionan personajes básicos:es con una cantidad
+mínima de trabajo. Si deseas esforzarte más a la hora de desarrollar tus
+PNJs, puedes usar estas estadísticas como punto de partida,
+Para crear un PNJ puedes escoger las opciones, determinarlas aleatoriamente o improvisarlo todo. DM /
+PNJ BASADOS EN TABLAS 4
+Las tablas de esta sección pretenden servirte de apoyo para crear un PNJ4
+cuando prepares una aventura, Aportan la base fundamental y dan ideas |
+sobre el equipo básico, lo demás corre de tu cuenta. Para crear un PNJ a
+partir de estas tablas, sigue los siguientes pasos:
+1. Decide la clase, el nivel y a qué raza. o especie de monstruo pertenece el PNJ, ,
+2. Busca la clase y el nivel en las tablas. de PNJ (de la tabla 4-12 a la
+3. Modifica las estadísticas que allí aparecen con la información sobre
+¡raza o especie, según Ajustes de PNJ según la raza o especie de criatura,
+Len la pág. 126.
+4, Equipa al PNJ con el equipo básico que aparece en la tabla y compra
+equipo adicional hasta alcanzar la cantidad total de po que se permite para ese nivel de personaje. Si lo prefieres, puedes modificar el equipo básico para que se adapte a tu concepto de personaje.
+Clase, nivel y raza o especie aleatorios
+Para crear aleatoriamente la clase, el nivel y la raza o especie de un PNJ,
+hay que comenzar con el niyel del PNJ.(o.con su VD, que normalmente
+¿es lo mismo). Después determina aleatoriamente lo siguiente; —
+1. Tira el alineamiento del PNJ en la tabla 47: alineamiento aleatorio
+para PNJs.
+2, Tira la clase aleatoriamente en la tabla 4-8: clase aleatoria para
+1PN]s.
+3, Tira la raza o especie aleatoriamente en n la columna apropiada de la.
+tabla 4-9: raza o especie de PNJ bueno, tabla 4-10: raza o especie de PNIL
+neutral, tabla 4-11: raza o especie de PNJ maligno. |
+TABLA 4-7: ALINEAMIENTO ALEATORIO PARA PNJs al
+de. Alineamiento 0).
+01-20 Bueno (LB, NB'o CB) rad
+21-50. —Neutral (LN, No. CN) BEE
+TABLA 4-8: CLASE ALEATORIA PARA PN]s
+| Bueno Neutral. Maligno Clase
+PNJ HECHO A MANO |
+Para crear un PNJ desde cero, basta con la información que se encuentra;
+en el Manual del jugador, en el Manual de monstruos y.en las primeras sec-|
+ciones de este mismo capítulo...
+La única información adicional que necesitas es. La del valor de su equi |
+po. Consulta la tabla 4-23; valor del equipo de un PNJ, para saber el valor,
+total del equipo de un PNJ. Selecciona equipo cuyo total iguale o no ex- 4
+ceda el valor total y la diferencia es dinero en efectivo. e
+¿otras tablas como guías o resúmenes.
+Si el equipo del PNJ incluye algún objeto mágico con cargas, ad
+ra que el valor del objeto es la mitad de su precio de mercado, y haz
+tirada para descubrir cuántas cargas le quedan, como haces normalm
+con los objetos mágicos aleatorios (si el objeto es uno de los pocos con ya,
+lor intrínseco diferente de las cargas, divide sólo la parte que correspon-.
+da a las cargas, a tu discreción). ell
+Cuando selecciones equipo para un lanzador de conjuros, los objetos
+mágicos que pudiera crear sólo cuestan el 70% de su valor normal, De hecho, esta regla considera los costes en PX como un coste adicional en piezas de oro. Si el objeto tiene cargas,.cuenta la mitad de su valor normal
+(un 35% neto) y determina aleatoriamente su número de cargas.
+PNJS PREGENERADOS —
+Si tienes prisa y no tienes tiempo para.crear un PNJ apropiado, puedes
+usar uno de los PNJs pregenerados que acompañan a las tablas 4-12 a
+4-22. Para cada clase de personaje se presentan uno o dos ejemplos a diferentes niveles de avance. Para un tipo diferente de criatura o de nivel de
+personaje, podrías tener que ajustar alguna de las características de esos
+personajes sobre la marcha.
+COMBINAR MÉTODOS —
+Por supuesto, puedes combinar estos métodos, usando el material dee
+aquí aparece como punto de partida, y modificando las elecciones de tu
+PNJ: diferentes habilidades, diferentes dotes, diferente equipo e incluso
+diferentes clases (para personajes multiclase).
+PERSONAJES CORRIENTES Y DE ÉLITE_ |
+Todos los PJs y PNJs descritos en esta sección son “de élite” y están por enci-|
+ma de la media, Los personajes de élite (sean P]s o no) poseen puntuaciones]
+de característica por encima de la media y reciben automáticamente los má: |
+¿ximos puntos de golpe en su primer DG. Por otra parte, los personajes corrientes poseen características medias (tiradas con 3d6) y los puntos de go
+¿de su primer DG no están al máximo. Los monstruos descritos en el Manual.
+de monstruos son más personajes corrientes que de élite (aunque también |
+l existen los monstruos de élite). De todos modos, algunos guerreros, magos,
+etc. son gente corriente no de élite, y tienen peores puntuaciones de característica y menos puntos de golpe que los PNJs aquí descritos.

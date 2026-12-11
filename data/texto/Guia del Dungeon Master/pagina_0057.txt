@@ -1,0 +1,108 @@
+TABLA 3-8: OBJETOS MUNDANOS
+d% Objetos mundanos
+01-17 Objeto alquímico
+01-12 Fuego de alquimista (1d4 frascos, 20 po.c/u)
+37-48 Agua bendita (1d4 frascos, 25 po c/u) +
+49-62  Contraveneno (1d4 dosis,.50 po.c/u) !
+63-74 Antorcha siempreardiente 4
+75-88... Bolsas de maraña (1d4 bolsas, 50.po c/u) yl
+89-100 Piedras de trueno (1d4 piedras, 30 po c/u)
+01-12  Camisote de mallas (100 po)
+13-18 Armadura de cuero tachonado de gran calidad (175 po)
+35-54 Armadura de placas y mallas (600 po)
++ 81-90.  Maderaoscura ¿
+91-100 Escudo de gran calidad
+18-40 Escudo ligero de madera (153 po)
+41-60 Escudo ligero de acero (159 po)
+61-83 Escudo pesado de madera (157 po)
+4 84-100 Escudo pesado de acero (170 po)
+01-50 Arma cuerpo a cuerpo común de gran calidad (tira en la
+tabla 7-11: armas cuerpo a cuerpo comunes)
+51-70 Arma infrecuente de gran calidad (tira en la tabla 7-12: armas
+infrecuentes) A
+71-100  Arrna a distancia de gran calidad (tira en la tabla 7-13: armas a
+' distancia comunes)
+84-100 Herramientas y.equipo
+01-03 Mochila, vacía (2 po)
+04-06. Palanqueta (2 po)
+07-11 Linterna de ojo de buey (12 po) 4
+12-16. Cerradura sencilla (20.po) E:
+17-21 Cerradura corriente (40 po) y
+22-28 Cerradura de calidad (80 po)
+29-35 Cerradura superior (150'po)
+36-40 Grilletes.de gran calidad (50 po)
+41-43  Espejito de acero pulido (10 po)
+54-58. Herramientas de gran calidad para artesano (55 po)
+59-63 Material de escalada (80 po)
+64-68 Material de disfraz (50 po)
+69-73 Material de curandero (50 po)
+74-17 Símbolo sagrado de plata (25 po)
+78-81  Relojde arena (25 po)
+89-95 Instrumento musical de gran calidad (100 po)
+96-100 Herramientas de ladrón de gran calidad (50 po)
+Objetos mágicos menores, intermedios o mayores: consulta la
+columna correspondiente en la tabla 7-1: generación aleatoria de objetos
+mágicos, y úsala para crear un número específico de objetos mágicos.
+OTRAS RECOMPENSAS
+| La gratitud y. admiración de los que tienes a.tu alrededor proviene de tus
+¡grandes hazañas y de tu reputación en alza. A veces, los héroes son pre-
+| miados concediéndoles tierras (una ayuda inestimable en lo que concierne a la construcción de sus fortalezas), pactos de amistad con comunidades a las. que han rescatado, e incluso títulos de nobleza honoríficos. A,
+medida que los PJs van ganando niveles y van completando aventuras, su,
+reputación (buena o-mala) se va extendiendo a lo largo de la región, de,
+manera que los PNJs los pueden acabar reconociendo de inmediato.!
+Una vez que los PJs se han labrado una reputación, se hace más fácil
+¡atraer aliados y seguidores. Los allegados vienen de todas partes deseoso
+¡de compartir sus aventuras.con ellos, como hacen los aprendices que:
+quieren ser entrenados por figuras legendarias. Los villanos empiezan a
+¡temer las posibles acciones de los PJs al tramar sus perversos planes. El
+| carácter y la personalidad del personaje jugador ha dejado.suimprontay,
+¡se ha hecho un hueco.en el mundo de campaña gracias a Sus proezas.
++ Introducir recompensas.como títulos de nobleza, concesiones de ti
+Lrras, y una reputación ampliamente conocida se reduce a saber qué moti
+a tus jugadores. Estas recompensas menos tangibles sólo funcionan si tus;
+personajes las consideran valiosas. Los PX siempre son valiosos, e incluso,
+los tipos de tesoro exóticos pueden venderse para obtener dinero, pero que
+auno le conozcan como caballero de la torre Roja sólo.merece la pena si tus,
+jugadores lo consideran valioso. Tal vez su valor se encuentre en el accesoa.
+los nobles mecenas que anteriormente no hubieran dedicado a los perso
+[najes ni siquiera una mínima parte de su tiempo. Tal vez haya unajerarquía,
+órdenes caballerescas.en la que los personajes estén decididos a progre
+|sar. O tal vez a los jugadores simplemente les guste que los campesinos
+| PNJs se inclinen y se arrodillen en presencia de sus personajes. —Y
+Considera el ejemplo de una fortaleza vacante que un rey agradecido,
+concede a un PJ. Para un jugador, poseer una pequeña fortificación es una!
+oportunidad para crear una base de operaciones y dejar su impronta en kh
+comunidad. Otro jugador puede que se limite a ignorar la fortaleza, satisfe-|
+cho de disfrutar del estilo de vida errante del aventurero. Y un tercero pue;
+de hacer que el juego se detenga, preocupado por que la fortaleza sea des
+_jtruida si la abandona en pos de otras aventuras. Antes de introducir otra
+¿ recompensas, piensa a fondo cómo reaccionarán tus jugadores.ante ella
+Aunque las recompensas menos tangibles requieren un poco más de
+trabajo que el tesoro y la experiencia de siempre, pueden servir de moti:
+vación a los jugadores precisamente porque no se pueden reducir a poú
+PX. Después de todo, solemos decir que algo valioso es “algo que el dine-;
+ro no puede comprar”. Puede que te sorprenda hasta dónde llegarán los
+jugadores para conseguir algo que no pueden comprar, tomar prestado, o,
+robar de ninguna otra manera. +
+CÓMO ENSAMBLAR
+¿Una campaña se crea uniendo diferentes aventuras y, aunque la creación de
+campañas es un tema amplio del que ya se habla en el Capítulo 5, aquí tienes algunas ideas para diseñar aventuras que se puedan enlazar entre sí.
+AVENTURAS POR EPISODIOS
+O DE CONTINUACION
+Las aventuras por episodios serían aquellas que se pueden jugar por sí solas, sin ninguna relación con la aventura anterior o con la posterior. Este ti
+po de aventuras es divertido, escenarios autoconclusivos que se pueden
+poner en cualquier momento que se necesite. Estas aventuras muchas ve-,
+ces aportan algo de diversión a una gran campaña que se juega de forma
+continua. Por ejemplo, en medio de una serie de aventuras en la que se tr2*
+ta de acabar con la amenaza de un príncipe del mal, sus secuaces y la peste
+que él mismo ha extendido por la zona, los PJs tendrán una pequeña aventura. en que tratarán de localizar un cachorro de lamasu extraviado.
+Una aventura de continuación tiene puntos de conexión con diferentes,
+aventuras individuales. Un punto de conexión puede ser un PN] que apa-¿
+rezca en las diferentes aventuras, o un grupo de acontecimientos relacio:
+nados, Un hechicero que manda a los PJs a tres aventuras diferentes en todas las.cuales deben recuperar reliquias perdidas es el lazo de unión que
+¿hace que. estas aventuras cortas se conviertan en una aventura más larga
+Otro ejemplo.podría ser una serie de tres aventuras en la que en la primer:
+¿se enfrenten con un monje maligno, seguida por el enfrentamiento con los
+Laliados de éste que acudan en busca de venganza por la muerte del monje.
+| y. que culmine con. el desbaratamiento de los planes de un bardo maligno
+| que va en pos de una gema mágica que en el pasado había poseído el monje. Cada parte de una aventura de continuación se basa en lo que ha sucedi-

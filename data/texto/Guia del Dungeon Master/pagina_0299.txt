@@ -1,0 +1,103 @@
+recto. Por ejemplo a un rayo relampagueante lanzado contra una criatura que tiene RC (lo que protegería a la criatura, aunque no afectaría en nada al sortilegio)
+se le aplica la RC. Si el yo relampagueante se lanza al techo. de una habitación,
+lo cual provoca un alud de escombros, el conjuro no queda sujeto a la RC.
+Ilusión: estos conjuros casi nunca están sujetos a la RC. Las ilusiones |
+que infligen un ataque directo, como asesino fantasmal y evocación sombría, ,
+son prácticamente las únicas excepciones. )
+Nigromancia: la mayoría de estos conjuros alteran la fuerza vital de la ;
+| criatura y, por lo tanto, quedan sujetos a la RC. Algunos conjuros de ni- |
+gromancia bastante raros, como mano espectral, mo afectan a las otras cria- /
+turas directamente y no están sujetos a la RC.
+Transmutación: estos conjuros están sujetos a la RC si transforman a la
+criatura tomada como objetivo. Los conjuros de transmutación no están sujetos a ella si están dirigidos a un punto en el espacio en lugar de a una criatura en concreto. Conjuros como transmutar roca en barro y enmarañar modifican el entorno de un criatura, pero a ésta no le afecta directamente, así
+que no están sujetos a la RC, Algunas transmutaciones, como piedra mágica,
+¿convierten objetos en dañinos (o los hacen más dañinos). Tampoco este tipo |
+| de conjuro está normalmente sujeto a esta resistencia, porque afecta alos ob- |
+| jetos y no a las criaturas contra las cuales se van a utilizar los objetos. La RC
+sólo tiene efecto sobre la piedra mágica si la criatura con esta aptitud sujeta, |
+en el momento de lanzar el conjuro, las piedras afectadas con sus manos.
+RC con éxito
+La RC evita que un conjuro o aptitud sortílega afecte o dañe a una criatura (la que dispone de la aptitud). Sin embargo, nunca conseguirá eliminar
+Lo negar el efecto de un conjuro en otra criatura, La RC impide que un
+| conjuro interrumpa a otro conjuro. Cuando un conjuro ya ha sido lanza-
+| do y sigue en funcionamiento, fallar la prueba contra la RC permite a la
+| criatura resistente ignorar cualquier efecto que pueda tener ese conjuro.
+¿La magia continúa afectando a todos los demás de forma normal.
+RESISTENCIA A LA ENERGÍA
+Una criatura con resistencia a la energía tiene la aptitud (generalmente extraordinaria) de ignorar ciertos tipos de daño (como el frío, la electricidad o el
+fuego) en cada asalto. Sin embargo, no proporciona una inmunidad absoluta.
+Cada aptitud de resistencia se define por el tipo de energía que puede
+resistir y por la cantidad de puntos de daño que se ignoran. Por ejemplo,
+un janni tiene resistencia al fuego 10 y es capaz de ignorar los 10 prime- |
+ros puntos de daño por fuego que sufra en cada ataque; no importa si el |
+daño tiene un origen mundano o mágico. j
+Cuando la resistencia anula totalmente el daño de un ataque de energía, el ataque no interrumpe un conjuro,
+La resistencia no se apila con la resistencia que podría proporcionar un
+conjuro como soportar los elementos.
+RESISTENCIA A LA EXPULSIÓN
+Debido a una fuerza de voluntad mayor o simplemente a su poder impío,
+| a algunas criaturas (normalmente muertos vivientes) les afecta menos el
+¿poder de los clérigos o el de los paladines (consulta Expulsar y reprender
+| muertos vivientes”, en el Manual del jugador).
+La resistencia a la expulsión es una aptitud extraordinaria,
+Cuando haya que resolver un intento de expulsar, reprender, comandaro reforzar, hay que añadir el bonificador correspondiente a los DG totales de la criatura. Por ejemplo, una sombra tiene +2 de resistencia a la
+expulsión y 3 DG. Para cualquier intento de expulsar, reprender, comandar o reforzar considera que la sombra tiene 5 DG, aunque es una criatura con 3 DG en lo que respecta a cualquier otra.cosa,
+SENTIDO DE LA VIBRACIÓN
+Una criatura con sentido de la vibración nota automáticamente dónde
+está situada cualquier cosa que se halle en contacto con el suelo y dentro
+de la distancia especificada (por ejemplo, 60' para los thoqqua).
+Si no existe un camino directo entre la criatura y el objetivo del sentido
+de la vibración, la distancia viene definida por el alcance máximo del camino indirecto más corto. La criatura también tiene que estar en contacto con
+el suelo y las criaturas que quiere detectar deben estar en movimiento.
+Durante el periodo de tiempo en que las otras criaturas estén realizan- ,
+do cualquier tipo de acción física, incluyendo lanzar un conjuro con |
+componentes somáticos, se considera que están moviéndose; no es nece- |
+sario.que se desplacen de un lugar a otro para que una criatura con senti-,
+¿do de la vibración pueda detectarles,
+- VENENO
+Cuando un personaje es alcanzado por un ataque con un arma envenenada, toca un objeto que ha sido untado con veneno de contacto, consu-,
+¿me comida o bebida envenenada o es envenenado de cualquier otro mo- ;
+do, debe hacer un TS de Fortaleza. Si no lo supera, sufre el daño inicial del ;
+veneno (normalmente daño de característica). Incluso si lo supera, nor-..
+malmente, un minuto más tarde tiene que enfrentarse a más daño que
+también puede evitarse con un TS de Fortaleza. ! /
+Una dosis de veneno untada sobre un arma o cualquierot otro objeto afecta :
+sólo a un objetivo. Un arma u objeto envenenado mantiene el veneno hasta
+¿que consigue alcanzar a alguien, en el caso del arma, o hasta que alguien lo to-
+|ca, en el caso del objeto (a no ser que se limpie el veneno antes de que el ob-
+|jetivo entre en contacto con él). Cualquier veneno untado sobre un objeto o,
+L expuesto a los elementos (por ejemplo, si el frasco que lo contiene se queda
+abierto) mantiene sus propiedades hasta que es tocado o utilizado.
+Aunque es posible que existan venenos sobrenaturales y sortílegos, los ,
+efectos del veneno casi siempre son extraordinarios,
+Los venenos se pueden catalogar en cuatro grandes grupos, dependiendo del método por el que transmiten sus efectos, Son éstos:
+Contacto; con un mero roce, ese tipo de veneno ya obliga a realizar un
+TS. Es posible transmitirlo de forma directa, mediante un arma o ataque |
+¿de toque, Aunque una criatura cuente con una reducción del daño que le
+permita ignorar por completo el daño del ataque, el veneno le seguirá,
+afectando. Como parte de una trampa, es posible rociar un cofre u otro ,
+objeto con veneno de contacto.
+Herida: este veneno hay que transmitirlo mediante una herida. Si una!
+criatura cuenta con una reducción del daño que le permita ignorar todo el ;
+daño del ataque, el veneno no le afectará. A veces, las trampas que causan daño con armas, agujas, y demás, tienen venenos que se transmiten por herida.
+Ingestión: en combate resulta virtualmente imposible utilizar venenos que se ingieran. El envenenador podría administrar una pócima a
+una criatura inconsciente, o intentar engañar a alguien para hacerle beber o comer algo envenenado, Los asesinos y. otros personajes suelen emplear venenos que se ingieren fuera del combate,
+Inhalación: los venenos que seinhalan suelen introducirse en frascos poco resistentes o en cáscaras de huevo. Pueden lanzarse como un ataque a distancia con un incremento de alcance de 10”. Cuando se estrellan contra una
+superficie dura (o son golpeados con fuerza) el recipiente libera el veneno.
+Una sola dosis se extiende hasta ocupar el volumen de un cubo de 10. Todas
+las criaturas que se encuentren en el área deben realizar un TS (aguantar la
+respiración no funciona contra los venenos que se inhalan, ya que afectan a
+las membranas nasales, los conductos lacrimales y otras partes del cuerpo).
+Las características de los venenos se resumen en la tabla 8-3: venenos.
+A continuación se definen los términos que en ella aparecen:
+Transmisión: el método de transmisión del veneno (contacto, mediante una herida, ingestión o inhalación) y la CD de la salvación de Fortaleza necesaria para evitar el daño que éste causa.
+Daño inicial: el daño que sufre el personaje inmediatamente después
+de fallar su TS contra el veneno. El daño de característica es temporal, a
+menos que se señale con un asterisco (*), en cuyo caso, la cn es una
+consunción permanente, La parálisis dura 2d6 minutos. Z ]
+Daño secundario: la cantidad de daño que el personaje sufre a causa del |
+envenenamiento, si falla un segundo TS, 1 minuto después de haberse vis- ,
+to expuesto. El estado de inconsciencia dura 1d3 horas. El daño de característica señalado con un asterisco es consunción permanente, en lugar de
+daño temporal.
+Precio: el coste de una dosis (un frasco) del veneno. No es posible administrar veneno en una cantidad inferior a una dosis. La compra y posesión de veneno siempre se considera ilegal e, incluso en las grandes ciudades, tan sólo es posible obtenerlo a través de fuentes especializadas y de
+muy dudosa reputación.

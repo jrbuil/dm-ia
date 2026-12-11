@@ -1,0 +1,115 @@
+AVISPA GIGANTE
+Sabandija Grande
+Dados de golpe: 5d8+10 (32 pg)
+Iniciativa: +1
+Velocidad: 20' (4 casillas), VÍ 60 (buena)
+CA: 14 (-1 tamaño, +1 Des, +4 natural), toque 10, desprevenida 13
+Ataque base/presa: +3/+11
+Ataque: aguijón +6 c/c (1d3+6 más veneno)
+Ataque completo: aguijón +6 c/c (1d3+6 más veneno)
+Espacio/Alcance: 10'/5'
+Ataques especiales: veneno
+Cualidades especiales: visión en la oscuridad hasta a 60', rasgos de sabanc
+Salvaciones: Fort +6, Ref +2, Vol +2
+Características: Fue 18, Des 12, Con 14, Int -, Sab 13, Car 11
+Habilidades: Avistar +9, Supervivencia +1*
+Dotes: —
+Entorno: bosques templados
+Organización: solitaria, enjambre (2-5) o avispero (11-20)
+Valor de desafío: 3
+Avance: 6-8 DG (Grande); 9-15 DG (Enorme)
+Ajuste de nivel: —
+Estas criaturas atacan cuando están hambrientas o se sienten amenaza:
+aguijoneando a su presa hasta la muerte. Se llevan a los oponentes muert
+incapacitados a su guarida, como alimento para los huevos por eclosionar
+Veneno (Ex): herida, CD de Fortaleza 14, daño inicial y secundario *
+Des. La CD de la salvación utiliza el bonificador de Constitución.
+CIEMPIÉS MONSTRUOSO
+Los ciempiés monstruosos tienden a atacar a todo lo que parezca com
+mordiendo con sus mandíbulas e inyectando su veneno.
+Tamaño CD Fort Daño Tamaño CD Fort Daño
+Menudo 10 1 Des Enorme 14 1d6 Des
+Pequeño 10 1d2 Des  Gargantuesco 17 1d3 Des
+Mediano 10 1d3 Des  Colosal 23 2d6 Des
+Grande 11 1d4 Des
+Veneno (Ex): los ciempiés monstruosos poseen un mordisco venen:
+Los detalles varían de acuerdo con el tamaño del ciempiés, tal y como se mi
+tra en la tabla superior. La CD de la salvación utiliza el bonif de Constitución
+cantidad indicada es tanto daño principal como secundario.
+Habilidades: los ciempiés monstruosos poseen un bonif racial de +4 ¿
+pruebas de Avistar, y un bonificador racial de +8 a las pruebas de Esconder:
+Trepar. Pueden utilizar tanto su modificador de Fuerza como el de Destreza]
+Ciempiés monstruoso Menudo
+Sabandija Menuda
+Dados de golpe: 1/4 d8 (1pg)
+Iniciativa: +2
+Velocidad: 20 (4 casillas), Tr 20'
+desprevenido 12
+Ataque base/presa: +0/-13
+Ataque: mordisco +4 c/c (1d3-5 más veneno)
+Ataque completo: mordisco +4 c/c (1d3-5 más veneno)
+Espacio/Alcance: 21/2/0
+Ataques especiales: veneno
+Cualidades especiales: visión en la oscuridad hasta a 60',
+rasgos de sabandija
+Salvaciones: Fort +2, Ref +2, Vol +0
+Características: Fue 1, Des 15, Con 10,
+Habilidades: Avistar +4, Esconderse +18, Trepar +10
+Dotes: Sutileza con las armas?
+Entorno: subterráneo
+Organización: colonia (8-16)
+Valor de desafío: 1/8
+Avance: —-
+Ajuste de nivel: -.
+las pruebas de Trepar, el que sea más alto. Los ciempiés monstruosos pueden.
+elegir 10 en las pruebas de Trepar, incluso si están distraídos o amenazados.
+ESCARABAJO ASTADO GIGANTE
+¿Sabandija Grande
+Dados de golpe: 7d8+21 (52 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas)
+CA: 19 (1 tamaño, +10 natural), toque 9, desprevenido 19
+Ataque base/presa: +5/+15
+Ataque: mordisco +10 c/c (4d6+9)
+lija. Ataque completo: mordisco +10 c/c (4d6+9)
+Espacio/Alcance: 10/5'
+Ataques especiales: pisotear 2d8+3 |
+Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabandija. .
+Salvaciones: Fort +8, Ref +2, Vol +2
+Características: Fue 23, Des 10, Con 17, Int -, Sab 10, Car 9
+Habilidades: —
+Dotes: —
+Entorno: bosques templados
+Organización: agrupamiento (2-5) o aglomeración (6-11)
+Valor de desafío: 4
+las, Avance: 8-10 (Grande), 11-21 DG (Enorme)
+Ss 0 Ajuste de nivel: —
+Ld6 Estas criaturas son insectos nocivos que devoran ávidamente los cultivos:
+un único escarabajo puede acabar con una granja entera en una comida:
+rápida. Un escarabajo astado adulto mide unos 10' de longitud. j
+Pisotear (Ex): CD de salvación de Reflejos 19 para mitad de daño. La.
+ida, CD de la salvación utiliza el bonificador de Fuerza.
+ESCARABAJO BOMBARDERO GIGANTE |
+Sabandija Mediana
+Dados de golpe: 2d8+4 (13 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+30. CA: 16 (+6 natural), toque 10, desprevenido 16
+1es- Ataque base/presa: +1/+2
+¿La Ataque: mordisco +2 c/c (1d4+1)
+Ataque completo: mordisco +2 c/c (1d4+1)
+las Espacio/Alcance: 5/5
+se y Ataques especiales: rociada de ácido |
+ara Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabandija.
+Ciempiés monstruoso Pequeño Ciempiés monstruoso Mediano
+Sabandija Pequeña Sabandija Mediana
+toque 13, desprevenido 12 desprevenido 12
+mordisco +3 c/c (1d4-3 más veneno) mordisco +2 c/c (1d6-1 más veneno)
+mordisco +3 c/c (1d4-3 más veneno) mordisco +2 c/c (1d6-1 más veneno)
+veneno veneno
+visión en la oscuridad hasta a 60, visión en la oscuridad hasta a 60', rasgos
+rasgos de sabandija de sabandija.
+Avistar +4, Esconderse +14, Trepar +10 Avistar +4, Esconderse +10, Trepar +10
+Sutileza con las armas* Sutileza con las armas?
+subterráneo subterráneo
+colonia (2-5) o plaga (6-11) solitario o colonia (2-5)

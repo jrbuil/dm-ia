@@ -1,0 +1,108 @@
+Los orcos se cuentan entre los humanoides malignos más peligrosos, debido a su gran fuerza y su naturaleza belicosa e implacable.
+Un orco en paz es un orco en busca de bronca. Como se detalla
+en el Manual de monstruos, la sociedad orca es como un ejército en
+guerra perpetua contra el resto del mundo. Sólo se detiene para
+descansar entre un combate y el siguiente. Todos sus aliados son
+temporales.
+Los orcos se organizan en tribus y clanes, con una jerarquía
+basada únicamente en el poder personal de cada uno. Mientras
+un cacique orco pueda liderar a su tribu con éxito en combate, lo
+apoyarán. Los saqueos son también una forma de triunfo. Una
+horda orca puede fracasar a la hora de derrotar a un ejército rival,
+pero los orcos lo verán como una victoria si sus guerreros pueden
+saquear algunos pueblos, llevarse comida, bebida y oro a manos
+llenas y escapar para luchar otro día.
+Este apartado describe algunos arquetipos de adversarios orcos:
+un bersérker furioso, un bardo salvaje y un sacerdote de batalla
+de Gruumsh. Además, se introduce un par de personajes orcos
+inusuales que pueden poner en aprietos a los PJs: un clérigo de la
+pestilencia tocado por una deidad siniestra, y un espía que puede
+pasar por humano.
+AULLADOR DE GUERRA
+En primera fila del ejército orco veis una figura tatuada, que aúlla
+terribles maldiciones entre los rugidos de furia de sus colegas.
+AULLADOR DE GUERRA (EN FURIA) VD 4
+Orco Bbr 2/Brd 2
+Humanoide Mediano CM
+Inic +2; Sentidos visión en la oscuridad 60”; Avistar -1, Escuchar +6
+Idiomas común, orco
+CA 14, toque 10, desprevenido 14; Esquiva, Movilidad, esquiva
+asombrosa (+2 Des, +4 armadura, -2 por furia)
+Debilidades sensibilidad a la luz
+Vel 40' (3 casillas)
+C/C gran hacha de gran calidad +7 (1d12+4/x3)
+A distancia jabalina +5 (1d6+3)
+Atq base +3; Prs +6
+Opciones de ataque furia 1/día (6 asaltos)
+Equipo de combate collar de bolas de fuego (tipo l)
+Características Fue 16, Des 14, Con 16, Int 11, Sab 8, Car 14
+CE movimiento rápido
+Dotes Esquiva, Movilidad
+Habilidades Avistar -1, Equilibrio +4, Escuchar +6, Intimidar +8,
+Saltar +16
+Posesiones equipo de combate más armadura de cuero tachonado
++1, gran hacha de gran calidad, 4 jabalinas
+Cuando no está en furia, el aullador de guerra tiene las siguientes
+estadísticas:
+CA 16, toque 12, desprevenido 16
+C/C gran hacha de gran calidad +5 (1412+1/x3)
+A distancia jabalina +5 (1d6+1)
+Prs +4
+Acciones especiales música de bardo 2/día (contraoda, fascinar 1
+objetivo, infundir valor +1)
+Conjuros de bardo conocidos (NL 2):
+12 (1/día): causar miedo (CD 13), curar heridas leves
+O (3/día): atontar (CD 12), conocer la dirección, detectar magia,
+prestidigitación, resistencia
+Características Fue 12, Con 12
+CE conocimiento de bardo +4
+Habilidades Diplomacia +4, Disfrazarse +2 (+4 actuando),
+Engañar +7, Interpretar +7, Piruetas +9, Saber (historia) +5,
+Saltar +14
+Los aulladores de guerra son raros entre los orcos, pero su talento
+para alentar la sed de sangre de sus guerreros los convierte en
+elementos valiosos. Pocos de ellos sobreviven para convertirse en
+combatientes veteranos; sus obvias habilidades de liderazgo los
+convierten en rivales directos para la supremacía de su cacique.
+Sólo los mayores señores de la guerra, cuyo poder e influencia
+están más allá de toda discusión, tienen la suficiente confianza
+como para contar con varios aulladores de guerra.
+Estos personajes son algo así como los bardos de los orcos y
+memorizan cánticos antiguos de odio contra todas las demás
+razas. Los clérigos de Gruumsh enseñan que los demás humanoides robaron las tierras que por derecho les correspondían a
+los orcos. Estas letanías enumeran los muchos crímenes de sus
+enemigos, y la apasionada interpretación que de ellas hacen los
+aulladores empuja a los demás orcos a un frenesí combativo.
+El aullador de guerra orco descrito aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales y
+aumentos de característica por DG: Fue 8, Des 14, Con 12, Int 13,
+Estrategia y tácticas
+Los aulladores de guerra, verdaderos fanáticos, lideran a los
+demás orcos desde primera fila. Un bersérker puede contar con
+una camarilla de admiradores, pero el aullador de guerra será el
+comandante a pie de campo. El valor que pueden infundir sus
+cánticos, así como su devoción hacia la causa orca, lo convierten
+en una figura a seguir en el campo de batalla.
+Los aulladores orcos buscan a los lanzadores de conjuros rivales, con el razonamiento correcto de que tales enemigos pueden
+causar los mayores estragos en las apretadas filas orcas con sus
+conjuros. Un aullador iniciará el combate con su aptitud para
+infundir valor. Después lanzará causar miedo sobre el defensor
+más cercano a un lanzador de conjuros enemigo, y por último
+entrará en furia. Confiando en su velocidad superior y su dote
+Movilidad, pasará junto a los enemigos que puedan quedar para
+lanzarse contra su objetivo. Los orcos que hayan quedado envalentonados por su cántico normalmente le seguirán, trabándose con
+los rivales a los que haya dejado atrás y cubriéndole las espaldas.
+BERSÉRKER ORCO
+Un orco brutal, cubierto de cicatrices de combates pasados, carga
+contra vosotros con su gran hacha aserrada en alto.
+BERSÉRKER ORCO (EN FURIA) VD 4
+Orco Bbr 4
+Humanoide Mediano CM
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +0, Escuchar +7
+Idiomas común, orco
+CA 14, toque 9, desprevenido 14; esquiva asombrosa (+1 Des, +5
+armadura, -2 por furia)
+Debilidades sensibilidad a la luz
+Vel 40' (3 casillas)
+C/C gran hacha de gran calidad +13 (1412+10/x3)
+A distancia jabalina +5 (1d6+7)

@@ -1,0 +1,109 @@
+Transmutación moderada. NL 11. E, abricar objeto maravilloso, animar
+los objetos. Precio 15.500 po.
+Filacteria de expulsión de muertos viyientes: este objeto es de
+gran ayuda para cualquier personaje capaz de expulsar muertos vivientes,
+permitiéndole ahuyentarlos como si tuviera cuatro niveles más de los )
+que realmente tiene en su clase. 4
+Nigromancia moderada [buena]. NL 10. Fabricar objeto maravilloso, ,
+¡clérigo de 10.” nivel. Precio 11.000 po. pa =
+| Filacteria de fidelidad: este objeto es una cajita que contiene una es- |
+¿critura sagrada fijada a un cordel de cuero y anudada por la parte delante- |
+¡ra.No hay ninguna forma mundana de determinar qué función tiene es- |
+¡te objeto religioso hasta que es portado. El portador de una filacteria de
+fidelidad se da cuenta de cualquier acción u objeto que pudiera ir contra su
+alineamiento o la relación con su deidad, incluyendo efectos mágicos.
+Adquiere esta información antes de realizar la acción o de quedar vinculado a tal objeto si dedica un momento a imaginarse la acción.
+¿- Adivinación débil. NL 1. Fabricar objeto maravilloso, detectar el mal, de-
+¡tectar el bien, detectar el caos o detectar la ley. Precio 1.000 po. 4
+| _Flauta de las alcantarillas: esta flauta de madera parece ordinaria, |
+¿pero si su poseedor aprende la melodía adecuada, puede atraer 1d3 plagas | 4
+de ratas (ver el Manual de monstruos) si las ratas están a menos de 400. Por |
+cada 50' de distancia que las ratas tengan que viajar, hay 1 asalto de retraso. El flautista debe continuar tocando hasta que aparezcan las ratas y
+cuando lo hagan, el flautista debe hacer una prueba de Interpretar (instrumentos de viento) (CD 10). El éxito significa que obedecen a las ordenes telepáticas del flautista mientras continúe tocando. El fallo conlleva
+¡que se vuelven contra él.. Si por alguna razón el flautista deja de tocar, las
+[ratas se van inmediatamente, Si vuelyen a ser llamadas otra vez en el mis-
+¡mo día, la prueba de Interpretar es contra una CD 15,
+Si las ratas están bajo el control de otra criatura, añade los DG del con-
+[trolador a la CD de la prueba de Interpretar. Una vez se asume el control,
+¡se requiere una prueba cada asalto para mantenerlo si la otra criatura bus-
+¿ca activamente recuperar el control. En IE
+| Conjuración débil. NL 2, Fabricar objeto maravilloso, convocar aliado
+natural I, hechizar animal, aptitud de empatía salvaje. Precio 1.150 po. Peso
+Flauta del desasosiego: este objeto mágico aparenta ser una flauta de
+Pan normal. Cuando es tocada por una persona que tenga éxito en una .
+prueba de Interpretar (instrumentos de viento) con CD 15, la flauta crea |
+una melodía misteriosa y fascinante. Aquellos que estén a menos de 30' y |
+oigan la melodía deben hacer un TS de Voluntad (CD 13) o quedarán es- |
+tremecidos durante 4 asaltos. Las criaturas de 6 DG o más no resultan |
+afectadas. La flauta del desasosiego puede tocarse dos veces al día.
+Nigromancia débil. NL 4. Fabricar objeto maravilloso, espantar. Precio
+Flauta del dolor: se parece a cualquier otra flauta estándar, sin que nada revele su verdadera naturaleza. Cuando la toque una persona que ten-
+¿gala habilidad de Interpretar (instrumentos de viento), la flauta creará
+¿una melodía maravillosa. Todos aquellos situados a menos de 30', inclui-
+¿do el flautista, deberán hacer una salvación de Voluntad (CD 14) o que-
+¡darán encantados por el sonido (éste efecto es un encantamiento enajenador sónico). LE
+Tan pronto como se pare la melodía, todos aquellos que hayan sido
+afectados sienten un enorme dolor incluso con el sonido más leve. A
+menos que un personaje esté en una zona totalmente en silencio, recibe
+1d4 puntos de daño por asalto durante 2d4 asaltos. Durante este tiempo,
+el daño sónico producido por algún ataque, como el de una explosión de
+sonido, se dobla. A partir de entonces, el sonido más leve hace que los
+personajes afectados queden estremecidos (excepto cuando estén en una
+¿zona totalmente en silencio), Esta hipersensibilidad es considerada una
+¿maldición y por ello bastante difícil de evitar (consulta el conjuro lanzar
+pmaldición)....
+4 _Encantamiento y evocación débil. NL 6, Fabricar objeto maravilloso,
+lel creador debe tener el rasgo de clase música de bardo, explosión de sonido.
+Flauta del son: cuando es tocada por un personaje que tenga la habi- |
+lidad de Interpretar (instrumentos de viento), esta flauta crea una gran.
+variedad de sonidos. Estos sonidos imaginarios son el equivalente a un sonido fantasma (nivel de lanzador 2).
+Ilusión débil. NL 2. Fabricar objeto maravilloso, sonido fantasma, Pre-
+| Fortaleza instantánea de Daern: este cubo de metal es pequeño, pe-
+Lro cuando se activa al pronunciar la palabra de mando crece hasta formar
+¿una torre de 20' de base y 30' de altura, con aspilleras en todos los lados y
+una zona almenada en su parte superior. Estas paredes metálicas se introducen 10' dentro del terreno, asegurando la fortaleza al suelo para preve- |
+¿nir que sea tumbada. Hay una pequeña puerta que sólo se abre a una orden del dueño (ni los conjuros de apertura son capaces de abrirla).
+Las paredes de adamantita de una fortaleza instantánea de Daern tienen
+100 puntos de golpe y una dureza de 20. La fortaleza no puede ser reparada excepto por un deseo o un milagro, que restablecen $0 puntos de daño. |
+La fortaleza se forma en apenas 1 asalto con la puerta encarada al dueño del objeto; la puerta se abre y se cierra instantáneamente a una orden
+¿de éste. Las gentes y criaturas cercanas (excepto el dueño) deben tener
+¿cuidado de no ser atrapadas por el crecimiento repentino de la fortaleza.
+¡Cualquiera que sea atrapado sufre 10d10 puntos de daño (Reflejos para la,
+¿mitad a CD 19).
+La fortaleza se desactiva pronunciando una palabra de mando (distinta a la que se usó para activarla). No se puede desactivar a no ser que esté |
+vacía.
+Conjuración fuerte. NL 13. Fabricar objeto maravilloso, magnífica
+mansión de Mordenkainen, Precio 55.000 po.
+Frasco de hierro: estos contenedores especiales suelen estar adornados con runas de plata y taponados con una pieza de oropel que porta un |
+¡sello lleno de marcas, glifos y otros símbolos especiales. Cuando el usua- |
+rio profiere la palabra de mando, obliga a entrar allí auna criatura de otro.
+plano, siempre que ésta falle un TS de Voluntad (CD 19), El alcance de este efecto es de 60'. Sólo una criatura puede ser capturada y encerrada de
+esta manera a la vez. Quitar el tapón libera a la criatura cautiva.
+La palabra de mando puede usarse sólo una vez al día.
+Si el individuo que libera a la criatura capturada pronuncia la palabra
+de mando, la criatura puede ser obligada a servirle durante 1 hora, Si se
+la libera sin la palabra de mando, la criatura actúa según sus inclinaciones naturales (normalmente ataca al usuario, a menos que vea una buena razón para no hacerlo). Cualquier intento de meter a la misma criatura en el frasco por segunda vez concede a ésta un bonificador +2 a su
+TS y la vuelve hostil. Una botella recién descubierta puede contener lo
+siguiente:
+d% Contenido d% Contenido
+01-50 Vacío 89 Demonio (glabrezu)
+51-54 Elemental de aire Grande 90 Demonio (súcubo)
+55-58  Sagifalco 91 Diablo (ósyluth)
+59-62 Elemental de tierra Grande 92 Diablo (barbazu)
+63-66 Xorn 93 Diablo (erinia)
+67-70 Elemental de fuego Grande 94 Diablo (cornugón)
+71-74 Salamandra 95 Celestial (avoral)
+75-78 Elemental de agua Grande 96. Celestial (ghaele)
+79-82 Tojanida adulta 97  Formícida myrmarca
+83-84 Slaad rojo 93 Slaad azul
+35-86 Formícida capataz 99 Rakshasa
+87 Demonio (vroc) 100 Demonio (bálor) o diablo
+388 Demonio (hezrou) (demonio de la sima); misma
+probabilidad para ambos
+Conjuración fuerte, NL 20. Fabricar objeto maravilloso, atrapar el alma. Precio 170.000 po (vacío). Peso 1 lb.
+Gafas de noche: las lentes de este objeto están hechas de cristal oscu- |
+ro. A pesar de que son opacas, cuando se sitúan sobre los ojos del portador.
+le permiten ver normalmente y además le confieren visión en la oscuri-
+¡dad (alcance 60”). Ambas lentes deben colocarse ante los ojos para que la
+magia sea efectiva.
+_Transmutación débil, NL 3. Fabricar objeto maravilloso, visión en la oscuridad, Precio 12.000 po.

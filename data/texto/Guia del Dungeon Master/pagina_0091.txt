@@ -1,0 +1,117 @@
+CD de las pruebas de Moverse sigilosamente aumenta 2 si el pedregal está en cualquier tipo de pendiente, z
+Escombros densos: el terreno está cubierto de rocas de todo tamaño.
+Cuesta 2 casillas de movimiento entrar en una casilla con escombros densos. La CD de las pruebas de Equilibrio y Piruetas en escombros densos
+aumenta 5, y la CD de Moverse sigilosamente aumenta en +2. 4
+Pared deroca: esun plano vertical de piedra, y para subir se requieren.)
+¡pruebas de Trepar (CD 25). Una pared de roca típica es de 2d4x10' de al-|
+[tura en montañas escarpadas y 2d8x10' de altura en montañas inhóspitas. |
+¿Las paredes de roca se dibujan en los bordes de las casillas, no en las pro-;
+| pias casillas,
+| —Entrada a una cueva: las entradas a una cueva se encuentran en casi-
+¿llas de risco y pendiente empinada y junto a paredes de rocas, y suelen tener de 5' a 20' de anchura y 5' de profundidad. Pasada la entrada, una cueva podría no ser más que una simple cámara o tratarse de un dungeon
+elaborado. Las cuevas usadas como guaridas de monstruos suelen tener
+¿1d3 “habitaciones” de 1d4x10' de lado a lado.
+) Sigilo y detección en una montaña: como regla general, la distancia 4
+¡máxima a la que una prueba de Avistar para detectar la presencia cercana |
+¿de otras criaturas puede tener éxito en terreno de montaña es 4d10X10,.|
+Ciertos picos y cimas proporcionan vistas panorámicas mucho mejores, |
+por supuesto, y los yalles y cañones tortuosos tienen distancias de avistamiento mucho menores, Puesto que hay poca vegetación que obstruya la
+línea de visión, los detalles específicos de tu mapa son tu mejor guía para
+determinar el alcance al que comenzaría un encuentro.
+Como en el terreno de colina, un pico o cresta proporciona suficiente
+¿cobertura para esconderse de cualquiera que esté por debajo de ese punto.
+|—Es más fácil oír sonidos lejanos en las montañas, La CD de las pruebas
+¡de Escuchar aumenta 1 cada 20' que haya entre el que escucha y la fuen-
+TABLA DE ENCUENTROS DE EJEMPLO EN UNA MONTAÑA
+FRÍA (NE 11)
+d% Encuentro . NE medio
+01-04 1 contemplador 13
+05-07 1 dragón de plata joven adulto 13
+03-19  1d3 PNJs semiorcos, bárbaros de 10: nivel 12
+20-29 1 devorador E li (M9
+30-47  1d3 gigantes de la escarcha ML
+48-58  1d4 sombras mayores AS
+59-75 1 cazador troll 14
+76-88 PNJ drow, mago de 10; nivel y un guardián escudo 11.4
+Avalanchas (VD 7)
+La combinación de picos altos y fuertes nevadas significa que las avalanchas son un peligro mortal en muchas zonas montañosas, Mientras que
+¿las avalanchas de nieve y hielo son comunes, también es posible que ha-
+¿ya una avalancha de roca y barro. s
+Una avalancha puede ser ayistada desde una distancia de 1d10x500'
+¡pendiente abajo por un personaje que realice una prueba de Ayistar (CD
+20), considerando la avalancha como una criatura Colosal. Si todos los
+personajes fallan sus pruebas de Avistar para determinar la distancia de
+encuentro, la avalancha se acerca a ellos, y son conscientes automáticamente de ella cuando se encuentre a la mitad de la distancia original.
+Es posible oír cómo viene una avalancha incluso aunque no pueda
+verse. En condiciones óptimas (no hay otros ruidos altos), un personaje
+que realice una prueba de Escuchar (CD 15) puede oír la avalancha o el
+desprendimiento de tierra cuando está a 1d6x500' de distancia. Esta
+¿prueba puede tener una CD de 20,25 0 másen condiciones en las que es-
+¿cuchar sea difícil (por ejemplo en medio de una tormenta),
+¡¿-—Un.corrimiento de tierras o una avalancha se compone de dos zonas;
++a zona de derrumbamiento (justo debajo de los escombros que caen, 1
+¿donde se queda sepultado) y la zona de desprendimientos (lugar por don-'
+de esos escombros se desplazan hasta detenerse). Los personajes que se |
+hallen.en la zona de derrumbamiento siempre sufren daño, Los que se |
+encuentren en la de desprendimientos podrían llegar a evitarlo,
+Los personajes en la zona de derrumbamiento sufren sd p |
+daño o la mitad si superan una salvación de Reflejos (CD 15). Después
+quedan enterrados (ver a continuación).
+Los personajes. que se hallen en la zona de desprendimientos sufre
+43d6 puntos de daño o, superando una salvación de Reflejos (CD 15), no!
+¿sufren daño alguno, Los que no pasen el TS quedan enterrados.
++ Los PJs enterrados sufren 1d6 puntos de daño no letal | por minuto. Si
+un personaje enterrado quedara inconsciente, debería superar una prue-,
+ba de Constitución (CD 15).0 sufriría 1d6 puntos de daño por minuto,
+¿hasta ser liberado o morir, A NA
+| Laavalancha típica tiene una anchura de 1d6x100,, dsd coc)
+la zona de desprendimientos hasta el lado opuesto, La zo mba:
+miento en el centro de la avalancha es la mitad de ancha que la avalancha:
+completa. Para determinar la ubicación precisa de los personajes enelcaj
+mino de una avalancha, tira 1d6x20; el resultado es la distancia en'
+centro del camino que ocupa lazona de derrumbamiento hasta el centro de
+¿la ubicación del grupo. La avalanchas de hielo y nieve avanzan a una velo-
+¿cidad de 500' por asalto, y las de roca a una velocidad de 250' por asalto, +
+Viaje por la montaña :
+'Las grandes altitudes pueden ser extremadamente fatigosas (ya veces,
+mortales) para las criaturas que no están acostumbradas a ellas. El frío se
+vuelve extremo, y la falta de oxígeno en el aire puede agotar incluso al|
+más resistente de los guerreros. AA Mi
+Personajes aclimatados: los personajes acostumbrados a una altitud
+elevada suelen correr mejor suerte que los que viven a.menor altitud,
+Cualquier criatura con una entrada de “Entorno que incluya montañas s
+¿considera nativa del área, y aclimatada a altitudes eley, -
+¿jes también pueden aclimatarse si viven a altitud elevada durante un mes
+Los personajes que estén más de dos meses lejos de las montañas debe:
+reaclimatarse cuando regresen.
+Los muertos vivientes, los constructos, y Otras criaturas que nor
+ran son inmunes a los efectos de la altitud. A
+Zonas de altitud: en general, las montañas presentan tres posibles.
+bandas de altitud: paso bajo, pico bajo/paso alto, y pico alto, .
+Paso bajo (menos de 5.000): la mayoría del viaje por baja montaña tiene
+lugar en pasos bajos, una zona que está formada principalmente por praderas alpinas y bosques. Los viajeros puede que encuentren difícil la mar-
+¿cha (que se refleja en los modificadores de movimiento por viajar a través
+¿de montañas) pero la altitud en síno tiene efecto en el juego.
+4 Pico bajo o paso alto (de 5.000 a-15,000)): el ascenso hasta las pendientes
+más elevadas o la baja montaña, o la mayor parte del viaje normal a través
+de la alta montaña, queda dentro de esta categoría. Todas las criaturas no
+aclimatadas tienen dificultades al respirar el escaso aire que hay a esta altitud. Los personajes deberán superar una salvación de Fortaleza cada ho:
+ra (CD 15, +1 por cada prueba previa) o quedarán fatigados. La fatiga termina cuando el personaje desciende hasta una altitud con más aire,
+Los personajes aclimatados no tienen que hacer la salvación de Fortaleza.
+Pico alto (más de 15.000): las montañas más altas exceden los 20.000' de
+altura. A estas alturas, las criaturas se ven afectadas tanto por la fatiga a.
+gran altitud (como se acaba de describir) como por el mal de altura, estén |
+o no aclimatados a las alturas elevadas,
+El mal de altura representa la falta de oxígeno prolongada, y afecta a todas las puntuaciones de característica, físicas y mentales. Tras cada período
+de 6 horas que un personaje pase a una altitud por encima de Jos 15.000,
+debe superar una salvación de Fortaleza (CD 15, +1 por cada prueba reali:
+zada) o recibir un punto de daño temporal a todas las características.
+Las criaturas aclimatadas a las altitudes elevadas reciben un bonifica-|
+dor de capacidad +4 en susTS para resistir los efectos de la altitud elevada
+y el mal de altura, pero a yeces incluso los montañeros más curtidos de-
+¿ben abandonar estas peligrosas altitudes. e
+ERRENO DE DESTERTO..——
+El terreno de desierto existe en los. climas cálidos, templados y fríos, pero |
+todos los desiertos comparten un rasgo común: la escasez de agua. Las tres
+categorías de terreno de desierto son la tundra (desiertos fríos), el desierto
+rocoso. (a menudo templado) y el desierto de arena (a menudo cálido).

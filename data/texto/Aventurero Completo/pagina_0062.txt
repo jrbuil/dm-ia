@@ -1,0 +1,95 @@
+MAESTRO DE ESPÍAS (Ms
+Algunos aventureros se vanaglorian de su reputación; cuanto
+más conocidas son sus proezas, más felices son ellos. El maestro
+de espías, en cambio, prefiere evitar llamar la atención, por
+lo que lleva a cabo su trabajo silenciosamente y en privado,
+manteniéndose tan alejado como puede del escrutinio público.
+Para no dar lugar a sospechas, con frecuencia mantiene una
+identidad secreta fingiendo ser un miembro de alguna otra
+clase, por regla general aquella con la que empezó su carrera.
+Raramente son populares los maestros de espías, aunque
+mientras las naciones desconfíen las unas de las otras habrá
+trabajo para aquellos que pueden reunir información que otros
+desean mantener oculta. Más de un gobernante que declara en
+público aborrecer a los maestros de espías tiene a su servicio
+un grupo de ellos, aunque sólo sea para proteger sus propios
+secretos de los de otras naciones. Esta serie de circunstancias,
+junto con el secretismo inherente a esta profesión y su altoíndice
+de mortalidad, hacen que sea imposible determinar cuántos de
+ellos están en activo en una zona en un momento dado.
+Los pícaros suelen convertirse en excelentes maestros de espías
+debido a su generosa asignación de habilidades y su propensión
+al secreto yal sigilo. Asimismo, los exploradores tienen una clara
+ventaja cuando actúan como maestros de espías en entornos
+al aire libre. No obstante, cualquier personaje sin importar su
+clase puede convertirse en uno de ellos; cuanto más improbable
+parezca la combinación, mejor será la tapadera que proporcione.
+Ciertos magos y hechiceros utilizan su capacidad de conjuros
+para encubrirsus subterfugios y algunos bárbaros son en realidad
+bastante más sutiles de lo que parecen. Los maestros de espías
+pueden tener cualquier alineamiento. Van desde comerciantes de
+información que actúan según sus propios intereses y venden sus
+servicios al mejor postor hasta “topos” altruistas que seinfiltran
+en organizaciones corruptas y las destruyen.
+Para un maestro de espías es importante mantener aparte sus
+emociones personales de las relaciones profesionales. Debe estar
+preparado para liquidar a alguien que ha llegado a caerle bien
+sin un solo momento de duda si así se lo ordenan. La traición
+es su oficio y su lealtad es siempre hacia su misión, no hacia la
+gente con la que se encuentra cuando la está llevando a cabo.
+Ocasionalmente, un maestro de espías puede considerar
+oportuno infiltrarse en un grupo de aventureros que se
+dirige a la zona donde le espera su misión real. En tal caso, su
+comportamiento será siempre el de un miembro leal del grupo
+hasta que sus metas y las de sus compañeros diverjan.
+Adaptación: casi indetectables y siempre cubriendo su rastro,
+los maestros de espías pueden serincluidos con facilidad en una
+campaña como PN]s individuales o villanos. Trabajan mejor en
+solitario o con pequeños grupos de compañeros aventureros de
+otras clases, así que integrarlos a una campaña normalmente no
+implica crear organizaciones específicas de miembros de esta
+clase. En vez de ello, los maestros de espías son los ojos y oídos
+de muchas de éstas. Varias de las descritas en el Capítulo 6 de
+este libro podrían hacer uso de uno o más de ellos de nivel alto
+para adiestrar a otros miembros, vigilar a sus rivales y llevara
+cabo misiones especiales que no son aptas para las capacidades
+de sus miembros habituales. Cada reino tiene o quiere tantos
+maestros de espías a su servicio como le sea posible, y muchos
+de los que poseen el talento para este trabajo se encuentran
+con que agentes de la corona no sólo les mantienen bajo atenta
+vigilancia, sino que también les alientan.
+Dado de golpe: d6.
+PRERREQUISITOS
+Para poder convertirse en maestro de espías, un personaje ha
+de reunir las siguientes características:
+Habilidades: Averiguar intenciones 4rangos, Diplomacia
+4 rangos, Disfrazarse 8 rangos, Engañar 8 rangos, Falsificar
+4 rangos, Reunir información 4 rangos.
+Dotes: Soltura con una habilidad (Engañar)
+HABILIDADES DE CLASE
+Las habilidades de clase del maestro de espías (y la característica
+clave de cada una) son Abrir cerraduras (Des), Averiguar intenciones (Sab), Avistar (Sab), Buscar (Int), Descifrar escritura (Int)
+Diplomacia (Car), Disfrazarse (Car), Engañar (Car), Equilibrio
+(Des), Escapismo (Des), Esconderse (Des), Escuchar (Sab), Falsificar (Ing), Hablar un idioma (n/a), Intimidar (Car) Inutilizar
+mecanismo (Int), Juego de manos (Des), Moverse sigilosamente
+(Des), Nadar (Fue), Piruetas (Des), Reunir información (Car)
+Saber (geografía) (Int) Saber (historia) (En) Saber (local) (Int
+Saber (nobleza y realeza) (Int) Saltar (Fue), Tasación (Int), Trepar
+(Fue), Usar objeto mágico (Car) y Uso de cuerdas (Des).
+Puntos de habilidad en cada nivel: 8 + modif. de Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio maestro
+de espías:
+Competencia con armas y armaduras: los maestros
+de espías tienen competencia con todas las armas simples y
+marciales, así como con armaduras ligeras e intermedias.
+Alineamiento indetectable (Ex): el entramado formado
+por las diferentes identidades y objetivos dentro de la mente
+de un maestro de espías hace que a otros les sea imposible
+detectar su alineamiento mediante cualquier forma de
+adivinación. Esta aptitud funciona como un conjuro de
+alineamiento indetectable, excepto que siempre está activo.
+Identidad secreta (Ex): un maestro de espías tiene una
+identidad secreta concreta (como “Murek, el sastre de Sumberton”). Mientras opere bajo esa identidad, gana un bonificador
+de circunstancia de +4a las pruebas de Disfrazarse y otro de
++2 a las de Engañar y Reunir información.

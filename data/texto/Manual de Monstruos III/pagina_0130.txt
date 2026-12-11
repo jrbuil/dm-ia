@@ -1,0 +1,75 @@
+Animal Enorme
+Iniciativa: +0
+Velocidad: 40' (8 casillas)
+CA: 16 (tamaño —2, natural +8) toque 8,
+desprevenido 16
+Ataque base/Presa: +11/+30
+Ataque: cornada +20 c/c (3d8+16)
+Ataque completo: golpetazo +20 c/c (2d8+11) y
+Frente/Alcance: 15/10' (cornada hasta 15)
+Ataques especiales: pisotear 2d12+16
+Cualidades especiales: olfato, visión en la penumbra
+Tiros de salvación: Fort +15, Ref +9, Vol +7
+Características: Fue 32, Des 11, Con 23, Int 2, Sab 10, Car
+Habilidades: Avistar +11, Escuchar +11
+Dotes: Aguante, Alerta, Ataque natural mejorado (cornad:
+Ataque natural mejorado (golpetazo), Dureza, Voluntad
+de hierro
+Entorno: bosques templados
+Organización: solitario, pareja o rebaño (3-6)
+Valor de desafío: 9
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 16-30 DG (Enorme); 31-45 DG (Gargantuesco)
+Ajuste de nivel: — :
+Una criatura gigantesca similar a un elefante se yergue
+ante ti. Posee un par de colmillos extremadamente
+largos que tienen casi la longitud del propio animal.
+Más agresivos y territoriales que sus parientes más
+domesticados, los mastodentes son criaturas antiguas
+emparentadas con los elefantes. Los mastodontes suelen vi
+bosques y junglas aisladas o islas tropicales. En climas más
+poseen gruesas pieles con un pelaje tupido, lo que les co;
+un aspecto peludo. Unas pocas especies, especialmente aq
+que viven en regiones nevadas, carecen de los largos colr
+descritos aquí.
+Un mastodonte mide 10' de altura hasta los hombros y
+unas 4.000 lb. Los colmillos de mastodonte miden de 12 a
+longitud, lo que le proporciona al animal alcance con su a
+de cornada.
+- COMBATE
+Un mastodonte, igual que un elefante, carga contra las cri:
+que le amenazan. Los largos colmillos del mastodonte le y
+ten atacar a una distancia que excede de sobra la capacidad
+oponente de atacarle en cuerpo a cuerpo.
+Pisotear (Ex): Reflejos mitad CD 28. La CD de la salvac
+basa en la Fuerza.
+Capacidad de carga: una carga ligera para un mastodo
+hasta 4.152 lb.; una carga media, 4.153-8.304 y una carga p
+8.305-12.480 lb. Un mastodonte puede arrastrar 62.400.
+LOS MASTODONTES COMO
+COMPAÑEROS ANIMALES
+Los druidas de 16” nivel o mayor pueden elegir compa
+animales mastodontes. Aplica un ajuste de -15 a nivel del c
+Mastodonte
+a efectos de determinar las características y aptitudes especiales
+viren del compañero.
+fríos,
+afiere LOS MASTODONTES
+sellas EN EBERRON
+nillos  Rebaños de mastodontes vagan libremente por las tierras
+salvajes y remotas de la tundra Tashana en el continente de
+/ pesa Sarlona. En ocasiones, estos enormes animales son capturados
+15' de y llevados a Riedra, convirtiéndose en bestias de carga para los
+taque Inspirados.
+Los gigantes de la escarcha que viven en las montañas septentrionales de Xen'drik utilizan mastodontes Gargantuescos
+como monturas. Muchos cazadores de marfil han sido conducituras dos a su muerte en Xen'drik por los rumores de grandes cemenermi- terios de mastodontes llenos de colmillos. Unos colmillos de
+de su un mastodonte adulto pueden ser vendidos en Khorvaire por
+%% LOS MASTODONTES EN FAERÚN
+nte es Los mastodontes una vez caminaron por tierras occidentales
+osada, situadas muy al oeste como Vaasa, Damara y Narfel. Sin embargo,
+el crecimiento de la civilización les ha empujado hacia el este,
+hacia el páramo Sin fin. Allí todavía habitan pequeño rebaños de
+mastodontes. Sin embargo, la población de mastodontes disminuye año tras año. Unos colmillos de marfil de un mastodonte
+ñeros pueden alcanzar 500 po o más en Zhay y en otras tierras más
+ruida occidentales.

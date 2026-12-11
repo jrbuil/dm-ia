@@ -1,0 +1,104 @@
+TABLA 6—14: EL MAESTRO DEL-SABER
+Ataque Salv. Salv. Salv.
+Nivel base Fort Ref Vol
+Secreto: en sus estudios, los maestros del saber se topan con todo tipo
+de conocimientos útiles y secretos, En 1** nivel, y más tarde cada 2 niveles
+181, 55,72y.9;), €] maestro del saber escoge un secreto de la tabla de secretos
+¡(ver más adelante). Su nivel más su modificador de Inteligencia determi-
+¡nan qué secretos puede escoger, y no se puede elegir el mismo dos e.
+Conocimiento; los maestros del saber recopilan información, En 22,
+nivel, adquieren la aptitud de conocer leyendas e información con res- |
+pecto a varios temas, exactamente igual que un bardo con el conocimiento que le proporciona su clase. El maestro del saber suma su nivel y su
+modificador de Inteligencia cuando realiza la prueba de conocimiento.
+Consulta el Manual del jugador para más información sobre el conocimiento de bardo.
+¡Idiomas adicionales: los maestros del saber aprenden nuevos idio-
+¡mas durante sus laboriosos estudios para poder acceder a nueva informa-
+¡ción, Pueden elegir cualquier nuevo idioma en los niveles 4; y 8”.
+¡- Conocimiento mayor (Ex): en 6” nivel, um maestro del saber adquiere la
+taptitud de examinar objetos mágicos, como mediante el conjuro de identificar.
+| Conocimiento verdadero (Ex): en 10. nivel, un maestro del saber
+¿puede usar su saber, una vez al día, para ganar los efectos del conjuro co-
+¿nocimiento de leyendas o analizar esencia mágica,
+SECRETOS DE LOS MAESTROS DEL SABER
+Nivel+ = as
+modif. de Int Secreto Efecto IS |
+1 Maestría instantánea 4 rangos en una habilidad en la. |
+que el personaje no tenga rangos |
+2 Secreto de la salud +3 puntos de golpe
+3 Secretos de la fuerza interior +] en las salvaciones de Voluntad!
+4 El conocimiento de la +1 en las salvaciones de
+verdadera forma física Fortaleza
+5 El secreto conocimiento +1 en las salvaciones de Reflejos
+E de la finta >
+6 Trucos con armas +1 en las tiradas de ataque
+MY Trucos de la esquiva -—bonif..de esquiva de +1 en la CA
+18 Conocimientos aplicados 1 dote cualquiera
+SAA Descubrimientos arcanos...1 conjuro adicional de 1." nivel*
+,10 Más descubrimientos 1 conjuro adicional de 27 nivel*
+arcanos
+* Como si lo adquiriese por una puntuación de característica elevada.
+TABLA 6-15: EL MAGO ROJO
+Ataque  Salv. Salv. Salv
+Nivel base Fort Ref Vol Especial
+Te +0 +0 +0 +2 Defensa de especialista +1, especial
+3: +1 +1 + +3 Defensa de especialista +2
+5 +2 +1 +1 +4 Dote adicional, líder de círculo
+US +3 +2 +2 +5 Defensa de especialista +3, inscribir
+92 +4 +3 +3 +6 Defensa de especialista +4
+102 +5 +3 +3 +7 Gran líder de círculo, Poder de conj:
+Especial Conjuros diarios
+Secreto +1 nivel de clase existente
+Conocimiento +1 nivel de clase existente
+Secreto +1 nivel de clase existente
+Idioma adicional. +1 nivel de clase existente
+Secreto +1 nivel de clase existente
+Conocimiento-mayor +1 nivel de clase existente
+Secreto +1 nivel de clase existente
+Idioma-adicional +1 nivel de clase existente
+Secreto +1 nivel de clase existente
+Conocimiento verdadero +1 nivel de clase existente
+MAGO ROJO
+Los Magos rojos son los amos de Zhay, los aspirantes a señores supremos
+¿de la magia de Faerún (en el Escenario de campaña de los Reinos olvida-
+[dos 9). Se centran en una escuela de magia con más ahínco que cualquier
+_jespecialista, alcanzando un increíble dominio de la magia a partir de un,
+Lenfoque muy estrecho, Considerados como tiranos crueles y malignos
+por los pueblos de todo Toril, unos cuantos eligen abandonar la región, ;
+asumir identidades secretas y practicar la magia sin tener que preocupar-,
+se por las alianzas políticas ni las posibles sublevaciones de esclavos.
+Al principio de su carrera, el aspirante a Mago rojose especializa en una escuela de magia y adquiere la dote Foco tatuado, que les prepara para entrar a
+formar parte de esta clase de prestigio. Todos los Magos rojos poseen algún
+conocimiento como magos especialistas, y la mayoría siguen exclusivamen- |
+jte esa senda, aunque existen otros que tienen sus escarceos con conocimien- ¿
+tos de índole distinta (como el combate o la magia divina). Aunque es posible |
+que un bardo o hechicero se convierta en Mago rojo, no.es muy habitual, ya,
+que se trata de inadaptados de quienes todos se burlan en su tierra natal, |
+Dado de golpe: d4,
+Prerrequisitos
+Para convertirse en Mago rojo, un personaje ha de reunir las siguientes
+características:
+Raza: humano de Zhay.
+Alineamiento: cualquiera no bueno.
+Habilidades: Conocimiento de conjuros 8 rangos.
+Dotes: Foco tatuado (consulta los Nuevos rasgos del Mago rojo', más
+¿adelante) y un total de tres dotes metamágicas o de creación de objetos.
+Conjuros: aptitud para lanzar conjuros arcanos de 3" nivel.
+Habilidades de clase
+Las habilidades de clase del Mago rojo (y. la característica clave de cada
+una) son; Artesanía (Int), Concentración (Con), Conocimiento de conjuros (Int), Engañar (Car), Intimidad (Car), Oficio (Sab) y Saber (todas las
+habilidades, escogidas individualmente) (Int). Consulta el capítulo 4 del
+Manual del jugador para las descripciones de las habilidades
+Puntos de habilidad en cada nivel: 2 + modificador de Int.
+Rasgos de clase Ss
+Estos son los rasgos de la clase de prestigio Mago rojo.
+Conjuros diarios
+zación mejorada +1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente |
+tatuaje +1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+Iro +5 +1 nivel en una clase lanzadora de conjuros arcanos existente |

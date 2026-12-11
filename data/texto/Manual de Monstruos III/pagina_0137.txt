@@ -1,0 +1,109 @@
+Muerto viviente Gargantuesco (caótico, malign
+extraplanario)
+Iniciativa: +3
+Velocidad: 50' (10 casillas)
+CA: 25 (natural +20, tamaño -4, Destreza 1), toque
+desprevenido 25
+Ataque base/Presa: +16/+43
+Ataque: golpetazo +22 c/c (4d6+20)*
+Ataque completo: 4 golpetazos +22 c/c (4d6+20)*
+Frente/Alcance: 20/20'
+Ataques especiales: asimilar cadáver, pisotear 4d6-
+Cualidades especiales: dureza sacrílega, efectos
+nigrománticos, rasgos de muerto viviente, RC 25,
+legal o magia, visión en la oscuridad 60'
+Tiros de salvación: Fort +10, Ref +9, Vol +20
+Características: Fue 41, Des 8, Con—, Int 7,
+Habilidades: Avistar +33, Escuchar +33, Saber
+(los Planos) +10, Supervivencia +2 (+4 en otros
+planos)
+Dotes: Alerta, Ataque natural mejorado
+(golpetazo), Arrollar mejorado, Ataque
+poderoso, Embestida mejorada,
+Golpe demoledor, Gran hendedura,
+Hendedura, Iniciativa mejorada,
+Lucha a ciegas, Romper arma
+mejorado
+Entorno: las Capas infinitas
+del Abismo
+Organización: solitario
+Valor de desafío: 14
+Tesoro: no
+Alineamiento: siempre
+caótico maligno
+Avance: 33-64 DG
+(Gargantuesco); 65-96
+DG (Colosal)
+Ajuste de nivel: —
+*Incluye los ajustes por la
+dote Ataque poderoso.
+Esta criatura compuesta de huesos y cadáveres, con una forma similar a una torre, se
+desliza y se tambalea por el suelo, buscando
+a su alrededor con cuatro gigantescos brazos
+angulares.
+El nigronauta es una monstruosidad muerta vi
+aborrece la vida. Se comunica a regañadientes con
+tos y otros muertos vivientes, a partir de los cuales
+aprendido lo poco que se conoce de estas macabra:
+Los nigronautas son creados por demonios en las 1
+huesos del Abismo y enviados al plano Material pa
+crecer añadiendo huesos y cadáveres a sus gigantesc
+Los nigronautas individuales tienen formas disti
+todos suelen medir unos 20' de altura, 20' de ancho y
+40' de largo; cada uno pesa unas 50 toneladas.
+Un nigronauta habla infernal y rara vez se molesta e
+otros idiomas.
+AUTA COMBATE
+o, El nigronauta ataca aplastando a todos los oponentes que pueda
+bajo su peso, atacando a continuación a cualquier superviviente
+con su ataque de golpetazo.
+Las armas naturales de un nigronauta, asi como cualquier
+arma que esgrima, se consideran de alineamiento caótico y
+S, maligno a efectos de superar la RD. .
+Un nigronauta ataca normalmente utilizando su dote de
+Ataque poderoso, sufriendo una penalización de -5 al ataque y
+obteniendo un bonificador +5 al daño. .
+Asimilar cadáver (Sb): un nigronauta puede, como una
+acción de movimiento, añadir el cadáver de un Qponente a su
+22 cuerpo. Una vez que el cadáver haya sido añadido, el nigronauta
+comienza a asimilarlo. Este proceso dura 1 asalto y cura parte
+RD 15/ del daño del nigronauta, dependiendo del tamaño de la criatura
+asimilada: Pequeño o menor, 10 puntos curados; Mediano, 30
+puntos; Grande, 60 puntos; Enorme, 100 puntos; Gargantuesco,
+150 puntos; o Colosal, 210 puntos.
+Una vez que una criatura está asimilada por completo, no
+puede ser resucitada. Antes de que una criatura sea asimilada por
+completo, un aliado puede liberarla con una prueba de Fuerza
++ Efectos nigrománticos (Sb): los nigronautas
+.- son afectados de manera distinta por algunos conjuros. Debido a que cada uno está
+compuesto de huesos y cadáveres, los conjuros que crean
+muertos vivientes le infligen
+1d4 puntos de daño por nivel
+de lanzador, hasta el máximo
+que se muestra a continuación:
+reanimar a los muertos, 10d4;
+crear muertos vivientes, 15d4;
+crear muertos vivientes mayo-
+Pisotear (Ex): Reflejos
+mitad CD 41. La CD de
+la salvación se basa en la
+Fuerza.
+Dureza sacrílega
+(Ex): un nigronauta gana
+un bonificador a sus puntos de
+golpe igual a su modificador de
+Carisma x sus DG.
+| LOS NIGRONAUTAS
+Nigronauta EN E B E R RO N
+Los nigronautas son inmensas moles que vagan
+por las tierras de las tierras Enlutadas, recolectando huesos
+niente que y cadáveres e incrementando su tamaño y dureza mientras
+construc- asimilan los cadáveres.
+otros han Los forjados que siguen al Señor de los filos han tenido algo
+criaturas. de éxito controlando unos pocos, pero la mayoría van donde
+lanuras de desean. Estos forjados también saben que los nigronautas apara matar y recen cerca de siniestras grietas planarias que se encuentran
+as formas. en las tierras Enlutadas.
+ntas, pero Los viajeros planarios han buscado nigronautas en el plano de
+entre30y  Dolurrh, sin darse cuenta de que son nativos del plano de Mabar,
+la Noche interminable.
+n aprender

@@ -1,0 +1,107 @@
+ii CIENO ARCANO
+Cieno Enorme
+Iniciativa: —5
+Velocidad: 20' (4 casillas), Tr 20'
+CA: 3 (tamaño -2, Destreza —5), toque 3, desprevenido 3
+Ataque base/Presa: +11/+25
+Ataque: golpetazo +15 c/c (2d6+9 más 2dé ácido)
+Ataque completo: golpetazo +15 c/c (2d6+9 más 2d6
+ácido)
+Frente/Alcance: 15/10'
+Ataques especiales: ácido,
+agarrón mejorado, constreñir 2d6+9 más ácido,
+trasvasar conjuro
+Cualidades especiales: inmunidad a
+la magia, rasgos de
+cieno, vista ciega 60'
+Salvaciones: Fort +13,
+Características: Fue 22,
+Des 1, Con 26, Int, Sab
+1, Card
+Habilidades: Trepar +14
+Dotes: —
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 9
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 16-30 DG (Enorme); 31-45 DG (Gargantuesco)
+Ajuste de nivel: —
+Cieno ar
+La criatura se asemeja a una masa fluida de protoplasma verde.
+En el interior de su inmenso cuerpo, venas brillantes laten y bombean con una luz sobrenatural.
+Creados en tiempos antiguos, los cienos arcanos hace mucho
+tiempo que han sobrevivido a su propósito original y a sus largo
+tiempo olvidados creadores. Estas extrañas criaturas sienten
+una curiosa afinidad por la magia arcana. Los cienos arcanos,
+inmunes a la mayoría de la magia arcana, drenan energía arcana
+de los lanzadores de conjuros cercanos. Algunos especulan que
+estos cienos fueron creados para combatir a un grupo rival de
+lanzadores de conjuros arcanos, pero las escasas evidencias no
+permiten llegar a conclusión alguna. Otros sugieren que los
+cienos arcanos surgieron como una respuesta natural frente
+algún evento cataclísmico causado por la magia arcana. Los
+simpatizantes de esta última teoría proclaman que algún día
+los cienos arcanos acabarán con toda la magia arcana en el
+mundo.
+Un cieno arcano mide unos 15' de largo y 3' de grosor. Pesa L
+COMBATE
+Un cieno arcano ataca atrapando y estrujando a su presa. Se
+mueve instintivamente hacia la criatura más cercana capaz de
+lanzar conjuros arcanos. Sólo puede detectar a esa criatura (o a
+cualquier criatura) si se encuentra a 60' o menos. Si es atacado
+por criaturas a las que no pueda detectar (porque se encuentren
+demasiado lejos), el cieno huye instintivamente. Un cieno
+arcano puede moverse fácilmente por superficies verticales y
+acecha en esas superficies, intentando pillar por sorpresa a su
+presa.
+Ácido (Ex): el cieno arcano segrega un ácido digestivo «que
+solamente disuelve la carne. Cualquier impacto con éxito en
+un combate cuerpo a cuerpo o un ataque de constreñir de la
+criatura ocasiona un daño adicional de 2d6 puntos de daño por
+ácido.
+Constreñir (Ex): un cieno arcano inflige automáticamente
+daño por golpetazo y daño por ácido cuando realiza
+con éxito una prueba de apresar.
+Agarrón mejorado (Ex); para
+usar esta aptitud, un “cieno
+arcano debe impactar con
+su ataque de golpetazo.
+Entonces, puede comenzar una presa como una
+acción libre sin provocar
+ataques de oportuñidad.
+Si gana la prueba de presa,
+establece un agarre y puede
+constreñir.
+Trasvasar poder (Sb): un
+cieno arcano ejerce una extraña
+atracción sobre la energía de los conjuros arcanos. En cualquier momento
+en que un lanzador de conjuros arcano
+comience su turno a 60' o menos de un cieno arcano,
+debe realizar una TS de Fortaleza CD 25 o perder un
+conjuro aleatorio del nivel más alto que tenga disponible.
+Por cada conjuro que la víctima pierda de esta manera, el
+cieno arcano gana PG temporales igual a 5 x nivel del conjuro
+perdido. Estos puntos de golpe temporales se pierden al cabo
+de 1 hora.
+Es necesaria una línea de efecto entre el cieno arcano y el lanzador de conjuros arcano para que funcione esta aptitud. La CD
+del TS se basa en la Constitución.
+Inmunidad a la magia (Ex): un cieno arcano es inmune a
+cualquier conjuro o aptitud sortílega que permita RC. Además,
+ciertos conjuros o efectos funcionan de manera diferente contra
+esta criatura, como se describe a continuación.
+Un ataque mágico que inflija daño eléctrico aumenta la
+velocidad del cieno arcano como si estuviese bajo los efectos del
+conjuro acelerar durante 3 asaltos.
+Un ataque mágico que ocasione daño por ácido cura al cieno
+arcano una cantidad de daño igual a la mitad de daño por ácido
+que el conjuro habría infligido normalmente.
+Habilidades: un cieno arcano posee un bonificador racial +8
+a las pruebas de Trepar y siempre puede elegir 10 en una prueba
+de Trepar, incluso si está apresurado o amenazado.
+OS CIENOS ARCANOS
+N EBERRON
+Los cienos arcanos se encuentran en lugares donde habitan
+los lanzadores de conjuros o en territorios abandonados donde
+antaño dominaron los magos. Se les encuentra con una regularidad alarmante en las profundidades de Sharn, la ciudad de las
+Torres.

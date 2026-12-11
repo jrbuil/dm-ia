@@ -1,0 +1,128 @@
+al oponente í1 :ndo daño contundente. El daño exacto se indi
+tura, Sila cn
+cien el
+ra también posee
+'agarrón mejorado, inflieira dano de constricción ade
+ue Catise con el amá 000d
+Consunción de energia (Sb): este araquemina la enc
+do elata
+ac un oponente y nene Muga de torma ¿automatica cua
+erpo a cuerpo 04 d1st:
+que (ya incia) de la criatura tiene éxito
+Cada consunción de energía con éxito inf uno o más niveles
+tivos (el texto descriptivo indica cuántos). Para obtener más
+detalles, consulta Consunción de energía en el capítulo 3 de la
+Guia del DUNGEON MASTER. Si ur luzca consunci
+jue que
+de energia resulta enun crítico, consumirá el doble de la cantidad
+indicada. Por cada nivel neg:
+lo iméli,
+superior a
+tivo de un oponente, la criatura que
+recupera 5 puntos de golpe. Si la e ida es
+no sul ride por la Ertalura, esta
+tidad recuper
+ana el exceso en Lor
+má de pg tempor les, etecto que dura una hora como maximo.
+Por cada nivel negativo, el oponente alectado sufre un penaliza
+dor de —1 en todás las pruebas de habilidad y caracteristica, ata
+ques y salvaciones, y pierde 1 nivel efectivo o DG (siempre que el
+nivel se utilice para un loo tirada de dados). Si es un lanzador
+de conjuros, perderá un espacio de conjuro del nivel más alto que
+pueda lanzar y (si es aplicable) un conjuro ya preparado de ese nivel. Esta perdida pers: rá hasta que se mn el nivel negativo.
+Los niveles negativ s elimine
+Ss duran 24 horas, a menos que se
+con un Conuro co
+no restablecimiento. Transcurrido ese periodo, el
+oponente afectado debe intentar una salvación de Fortaleza con una
+la criatura consumidora +el modificador de
+de 14 Criatura cor
+Carism
+imidora. Si tiene éxito, el nivel negativo
+desapar
+n causar daño. Si falla, el nivel negativo también desa
+parece, pero el nivel (o DG) de la victima se reduce en uno. Es nece
+sario un tiro de salvación para cada nivel negativo que se posea.
+Engullir (Ex): si la eriatura comienza el asalto con un oponente in
+izado en su boca (vé
+mor
+agarron mejorado puede ri 21
+Zaruma nue
+Va pl ueba de presa, como si tratara de mantener sujeto a su oponente
+tiene éxito, engulle a su oponente, que sufre daño de mordisco
+Ser engullido tiene varias consecuencias adicionales, depen
+ndo de
+dl, d la crtabura en
+criatura engullidora. En primer lug
+gullida se la considera apresad:
+pero a la engullidora no. Una cria
+tura engullida puede tratar de abrirse paso hacia el exterior
+intidad
+empleando cualquier arma ligera cortante o pertorante la
+de daño necesario se indica en la descripción), o bien puede inten
+tar
+scapar de la presa. Si elige esto último y tiene éxito, irá a parara
+la eng llida de Nuevo.
+la boca, donde puede ser mord
+La descripción d la coatura especifica el tamano a las apo
+nentes que puede engullir. El estómago o el tubo digestivo de la
+criatlita pueden contener uno o dos oponentes d
+dmnaño max]
+mo que esta pueda en 9) bien un determinado número de
+criaturas más pequeñas, según se i
+Miedo (Sb o St): hay dist
+inducir él miedo en un oponente.
+ique en la descripción
+intos ataques mágicos que pueden
+Aura de miedo (Sb): esta aptitud funciona continuamente «
+bien puede usarse a voluntad. En cualquier caso, usarla cuenta co
+moacción gratuita. Puede dejar paralizado a un oponente (como el
+aura de ía bestia lunar) o fune 1onar como el conjuro miedo COIMmo el
+a de un malebranche). También pueden darse otros efectos
+Si se permite un tiro de salvación, se trata de uno de Voluntad
+con CD 10+ 1/2 DG de la criatura temible + el modificador de
+Carisma de la criatura temible
+Mirada (Sb): un ataque de mirada tiene lugar cuando el oponente mira a los ojos de la criarura (ver “Ataques de mirada, en el
+capitulo 3 de la Guia del Duncrox Mas1 Estos
+ques pueden
+tener practicamente cualquier efecto: petrificación, muerte, consunción de energia, hechizo, miedo, etc. El alcance tipicoes 30". La
+Mayor parte de los atagtles de mirada funcionan continuamente,
+siempre que la eriatura esté consciente y tenga los ojos abiertos.
+El tipo de salvación para los ataques de mirada varía, pero suele ser de Voluntad o Fortaleza. La CDes 104 1/2 DG de la criar
+rá que mira + el modificador de Carisma de la criatura que mira
+Sila salvación tiene éxito, niega el efecto
+Todo oponente que esté dentro del alcance de un ataque de
+mirada lra de realizar un tiro de salvac ión cada asalto, al comien
+zo de su turno y pororden de iniciativa. Un oponente sólo es vu
+nerable si esta mirando directamente a la criatura. Puede evitar
+el tiro de salvación si no la mira, lo cual puede conseguirse apartando la propia mirada o interponiendo un obstáculo
+Apartar la mirada el oponente £vita mirar al TOStro de l c¿Hatura,
+hjándose en su lugaren el cuerpo o en la sombra, siguiendo la ima
+gen en una superficie reflectante, etc. Cada asalto, el oponente tendrá un 50% de posibilidades de evitar el tiro de salvación. No obstante, la criatura dispone de media ocultación contra ese oponente
+Interponer obstáculo: si el oponente no puede ver a la criatura en
+absoluto, no puede ser afectado por sus ataques de mirada. Esto
+puede conseguirse dandole la espalda a la criatura, cerrando los
+ojos, o llevando una venda o algo en la cabeza que impida la visión
+La criatura con el ataque de mirada dispondrá entonces de oculta
+ción total contra ese oponente
+Una criatura con esta aptitud puede realizar un ataque de mirada
+activo, que cuenta como acción de ataque, simplemente eligiendo
+un objetivo que se halle dentro de su alcance. Amenos que ese oponente esté evitando el ataque de alguna de las formas descritas ar
+teriormente, deberá realizar un tiro de salvación. Esto significa que
+un oponente puede tener que salvarse dos veces en un mismo tunno de la mirada de la criatura: tna, antes de la accion del ponente,
+y orra durante el turno de la criatura.
+Los ataques de mirada pueden afectar a oponentes etéreos. A
+menos que se diga lo contrario, toda criatura es inmune a su propia mirada, y también a las de orros de su misma especie
+Pérdida de puntuación de característica (Sb): aleunos ataques
+reducen la puntuación del oponente en una o más características, Esta
+perdida puede ser permanente o temporal (ver Pérdida de puntuación
+de característica, en el capitulo 3 de la Guía del DunGrox MAStER)
+Consunción de caracteristica: este efecto reduce permanentemen:
+te una puntuación de caracteristica de un oponente vivo cuando la
+criatura lo alcanza con un ataque cuerpo ae UeTrpo. La descripción
+de la criatura especifica la caracteristica y la cantidad consumida.
+Si un ataque que cause consunción de caracteristica resulta en un
+golpe crítico, la cantidad consumida será el doble de la indicada (si
+el daño está expresado en forma de tirada, dobla el número de da:
+dos indicado). Una criatura consumidora recupera 5 pe (10con un
+golpe critico) siempre que consuma una puntuación de caracteris-

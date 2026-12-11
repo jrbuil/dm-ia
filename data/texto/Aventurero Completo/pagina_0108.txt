@@ -1,0 +1,96 @@
+IMPACTO ASOMBROSO
+Puedes infligir una herida que entorpece el movimiento de
+un oponente.
+Prerrequisitos: ataque base +6, ataque furtivo.
+Beneficio: si infliges daño con un ataque furtivo cuerpo
+a cuerpo, también puedes causar una herida que limite la
+movilidad de tu enemigo. Durante 1 asalto (o hasta que el
+objetivo reciba una prueba de Sanar a CD 15 o cualquier
+curación mágica que cure al menos 1 punto de golpe, lo
+que suceda antes), se considera que tu objetivo está grogui,
+incluso si su daño no letal no es exactamente igual a sus
+puntos de golpe actuales. Un objetivo puede resistir este
+efecto realizando una salvación de Fortaleza (CD igual al
+daño infligido). Los efectos de varios impactos asombrosos
+contra la misma criatura no se apilan. Esta dote no tiene
+efecto contra criaturas que no son vulnerables al daño de
+ataque furtivo.
+IMPACTO DOBLE
+Eres un experto hostigador, diestro en el combate con dos
+armas. Tu amplio entrenamiento con éstas te permite atacar
+con ambas mientras de mueves entre un combate caótico o
+mientras corres.
+Prerrequisitos: Combate con dos armas, Combate con
+dos armas mejorado.
+Beneficio: como una acción estándar, puedes llevara cabo
+un ataque cuerpo a cuerpo tanto con el arma de tumano hábil
+como con la de la torpe. Ambos ataques utilizan la misma
+tirada de ataque para determinar su éxito, utilizando el peor
+de los modificadores de las dos armas a éste. Si utilizas un
+arma a una mano o una ligera en tu mano hábil y una ligera
+en la torpe, sufres un penalizador de—4 a esta tirada de ataque;
+de lo contrario, sufres uno de -10.
+Cada arma inflige su daño normal. La reducción del daño y
+otras resistencias se aplican por separado contra cada ataque
+de éstas.
+Especial: cuando realizas este ataque, aplicas el daño
+basado en la precisión (como el de un ataque furtivo) una
+sola vez. Si logras asestar un golpe crítico, sólo el arma en tu
+mano hábil inflige el daño adicional de éste; la de tu mano
+torpe inflige el daño normal.
+Un guerrero puede elegir Impacto doble como una de sus
+dotes adicionales de clase.
+INQUISIDOR DEVOTO
+Tu fiel servicio a tu deidad tutelar supone entrenamiento y
+métodos que muchos paladines consideran cuestionables.
+Utilizando las tácticas poco convencionales de los pícaros y
+los asesinos, has aprendido a infligir ataques furtivos devastadores contra enemigos malignos.
+Prerrequisitos: ataque furtivo, castigar al mal.
+Beneficio: cuando utilices con éxito tus aptitudes de
+ataque furtivo y de castigar al mal contra el mismo enemigo
+en un solo ataque, puedes atontarle. Un adversario afectado
+porambas aptitudes debe realizar un TS de Voluntad (CD 10
++ 1/2 de tu nivel de personaje + tu modificador de Car) para
+no quedar atontado durante 1 asalto.
+Además, puedes adquirir libremente niveles de las clases
+de paladín y de pícaro. Sin embargo, debes continuar siendo
+legal bueno para conservar tus aptitudes de paladín y adquirir
+niveles de esta clase. Asimismo, todavía sufres los penalizadores a los PX por tener varias clases con dos o más niveles
+de diferencia.
+INTERPRETE DEVOTO
+Has abandonado la búsqueda de talentos musicales frívolos,
+iniciándote en un adiestramiento religioso al servicio del
+honor y la justicia.
+Prerrequisitos: ataque furtivo, música de bardo.
+Beneficio:
+i tienes niveles de paladín y bardo, éstos se
+apilan para calcular el bonificador de daño infligido por tu
+aptitud de castigar al mal y la cantidad de veces al día que
+puedes utilizar tu música de bardo. Esta dote no te propor
+ciona usos diarios adicionales de estas aptitudes además de
+los que tus niveles de clase te conceden habitualmente.
+Asimismo, puedes adquirir libremente niveles de las clases
+de paladín y de bardo, e incluso ganar niveles adicionales de
+esta última a pesar de tu alineamiento legal. Sin embargo,
+debes continuar siendo legal bueno para conservar tus
+aptitudes de paladín y adquirir niveles de esta clase. Además,
+todavía sufres los penalizadores a los PX por tener varias clases
+con dos o más niveles de diferencia.
+INTERPRETE VERSATIL
+Eres diestro en muchos tipos de interpretaciones.
+Prerrequisitos: Interpretar (cualquiera) 5 rangos.
+Beneficio: escoge un número de categorías de Inter
+pretarigual a tu bonificador de Inteligencia (mínimo 1).A
+efectos de realizar pruebas de Interpretar, se te considera
+como si tuvieras una cantidad de rangos en esas habilidades igual al mayor que tengas en cualquier categoría de
+Interpretar. Una vez escogidas, no puedes cambiar estas
+categorías, pero tu puntuación en ellas aumenta de manera
+automática si después añades rangos adicionales a la que
+tenga más rangos. De incrementarse de manera permanente
+tu bonificador de Inteligencia, ganas nuevas categorías de
+tu elección.
+Además, obtienes un bonificador de +2 en una prueba
+combinada de Interpretar cuando utilizas dos o más formas
+de actuación al mismo tiempo, como un bardo que rasguea
+una lira mientras canta. En tales casos, suma el bonificador
+del mayor de los dos modificadores de Interpretar.

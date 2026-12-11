@@ -1,0 +1,110 @@
+dicen que una vez cada año, en el solsticio de invierno, Yurtrus
+extiende su mano y toca con ella a un orco nonato en el vientre
+de su madre. Este orco nacerá con piel blanquecina, ojos rosados
+y una constitución debilucha. Los demás orcos de la tribu no se
+atreverán a matar a esta abominación, ya que estos rasgos señalan
+al recién nacido como un portavoz electo de Yurtrus.
+Estos portavoces son figuras sagradas que infunden terror
+en el resto de su tribu, ya que se dice que Yurtrus envía plagas
+desoladoras a aquellas tribus que se desvían de las directrices de
+Gruumsh. Las tribus orcas que pasan demasiado tiempo sin asaltar a sus vecinos, sin matar a enanos o elfos, o sin arrasar amplios
+territorios, se arriesgan a enfrentarse a la destrucción a manos de
+Yurtrus.
+Un portavoz de la plaga es un emisario directo del dios de la
+pestilencia, pero también es un descastado. Aunque el resto de
+los orcos respeta su posición, también lo temen a él, a sus orígenes blasfemos y a su depravado dios. Se le hará entrega de un
+lugar donde dormir (lo más alejado posible del resto de la tribu),
+comida y bebida en abundancia y una parte del botín obtenido en
+cualquier incursión. El portavoz dedicará su tiempo a cuidar una
+pequeña capilla a Yurtrus, atender a enfermos, heridos y muertos, y asegurarse de que el cacique local no hace nada que pueda
+despertar la ira de su dios. La única compañía de un portavoz de
+la plaga orco suele ser su madre, quien lo idolatra y puede llegar a
+convertirse ella misma en una poderosa lanzadora de conjuros.
+El portavoz de la plaga orco descrito aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales y por
+plantilla, aumentos de característica por DG y bonificadores por
+Estrategia y tácticas
+Dado que los portavoces de la plaga habitan cerca de los asentamientos orcos, pero no en su interior, a menudo será consciente
+de cualquier perturbación en los dominios tribales antes de verse
+amenazado personalmente. Cuando esto ocurra, sepreparará para
+acudir en auxilio de su gente y coger a los intrusos por sorpresa.
+Aunque los combatientes de la tribu se aprovecharán con gusto de
+cualquier confusión causada por su aparición, no lucharán junto
+a él. Un portavoz de la plaga siempre está solo.
+Cuando sea posible, antes de entrar en combate, el portavoz
+de la plaga lanzará reloj de la muerte. Después seguirá con auxilio divino, protección contra el bien, resistencia y escudo de la fe para
+protegerse, seguido de fuerza de toro para aumentar su potencial
+físico. Normalmente anunciará su llegada con el lanzamiento
+de perdición, seguido de causar miedo o inmovilizar persona contra
+el enemigo que parezca ser el guerrero más duro. Si es posible,
+lanzará un disipar magia de área y luego contagio, que transmitirá
+en la primera oportunidad que tenga tras el inicio del combate: el
+portavoz de la plaga preferirá entregar este don especial de Yurtrus
+mediante un ataque de garra, realizado sobre el rival que parezca
+más frágil.
+Si la situación se vuelve fea, o si los orcos parecen estara punto
+de ser derrotados, el portavoz hará uso de fundirse con la piedra
+para huir de sus enemigos. Si los atacantes aniquilan a su tribu,
+el portavoz iniciará una peregrinación en busca de otro hogar.
+Cualquier tribu orca con la que se cruce se verá obligada a aceptarlo a regañadientes, o arriesgarse a sufrir la ira de Yurtrus.
+SACERDOTE DE BATALLA ORCO
+Esta figura chamánica luce numerosos tatuajes de símbolos rojos
+como la sangre, entre los cuales destaca el ojo de Gruumsh. Fetiches
+de hueso y plumas bailan en su cabello y ropa. De repente entona una
+plegaria con su ronca voz gutural.
+SACERDOTE DE BATALLA ORCO vD 1
+Orco Cir 1
+Humanoide Mediano CM
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +1,
+Escuchar +1
+Idiomas común, orco
+CA 17, toque 11, desprevenido 16 (+1 Des, +6 armadura)
+Debilidades sensibilidad a la luz
+Vel 20' (4 casillas) con cota de bandas; base 30'
+C/C lanza de gran calidad +4 (148+3/x3)
+A distancia lanza +2 (1d8+2/x3)
+Atq base +0; Prs +2
+Acciones especiales lanzamiento de conjuros espontáneo
+(infligir), proeza de fuerza (+1 Fue, 1 asalto), reprender
+muertos vivientes 3/día (+0, 2d6+1, 1.)
+Equipo de combate poción de auxilio divino
+Conjuros de clérigo preparados (NL 1):
+12: agrandar persona? (CD 12), bendecir, escudo de la fe
+O: curar heridas menores, detectar magia, resistencia
+P: conjuro de dominio; Deidad: Gruumsh; Dominios: Fuerza
+Guerra
+Características Fue 14, Des 12, Con 14, Int 6, Sab 13, Car 11
+Dotes Conjurar en combate, Soltura con un arma (lanza)*
+Habilidades Avistar +1, Concentración +4, Escuchar +1, Saber
+(religión) +0
+Posesiones equipo de combate más cota de bandas, lanza de
+gran calidad, 3 lanzas
+Los sacerdotes de batalla orcos viajan con las partidas de guerra de
+su tribu, para ofrecer consejos o educación religiosa. El sacerdote
+interpreta las profecías, eleva plegarias a Gruumsh y realiza los
+sacrificios necesarios antes y después del combate. Un sacerdote
+de batalla emplea sus conjuros para potenciar a los combatientes
+orcos, concediéndoles la bendición de Gruumsh para que puedan
+aniquilar a sus enemigos y obtener gloria en nombre de su dios.
+Los orcos compiten por el favor de los sacerdotes de batalla,
+ofreciéndoles todo tipo de regalos. Saben que los guerreros que
+reciben los conjuros de un sacerdote de batalla tienen muchas
+más posibilidades de sobrevivir.
+El sacerdote de batalla descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales: Fue 10,
+Estrategia y tácticas
+Un sacerdote de batalla lanzará bendecir al inicio del encuentro,
+para después emplear escudo de la fe sobre sí mismo. Reservará
+agrandar persona para algún otro guerrero que haya demostrado
+talento o habilidad en combate. Estas prioridades cambiarán si
+hay otro clérigo, especialmente uno de Corellon Larethian, involucrado en la refriega. En ese caso, el sacerdote de batalla lanzará
+agrandar persona sobre sí mismo y cargará de frente contra su rival
+para destrozarlo.
+Los sacerdotes de batalla encarnan la contradicción básica de la
+cultura orca. Les encanta la guerra, se deleitan con las matanzas y
+ansían oro, joyas y demás botines, pero valoran su propio pellejo
+por encima del bien común de la tribu. Un sacerdote siempre
+espera que los demás guerreros luchen y mueran por él, como
+corresponde a un discípulo elegido de Gruumsh. Pero el ojo de
+Gruumsh también los contempla a ellos; el dios orco puede perdonar una conducta egoísta, pero no tolerará a un clérigo que se
+acobarde ante un verdadero enemigo. Un sacerdote de batalla
+puede dudar o remolonear en los aledaños de un combate, pero

@@ -1,0 +1,102 @@
+APTITUDES DE LOS DRAGONES DE OROPEL POR EDAD
+Edad Velocidad Iniciativa CA
+toque 12, desprev
+toque 11, desprev
+desprevenido 19
+desprevenido 22
+toque 9, despreve
+toque 9, despreve
+toque 8, despreve
+toque 8, despreve
+toque 8, despreve
+toque 8, despreve
+toque 6, despreve
+toque 6, despreve
+También puede lanzar como conjuros arcanos los sortilegios de clérigo y los per
+' Convocar djinni (St): esta aptitud, utilizable por un dragón de oropel gran
+Serpe, funciona como un conjuro de convocar monstruo, exceptuando que sirve
+tiaconvocar a un djinni. Esta aptitud equivale a un conjuro de 7. nivel.
+Habilidades: Engañar, Reunir información y Supervivencia son conderadas habilidades de clase para los dragones de oropel.
+Dragón de oropel cría: VD 3; dragón Menudo (fuego); DG 4d+12+4, 30
+Inic +4; Vel 60', VI 150' (regular), Ex 30 CA 15, toque 12, sorprendido
+Atag base +4; Presa -4; Atq +6 cuerpo a cuerpo (1d4, mordisco); Atq completo+6 cuerpo a cuerpo (1d4, mordisco), +1 cuerpo a cuerpo (1d3, 2 garras);
+jo/Alcance 21/2/0' (5 con mordisco); AE aptitudes sortílegas, arma
+aliento; CE inmunidad a dormir, fuego y parálisis, visión en la oscuridad
+hasta 120, visión en la penumbra, vulnerabilidad al frío; AL CB; TS Fort +5,
+Habilidades y dotes: Avistar +6, Buscar 6, Esconderse +7, Escuchar +6,
+Siber (historia) +6, Saber (local) +6, Saber (naturaleza) +5; Ataque en vuelo,
+Ihiciativa mejorada.
+Arma de aliento (Sb): línea de 30, daño 1d6 por fuego, Reflejos CD 13 para
+le daño; o cono de 15”, dormir 1d6+1 asaltos, Voluntad CD 13 niega.
+titudes sortílegas: a voluntad; hablar con los animales. 15" nivel de
+INZagor.
+RAGON DE PLATA
+n (frío)
+Entorno: montañas templadas.
+lganización: cría, muy joven, joven, juvenil y joven adulto: solitario o
+“nidada (2-5); adulto, adulto maduro, viejo, muy viejo, venerable, sierpe
+ogran sierpe: solitario, pareja o familia (1-2 y 2-5 descendientes).
+Valores de desafío: cría 3; muy joven 4; joven 6; juvenil 9; joven adulto
+12:adulto 14; adulto maduro 17; viejo 19; muy viejo 20; venerable 22;
+Usierpe 23; gran sierpe 25.
+soro; triple estándar.
+Alineamiento: legal bueno (siempre)
+Ayance; cría 8-9 DG; muy joven 11-12 DG; joyen 14-15 DG; juvenil 17-18 (
+DG; joven adulto 20-21 DG; adulto 23-24 DG; adulto maduro 26-27 DG;
+viejo 29-30 DG; muy viejo 32-33 DG; venerable 35-36 DG; sierpe 38-39
+DG; gran sierpe 414 DG.
+Nivel de
+Aptitudes esp, lanzador RC
+3 natural), — Hablar con los animales, — —
+enido 15 invulnerabilidad al fuego,
+vulnerabilidad al frío
+S natural), — —
+enido 17
+toque 10,  Soportar los elementos 30 -
+15 natural), Reducción del daño 5/mágica 52 18
+nido 24
+13 natural),  Sugestión ZS 20
+nido 27
+21 natural), Reducción del daño 10/mágica 92 22
+mido 29
+24 natural), Controlar los vientos 112 24
+nido 32
+27 natural), Reducción del daño 15/mágica 132 25
+mido 35
+30 natural), Controlar el clima 152 27
+nido 38
+33 natural), Reducción del daño 20/mágica 153 28
+nido 39
+36 natural), Convocar djinni 198 30
+nido 42
+tenecientes a los dominios de Caos y Saber.
+Ajuste de nivel: cría +4; muy joven +4; joven +5, otros -
+Una placa pulida y brillante forma el rostro del dragón. Posee un adorno en
+forma de cresta que se alza orgulloso sobre su cabeza y continúa hacia abajo,
+recorriendo su cuello y llegando hasta la punta de su cola. Tiene dos finos cuerhos relucientes y alas que son anchos y lustrosas. El dragón huele a lluvia, y sus
+escamas relucen como el metal líquido.
+Los dragones de plata (también llamados “dragones de plata”) son regios y
+esculturales. Ayudan con entusiasmo a las criaturas buenas que lo necesitan de verdad y con frecuencia adoptan la forma de ancianos bondadosos
+o hermosas doncellas cuando se relacionan con humanos.
+Las escamas de una cría de dragón de plata son de un color gris azulado con
+marcas plateadas. A medida que el dragón se acerca a la edad adulta, su color va
+siendo más y más brillante hasta que las escamas individuales apenas pueden
+apreciarse, Desde lejos, estos dragones parecen haber sido esculpidos a partir
+de metal puro. A veces, reciben el nombre de “dragones escudo” debido a las
+placas plateadas de sus cabezas. Sus pupilas se van apagando a medida que
+envejecen, y los ojos de los más ancianos parecen orbes hechos de mercurio.
+Estos dragones prefieren las guaridas aéreas en aislados picos de montaña
+o entre las propias nubes. Siempre van acompañados por un tenue olor a
+lluvia. Incluso en las nubes, sus guaridas siempre poseen un área encantada
+con suelo sólido donde poder poner los huevos y amontonar el tesoro.
+Los dragones de plata parecen preferir la forma humana antes que la suya
+propia, y a menudo tienen compañeros mortales con los que incluso llegan a
+forjar una profunda amistad. Sin embargo, es inevitable que el dragón reyierta
+a su forma auténtica y se marche durante un tiempo. Les gusta mucho la
+comida humana, y pueden vivir indefinidamente alimentándose de ella.
+Al morar en territorios similares, los dragones de plata y los rojos con frecuencia entran en conflicto. Los duelos entre ambas variedades son yiolentos
+y mortales, pero por regla general los de plata llevan ventaja al combatir
+unidos contra sus enemigos, apoyados a menudo por aliados humanos.
+-ombate
+Los dragones de plata no son violentos y evitan el combate a no ser que se
+enfrenten a una gran maldad o a enemigos agresivos. Si es necesario, utilizan nube brumosa o controlar el clima para cegar o confundir a sus oponentes

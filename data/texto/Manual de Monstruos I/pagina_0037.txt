@@ -1,0 +1,119 @@
+Axmorfo (Ex): esta criatura no resulta afectada por los go!
+críticos y no puede ser flanqueada.
+Barbotar (Sb): en cuanto el bocón encuentra algo com:
+tible, empieza a emitir un barboteo constante como accid
+gratuita. Todas las criaturas (menos las de su especie) situac
+en una expansión de 60' deben tener éxito en una salvación
+Voluntad (CD 13) o sufrirán efectos de confusión (como
+si hubieran sido afectados por el conjuro) durante 1d2
+asaltos. Se trata de un efecto de compulsión, sónico
+y enajenador, Los oponentes que tengan éxito en la
+salvación no volverán a ser afectados durante un día
+por el barboteo de ese mismo bocón. La CD de la
+salvación utiliza el bonificador de Carisma.
+Control del suelo (Sb): a voluntad, como
+acción estándar, el bocón barbotante puede
+hacer que la piedra y la tierra en todas las casillas
+adyacentes (a 5') se conviertan en un cenagal,
+parecido a las arenas movedizas. El monstruo
+tardará 1 asalto en ablandar la tierra y la arena,
+0 2 si se trata de piedra. Toda criatura (excepto
+el bocón) que se encuentre en el área, deberá realizar una acción equivalente a moverse para evitar quedar
+atrapada en el fango (trátala como si estuviera sujeta).
+Envolver (Ex): el bocón barbotante puede intentar
+envolver a un oponente Mediano o inferior al que haya agarrado con tres bocas o más. El oponente debe tener éxito en
+una salvación de Reflejos (CD 14) o caerá y será envuelto, En
+el siguiente asalto, el bocón realizará 12 ataques de mordisco
+en lugar de 6 (todos y cada uno de ellos con un bonificador
+de +4 al ataque). La criatura envuelta no podrá atacar al bocón
+desde el interior. Las bocas anteriormente pegadas estarán
+ahora libres para atacar a otros. La CD de la salvación utiliza el
+bonificador de Fuerza e incluye un bonificador racial de +2,
+Escupitajo (Ex): como acción libre cada asalto, un
+bocón barbotante suelta un escupitajo a un oponente hasta 30', El bocón efectuará un ataque de
+toque a distancia; si tiene éxito, infligirá 1d4 puntos
+de daño por ácido, y el objetivo deberá tener éxito en una
+salvación de Fortaleza (CD 18) o quedará cegado durante 1d4
+asaltos. Las criaturas sin ojos son inmunes al efecto cegador,
+pero aún así sufrirán el daño porácido. La CD de la salvación
+utiliza el bonificador de Constitución.
+Habilidades: gracias a sus múltiples ojos, los a
+bocones barbotantes reciben un bonificador racial
+de +4 a las pruebas de Avistar.
+Un bocón barbotante posee un bonificador
+racial de +8 a cualquier prueba de Nadar para efectuar cualquier acción especial o evitar un peligro.
+Siempre puede elegir 10 en una prueba de
+Nadar, incluso si está distraído o en peligro,
+Puede utilizar la acción de correr mientras esté nadando, siempre que lo haga en
+una línea recta.
+—  BODAK
+Muerto viviente Mediano
+(extraplanario)
+Dados de golpe: 9d12 (58 pg)
+Iniciativa: +6
+Velocidad: 20' (4 casillas)
+CA: 20 (+2 Des, +8 natural), toque
+12, desprevenido 18
+Ataque base/Presa: +4/+5
+Ataque: golpetazo +6 c/c (1d8+1)
+Ataque completo: golpetazo +6
+pes LN Espacio/Alcance: 5'/5' )
+é Ataques especiales: mirada mortífera | ]
+2s- Cualidades especiales: inmunidad a la electricidad, rasgos de muerto y
+nm viviente, RD 10/hierro frío, resistencia al fuego 10 y al ácido 10,
+las vulnerabilidad a la luz solar
+Salvaciones: Fort +3, Ref +5, Vol +7 (
+Características: Fue 13, Des 15, Con, Int 6, Sab 12, Car 12
+Habilidades: Avistar +11, Escuchar +11, Moverse sigilosamente +10
+Dotes: Alerta, Esquiva, Iniciativa mejorada, Soltura con un arma |:
+(golpetazo)
+Entorno: las capas infinitas del Abismo
+Organización: solitario o banda (2-4)
+Valor de desafío: 8
+Tesoro: ninguno
+Alineamiento: caótico maligno (siempre)
+Avance: 10-13 DG (Mediano); 14-27 (Grande)
+Ajuste de nivel: —
+Esta criatura es un humanoide de came gris sin pelo, con una cabeza alargada que parece una calavera, un rostro sin nariz, y ojos blancos y vacíos,
+Los bodak son los vestigios muertos vivientes de los humanoides
+que han sido destruidos por el toque del mal absoluto.
+Un bodak conserva recuerdos fugaces de su vida anterior y
+puede hablar común (o algún otro idioma humanoide).
+COMBATE
+A los bodak les gusta aproximarse a sus oponentes a un ritmo tranquilo, dejando que su mirada actúe antes de acercarse,
+Mirada mortífera (Sb): muerte, alcance 30, CD de
+WY Fortaleza 15 niega. Los humanoides que mueren a consecuencia de este ataque se transforman en bodak al cabo de
+24 horas. La CD de la salvación utiliza el bonificador de Carisma.
+Vulnerabilidad a la luz solar (Ex): los bodak odian la luz solar,
+ya que el mero contacto con ella quema su carne impura. Cada
+asalto de exposición directa a los rayos del sol inflige 1 punto
+de daño a la criatura.
+BROZA MOVEDIZA
+Planta Grande
+Dados de golpe: 8d8+24 (60 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas), Nd 20'
+CA: 20 (1 tamaño, +11 natural), toque 9,
+a desprevenida 20
+dl Ataque base/Presa: +6/+15
+Ataque: golpetazo +11 c/c (2d6+5)
+Ataque completo: 2 golpetazos +11 c/c (2d6+5)
+Espacio/Alcance: 10'/10'
+Ataques especiales: agarrón mejorado, constreñir 2d6+7
+Cualidades especiales: inmunidad a la
+electricidad, rasgos de planta, resistencia al
+fuego 10, visión en la oscuridad hasta 60,
+visión en la penumbra
+Salvaciones: Fort +9, Ref +2, Vol +4
+Características: Fue 21, Des 10, Con
+Habilidades: Esconderse +3*, Escuchar
++8, Moverse sigilosamente +8
+Dotes: Ataque poderoso, Soltura con
+un arma (golpetazo), Voluntad de hierro
+Entorno: marjales templados
+Organización: solitario
+Valor de desafío: 6
+Tesoro: monedas 1/10; bienes 50%;
+objetos 50%
+Bodak
+0za movediza

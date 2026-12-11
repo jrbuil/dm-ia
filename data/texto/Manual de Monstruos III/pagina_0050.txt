@@ -1,0 +1,98 @@
+Cuchillo brujo
+Humanoide monstruoso Mediano
+Dado de golpe: 9d8-9 (31 pg)
+Iniciativa: +7
+Velocidad: 30' (6 casillas)
+CA: 18 (natural +1, Destreza +3, cuero tachonac
+de gran calidad +3, escudo ligero de acero
+de gran calidad +1), toque 13, desprevenidc
+Ataque base/Presa: +9/+9
+Ataque: lanza corta +9 c/c (1d6) o lanza corta
++12 a distancia (1d6)
+Ataque completo: lanza corta +9 c/c (1d6) o lanza corta
++12 a distancia (1d6)
+Frente/Alcance: 5/5
+Ataques especiales: ataque furtivo +2d6, psiónica
+Cualidades especiales: RE 5 (fuego), visión en la penumbra,
+vulnerabilidad al sonido
+Tiros de salvación: Fort +4, Ref +9, Vol +10
+Características: Fue 11, Des 17, Con 9,
+Habilidades: Averiguar intenciones +7, Avistar +10,
+Concentración +11, Diplomacia +5,
+Esconderse +10, Hablar idioma
+(cuatro idiomas cualquiera)
+Dotes: Iniciativa mejorada,
+Voluntad de hierro
+Entorno: desiertos cálidos
+Organización: solitario, pareja, partida de batidores (3-6)
+o escuadra (8-12 más 1 capitán de 3." nivel
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: según clase de personaje
+Ajuste de nivel: +3
+en las tareas diarias de supervivencia pasan la mayor parte de su
+tiempo meditando, entrenándose en el combate o aprendiendo
+en la biblioteca.
+LOS CUCHILLOS BRUJOS COMO
+PERSONAJES
+Los líderes de los cuchillos brujos suelen ser pícaros o monjes.
+La mayoría de los clérigos adoran a Mnemeer, el Gran mediador,
+como fuente de sus aptitudes psiónicas. Pueden elegir entre los
+dominios de Saber, Magia y Superchería.
+Los personajes cuchillo brujo poseen los siguientes rasgos
+raciales.
+— Destreza +6, Constitución -2, Inteligencia +2, Sabiduría +4,
+Carisma +6.
+— Tamaño Mediano.
+— La velocidad base terrestre de un cuchillo brujo son 30”. E
+— Visión en la penumbra.
+— Dados de golpe raciales: un cuchillo brujo comienza con
+nueve niveles de humanoide monstruoso, lo que le proporciona
+9d8 DG, un ataque base +9 y unas salvaciones base de Fort +3, Ref
+— Habilidades raciales: los niveles de humanoide monstruoso
+de un cuchillo brujo le proporcionan puntos de habilidad igual a
+Cuchillo brujo capitán, Per de 3:* nivel
+Humanoide monstruoso Mediano
+30' (6 casillas)
+lo 21 (natural +1, Destreza +5, cuero tachonado +1 +4, escudo
+ligero de acero de gran calidad +1), toque 15,
+,15 desprevenido 16
+espada corta de gran calidad +17 c/c (1d6+1/19-20) o arco
+corto de gran calidad +17 a distancia (1d6x3)
+espada corta de gran calidad +17/+12/+7 c/c
+distancia (1d6x3)
+ataque furtivo +4d6, psiónica
+encontrar trampas, RE S (fuego), sentido de las trampas
++1, visión en la penumbra, vulnerabilidad al sonido
+Averiguar intenciones +9, Avistar +13,
+Concentración +13, Diplomacia +4, Esconderse +15,
+Hablar idioma (cinco idiomas cualquiera), Moverse
+sigilosamente +15, Piruetas +15, Saltar +3
+Iniciativa mejorada, Gran fortaleza, Sutileza,
+Voluntad de hierro
+desiertos cálidos
+solitario, pareja o escuadra (1 más 8-12 cuchillos brujos)
+estándar más cuero tachonado +1
+normalmente neutral
+según clase de personaje
+12 x(2 +modificador Int, mínimo 1). Sus habilidades cláseas son
+Averiguar intenciones, Avistar, Concentración, Esconderse y
+Hablar idioma.
+— Dotes raciales: los niveles de humanoide monstruoso de un
+cuchillo brujo le conceden cuatro dotes.
+— Competencia con armas y armadura: un cuchillo brujo
+tiene automáticamente competencia con todas las armas simples,
+armaduras ligeras y escudos (excepto escudos torreón).
+— Bonificador de armadura natural +1.
+— Ataques especiales: psiónica, ataque furtivo +2d6.
+— Idiomas automáticos: común, infracomún. Idiomas adicionales: cualquiera excepto idiomas secretos como el druídico.
+— Clase predilecta: pícaro.
+— Ajuste de nivel +3.
+OS CUCHILLOS BRUJOS EN EBERRON
+Los cuchillos brujos habitan sobre todo en el continente de
+Sarlona, en los desolados cañones desérticos de Riedra. Los
+cuchillos brujos son adversarios de los Inspirados y los clanes
+de cuchillos brujos expulsados de Riedra se han refugiado en
+las escarpadas estribaciones montañosas de la vecina Adar o han
+huido del continente de Sarlona, estableciendo pequeños asentamientos en los yermos Demoníacos de Khorvaire.

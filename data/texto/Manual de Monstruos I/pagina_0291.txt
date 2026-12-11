@@ -1,0 +1,113 @@
+Capítulo 4:
+avance de monstruos
+Cada una de las fichas de monstruos de los capítulos 1 al 3 describe una
+criatura típica de su especie, Sin embargo, hay diversos métodos por los que
+se pueden crear monstruos únicos o extraordinarios utilizando una criatura
+típica como base: añadiendo clases de personaje, incrementando los DG de
+un monstruo, o añadiendo una plantilla a un monstruo. Estos métodos no se
+excluyen mutuamente, es posible que un monstruo con plantilla (por ejemplo, un lamasu semidragón) sea mejorado tanto mediante el incremento de
+sus DG como añadiéndole niveles de clase de personaje.
+Niveles de clase: las criaturas inteligentes que tienen una forma razonablemente humanoide, lo más habitual es que avancen añadiéndoles niveles
+de clase. En el apartado de Avance de la ficha de las criaturas que entran en
+esta categoría figura la nota siguiente “Según clase de personaje”. Cuando un
+monstruo añade un nivel de clase, por lo general ese nivel representa un
+incremento en su experiencia y en las habilidades y aptitudes aprendidas.
+Incremento de DG: las criaturas inteligentes queno tienen forma humanoide
+y los monstruos no inteligentes, pueden avanzar incrementando sus DG. Generalmente, las criaturas con DG incrementados son especímenes superiores de su raza,
+mayores y más poderosos que el resto de sus congéneres más comunes.
+Plantilla: tanto las criaturas inteligentes como las no inteligentes con una
+herencia fuera de lo normal (tal como sangre dracónica o infernal) o con un
+cambio infligido en su naturaleza esencial (muertos vivientes o licántropos)
+pueden ser modificados con una plantilla. Por lo general las plantillas dan
+como resultado monstruos más fuertes, con aptitudes distintas de las que
+poseen los demás de su misma especie.
+A continuación explicamos con más detalle cada uno de estos tres
+métodos para mejorar monstruos.
+OPCIONES DE PUNTUACIONES
+—__  DECARACTERÍSTICAS
+Se supone que los monstruos tienen unas puntuaciones de característica
+normales o estándar, un 10 o un 11 en cada característica, modificada por
+sus bonificadores raciales. Sin embargo, los monstruos mejorados son seres
+particulares y a menudo tienen mejores puntuaciones de característica de lo
+normal, y habitualmente utilizan las puntuaciones de personajes de élite o las
+de personajes corrientes. Los monstruos que mejoran mediante una plantilla o
+gracias al incremento de sus DG, pueden utilizar cualquiera de las tres opciones
+(estándar, élite o corriente). Cualquier monstruo que sea lo suficientemente
+incomparable como para ser mejorado debería ser considerado como élite.
+Puntuaciones de élite: las puntuaciones de élite son 15, 14, 13, 12,
+10, 8. Estas cantidades provienen de modificar las puntuaciones estándar
+TABLA 4—]: MEJORA DE CRIATURA SEGÚN TIPO
+DG Bonificador de ataque
+Aberración d8 DG x 3/4 (como clérigo)
+Ajeno d8 DG (como guerrero)
+Animal d8 DG x 3/4 (como clérigo)
+Bestia mágica dl0 DG (como guerrero)
+Cieno d10 : DGx 3/4 (como clérigo)
+Constructo d10 DG x 3/4 (como clérigo)
+Dragón d12 DG (como guerrero)
+Elemental de DG x 3/4 (como clérigo)
+Fata d6 DG x 1/2 (como mago)
+Gigante d8 DG x 3/4 (como clérigo)
+Humanoide d8 DG x 3/4 (como clérigo)
+Humanoide monstruoso  d8 DG (como guerrero)
+Muerto viviente d12 DG x 1/2 (como mago)
+Planta d8 DG x 3/4 (como clérigo)
+Sabandija d8 DG x 3/4 (como clérigo)
+Todos los tipos tienen una cantidad de dotes igual a 1 +1 por cada 3 DG
+* Siempre que una criatura tenga una inteligencia de al menos 1, obtiene un
+“e Las criaturas con una puntuación de Inteligencia de “—-* no obtienen pur
+mediante +4, +4, +2, +2, +0 y 2. Si bien el monstruo tiene una debilidad.
+si lo comparamos con un miembro típico de su raza, en conjunto es bas-.
+tante mejor. La puntuación de élite es más apropiada para monstruos que.
+añaden niveles a una clase de personaje. Un jugador que quiera interpretar.
+a un monstruo de este libro pero que no quiera tener que tirar sus puntuaciones de característica debería utilizar las de élite.
+Puntuaciones corrientes: las puntuaciones corrientes son 13, 12, 11, 10,9,
+8. Estas cantidades provienen de modificar las puntuaciones estándar mediante
++2, +2, +0, +0, 2, 2. La puntuación corriente no hace necesariamente que un.
+monstruo sea mejor de lo normal, pero convierte al monstruo en un ser parti-,
+cular con fuerzas y debilidades si lo comparamos con un miembro típico de su,
+raza. La puntuación corriente es más adecuada para los monstruos que añaden.
+niveles de clase a una clase de PNJ, tal como combatiente o adepto.
+Mejora de las puntuaciones de característica: siempre que un mons
+truo alcanza una cantidad de DG divisible por 4, mejora una puntuación de:
+característica en 1 punto. Por ejemplo, un lamasu de 7 DG incrementado 14.
+DG obtendría una mejora de puntuación de característica a los 8 DG y otra
+alos 12 DG. Los monstruos no obtienen incrementos de puntuaciones de,
+característica por los niveles “ya alcanzados” con sus DG raciales, ya que esos.
+ajustes ya están incluidos en sus puntuaciones de característica básicas.
+MONSTRUOS Y NIVELES
+Si una criatura adquiere una clase de personaje, sigue las reglas para personajes multiclase descritas en el Manual del jugador. Los DG de la criatura.
+son igual a la cantidad de niveles de clase que tiene más sus DG raciales,
+Por ejemplo, normalmente un ogro tiene 4 DG. Si escoge un nivel de bá ]
+baro, se convierte en una criatura de 5 DG: 4 DG por sus niveles de ogro,
+más 1d12 DG por su nivel de bárbaro. Una “clase de monstruo' de wi)
+criatura es siempre una clase predilecta, y la criatura nunca recibe penalizadores a los PX por tenerla. El DG obtenido por escoger niveles en una;
+clase de personaje nunca afecta al tamaño de una criatura. do
+Humanoides y niveles de clase: las criaturas con 1 0 menos DG sust.
+tuyen sus niveles de monstruo por sus niveles de personaje. Por ejemplo, un.
+trasgo hechicero pierde su bonificador de ataque, bonificador de TS, dotesy
+habilidades humanoides y obtiene el bonificador de ataque, bonificador de
+TS, las dotes y demás habilidades de clase de un hechicero de 1" nivel.
+Ajuste de nivel y nivel efectivo de personaje: para determinar el Nivel
+efectivo de personaje (NEP) de un personaje monstruo, suma su ajuste de
+nivel a sus DG raciales y niveles de clase de personaje. Consideraremos que
+el monstruo tiene unos puntos de experiencia iguales a el mínimo necesario
+para ser un personaje de su NEP. Por ejemplo, un minotauro bárbaro de 4*
+nivel tiene un NEP de 12 (6 por sus DG de minotauro, 4 por sus niveles de
+clase, y 2 por su ajuste de nivel). Como es el equivalente a un personaje de 12
+TS buenos Puntos de habilidades* E
+Vol 2 + mod. de Int por DG
+Fort, Ref, Vol 8 + mod. de Int por DG
+Fort, Ref (y algunas veces Vol) 2 + mod. de Int por DG
+Fort, Ref 2 + mod. de Int por DG
+Fort, Ref, Vol 6 + mod. de Int por DG
+Ref (aire, fuego) o Fort (agua, tierra) 2 + mod. de Int por DG
+Ref, Vol 6 + mod. de Int por DG
+Fort 2 + mod. de Int por DG
+Varía (cualquiera) 2 + mod. de Int por DG
+Ref, Vol 2 + mod. de Int por DG
+Vol 4 + mod. de Int por DG**
+Fort 2 + mod. de Int por DG**
+Fort 2 + mod. de Int por DG'%*.
+mínimo de 1 punto de habilidad por DG.
+tos de habilidades o dotes. 4)

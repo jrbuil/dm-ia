@@ -1,0 +1,103 @@
+OBJETOS ALQUÍMICOS
+Para aquellos personajes que no pueden permitirse ayuda mágica,
+o incluso para los que buscan conseguir la más pequeña de las
+ventajas, el laboratorio del alquimista ofrece un amplio abanico de
+opciones. Porlo general, unasola dosis de una crema, gel, bálsamo
+o un producto similar es suficiente para cubrir a una criatura
+de tamaño Mediano. A menos que se indique lo contrario en la
+descripción de un objeto, el número de aplicaciones necesarias
+para criaturas de otros tamaños se dobla (ose divide por dos) por
+cada categoría de tamaño mayor (o menor) que la de Mediano.
+Aceite de ojo lejano:
+fluido agudiza la visión del que lo utiliza durante un breve
+tiempo, lo que le proporciona un bonificador alquímico de
+uuando se aplica a los ojos, este aceite
++1 a las pruebas de Avistar durante 1 minuto.
+Una dosis de aceite de ojo lejano es suficiente para afectar
+alos ojos de una criatura de cualquier tamaño, pero ésta debe
+tener estos órganos para obtener cualquier beneficio conferido
+por el aceite. La aplicación de esta sustancia es una acción
+estándar que provoca ataques de oportunidad. E
+Aferrador:
+manos y los pies, fortalece y proporciona firmeza al agarre de
+aquel que la utiliza, lo que le facilita la escalada. El aferrador
+proporciona un bonificador alquímico de +1 a las pruebas de
+Trepar durante 1 minuto.
+Una dosis de esta pasta es suficiente para cubrir las manos y
+los pies de una criatura Mediana. La aplicación del aferrador es
+una acción estándar que provoca ataques de oportunidad.
+-uando se aplica esta pasta espesa y blanca a las
+Bálsamo del sanador: este bálsamo suave y de aroma
+dulce permite a un sanador aliviar mejor los efectos de
+heridas, enfermedades y veneno. El bálsamo del sanador
+proporciona un bonificador alquímico de +1 a las pruebas
+de Sanar realizadas para ayudar a la criatura afectada. Sus
+efectos tienen una duración de 1 minuto.
+Una dosis de bálsamo del sanador es suficiente para cubrir
+a una criatura Mediana. La aplicación de este remedio es una
+acción estándar que provoca ataques de oportunidad. Puede
+aplicarse como parte de una acción estándar realizada para
+prestar primeros auxilios o tratar una herida o veneno.
+Crema de camuflaje: esta crema gris pálido apaga los
+colores de piel, pelaje, escamas y pelo. Permite a los afectados
+fundirse mejor con las sombras y el entorno, lo que hace que
+esconderse sea más fácil.
+La aplicación de la crema de camuflaje es una acción estándar
+que provoca ataques de oportunidad. Ésta proporciona un
+bonificador alquímico de +1 a las pruebas de Esconderse y sus
+efectos tienen una duración de 1 hora. Sin embargo, no confiere
+la capacidad para esconderse a plena vista o sin la cobertura
+suficiente.
+Escurridizador: este gel gris verdoso puede aplicarse
+sobre el pelaje, pelo, ropa o armadura de una criatura. El
+producto vuelve la superficie afectada resbaladiza y difícil
+de agarrar o inmovilizar, lo que proporciona un bonificador
+alquímico de +1 a las pruebas de Escapismo durante 1 hora.
+Una dosis de escurridizador es suficiente para cubrir una
+criatura Mediana. La aplicación de este geles una acción estándar
+que provoca ataques de oportunidad. En caso de emplearse con
+ropa o armadura, sus beneficios se pierden si éstas se quitan.
+Asimismo, sise aplica la piel o el pelaje de unacriatura, beneficio
+se pierde en caso de ponerse ropa o armadura más tarde.
+Grasa lubrificacerraduras: la grasa lubrificacerraduras
+es un aceite espeso y rojizo que afloja los mecanismos delas
+cerraduras no mágicas. Esta grasa es efectiva tan sólo durante
+un breve tiempo y ofrece una ligera ventaja a aquellos que
+intentan abrir una cerradura. Este aceite proporciona un
+bonificador alquímico de +1 alas pruebas de Abrir cerraduras
+realizadas contra la cerradura afectada durante 1 minuto.
+Una dosis de grasa lubrificacerraduras es suficiente para
+afectar al mecanismo de una cerradura de cualquier tamaño.
+Si bien este aceite tiene efecto sobre cualquier tipo de cerradura mecánica mundana, no lo tiene sobre las mágicas. La
+aplicación de esta grasa es una acción estándar que provoca
+ataques de oportunidad.
+Aroma de gato: una dosis de este compuesto alquímico
+rociada sobre tu rastro confunde temporalmente a la aptitud
+de olfato de cualquier criatura. Aquella que utilice olfato para
+rastrearte debe tener éxito en una prueba de SupervivenciaaCD
+15 o te perderá la pista. En este caso, la criatura puede intentar
+localizarlo de nuevo utilizando las reglas normales de la dote
+Rastrear; pero la CD de la prueba se incrementa en 2. El olorde
+aroma de gato permanece efectivo durante 10 minutos después
+dela utilización de la sustancia. Rociarla sobre tu propio rastro
+es una acción estándar que provoca ataques de oportunidad.
+Pella fulgurante: este objeto menudo y quebradizo con
+frecuencia está disimulado como botón u otro adorno. Puedes:
+lanzar una pella fulgurante como un ataque a distancia conun:
+incremento de distancia de 5. Cuando se arroja contra una super:
+ficie dura, estalla con un brillante destello. Todas las criaturas
+que se encuentren en un radio de 5' del estallido deben tener
+éxito en un TS de Fortaleza a CD 15 o quedan cegadas durante
+1 asalto y, después, deslumbradas durante 1 asalto más.
+Piesuave: piesuave es un polvillo gris que amortigua el
+sonido cuando se aplica a las plantas de los pies o a las suelas
+de las botas. Proporciona bonificador alquímico de +1 a as
+pruebas de Moverse sigilosamente durante 1 hora.
+Una dosis de piesuave es suficiente para afectar a una criatura
+Mediana que tenga un par de pies; cada par adicional de pies(o
+apéndices similares) precisa del uso de otra dosis. La aplicación
+de este polvo es una acción estándar que provoca ataques de
+oportunidad. En caso de emplearse sobre una bota u otro
+calzado, sus beneficios se pierden si éstas se quitan. Asimismo,
+sise aplica a la piel o el pelaje de una criatura, el beneficio deja
+de tener efecto en caso de ponerse calzado más tarde.

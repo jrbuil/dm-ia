@@ -1,0 +1,111 @@
+Ajeno Mediano (nativo)
+Iniciativa: +9
+Velocidad: 40' (8 casillas)
+CA: 24 (natural +5, Destreza +5, camisote de mallas
++4), toque 15, desprevenido 24
+Ataque base/Presa: +11/+13
+Ataque: espada corta +17 c/c (1d6+2/19-20); o garra
+(1d4+2); o arco corto compuesto (bonificador Fue
+distancia (1d6+2/x3)
+Ataque completo: espada corta +15/+10/+5 c/c (1d:
+o arco corto compuesto (bonificador Fue +2) +16,
+distancia (1d6+2/x3)
+Frente/Alcance: 5/5'
+Ataques especiales: ataque furtivo +6d6, detectar
+pensamientos
+Cualidades especiales: cambiar de forma, escond
+vista, esquiva asombrosa mejorada, esquiva asoml
+evasión mejorada, evasión, rasgos de ajeno, RC 21
+buena y perforante, salto sombrío, visión en la os
+Tiros de salvación: Fort +11, Ref +12, Vol +7
+Características: Fue 14, Des 20, Con 18, Int 15, Sal
+Habilidades: Avistar +14, Buscar +16, Diplomacia -
+Disfrazarse +20* (actuar +22*), Engañar +20*, Equ
+Escapismo +19, Esconderse +19, Escuchar +14, In
++4, Moverse sigilosamente +19, Piruetas +19, Salt:
+Supervivencia +0 (seguir rastros +2), Uso de cuer
+(ataduras +7)
+Dotes: Iniciativa mejorada, Luchar con dos armas, '
+un arma, Soltura con un arma (espada corta)
+Entorno: pantanos cálidos
+Organización: solitario o pareja
+Valor de desafío: 11
+Tesoro: estándar más camisote de mallas de mithri.
+Alineamiento: siempre legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: +5
+Este ser está embutido en unas
+ropas oscuras. Su cuerpo
+parece casi enteramente
+humano, excepto por una
+lujosa capa negra de piel y su
+cabeza de tigre, también de
+color negro.
+Aunque algunos tienen la
+teoría de que los rakshasa
+son la misma encarnación
+del mal, aquellos que han
+sobrevivido a un encuentro con un letal rakshasa
+naztharune saben que es
+un hecho. Igual que otros
+rakshasa, las palmas de las
+manos de los naztharune se
+encuentran donde debería estar A
+el dorso de la mano en los humanos. a
+Aunque este rasgo físico no resta des-
+RUNE treza manual a la criatura, hace que el rakshasa tenga un aspecto
+muy inquietante para aquellos que no estén familiarizados con
+la misma.
+Los rakshasa naztharune, al igual que la mayoría de los rakshasa, suelen ser criaturas solitarias pero trabajarán con otros
+de mithril rakshasa cuando sea necesario e incluso formarán parejas con
+otros rakshasa naztharune de manera continua. A veces trabajan
+como infiltrados y espías para los rakshasa al'chazar y a veces se
++16 c/c alquilan como mercenarios y asesinos para otras criaturas. Los
++2) +16 rakshasa naztharune sienten un desprecio total por todas las
+criaturas excepto por otros rakshasa, pero pueden ignorar este
+5+2/19-20) y sentimiento cuando los beneficios lo exigen. Al contrario que la
+c/c (1d4+2); mayoría de sus parientes rakshasa, los rakshasa na2tharune no
++11/+6 2 sienten tanto la necesidad de ser “el jefe” en cada operación. Son
+mucho más mercenarios en sus deseos y necesidades.
+Un rakshasa naztharune tiene la misma altura y peso que un
+Los rakshasa naztharune hablan común, infernal e infrarse a plena común.
+LOSA,
+RD17/ COMBATE
+uridad 60' Al contrario que sus primos lanzadores de conjuros, un rakshasa
+naztharune disfruta acechando a un objetivo y matándolo en
+) 11, Car 15 combate cuerpo a cuerpo. Cuando es posible, utiliza aliados para
+4, distraer a los oponentes y maniobras donde pueda flanquearlos.
+úilibrio +21, Detectar pensamientos (Sb): un rakshasa naztharune puede
+timidar utilizar constantemente detectar pensamientos, igual que el con-
+1 +8, juro del mismo nombre (nivel de lanzador 18; Voluntad CD17).
+das +5 Puede activar o desactivar esta aptitud como acción gratuita. La
+CD de la salvación se basa en el Carisma.
+sutileza con Cambiar de forma (Sb): un rakshasa naztharune puede
+asumir cualquier forma humanoide, o revertir a la suya propia,
+como una acción estándar. En forma humanoide, un
+rakshasa naztharune pierde su ataque de garra (aunque
+normalmente utiliza armas y armaduras). Un
+rakshasa naztharune suelen permanecer con
+una forma hasta que elige asumir una
+nueva. Un cambio de forma no
+se puede disipar, pero un rakshasa naztharune regresa a su
+forma natural cuando muere.
+Un conjuro de visión verdadera
+revela su forma natural.
+Evasión (Ex): si un rakshasa
+naztharune queda expuesto a
+cualquier efecto que
+normalmente permitiría un TS de
+Reflejos para sufrir la
+mitad de daño, no sufren
+daño alguno si realiza con
+éxito un TS de Reflejos.
+Esconderse a plena vista (Sb):
+un rakshasa naztharune puede utilizar
+su habilidad de Esconderse incluso mientras
+está siendo observado. Siempre y cuando se
+encuentre a menos de 10' de algún tipo de
+sombra, un rakshasa naztharune será capaz
+de ocultarse en el campo abierto sin necesidad
+de que haya algo tras lo que esconderse, aunque no
+Rakshasa naztharune podrá hacerlo en su propia sombra.

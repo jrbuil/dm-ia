@@ -1,0 +1,108 @@
+Habilidades: los furtivos de la progenie verde disfrutan de un
+bonificador +5 racial a sus pruebas de Engañar, Esconderse
+y Moverse sigilosamente.
+Los furtivos de la progenie verde son los ojos y oídos del ejército
+de Tiamat. Los lanzadores de conjuros pueden escudriñar a los
+enemigos y los dragones espiar el movimiento de sus tropas
+desde el cielo, pero los furtivos de la progenie verde son los
+batidores sobre el terreno y en medio de la acción.
+Estrategias y tácticas
+Los furtivos de la progenie verde viajan solos o en grupos
+reducidos cuando están explorando. Se mueven con cautela,
+permaneciendo ocultos frente a sus objetivos potenciales.
+Cuando el tiempo apremie, tratarán de correr en silencio (-20 a
+sus pruebas de Moverse sigilosamente, con penalizadores adicionales por terreno; Mdj, página 78). Cuando estén de caza los
+furtivos se comunicarán mediante gestos y lenguaje corporal,
+pero si los miembros de un equipo de asalto no pueden verse
+unos a otros, emplearán una forma gutural de dracónico para
+decir palabras o frases cortas de forma que suenen como ruidos
+de animales salvajes.
+Los furtivos de la progenie verde prefieren atacar desde
+posiciones ocultas. Tras obtener la sorpresa o, al menos, coger
+desprevenidos a sus rivales, emplearán Engañar para fintar en
+combate o crear una distracción para esconderse (Mdj, página
+72). Un furtivo que finte con éxito aprovechará la oportunidad
+para realizar un ataque furtivo. Si tiene la opción de esconderse, seguirá haciendo ataques furtivos o se fundirá con el
+entorno para volver a atacar más tarde desde otra posición. En
+un combate masivo, los furtivos flanquearán a sus rivales con
+la intención de rodear y eliminar a uno de cada vez.
+Aunque no son nadadores natos, los furtivos de la progenie verde han heredado la capacidad de los dragones verdes
+para respirar bajo el agua. Prefieren espiar o emboscar a sus
+víctimas desde el interior de masas de agua, generalmente
+cerca de puentes o vados que puedan usar sus enemigos
+terrestres. Pero debido a su pequeño tamaño y su mala capacidad nadadora, siempre abandonarán el agua para trabarse
+en combate.
+LÍDER FURTIVO DE LA PROGENIE VERDE VD 7
+Varón furtivo de la progenie verde Exp 2/Btd* 3
+*Clase descrita en El aventurero completo
+Humanoide monstruoso Pequeño (sangre dracónica) LM
+Inic +6; Sentidos visión en la oscuridad 60'; Avistar +7,
+Escuchar +7
+Idiomas dracónico
+CA 23, toque 16, desprevenido 23; Defensa con dos armas,
+esquiva asombrosa (+1 tamaño, +5 Des, +3 armadura, +1
+escudo, +3 natural)
+Inmune ácido
+Vel 40' (3 casillas)
+A distancia arco largo +12/+7 (1d6/x3)
+Atq base +6; Prs +4
+Opciones de ataque ataque furtivo +2d6, enemigo predilecto
+(humanos +2), hostigar (+1d6, +1 CA)
+Equipo de combate 4 frascos de ácido
+Características Fue 15, Des 20, Con 16, Int 10, Sab 12, Car 12
+CE empatía salvaje +3 (-1 bestias mágicas), encontrar trampas,
+fortaleza de combatiente +1, movimiento rápido, pisada sin
+rastro, respiración acuática
+Dotes Combate con dos armas*, Defensa con dos armas”,
+Rastrear”, Soltura con un arma (tajo del dragón), Sutileza
+con las armas, Voluntad de hierro
+Habilidades Avistar +7, Engañar +10, Equilibrio +7, Esconderse
++22, Escuchar +7, Moverse sigilosamente +16, Nadar +7,
+Piruetas +15, Saltar +4, Supervivencia +5
+Posesiones equipo de combate más armadura de cuero +1, tajo
+del dragón +1, tajo del dragón, arco largo con 20 flechas,
+anillo de nadar
+Hostigar (Ex): bonificador +1d6 a las tiradas de daño y +1
+a la CA, en cualquier asalto en el que el líder furtivo de
+la progenie verde se mueva al menos 10”. El aventurero
+completo.
+Ataque furtivo (Ex): como el furtivo de la progenie verde.
+Fortaleza de combate (Ex): bonificador a las pruebas de
+iniciativa y TS de Fortaleza, mientras no lleve armadura o
+armadura ligera y transporte una carga como mucho ligera.
+El aventurero completo.
+Respiración acuática (Ex): como el furtivo de la progenie verde.
+Los líderes de las incursiones de los furtivos son exploradores,
+batidores o pícaros, que están al mando de equipos de asalto de
+furtivos corrientes.
+El líder furtivo de la progenie verde descrito aquí posee las
+siguientes puntuaciones de característica, antes de los ajustes
+raciales y aumentos de característica por DG: Fue 15, Des 14,
+Estrategias y tácticas
+Un líder furtivo suele estar al mando de entre dos y cuatro equipos de asalto, con la misión de atacar alguna posición enemiga.
+Estos ataques siempre tienen algún objetivo concreto, aparte de
+matar y saquear: por ejemplo, se podrían enviar tres equipos de
+asalto contra un pueblo para distraer la atención, mientras un
+cuarto equipo se infiltra desde otro punto para obtener provisiones o asesinar a un líder rival.
+El líder de estas incursiones siempre se sitúa donde pueda
+ser más efectivo para el buen fin de la misión. Esto significa
+que seguramente esté en el equipo que cuente encontrar las
+mayores dificultades; en el ejemplo anterior de la incursión al
+pueblo, podría acompañar al equipo de infiltración si el objetivo
+del asesinato es un combatiente avezado o si el almacén de los
+suministros está bien protegido. Contra enemigos listos, el líder
+furtivo puede entrar en acción personalmente, empleando a sus
+equipos como apoyo.
+Los líderes furtivos de la progenie verde emplean muchas
+de las mismas tácticas de los furtivos corrientes, pero con sus
+niveles de pícaro o batidor también pueden moverse entre sus
+enemigos haciendo piruetas, o elegir entre usar su ataque furtivo u hostigar. Aunque pueden atacar a distancia, los líderes
+prefieren el combate cuerpo a cuerpo.
+Encuentros de ejemplo
+Lo más probable es que los aventureros se encuentren con los
+furtivos de forma individual o en pequeños equipos de asalto.
+Los grupos más numerosos asaltan las plazas fuertes enemigas
+y vigilan los asentamientos de otros engendros de Tiamat. El
+equipo de asalto será el encuentro más frecuente.
+Equipo de asalto (NE 5): un equipo de asalto suele consistir
+en tres furtivos corrientes y un líder con un nivel de clase.

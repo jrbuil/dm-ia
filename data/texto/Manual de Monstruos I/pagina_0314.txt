@@ -1,0 +1,103 @@
+Una única plaga ocupa una casilla (si está compuesta por criaturas no voladoras) o un cubo (si es de criaturas voladoras) de 10' de lado, pero sualcance es de
+0, como el de las criaturas que la componen. Para atacar, se debe mover al espacio de un oponente, lo que provoca un ataque de oportunidad. Puede ocupar el
+mismo espacio que una criatura de cualquier tamaño, debido a que se mueve
+por todos los lados de su presa. Una plaga puede moverse a través de casilla
+ocupadas por enemigos y viceversa sin dificultad, aunque la plaga provoca un
+ataque de oportunidad si lo hace, Una plaga puede moverse a través de grietas o
+agujeros lo suficientemente grandes para las criaturas que la componen.
+Una plaga de criaturas Menudas consiste en 300 criaturas no voladoras o
+1.000 voladoras. Una de criaturas Diminutas está formada por 1.500 criaturas
+no voladoras o 5.000 voladoras y una plaga de criaturas Minúsculas se compone de 10.000 criaturas, sean o no voladoras, Las plagas de criaturas no voladoras incluyen muchas más criaturas de las que podrían caber normalmente
+en una casilla de 10' de lado basándose en su espacio usual, debido a que las
+criaturas de una plaga están apretujadas y por lo general se arrastran unas por
+encima de otras y de sus presas cuando se mueven o atacan. Las plagas más
+grandes se representan mediante múltiples plagas individuales (uma plaga de
+15.000 ciempiés consistiría en 10 plagas de ciempiés, y cada plaga individual
+ocuparía una casilla de 10' de lado). El área ocupada por una plaga grande es
+totalmente moldeable, aunque por regla general la plaga permanece en casillas contiguas.
+Rasgos: una plaga no posee una parte frontal y posterior diferenciadas, por
+lo que no se ven afectada por los golpes críticos ni pueden ser flanqueada. Una
+plaga compuesta por criaturas Menudas sufre la mitad del daño infligido por
+armas cortantes y perforantes. Una que esté formada por criaturas Diminutas
+o Minúsculas es inmune al daño de todas las armas.
+Al reducir una plaga a 0 puntos de golpe hacemos que se disperse y desaparezca, aunque el daño infligido hasta ese momento no afecta a sus aptitudes
+para atacar o resistir un ataque. Las plagas nunca se quedan groguis o moribundas como resultado del daño infligido. Igualmente, tampoco pueden ser
+derribadas, apresadas o embestidas, y ellas no pueden efectuar una presa sobre
+un oponente.
+Una plaga es inmune a cualquier conjuro que afecte a una cantidad específica de criaturas (incluyendo conjuros con un único objetivo, tales como
+desintegrar), con la excepción de los efectos enajenadores (compulsiones,
+fantasmagorías, hechizos, pautas y efectos de moral) si la plaga posee una
+puntuación de Inteligencia y una mente colectiva. Los conjuros o efectos que
+afectan a un área, tales como las armas deflagradoras y muchos conjuros de
+Evocación, infligen la mitad más de daño (+50%) a una plaga.
+Las plagas compuestas por criaturas Diminutas o Minúsculas pueden resultar afectadas por los vientos fuertes, tales como los creados por un conjuro de
+ráfaga de viento. A fin de determinar los efectos del viento sobre una plaga, considérala como una criatura del mismo tamaño de las que la constituyen (consulta
+“Vientos, en la Guía del Dungeon Master). Por ejemplo, una plaga de langostas
+(una plaga de criaturas Diminutas) puede ser dispersada por un viento severo.
+Los efectos del viento infligen 1d6 puntos de daño no letal por nivel de conjuro
+(o DG de la criatura que lo origina, en el supuesto de efectos tales como el
+torbellino de un elemental de aire). Una plaga que quede inconsciente como
+resultado de daño no letal resultará desorganizada y dispersada, y no se volverá
+a formar hasta que sus puntos de golpe excedan a su daño no letal.
+Ataque de enjambre: las criaturas con el subtipo 'plaga' no efectúan ataques
+cuerpo a cuerpo normales. En su lugar, infligen daño automático a cualquier
+criatura cuyo espacio esté ocupando al final de su movimiento, sin que se
+necesite una tirada de ataque. Los ataques de enjambre no se encuentran
+supeditados a una posibilidad de fallo por cobertura u ocultamiento. En los
+apartados de Ataque y Ataque completo del bloque de estadísticas de una
+plaga, no figura ningún bonificador de ataque, sino la palabra “enjambre. La
+cantidad de daño que inflige una plaga se basa en sus DG, como te mostramos
+acontinuación.
+DG de la plaga Daño base del ataque de enjambre
+Los ataques de una plaga no son mágicos salvo que se indique lo contrario
+en la descripción de la criatura. Por regla general, una reducción del daño
+suficiente para reducir el daño de un ataque de enjambre a O, ser incorporal, u
+otras aptitudes especiales proporcionan inmunidad a una criatura (o al menos
+resistencia) al daño de una plaga. Algunas plagas también poseen otros ataques
+especiales, tales como absorción de sangre, ácido o veneno, además del daño
+normal que infligen.
+Las plagas no amenazan a las criaturas que están en su casilla, y no efectúan
+ataques de oportunidad con su ataque de enjambre, Sin embargo, distraen alos
+enemigos cuyas casillas ocupen, tal y como describimos a continuación.
+Distracción (Ex): cualquier criatura viva vulnerable al ataque de una plaga que
+empiece su turno con una plaga en su casilla quedará mareada durante 1 turno;
+una salvación de Fortaleza (CD 10 + 1/2 de los DG de la plaga + modificador
+de Con de la plaga; la CD exacta figurará en la descripción de cada plaga) con
+éxito niega el efecto. La utilización de habilidades que impliquen paciencia y
+concentración requerirán una prueba de Concentración de CD 20,
+Subtipo reptiliano: estas criaturas son escamosas y, por regla general, de
+sangre fría. El subtipo 'reptiliano solamente se utiliza para describira un grupo
+de razas humanoides, no a todos los animales y monstruos que son reptiles
+verdaderos.
+Subtipo tanar'ri: muchos demonios pertenecen a la raza de ajenos malignos conocida como los tanarri.
+Rasgos: un tanarti posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+— Convocar (St): los tanarri poseen la aptitud de conyocara otros de su raza
+(la posibilidad de éxito y tipo de los tanarri convocados figuran en la descripción de cada monstruo).
+—- Inmunidad a la electricidad y al veneno.
+— Resistencia al ácido 10, al frío 10 y al fuego 10.
+—Telepatía.
+Subtipo tierra: habitualmente este subtipo es utilizado por ajenos y elementales con una conexión con el plano Elemental de la tierra. Por regla general las criaturas del subtipo “tierra poseen velocidad minadora, y la mayoría de
+ellas pueden excavar a través de la roca sólida.
+Subtipo trasgoide: las criaturas trasgoides son humanoides escurridizos
+que viven de la caza y de las incursiones, todas ellas hablan trasgo.
+Tamaño: las nueve categorías de tamaño son (en orden ascendente)
+Minúsculo, Diminuto, Menudo, Pequeño, Mediano, Grande, Enorme, Gargantuesco y Colosal. El tamaño de una criatura proporciona un modificador
+a su CA y al bonificador de ataque, a las pruebas de presa que intente y un
+modificador a las pruebas de Esconderse. La tabla 7-1: tamaños de las criaturas proporciona un listado de los atributos que se aplican a cada categoría de
+tamaño.
+Telepatía (Sb): una criatura con esta aptitud puede comunicarse de forma
+telepática con cualquier otra criatura dentro de un cierto alcance (que se especificará en la ficha de la criatura, habitualmente 100) que tenga un idioma.
+Es posible dirigirse a varias criaturas al mismo tiempo de forma telepática,
+aunque mantener una conversación telepática con más de una criatura al
+mismo tiempo es tan difícil como hablar y escuchar simultáneamente con
+varia gente a la vez.
+Algunas criaturas (como el pseudodragón) poseen una forma limitada de
+telepatía, mientras otras (como la formícida reina) poseen una versión más
+poderosa de la aptitud.
+Tesoro: éste apartado describe cuánta riqueza posee la criatura, (Consulta
+para más detalles sobre tesoro la Guía del Dungeon Master, de forma especial las
+tablas que van de la 3-5 a la 3-8). En la mayoría de los casos, las criaturas guardan
+sus objetos de valor en sus hogares o guaridas y no los transportan durante sus
+viajes. Las criaturas inteligentes que posean tesoros útiles y portátiles (como
+objetos mágicos) tenderán a llevarlos consigo y utilizarlos, dejando en casa los
+bienes voluminosos.

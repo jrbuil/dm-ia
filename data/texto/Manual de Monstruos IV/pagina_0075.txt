@@ -1,0 +1,114 @@
+Una bullente masa de pequeñas criaturas extrañas cubre el suelo,
+con miríadas de tentáculos erguidos como antenas. Carecen de ojos y
+sus cuerpos son poco más que mandíbulas ansiosas llenas de dientes,
+aunque se mueven directamente hacia vosotros.
+ENJAMBRE DESGARRAMÁGICOS VD 6
+Aberración Menuda (plaga) siempre CN
+Inic +4; Sentidos ciego, percibir magia 30”, sentido ciego 30';
+Escuchar +12
+Idiomas —
+Aura disipación
+CA 13, toque 16, desprevenido 14 (+2 tamaño, +4 Des, +2 natural)
+Resiste mitad de daño de perforantes y cortantes
+Inmune ataques de mirada, ilusiones, efectos visuales;
+inmunidades de plaga
+Debilidades vulnerabilidades de plaga
+C/C enjambre (2d6 más sangría mágica)
+Espacio 10'; Alcance 0'
+Atq base +7; Prs —
+Opciones de ataque distracción, sangría mágica
+Características Fue 4, Des 19, Con 12, Int 6, Sab 21, Car 15
+CE rasgos de plaga
+Dotes Rastrear, Sigiloso, Soltura con una aptitud (sangría
+mágica), Soltura con una habilidad (Escuchar)
+Habilidades Escuchar +12, Moverse sigilosamente +6,
+Supervivencia +6, Trepar +5
+Avance 11-19 DG; ver texto
+Percibir magia (Sb): un enjambre desgarramágicos detectará
+automáticamente las auras mágicas en un radio de 30', y sabrá su
+potencia y ubicación exacta. También podrá detectar criaturas que
+posean la capacidad para lanzar conjuros o aptitudes sortílegas.
+Aura de disipación (Sb): al final de cada turno del enjambre
+desgarramágicos, éste podrá realizar una prueba de
+disipación contra un conjuro o aptitud sortílega que esté
+en funcionamiento, elegida al azar, sobre cada criatura que
+ocupe su mismo espacio. Este poder funciona igual que el
+efecto de área del conjuro disipar magia, con la siguiente
+diferencia: el conjuro o aptitud sortílega disipado se elige al
+azar de entre aquellos activos en ese instante sobre la criatura
+afectada, en lugar de ser el de mayor NL. Esta aptitud no tiene
+ningún efecto sobre objetos mágicos permanentes.
+Por cada conjuro disipado por su aura, el enjambre obtendrá
+una cantidad de pg temporales igual a 2 x el nivel del conjuro.
+Estos pg temporales duran 24 horas, y permitirán al enjambre
+obtener un máximo de pg temporales igual a su total habitual.
+Un enjambre desgarramágicos que obtenga el máximo de pg
+temporales posibles (es decir, que duplique sus pg máximos
+habituales) y los mantenenga durante 24 horas completas,
+aumentará 1 DG al final de dicho periodo de tiempo, aumentando
+sus aptitudes de la forma habitual en una criatura avanzada.
+Sangría mágica (Sb): además de causar daño a las criaturas
+cuyo espacio esté ocupando, un enjambre desgarramágicos
+drenará su capacidad para lanzar conjuros o emplear aptitudes
+sortílegas, al alimentarse de sus energías arcanas.
+Al final de cada turno del enjambre, cada criatura que esté en
+su espacio deberá superar un TS de Voluntad (CD 19) o perder
+un conjuro preparado o espacio de conjuro del nivel más alto
+disponible. La CD del TS se basa en Carisma. Una criatura con una
+aptitud sortílega que falle su TS perderá uno de sus usos diarios de
+la aptitud de mayor nivel. Si la aptitud sortílega se puede emplear
+a voluntad, la criatura será incapaz de hacer uso de ella durante 1
+minuto. Si el objetivo no tiene conjuros preparados, no le quedan
+espacios de conjuro y ha gastado todos sus usos de todas sus
+aptitudes sortílegas, este efecto no le hará nada. Un enjambre
+desgarramágicos no puede elegir el conjuro a drenar; se determina
+al azar de entre aquellos de mayor nivel disponibles.
+Por cada conjuro, espacio de conjuro o aptitud sortílega
+drenado de esta forma, el enjambre obtendrá una cantidad de pg
+temporales igual a 5 x su nivel. Estos pg temporales funcionan
+igual que los descritos en su aptitud de aura de disipación.
+Distracción (Ex): Fortaleza CD 16, mareado 1 asalto. La CD del TS
+se basa en Constitución.
+Habilidades: los enjambres desgarramágicos poseen un +8 racial
+a sus pruebas de Trepar, y siempre pueden elegir 10 en ellas
+aunque estén apresurados o amenazados.
+Un enjambre desgarramágicos consiste en unos 300 horrores Menudos, que sólo desean alimentarse de la energía mágica. Estas criaturas
+son un peligro para los lanzadores de conjuros de cualquier tipo.
+ESTRATEGIAS Y TÁCTICAS
+Cuando detecte auras mágicas cercanas, el enjambre se moverá de
+inmediato hacia la más fuerte o el lanzador de conjuros de mayor
+nivel. Atacará sin descanso, ocupando el espacio de su objetivo y
+drenándole tanta energía mágica como pueda. Sólo se detendrá
+cuando sea destruido o la fuente mágica esté agotada.
+ENCUENTRO DE EJEMPLO
+Un enjambre desgarramágicos siempre actúa solo, aunque puede
+encontrarsejunto a otras criaturas inteligentes que lo empleen para
+protegerse de los lanzadores de conjuros enemigos. Varios enjambres pueden infestar la misma zona si quedan fuera de control y la
+reserva mágica local es abundante, pero no cooperarán entre sí.
+Individuo (NE 6): el mago solitario Edgar (N humano Mag 4)
+se ha convertido en un prisionero en su propia torre, desde que
+un enjambre desgarramágicos descubrió su hogar. Tras escapar de
+los asaltos iniciales del enjambre, Edgar se encerró en su laboratorio privado. Esta sala sin ventanas lo mantiene a salvo, pero sus
+existencias de comida y aire son limitadas. De vez en cuando abre
+de golpe la puerta y lanza contra el enjambre sus conjuros de rayo
+abrasador, pero no puede causarle bastante daño como para acabar
+con el enjambre de una vez por todas. El enjambre ha infestado
+A A A A
+CONOCIMIENTO SOBRE LOS ENJAMBRES
+DESGARRAMAÁGICOS
+Los personajes con rangos en Saber (dungeons) pueden aprender
+más cosas sobre los enjambres desgarramágicos. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo
+los de las CD inferiores. También se puede emplear Saber (arcano),
+pero en ese caso todas las CD aumentan 5 puntos.
+Saber (dungeons)
+CD Resultado
+10 Este es un enjambre desgarramágicos, una masa de
+aberraciones Menudas. Este resultado revela todos sus
+rasgos de aberración y plaga.
+16 Los enjambres desgarramágicos consumen energía mágica.
+21 Estas criaturas son una seria amenaza para las zonas de
+actividad mágica. Una vez han empezado a alimentarse, no
+se detendrán hasta haber consumido toda aura cercana.
+26  Losdesgarramágicos pueden haber sido creados para
+defenderse de la magia. Algunas criaturas los
+conservan para tal propósito.

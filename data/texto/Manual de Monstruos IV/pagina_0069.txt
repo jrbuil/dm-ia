@@ -1,0 +1,107 @@
+En la cultura drow, el asesinato es una forma común de ascenso
+o conservación del estatus. Las clérigas de Lolth, ansiosas por
+mantener sus elevados cargos, entrenan a un grupo de asesinas
+drow de élite. Las mejores de entre ellas reciben el título de aguijón de Lolth.
+La aguijón de Lolth descrita aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales, aumentos de
+característica por DG y bonificadores por equipo: Fue 12, Des15,
+Estrategias y tácticas
+El sigilo y la sorpresa son básicos en las tácticas de un aguijón de
+Lolth. Cuando acechan a su presa, se preparan ingiriendo su elixir
+de ocultación y su elixir de furtividad, lo que aumenta sus bonificadores de Esconderse y Moverse sigilosamente a +20.
+Un aguijón de Lolth tratará de realizar su primer ataque desde
+su escondite, lo que le permite emplear su impacto repentino
+sin tener que gastar un uso de la pisada fantasmal. Una vez haya
+empezado el combate, empleará su pisada fantasmal para seguir
+realizando impactos repentinos, desde una posición distinta cada
+asalto.
+Si su enemigo es poderoso y resiste su veneno, el aguijón de
+Lolth se retirará a cubierto de oscuridad o humo, cortesía de sus
+ahumaderas. Permanecerá por la zona el tiempo suficiente para
+comprobar si su objetivo sucumbe al efecto secundario de su
+veneno, y puede que vuelva a unirse al combate si alguno de sus
+enemigos queda inconsciente y se nivelan las fuerzas.
+En grupo, los aguijones emplean invisibilidad, humo y oscuridad para ocultar su verdadero número. La mitad de ellas atacará
+ala vez, mientras que las demás cubren sus armas con veneno. El
+grupo se irá alternando en estos papeles cada asalto.
+FRANCOTIRADOR OSCURO
+Un drow sujeta su arco listo para disparar, con el destello de un cazador
+avezado en sus ojos. Su capa hace que parezca fundirse con su entorno.
+Francotirador oscuro VD7
+Varón drow Btd* 6
+*Clase descrita en El aventurero completo
+Humanoide Mediano (elfo) CM
+Inic +6; Sentidos visión en la oscuridad 120”; Avistar +12,
+Escuchar +12
+Idiomas común, élfico, infracomún, lenguaje de los signos drow
+CA 19, toque 15, desprevenido 19; Esquiva, Movilidad, esquiva
+asombrosa (+5 Des, +4 armadura)
+inmune sueño
+Resiste evasión; RC 17
+Fort +4, Ref +10, Vol +3 (+5 contra conjuros y aptitudes
+sortílegas)
+Debilidad ceguera ante la luz
+Vel 40' (8 casillas); Disparo a la carrera, zancada perfecta
+C/C estoque de gran calidad +6 (1d6+1/18-20 más veneno)
+A distancia arco largo compuesto +1 +10 (1d8+2/x3)
+Atq base +4; Prs +5
+Opciones de ataque Disparo a quemarropa, hostigar (+2d6, +1
+CA), veneno (veneno drow, CD 13, inconsciente 1 minuto/
+inconsciente 2d4 horas)
+Equipo de combate 5 dosis de veneno drow
+Aptitudes sortílegas (NL 6):
+1/día: fuego feérico, luces danzantes, oscuridad
+Características Fue 13, Des 20, Con 12, Int 12, Sab 12, Car 10
+CE capaz de detectar puertas secretas u ocultas, empleo de
+venenos, encontrar trampas, fortaleza de combate +1,
+movimiento rápido, zancada perfecta
+Dotes Disparo a la carrera”, Disparo a quemarropa, Esquiva,
+Movilidad
+Habilidades Averiguar intenciones +6, Avistar +12, Buscar +12,
+Diplomacia +2, Equilibrio +16, Esconderse +19, Escuchar +12,
+Moverse sigilosamente +14, Piruetas +15, Saltar +12, Trepar +10
+Posesiones equipo de combate más camisote de mithril, arco
+largo compuesto +1 (bonif. +1 Fue) con 50 flechas, estoque de
+gran calidad, guantes de Destreza +2, capa élfica
+Ceguera ante la luz (Ex): como el aguijón de Lolth.
+Zancada perfecta (Ex): un francotirador oscuro ignora los
+penalizadores al movimiento de cualquier terreno que
+ralentice el paso. El aventurero completo.
+Hostigar (Ex): bonificador +2d6 a las tiradas de daño y +1 a la CA,
+en cualquier asalto en el que el francotirador oscuro se mueva
+al menos 10'. El aventurero completo.
+Fortaleza de combate (Ex): bonificador a las pruebas de iniciativa
+y TS de Fortaleza, mientras no lleve armadura o armadura
+ligera y transporte una carga como mucho ligera. El aventurero
+completo.
+Los francotiradores oscuros patrullan las cuevas y túneles cercanos a los asentamientos y puestos avanzados drow. Emplean
+su movilidad para hostigar a sus rivales, hasta que puedan llegar
+refuerzos más importantes.
+El francotirador descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales, aumentos de
+característica por DG y bonificadores por equipo: Fue 13, Des 15,
+Estrategias y tácticas
+Los francotiradores oscuros eligen escondites junto a las principales rutas de los reinos subterráneos. Se aprovecharán al máximo
+de su visión en la oscuridad superior, por lo que normalmente
+empezarán a lanzar flechas cuando sus enemigos estén incluso
+a 100' de distancia.
+En combate cerrado un francotirador se moverá sin cesar, para
+emplear Disparo a la carrera tras mover al menos 10' y obtener los
+beneficios de su aptitud de hostigar. Su habilidad de Piruetas también lo ayudará a la hora de separarse de los enemigos que logren
+acercarse al cuerpo a cuerpo. Su táctica favorita es la de esperar a
+que un objetivo se mueva a 30' o menos de distancia, para realizar
+un ataque a distancia contra él y luego retroceder; esto evita que
+sus rivales puedan hacerle más de un ataque por turno.
+Un francotirador oscuro emplea el terreno en beneficio propio
+y tratará de evitar ser cargado moviéndose por terreno que ralentice el movimiento. En grupo, los francotiradores oscuros se
+dispersan; si uno resulta atacado, los demás aún tendrán libertad
+de movimiento para atacar desde varios puntos.
+GUARDIA ARCANO
+Este humanoide se parece a un joven elfo con una mata de pelo blanco
+y piel como el ébano. Hace girar una cadena armada con desenfado
+en una de sus manos, mientras que con la otra empieza a realizar
+gestos arcanos.
+GUARDIA ARCANO VD 3
+Varón drow Gue 2/Mag 5
+Humanoide Mediano (elfo) NM
+Inic +7; Sentidos visión en la oscuridad 120”; Avistar +7, Escuchar +6
+Idiomas abisal, común, dracónico, élfico, infracomún, lenguaje de
+los signos drow

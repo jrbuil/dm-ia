@@ -1,0 +1,103 @@
+Combate
+Un licántropo en su forma humanoide (o de gigante) utiliza cualqu
+táctica o arma que sea favorita de otros de su especie, aunque tiende a
+ligeramente más agresivo. Un licántropo posee los sentidos de su for
+animal, incluyendo el olfato y su visión en la penumbra y tiene una fue
+empatía con los animales de su forma animal (y la aptitud de comunica
+con ellos). Un licántropo infectado herido en combate puede verse ab
+mado por la furia, provocando ello que cambie a su forma animal de for
+involuntaria.
+Un licántropo en forma animal lucha como el animal al que se paré
+aunque su mordisco es portador de la enfermedad de la licantropía.
+increíblemente astuto y fuerte, y posee una RD que a la que solamente
+sobreponen las armas plateadas.
+Finalmente, un licántropo nacido (o uno infectado que sea consciente de
+infección) puede asumir una forma híbrida que es una mezcla de sus fort
+humanoide y animal. Un híbrido posee manos y puede utilizar armas, pero t:
+bién puede atacar con sus dientes y garras. Un híbrido puede extender la lic
+tropía con su mordisco, y tiene la misma RD que posee en su forma animal.
+HOMBRE-JABALÍ
+Fornido y poderoso, este humanoide feroz está cubierto por un pelaje cor
+duro y posee colmillos como los de los jabalíes.
+Los hombres-jabalí en forma humanoide tienden a ser individuos fo
+dos, musculosos y de estatura media. Visten prendas sencillas que resul
+fáciles de quitar, arreglar o reemplazar.
+Combate
+En cualquier forma, los hombres-jabalí son tan feroces como los jaba
+normales. Cuando están en forma híbrida, luchan con un arma y su p
+groso ataque de cornada.
+Hombre-lobo, forma humana
+Humanoide Mediano
+(cambiaformas, humano)
+Iniciativa: 44
+Velocidad: 30' (6 casillas)
+CA: 17 (+2 natural, +4 camisote de mallas,
++1 escudo ligero), toque 10, desprevenido 17
+Ataque base/Presa:  +2/+3
+o ballesta ligera +2 a distancia (1d8/19-20)
+Ataque completo: espada larga +3 c/c (1d8+1/19-20)
+o ballesta ligera +2 a distancia (1d8/19-20)
+Espacio/Alcance: S/S
+Ataques especiales:  —
+Cualidades especiales: empatía con los lobos, forma alternativa,
+olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref +3, Vol +2
+Características: Fue 13, Des 11, Con 12,
+Habilidades: Avistar +1, Esconderse +1, Escuchar +1,
+Moverse sigilosamente +2, Supervivencia +2,
+Trato con animales +1
+Dotes: Iniciativa mejorada, Rastrear*, Sigiloso,
+Soltura con un arma (mordisco),
+Voluntad de hierro?
+Entorno: bosques templados
+Organización: solitario, pareja, manada (6-10)
+o comitiva (2-5 más 5-8 lobos)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: caótico maligno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +3
+Ferocidad (Ex): los hombres-jabalíes son combatientes tan tenaces,
+¡er que continuarán luchando sin sufrir penalizaciones aun cuando estén:
+ser incapacitados o moribundos. )
+ma Empatía con los jabalíes (Ex): esta criatura puede comunicarse con,
+rte los jabalíes y jabalíes terribles y posee un bonificador racial de +4 a las
+rse pruebas basadas en Carisma contra jabalíes y jabalíes terribles.
+ru- Forma alternativa (Sb): un hombre-jabalí puede asumir la forma de
+ma un jabalí o de un híbrido de humanoide y jabalí.
+Maldición de licantropía (Sb): cualquier humanoide o gigante.
+ce, alcanzado por un ataque de cornada de un hombre-jabalí en forma animal,
+Es o híbrida deberá tener éxito en una salvación de Fortaleza (CD15) o con-!
+se traerá la licantropía.
+su El hombre-jabalí que te presentamos aquí es un combatiente humano de 1%.
+nas nivel y licántropo nacido, que posee las puntuaciones de característica siguien-|
+im- tes, antes de los ajustes raciales: Fue 13, Des 11, Con 12, Int 10, Sab 9, Car 8,
+HOMBRE-LOBO
+Un pelaje gris y corto cubre a este humanoide macilento y feroz. Posee gamas
+afiladas y un hocico lobuno.
+Los hombres-lobo en forma humanoide carecen de rasgos distintivos,
+ni- Combate
+ten En forma de lobo, estas criaturas pueden derribar igual que hacen los lobos.
+normales, Por regla general, un hombre-lobo en forma híbrida efectúa ataques con armas naturales, aunque puede esgrimir un arma manulacrurada]
+y utilizar su mordisco como ataque natural secundario,
+íes Derribar (Ex): cuando el hombre-lobo en forma animal acierta con su
+eli- ataque de mordisco puede intentar derribar a su oponente como acción. j
+gratuita (modificador de +2 a la prueba) sin realizar ataque de toque ni ]
+Hombre-lobo, forma de lobo Hombre-lobo, forma híbrida
+Humanoide Mediano Humanoide Mediano
+(cambiaformas, humano) (cambiaformas, humano)
+S0' (10 casillas) 30' (6 casillas)
+desprevenido 14 desprevenido 14
+derribar, maldición de la licantropía maldición de la licantropía y
+empatía con los lobos, forma alternativa, empatía con los lobos, forma ]
+olfato, RD 10/plateada, visión alternativa, olfato, RD 10/plateada, visión
+en la penumbra en la penumbra
+Avistar +1, Esconderse +6, Escuchar +1, Avistar +1, Esconderse +6, Escuchar+1,
+Mov. sigilosamente +6, Supervivencia +2*, Mov. sigilosamente +6,
+Trato con animales +1 Supervivencia +2*, Trato con animales +1
+(igual que en forma humana) (igual que en forma humana)
+bosques templados bosques templados
+(igual que en forma humana) (igual que en forma humana)
+estándar estándar
+caótico maligno (siempre) caótico maligno (siempre)
+según clase de personaje según clase de personaje

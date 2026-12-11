@@ -1,0 +1,122 @@
+Aptitudes sortílegas: a voluntad: detectar el bien, detectar magia e invisibilidad (solamente a sí mismo); 1 al día: sugestión (CD 15). Estas aptitudes
+son como los conjuros lanzados por un lanzador de 62 nivel. La CD de la
+salvación utiliza el bonificador de Carisma.
+Una vez a la semana, el diablillo puede utilizar comunión para formular
+seis preguntas, Por lo demás, esta aptitud funciona como el conjuro lanzado por un lanzador de 12. nivel.
+Forma alternativa (Sb): los diablillos pueden adoptar otras formas a
+voluntad como acción estándar. Esta aptitud funciona como el conjuro de
+polimorfar lanzado sobre sí mismo por un lanzador de 12* nivel, exceptuando
+que el diablillo no recupera puntos de golpe por cambiar de forma y que cada
+diablillo en concreto sólo puede adoptar una o dos, de tamaño Mediano como
+máximo. Las formas más comunes incluyen: araña monstruosa, cuervo, jabalí
+y rata. Un diablillo en su forma alternativa pierde su ataque de veneno.
+Veneno (Ex): herida, salvación Fortaleza (CD 13); daño inicial 1d4
+Destreza; daño secundario 2d4 Destreza. La CD de la salvación utiliza el
+bonificador de Constitución e incluye un bonificador racial de +2.
+ERINIA
+Ajeno Mediano (baatezu, extraplanario, legal, maligno)
+Dados de golpe: 9d8+45 (85 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas), VI 50' (buena)
+CA: 23 (+5 Des, +8 natural), toque 15, desprevenida 18
+Ataque base/Presa: +9/+14
+Ataque: espada larga +14 c/c (1d8+5/19-20) o arco largo compuesto +1
+flamígero (bonificador +5 a Fue) +15 a distancia (1d8+6/x3 más 1d6
+fuego) o cuerda +14 a distancia (enmarañar)
+Ataque completo: espada larga +14/+9 c/c (1d8+5/19-20) o arco largo
+compuesto +1 flamígero (bonificador +5 a Fue) +15/+10 a distancia
+(1d8+6/x3 más 1d6 fuego) o cuerda +14 a distancia (enmarañar)
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, convocar baatezu, enmarañar
+Cualidades especiales: inmunidad al fuego y al veneno, RD 5/buena,
+RC 20, resistencia al ácido 10 y al frío 10, telepatía hasta 100”, ver en
+la oscuridad, visión verdadera, visión en la oscuridad hasta 100'
+Salvaciones: Fort +11, Ref +11, Vol +10
+Características: Fue 21, Des 21, Con 21, Int 14, Sab 18, Car 20
+Habilidades: Averiguar intenciones +16, Avistar +16, Buscar +14,
+Concentración +17, Diplomacia +7, Escapismo +17, Esconderse +17,
+Escuchar +16, Moverse sigilosamente +17, Saber (dos cualesquiera) +14,
+Supervivencia +4 (+6 a seguir rastros), Uso de cuerdas +5 (+7 con ataduras)
+Dotes: Disparo a bocajarro, Disparo a la cartera, Disparo preciso,
+Disparo rápido, Esquiva?*, Movilidad*
+Entorno: los nueve infiernos de Baator
+Organización: solitaria
+Valor de desafío: 8
+Tesoro: estándar, más cuerda y arco largo compuesto +1 flamígero
+(bonificador +5 a Fue)
+Alineamiento: legal maligno (siempre)
+Ayance: 10-18 DG (Mediana)
+Ajuste de nivel: +7
+Una mujer hermosa y feroz, con un aspecto escultural y una piel sin mácula, aguarda
+en las cercanías. Tiene grandes alas emplumadas y unos ojos rojizos y fulgurantes.
+Empuña una espada larga y lleva colgado a su espalda un arco de un rojo brillante.
+Los rumores del inframundo cuentan que las primeras erinias fueron
+ángeles que cayeron desde sus excelsas alturas debido a alguna tentación o
+fechoría. Ahora, los cielos de los Nueve infiernos están infestados por sus
+descendientes. Las erinias prestan servicio a los diablos poderosos como
+exploradoras, servidoras e incluso concubinas. Al contrario que otros diablos, estas criaturas parecen atractivas a los humanos, por su apariencia de
+mujeres u hombres muy hermosos. No dudan en sacar ventaja del hecho de
+ser confundidos con los celestiales que dice la leyenda fueron tiempo atrás.
+Una erinia mide cerca de 6' de alto y pesa unas 150 lb.
+Estas criaturas hablan celestial, dracónico e infernal.
+Combate |
+Las erinias prefieren combatir a distancia. Utilizan su aptitud de hechizar
+monstruo para distraer y desorganizar a sus oponentes, y luego lanzan:
+lluvias de flechas desde las alturas. |
+Las armas naturales de una erinia, así como cualquier arma que
+esgrima, se consideran como de alineamiento legal y maligno para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: azote sacrílego (CD 19), hechizar monstruo
+(CD 19), imagen menor (CD 17), y teleportar mayor (solamente a sí misma y hasta
+50 lb. de objetos). Estas aptitudes son como los conjuros lanzados por un lanzador de 12' nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Convocar baatezu (St): una vez al día, una erinia puede intentar convocar
+a 2d10 lémures o 1d4 diablos barbados con un 50% de posibilidades de
+éxito. Esta aptitud es equivalente a un conjuro de 3" nivel. |
+Enmarañar (Ex): cada erinia porta una fuerte cuerda de unos 50' de
+longitud que puede enmarañar a oponentes de cualquier tamaño como un
+conjuro de animar una cuerda lanzado por un lanzador de 16. nivel. Un
+erinia puede lanzar esta cuerda hasta 30' sin sufrir ningún penalizador de
+distancia. Habitualmente, una erinia enmaraña a un enemigo, lo levanta
+en el aire y lo deja caer desde una gran altura.
+Visión verdadera (Sb): las erinias utilizan de forma continua su visión
+verdadera, como el conjuro lanzado por un lanzador de 14" nivel.
+FELINO DEL INFIERNO (BEZEKITRA)
+Ajeno Grande (extraplanario, legal, maligno)
+Dados de golpe: 8d8+24 (60 pg)
+Iniciativa: +9
+Velocidad: 40' (8 casillas)
+CA: 21 (1 tamaño, +5 Des, +7 natural), toque 14, desprevenido 16
+Ataque base/Presa: +8/+18
+Ataque completo: 2 garras +13 c/c (1d8+6) y mordisco +8 c/c (2d843) |
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento 1d8+3
+Cualidades especiales: invisible a la luz, olfato, RD 5/buena, RC 19, ]
+resist. al fuego 10, telepatía hasta 100, visión en la oscuridad hasta 100
+Salvaciones: Fort +9, Ref +11, Vol +8
+Características: Fue 23, Des 21, Con 17, Int 10, Sab 14, Car 10
+Habilidades: Avistar +13, Equilibrio +16, Esconderse +13, Escuchar
++17, Moverse sigilosamente +20, Nadar +17, Saltar +21, Trepar +17
+Dotes: Esquiva, Iniciativa mejorada, Rastrear
+Entorno: los nueve infiernos de Baator
+Organización: solitario, pareja o manada sedentaria (6-10)
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: legal maligno (siempre)
+Avance: 9-10 DG (Grande); 11-24 DG (Enorme)
+Ajuste de nivel: —
+Silenciosamente, con empuje y movimientos airosos, una criatura emerge en
+el camino delante de ti. Tiene la forma de un león enorme, pero su figura está
+hecha de luz cegadora y chispas ardientes, como si todo su cuerpo estuviera
+hecho de energía en vez de ser de carne y huesos.
+Estos feroces diablos felinos, también llamados bezekiras, se mueven práct
+camente en silencio, buscando siempre alguna oportunidad de hacer el mil
+Disfrutan preparando emboscadas y otras formas de vencer con astucia a sus
+enemigos. Si bien su apariencia podría sugerir que es incorporal, un felino del
+infierno tiene un cuerpo sólido y puede ser dañado por ataques físicos. |
+Estas criaturas utilizan una telepatía natural para comunicarse con los
+de su especie y con aquellos a los que encuentran. Un felino del infierno!
+mide 9 de largo y pesa cerca de 900 lb.
+Combate
+El felino del infierno sabe defenderse en combate gracias a sus garras
+afiladas y peligrosos colmillos. Prefiere saltar sobre sus oponentes, igual
+que los leones.

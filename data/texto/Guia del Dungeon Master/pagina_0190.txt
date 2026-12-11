@@ -1,0 +1,98 @@
+TABLA 6-12: EL GUARDIA NEGRO
+Ataque Salv. Salv. Salv.
+Nivel base Fort Ref Vol Especial
+1 +1 +2 0 0 Aura de maldad, detectar el bien, emp
+FA +2 +3 0 0 Bendición oscura, castigar al bien 1/d
+32 +3 +3 +] +1 Aura de desesperación, comandar mu
+5% +5 +4 +1 +1 Castigar al bien 2/día, siervo infernal
+10; +10 +7 +3 +3 Ataque furtivo +3d6, Castigar al bien :
+Prerrequisitos Conjuros: un
+Para convertirse en guardia negro, un personaje ha de reunir las siguien- mitado de conji
+tes características: personaje ha de
+Alineamiento: cualquiera maligno.
+Ataque base: +6. ! >
+Habilidades: Esconderse 5 rangos, Saber (re- e
+ligión) 2 rangos. : ns : les de
+Dotes: Ataque poderoso, Hendedura, ] , contra ellos es 1
+Romper arma mejorado. e 7 o y dia negro. Cuan
+Especial: el personaje ' h concre
+debe contactar pacíficamente n
+con un ajeno maligno, convocado por él mismo o por algún otro.
+Habilidades de clase
+Las habilidades de esta del guardia negro (y la característica clave de cada una)
+son: Artesanía (Int), Concentración (Con),
+Diplomacia (Car), Esconderse (Des), Intimidar
+(Car), Montar (Des), Oficio (Sab), Saber (xel
+gión) (Int), Sanar (Sab) y Trato con animales!
+(Sab). Consulta el capítulo 4 del Manual:
+del jugador para las descripciones de las
+habilidades. 4
+Puntos de habilidad en cada ni- vel: 2 + modificador de Int.
+Rasgos de clase
+Estos son los rasgos de la clase de
+prestigio guardia negro,
+Competencia con armas y armaduras; los guardias negros son
+competentes con todas las armas sencillas y marciales, todos los tipos
+¡de armaduras y los
+escudos.
+Aura de maldad *
+(Ex): el poder del aura
+de maldad de un guardia negro (consulta el
+conjuro detectar el mal) es
+igual a su nivel de clase más
+su nivel de clérigo, si tiene.
+Detectar el bien (St): a voluntad, el guardia E NS A 2.
+negro puede emplear detectar el bien como PTMI A (qa:
+aptitud sortílega, duplicando el efectos del e, z
+¡conjuro del mismo nombre, adquiere la apti
+Empleo de venenos: los guardias negros están entrenados en el em- vientes (consul:
+|pleo de venenos y. nunca corren el riesgo de envenenarse accidental- molo haría un :
+mente cuando lo aplican a sus armas. | Ataque furt
+Bendición oscura (Sb): un guardia negro aplica su modificador de de pícaro del m:
+Carisma (si es positivo) como bonificador en todos sus TS. niveles a partir:
+Conjuros diarios
+eo de venenos 0 == L Sa,
+iertos vivientes 1 0 = =
+guardia negro posee la aptitud de lanzar un número liiros divinos. Para lanzar un conjuro de guardia negro, el
+tener una puntuación de Sabiduría de al menos.10 + el
+nivel del conjuro, de modo que un guardia
+27. negro con una Sabiduría de 10 0 menor no
+puede lanzar estos sortilegios. Los conjuros adicionaguardia negro se basan. en la Sabiduría y la CD de los TS
+0 + nivel de conjuro + modificador de Sabiduría del guardo un guardia negro gana O conjuros diarios de un nivel
+to. (por ejemplo, los conjuros de 1 nivel de un guardia
+egro, también, de 1." nivel) sólo ganará los conjuros adicionales que le otorgue su puntuación de Sabiduría para
+ese nivel. La lista de conjuros de un guardia negro aparece más adelante. El personaje tiene acceso.a cual-.
+quier conjuro de la lista y puede escoger libremente |
+cuál de ellos preparar, igual que un clérigo, Los
+guardias negros preparan y lanzan sus conjuros;
+del mismo modo que lo hace un clérigo (aun-:
+que no pueden lanzar espontáneamente.
+conjuros de curar ni de infligir),
+Castigar al bien (Sb): una vez al día,
+un guardia negro de 2* nivel o superior
+puede intentar castigar al bien con un ataque
+normal en cuerpo a cuerpo, añadiendo su módificador de Carisma (en caso de ser positivo)
+a su tirada de ataque e infligiendo 1 punto
+de daño adicional por nivel de clase. Por
+ejemplo, un guardia negro de 9* nivel, armado con una espada larga infligiría 1d8+9
+puntos de daño, más cualquier bonificador
+adicional por Fuerza elevada o efectos
+mágicos que pueda aplicarse. Si el
+guardia negro castiga por accidente
+auna criatura que no sea buena,
+esta aptitud no surtirá efecto, pero se habrá consumido uno de los
+usos para ese día.
+En 5; nivel, y también en 10”,
+un guardia negro podrá castigar al
+bien una vez más al día.
+Aura de desesperación (Sb): a
+partir de 3." nivel, el guardia negro
+irradia una aura malévola que proyoca
+en los enemigos situados a 10' de él, un penalizador de moral de 2 en todos los TS,
+Comandar muertos vivientes
+(Sb); cuando un guardia negro alcanza 3." nivel,
+tud sobrenatural de comandar y reprender muertos via el Manual del jugador), Comanda muertos vivientes co-!
+lérigo 2 niveles inferior.
+ivo: esta aptitud, adquirida en 4' nivel, esigual a la aptitud
+¡smo nombre. El daño adicional se eleva en +1d6 cada tres
+de 4> (72 y 10)). Si un guardia negro cuenta con un bonifi-

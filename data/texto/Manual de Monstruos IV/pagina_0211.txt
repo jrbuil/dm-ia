@@ -1,0 +1,113 @@
+Estas criaturas no pueden usar la acción de correr a la vez que
+trepan. Una criatura con esta modalidad de movimiento conservará su bonificador de Destreza a la CA (si lo tiene) mientras
+trepa, y sus rivales no obtendrán ningún bonificador especial a
+sus ataques contra ella.
+Volar (VI): una criatura con una velocidad de vuelo podrá
+desplazarse a través del aire a la velocidad indicada, siempre
+que no lleve más de una carga ligera; consulta Carga transportable, página 161 Mdj (ten en cuenta que llevar una armadura
+intermedia no tiene por qué significar llevar una carga intermedia). Todas las velocidades de vuelo incluyen una nota entre
+paréntesis que indica su tipo de maniobrabilidad, descritos a
+continuación.
+— Perfecta: la criatura puede llevar a cabo casi cualquier
+maniobra aérea que desee. Se moverá por el aire igual de bien
+que un humano sobre terreno llano.
+— Buena: la criatura es muy ágil en el aire (como una mosca o
+un colibrí), pero no puede cambiar de dirección tan fácilmente
+como las que poseen maniobrabilidad perfecta.
+— Regular: la criatura puede volar tan hábilmente como un
+pájaro pequeño.
+— Mala: la criatura puede volar igual de bien que un pájaro
+de gran tamaño.
+— Torpe: la criatura apenas puede maniobrar.
+Una criatura voladora puede realizar ataques en picado. Funcionan igual que una carga, pero la criatura en picado ha de
+desplazarse un mínimo de 30”. Sólo podrá atacar con las garras o
+zarpas, pero estas infligirán doble daño. Estas criaturas pueden
+usar la acción de correr mientras vuelan, siempre y cuando se
+desplacen en línea recta.
+Para más información al respecto, consulta Movimiento aéreo
+táctico”, en la página 20 de la GDM.
+Nivel efectivo de personaje (NEP): esta cifra representa la
+potencia global de una criatura, comparada con un personaje del
+Manual del jugador. Una criatura con un NEP 10 es el equivalente
+aproximado a un personaje de nivel 10. El NEP de una criatura
+es la suma de sus DG (incluidos sus niveles de clase) y su ajuste
+de nivel. Por ejemplo, un incursor de la progenie negra tiene 8
+DG y un ajuste de nivel de +3. Por lo tanto, sería el equivalente
+de un personaje de nivel 11.
+Olfato (Ex): esta aptitud permite a una criatura detectar a
+individuos que se estén aproximando, descubrir husmeando a
+enemigos ocultos y rastrear mediante su sentido del olfato. Las
+criaturas con esta aptitud pueden identificar olores familiares
+igual que los humanos reconocen lugares conocidos. La criatura
+podrá detectar a sus rivales por medio del olfato en un radio de
+30". Con el viento a favor, el alcance aumentará a 60' con el viento
+en contra, quedará reducido a 15. Los olores fuertes, como el
+humo o los desperdicios putrefactos, podrán detectarse al doble
+de dichas distancias. Los olores abrumadores, como el hedor
+fétido de una mofeta o el tufo de un saurión, podrán detectarse
+al triple de distancia normal.
+Cuando una criatura detecta un olor, no será consciente de la
+posición exacta de la que proviene: sólo le quedará patente su
+presencia dentro del alcance de la aptitud. La criatura podrá
+usar una acción de movimiento para averiguar la dirección de
+la que proviene. Si se mueve a 5' o menos de la fuente del olor,
+podrá determinar su posición.
+Una criatura con esta aptitud y la dote Rastrear podrá
+seguir rastros por medio de su olfato, realizando una prueba
+de Sabiduría (o Supervivencia) para localizarlos o seguirlos.
+La CD típica de un rastro reciente es 10 (sin importar el tipo
+de superficie impregnada por el olor). La CD aumentará o
+disminuirá dependiendo de lo intenso que sea el olor de su
+presa, la cantidad de criaturas perseguidas y la antigiiedad
+del rastro. La CD aumentará en 2 puntos por cada hora que el
+rastro se haya “enfriado”. Por lo demás, esta aptitud sigue las
+mismas reglas que la dote Rastrear. Las criaturas que rastreen
+mediante el olfato ignorarán los efectos adversos producidos
+por las condiciones de la superficie por la que se muevan o la
+mala visibilidad.
+Parálisis (Ex o Sb): un ataque de parálisis inmoviliza a una
+víctima. Las criaturas paralizadas no pueden moverse, hablar
+o realizar ninguna acción física. La víctima permanece en el
+mismo lugar, inmóvil e indefensa. La parálisis afecta al cuerpo
+y, por regla general, la víctima podrá resistirse mediante un TS
+de Fortaleza (la CD figurará en la descripción de la aptitud). Al
+contrario que inmovilizar persona u otros efectos parecidos, un
+efecto de parálisis no permite una nueva salvación cada asalto.
+Una criatura alada que esté volando cuando resulte paralizada
+no podrá batir sus alas y caerá. Una criatura nadadora no podrá
+seguir nadando y podría ahogarse.
+Pérdida de puntuación de característica (Sb): algunos ataques reducen la puntuación de una o más características de la
+víctima. Esta pérdida puede ser temporal (daño de característica)
+o permanente (consunción de característica).
+Daño de característica: este ataque daña la puntuación de característica de un rival. La descripción de la criatura indicará la
+característica concreta y la cantidad de daño. Si un ataque que
+cause daño de característica es crítico, causará el doble del daño
+indicado (si el daño se expresa como una tirada de dado, tira el
+doble de dados). El daño de característica se cura a un ritmo de
+1 punto por día por cada característica afectada.
+Consunción de característica: este efecto reduce permanentemente la puntuación de característica de un rival vivo mediante
+un ataque en cuerpo a cuerpo. La descripción de la criatura indicará la característica concreta y la cantidad de daño. Si un ataque
+que cause daño de característica es crítico, causará el doble del
+daño indicado (si el daño se expresa como una tirada de dado,
+tira el doble de dados). A menos que se especifique lo contrario
+en su descripción, una criatura que consuma una característica
+de un enemigo obtendrá 5 pg temporales (10 pg mediante un
+golpe crítico) sin importar la cantidad exacta de puntos reducidos. Los pg temporales obtenidos de esta forma duran 1 hora.
+Algunos ataques de consunción de energía permiten un
+TS de Fortaleza (CD 10 + 1/2 de los DG raciales del atacante +
+modificador de Car del atacante; la CD exacta se indicará en la
+descripción de la criatura). Si no se menciona TS, no se permite
+ninguno.
+Pisotear (Ex): como acción de asalto completo, la criatura con
+esta aptitud especial puede moverse hasta el doble de su velocidad y, literalmente, atropellar a cualquier rival que tenga, como
+máximo, una categoría de tamaño inferior a la suya. Lo único
+que debe hacer la criatura es pasar sobre los enemigos que se
+encuentren en su camino; cualquier criatura cuyo espacio sea
+cubierto por completo por el de la criatura en movimiento
+sufrirá los efectos de esta aptitud.
+Si el espacio de un objetivo es mayor de 5” de lado, sólo se
+considerará pisoteado si la criatura que efectúa el ataque puede
+pasar sobre todas las casillas que ocupe. Si la criatura que pisotea pasa sólo por parte del espacio ocupado por su objetivo, éste
+podrá realizar un ataque de oportunidad contra ella con un
+penalizador -4. Una criatura que esté pisoteando y termine de
+forma accidental su movimiento en un espacio ilegal, tendrá que

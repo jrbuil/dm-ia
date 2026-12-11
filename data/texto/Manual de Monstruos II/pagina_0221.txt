@@ -1,0 +1,97 @@
+Veneno (Ex): un escorpiónido inocula su veneno (salvación
+de Fortaleza CD 17) con cada ataque de aguijón que logra. El da
+ñoinicial y el secundario es de 1d4 puntos de daño de Destreza
+Aptitudes sortílegas: 1/día—imagen mayor, 2/día—imagen
+múltiple. Nivel de lanzador 10:; salvación CD 12 + nivel del conjuro.
+Pisotear (Ex): como acción estandar durante su turno, en cada
+asalto, un escorpiónido puede pisotear a los oponentes, que sean al
+e menos de una categoría de tamaño inferior a la suya. Este ataque in-
+15. flige 1d8+6 puntos de daño contundente. Un oponente pisoteado
+el puede intentar, bien un ataque de oportunidad con un penalizador de
+53) 4,0 una salvación de Reflejos (CD 20) para sufrir la mitad del daño.
+to  JCIEDAD DE LOS ESCORPIONIDOS
+OS Losescorpiónidos son nómadas que viven de forma austera y que
+el setrasladan con frecuencia. Llevan sus pertenencias consigo y
+si uilizan tiendas para resguardarse
+“48 Las compañías y las patrullas están compuestas por individuos jó-
+>S: venes que cazan o exploran, a la fuerza. Las tribus de escorpiónidos
+o. suelen incluir a individuos más experimentados y menos reempla
+tables Los escorpionidos sobreviven gracias a una com binación de
+ciza, saqueo y asalto. En ocasiones, realizan trueques con las criatu-
+-n rs lo suficientemente fuertes como para resistir sus ataques.
+a PERSONAJES ESCORPIONIDOS
+a. la clase predilecta del escorpiónido es la de explorador, aunque
+e11 una minoría prefiere la de bárbaro. Los escorpiónidos raramente se
+.s convierten en druidas, ya que antes prefieren ser clérigos. No se ha
+q confirmado la existencia de escorpiónidos hechiceros
+e El nivel de personaje efectivo (NEP) de un escorpiónido es
+3 igual a su nivel de clase +16. Por lo tanto, un explorador escorpió
+a nido de 1." nivel, tiene un NEP de 17, lo que equivale a un persoi- naje de 17 nivel.
+Bestia Grande
+Iniciativa: +1
+natural ), toque 10,
+desprevenido 26
+Ataques: cornada +18 c/c y 2
+pezuñas +13, c/c ,o mordisco
+Daño: cornada 1d8+8,
+pezuña 1d4+4, mordisco
+Frente/Alcance: 5 x 10/5
+Ataques especiales:
+pisotear 2d6+12, colmillos
+vorpalinos
+Cualidades especiales: visión
+en la oscuridad 60, RD 20/ +3,
+curación rápida 10, visión en la penumbra, olor, RE 21
+Salvaciones: Fort +12, Ref+10, Vol +7
+Características: Fue 27, Des 13, Con 17, Int 2, Sab 14, Car 9
+Habilidades: Escuchar +8, Avistar 47, Supervivencia +6
+Terreno/Clima: bosques o montañas templados o cálidos
+Organización: solitario
+Valor de desafío: 10
+Tesoro: ninguno
+Alineamiento: neutral (siempre) pa
+Avance: 16-30 DG(Grande); 31-45 DG (Enorme) A
+Este enorme jabalí nene un pelaje negro y brillante, señalado con
+Pp gro +
+cientos de antiguas cicatrices. Sus 0J0s de aspecto salvaj eeinyectados 5
+en sangre y sus colmillos, que miden más de tres pies de largo, son bri E
+llantes como el mármol pulido y más afilados que muchas espadas :
+COMBATE E
+Un jabalí de cuchillas ataca sin provocación ni aviso alguno a los in- p
+trusos que se adentran en su territorio, Cuando ataca a más de un =
+objetivo, pisotea a uno y ataca al otro con sus colmillos y sus paras E
+delanteras. La criatura es muy rápida para su tamaño y el grosor de E
+su piel le permite protegerse contra los ataques. Los jabalíes de cu- E
+chillas son conocidos por haberse recuperado de heridas, aparente E
+mente mortales, rastrear a quien se las provocó y buscar venganza. E
+Pisotear (Ex): como acción estándar durante su turno en cada asal :
+to, un jabalí de cuchillas puede pisotear a los oponentes que sean al E
+menos una categoría de tamaño inferior a la suya. Este ataque inflige El
+2d6+12 puntos de daño contundente. Un oponente pisoteado puede E
+intentar o bien un ataque de oportunidad con un penalizador de -4, 0 E
+una salvación de Reflejos (CD 25) para sufrir la mitad del daño. p
+Colmillos vorpalinos (Ex): cuando el jabalí logra un golpe crítico e
+contra una criatura, que sea hasta de una categoría mayor que la suya, el E
+ataque de cornada del jabali corta la cabeza del oponente (si es que po- E
+see una). Aunque algunas criaturas (tales como los gólem y los muertos E
+vivientes que no sean vampiros) no se vean dañadas por perder la cabe- z
+7a, este ataque sí resulta mortal para la mayoría de las criaturas. E
+Curación rápida (Ex): un ja 2
+balí de cuchillas recupe. E
+ra los puntos de golpe El
+E perdidos, a un ritmo 3
+de 10 por asalto: La cura- .
+ción rápida no restablece los E
+puntos de golpe perdidos
+por la inanición, sed, o
+Mp, asfixia y tampoco le
+permite al jabalí u
+que lege rre oen
+samble los miem
+bros perdidos
+Olfato (Ex): Un Jabalí
+de cuchillas puede detecrar a los enemigos
+que se aproximan 0 se es
+conden, rastreandolos
+lle
+con el olfato.

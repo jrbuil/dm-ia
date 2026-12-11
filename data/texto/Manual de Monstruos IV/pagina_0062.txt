@@ -1,0 +1,116 @@
+Una criatura fantasmal, demoníaca e insustancial, os mira de reojo
+con una sonrisa casi lasciva. Aunque su forma es humanoide, sus
+rasgos están muy distorsionados. Su frente cae a pico sobre sus ojos y
+su larga barbilla sobresale hacia adelante con prominencia. Su carne
+es de un color verde moteado.
+DEMONIO SUSURRANTE VD9
+Ajeno Mediano (caótico, extraplanario, incorporal, maligno)
+siempre CM
+Inic +5; Sentidos visión en la oscuridad 60'; Avistar +14, Escuchar +14
+Aura susurros enloquecedores (60', CD 21)
+Idiomas abisal, celestial, dracónico; telepatía 60'
+CA 20, toque 20, desprevenido 15; Esquiva, Movilidad (+5 Des, +5
+desvío)
+Probabilidad de fallo 50% (incorporal)
+pg 90 (12 DG); RD 5/hierro frío o bueno
+Inmune confusión, daño o consunción de Sab, electricidad,
+hipnotismo, locura, veneno
+Resiste ácido, frío y fuego 10
+Vel volar 40' (8 casillas) (perfecta); Ataque en vuelo
+C/C 2 toques incorporales +17 cada uno (2d6/19-20)
+Espacio 5'; Alcance 5'
+Atq base +12; Prs -
+Opciones de ataque golpe alineado (caótico, maligno)
+Características Fue —, Des 20, Con 16, Int 10, Sab 5, Car 20
+CE crear engendro, locura, rasgos de incorporal
+Dotes Alerta, Ataque en vuelo, Crítico mejorado (toque
+incorporal), Esquiva, Movilidad
+Habilidades Averiguar intenciones +12, Avistar +14, Diplomacia
++9, Disfrazarse +5 (+7 actuando), Engañar +20, Esconderse
++20, Escuchar +14, Intimidar +22, Saber (religión) +15, Saber
+(los Planos) +15
+Avance 13-24 DG (Mediano)
+Susurros enloquecedores (Sb): cualquier criatura viva en un
+radio de 60' de un demonio susurrante escuchará sus
+insoportables susurros telepáticos, por lo que deberá superar
+un TS de Voluntad contra CD 21 o quedar confusa durante 1
+asalto. Cuando tires el dado de porcentaje para determinar
+las acciones de una criatura confusa por esta causa, con
+un resultado de 51 o más la criatura se causará daño
+automáticamente a sí misma, en lugar del resultado normal
+de la confusión; el daño sufrido será igual al que cause el arma
+que esté empuñando en cuerpo a cuerpo o su arma natural
+principal (lo que sea mayor). Una criatura que supere su TS
+de Voluntad no podrá verse afectada por la aura del mismo
+demonio susurrante durante 1 asalto. Se trata de un efecto
+enajenador de compulsión. La CD del TS se basa en el Carisma.
+Esta aptitud no permite al demonio susurrante ejercer ningún
+control mental sobre su víctima, y por lo tanto el conjuro
+protección contra el mal no sirve de nada contra sus efectos.
+Los demonios son inmunes a los susurros enloquecedores de
+un demonio susurrante.
+Crear engendro (Sb): una criatura viva que se mate a sí misma
+en un radio de 60' del demonio susurrante, se alzará 1
+asalto después como un alip bajo su control. Un demonio
+susurrante puede controlar hasta 9 alip creados por él. Los
+alip creados después del noveno se alzarán como criaturas
+independientes y libres de su control.
+Locura (Ex): los demonios susurrantes emplean su modificador
+de Carisma en sus TS de Voluntad, en lugar del de Sabiduría.
+También son inmunes a los efectos de confusión y locura.
+Además, cualquiera que trate de lanzar un efecto o aptitud
+de detección, control mental o telepatía sobre una de estas
+criaturas entrará en contacto con su mente torturada, por lo
+que sufrirá 1d4 puntos de daño de Sabiduría.
+Malvados y locos hasta el tuétano, los demonios susurrantes gozan
+viendo a otras criaturas quitarse la vida antes sus ojos y después
+esclavizar sus almas condenadas. Los susurros enloquecedores
+telepáticos del demonio pueden obligar al héroe más duro a automutilarse, y su mero toque puede desgarrar carne y hueso.
+Estrategias y tácticas
+Un demonio susurrante suele viajar con un grupo de alip bajo
+su control. Los alip siempre van en vanguardia, balbuceando sin
+cesar y fascinando a las criaturas con las que se encuentran para
+que no escapen. Contra enemigos que no sean afectados por sus
+balbuceos, los alip recibirán órdenes de drenar sus puntuaciones
+de Sabiduría, lo que reducirá sus posibilidades de resistirse a los
+susurros enloquecedores. Entonces el demonio los atacará con sus
+toques incorporales, con la esperanza de que un enemigo confuso
+termine por quitarse la vida él mismo.
+“Prefiero enfrentarme a un bálor”
+—Señor Páramoventoso, tras perder asu hijo
+frente a un demonio susurrante
+Encuentros de ejemplo
+Los demonios susurrantes siempre tratarán de arrastrar a sus
+rivales a la locura y la autodestrucción. Estos demonios suelen
+ir acompañados por alip, pero también se podrían asociar otros
+muertos vivientes con estos infernales dementes. La inmunidad
+de los muertos vivientes alos susurros enloquecedores del demonio los convierte en aliados poderosos. Los demás demonios, sobre
+todo los tanarri, tienden a evitar a los demonios susurrantes,
+aunque podrían aliarse con ellos para alguna meta concreta.
+Expedición esclavista (NE 10): un demonio susurrante,
+acompañado por cuatro alip, busca más víctimas que transformar
+en alip.
+Es tu funeral (NE 14): un liche loco (liche humano mago 11;
+MM, página 180) ha empleado un conjuro de ligadura de los Planos
+CONOCIMIENTO SOBRE LOS DEMONIOS
+SUSURRANTES
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los demonios susurrantes. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+19 Un demonio susurrante es un tipo de demonio, que
+puede dañarte mediante un simple toque. Estas
+criaturas son incorporales, pero no muertos vivientes.
+Este resultado revela todos sus rasgos de ajeno.
+24 Un demonio susurrante emite un aura de susurros
+telepáticos enloquecedores. Quienes sucumben a ellos
+suelen automutilarse.
+29 Las armas de hierro frío y buenas son lo mejor para
+dañar a un demonio susurrante, pero si no son mágicas,
+atravesarán sin más a esta criatura incorporal.
+34  Losalip suelen acompañar a los demonios
+susurrantes. Estas criaturas son las almas de aquellos
+que se suicidaron a causa de la influencia de los
+susurros del demonio.

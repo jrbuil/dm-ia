@@ -1,0 +1,93 @@
+Terror chillón pentacéfalo
+Aberración Mediana (extraplanar
+Iniciativa: +8
+Velocidad: V1 40' (buena) (8 casillas)
+CA: 21 (natural +7, Destreza +4), toque 14,
+desprevenido 17
+Ataque base/Presa: +11/+12
+Ataque: 5 mordiscos +16 c/c (1d6+1 más vener
+Ataque completo: 5 mordiscos +16 c/c (1d6+1 más vener
+Frente/Alcance: 5/5
+Ataques especiales: abalanzarse, beso, chillido, veneno
+Cualidades especiales: curación rápida 5, visión en la oscurid
+Tiros de salvación: Fort +9, Ref +11, Vol +12
+Características: Fue 13, Des 18, Con 15,
+Habilidades: Avistar +14, Escuchar +5, Esconderse -
+Moverse sigilosamente +6,
+Dotes: Gran fortaleza, Iniciativa mejorada,
+Reflejos de combate”, Reflejos rápidos
+Soltura con un arma (mordisco),
+Sutileza con un arma,
+Voluntad de hierro
+Entorno: las Profundidades tarterianas de Cárce
+Organización: solitario, agrupamiento (2-5) o turba (6
+Valor de desafío: 10
+Tesoro: no
+Alineamiento: siempre neutral maligno
+Avance: 16-19 DG (Mediano); 20-30 DG (Grand
+Ajuste de nivel: por la luz del sol, incluso un conjuro luz del día puede retrasar la
+muerte, pero revertir la transformación requiere un conjuro de
+quitar enfermedad o un efecto similar. La CD de la salvación se
+basa en la Constitución que incluye un bonificador racial +4.
+Veneno (Ex): herida, Fortaleza CD 19 o serincapaz de curar el
+daño del mordisco del terror chillón de manera natural o mágica.
+Un conjuro de neutralizar veneno o curar anula este efecto, mientras que lentificar veneno permite la curación mágica. La CD de la
+salvación se basa en la Constitución.
+Abalanzarse (Ex): si un terror chillón se mueve o carga
+contra un enemigo en un asalto, sigue pudiendo realizar un
+ataque completo con todas sus cabezas sin penalización alguna.
+Chillido (Ex): como una acción de asalto completo, un terror
+chillón puede abrir sus bocas distendidas y emitir un terrible
+sonido. Cualquiera a menos de 60' (excepto otros terrores chillones
+y vargouilles) que escuchen este chillido y puedan ver claramente
+a la criatura, deben realizar un TS de Fortaleza CD 24 o quedarán
+paralizados de miedo durante 2d4 asaltos o hasta que el monstruo
+ataque al objetivo, se mueva fuera del alcance o bloquee la línea
+de visión que el objetivo tiene con el terror chillón. Una criatura
+paralizada es susceptible al beso del terror chillón (ver texto). Una
+criatura que realice su salvación con éxito no puede ser afectada de
+nuevo por el mismo terror chillón durante 24 horas. El chillido es
+un efecto de miedo enajenador. La CD de la salvación se basa en la
+Constitución que incluye un bonificador racial +1 por cada una de
+sus cabezas (si un terror chillón gana o pierde cabezas, la CD de la
+salvación cambiar de manera acorde).
+Habilidades: un terror chillón tiene un bonificador racial
++2 a las pruebas de Avistar y Escuchar, gracias a sus múltiples
+Terror chillón decacéfalo
+ia) Aberración Grande (extraplanaria)
+V1 40' (buena) (8 casillas) E
+24 (tamaño -1, natural +12, Destreza +3), toque 12,
+desprevenido 21
+abalanzarse, beso, chillido, veneno
+ad 60' curación rápida 10, visión en la oscuridad 60' ;
+7, Avistar +21, Escuchar +7, Esconderse +2,
+Moverse sigilosamente +5
+Ataque natural mejorado (mordisco), Gran fortaleza,
+Iniciativa mejorada, Reflejos de combate”,
+Reflejos rápidos, Soltura con un arma (mordisco),
+Alerta, Voluntad de hierro
+ri las Profundidades tarterianas de Cárceri
+-11) solitario
+siempre neutral maligno
+cabezas (este bonificador quedará anulado si la criatura queda
+reducida a una sola cabeza).
+HORROR DECACÉFALO
+Afortunadamente extremadamente raros, los horrores decacéfalos solitarios han sido avistados por viajeros planarios. Un horror
+decacéfalo tiene una envergadura de alas de 16' y pesa 1.600 lb.
+Combate
+Un terror decacéfalo tiene una serie de ataques de mordisco
+especialmente desagradable, pero sus tácticas de combate son
+idénticas a las de los terrores chillones pentacéfalos.
+Beso (Sb): la CD de la salvación contra el ataque de beso de un
+terror decacéfalo es 28.
+Veneno (Ex): la CD de la salvación contra el ataque de veneno
+de un terror decacéfalo es 24.
+Chillido (Ex): la CD de la salvación contra el ataque de chillidos de un terror decacéfalo es 34, incluyendo un bonificador
+racial +1 por cada una de sus 10 cabezas.
+LOS TERRORES CHILLONES
+EN EBERRON
+Para crear estos horrores inenarrables, los azotamentes capturaron
+vargouilles e hidras de Eberron y las deformaron en una única especie en su plano natal de Xoriat. A continuación, los terrores chillones fueron liberados de vuelta en el sistema ecológico de Eberron.
+Los terrores chillones se pueden encontrar en las oscuras cavernas
+de Khyber, normalmente acompañados por turbas de vargouilles
+sicofantes deseosos de sufrir una transformación similar.

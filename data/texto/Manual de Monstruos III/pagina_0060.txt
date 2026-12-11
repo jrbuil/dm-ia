@@ -1,0 +1,97 @@
+LOS ESCUPIDORES ENGAÑOSOS
+COMO COMPANEROS ANIMALES
+Un druida de 1: nivel puede seleccionar un dinosaurio escupidor engañoso como compañero animal.
+LOS DINOSAURIOS EN EBERRON
+El mundo de Eberron nunca soportó una edad de hielo y, por
+consiguiente, los dinosaurios siguen constituyendo una parte
+vital de la ecología del planeta. En continentes civilizados
+como Khorvaire y Sarlona, los dinosaurios de tamaño Grande o
+menor son utilizados como ganado o monturas, mientras que los
+dinosaurios más grandes sobreviven solamente en zonas remotas o en cautividad. Dinosaurios de todos los tamaños vagan
+libremente por el continente salvaje de XerYdrik, mientras que
+en Argonnessen son una fuente de comida para los dragones
+o sirven como montura a las tribus bárbaras adoradoras de los
+dragones.
+DINOSAURIO
+Animal Grande
+Iniciativa: +0
+Velocidad: 40' (8 casillas), Ec 20'
+CA: 19 (natural +10, tamaño +1), toque 9, desprevenido 19
+Ataque base/Presa: +6/+16
+Ataque: mordisco +11 c/c (1d8+9 más 1d6 ácido o Carga
+poderosa 1d8+9 más 2d6 más 1d6 ácido)
+Ataque completo: mordisco +11 c/c (1d8+9 más 1d6 ácido)
+Frente/Alcance: 10/5
+Ataques especiales: chorro de sangre
+Cualidades especiales: piel con púas, sangre cáustica, visión
+en la penumbra
+Tiros de salvación: Fort +11, Ref +6, Vol +3
+Características: Fue 22, Des 11, Con 21, Int 2, Sab 10, Car 9
+Habilidades: Avistar +8, Escuchar +2, Esconderse +2*
+Dotes: Alerta, Carga poderosa”, Dureza (3)
+Entorno: desiertos templados
+Organización: solitario, pareja o rebaño (5-8)
+Valor de desafío: 6
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 10-18 DG (Grande); 19-27 DG (Enorme)
+Ajuste de nivel: —
+Este cuadrúpedo está recubierto con una gruesa piel de púas. Dos
+cuernos enormes brotan hacia atrás de su gigantesca cabeza.
+Los golpeadores sangrientos se alimentan de vegetación e
+insectos grandes, a menudo excavando para esconderse ante sus
+depredadores y sus presas.
+Un golpeador sangriento mide unos 14' de largo y pesa unas
+COMBATE
+Un golpeador sangriento es el epítome de las defensas naturales
+resistentes. Gruesas placas con púas cubren todo su cuerpo,
+proporcionándole una excelente armadura natural y púas protectoras capaces de dañar a cualquier criatura que se aventure
+a atacarle. Las criaturas que le atacan son rociadas con la sangre
+cáustica del dinosaurio, proporcionándole una disuasión adicional. Además, la criatura tiene un ataque poco común, ya
+que segrega sangre ácida por sus ojos. Habitualmente utiliza el
+chorro de sangre como medida defensiva cuando se enfrenta
+contra enemigos persistentes.
+Chorro de sangre (Ex): cada 1d4 asaltos, un golpeador sangriento puede proyectar una línea de 30' con su sangre ácida
+como una acción estándar. Cualquiera dentro del área sufre 2d6
+puntos de daño por ácido (Reflejos CD 19 mitad). La CD de la
+salvación se basa en la Constitución.
+Sangre cáustica (Ex): cualquier criatura que ataque con
+éxito a un golpeador sangriento con un arma cuerpo a cuerpo
+o un arma natural, sufre 1d6 puntos de daño debido a la sangre
+ácida de este. Las armas con alcance excepcional, como la lanza
+larga, no exponen a sus usuarios al peligro de la sangre cáustica.
+Piel con púas (Ex): la gruesa piel de un golpeador sangriento posee púas defensivas. Cualquier criatura que ataque
+con éxito a un golpeador sangriento con un arma cuerpo a
+cuerpo o un arma natural, sufre 1d8+6 puntos de daño perforante y cortante por las púas. Las armas con alcance excepcional, como la lanza larga, no exponen a sus usuarios al peligro
+de la sangre cáustica.
+Habilidades: *los golpeadores sangrientos consiguen un
+bonificador racial +4 a las pruebas de Esconderse cuando se
+entierran. Acechan justo bajo la superficie del suelo y sólo exponen sus ojos y la parte superior de la cabeza.
+LOS GOLPEADORES SANGRIENTOS
+COMO MONTURAS
+En los lugares donde los dinosaurios son utilizados como monturas, los golpeadores sangrientos son muy apreciados por sus
+capacidades defensivas. Los entrenadores y los jinetes deben
+tener gran cuidado cuando trabajan con estas criaturas debido
+a que su piel con púas y sus capacidades defensivas constituyen
+un desafío adicional.
+Cuando intentan enseñar a un golpeador sangriento a llevar
+un jinete o a realizar tareas, el entrenador toma precauciones
+adicionales (incrementando el tiempo de entrenamiento un
+50%) o utiliza el tiempo habitual (recibiendo un penalizador
+circunstancial de -4 a todas sus pruebas de Trato con animales
+para enseñarle, montarle o entrenarle).
+Montar un golpeador sangriento también es un desafío.
+Todas las pruebas de Montar se realizan con una penalización
+circunstancial de -4. Además, un jinete requiere una silla de
+montar exótica especialmente fabricada. Si alguno es lo suficientemente estúpido como para montar a pelo a la criatura o
+sin una silla adecuada especialmente para este animal, sufre
+1d8+6 puntos de daño cortante y perforante por las púas de
+la piel cuando se monte y cada vez que haya que realizar una
+prueba de Montar.
+Capacidad de carga: una carga ligera para un golpeador sangriento es hasta 520 1b.; una carga media, 521-1.040 lb. y una carga
+LOS GOLPEADORES SANGRIENTOS
+COMO COMPANEROS ANIMALES
+Los druidas de 102 nivel o mayor pueden elegir como compañero
+animal a un golpeador sangriento. Aplica al druida un ajuste de
+nivel —9 a efectos de determinar las características y aptitudes
+especiales del compañero.

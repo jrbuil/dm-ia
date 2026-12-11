@@ -1,0 +1,111 @@
+——CAMINANTE DE LA FURIA
+Fata Grande
+Iniciativa: +11
+Velocidad: 50' (10 casillas)
+CA: 28 (natural +6, tamaño —1, Destreza +7, armadura +6), toque
+16, desprevenido 21
+Ataque base/Presa: +11/+19
+Ataque: cadena armada +5 +22 c/c (2d6+11) o garra +17 c/c
+Ataque completo: cadena armada +5 +22/+17/+12 c/c (2d6+11)
+Frente/Alcance: 10/10' (cadena armada hasta 10”)
+Ataques especiales: aptitudes sortílegas, controlar conjuros
+vivientes, inducir frenesí sangriento, nube de armas
+Cualidades especiales: armadura insertada, curación rápida
+5, RC 26, RD 10/hierro frío, repeler proyectiles, visión en la
+penumbra
+Tiros de salvación: Fort +13, Ref +20, Vol +15
+Características: Fue 19, Des 25, Con 19, Int 10, Sab 14, Car 24
+Habilidades: Averiguar intenciones +27, Avistar +27,
+Diplomacia +9, Esconderse +28, Escuchar +27, Moverse
+sigilosamente +32, Saltar +37
+Dotes: Apresurar aptitud sortílega (barrera de cuchillas),
+Apresurar aptitud sortílega (muro de fuego), Gran fortaleza,
+Iniciativa mejorada, Potencial aptitud sortílega (muro de
+fuego), Potencial aptitud sortílega (barrera de cuchillas),
+Reflejos de combate, Sutileza con un arma
+Entorno: llanuras templadas
+Organización: solitario o grupo (1 más 1d3 conjuros
+vivientes)
+Valor de desafío: 14
+Tesoro: estándar
+Alineamiento: siempre neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+Esta criatura alta parece a la vez esbelta y mortal. Su cuerpo,
+habitualmente humanoide, tiene las piernas y los brazos delgados y sus rasgos se encuentran ocultos por una armadura de
+metal muy ajustada. Los movimientos de la criatura son gráciles
+y seguros, aunque también son bruscos y furiosos. Espadas,
+hachas y otras armas afiladas flotan alrededor de la criatura en
+una densa nube. Estas armas parecen extremadamente afiladas,
+pero ninguna se acerca lo suficiente la criatura como para que
+ésta corra riesgo de golpearse a sí misma.
+Los caminantes de la furia personifican las fuerzas naturales
+de la guerra y el combate de la misma manera que una ninfa
+personifica la belleza de la naturaleza o una dríada personifica
+el corazón de su árbol. Estas mortales fatas surgen de un paisaje
+desgarrado y azotado por la guerra y son la respuesta de la naturaleza a los estragos que causan esas batallas. El caminante de la
+furia, también conocido como la fata desgarrada por la guerra,
+existe para perpetuar el combate, volviendo a los hombres y a las
+bestias unos contra otros. Los caminantes de la furia, dementes
+para cualquiera excepto para las fuerzas de la naturaleza, buscan
+acabar con todas las guerras a través de la aniquilación de todo
+aquel que sea capaz de hacer la guerra.
+Como espíritus de una tierra desgarrada por la guerra, los
+caminantes de la furia a veces emergen de los sitios donde han
+tenido lugar grandes batallas. Los caminantes de la furia parecen relacionados de alguna manera con los conjuros vivientes o
+con su creación y tienen una habilidad innata para controlarlos
+y darles órdenes. Es habitual encontrar a un caminante de
+la furia con uno o más conjuros vivientes como guardianes,
+aunque tales relaciones parecen basadas más en el instinto que
+en la razón.
+Los caminantes de la furia tienen una piel gris elaro, una
+constitución generalmente humanoide y unos delicados rasgos
+élficos. Muy pocos ven su rostro, distorsionado por la sed de
+sangre, ya que está cubierto de la cabeza a los pies por una armadura ajustada de metal. El rasgo más extraño de un caminante de
+la furia es la nube de armas que gira a su alrededor en una órbita
+cerrada. Cualquiera que se acerque a la criatura corre el riesgo de
+dañarse con esas armas voladoras. Un caminante de la furia mide
+15 de alto y pesa 500 lb.
+COMBATE
+Los caminantes de la furia personifican el combate feroz, aunque
+prefieren llevar el conflicto a otros en lugar de enzarzarse ellos
+en combate. Un caminante de la furia utiliza sus poderosas
+aptitudes sobrenaturales para volver a un enemigo contra otro.
+Entonces utiliza sus aptitudes sortílegas para dividir el campo
+de batalla a su gusto, aislando a pequeños grupos enemigos y
+moviéndose para destruirlos.
+Controlar conjuros vivientes (Sb): un caminante de la furia
+reprende y comanda conjuros vivientes de la misma manera que
+los clérigos malignos reprenden y comandan muertos vivientes.
+Un caminante de la furia puede utilizar esta actitud un número
+de veces al día igual a 3+bonificador de Carisma (10 veces diarias
+para un caminante de la furia típico). Un caminante de la furia
+reprende y comanda conjuros vivientes como un clérigo de un
+nivel igual a la mitad de sus DG.
+Armadura insertada (Ex): un caminante de la furia lleva
+una armadura que ha saqueado de incontables campos de batalla. Esta armadura proporciona una protección significativa en
+combate, pero no impone un bonificador máximo de Destreza,
+no penaliza la armadura, ni el movimiento y no tiene fallo arcano
+de conjuros. Otras criaturas, incluso otros caminantes de la furia,
+no pueden llevar la armadura de un caminante de la furia determinado.
+Inducir frenesí sangriento (Sb): cualquier criatura que se
+acerque a 10' de un caminante de la furia debe realizar un TS
+de Voluntad CD 28 o entrará en un frenesí asesino enajenador.
+Cualquier criatura que falle su TS gana un bonificador +2 a
+la Fuerza y recibe una penalización -2 a su CA. Las criaturas
+afectadas son incapaces de distinguir entre amigo y enemigo
+y deben atacar cuerpo a cuerpo a la criatura que tengan más
+acerca cada asalto (utilizando un ataque completo si es posible, o
+cargando si es apropiado). Una criatura afectada es incoherente,
+no puede hablar, lanzar conjuros o comunicarse de cualquier otra
+manera mientras dure el efecto. Permanece en frenesí durante
+un número de asaltos igual a 10 - su bonificador de Sabiduría
+(mínimo 1 asalto), incluso si el caminante de la furia está muerto
+O ya no está presente.
+Esta es una aptitud enajenadora. La CD de la salvación se basa
+en el Carisma.
+Repeler proyectiles (Sb): en cualquier momento en que se
+lance un arma arrojadiza o de proyectiles contra un caminante
+de la furia, el arma retorna y puede golpear al que la lanzó. El
+atacante compara su tirada de ataque contra su propia CA, como
+si se hubiese atacado a si mismo.

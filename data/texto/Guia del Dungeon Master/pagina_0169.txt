@@ -1,0 +1,106 @@
+RASGOS PLANARIOS
+Diseñar un plano es como diseñar cualquier otro paisaje, aunque la mayoría de los planos son más fantásticos y extraños que los bosques, montañas, y llanuras que pueblan el plano Material. Podrías incluir terreno
+exótico, vastos dungeons, poderosas fortalezas, o ciudades repletas de ex- |.
+traños habitantes. Además de estos elementos, puede que quieras esta- |
+¡blecer rasgos planarios: reglas que definan cómo funciona un plano en]
+¡términos generales. j
+Los planos de la cosmología de la Gran rueda de D8D tienen rasgos pla- |
+¿narios que explican cómo se mueven, luchan y lanzan conjuros los perso- |
+¡najes. El plano Elemental del fuego, por ejemplo, tiene un rasgo de predo- |
+'minio de fuego, lo cual significa que la propia sustancia del plano inflige
+3d10 puntos de daño por fuego cada asalto a las criaturas que haya presentes
+en el plano. El plano Astral tiene el rasgo de gravedad direccional subjetiva,
+porlo que las criaturas que hay. en el plano deciden por sí mismas hacía dónde debe empujarles la gravedad. El Limbo tiene el rasgo de fuertemente ca-
+¡Ótico, por lo que los personajes no.caóticos son penalizados allí.
+Cuando diseñes un plano de tu propia cosmología, elige los rasgos des- |
+|critos para los planos de la Gran rueda (págs. 147 a 150) oinvéntate los tu-
+¡yos propios. Puedes mezclar y ajustar los rasgos de los distintos planos si |
+quieres. Por ejemplo, podrías crear un plano llamado la Forja del cielo que
+tenga predominio de fuego y alineamiento bueno.
+Los rasgos planarios suelen aplicarse al plano en conjunto, pero un
+plano es un lugar muy grande. Puede haber en su interior lugares en concreto donde las reglas sean diferentes, sea por causas naturales, interferencia de las deidades o por ser lugares mágicos.
+Un plano suele tener rasgos que describen su gravedad, la naturaleza
+¡del tiempo en él, su tamaño y su forma, su naturaleza mórfica (lo fácil que
+les cambiar allí la realidad), su alineamiento, su tipo elemental o de ener-
+| gía, y los efectos inusuales de la magia que tienen lugar en el plano. No
+obstante, ésta no es una lista exhaustiva; diseña los rasgos planarios que
+| necesites para hacer que el plano que crees funcione como tú quieres.
+Rasgos adicionales
+Aquí hay algunos rasgos planarios que no se usan en la cosmología de D8zD
+pero que podrían servir de puntos de partida para los planos que diseñes.
+Gravedad baja: la gravedad en este plano es menos intensa que en el plano
+Material. Como resultado, las criaturas pueden cargar con más peso, aunque ,
+sus movimientos tenderán a ser algo torpes. Los personajes en planos con |
+baja gravedad sufrirán un penalizador de circunstancia de -2 en sus tiradas |
+de ataque y en las pruebas de Equilibrio, Montar, Nadar y Piruetas. Todos los
+objetos pesan la mitad. El alcance de las armas se duplica y los personajes ganan un bonificador de circunstancia de +2 en sus pruebas de Trepar y Saltar.
+La Fuerza y la Destreza no cambian como consecuencia de una gravedad baja, pero lo que puedes hacer con ellas sí. Estas ventajas se aplican
+tanto alos viajeros de otros planos como a los nativos.
+Los personajes que tengan una caída en gravedad baja sufren 1d4 puntos de daño por cada 10' de caída hasta un máximo de 20d4.
+Para un plano en concreto puedes reducir aún más la gravedad do-
+¡blando o triplicando los efectos.
+Tiempo fluctuante: en algunos planos el tiempo puede fluir más rápida
+o más lentamente. Puedes viajar a. otro plano, estarte allí durante un año
+y cuando vuelvas al plano Material ver que sólo han pasado seis segundos. Aunque para el viajero, sus objetos, los conjuros y los efectos que le
+afecten ha pasado un año, todo lo que hay en el plano Material sólo ha
+envejecido unos segundos.
+Cuando diseñes cómo funciona el tiempo en planos con tiempo fluctuante debes poner primero la relación del plano Material seguida por la
+del plano con la que se compara. Por ejemplo: tenemos el caso de 1 asalto
+¡=1 año, Por cada año que pasa que pasa en el otro plano, pasa un asalto (6
+¡segundos).en el plano Material.
+Los listos y. los poco escrupulosos pueden abusar de los planos que tienen tiempo fluctuante. La habilidad de estar en un tiempo más rápido pa-
+'ra poder curarse y recuperar conjuros es una gran arma contra los oponentes. Estarás de vuelta completamente recuperado antes de que tus
+enemigos vean que te has ido. Por otro lado, lanzar a los oponentes a un.
+plano con tiempo más lento les mantendrá fuera de combate durante va- |
+rios años y hará que su vuelta sea un problema que deban afrontar las ge- j
+neraciones futuras. PIES |
+Tiempo errático: en algunos planos el tiempo se frena o se acelera (al
+lazar) de manera que quien está en él gana o pierde tiempo a medida que
+[se mueve entre ellos. Por cada plano con tiempo errático debes crear una
+¡tabla en la que se pueda determinar el transcurso del tiempo. La siguiente tabla se muestra a modo de ejemplo:
+4 Tiempo en el. Tiempo en el plano,
+1 de plano Material con tiempo errático _ ]
+¿Deberás definir cada cuánto cambia (según el estándar del plano Mate- ,
+rial) el rasgo del tiempo en un plano de este tipo y por lo tanto se debe ti-,
+¿rar de nuevo en la tabla. Para los habitantes de este plano, el tiempo
+transcurre de forma normal y los cambios en este rasgo no se notan de,
+manera alguna. PA = A
+Finito: estos planos tienen fronteras y límites. Estos pueden ser, a su
+vez, frontera con otros planos, o finitos como el borde del mundo o una ,
+gran muralla. Los semiplanos siempre son finit ¿Cay
+Autocontenido: los bordes de estos planos se superponen sobre sí,
+mismos llevando al viajero al otro lado del mapa, Una esfera es un |
+¡ejemplo de un plano finito autocontenido. También pueden ser cubos, |
+toroides o planos llanos que, cuando un viajero llega a un borde, le te- |
+leportan automáticamente al borde opuesto. Algunos semiplanos son ,
+de este tipo. em / a
+Estático: estos planos no cambian. Los visitantes no pueden afectar j
+nia los habitantes del plano ni a sus objetos. Los conjuros que puedan;
+afectar a las cosas en el plano no lo hacen a no ser que se suprima o se
+cambie este rasgo. Es similar al efecto de lanzar un detener el tiempo, pero es más difícil todavía que pueda afectar a criaturas u objetos. De todas maneras, los conjuros lanzados antes de entrar en el plano siguen
+teniendo efecto.
+Inteligente: este tipo de plano actúa según su propia inteligencia. Los
+viajeros verán que estos planos cambian de aspecto como resultado de lo
+_que el plano siente hacia ellos. El plano se puede convertir en un lugar
+más o menos hospitalario dependiendo de su reacción ante ellos.
+Rasgos de alineamiento; el porqué de que un plano desarrolle un rasgo
+de alineamiento es una situación parecida a la del huevo y la gallina. ¿Qué
+fue primero? Ciertos planos tienen una tendencia hacia un alineamiento
+de manera que las criaturas de ese alineamiento tienden a asentarse en él.
+De esta manera el plano se siente mucho más predispuesto hacia ese alineamiento, y así de forma cíclica. Este punto no tiene por qué ser cierto
+en los “planos de las deidades” que tú puedas crear.
+Un plano con un alineamiento fuertemente neutral está en oposición
+al bien, al mal, a la ley y al caos. Estos planos están más preocupados por |
+el equilibrio de los alineamientos que por la aceptación de otros puntos
+de vista. Los planos fuertemente neutrales aplican un penalizador de circunstancia de 2 a todo el que no sea neutral. El penalizador se aplica dos
+veces (una por legal/caótico y otra por bueno/maligno), y por lo tanto las
+criaturas neutrales buenas, neutrales malignas, legales neutrales y caóticas neutrales reciben un penalizador de -2 mientras que las legales bue- |
+nas, caóticas buenas, caóticas malignas y legales malignas sufren un pe- |
+nalizador de 4. Al E |
+Magia muerta: estos planos no tienen magia. Un plano con magia]
+¡muerta funciona (en todos sus aspectos) como el conjuro campo antima- |
+gia. Los conjuros de adivinación no detectan a los sujetos que están den- |.
+¡tro de un plano con magia muerta y los lanzadores de conjuros no pue- |
+¡den usar el conjuro teleportar ni para entrar ni para salir de él. La única
+lexcepción a la regla de la “no magia” son los portales planarios perma-
+¡nentes, que seguirán funcionando de forma normal.

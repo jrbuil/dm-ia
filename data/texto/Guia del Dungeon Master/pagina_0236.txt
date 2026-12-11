@@ -1,0 +1,98 @@
++ Alterar el propio aspecto (1 carga)
+* Intermitencia (1 carga)
+« Polimorfarse (2 cargas)
+« Polimorfar funesto (2 cargas) AE YAA _
++ Desintegrar (3 cargas) — +
+Transmutación fuerte. _NL13. Fabricar bastón, retirada. expeditiva, alte-.
+par el propio aspecto, intermitencia, polimorfarse, po preci funesto, desintegrar...
+Vida: hecho de gruesa madera de roble y y.con contera de oro, este bas-+
+lenperme el uso de los siguientes conjuros:... 1" rl.
+¡* Sanar (1 carga) En 1
+pela (5 cargas)
+—Conjuración moderada. NL 14. Fabricar bastón, sanar, resurrección. Pre-
+CETROS
+¿Son objetos que tienen; poderes mágicos ú únicos y no suelen tener cargas.
+¡Cualquiera puede 1 utilizar un cetro,
+| ; Jos cetros pesan aproximadamente 5 lb. Su
+¡medir de 2 a 3' de largo y normalmente están hechos de hierro o de algún
+otro metal (muchos, tal como se indica en su descripción, pueden usarse |.
+como mazas ligeras o clavas debido a su recia construcción). Estos robustos objetos tienen 9 de CA, 10 puntos de golpe, una dureza de 10 y una
+CD para romper de 27.
+Activación: los detalles relativos a la forma de uso del cetro varían de un ob-
+¿jeto a otro. Consulta las descripciones individuales para conocer los detalles.
+Generación aleatoria: para generar cetros aleatoriamente, tira en la
+Libla 719: cetros, a AAN
+| Cualidades especiales: tira un d%. Un resultado.de 01 indica que el.
+¡cetro es inteligente, un resultado de 02-31 indica que algo (un diseño, ins- |
+¡cripción, etc.) da una pista de su función y de 32-100 indica que no tiene
+[ninguna cualidad especial. Los objetos inteligentes tienen aptitudes adi-
+¡cionales y, algunas veces, también poderes extraordinarios y finalidades
+lespeciales. Utiliza la tabla 7-30: Inteligencia, Sabiduría, Carisma y capa-
+Icidades de un objeto, tal como se indica, si el cetro es inteligente, Los cetros con cargas nunca pueden serinteligentes.
+Descripciones de los cetros s En
+Aunque por regla general los cetros son rectos, sus disposicio jtudes son tan variados como la magia. Los cetros más frecuentes aparecen descritos a continuación. — S A
+Absorción: este cetro actúacomo un imán, atrayendo conjuros oaptitudes |
+sortílegas hacia su interior. La magia absorbida debe provenir de un conjuro
+con un solo objetivo-o de un rayo dirigido al personaje que posea el cetro o a
+suequipo. El cetro anula los efectos del sortilegio y almacena su potencial hasta que el portador libera esta energía en forma de conjuros propios. Puede detectar el nivel del sortilegio en el mismo momento en que el cetro absorbe la
+¿energía del conjuro. La absorción no requiere ninguna acción por parte del
+usuario si éste lo está sujetando con la mano.en ese instante.
+| Debería llevarse una cuenta del total de los niveles de conjuros absorbidos
+¡(y utilizados). Por ejemplo, un cetro que absorbe un conjuro de 6; nivel y un
+conjuro de 3." nivel tiene un total de 9 niveles de conjuros absorbidos. El portador del cetro puede utilizar la. energía de conjuros capturada para lanzar
+cualquier sortilegio que haya preparado, sin gastarlo. Las únicas restricciones
+son que la energía en niveles de conjuro almacenados en el cetro debe ser
+igual o superior al nivel del conjuro que el portador quiere lanzar, que cualquier componente material requerido para el conjuro esté presente, y que el
+cetro esté en su mano cuando conjure, Continuando con el ejemplo anterior,
+el portador del cetro puede usarlos 9 niveles de conjuro absorbidos para lan-
+¿zar un sortilegio de nivel 9,0:uno de nivel $ yuno de nivel 4 o 9 conjuros de
+¡nivel 1 y así sucesivamente, Para lanzadores. como los bardos.o hechiceros .
+|que.no preparan conjuros, la energía del cetro puede ser utilizada para lanzar |
+Jeclgiin: sortilegio del nivel o niveles apropiados que conozcan,
+1 El cetro de absorción absorbe un máximo de 50 niveles de conjuro y des- |
+¡pués sólo podrá ir descargando el potencial que le vaya quedando, El ce- |
+tro no puede serrecargado, El portador sabe la absorción potencial quele |
+queda y la cantidad de energía absorbida que puede utilizar. +
+TABLA 7-19; CETROS
+Intermedio Mayor Cetros Precio de mercado |
+01-07 —= Metamágico, ampliación, menor 3.000 po |
+08-14 = Metamágico, prolongación, menor 3.000 po 1
+4 15-21 — Metamágico, silencio, menor 3.000 po
+j 29-35 = Metamágico, potenciación, menor 9.000 po
+36-42 = Detección de metales y minerales 10.500 po
+58-61 07-08 Metamágico, prolongación 11.000 po /
+80-83 — Metamágico, maximización, menor 14.000 po :
+! = 26-30 Detección de enemigos 23.500 po,
+DU 31-36 Metamágico, ampliación, mayor 24.500 po ,
+po 37-42 Metamágico, prolongación, mayor 24.500 po
+= 43-48 Metamágico, silencio, mayor 24.500 po
+= 65-69 Truenos y relámpagos 33.000 po
+100 70-73 Metamágico, apresuración, menor 35.000 po
+— 85-86 _Metamágico, maximización : 54,000 po;
+— 93-94 Metamágico, potenciación, mayor 73.000 po
+= 95-96 Metamágico, apresuración 75.000 po
+= 99 Metamágico, maximización 121.500 po
+— 100 Metamágico, apresuración, mayor 170.000 po
+Un ejemplo más específico: Jozan el clérigo utiliza un cetro de absorción
+nuevo para negar el efecto de un conjuro de sugestión lanzado sobre él porun
+hechicero. El cetro tiene ahora 3 niveles de conjuro absorbidos y puede absorber 47 más. Jozan puede lanzar cualquier sortilegio de 1:', 2? ó 3: nivel
+que haya preparado, sin perder esa preparación, utilizando el potencial almacenado en el cetro. Vamos a suponer que lanza inmovilizar persona sobre
+el hechicero que le había atacado. Este conjuro es de 2* nivel para él, por lo
+que el cetro aún mantiene un nivel de conjuro de potencial, puede absorber
+47 más y. ha empleado dos niveles de conjuro de forma permanente.
+Para determinar el potencial de absorción restante en un cetro recién encontrado, tira un d% y divide el resultado por 2. Luego tira otro d%: con resultado de
+71-100, la mitad de los niveles absorbidos por el cetro aún están almacenados
+dentro de él. Por ejemplo, si la primera tirada determina que el cetro aún tiene
+34 niveles de potencial de absorción, significa que el cetro ha absorbido 16 niveles de conjuro, La mitad de 16. es 8, por lo que hay un 30% de probabilidades de
+quesólo mantenga 8 niveles de conjuro absorbidos listos para ser usados,
+Abjuración fuerte. NL 15. Fabricar cetro, retorno de conjuros. Precio
+Alerta: este cetro esindistinguible de una maza ligera +1. Se pueden obser: |
+var 8 zonas resaltadas en su cabeza en forma de maza. El cetro otorga un boni- |
+ficador +1 introspectivo a las pruebas de iniciativa. Si se sujeta firmemente, el |
+¿cetro permite detectar el caos, detectar. el mal, detectar el bien, detectar la ley. discernir,
+mentiras. o verlo invisible. Cada uso diferente necesita una acción estándar. |
+Si la cabeza de un cetro de alerta se planta sobre la tierra y. el poseedor desea |
+| que alerte (una acción estándar), el cetro detecta a cualquier criatura en un ra-
+[dio de 120' que intente hacer daño al poseedor. Al mismo tiempo, el cetro crea
+l el efecto de un conjuro de plegaria sobre todas las criaturas amigas del poseedor
+en un radio de 20”. Inmediatamente después, el cetro envía un señal de alerta

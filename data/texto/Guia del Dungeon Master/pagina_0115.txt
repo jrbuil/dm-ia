@@ -1,0 +1,58 @@
+TaBLa 4-13: PN) BARDO
+Cuerpo Pts. habilida:
+Nivel Pg CA a cuerpo A distancia F/R/V Dotes
+*15% de posibilidades de fallo de conjuro arcano del nivel 1, al 9.,
+CONJUROS CONOCIDOS POR NIVEL
+Nivel Conjuros Nivel Conjuros
+conjuro de un lanzador de 15; nivel, sobre un único objetivo a menos de
+30'. El bardo no puede usar esta aptitud sobre sí mismo,
+Sugerencia (St); el bardo puede realizar una sugerencia (como el conjuro sugestión) a una criatura que haya fascinado previamente, El efecto se
+¿anula con una salvación de Voluntad (CD 22).
+Conjuros de bardo conocidos (4/6/4/4/4/3; salvación CD 15 + nivel del conjuro); 0: atontar, leer magia, luces danzantes, luz, nana, sonido fantasma; 1:: causar
+| miedo, curar heridas leves, dormir, hechizar persona; 2;; curar heridas moderadas, inmovilizar persona, invisibilidad, partículas rutilantes; 3%: disipar magia, hechizar
+monstruo, intermitencia, labia; 45: alarido, dominar persona, inmovilizar monstruo,
+romper encantamiento; Ss: bruma mental, disipar magia mayor, doble engañoso.
+Pertenencias: amuleto de armadura natural +2, brazaletes de armadura +3,
+anillo de protección +3, espada larga +2, ballesta ligera de gran calidad, 10 virotes, 5 virotes de hierro frío, 5 virotes argentados, 3 pociones de curar heridas graves, 2 pociones de esplendor del águila, 2 pociones de volar, 3 pociones de labia, 2 pociones de don de lenguas, capa de carisma.+2, varita de convocar
+monstruo 11, laúd de gran calidad.
+PNJ CLERIGO
+| Puntuaciones de característica iniciales: Fue 13, Des 8, Con 14, Int
+Puntuaciones de característica incrementadas: 4:, Sab 16; 8, Sab
+d/  Conjuros
+por día Equipo o '
+2 cuero tachonado dec*, cuerpo a cuerpo dgc, a distancia dgc
+3/4/2 cuero tachonado dgc, amuleto de armadura natural +1,
+cuerpo a cuerpo dgc, a distancia dgc, 1.400 po
+3/4/4/2 cuero tachonado dgc, amuleto +1, cuerpo a cuerpo dgc,....
+a distancia dgc, capa de carisma +2,.2.500 po
+3/4/4/3/1 amuleto +2, brazaletes de armadura +2, cuerpo a cuerpo...
+dgc, a distancia dgc, capa. +2.
+3/4/4/4/2 amuleto +2, bazaletes +3, cuerpo a cuerpo dgc, a
+distancia dgc, capa *+2
+3/5/4/4/3 amuleto +2, brazaletes +3, anillo de protección +1, cuerpo a
+cuerpo +1, a distancia dgc, capa +2,.1,400 po
+3/5/4/4/3/1 amuleto +2, brazaletes +3, anillo +2, cuerpo a cuerpo +1, a
+distancia dgc, capa +2, 3.500 po
+4/5/4/4/4/2 amuleto +2, brazaletes +3, anillo +3, cuerpo a cuerpo +2, a
+distancia dgc, capa +2, 2.500 po
+4/6/5/4/4/3 amuleto +2, brazaletes +4, anillo +3, cuerpo a cuerpo +2, a
+distancia dgc, capa +2, 28.500 po
+distancia dgc, capa +4, 20.000 po ]
+distancia dgc, capa +6, 22.000 po
+Nivel Conjuros Nivel Conjuros
+Ejemplo de PNJ clérigo de 5 nivel: humano Clr 5; VD 5; humanoide Mediano; DG 5d8+10; pg 36; Inic -1; Vel 20; CA 21, toque 9, desprevenido 21; Atq base +3; Prs +4; Atq +6 cuerpo a cuerpo (1d8+1, maza de armas de gran calidad) o +2 a distancia (1d8/19-20, ballesta ligera); Atq
+completo +6 cuerpo a cuerpo (1d8+1, maza de armas de gran calidad) o+2
+a distancia (1d8/19-20, ballesta ligera); AE expulsar muertos vivientes 4
+Habilidades y dotes: Concentración +10, Conocimiento de conjuros +8,
+Escuchar +11; Elaborar poción, Reflejos rápidos, Soltura con un arma
+(maza de armas).
+Conjuros de clérigo preparados (5/5/4/3; salvación CD 13 + nivel del conjuro): O: detectar magia, luz, orientación divina (2), resistencia; 1.: bendecir (2.
+escudo de la fe, perdición, santuario*; 25: auxilio divino, curar heridas modera-,
+das*, explosión de sonido, fuerza de toro; 3: círculo mágico contra el mal, disipar,
+magia, protección contra la energía”. a
+*Conjuro de dominio. Dominios: Curación (lanza conjuros de curación]
+¡con un +1 en el nivel de lanzador), Protección (custodia protectora que
+otorga un bonificador de resistencia de +5 en la siguiente salvación,
+1/día). pl
+Pertenencias; armadura completa +1, escudo pesado de acero +1, maza de armas de gran calidad, ballesta ligera, 10 virotes, 2 rollos de pergamino de
+| curar heridas leves, simbolo sagrado de madera, 6 antorchas.

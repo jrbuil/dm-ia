@@ -1,0 +1,116 @@
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: caótico maligno (Siempre)
+Avance: 11-14 DG (Grande); 15-30 DG (Enorme)
+Ajuste de nivel: +8
+Esta criatura parece el cruce entre un humano grande y un buitre enorme. Posee
+piernas fuertes y nervudas, cubiertas por pequeñas plumas grises, un cuello
+largo, rematado por una cabeza de buitre e inmensas alas emplumadas.
+Los vroc son los guardianes de otros demonios más poderosos y forman
+las tropas de asalto voladoras en las guerras abisales.
+Un vroc mide unos 8' de estatura, y pesa sobre las 500 Ib.
+Combate
+Los vroc son guerreros feroces a los que les gusta lanzarse en picado contra el
+enemigo y ocasionar el mayor daño posible. Van dando brincos cuando combaten, elevándose ligeramente en el aire para atacar con las garras y espolones
+de sus patas, A pesar de la ventaja que les supone su movilidad, con frecuencia
+el profundo amor por la batalla de los vroc les lleya a enzarzarse en combate
+cuerpo a cuerpo contra enemigos muy superiores en número.
+Las armas naturales de un yroc, así como cualquier arma que esgrima,
+se consideran como de alineamiento caótico y maligno para los efectos de
+sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: imagen múltiple, teleportar mayor (solamente a sí mismo y hasta 50 lb. de objetos) y telecinesia (CD 18). 1 al día
+heroísmo. Estas aptitudes son iguales a los conjuros lanzados por un lanzador
+de 12? nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Chillido aturdidor (Sb): una vez por hora, un vroc puede emitir un
+chillido penetrante. Toda criatura que se encuentre en un radio de 30'
+(excepto demonios) debe tener éxito en una salvación de Fortaleza (CD
+22) o quedará aturdida durante 1 asalto. La CD de la salvación utiliza el
+bonificador de Constitución.
+Convocar tanaríri (SI): una vez por día, un vroc puede intentar convocar
+a 2d10 gibados o a otro vroc con un 35% de posibilidades de éxito. Esta
+aptitud es equivalente a un conjuro de 3.* nivel.
+Danza de la ruina (Sh): para utilizar esta aptitud, un grupo de al menos
+tres vroc deben unir las manos formando un corro mientras cantan y bailan
+salvajemente. Al final de estar 3 asaltos haciéndolo, una oleada de energía crepitante surgirá de ellos hasta cubrir un radio de 100”. Todas las criaturas (excepto
+demonios) situadas dentro del radio sufrirán 20d6 puntos de daño (Reflejos
+CD 18 para mitad de daño). Aturdir, paralizar o matar a uno de los vroc detendrá la danza. La CD de la salvación utiliza el bonificador de Carisma.
+Esporas (Ex): los yroc pueden expulsar nubes de esporas de sus cuerpos
+tna vez. cada 3 asaltos como acción gratuita. Éstas infligen automáticamente
+1d8 puntos de daño a todas las criaturas adyacentes al demonio. A continuación, las esporas penetran en la piel y crecen, infligiendo 1d4 puntos de
+daño más por asalto durante 10 asaltos. Al finalizar este periodo de tiempo, la
+víctima está cubierta por una maraña de brotes de enredadera (los brotes son
+inofensivos y se marchitarán en 1d4 días). Un conjuro de lentificar veneno
+detiene el crecimiento de las esporas hasta que expira su duración. Los conjuros de bendecir, neutralizar veneno o quitar enfermedad matan a las esporas,
+igual que sucede si se vierte un vial de agua bendita sobre la víctima.
+Habilidades: los yroc poseen un bonificador racial de +8 a las pruebas
+de Avistar y Escuchar.
+0 ERRO)
+Humanoide monstruoso Pequeño
+Dados de golpe: 3d8+3 (16 pg)
+Iniciativa: +6
+Velocidad: 20' (4 casillas)
+CA: 19 (+1 tamaño, +2 Des, +2 natural, +3 armadura de cuero tachonado,
++1 broquel), toque 13, desprevenido 17
+Ataque base/Presa: +3/-1
+Ataque: espada corta +4 c/c (1d4/19-20) o ballesta ligera de repetición
++62 distancia (1d6/19-20 más veneno)
+Ataque completo: espada corta +4 c/c (1d4/19-20) o ballesta ligera de
+repetición +6 a distancia (1d6/19-20 más veneno)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortilegas, ataque furtivo +1d6, empleo
+de venenos
+Cualidades especiales: locura, RC 15, vulnerabilidad a la luz del día
+¿¡Salvaciones: Fort +2, Ref +5, Vol +6
+Características: Fue 11, Des 14, Con 13, Int 10, Sab 5*, Car 16*
+Habilidades: Engañar +5, Esconderse +10, Escuchar + 1, Moverse
+sigilosamente +8
+Dotes: Iniciativa mejorada, Lucha a ciegas
+Entorno: subterráneo
+Organización: equipo (2-4), escuadra (5-8 más 1 hechicero de 3:" nivel)
+o partida (11-20 más 30% de no combatientes más 3 hechiceros de 3%.
+nivel y 1 hechicero de 5?- 8" nivel)
+Valor de desafío: 3
+Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: caótico maligno (normalmente)
+Ayance: según clase de personaje
+Ajuste de nivel: — (+2 si cuerdo)
+Una pequeña criatura achaparrada parecida a un enano con armadura de.
+cuero tachonado ríe.con disimulo y habla de forma incoherente consigo mismo,
+Su piel es blanca con matices azulados, y sus ojos bulbosos no tienen iris ni
+pupilas. Su cabello es áspero y de color blanco, y un largo bigote crece cayendo
+hasta más debajo de su barbilla.
+Los derro son criaturas degeneradas y malignas, creadas a partir de humanos |
+y enanos por alguna deidad sin nombre de la oscuridad y la locura. Increíble-.
+mente crueles y criminalmente dementes, les gusta capturar esclavos y torturar,
+hasta la muerte a los habitantes de la superficie (especialmente a los humanos),
+Los derto se ven afectados por una forma de locura racial, que la mayoría
+de las veces se manifiesta como delirios de grandeza en combinación con |
+un deseo irresistible de infligir torturas a otras criaturas. Son capaces de con:
+tener sus impulsos sangrientos durante cortos periodos de tiempo a fin de
+cooperar con criaturas de otras razas, pero semejantes acuerdos raras veces
+duran más que unas pocas semanas. Por descontado, ningún derro es capaz
+de reconocer que está enloquecido.
+COMBATE
+Los derro son sigilosos y sanguinarios, Les gusta preparar cuidadosamente trampas crueles y emboscadas letales, y atacar salvajemente desde escondites. A estas
+criaturas les encanta capturar prisioneros que más tarde puedan ser torturados
+hasta la muerte, y prefieren las trampas y venenos que incapacitan sin matar.
+Aptitudes sortílegas: a voluntad: oscuridad, sonido fantasma; 1 al día:
+atontar (CD 13), explosión de sonido (CD15). Estas aptitudes son iguales a
+los conjuros lanzados por un lanzador de 3:* nivel. La CD de la salvación
+utiliza el bonificador de Carisma.
+Ataque furtivo (Ex): en cualquier momento en que se le niegue el bonificador de Destreza a la CA al oponente de un derro, o éste flanquee a su oponente,
+el derro infligirá 1d6 puntos de daño adicionales. Esta aptitud es parecida a la
+del mismo nombre de los pícaros, y está sujeta a las mismas limitaciones.
+Empleo de venenos (Ex): habitualmente, los derro llevan 2d4 dosis
+de aceite de sangreverde o yeneno de araña monstruosa Mediana (consulta Veneno, en la Guía del Dungeon Master), aplicándolo a los virotes
+de sus ballestas. Los derro no corren peligro de envenenarse a sí mismos
+cuando manejan esas sustancias.
+Locura (Ex): los derro utilizan su modificador de Carisma en las salvaciones de Voluntad en vez del de Sabiduría, y son inmunes a los efectos
+de confusión y de demencia. No se puede devolver la cordura a un derro por]
+ningún otro medio que no sea como mínimo un conjuro de deseo.o milagro...
+“La locura racial de los derro les proporciona un bonificador de +62 sus pun-/
+tuaciones de Carisma y un penalizador de —6 a las de Sabiduría. Un derroal que
+se le devuelva la cordura obtiene 6 puntos de Sabiduría y pierde 6 de Carisma.
+Vulnerabilidad a la luz del día (Ex): un derro sufre 1 punto de daño
+de Constitución por cada hora que esté expuesto a la luz del día, y morirá
+si su Constitución llega a 0. Los puntos perdidos de Constitución se recu-

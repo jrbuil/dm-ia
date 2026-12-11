@@ -1,0 +1,114 @@
+Las acciones del personaje durante este primer episodio son dictadas por
+el alineamiento de su forma animal. Los licántropos de alineamiento bueno
+tenderán a evitar las poblaciones o a los viajeros y los entornos no naturales,
+buscando el ambiente de las tierras salvajes. Pueden cazar a las presas naturales de su especie, pero evitarán atacar a las criaturas inteligentes buenas o
+neutrales. Los licántropos de alineamiento maligno intentarán matar a tantas
+'criaturas inteligentes como les sea posible, a menudo matando a los miem-
+¿bros de su propia familia o a sus amigos. Por regla general buscan los lugares
+¡donde se puedan encontrar esas víctimas. Las criaturas neutrales buscan las
+Zonas remotas y evitan el contacto con la civilización, pero podrían atacar a
+'losviajeros u otra gente que encuentren en las tierras salvajes si son pocos. Sin
+Marzo su ataque está impulsado por su hambre y ferocidad natural, no por
+.malicia. En cualquier caso, el personaje no recordará nada de todo el episodio,
+odelos episodios siguientes, salvo que tenga éxito en una prueba de Sabiduría
+(CD 15), en cuyo caso será consciente de su condición de licántropo.
+A partir de ese momento, podrá experimentar una transformación
+involuntaria cuando haya luna llena o resulte herido en combate. Sentirá
+¡una abrumadora furia creciendo en su interior, y deberá tener éxito en
+una prueba de Control de forma para resistirse a cambiar a forma animal
+¡(consulta la página 304 al respecto). Cualquier PJ que no sea consciente
+todavía de su condición de licántropo se convertirá temporalmente en PNJ
+bajo control del DM durante un cambio involuntario, y actuará como se ha
+descrito anteriormente dependiendo del alineamiento de su forma animal.
+Un personaje consciente de su condición conserva su identidad y no
+pierde el control de sus actos si cambia. Sin embargo, cada vez que cambia
+¡aforma animal, debe tener éxito en una salvación de Voluntad (CD 15 +
+¡cantidad de veces que ha estado en forma animal) o asumirá permanente-
+¡mente el alineamiento de su forma animal en todas sus formas. Un licán-
+: ¡tropo maligno que es consciente de sus actos no se ve obligado a matar y
+¡asesinar de manera indiscriminada, pero se deleitará en el derramamiento
+¡de sangre y con toda certeza buscará oportunidades para matar a criaturas
+'inteligentes, preferiblemente las de su propia raza,
+¡Una vez el personaje sea consciente de su enfermedad, podrá intentar
+¡de manera voluntaria cambiar a forma animal o híbrida, utilizando la CD
+apropiada en la prueba de Control de forma (consulta la página 303 al respecto). Un intento es una acción estándar y puede efectuarse cada asalto.
+Cualquier cambio voluntario a forma animal o híbrida cambia de manera
+inmediata y permanente el alineamiento del personaje al apropiado de esa
+especie de licántropo.
+Cómo cambiar de forma
+Cambiar de forma es una acción estándar. Si el cambio esinvoluntario, el personaje efectuará la transformación en su turno siguiente al hecho desenca-
+- denante. Cambiar a forma animal o híbrida arruina la ropa y la armadura del
+personaje (incluyendo cualquier objeto que lleve puesto) si la nueva forma
+es mayor que la natural del personaje; los objetos portados sencillamente
+e dejan caer. Los personajes pueden quitarse la ropa rápidamente mientras
+.se transforman, pero no la armadura. Las armaduras mágicas sobreviven a
+¡la transformación si tiene éxito en una salvación de Fortaleza (CD 15). Un
+personaje infectado que no sea consciente de su condición permanecerá en
+forma animal hasta el amanecer siguiente. Un personaje infectado que sea
+consciente de su condición (ver más arriba) puede intentar recuperar su
+forma humanoide después de un cambio (voluntario o involuntario) con
+una prueba de Control de forma, pero si falla esta prueba, permanecerá en
+forma animal (o híbrida) hasta el amanecer siguiente.
+Cómo curar la licantropía
+Un personaje infectado que ingiera una ramita de belladona (en algunas
+partes llamada matalobos, como el acónito) durante la hora siguiente al
+.ataque del licántropo podrá efectuar una salvación de Fortaleza (CD 20) para
+¡librarse de la infección. Si la hierba fuera administrada por un sanador, uti-
+Jia la prueba de Sanar de éste o el bonificador a las salvaciones del personaje
+(lo que sea mayor). El personaje solamente dispondrá de una oportunidad,
+¡sinimportar la cantidad de belladona que ingiera. La hierba debe estar razonablemente fresca (cortada, como mucho, hace una semana).
+Sin embargo, esté fresca o no, la belladona sigue siendo tóxica. El personajedebe tener éxito en una salvación de Fortaleza (CD 13) o sufrirá un daño
+inicial de 1dé puntos de Fuerza. Un minuto más tarde, deberá tener éxito en
+una segunda salvación o sufrirá un daño adicional de 2d6 puntos de Fuerza.
+Un conjuro de quitar enfermedad o sanar lanzado por un clérigo de 122
+nivel, como mínimo, también curará la infección, siempre y cuando el
+personaje reciba el conjuro antes de haber transcurrido tres días desde el
+ataque del licántropo.
+Solamente hay otro modo de eliminar la infección: lanzar sobre el personaje un conjuro de quitar maldición o romper encantamiento durante una de
+las tres noches de luna llena de cada mes. Tras recibir el conjuro, el personaje
+deberá tener éxito en una salvación de Voluntad (CD 20) para romper la maldición (el lanzador sabrá si el sortilegio ha funcionado). De lo contrario, el proceso deberá repetirse, Por lo general, los personajes sometidos a este proceso
+suelen ser atados o encerrados en jaulas hasta que la cura surte efecto.
+Sólo los licántropos infectados pueden ser curados de su licantropía.
+LOS LICÁNTROPOS COMO PERSONAJES
+Al vivir en las tierras salvajes, la mayoría de los licántropos se convierten
+en bárbaros o exploradores. Los hombres-rata suelen hacerse pícaros. Convertirse en licántropo no cambia la clase predilecta del personaje, pero,
+por lo general, sí suele alterar su alineamiento (ver más arriba). Esto puede
+hacer que ciertos personajes pierdan algunos de sus rasgos de clase, tal y
+como se indica en el Capítulo 3: clases, del Manual del jugador.
+Los personajes licántropos poseen los rasgos raciales siguientes.
+— +2 Sabiduría. Las características físicas se incrementan gracias a los
+modificadores a las puntuaciones de característica de la forma animal,
+cuando un licántropo asume sus formas de animal o híbrida.
+—- Tamaño: el mismo de la criatura base o del animal base.
+— Visión en la penumbra en todas sus formas.
+— Olfato en todas sus formas.
+— Dados de golpe raciales: un licántropo añade sus DG de su forma
+animal a sus DG base por raza, clase y nivel. Esos DG adicionales modifican el
+ataque base y las salvaciones base del licántropo como corresponda.
+— Habilidades raciales: un licántropo obtiene puntos de habilidades por
+sus DG de animal de forma muy parecida a como si se hiciera multiclase
+del tipo de animal. Obtiene unos puntos de habilidades igual a (2 + modificador de Int, mínimo 1) por DG de su forma animal, como si se hubiera
+hecho multiclase en el tipo animal. Cualquier habilidad que figure en la
+descripción del animal es una habilidad de clase para los niveles de animal
+del licántropo. Los rangos máximos de habilidad de un licántropo son igual
+a sus DG de forma animal + sus DG raciales (si posee alguno) + sus niveles
+de clase +3. Cualquier ajuste racial a las habilidades debido a la raza o criatura
+base del licántropo y a su forma animal (pero no los ajustes condicionales) se
+suman a sus modificadores de habilidades en cualquier forma.
+— Dotes raciales: suma los DG de animal a los DG propios del personaje base para determinar cuántas dotes tiene el personaje. Todos los
+licántropos obtienen la dote Voluntad de hierro como dote adicional,
+— Bonificador de armadura natural de +2 en cualquier forma.
+—- Cualidades especiales (ver más arriba): empatía de licántropo, forma alternativa, maldición de la licantropía (solamente en forma de animal o híbrida).
+— Licántropo infectado: RD 5/plateada (solamente en forma de
+animal o híbrida).
+— Licántropo nacido: RD 10/plateada (solamente en forma de animal
+o híbrida),
+— Idiomas automáticos: como la criatura base.
+—-Clase predilecta: igual que la criatura base.
+— Ajuste de nivel: igual que la criatura base +2 (infectado) o +3
+(nacido).
+OO CHE
+Los liches (también llamados inánimes) son muertos vivientes lanzadores
+de conjuros (normalmente, magos o hechiceros, aunque algunos son clérigos u otra clase de lanzador de conjuros) que han empleado sus poderes
+mágicos para extender sus vidas de manera antinatural.
+Por lo general, estas criaturas son maquinadoras y, según dicen, también dementes. Anhelan obtener un poder cada vez mayor, conocimientos olvidados hace tiempo y el más terrible de los secretos arcanos. Como

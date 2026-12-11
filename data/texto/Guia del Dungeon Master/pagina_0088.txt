@@ -1,0 +1,100 @@
+¡je tal como se describe en o iii"
+mantiene su nuevo rumbo o comienza a moverse al azar otra vez.
+Direcciones contradictorias: es posible que varios personajes quieran determinar la dirección correcta a seguir después de perderse, Está bien. Se
+hace en secreto.una prueba de Supervivencia por cada personaje, des-+pués les dices a los jugadores cuyos personajes hayan tenido éxito la di-,
+ección correcta que tomar, ya los. que tengan personajes que hayan fa-]
+o, una dirección aleatoria.que crean que esla auténtica (Nota; Unas.
+cuantas tiradas superfluas de dado tras la pantalla pueden hacer menos.
+ente qué personajes tienen razón y. qué otros se equivocan).
+Recuperar el rumbo: hay varias maneras de dejar de estar perdido j
+, si un personaje establece con éxito un nuevo rumbo y lo sigue
+¡hasta el destino al que intentan llegar, ya no estarán perdidos. Segunda,
+“los personajes que están siguiendo un movimiento aleatorio pueden tropezarse con un punto de referencia inconfundible. Tercera, si las condiciones mejoran de repente (la niebla desaparece, o sale el sol) los perso-
+¡najes perdidos pueden intentar establecer un nuevo rumbo, tal como se
+¡describió antes, con un bonificador +4 en su prueba de Supervivencia,
+último, la magia del estilo de encontrar la senda puede hacer sal
+bo quede claro, AL
+TERRENO DE BOSQUE
+El terreno de bosque puede dividirse en tres categorías: despejado, intermedio y denso. Un bosque inmenso podría contener las tres categorías, con terreno más despejado en la parte exterior y bosque denso en su
+interior. La
+La siguiente tabla describe en términos generales las posibilidades de
+euna casilla determinada tenga un elemento de terreno en ella. No deerías tirar para cada casilla, sino que deberías usar los porcentajes de la
+pa asiguiente como guía en los mapas que crees.
+MN pcretsncas DEL TERRENO DE BOSQUE
+le ————-_ Categoría de bosque ————
+! Despejado Intermedio. _——Denso
+¡Árboles comunes 50% 70% 80%
+Árboles. inmensos = 10%. 20%
+Maleza espesa = ñ 20% Os A |
+Árboles: los más importantes elementos del terreno en un bosque
+son obviamente los árboles, Coloca un punto en el centro de cada casilla ¿.
+en la que decidas colocar un árbol,.y no te preocupes por la ubicación .
+exacta del árbol dentro de la misma,.Una criatura que se encuentre en la
+misma casilla que un árbol obtiene un bonificador +2 a la CA y un bonificador +1 en las salvaciones de Reflejos (estos bonificadores no se apilan
+con los bonificadores de cobertura de otras fuentes), La presencia de un
+árbol no afecta de otro modo al espacio de lucha de una criatura, porque
+¿se supone que la criatura está usando el árbol para sacar ventaja cuando
+Ipuede. El tronco de un árbol común tiene CA 4, dureza 5 y 150 pg. Una
+¡prueba de Trepar (CD 15) es suficiente para trepar por el árbol.
+| Los.bosques intermedios y. densos poseen también árboles inmensos.
+Estos árboles ocupan una casilla entera y proporcionan cobertura a cualquiera que esté detrás de ellos, Poseen CA 3, Dureza 5, y 600 pg. Al igual
+que sus equivalentes más pequeños, se necesita una prueba de Trepar
+(CD 15) para trepar porellos. _____
+Maleza: enredaderas, raíces y otros arbustos bajos cubren la mayoría
+del bosque. Moverse por un espacio cubierto por maleza rala cuesta 2
+casillas de movimiento, y proporciona ocultación. La maleza incrementa 5 la CD de las pruebas de Piruetas y Moverse sigilosamente. En la ma-
+_¡Jeza espesa es fácil esconderse, concediendo un bonificador de circunstancia +5.en las pruebas. de Esconderse. Correr y cargar resulta ,
+Cubierta vegetal: es común entre los elfos y otros habitantes de los .
+osques vivir.en plataformas elevadas porencima del suelo. Estas. plata- :.
+¡formas de madera suelen tener puentes de cuerda (descritos en la página 64) entre ellas. Para llegar hasta las casas en los árboles, los persona
+jes normalmente suben por las ramas (Trepar CD 15), usan escaleras de4
+TABLA DE. ENCUENTROS DE EJEMPLO PARA UN BOSQUE
+TEMPLADO. (NE 6)
+d%. -— Encuentro. NE medio
+¿ 1-16 PNJ hombre lagarto, druida de 5.” nivel, y 2 centauros 7
+44-51 1d4 lobos terribles 6
+52-61 1d3 osos lechuzas 6
+70-73 1 necrario (necrófago) y 2 necrófagos 5
+74-79... PNJ gnoll, explorador de 5. nivel 5
+86-88 1d4+1 esqueletos, osos lechuza E
+4294-97 2 osos negros. (animal) , al
+| 98-100 1 hombre-jabalf (licántropo) 4
+Para información sobre cómo construir tus propias tablas de encuentros al
+aire libre, ver pág. 95.
+cuerda (Trepar CD 0) o emplean elevadores de poleas (que están construidos para que lleguen hasta una altura en pies equivalente a una
+prueba de Fuerza, hecha cada asalto como acción de asalto completo).
+Las criaturas que hay en las plataformas o en las ramas de la cubierta ve- 1
+¡getal se considera que tienen cobertura al luchar contra criaturas que /
+estén en el suelo, y en bosques intermedios y densos.tienen también !
+ocultación, a ,
+Otros elementos de terreno en el bosque: suele haber troncos caí: ;
+dos que se elevan hasta los 3! de altura y proporcionan cobertura igual |
+que las paredes bajas. Cruzarlos cuesta 5 de movimiento. Las arroyos.de ,
+bosque suelen tener 5' ó 10' de anchura y no más de 5' de profundidad.
+Existen senderos que serpentean a través de la mayoría de los bosques,
+permitiendo el movimiento normal pero sin proporcionar cobertura ni
+ocultación. Estos senderos son menos comunes en los bosques densos,
+pero incluso los bosques inexplorados tendrán de vez en cuando rutas
+hechas por animales. EOL
+Sigilo y detección en un bosque: en un bosque despejado, la distancia máxima a la que una prueba de Avistar para detectar la presencia cercana de otras criaturas puede tener éxito es 3d6x10'. En un bosque intermedio, la distancia es de 2d8x10', y. enuno denso es de 2d6x10".
+Puesto que cualquier casilla con maleza proporciona ocultación, suele
+ser fácil para una criatura usar la habilidad de esconderse en el bosque.
+Los troncos y los árboles inmensos proporcionan cobertura, que también
+hace posible esconderse.
+El ruido ambiental en el bosque hace las pruebas de Escuchar más difíciles, incrementando la CD de la prueba en 2 por cada 10', en lugar de 1
+(pero observa que Moverse sigilosamente también es más difícil en la
+maleza). SL
+Incendios forestales (VD 6)
+La mayoría de las chispas de una hoguera no prenden nada, pero en
+tiempo muy seco, con vientos fuertes, o cuando el terreno del bosque
+está seco y es inflamable, puede ocurrir un incendio. El impacto de un
+rayo a menudo hace arder los árboles y de este modo puede empezar ,
+un fuego, Sea cual fuere la causa, los viajeros pueden verse atrapados,
+en el incendio. E j
+Un personaje que realice una prueba de Avistar puede verun incendio |
+¡forestal a una distancia de 2d6x100', que se considera una criatura Colosal (reduciendo la CD a16). Sitodos los personajes fallan sus pruebas de /.
+¿Avistar, el incendio se acerca a ellos. Lo verán automáticamente cuando |
+¡se acerque hasta la mitad de la distancia original.
+| Los personajes que estén cegados o sean incapaces de hacer pruebas
+¡de Avistar podrán sentir el calor del fuego (y de este modo lo “avistarán”
+automáticamente) cuando se encuentre a 100' de distancia.

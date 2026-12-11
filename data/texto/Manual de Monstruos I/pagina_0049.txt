@@ -1,0 +1,118 @@
+Agarrón mejorado (Ex): para utilizar esta aptitud, el couatl debe acertar
+con su ataque de mordisco a una criatura de hasta dos categorías de tamaño
+más grande que él. Entonces puede intentar efectuar una presa como acción
+gratuita sin provocar un ataque de oportunidad. Si tiene éxito en la prueba
+de presa resultante inmoviliza a su oponente y puede constreñir.
+Conjuros: el couatl lanza conjuros como un hechicero de 9? nivel. Puede
+escoger sus conjuros conocidos de la lista de hechicero, la de clérigo y de las
+listas de los dominios de Aire, Bien y Ley. Los conjuros de clérigo y los de
+dominio se consideran como si fueran conjuros arcanos para un couatl, lo
+que significa que la criatura no necesita un foco divino para lanzarlos.
+Conjuros conocidos habituales (6, 7, 7, 7, 4; CD de la salvación 13 + nivel de
+conjuro): 0: atontax curar heridas menores, leer magia, luz, niebla de oscurecimiento,
+perturbar muertos vivientes, rayo de escarcha, resistencia; 12: armadura de mago,
+impacto verdadero, muro de viento, protección contra el caos, soportar los elementos;
+22: curar heridas moderadas, esplendor de águila, rayo abrasador, silencio; 3. círculo
+mágico contra el mal, convocar monstruo 111, forma gaseosa; 42: hechizar monstruo,
+libertad de movimiento.
+Constreñir (Ex): el couatl inflige 2d8+6 puntos de daño con una
+prueba con éxito de Presa.
+Excursión etérea (Sb): funciona como el conjuro del mismo nombre
+lanzado por un lanzador de 162 nivel.
+Poderes psiónicos (Sb): a voluntad: desplazamiento de plano (CD 20),
+detectar el bien, detectar el caos, detectar el mal, detectar la ley, detectar pensamientos (CD 15), invisibilidad y polimorfarse. El nivel efectivo de lanzador es
+de 92 nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Telepatía (Sb): puede comunicarse telepáticamente con toda criatura
+hasta 90' que tenga puntuación de Inteligencia. La criatura puede responder
+al couatl si lo desea, sin necesidad de que exista ningún idioma común.
+Veneno (Ex): herida, salvación Fortaleza (CD 16); daño inicial 2d4
+Fuerza; daño secundario 4d4 Fuerza.
+Las criaturas celestiales viven en los planos Superiores, los reinos del bien,
+y, aunque se parecen a las criaturas del plano Material, son más regias y
+hermosas que sus homólogas mundanas.
+Suelen mostrar colores metálicos (normalmente, plata, oro o platino) y
+pueden ser confundidas con los semicelestiales, criaturas más poderosas,
+que surgen de la unión de un celestial con una criatura no celestial,
+EJEMPLO DE CRIATURA CELESTIAL
+León celestial
+Bestia mágica Grande (animal agrandado, extraplanario)
+Dados de golpe: 5d8+10 (32 pg)
+Iniciativa: +3
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +3 Des, +3 natural), toque 12, desprevenido 12
+Ataque base/Presa: +3/+12
+Ataque: garra +7 c/c (1d4+5)
+Ataque completo: 2 garras +7 c/c (1d4+5) y mordisco +2 c/c (1d8+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, agarrón mejorado, castigar al mal,
+desgarramiento 1d4+2
+Cualidades especiales: olfato, RD 5/mágica, RC 10; resistencia al ácido
+5, al frío 5 y a la electricidad 5, visión en la oscuridad hasta 60'
+Salvaciones: Fort +6, Ref +7, Vol +2
+Características: Fue 21, Des 17, Con 15, Int 3, Sab 12, Car 6
+Habilidades: Avistar +5, Equilibrio +7, Esconderse +3*, Escuchar +5,
+Moverse sigilosamente +11
+Dotes: Alerta, Correr
+Entorno: los siete montes de Celestia
+Organización: solitario, pareja o manada sedentaria (6-10)
+Valor de desafío: 4
+Tesoro: ninguno
+Alineamiento: bueno (siempre; cualquiera)
+Avance: 6-8 DG (Grande)
+Ajuste de nivel: —
+Combate E EJE!
+Las armas naturales de un león celestial se consideran armas mágicas para. Rat
+los efectos de sobreponerse a la RD. Bes
+Abalanzarse (Ex): si un león celestial carga contra un enemigo, sonda) Dac
+efectuar un ataque completo, incluyendo dos ataques de desgarramiento. Ini
+Agarrón mejorado (Ex): para utilizar esta aptitud, el león celestial Vel
+debe acertar con su ataque de mordisco. Entonces puede intentar efectuar CA:
+una presa como acción gratuita sin provocar un ataque de oportunidad. Ata
+Si tiene éxito en la prueba de presa resultante inmoviliza a su oponente y. Ata
+puede efectuar un ataque de desgarramiento. | Ata
+Desgarramiento (Ex): bonificador de ataque +7 c/c, daño 1d4+2. Es]
+Habilidades: los leones celestiales poseen un bonificador racial de ¿At
++4 a las pruebas de Equilibrio, Esconderse y Moverse sigilosamente. “En Cu
+zonas de hierba alta o maleza, el bonificador a Esconderse aumenta a +8... ”
+COMO CREAR UNA CRIATURA CELESTIAL Ca
+“Celestial” es una plantilla heredada que puede añadirse a cualquier criatura Ha
+corporal de los tipos siguientes: aberración, animal, bestia mágica, dragón, fata, '
+gigante, humanoide, humanoide monstruoso, planta o sabandija, de alinea-, ¿Dc
+miento bueno o neutral (a la que llamaremos “criatura base” a partir de ahora). En
+Una criatura celestial utiliza todas las estadísticas básicas y aptitudes Or
+especiales de la criatura base, a excepción de lo indicado aquí. No vuelvas, Va
+a calcular los puntos de golpe de la criatura, ni su bonificador de ataque, Te
+salvaciones o puntos de habilidades si su tipo cambia. Al
+Tipo y tamaño: los animales y sabandijas que tengan esta plantilla Ay
+se convierten en bestias mágicas, pero por lo demás el tipo de la criatura Aj
+no varía. El tamaño no cambia. Las criaturas celestiales encontradas en el '
+plano Material poseen el subtipo extraplanario. | Con
+Ataques especiales: una criatura celestial conserva todos los ataques.
+especiales de la criatura base y también obtiene el ataque siguiente. | (C
+Castigar al mal (Sb): una vez al día una criatura celestial puede efectuar. tit
+un ataque normal cuerpo a cuerpo que inflija un daño adicional igual a sus.
+DG (máximo de +20) contra un enemigo maligno. de
+Cualidades especiales: una criatura celestial conserva todos las ld de
+des especiales de la criatura base y también obtiene las cualidades siguientes. p
+— Reducción del daño (consulta la tabla siguiente). di
+— Resistencia a conjuros igual a sus DG + 5 (máximo 25). .
+— Resistencia al ácido, frío y electricidad (consulta la tabla siguiente). EC
+— Visión en la oscuridad hasta 60". Y
+Resistencia al ácido, poi
+Dados de golpe frío, electricidad Reducción del daño si
+4-7 E 5/mágica b
+Si la criatura base ya posee una o más de estas cualidades especiales, utiliza 1
+la mejor cantidad. 1
+Si una criatura celestial obtiene RD, sus armas naturales se considerarán armas mágicas para los efectos de sobreponerse a la RD. (
+Habilidades: las mismas de la criatura base, pero su Inteligencia es al
+menos 3. j
+Entorno: cualquier plano de alineamiento bueno.
+Valor de desafío: DG 3 o menos, como la criatura base; DG 4a 7, como
+la criatura base +1; DG 8 o más, como la criatura base +2. (
+Alineamiento: bueno (siempre; cualquiera).
+Ajuste de nivel: el mismo de la criatura base +2.
+Las criaturas infernales viven en los planos Inferiores, los reinos del mal,
+y, aunque se parecen a las criaturas del plano Material, poseen un aspecto
+más temible que sus homólogas mundanas.
+A menudo se las confunde con los semiinfernales, criaturas más poderosas, que surgen de la unión de un infernal con una criatura no celestial o
+son creadas por algún otro horrible proyecto de cría infernal.

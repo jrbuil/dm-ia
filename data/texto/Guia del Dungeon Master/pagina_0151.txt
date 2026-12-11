@@ -1,0 +1,114 @@
+de Resultado
+01-19 El conjuro rebota sobre el lanzador con su efecto habitual. Si el
+conjuro no puede afectar al lanzador, simplemente falla.
+20-23 Un foso circular de 15' de diámetro se abre bajo tos pies del lanzador.
+Su profundidad es de 10' por cada nivel del lanzador.
+24-27 El conjuro fracasa, pero sobre el objetivo, u objetivos, comienzan a
+caer montones de pequeños objetos (de todo tipo, desde flores hasta *
+frutas podridas), que desaparecen tras impactar. El bombardeo
+permanece durante 1 asalto, y durante este tiempo, los objetivos
+quedan cegados y deben superar pruebas de Concentración (CD 15 +*
+nivel del conjuro) para lanzar conjuros. T
+2831 El conjuro afecta a un objetivo oa Una zona aleatorios. El DM tendrá *
+' que escoger un objetivo diferente al azar, de entre los que se
+encuentren dentro del'alcance del conjuro, o centrarlo en un lugar
+aleatorio, también dentro de su alcance. Para determinar una
+dirección aleátoria tira 148 y cuenta alrededor del punto señalado en
+el sentido de las agujas del reloj, comenzando hacia el sur. Para
+determinar la distanciaral azar, tira 3d6, y multiplica el resultado por 5'
+(para los conjuros de corto alcance), 20' (para los de alcance
+intermedio) U80' (para los de largo alcance).
+1432-35 El conjuro funciona con normalidad, pero los componentes
+materiales no se consumen. El conjuro no desaparece de la memoria
+del lanzador (se puede volver a utilizar el conjuro preparado o
+espacio de conjuro). Un objeto ho gasta cargas, y el efecto no cuenta
+contra el límite de usos de un objeto o de una aptitud sortilega.
+36-39 El conjuro no funciona. En su lugar, todos los que se hallen a menos
+de 30' del lanzador (tanto aliados como enemigos) reciben el efecto
+de un conjuro de sanar.
+40-43 El conjuro no funciona. En su lugar, un efecto de oscuridad profunda
+T y otro de silencio se extienden alrededor del lanzador en un radio de
+30', durante 2d4 asaltos.
+1544-47 El conjuro no funciona. En su lugar, un efecto de invertir gravedad se
+extiende alrededor del lanzador en un radio de 30'7durante 1 asalto.
+48-51 El conjuro funciona, pero en torno al lanzador surge un remolino de
+brillantes colores durante 1d4 asaltos. Trátalo como el efecto de
+partículas rutilantes con una CD para la salvación de 10 + el nivel del
+conjuro que lo generó.
+52-59 No'sucede nada, el conjuro no funciona: Los componentes
+materiales se consumen, al igual que el conjuro o espacio de conjuro *
+y las cargas o usos de que disponga un objeto.
+60-71 No sucede nada, el conjuro no funciona. Los componentes
+materiales no se consumen. El conjuro no desaparece de la memoria *
+del lanzador (se puede volver a utilizar el conjuro preparado o
+espacio de conjuro). Un objeto no gasta cargas, y el efecto no cuenta
+contra el límite de usos de un objeto o de una aptitud sortilega,
+72-98 El conjuro funciona con normalidad.
+99-100 Elconjuro funciona con gran intensidad. Los TS contra él sufren un
+penalizador de 2. El conjuro alcanza el efecto máximo posible, como
+si se hubiese lanzado con la dote Maximizar conjuro (si ya está
+maximizado mediante esta dote, no hay ningún efecto adicional).
+Magia obstruida: en los planos con este rasgo resulta más difícil emplear determinados conjuros y aptitudes sortílegas, generalmente debido
+a que la propia naturaleza del plano interfiere con el conjuro. Es posible
+lanzar una bola de fuego en el plano Elemental del agua, pero las naturalezas opuestas del conjuro y el plano hacen que su dificultad aumente.
+Para lanzar un conjuro obstruido, el lanzador debe superar una prueba de
+Conocimiento de conjuros (CD 20 + el nivel del conjuro). Si falla, el conjuro
+no funcionará, pero seguirá gastándose de entre los conjuros preparados o los
+espacios de conjuro. Si la supera, el conjuro funcionará con normalidad.
+Magia mejorada: en los planos con este rasgo, resulta más sencillo
+emplear determinados conjuros y aptitudes sortílegas (o su efecto es más
+| poderoso) que en elfplano Material.
+| Los nativos de un plano con magia mejorada están al tanto de qué con-
+| juros y aptitudes sortílegas experimentan la mejora, pero los viajeros. planarios tendrán que descubrirlo por sí mismos.
+Cuando un conjuro se ve mejorado, algunas dotes metamágicas se le.
+pueden aplicar sin tener que variar el espacio de conjuro que necesita o
+su tiempo de lanzamiento. Se considera que los lanzadores de conjuros ,
+que se encuentren en el plano poseen la dote (o dotes) a efectos de apli-|
+carla a ese conjuro en concreto. Los lanzadores de conjuros nativos del;
+plano deben adquirir la dote (o dotes) de la forma habitual, si pretenden,
+¿utilizarla también en otros planos.
+1, Por ejemplo, los conjuros con el descriptor de fuego se maximizan y
+lamplían en el plano Elemental del fuego. En este plano, los magos pueden preparar versiones maximizadas y ampliadas de sus conjuros de fuego, incluso aunque no cuenten con las dotes requeridas (Maximizar con-,
+_juro y Ampliar conjuro), y. siguen empleando los mismos espacios de,
+| conjuro que para lanzar versiones normales de éstos (sin maximizar ni ]
+ampliar) en el plano Material. Los hechiceros que se hallen en este plano.
+pueden lanzar conjuros de fuego maximizados y aumentados sin emplear espacios de nivel superior, y sin que hacerlo les cueste más tiempo...
+Magia limitada: los planos con este rasgo tan sólo permiten la utili-|
+zación de conjuros y aptitudes sortílegas que cumplan unos requisitos
+_¿determinados. La magia se puede ver limitada desde efectos de ciertas es-
+¿cuelas o subescuelas, a efectos con descriptores determinados, o. a los que ;
+sean. de cierto nivel (o cualquier combinación de estos requisitos). Los,
+¿conjuros que no se ajusten a los requisitos especificados, sencillamente
+no funcionan.
+LA INTERACCIÓN DE LOS PLANOS.
+Por definición, los. planos son extensiones infinitas o cuasi-infinitas, in-,
+dependientemente de que se trate de mundos planos, bóvedas superpuestas o esferas flotando en mitad del espacio, Según esto, ¿cómo pue-,
+den interaccionar entre sí? EEE
+| Desde un punto de vista metafórico, imagina los diferentes planos | sde]
+¿una cosmología flotando, muy cerca unos de otros, en una constelación |
+en tres dimensiones o formando un conjunto. Entre sí, no están necesa- |
+riamente “encima” o “debajo”, a pesar de que existe una tendencia social a]
+denominar a los planos de alineamiento bueno “superiores” y alos de ali-|
+neamiento maligno “inferiores”, Lo que es relevante en la cosmología de,
+DézD es si dos planos determinados se encuentran separados, son limítrofes o coexistentes. A
+Planos separados: dos planos que están separados no se superponen
+entre sí ni están directamente conectados. Son como planetas en distintas órbitas. Por ejemplo, cualquier plano Exterior carece de conexión directa con el plano Material, ambos están separados, y el único modo de
+llegar de uno a otro es atravesando un tercero, como el plano Astral.
+Planos limítrofes: los planos que se unen en algún punto son limítrofes. En dicho punto se establece una conexión por la que los viajeros
+pueden dejar atrás una realidad y penetrar en la otra, Por ejemplo, es posible navegar desde el Hades hasta el Abismo, surcando el río Estigia.
+Planos coexistentes: si puede establecerse un enlace entre dos planos en cualquier punto, ambos son coexistentes. Estos planos están totalmente superpuestos entre sí. Es posible llegara uno desde cualquier zona
+del plano que se le superpone. Al viajara através de un plano de este tipo,
+xiste con él. El plano Etéreo y el Material son coexistentes, así que los moradores del primero pueden observar el segundo. Con la magia adecuada, ,
+los habitantes del plano Material también pueden contemplar e interaccionar con aquellos que se encuentren en el Etéreo (por ejemplo, ver lo invisible y proyectil mágico son dos conjuros que afectan al plano Etéreo).
+LA COSMOLOGÍA DE DSED
+La cosmología de D8zD está organizada de la siguiente manera: _
+En su centro se encuentra el plano Material.
+El plano de la Sombra y el Etéreo coexisten con el Material, Todos. los
+planos (incluidos el de la Sombra y el Etéreo) coexisten con el plano As- |
+¡tral, que envuelve toda la cosmología como una mube. 4
+El plano Material está rodeado por los seis planos Interiores, que están
+¿separados de éste y también entre sí (entre ellos no existe ninguna cone- 1
+|xión). Todos coexisten con el plano Astral y. en cada plano Interior se
+aplica. el rasgo elemental o de energía apropiado.
+Los planos Exteriores están situados en una gran rueda, rodeando el
+alan Material, Cada plano Exterior es limítrofe con los dos que tiene a

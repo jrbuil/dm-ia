@@ -1,0 +1,83 @@
+Encuentros de ejemplo
+Los asesinos veliaguados se especializan en cazar y matar enemigos del Ojo elemental arcano. Estos seres suelen trabajar solos,
+pero pueden cooperar con otros siervos del templo a la
+hora de eliminar a los rivales más poderosos.
+Individuo (NE 15): un asesino solitario dependerá de la información del templo que lo haya
+convocado.
+NE 15: un asesino veliaguado acecha en el
+pozo cercano a una bulliciosa taberna, a la
+espera de un grupo de aventureros que
+han estado incordiando al Ojo elemental
+arcano. Cuando los objetivos lleguen a
+la posada, un espía semiorco a sueldo
+del Ojo le dará la señal de ataque. Esa
+noche, el asesino se escurrirá por la
+tierra y el suelo o paredes de la taberna,
+para iracabando con sus enemigos uno
+auno.
+Equipo de eliminación (NE 16-
+17): los objetivos más fuertes requieren
+ataques coordinados, a menudo con
+lacayos sajuaguines.
+NE 16: un asesino veliaguado se
+alía con un par de asesinos sajuaguines (LM Per 5/Asn 6) que nadan en el
+interior de su cuerpo. Envolverá a un
+rival de cada vez, al cual atacarán los
+sajuaguines con garras y dientes mientras el avatar mantiene a raya a sus aliados.
+En este caso no empleará su aptitud de agitar, ya que
+no quiere dañar a los sajuaguines que le ayudan.
+Ecología
+Un asesino veliaguado es el mayor regalo que Olhydra puede
+conceder a los sacerdotes del Ojo elemental arcano. Dentro de la
+jerarquía de los templos del agua, estos asesinos ocupan posiciones sagradas como personificaciones de la voluntad de Olhydra.
+Además de ser un arma contra los enemigos más poderosos, un
+asesino ofrece consejo a los clérigos e incluso puede que llegue a
+liderar el templo. Sus vasallos, a menudo exploradores o pícaros
+sajuaguines, lo ayudan a tener controlados a los enemigos del
+templo.
+Entorno: los asesinos veliaguados son nativos del plano
+Elemental del agua, pero a menudo se los puede encontrar en
+entornos acuáticos, como un templo del agua del Ojo elemental
+arcano o un nodo de agua. Cualquier masa de agua podría contener a un asesino que esté llevando a cabo alguna misión.
+Características físicas típicas: un asesino veliaguado se alza
+16' sobre el suelo y pesa unas 3.000 lbs. Se asemeja a una gran ola
+de agua sucia.
+Alineamiento: como creaciones de Olhydra, los asesinos
+veliaguados siempre son Neutrales malignos.
+Tesoro típico
+Los asesinos veliaguados son criaturas codiciosas que desean
+acumular tanta riqueza como les sea posible. Un asesino tendrá
+el tesoro estándar para su VD, unas 22.000 po. Mostrará su estatus entre los seguidores de Olhydra haciendo ostentación de
+gemas, oro y demás objetos que pueda conservar en el interior
+de su cuerpo. Aunque se desprenderá de estos bienes llamativos
+mientras esté cumpliendo una misión, dentro de un templo del
+agua hará todo lo posible por presumir de sus trofeos; al menos,
+uno de cada una de sus víctimas.
+Destructor ciclónico
+DESTRUCTOR CICLÓNICO
+CAVATAR DE AIRE)
+El aire frente a vosotros parece explotar en un huracán de furia. Polvo
+y desechos salen volando hacia arriba, dibujando la irregular silueta de
+un torbellino de rasgos humanoides. La criatura extiende sus brazos y
+empieza a girar sobre sí misma, azotándoos con vientos huracanados.
+DESTRUCTOR CICLÓNICO VD 15
+Elemental Grande (aire, extraplanario) siempre NM
+Inic +14; Sentidos olfato, visión en la oscuridad 60”; Avistar +16,
+Escuchar +26
+Idiomas aurano, común, infernal
+CA 25, toque 25, desprevenido 15; Esquiva, Movilidad, vientos
+protectores (+10 Des, -1 tamaño, +6 desvío)
+Probabilidad de fallo 50% (invisibilidad)
+inmune inmunidades de elemental
+Resistencia evasión mejorada; RC 23
+Vel 30' (6 casillas), VI 90” (perfecta); Ataque en vuelo
+C/C castigo de los siete vientos +28 toque (4d6+7 o 1d6+7; ver
+texto)
+Espacio 10”; Alcance 10”
+Opciones de ataque Reflejos de combate
+Acciones especiales vientos lacerantes
+Características Fue 21, Des 31, Con 15, Int 12, Sab 12, Car 16
+CE rasgos de elemental
+Dotes Alerta, Ataque en vuelo, Esquiva, Iniciativa mejorada,
+Movilidad, Reflejos de combate, Reflejos rápidos, Sutileza con
+las armas, Voluntad de hierro

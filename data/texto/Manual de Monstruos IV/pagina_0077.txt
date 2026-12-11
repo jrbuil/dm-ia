@@ -1,0 +1,108 @@
+Un sonido siseante y rítmico llena el aire en medio del bosque oscuro.
+Justo por el rabillo del ojo, ves una pequeña forma negra saltando a
+toda velocidad entre las ramas.
+ESQUIÚRIDO VD 1/2
+Bestia mágica Menuda (extraplanaria) siempre NM
+Inic +3; Sentidos visión en la oscuridad 60', visión en la
+penumbra; Avistar +7, Escuchar +3
+Idiomas —
+CA 15, toque 15, desprevenido 12 (+2 tamaño, +3 Des)
+Espacio 2,5'; Alcance 0'
+Atq base +1; Prs -11
+Acciones especiales:oscuridad gélida 3/día
+Características Fue 3, Des 17, Con 10, Int 2, Sab 12, Car 12
+CE salto sombrío
+Dotes Alerta, Sutileza con las armas?
+Habilidades Avistar +7, Equilibrio +11, Esconderse +19, Escuchar
++3, Moverse sigilosamente +11, Trepar +11
+Avance —
+Salto sombrío (Sb): igual que el conjuro puerta dimensional; hasta
+El transporte mágico debe comenzar y terminar en una
+zona al menos parcialmente en sombras. El esquiúrido puede
+saltar hasta 30' al día de esta forma; puede gastarlos en un
+único salto o en una combinación de saltos que sumen en
+total 30”. Esta cantidad puede dividirse entre varios saltos,
+pero cada uno, sin importar lo pequeño que sea, cuenta como
+un incremento de 10".
+Oscuridad gélida (Sb): igual que el conjuro oscuridad; 3/día; NL 3.
+Una criatura dentro del radio de este efecto sufrirá 1d6
+puntos de daño y también 1 punto de daño de Fuerza a
+menos que supere un TS de Fortaleza contra CD 13. La
+criatura no sufrirá más daño mientras permanezca dentro
+de la oscuridad, pero si sale y vuelve a entrar, será vulnerable
+de nuevo a ambos tipos de daño. La CD del TS se basa en
+Carisma e incluye un bonificador +2 racial.
+Al final de la duración de este efecto, si una criatura ha
+sufrido daño dentro de su área, la sombra cristalizará en un
+pequeño nódulo del tamaño de una pepita de melocotón, que
+proporcionará sustento al esquiúrido.
+Esta aptitud no tiene efecto sobre muertos vivientes o
+criaturas nativas del plano de la Sombra. La iluminación en
+penumbra creada por este efecto es suficiente para que el
+esquiúrido haga uso de su salto sombrío.
+Habilidades: los esquiúridos tienen un bonificador +8 racial a
+Equilibrio, Esconderse, Moverse sigilosamente y Saltar. Un
+esquiúrido siempre puede elegir 10 en sus pruebas de Trepar,
+incluso aunque esté apresurado o amenazado. Un esquiúrido
+emplea su modificador de Destreza a las pruebas de Trepar,
+en lugar del de Fuerza.
+Unesquiúrido es una versión sombría de las ardillas mundanas, inquietantemente parecido en lo físico, pero innegablemente malévolo.
+ESTRATEGIAS Y TÁCTICAS
+Los esquiúridos actúan en colonias, aprovechándose de su sigilo
+y agilidad naturales. Un nido de estas criaturas empleará su
+oscuridad gélida para cubrir el área más grande posible, lo cual
+proporcionará comida para todo el grupo. Entre criaturas de
+inteligencia animal, no obstante, esta cooperación es fruto del
+instinto, no de tácticas estudiadas.
+Los esquiúridos prefieren no atacar con su débil mordisco,
+empleándolo como último recurso cuando se ven atrapados en
+cuerpo a cuerpo. Si las cosas salen mal con su ataque de oscuridad,
+desaparecerán con rapidez en las sombras.
+Estos seres suelen ser encontrados en compañía de otras criaturas de las sombras. Su aptitud de oscuridad gélida es de gran
+ayuda en las tácticas de caza de estos otros seres, que no se ven
+afectados por ella.
+“Sí, venga. Reíd. Yo también lo hice una vez. Pero sólo una”
+—Gruthark, semiorco amargado
+ENCUENTROS DE EJEMPLO
+Los esquiúridos pueden ir acompañados por seres del plano de la
+Sombra, o hallarse en las arboledas de fatas oscuras.
+Colonia (NE 5-10): los esquiúridos forman colonias de varias
+docenas de individuos. Sólo se los encontrará solos bajo circunstancias extraordinarias (como tras haber caído en una trampa).
+NE 9: una colonia de 20 esquiúridos vive en una arboleda oscura,
+en medio de un bosque habitado por shadar-kai (Manuscrito infernal,
+página 171). Las fatas sombrías codician las sombras petrificadas de
+las que se alimentan los esquiúridos, y a menudo empujan a otros
+seres hasta el escondrijo de aquellos para poder recolectarlas.
+Nido de higueras sombrías (NE 10-12): los esquiúridos
+suelen vivir en higueras sombrías (Manual de los planos, página
+169) o cerca de ellas, ya que les ofrecen protección y una buena
+cantidad de cautivos a los cuales drenar su vida.
+NE 12: esta higuera sombría da cobijo a una colonia de 34
+esquiúridos. Esperarán a que el siniestro árbol aferre a una criatura viva, para después llenar la zona de oscuridad gélida.
+CONOCIMIENTO SOBRE LOS ESQUIÚRIDOS
+Los personajes con rangos en Saber (arcano) y Saber (los Planos)
+pueden aprender más cosas sobre los esquiúridos. Cuando un
+personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores.
+Saber (arcano)
+CD Resultado
+10 Losesquiúridos son bestias mágicas nativas del plano
+de la Sombra. Este resultado revela todos sus rasgos
+de bestia mágica y el subtipo extraplanario.
+15 Aveces los esquiúridos entran en el plano Material.
+20 Losesquiúridos se alimentan de energía vital
+concentrada, que drenan a las criaturas vivas y
+almacenan con esmero.
+25 La energía vital concentrada es un componente de
+conjuro muy apreciado en la magia nigromántica.
+Saber (los Planos)
+CD Resultado
+10 Losesquiúridos son bestias mágicas nativas del plano
+de la Sombra. Este resultado revela todos sus rasgos
+de bestia mágica y el subtipo extraplanario.
+15 Los esquiúridos se alimentan de energía vital
+concentrada, que drenan a las criaturas vivas y
+almacenan con esmero.
+20  Losesquiúridos suelen habitar en arboledas donde
+crezcan higueras sombrías, y cooperan con el árbol
+para drenar la esencia vital de los seres vivos.

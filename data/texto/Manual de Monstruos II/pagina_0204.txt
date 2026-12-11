@@ -1,0 +1,97 @@
+nipuladores CoOdIciosos y engatusadores, pero al menos cumplen
+su palabra.
+Un arcanoloth presenta forma humanoide pero su cabeza es la
+de un chacal o perro. Se viste con ropas delicadas, aunque es muy
+seco y abrupto, incluso directamente hosco,
+Los arcánoloth pueden hablar y escribir todos los idiomas.
+Combate
+Los arcanoloth son débiles en el cuérpo a cuerpo, pero son unos
+poderosos lanzadores de Conuros. Además de todos los poderes
+propios de los yugoloth, los arcánoloth poseen las siguientes ap
+titudes especiales.
+Inmunidad parcial a los conjuros: los conjuros enajenadono causan efecto a los arcánoloth.
+Veneno (Ex): las garras de un arcánoloth están revestidas de
+veneno. La criatura inocula dicho veneno (salvación de Fortaleza
+CD 16) con cada ataque de garra con éxito. Los daños inicial y se
+cundario tienen el mismo valor (1 punto de daño de Fuerza
+Aptitudes sortilegas: a voluntad —calentar metal, cambiar de
+forma, deformar madera, invistbilidadísólo para sí mismo), oscuridad,
+proye
+til mágico, teleguinesis, volar. 1/día— imagen mayor, miedo, Ni
+vel de lanzador 12:; salvación CD 134 nivel del conjuro
+Conjuros: un arcanoloth puede lanzar co njuros arcanos como
+un hechicero de nivel 12(conjuros conocidos 9 SIA 201
+conjuros/día 6/7/7/7/6/5/3; salvación CD 13+ nivel del conjuro,
+o 15+nivel del conjuro para conjuros de Abjuración).
+Convocar yugoloth (St): una vez al día, un arcánoloth puede
+convocar a otro, con un 40% de posibilidades de conseguirlo.
+YAGNOLOTH
+Dentro de
+a simplista jerarquía feudal de Gehenna, los yagnoloth
+son los señores menores. Cada uno gobierna un territorio, con yu
+goloth vasallos a su servicio. La lógica para dicha situación no está
+clara, ya que los yagnoloth no son ni más fuertes ni más inteligen
+tes que muchos de sus súbditos. Sea cual sea la razón, los poderes
+fácticos de Gchenna apoyan el orden existente y los yagnoloth se
+aprovechan de ello,
+De hecho, los yagnoloth exprimen al máximo su privilegiada posición, hasta el punto de incluir castigos sancionadores contra los yugolorh que sean más poderosos fisicamente y mágicamente, pero inferiores en la jerarquía. Dicho ipo de acciones se diferencian poco de
+lo que cualquier yugoloth haría, si se le diera la oportunidad. Sin em
+bargo, el hecho de que la autoridad de los yagnoloth rebagé su poder
+personal, les ha granjeado un tipo especial de resentimiento. Ningún
+otro yugoloth puede desaprovechar una oportunidad para traiciona:
+a su señor (previo pago). Como efecto secundario de su despreciado
+estatus, los yagnoloth no pueden convocar a otros yugoloth.
+Un yagnolorh es humanoide y mide entre 10 y 15' de alto. Su
+piel es roja y escamada y su cabeza pequeña (con forma de esqueleto) está adornada con unas orejas que parecen alas de murciélago.
+El brazo favorito de un yagnoloth, enorme, grueso y lleno de músculos, es tan largo que llega a arrastrarse por el suelo, Utiliza este
+brazo para al ataque de garra. El otro brazo parece pequeño en
+comparación con el anterior y tiene el tamaño de un brazo huma
+no normal. Este brazo siempre es el utilizado para blandir un arma.
+El arma puede serun objeto mágico, pero nunca un arma especifi
+ca o con una aptitud especial. Un yágnolorh que poseyera dicho ti
+po de arma, bien pronto sería asesinado POr $us SECUACES,
+Combate
+Un yagnoloth siempre ataca con ambos brazos en el cuerpoa
+cuerpo. Blande un gran hacha o un espadón, con el brazo más pe
+gueño, pero es demasiado débil (Fueto) y el vagnolorh no recibe
+bonificador de Fuerza alguno al utilizarlo,
+Arma de aliento (Sb): como acción estándar, un yagnoloth puede
+expirar una nube de ácido cada 1d4 asaltos, Esta nube se proyecta en
+un único cono de 5' durante 1 asalto. Un personaje que se encuentre
+en dicho espacio debe realizar un tiro de salvación de Reflejos (CD
+19); el fracaso supone que el personaje se lleve 2d6 puntos de daño
+ácido y que resulte arurdido durante el mismo número de asaltos
+Consunción de energia (Sb): el auténtico poder terrorífico del
+yagnoloth es su aptitud para consumir la fuerza vital. La víctima de
+be estar inconsciente o aturdida, El yagnoloth apoya su cabeza sobre
+la carne de la victima. En cada asalto completo en el que el yagnolorh
+siga en contacto con ella, la víctima gana 1d4 niveles negativos, La
+salvación de Fortaleza CD para quitar cada nivel negativo es de 18
+Contacto electrizante (St): un yagnoloth puede hacer uso de esta
+aptitud tres veces al día, produciendo cada vez 1d8+10 puntos de
+daño de electricidad, Nivel de lanzador 102
+Golpe aturdidor (Ex): todo personaje golpeado por el enorrazo del yagnoloth, debe lograr una salvación de Fortaleza
+(CD 25) para evitar resultar aturdido durante un número de asa)
+tos equivalente a los puntos de daño infligidos por el golpe.
+Brazo musculado (Ex): el brazo más grande del yagnoloth fin
+ciona como arma natural principal, incluso cuando se utiliza para re
+alizar ataques secundarios, Esta aptitud anula todo penalizador de ata:
+que secundario y permite al yagnoloth su bonificador de fuerza
+completa con la garra, tanto si el ataque es primario como secundario
+-—____APENDICE: PLANTILLAS
+Una criatura hecha con una plantilla es el resultado de la unión
+de una serie de r:
+gos y una criatura ya existente, Las siguientes
+normas establecen los procedimientos para crear una criatura de
+este tipo (como por ejemplo, un caballero de la muerte).
+A veces, la plantilla cambia el tipo de la criatura. En tal caso, la
+criatura gana las vulnerabilidades e inmunidades de su nuevo tipo,
+Todas las demás características, incluyendo el tamaño de los DG, bo
+nificadores al ataque, salvaciones, dotes y habilidades siguen igual, a
+menos que se indique lo contrario, en la descripción de la plantilla
+Los ajustes de aptitud asociados a la plantilla no pueden redu
+cir ninguna de las puntuaciones de aptitud de la criatura por debajo de 1, a menos que se indique lo contrario.
+—— BESTIA DE GUERRA
+La bestia de guerra es una criatura nacida y educada para servir cómo
+montura de un jinete. Imbuidas de una excepcional fuerza, agresividad y una gran seguridad, estas criaturas son de una complexión
+muy poderosa, de enorme voluntad y claramente beligerantes.

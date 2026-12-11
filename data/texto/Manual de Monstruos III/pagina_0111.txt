@@ -1,0 +1,107 @@
+caparazón. Un guardián de la progenie tiene unos 30' de longitud
+y pesa unas 12 toneladas.
+Aunque son lo suficientemente inteligentes como para conocer un idioma, los guardianes de la progenie no hablan ni entienden un idioma a menos que alguien se lo enseñe.
+COMBATE
+Un guardián de la progenie carga y se abalanza sobre un enemigo, entonces ataca a otro con sus garras. Ataca a cada enemigo
+que pueda alcanzar con una carga y libera a su plaga de larvas para
+atacar a presas que se encuentran más lejos.
+Abalanzarse (Ex): cuando un guardián de la progenie carga,
+puede realizar un ataque completo, incluyendo cuatro ataques de
+desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un guardián de la progenie debe impactar con su ataque de mordisco.
+Entonces puede intentar comenzar una presa como acción gratuita sin provocar ataques de oportunidad. Si gana la prueba de
+presa, establece un agarre.
+Desgarramiento (Ex): ataque +25 c/c, daño 1d8+3. Un guardián de la progenie desgarra con sus cuatro patas traseras, otorgándole cuatro ataques extra de desgarramiento cuando comience un
+asalto con una presa o cuando se abalance.
+Desgarrar (Ex): si un guardián de la progenie impacta con
+su mordisco o un ataque de garra, desgarra a su enemigo. Este
+ataque inflige automáticamente 2d8+10 puntos de daño.
+Evasión (Ex): si el guardián de la progenie es expuesto a cualquier
+efecto que permita normalmente un TS de Reflejos para recibir la
+mitad de daño, no recibe daño alguno con un TS que tenga éxito.
+Miedo (Sb): una criatura que contemple a un guardián de la
+progenie desgarrar a un enemigo o liberar a su plaga de larvas debe
+realizar un TS de Voluntad CD 20 o quedará asustada durante 1d10
+asaltos y estremecida durante 1 hora. Las criaturas que tengan éxito
+en el TS quedan estremecidas durante 1d4 asaltos e inmunes al
+efecto de miedo del guardián de la progenie durante 24 horas. Este
+es un efecto de miedo enajenador. La TS está basada en el Carisma.
+Plaga de larvas (Ex): como una acción de asalto completo, un
+guardián de la progenie puede levantar las capas quitinosas de su
+espalda liberando una plaga de larvas de guardianes de la progenie.
+La plaga de larvas puede actuar inmediatamente. Hasta su próxima
+acción, el guardián de la progenie recibe una penalización de 5 a
+su CA. Los guardianes de la progenie son inmunes a la distracción
+y al ataque de una plaga de larvas de guardianes de la progenie.
+Un guardián de la progenie puede llamar de regreso a su plaga de
+larvas como acción gratuita, pero es una acción de asalto completo
+volverla a aceptar dentro de su caparazón, y durante ese tiempo
+recibe una penalización de —S a su CA. Liberar o aceptar a su plaga
+de larvas provoca ataques de oportunidad.
+Un guardián de la progenie sólo puede tener una plaga de larvas
+sobre él. Si la plaga de larvas sufriese el suficiente daño como
+para dispersarse, el guardián de la progenie procrearía otra nueva
+generación de larvas en 1 mes. Si el guardián de la progenie no lo
+ha hecho todavía, liberará a su plaga de larvas cuando muera.
+PLAGA DE LARVAS DE GUARDIAN
+DE PROGENIE
+Bestia mágica Diminuta (plaga)
+Iniciativa: +7
+h Velocidad: 20' (4 casillas), Vl 30' (buena)
+I I 0) CA: 21 (natural +2, Destreza +7, tamaño +2), toque 19, desprevenido 20
+Ataque base/Presa: +22/-—
+Ataque: enjambre (5d6)
+Ataque completo: enjambre (5d6)
+Frente/Alcance: 10/0'
+Ataques especiales: distracción
+Cualidades especiales: curación rápida 1, evasión, mitad de
+daño de ataques perforantes y cortantes, rasgos de plaga, RC
+22, RD 1/,, visión en la oscuridad 60) visión en la penumbra
+Salvaciones: Fort +17, Ref +22, Vol +12 5
+Características: Fue 1, Des 25, Con 14, Int 3, Sab 16, Car 8
+Habilidades: Avistar +15, Escuchar +15, Saltar —4 (saltar
+corriendo +0) é .
+Dotes: Alerta, Correr, Dureza (2), Esquiva, Gran fortaleza;
+Movilidad, Reflejos rápidos, Voluntad de hierro
+Entorno: llanuras cálidas
+Organización: solitario
+Valor de desafío: 12
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: —
+Ajuste de nivel: —
+Mientras observas, las placas de quitina en la espalda de la criatura
+se abren lentamente, revelando unas cavidades llenas de mucosidad y la forma retorcida de gusanos gigantes con alas de avispa. De
+repente, docenas de larvas aladas de un pie y medio de largo, surgen
+de entre las cavidades situadas en la espalda de la criatura, similar
+a un gigantesco escarabajo, y comienzan a volar. Una vez libres del
+confinamiento en el caparazón, puedes ver que sus cuerpos pulposos y blancos tienen una cubierta de quitina parduzca.
+Las larvas del guardián de la progenie no crecen mientras viven
+con su progenitor pero disfrutan de la protección que este y la
+plaga les confieren.
+Cuando una plaga de larvas de guardián de la progenie es
+dispersada, las larvas restantes huyen en todas direcciones. Una
+larva individual no es ninguna amenaza, y aunque solamente
+una o dos sobrevivan a los peligros de la naturaleza, estas se convertirán en guardianes de la progenie totalmente adultos. Cada
+gusano alado mide 1 1/2 de largo y pesa unas 2 1b.
+Las plagas de larvas de guardián de la progenie no utilizan
+ningún idioma.
+Combate
+Una plaga de larvas siempre busca satisfacer a su progenitor
+cuando es liberada, para que su progenitor la deje regresar a
+las cavidades dentro de su caparazón óseo. La plaga a veces se
+concentra en atacar a enemigos voladores que su progenitor no
+puede alcanzar y a otras criaturas que atacan a distancia.
+Distracción (Ex): cualquier criatura viva vulnerable al daño
+de la plaga de larvas de guardián de la progenie que comience su
+asalto con una plaga en su casilla está mareado durante 1 asalto; un
+TS de Fortaleza CD 22 anula este efecto. Incluso después de una
+salvación con éxito, lanzar conjuros o concentrarse en conjuros
+dentro del área de la plaga requiere una prueba de Concentración
+(CD 20 +nivel del conjuro). Utilizar habilidades que requieran
+paciencia y concentración requiere una prueba de Concentración
+CD 20. La CD de la salvación está basada en la Constitución.
+Evasión (Ex): si la plaga de larvas del guardián de la progenie
+es expuesta a cualquier efecto que permita normalmente un TS
+de Reflejos para recibir la mitad de daño, no recibe daño alguno
+con un TS que tenga éxito.

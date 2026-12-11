@@ -1,0 +1,99 @@
+Lamasu
+Ml Bestia mágica Grande
+Iniciativa: +0
+Velocidad: 30' (6 casillas), Vl 60' (regular)
+MICA: 20 (A tamaño, +1 Des, +10 natural), toque 10,
+| desprevenido 19
+Ataque base/Presa: +7/+17
+Ataque completo: 2 garras +12 c/c (1d6+6)
+Espacio/Alcance: 10/5'
+| Ataques especiales: abalanzarse, conjuros, desgarramiento 1d6+3
+Cualidades especiales: — aptitudes sortílegas, círculo mágico contra el mal,
+visión en la oscuridad hasta 60', visión en
+la penumbra
+Salvaciones: Fort +8, Ref +7, Vol +7
+Características: Fue 23, Des 10, Con 17, Int 16, Sab 17, Car 14
+Habilidades: Averiguar intenciones +13, Ávistar +15,
+Concentración +13, Diplomacia +4, Escuchar +13,
+Saber (arcano) +13
+Dotes: Lucha a ciegas, Reflejos rápidos, Voluntad
+| de hierro
+Entorno: desiertos templados
+- Organización: solitario
+Valor de desafío: 8
+Tesoro: estándar
+| Alineamiento: legal bueno (siempre)
+Avance: 8-10 DG (Grande); 11-21 DG (Enorme)
+¡Ajuste de nivel: +5
+Aptitudes sortílegas: 2 al día: invisibilidad mayor; 1 al día: puerta dimensional. Estas aptitudes son como los conjuros lanzados por un lanzador de
+7* nivel.
+Círculo mágico contra el mal (Sb): el lamasu irradia un círculo mágico
+contra el mal continuo , que
+afecta aun radio de 20".
+Conjuros: un lamasu
+lanza conjuros como
+un clérigo de 72 nivel,
+y puede elegir dos
+de los siguientes
+dominios; Bien,
+Curación,
+Ley y Saber.
+Conjuros
+de clérigo pre-
+¿parados habituales (6,
+¡nivel de conjuro): O: detectar magia,
+leer magia, luz, orientación divina (2), resistencia; 15: bendecir (2), detectar el mal, escudo de
+entropía, favor divino, protección contra el mal*;
+22: auxilio divino*, fuerza de toro, resistencia de
+oso, resistir energía, restablecimiento menor; 3.2:
+círculo mágico contra el mal*, disipar magia, luz del día, quitar
+maldición; 4%: castigo divino, neutralizar veneno.
+“Conjuro de dominio. Dominios: Bien y Curación.
+Desgarramiento (Ex): bonificador de ataque +12 c/c, daño 1d6+3.
+Habilidades: los lamasu poseen un bonificador racial de +2 a las pruepas de Avistar.
+ROTECTOR DORADO.
+TAMASU SEMIDRAGÓN CELESTIAL)
+Hijo de un lamasu celestial y de un dragón de oro, el protector dorado ha emigrado al plano Material para combatir de una forma más activa al mal.
+Lamasu
+Protector dorado (lamasu semidragón celestial)
+Dragón Grande
+30' (6 casillas), VÍ 60' (regular)
+29 (1 tamaño, +3 Des, +14 natural, +1 anillo de protección +1, +2
+brazales de armadura +2), toque 13, desprevenido 26
+abalanzarse, arma de aliento, castigar al mal, conjuros, desgarramiento 1d6+4
+aptitudes sortílegas, círculo mágico contra el mal, inmunidad al fuego, dormir
+y parálisis, RD 5/mágica, RC 15, resistencia al ácido 10, al frío 10 y ala
+electricidad 10, visión en la oscuridad hasta 60', visión en la penumbra
+Averiguar intenciones +18, Avistar +20, Buscar +17, Concentración +19,
+Conocimiento de conjuros +19, Diplomacia +19, Escuchar +18,
+Saber (arcano) +17, Saber (los Planos) +17, Supervivencia +18 (+20 en otros
+planos y seguir rastros)
+Lucha a ciegas, Reflejos rápidos, Soltura con un arma (garra), Voluntad de
+hierro
+los siete montes de Celestia
+solitario
+estándar
+legal bueno (siempre)
+Combate
+Las armas naturales de un lamasu se consideran como armas mágicas a los
+efectos de sobreponerse a la RD.
+Arma de aliento (Sb): cono de 30', 1 al
+día, daño 6d8 por fuego, CD de Reflejos 21
+para mitad de daño.
+Castigar al mal (Sb): 1 vez al día un
+protector dorado puede efectuar un ataque
+normal cuerpo a cuerpo para infligir 10
+puntos de daño adicionales contra un oponente maligno.
+Conjuros de clérigo preparados habituales (6, 7, 5,
+4, 3; CD de la salvación 15 + nivel de conjuro):
+O: detectar magia, leer magia, luz, orientación
+divina (2), resistencia; 12: bendecir (2), detectar
+el mal, escudo de entropía, favor divino (2), protección contra el mal*; 22: auxilio divino*, fuerza
+de toro, resistencia de oso, resistir energía, restablecimiento menor; 3. círculo
+mágico contra el mal*, disipar magia, luz del día, quitar maldición; 42. castigo
+divino, exorcismo, neutralizar veneno.
+*Conjuro de dominio. Dominios: Bien y Curación.
+Desgarramiento (Ex): bonificador de ataque +19 c/c, daño 1d6+4.
+Posesiones: anillo de protección +1, brazales de armadura +2.
+(Protectores dorados diferentes pueden tener posesiones distintas.)
+LOCO

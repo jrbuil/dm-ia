@@ -1,0 +1,118 @@
+Impacto ki (Sb): inflige daño a criaturas con reducción del daño utiliando su impacto sin arma como si fuera un arma mágica.
+Mente en calma (Ex): bonificador de +2 atodos los TS contra conjuros
+'yefectos de encantamiento.
+Plenitud corporal (Sb): puede curarse hasta 18 puntos de golpe de sus.
+propias heridas cada día.
+Pureza corporal (Ex): inmune a todas las enfermedades excepto las...
+tales como putridez de momia o licantropía.
+Rófaga de golpes (Ex): utiliza la acción de ataque completo para éfec-)
+“fuar un ataque adicional por asalto con un impacto sin arma o arma especial de monje con su ataque base más alto, efectuando el ataque adicional
+ea.con el impacto sin arma o la kama +2 afilada.
+asgos de semielfo: inmunidad a los conjuros y efectos de dormir,
+“bonificador racial de +2 a los TS contra conjuros o efectos de hechizo,
+“visión en la penumbra (puede ver el doble de lejos que un humano en
+¿penumbra), bonificador racial de +1 a las pruebas de Avistar, Buscar y
+cuchar (ya incluido en las estadísticas aquí presentadas), bonificador
+de +2 a las pruebas de Diplomacia y Reunir información. l
+lto sombrío (St): viaja de forma instantánea entre sombras como.con...
+conjuro de puerta dimensional hasta a 20' por día.
+'ÓMO CREAR UN VAMPIRO
+“Vampiro” es una plantilla adquirida que puede añadirse a cualquier criatura de los tipos humanoide o humanoide monstruoso a la que llamare-
+:mos a partir de ahora “criatura base”.
+Un vampiro utilizará todas las estadísticas y aptitudes especiales de la
+jatura base, con las siguientes excepciones.
+Tipo y tamaño: el tipo de la criatura cambia a 'muerto viviente (humaide o humanoide monstruoso agrandado). No vuelvas a calcular el
+que base, salvaciones o puntos de habilidades. El tamaño no cambia.
+Dados de golpe: incrementa todos los DG actuales y futuros hasta
+Velocidad: igual que la criatura base. Si la criatura base posee una
+elocidad natatoria, el vampiro conservará la capacidad de nadar y no será
+erable a la inmersión en agua corriente (consulta más adelante).
+CA: la armadura natural de la criatura base mejora en +6.
+Ataques: el vampiro conserva todos los ataques de la criatura base y,
+además, obtiene un ataque de golpetazo, si no lo tuviera antes. Si la criatura base puede utilizar armas manufacturadas, el vampiro conservará
+esa aptitud. Si tenía armas naturales, también las conservará. Un vampiro
+que combata sin armas utilizará su ataque de golpetazo o su arma natural
+principal (si tenía alguna) cuando haga una acción de ataque. Cuando
+tenga un arma manufacturada, utilizará su ataque de golpetazo o un arma
+manufacturada, como desee.
+Ataque completo: un vampiro que combata sin armas utilizará su
+ataque de golpetazo (ver más arriba) o sus armas naturales (si tiene alguna)
+para efectuar un ataque completo. Si tiene un arma manufacturada, la uti-
+_Jizará como ataque principal junto con un golpetazo u otra arma natural
+'0mo ataque natural secundario.
+Daño: los vampiros poseen ataques de golpetazo. Si la criatura base
+¡carece de esta forma de ataque, utiliza los valores de la siguiente tabla. Las
+criaturas con ese ataque natural conservarán sus viejos valores de daño o
+losindicados a continuación (los que sean mejores).
+Tamaño Daño.
+Minúsculo 1
+Diminuto 1d2
+Menudo 1d3
+Pequeño 1d4
+Mediano 1d6
+¡Grande 1d8
+Enorme 2d6
+Gargantuesco 2d8
+Colosal Ad6
+Ataques especiales: el vampiro conserva todos los ataques especiales
+de la criatura base y, además, obtiene los indicados a continuación. Si no se
+indica lo contrario, las salvaciones tendrán una CD igual a 10+1/2 DG del
+vampiro + el modificador de Carisma.
+Absorción de sangre (Ex): el vampiro puede utilizar sus colmillos para
+chupar la sangre a las víctimas vivas por medio de una prueba con éxito
+de presa. Si logra sujetar a su enemigo, le absorberá la sangre, infligiéndole un daño de 1d4 puntos de Constitución cada asalto que lo mantenga
+sujeto. Por cada uno de estos ataques que tenga éxito, el vampiro obtendrá
+5 puntos de golpe temporales.
+Consunción de energía (Sb): las criaturas vivas alcanzadas por el ataque
+«de golpetazo de un vampiro (o alcanzadas por cualquier ataque de armas
+naturales que posea el vampiro) obtendrán 2 niveles negativos. Por cada
+uno de estos niveles negativos, el vampiro obtendrá 5 puntos de golpe
+temporales. Un vampiro puede utilizar esta aptitud 1 vez por asalto.
+Crear engendro (Sb): un humanoide o humanoide monstruoso que
+muera debido al ataque de consunción de energía del vampiro se alzará
+convertido en un engendro (consulta la ficha correspondiente al Engendro vampírico, en la página 110) 1d4 días después de ser enterrado.
+Si, en su lugar, el vampiro reduce a O o menos la Constitución de la víc-
+¡tima, ésta regresará convertida en engendro (si tenía 4 o menos DG) o en
+vampiro (si tenía 5 o más). En ambos casos, el nuevo vampiro o engendro
+estará sometido al vampiro que lo haya creado y continuará esclavizado
+basta la muerte de su amo. En ningún momento un vampiro puede tener
+esclavizados a más engendros que una cantidad total igual al doble de sus
+propios DG, cualquier engendro o vampiro creado que exceda este límite
+será creado como un engendro o vampiro de voluntad libre.
+Un vampiro que esté esclavizado puede a su vez crear y esclavizar
+engendros por sí mismo, con lo que el amo vampírico puede controlar
+a una cantidad de vampiros menores de esta manera. Un vampiro puede
+liberar a un engendro esclavizado para esclavizar a uno nuevo, pero una
+vez liberado, un engendro vampírico o vampiro no puede ser esclavizado
+nuevamente.
+Dominación (Sh): un vampiro puede doblegar la voluntad de un oponente con sólo mirarlo a los ojos. Este ataque es parecido al de mirada,
+exceptuando que el vampiro debe emplear una acción estándar y no tiene
+efecto sobre aquellos que, simplemente, lo estén mirando. El objetivo
+deberá tener éxito en una salvación de Voluntad o quedará instantáneamente bajo la influencia del atacante, como si un lanzador de 122 nivel
+le hubiera lanzado un conjuro de dominar persona. Esta aptitud tiene un
+alcance de 30".
+Hijos de la noche (Sb): un vampiro puede comandar a las criaturas
+menores del mundo y, una vez al día, puede llamar como acción estándar
+a1d6+1 plagas de ratas, 1d4+1 plagas de murciélagos o una manada de 3d6
+lobos. Si la criatura base no es terrestre, su poder podría convocar a otras
+criaturas de poder parecido. Las criaturas convocadas llegarán al cabo de
+2d6 asaltos y servirán al vampiro durante 1 hora.
+Cualidades especiales: un vampiro conserva todas las cualidades especiales de la criatura base, y además adquiere las indicadas a continuación.
+Curación rápida (Ex): el vampiro recupera 5 puntos de golpe por asalto,
+siempre y cuando le quede 1 como mínimo. Si queda reducido a 0 puntos
+de golpe, el vampiro adoptará automáticamente la forma gaseosa e intentará huir. La criatura deberá alcanzar su ataúd antes de transcurrir 2 horas
+o será destruido para siempre (puede recorrer hasta 9 millas en 2 horas).
+Una vez esté descansando en su ataúd, el vampiro estará indefenso. Al
+cabo de 1 hora descansando en su féretro, volverá a tener 1 pg, ya no estará
+indefenso y, desde ese momento, continuará recuperando 5 puntos de
+golpe por asalto.
+Forma alternativa (Sb): como acción estándar, el vampiro puede
+adoptar la forma de murciélago, rata terrible, lobo o lobo terrible. Esta
+aptitud es similar a un conjuro de polimorfar lanzado por un personaje de
+12.2 nivel, excepto en que el vampiro no recupera puntos de golpe por
+cambiar de forma y debe escoger entre las formas mencionadas anteriormente. Mientras esté en forma alternativa, el vampiro pierde su ataque
+natural de golpetazo y aptitud de dominación, pero obtiene las armas
+naturales y ataques especiales extraordinarios de su nueva forma. Puede
+permanecer en esta forma hasta que asuma otra o hasta el amanecer
+siguiente. Si la criatura base no es terrestre, este poder podría permitirle
+otras formas.

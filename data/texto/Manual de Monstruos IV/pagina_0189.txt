@@ -1,0 +1,106 @@
+Avariciosos, malévolos y ajenos a cualquier código de honor, los
+yugoloth (NAC: en 2", daemons) son infernales nativos de la Eternidad desolada de Gehenna. Ofrecen con gusto sus servicios al
+mejor postor, sirviendo a diablos y demonios por igual en sus
+eternas luchas en los planos Inferiores. Nada les divierte más que
+causar sufrimiento.
+El glosario describe los rasgos raciales comunes a todos los
+yugoloth.
+CORRUPTOR DEL DESTINO
+Esta criatura corpulenta, de enfermiza piel amarilla, viste una armadura de cuero tachonado negra. Está armada con una espada corta y
+un arco corto. Cuando ataca, un olor a azufre emana de su cuerpo y
+se puede oír el leve rumor de unos dados rodando.
+CORRUPTOR DEL DESTINO VD 5
+Ajeno Mediano (extraplanario, maligno, yugoloth) siempre NM
+Inic +8; Sentidos visión en la oscuridad 60'; Avistar +10,
+Escuchar +10
+Idiomas abisal, dracónico, infernal; telepatía 100
+CA 18, toque 14, desprevenido 14; Esquiva (+4 Des, +4 armadura)
+Vel 30' (6 casillas)
+€/C espada corta de gran calidad +12/+7 (1d6+2/19-20 más lanzar
+maldición)
+A distancia arco corto compuesto +11/+6 (1d6/x3)
+Espacio 5'; Alcance 5'
+Atq base +7; Prs +9
+Acciones especiales mirada corruptora
+Opciones de ataque golpe alineado (maligno), lanzar maldición
+Características Fue 15, Des 19, Con 17, Int 10, Sab 10, Car 10
+CE aciago, rasgos de yugoloth
+Dotes Esquiva, Iniciativa mejorada, Sutileza con las armas
+Habilidades Avistar +10, Disfrazarse +10, Equilibrio +6,
+Escapismo +14, Esconderse +14, Escuchar +10, Juego de
+manos +14, Moverse sigilosamente +14, Piruetas +14, Saltar
++4, Uso de cuerdas +4 (+6 con ataduras)
+Avance por clase de personaje; Clase predilecta pícaro; ver texto
+Posesiones armadura de cuero tachonado +1, espada corta de
+gran calidad, arco corto compuesto con 20 flechas
+Lanzar maldición (Sb): como el conjuro homónimo; a voluntad;
+Esta aptitud afecta a quienes toquen o sean tocados por un
+corruptor del destino o sus armas. Un objetivo maldito debe
+tirar un dado porcentual cada turno. Con un resultado de 01
+a 50 no podrá realizar ninguna acción. Con un resultado de
+51 a 100, podrá actuar de forma normal. Se trata de un efecto
+nigromántico. Los muertos vivientes no se ven afectados por
+las maldiciones de los corruptores del destino. La CD del TS
+se basa en constitución.
+Mirada corruptora (Sb): un corruptor del destino puede barrer a
+sus enemigos con una simple mirada, a un máximo de 30".
+Las criaturas que se crucen con su mirada deberán superar un
+TS de Fortaleza contra CD 13, o sufrir 146 puntos de daño y
+un penalizador -1 a las tiradas de ataque, pruebas de habilidad
+y TS durante 1 minuto. La CD del TS se basa en Carisma.
+Aciago (Sb): los atacantes deberán tiran dos veces los dados de
+cada ataque y daño contra un corruptor del destino; tendrán
+que quedarse con el resultado más bajo. Se trata de un efecto
+nigromántico enajenador.
+Un corruptor del destino es una criatura extraña que trae mala
+suerte. Prefiere el sigilo y las tácticas refinadas para causar más
+miseria.
+Asesino corruptor del destino
+Esta corpulenta criatura cubre la mayor parte de su enfermiza piel
+amarilla con unos ropajes negros muy holgados, así como con una
+armadura de cuero tachonado negra.
+ASESINO CORRUPTOR DEL DESTINO VD 10
+Macho corruptor del destino Asn 5
+Ajeno Mediano (extraplanario, maligno, yugoloth) NM
+Inic +11; Sentidos visión en la oscuridad 60'; Avistar +15,
+Escuchar +15
+Idiomas abisal, dracónico, infernal; telepatía 100'
+CA 24, toque 18, desprevenido 24; Esquiva, Movilidad, esquiva
+asombrosa, esquiva asombrosa mejorada (+7 Des, +5
+armadura, +1 desvío, +1 natural) |
+Fort +11 (+13 contra venenos), Ref +16, Vol +6
+Vel 30' (6 casillas)
+€/C espada corta +1 +18/+13 (1d6+4/19-20 más lanzar maldición)
+A distancia arco corto compuesto +1 +18/+13 (1d6+4/x3)
+Espacio 5'; Alcance 5'
+Acciones especiales mirada corruptora
+Opciones de ataque ataque furtivo +3d6, ataque mortal, golpe
+alineado (maligno), lanzar maldición, veneno (esencia
+sombría, CD 17, consunción 1 Fue/2d6 Fue)
+Equipo de combate 2 dosis de esencia sombría, 2 pociones de
+curar heridas graves, poción de volar
+Conjuros de asesino conocidos (NL 5):
+22 (2/día): gracia felina, invisibilidad, trepar cual arácnido
+12 (4/día): caída de pluma, impacto verdadero, niebla de
+oscurecimiento, saltar
+Características Fue 16, Des 25, Con 20, Int 13, Sab 10, Car 8
+CE aciago, empleo de venenos, rasgos de yugoloth
+Dotes Esquiva, Iniciativa mejorada, Movilidad, Sutileza con las
+armas
+Habilidades Avistar +15, Disfrazarse +9, Equilibrio +19, Escapismo
++17, Esconderse +22, Escuchar +15, Juego de manos +17,
+Moverse sigilosamente +22, Piruetas +22, Saltar +5, Uso de |
+cuerdas +7 (+9 con ataduras)
+Posesiones equipo de combate más armadura de cuero tachonado |
++2, espada corta +1, arco corto compuesto +1 (bonif. +3 Fue)
+con 20 flechas, amuleto de armadura natural +1, anillo de
+protección +1
+Aciago (Sb): como el corruptor del destino.
+Ataque mortal (Ex): CD 16, efecto de parálisis dura 1d6+5 asaltos
+Lanzar maldición (Sb): como el corruptor del destino; Vol CD 18;
+Mirada corruptora (Sb): como el corruptor del destino; Fort CD
+15 niega.
+Al mantenerse fieles a sus estilos sigilosos y solitarios, muchos
+corruptores del destino adquieren niveles de asesino para complementar sus crueles aptitudes.
+El asesino corruptor del destino descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales y
+aumentos de característica por DG: Fue 12, Des 15, Con 14, Int

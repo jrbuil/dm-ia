@@ -1,0 +1,80 @@
+| OMNIMENTA]
+Elemental Gargantuesco (aire, tierra, extraplanario,
+fuego, agua)
+Iniciativa: +4
+Velocidad: 50' (10 casillas), VÍ 50' (perfecta), Nd 50'
+CA: 32 (natural +26, tamaño -4), toque 6, desprevenido 32
+Ataque base/Presa: +24/+48
+Ataque: golpetazo +32 c/c (2d8+12 más 2d8 fuego y 1d8
+eléctrico)
+Ataque completo: 2 golpetazos +32 c/c (2d8+12 más 2d8 fuego
+y 1d8 eléctrico) o bola elemental +20 a distancia (4d6+12 más
+1d8 fuego)
+Frente/Alcance: 20/20'
+Ataques especiales: bola elemental, nacimiento mortal
+Cualidades especiales: inmunidad al fuego y la electricidad,
+rasgos de elemental, RD 10/-, vista ciega 120' visión en la
+oscuridad, vulnerable al frío
+Tiros de salvación: Fort +27, Ref +18, Vol +12
+Características: Fue 35, Des 10, Con 28, Int 10, Sab 11, Car 11
+Habilidades: Avistar +37, Escuchar +37, Nadar +20
+Dotes: Alerta, Ataque natural mejorado (golpetazo), Ataque
+poderoso, Embestida mejorada, Golpe demoledor, Gran
+hendedura, Hendedura, Iniciativa mejorada, Lucha a ciegas,
+Reflejos de combate, Voluntad de hierro
+Entorno: plano Elemental del fuego
+Organización: solitario
+Valor de desafío: 15
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: 33-48 DG (Gargantuesco); 49-64 DG (Colosal)
+Ajuste de nivel: —
+Un ser centelleante, brillando con fuego, electricidad, agua y
+remolinos de aire se mueve hacia ti, devastándolo todo a su
+paso.
+Los omnimentales son los descendientes de seres elementales
+creados mágicamente. Aunque previstos originalmente como
+emisarios entre los ejércitos de elementales en los tiempos
+antiguos, los omnimentales, por el contrario, se convirtieron en
+poderosos guerreros. Ahora vagan por los planos Elementales sin
+importarles su propósito original.
+Esta combinación de elementales carece de varias de las
+formas de ataque específicas de los elementales, pero tampoco
+posee muchas de sus limitaciones. Por ejemplo, al contrario que
+un elemental del fuego, un omnimental puede entrar en el agua
+y en líquidos no inflamables; cuando lo hace, las partes de agua,
+aire y tierra de la criatura forman capas protectoras alrededor de
+la parte de fuego. Un omnimental mide 48' de altura y pesa 10
+toneladas.
+Los omnimentales hablan acuano, aurano, ígnaro y térraro.
+COMBATE
+El omnimental, un impresionante combatiente en todos los tipos
+de terreno, puede devastar un campo de batalla. Su tamaño y su
+alcance le permiten atacar a muchos enemigos a distancia. Su
+ataque de bola elemental otorga más acciones a larga distancia
+a esta criatura.
+Nacimiento mortal (Sb): cuando un omnimental alcanza
+0 puntos de golpe, arde en las partes elementales que lo componen, creando cuatro elementales Enormes de 16 DG; uno
+de aire, uno de tierra, otro de fuego y uno de agua (consulta
+el Manual de monstruos para las estadísticas). Derrotar a estos
+elementales Enormes no permite ganar puntos de experiencia
+adicionales. Su valor de PX está incluido en el VD del omnimental.
+Bola elemental (Ex): como acción estándar, un omnimental
+puede separar una parte de sí mismo para crear una masa compacta de tierra ardiente que puede arrojarse contra un oponente
+hasta 100' de distancia. Utilizar esta aptitud reduce los puntos de
+golpe actuales del omnimental en 10.
+Habilidades: un omnimental tiene un bonificador racial +8
+a cualquier prueba de Nadar para realizar cualquier acción espe-'
+cial o evitar un peligro. Siempre puede elegir 10 en una prueba
+de Nadar, incluso si esta distraído o en peligro. Puede utilizar
+la acción de correr mientras nada, siempre y cuando lo haga en
+línea recta.
+LOS OMNIMENTALES EN EBERRON
+Aunque han dominado la capacidad de atar elementales dentro
+de objetos mágicos, los gnomos de Zilargo han sido incapaces
+de capturar y atar a un omnimental convocado. Algunos lo
+han intentado, pero los resultados han sido completamente
+desastrosos. Se rumorea que los drow de Xen'drik pueden tener
+el secreto de la atadura de omnimentales, pero los intentos de
+duplicar su investigación también han sido calamitosos.
+Omnimental

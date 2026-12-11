@@ -1,0 +1,111 @@
+CONCEPTOS BÁSICOS
+Esta sección resumo las regios y detalles referentes al combate
+TABLERO DE COMBATE
+Drúliza un tubsleno de combate (como el que se proporciona en la Caria del Dre
+gon Master) para vésualborr las situaciones de combate, En un tablero de combate, cada casilla de 1" representa un recuadro de 5 de lado enel mundo de juega
+ASALTOS
+El combate se divide enesalios Durante cado asúlto todo contendiente termlrá
+derechoa haceralgo Un esalto representa € segundos en el mundo de juego
+INICIATIVA
+Antes del primer asalto, cada jugador realiza una prueba de iniciariva por
+apersonaje, y el DM se encargará de ticar por losoponentes Una prueba de
+iniciativa es una tirado de Destreza (130 + modificador de Destreza). Los
+personajes actuación por orden, desde el resultado de iniciativa más alto has
+tel más bajo, aplicándose el tesultado u todos los asaltos de ese combate
+Un personaje estará desprevenido hasta que realice una acción.
+ACCIONES
+Cada asalto, eo el turno de +0 personate, puedes realtar una acción estindar
+vu acción de movimiento (en cualquier ordenó, dos acciones de movimiento, óunaacción de asaltó compleco, Tenbién puede realizar una o más
+acelones gratuitas junto con cualquier orta acción, según permira tu DIM
+ATAQUES
+En combate, la acción estándar más habinaal es unatoque. Puedes mover
+teravelocidad y efectuar un solo ataque en un asalto (una soción de mowé
+miento y una acción estándar]. Los personajes experimentados pueden
+atocár más de una vez, pero sólo sí nose mueven (una acción de asalto
+completo), Efecruarun ataque a distancia permite realizar ataques de opor
+iunidad a los enemigos que te estén amenasando (Yer más adelante).
+Tirada de ataque
+Para usestar con tu dicida de araque un golpe que infiga daño, debes obtener
+utrestltado igual o superiora li Close de Armadura (CA) de tucoponente.
+Tirada de ataque cuerpo a cuerpo: 130 + ataque base + modifica
+der de Fuerza + modificador de tamaño,
+Tirada de ataque a distancia: 1d20 + ataque base + modificador de
+Destreza + modificador de tamaño + penalizador de distancia.
+Daño
+Si logres asestar un golpe, hoz una tirada de daño y resta el resultado de los
+puntos de golpe que le queden aDoponente Tu modificador de Puerarse aña
+dicial daño de armas arrojadizas y de cuerpos cuerpo. 5 estas usando un ar
+imácon la mano torpe, sólo afadirás la mitad de ti medificador de Fuerzaten
+co de ser un bonificador), Sbestás blandiendo un arma con las dos manos,
+ifadiris tna vez y media rumodificador de Fuerza (si fueran bonificadori
+Clase de Armadura
+La Clase de Armadura (CA) de in personaje es el número que hecesitis
+obteneren la tirada de atague para golpear a ese oponente en combare
+Clase de Armadura: 10 bonificador de armadura + bonificador de
+escudo + modificador de Destreza + modificador de tamaño,
+Puntos de golpe
+Los puntos de golpe representan el daño que un personaje puede sufrir
+antes de quedar inconsciente:o moribundo.
+CONJUROS
+Enda mayoria de los casos, puedes moverte tu velocidad y lanzar un con
+juran el mismoasalto (una acción de movimiento y una acción estindur), Ejecutar un sortilegio permite hacer ataques de oportunidad a los
+enemigos que te estén amenazando (véasezmás adelante).
+TIROS DE SALVACIÓN
+Cuándo te conviertes en objetivo de ur ataque mágico o insolito, sueles
+tener derechos un Tiro de salvación (TS) para negar o reducir su-efecto.
+Para tener éxito enn TS, el resultado de tu tirada ha de ser igual o supe:
+mora la Clase de Dificultad (CD) del ataque,
+Tito de salvación de Fortaleza: 1d20 +s0bvación base + modificador
+de Constirución
+Tito de salvación de Reflejos: 120 + alvación base + modificador
+de Destreza
+Tiro de salvación de Voluntad: 1d204s0l vación base + modificador
+de Sabiduria
+MOVIMIENTO
+Cadú personaje tene una velocidad, medidasen pies Podrás moverte esa dlistancia como acción de movimiento. Durante ru muro en un asolro puedes
+iclón de movimiento antes o despoés de una acción estandar
+reabicar 111
+En lugar de ello puedes abandonar una acción estándar para hocerun
+movimiento doble, que te permite desplazarte al doble de velocidad. O
+también puedes corter, que te permite moverte al cuádrople de tu velocidad pero consume todas tus acciones del salto,
+ATAQUES DE OPORTUNIDAD
+Durante un combate, amenazas todas las casillas adyacentes a el, incluso
+migo hace ciertas cosas estando
+cuando note toca actoar. Cuendo une
+en tiárea amenazada, eso te da derecho a etectuar un ataque de oportanidad. Un ataque deoporrunidad es un amque cuerpo a coerpo gratuito
+que no pasta ninguna de tus acciones, Puedes realizar un ateque de epor
+tunidad por asalto. Las acciones que provocan un ataque de oportunidad
+incluyen moverse (salvo en los cisos que se indican a continuación), lan
+zar un conjuro y emplear onarma de ataque e distancia
+Cuando te mueves para salir de una cosille amenazada provocas un
+ataque de oportunidad, salvo en los siguientes casos
+s Sitereriras (una acción de asalto completo) tus enemigos no tendria
+derecho a efectuar atoques de oportanidad cuando salgas de tu casilla
+amenazada, los oponentes
+al abandonaris
+inicial. No obstante, el entres en obre
+tendrit derecho a utaques de oportani
+« Sitodo tu movimiento enel asálro se dimita 9.5 [un paso de 5"), tus
+enemigos no tendrán derecho a efectuar ataques de oportunidad con-
+Len Td
+MUERTE, MORIBUNDOS Y CURACIÓN
+Tos puntos de golpe representan el daño que puedes soportar antes de
+quedar incapacitado, quedar inconsciente o mole
+l omás puntos de golpe: mientéis tengas 16 más puntos de golpe,
+puedes actuera plena capacida
+0 puntos de golpe: si 1us puntos de golpe llegan a 0, quedas incapa
+éitado. Sólo puedes realizar una soción de movimiento o una acción es:
+44 punto de daño después de completar cada
+tándar por turno, y ult
+poción
+-1 4-9 puntos de golpe: si tus puntos de golpe llegan a un valor entre
+—1 y -4, estás inconsciente y moribundo, y penderás 1 punto de golpe por
+asálto, Cada asolto, antes de perder el punto de golpe, tendrás un 10% de
+probabilidad de estabiltarre. Aunque consigas estabilizarte, seguirás es
+tando inconsciente. Cada hor que pase tendrás un 10% de vecuperar el conocimiento, perdiendo 1 punto de golpe cada vez que falles esta tirada
+10 puntos de golpe: sí tus puntos de golpes legana—-10 00 0030
+fruinferior, habris muerto
+Curación: puedes detener la pérdida de puntos de golpe de un per:
+sónaje moribundo con una prueba de Sanar lograda (CD 15), 0. con tan
+sólo 1 punto de curación mágica 5i lao curación eleva sus puntos de gol:
+pe hasta 1 0 más, el personaje puede reanudar se actividad notmal

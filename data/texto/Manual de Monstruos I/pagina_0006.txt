@@ -1,0 +1,106 @@
+INTRODUCCIÓN
+Este es el juego de rol de Dusczows $ DraGoNs*, el juego que define el género
+y que ha marcado la pauta en el juego de rol fantástico durante más de 30 años.
+En concreto, este es el Manual de monstruos. Este libro contiene las fichas
+de cientos de criaturas, tanto hostiles como benignas, para utilizarlas en las
+aventuras de Duxczons $2 DraGons. Este libro, junto al Manual del jugador y la
+¿Guía del Dungeon Master componen las reglas básicas de juego del D8zD?.
+Esta introducción explica cómo interpretar cada apartado de la ficha de las
+criaturas. A menudo se hace referencia al glosario, que se encuentra al final de este
+libro en el capítulo 7 (a partir de la página 305), en lo referente a más detalles sobre
+formas de ataque y las cualidades especiales asociadas con los monstruos.
+Un listado de monstruos organizados por Valor de desafío (VD) figura en
+las páginas 318 y 319 para facilitar al Dungeon Master la tarea de ajustar los
+encuentros al nivel del grupo de los personajes jugadores (NAC: y en la última
+página encontrarás un glosario inglés-castellano de los nombres, cortesía de Devir).
+COMO INTERPRETAR LAS FICHAS
+Las descripciones de todos los monstruos están organizadas siguiendo el mismo
+formato general, tal y como se describe a continuación. Si quieres información completa acerca de las peculiaridades de los monstruos, consulta el Capítulo 7: glosario
+(que comienza en la pág, 305), el Manual del jugador la Guía del Dungeon Master.
+BLOQUE DE ESTADÍSTICAS
+Esta parte de la descripción del monstruo contiene la información básica
+de juego de la criatura.
+Nombre
+Éste es el nombre por el que, generalmente, se conoce a la criatura. El
+texto descriptivo puede incluir otros nombres.
+Tipo y tamaño
+Este apartado empieza con el tipo de criatura (por ejemplo, gigante). El
+tipo afecta al modo en el que la magia afecta a la criatura; por ejemplo,
+el conjuto inmovilizar animal sólo afecta a las criaturas de tipo animal. El
+tipo de la criatura determina ciertos rasgos, tales como el tipo de Dados de
+golpe (DG), el ataque base, la salvación base y los puntos de habilidades.
+Para una referencia rápida, el glosario proporciona una descripción completa de los rasgos y aptitudes de cada tipo y subtipo.
+A continuación describe el tamaño de la criatura (por ejemplo, Enorme).
+Las categorías de tamaño están definidas en el glosario. Se aplica un modifi-
+Bestia mágica: águila gigante, ankheg, aracnófago, aranea, araña de fase,
+basilisco, behir, bestia trémula, cocatriz, desgarrador gris, digestor, dregón,
+esfinge, estirge, gorgón, grifo, guiralón, gusano de la escarcha gusano
+púrpura, hidra, hipogrifo, huargo, kraken, krénshar, lagarto electrizante,
+lamia, lamasu, lechuza gigante, león marino, lobo invernal, mantícora,
+mantoscuro, merodeador etéreo, morfolito, oso lechuza, plaga de avispas
+infernales, pegaso, perro intermitente, quimera, rata terrible abisal, remorhaz, tarasca, terrarón unicornio, yrzak.
+(Cambiaformas): aranea, can trásguero, doppelgánguer, fasmo, licántropos, mimeto.
+Cieno: cieno gris, cubo gelatinoso, gelatina ocre, pudin negro.
+Constructo: cobrador, gólem, guardián escudo, homúnculo, inevitable,
+objeto animado.
+Dragón: draco, dragón tortuga, dragón, pseudodragón.
+Elemental (agua): elemental de agua.
+Elemental (aire): acechador invisible, bélkero, elemental de aire.
+Elemental (fuego): elemental de fuego, magmino, thoqqua.
+Elemental (tierra): elemental de tierra, thoqqua.
+Elementales: acechador invisible, bélkero, elemental, magmino, thogqua.
+Fata: dríada, grilio, ninfa, nixi, pixi, sátiro.
+(Frio): criohidra, dragón de plata, dragón blanco, gigante de la escarcha,
+gusano de la escarcha, lobo invernal, méfit de hielo.
+cador de tamaño a la Clase de armadura (CA) de la criatura y al bonificador
+de ataque, así como a ciertas habilidades. El tamaño de la criatura también
+determina cuál es el alcance de sus ataques cuerpo a cuerpo y cuánto espacio
+ocupa en un combate (ver Espacio/Alcance más adelante).
+Dados de golpe (DG)
+En esta línea se indica la cantidad y tipo de DG de la criatura, así como los
+puntos de golpe adicionales que tenga. Entre paréntesis seindicará la cantidad
+media de puntos de golpe para una criatura de la cantidad de DG indicada.
+Los DG totales de la criatura también indican su nivel a la hora de
+determinar el modo en que resulta afectada por los conjuros, su ritmo de
+curación natural y su rango máximo en una habilidad.
+Iniciativa
+Esta línea indica el modificador que la criatura aplicará en sus tiradas de Iniciativa.
+Velocidad
+Este punto indica la velocidad táctica de la criatura en la superficie terrestre (es
+decir, la distancia que puede cubrir de un solo movimiento). Si la criatura lleva
+puesta una armadura que reduzca su velocidad, a continuación aparecerá la
+velocidad base de la criatura sin armadura. Si la criatura dispone de otras modalidades de movimiento, aparecerán tras la anotación principal. Sino se indica lo
+contrario, las modalidades de movimiento serán naturales (y no mágicas). Consulta el glosario para la información sobre las modalidades de movimiento.
+Clase de armadura (CA)
+Esta línea indica la CA de la criatura en combate normal, e incluye una
+mención entre paréntesis de los modificadores que contribuyen a ella
+(normalmente, tamaño, Destreza y armadura natural). A continuación
+figura la CA de toque de la criatura, y sorprendida.
+Las competencias en armadura de una criatura (si tiene alguna) dependen de su tipo, pero por lo general una criatura tiene competencia de forma
+automática en cualquier tipo de armadura que se describa que lleve (ligera,
+intermedia o pesada) y en todos los tipos de armaduras más ligeros.
+Ataque base/Presa
+El número que va delante de la barra separadora de este apartado es el ataque base
+de la criatura (antes de aplicar cualquier modificador). Por lo general el DM no
+necesitará este número, pero algunas veces puede ser útil tenerlo a mano, especialmente si la criatura tiene las dotes Ataque poderoso o Pericia en combate.
+El número detrás de la barra separadora es el bonificador de presa de la criatura, que se utiliza cuando la criatura realiza un ataque de presa o cuando alguien
+(Fuego): azer, dragón de oro, dragón de oropel, dragón rojo, gigante del
+fuego, méfit de fuego, méfit de magma, méfit de vapor, pirohidra.
+Gigante: ettin, gigante, ogro, ogro hechicero, troll.
+Humanoide: elfo, enano, githyanki, githzerai, gnoll, gnomo, gran trasgo,
+hombre lagarto, kóbold, locathah, mediano, orco, osgo, saurión, sirénido,
+trasgo.
+Humanoide monstruoso: arpía, centauro, derro, doppelgánguer, gárgola,
+grimórlock, kuo-toa, medusa, minotauro, saga, sajuaguín, yuan-ti
+(Incorporal): alip, espectro, fantasma, incorpóreo, sombra.
+(Legal): inevitable.
+Muerto viviente: alip, bodak, devorador, engendro vampírico, espectro,
+esqueleto, fantasma, incorpóreo, liche, mohrg, momias, necrario, necrófago,
+noctumbra, sombra, tumulario, vampiro, zombi.
+Planta: broza movediza, chillón, enredadera asesina, ent, hongo fantasmal, hongo violáceo, zarcículos.
+(Reptiliano): hombre lagarto, kóbold, saurión.
+Sabandija: araña monstruosa, ciempiés monstruoso, escorpión monstruoso, insecto gigante, plaga de arañas, plaga de ciempiés, plaga de
+langosta.
+(Tierra): dragón azul, dragón de cobre, gárgola, gigante de piedra, méfit de
+sal, méfit de tierra.
+(Trasgoide): gran trasgo, osgo, trasgo.

@@ -1,0 +1,105 @@
+CAMPEÓN JUSTARCONTE
+Esta figura imponente lleva una armadura digna de un caballero, pero
+flota gracias a un par de alas doradas. Su aire de autoridad y amenaza
+es casi palpable.
+CAMPEÓN JUSTARCONTE VD 10
+Justarconte Pal 4
+Ajeno Mediano (arconte, bueno, extraplanario, legal) LB
+Inic +1; Sentidos visión en la oscuridad 60', visión en la
+penumbra; Avistar +9, Escuchar +9
+Aura amenazadora (20', Vol CD 18 niega), círculo mágico
+contra el mal (10”), valor (aliados a 10' ganan +4
+contra miedo)
+Idiomas celestial, dracónico, infernal, don de lenguas
+CA 23, toque 11, desprevenido 22 (+1 Des, +10 armadura, +2
+natural)
+Inmune enfermedad, electricidad, miedo y petrificación
+Vel 20” (4 casillas) con armadura completa; base 30” VI 40'
+(buena) con armadura completa; base 60'
+Opciones de ataque castigar al mal 1/día (+3 ataque, +4 daño),
+golpe alineado (bueno, legal), golpe de justicia
+Acciones especiales expulsar muertos vivientes 6/día (+5, 2d6+4,
+17), imposición de manos 12 puntos/día, teleportar (a sí
+mismo más 50 Ib. de objetos)
+Conjuros de paladín preparados (NL 2):
+1: favor divino
+Aptitudes sortílegas (NL 6):
+A voluntad: auxilio divino, detectar el mal, llama continua
+Características Fue 21, Des 12, Con 24, Int 10, Sab 11, Car 17
+CE rasgos de arconte
+Dotes Dureza mejorada (El combatiente completo), Reflejos
+rápidos, Soltura con un arma (espadón), Voluntad de hierro
+Habilidades Averiguar intenciones +9, Avistar +9, Concentración
++16, Diplomacia +14, Escuchar +9, Intimidar +12, Moverse
+sigilosamente +5, Saber (los Planos) +9, Saber (religión) +5,
+Supervivencia +0 (+2 en otros planos)
+Posesiones armadura completa +2, espadón +1, amuleto de
+armadura natural +2
+Don de lenguas (Sb): igual que el justarconte estándar.
+Círculo mágico contra el mal (Sb): igual que el justarconte
+estándar.
+Aura amenazadora (Sb): igual que el justarconte estándar.
+Golpe de justicia (Sb): igual que el justarconte estándar.
+Teleportar (Sb): igual que el justarconte estándar.
+Algunos justarcontes ganan niveles en la clase de paladín,
+para convertirse en campeones aún más devotos de su causa.
+El justarconte descrito aquí posee las siguientes puntuaciones
+de característica, antes de los ajustes raciales y aumentos de
+característica por DG: Fue 15, Des 12, Con 14, Int 10, Sab 8,
+Estrategias y tácticas
+Cuando un campeón justarconte decide que la violencia está
+justificada, se asegurará de tener una superioridad abrumadora.
+Además de lanzar auxilio divino sobre sí mismo, se beneficiará de
+su favor divino antes de entrar en combate.
+Un campeón justarconte suele liderar a un gran grupo de otros
+arcontes, habitualmente entre seis y ocho justarcontes estándar,
+varios escuadrones de canarcontes, o un escuadrón de hojarcontes
+(Libro de obras elevadas).
+Volver al mal contra sí mismo es la mayor forma de
+justicia.
+—-Credo de los arcontes
+ENCUENTRO DE EJEMPLO
+Los justarcontes a menudo luchan solos, pero es frecuente que
+acompañen a otros campeones del bien. Ofrecen apoyo aéreo a
+los escuadrones de canarcontes, o responden a las convocaciones mágicas de los clérigos de dioses legales buenos. También
+es común que águilas o búhos gigantes celestiales acompañen
+a estos seres.
+Ángel caído (NE 8): el justarconte Hanzuriel siempre impone
+un juicio rápido y una justicia implacable a los malignos. Con el
+paso de los años, sus impetuosas decisiones lo han ido apartando
+inexorablemente del camino de la rectitud. Reprendido por sus
+superiores y acusado de haber caído en desgracia, Hanzuriel huyó
+de los cielos, convencido de su superioridad moral sobre los “holgazanes picapleitos que se esconden en Celestia mientras el mal
+sigue su curso”,
+Hanzuriel, que ahora ha sufrido un cambio de alineamiento
+involuntario a legal neutral, viaja por el plano Material con dos
+canarcontes de ideas similares a las suyas, juzgando crímenes y
+castigando “criminales” a su discreción. Los aliados canarcontes
+de Hanzuriel se hacen pasar por mortales, para servir como cebo y
+atraer a los malhechores de cada comunidad. Cuando encuentran
+a alguien que según ellos ha quebrantado la ley (por su sentido
+de lo que es legal), avisan a Hanzuriel y después regresan para
+destruir al individuo.
+ECOLOGÍA
+Como ajeno, un justarconte no necesita comer, beber ni dormir.
+Un justarconte no contribuye a la ecología de un área, y un
+arconte evitará llevar a cabo cualquier acción que pueda alterar
+el equilibrio natural de una región, a menos que la consecución
+de la justicia lo requiera.
+Entorno: los justarcontes son nativos de los Siete montes de
+Celestia. Habitan en Empyrea, la ciudad de las Almas templadas,
+en Mertion, la quinta capa del plano, donde sus alas doradas destellan en sus aguas cristalinas.
+Un puñado de justarcontes elige el exilio voluntario del brillante reino de Celestia. Estos campeones permanecen en el plano
+Material, para mantener una guardia eterna sobre los portales
+infernales que bordean los planos Inferiores, siempre atentos
+ante cualquier incursión infernal.
+Características físicas típicas: un justarconte típico se alza
+unos 6' de altura y pesa unas 190 lbs, Se parece a un humanoide
+hermoso, normalmente elfo o humano, con intensos ojos, piel y
+cabello dorados. Los justarcontes prefieren las armaduras completas
+y armas a dos manos; lo normal es que se decanten por los espadones, pero también son habituales las grandes hachas o gujas.
+Los justarcontes no tienen sexo, aunque alguno puede tener
+ciertos rasgos de humanoide femenino o masculino.
+Alineamiento: nativos de Celestia, los justarcontes siempre
+empiezan su existencia como legales buenos. Cuando se sienten
+invadidos por una justa furia, no obstante, pueden enfrentarse a

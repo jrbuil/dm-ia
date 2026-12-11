@@ -1,0 +1,107 @@
+_—_-—GULGAR
+Humanoide monstruoso Grande
+Iniciativa: -2
+Velocidad: 20' con coraza (4 casillas); velocidad base 30'
+CA: 22 (natural +8, tamaño —1, Destreza —2, coraza +5, escudo
+pesado de acero +2), toque 7, desprevenido 22
+Ataque base/Presa: +10/+19
+Ataque: martillo de guerra +14 c/c (2d6+5/x3 o Carga poderosa
+2d6+5/x3 más 2d6) o arco largo compuesto (bonificador Fue
+Ataque completo: martillo de guerra +14/+9 c/c
+y cornada +9 c/c (2d6+2) o 2 golpetazos +14 c/c
+compuesto (bonificador Fue +5) +7/+2 a distancia
+Frente/Alcance 10/10'
+Ataques especiales: hueso cristalino, pulso sónico
+Cualidades especiales: estabilidad, habla subsónica,
+inmunidad al sonido, RD 10/adamantita, sentido de
+la vibración, visión en la oscuridad 60, visión en la
+penumbra
+Tiros de salvación: Fort +6, Ref +5, Vol +8
+Características: Fue 20, Des 7, Con 17, Int 10,
+Habilidades: Avistar -3, Escuchar +10, Intimidar +6, Montar
++10, Trato con animales +7
+Dotes: Arrollar mejorado, Ataque poderoso, Carga
+poderosaza, Embestida mejorada, Romper arma
+mejorado
+Entorno: montañas templadas
+Organización: banda (2-4), escuadra (8-16 más 2 sargentos de
+3.** nivel y 1 líder de 4-7? nivel) o explorador (1 explorador de
+4? nivel montado sobre un yrzak)
+Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: según clase de personaje
+Ajuste de nivel: +5
+Esta criatura enormemente blindada es casi tan ancha como
+alta. Su cabeza es gruesa y larga y su mandíbula cae sobre su
+pecho. Tienen 2 pequeñas orejas parecidas a las de un rinoceronte en lo alto de su cabeza y unos profundos y pequeños ojos
+negros. Su barbilla posee un grueso cuerno cristalino que sobresale hacia ti y dos pequeños colmillos cristalinos que sobresalen
+hacia arriba desde su labio inferior. La piel de la criatura es de
+color gris oscuro y sobresalen cristales de sus hombros y rodillas,
+así como de sus nudillos. Sus manos poseen dos gruesos y fuertes
+dedos con unas grandes uñas de cristal así como un pulgar igualmente grueso. Musculoso y bien armado, te mira fijamente de
+manera severa, sin hacer ningún ruido.
+Antaño nativos del plano Elemental de la tierra, los gulgar
+emigraron al plano Material hace mucho tiempo, huyendo
+de una incursión de los genios. Ahora viven en cordilleras
+montañosas situadas en climas templados, cabalgando sobre
+los vientos a lomos de yrzak y horadando las profundidades
+de las montañas, buscando los cristales que comen para dar
+fuerza a sus huesos.
+Los gulgar parecen criaturas lacónicas y serias, pero en realidad son bulliciosos y llenos de vigor. Su habla es inaudible para
+la mayoría de los seres y suelen ser recelosos de los extraños,
+especialmente con los enanos, una raza con la que han mantenido muchos conflictos en el pasado. Esto oculta la verdadera
+naturaleza de los gulgar, pero su estúpido valor en combate revela
+su verdadera personalidad. ¿
+Un gulgar mide poco más de 6' de altura y pesa de 250 a
+350 lb. Los gulgar tienen una piel de color gris oscuro»y los
+varones suelen ser más oscuros que las hembras. Conforme
+envejecen, las hembras se van volviendo más pálidas y los
+varones van oscureciéndose, lo que convierte a los gulgar
+muy ancianos en blancos o negros. Los huesos cristalinos
+que sobresalen de su piel amarillean con la edad, yolviendose
+opacos. :
+Los gulgar no pueden vocalizar en el espectro normal auditivo
+y realizan pocos sonidos además del sonido de su pulso sónico
+(“guhl-gaar”), del cual obtienen su nombre. Por el contrario, se
+comunican en tonos demasiado bajos, inaudibles para la mayoría
+de los seres. Los gulgar hablan térraro.
+COMBATE
+Los gulgar prefieren entablar combate a lomos de los yrzak (consulta el Manual de monstruos). Domestican y esclavizan a esas bestias mágicas utilizando sus pulsos sónicos y entrenándolas para
+que lleven a los gulgar a la batalla. Cuando está montado sobre
+un yrzak, un gulgar utiliza su arco largo o una lanza (2d6+7/x3,
+o 4d6+14/x3 en una carga montada) para atacar a sus enemigos,
+utiliza su pulso sónico sólo cuando puede hacerlo sin dañar al
+yrzak en la explosión.
+En tierra firme, un gulgar carga directamente al combate,
+comenzando el enfrentamiento con su Carga poderosa. En los
+siguientes asaltos golpea con su martillo de guerra y utiliza
+su cuerno para cornear a un enemigo. Los gulgar disfrutan
+utilizando los ataques de arrollar y de embestida para moverse
+por el campo de batalla y empujar a sus enemigos por las
+colinas donde establecen sus hogares en las montañas. Si un
+enemigo posee un arma que pueda perforar fácilmente su piel
+cristalina, un gulgar arrojará su escudo, cogerá su martillo
+de guerra con ambas manos y realizará un intento de romper
+arma.
+Hueso cristalino (Ex): los ataques de golpetazo y cornear de
+un gulgar son considerados adamantinos a efectos de superar la
+RD y la dureza.
+Las protuberancias cristalinas de los nudillos, pecho y hombros de un gulgar están hechas de un material orgánico tan duro
+como la adamantita, pero se tornan tan frágiles como el cuarzo
+cuando son separados del gulgar.
+Pulso sónico (Ex): como una acción estándar, un gulgar
+puede emitir un cono de sonido de 30' que inflige 3dé6 puntos
+de daño sónico y puede ensordecer a los enemigos. Cualquier
+criatura en el área debe realizar con éxito un TS de Fortaleza CD
+18 o quedará sorda durante una hora. Las criaturas ensordecidas
+no pueden volver a quedar sordas, pero siguen recibiendo el daño
+sónico de otros ataques de pulso sónico.
+Una vez que utilizando esta aptitud, un gulgar debe esperar
+1d4 asaltos antes de volver a utilizarla. Este es un efecto de
+sonido. La CD de la salvación se basa en la Constitución.
+Esta habilidad (Ex): un gulgar gana un bonificador +4 a
+las pruebas de habilidad hechas para resistir ser embestido o
+derribado cuando permanece en el suelo (pero no cuando trepa,
+monta un animal volador o no se encuentra tocando el suelo
+firme).

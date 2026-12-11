@@ -1,0 +1,115 @@
+“Tesoro: estándar
+“Alineamiento: caótico maligno (a menudo)
+Avance: según clase de personaje
+Ajuste de nivel: +3
+“Este semidragón está basado en un guerrero humano de 4? nivel con
+las puntuaciones de característica siguientes: Fue 14, Des 13, Con 16,
+Combate
+'Los guerreros semidragones utilizan armas a dos manos (a menudo
+¡exóticas). Son agresivos y temperamentales, y se mueren de ganas por
+entrar en combate. Muchas veces lideran a otros guerreros malignos,
+aunque siguen combatiendo de forma individual.
+Arma de aliento (Sb): línea de 30', 1 vez por día, daño 6d8 por
+ácido, reflejos CD 14 para mitad de daño. La CD de la salvación utiliza
+¡el bonificador de Constitución,
+Posesiones: armadura completa +1, espada de dos hojas de gran calidad,
+psbalinas.
+CÓMO CREAR UN SEMIDRAGÓN
+"Semidragón” es una plantilla heredada que puede añadirse a cualquier
+criatura corporal viva a la que llamaremos a partir de ahora “criatura
+base”. Ésta utilizará todas las estadísticas y aptitudes especiales de la
+criatura base, con las siguientes excepciones.
+Tipo y tamaño: el tipo de la criatura cambia a dragón. No debes
+¡volver a calcular el ataque base, o las salvaciones. El tamaño no
+¡cambia,
+| Dados de golpe: el tipo de DG se incrementa en 1 tamaño de dado,
+"hasta un máximo de d12. No incrementes los DG de clase.
+y Velocidad: los semidragones de tamaño Grande o superior
+'poseerán alas y podrán volar al doble de su velocidad táctica terres-
+¡tre (máximo 120') con maniobrabilidad regular, Un semidragón de
+"tamaño Mediano o menor no tiene alas.
+CA: la armadura natural mejora en +4.
+Ataque: un semidragón posee 2 ataques de garra y uno de mordisco,
+y las garras son su arma de ataque principal. Si la criatura base puede
+utilizar armas manufacturadas, el semidragón conservará esa aptitud.
+Un semidragón que combata sin armas utilizará una garra cuando
+haga una acción de ataque. Cuando tenga un arma manufacturada,
+utilizará la garra como un ataque natural secundario adicional.
+Ataque completo: un semidragón que combata sin armas utilizará ambas garras y su mordisco para efectuar un ataque completo.
+Si tiene un arma manufacturada, la utilizará como ataque principal
+y usará su mordisco como ataque natural secundario. Si tiene una
+mano libre, utilizará una garra como un ataque natural secundario
+adicional.
+Daño: los semidragones poseen ataques de mordisco y garra. Si la
+¡criatura base carece de tales formas de ataque, utiliza los valores de
+'daño de la siguiente tabla. De lo contrario, utiliza los que sean mayores
+¡entre los de la criatura base o los indicados a continuación.
+Tamaño Daño de mordisco Daño de garra
+Minúsculo 1 —
+Diminuto 1d2 1
+Menudo 1d3 1d2
+Pequeño 1d4 1d3
+Mediano 1d6 1d4
+Grande 1d8 1d6
+Enorme 2d6 1d8
+Gargantuesco 3d6 2d6
+Colosal Ad6 3d6
+| Ataques especiales: los semidragones conservan todos los ataques
+especiales de la criatura base y, además, adquieren un arma de aliento
+(basada en la variedad de dragón) que pueden utilizar 1 vez al día. Un
+arma de aliento de un semidragón inflige 6d8 puntos de daño. Una salvación de Reflejos con éxito (CD 10 + 1/2 DG raciales del semidragón
++ modificador de Con del semidragón) reducirá el daño a la mitad.
+Variedad de dragón Arma de aliento
+Azul Línea de relámpago de 60'
+Blanco Cono de frío de 30'
+Negro Línea de ácido de 60'
+Rojo Cono de fuego de 30'
+Verde Cono de gas corrosivo (ácido) de 30'
+Bronce Línea de relámpago de 60'
+Cobre Línea de ácido de 60'
+Oro Cono de fuego de 30'
+Oropel Línea de fuego de 60'
+Plata Cono de frío de 30'
+Cualidades especiales: los semidragones poseen todas las cualidades especiales de la criatura base, además de visión en la penumbra
+y visión en la oscuridad hasta una distancia de 60”. Son inmunes a los
+efectos de dormir y parálisis, y poseen inmunidades adicionales en
+base a la variedad de dragón.
+Variedad Variedad
+de dragón Inmunidad de dragón Inmunidad
+Azul Electricidad Bronce Electricidad
+Blanco Frío Cobre Ácido
+Negro Ácido Oro Fuego
+Rojo Fuego Oropel Fuego
+Verde Ácido Plata Frío
+Características: incrementa de este modo las poseídas por la criatura
+Habilidades: los semidragones obtienen puntos de habilidad como
+dragones y tiene unos puntos de habilidad igual a (6 + modificador de
+Inteligencia) x (DG + 3). No incluyas los DG por niveles de clase en
+este cálculo, el semidragón solamente obtiene puntos de habilidad de
+ajeno por sus DG raciales, y obtiene la cantidad normal por sus niveles
+de clase. Trata como habilidades de clase o cláseas las habilidades de la
+lista de la criatura base y como transcláseas las demás.
+Entorno: igual que la criatura base o la variedad de dragón.
+Valor de desafío: igual que la criatura base +2 (mínimo 3).
+Alineamiento: igual que la variedad de dragón.
+Avance: igual que la criatura base +3.
+o SEMIINFERNAL
+La naturaleza mágica de los infernales les permite cruzarse casi con
+cualquier criatura. Esta descendencia infernal, que se cría en las profundidades de los oscuros planos inferiores, son abominaciones que
+acosan a criaturas mortales.
+Los demonios y diablos llevan a su progenie hasta el plano Material, dejándola suelta por el mundo. Sin embargo, hay veces en que los
+infernales fuerzan a criaturas mortales con intención de crear híbridos malignos; las criaturas más depravadas incluso están dispuestas a
+participar voluntariamente en tales actos. Los descendientes semiinfernales suelen ser destruidos tras el parto, pero algunos sobreviven
+para convertirse en grotescas parodias de sus progenitores mortales.
+En muy raras ocasiones, estas criaturas aprenden de su progenitor
+no infernal, adoptan sus peculiaridades y se apartan de su herencia
+maligna,
+Sin importar su forma, los semiinfernales siempre resultan atroces
+a la vista, pues poseen escamas oscuras, cuernos, brillantes ojos rojos,
+alas de murciélago, un olor fétido o algún otro signo que demuestre su
+maligna corrupción.
+Los semiinfernales, que nunca llegan a encajar en ninguna sociedad
+mortal, suelen ser solitarios. En los planos inferiores son maltratados
+y ridiculizados por su naturaleza impura. Entre los no infernales, son
+auténticos parias; odiadas corrupciones del orden natural. A veces,
+los semiinfernales humanoides reciben el nombre de “cambión”. A

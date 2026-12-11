@@ -1,0 +1,88 @@
+Adiestrar animal: el animal afectado gana 1 truco adicional
+por cada 2 niveles de lanzador durante 1 hora/nivel.
+Facilitar escalada: haces que una superficie vertical sea
+fácil de Trepar (CD 10).
+Favor de la naturaleza: el animal tocado obtiene un bonif. de
+suerte a las tiradas de ataque y de daño de +1/3 niveles.
+Llamamiento al saber auditivo: ganas +4 a las pruebas de
+Escuchar, además de sentido ciego o vista ciega si tienes 5
+o más rangos en Escuchar.
+Llamamiento al saber estable: obtienes un bonificador
+de +4 a las pruebas de Equilibrio y puedes mantener el
+equilibrio sobre superficies impracticables si tienes 5 o
+más rangos en esa habilidad.
+CONJUROS DE EXPLORADOR (3* NIVEL)
+Mezclarse con los bosques: obtienes un bonificador de
+capacidad de +20 a las pruebas de Esconderse y Moverse
+sigilosamente en un tipo de terreno.
+Tormenta de cuchillas: rápido. Realizas ataques cuerpo a
+cuerpo contra todos los enemigos a los que amenazas.
+CONJUROS DE EXPLORADOR (4: NIVEL)
+Azote de enemigos: tu arma se convierte en +5 e inflige
++2d6 de daño contra un enemigo predilecto.
+Tormenta de flechas: rápido. Realizas un ataque a distancia
+contra cada enemigo que se halle a un incremento de
+distancia o menos.
+NUEVOS CONJUROS
+CONJUROS DE HECHICERO Y MAGO
+(le NIVEL)
+Adiv Búsqueda instantánea: rápido. Realiza una prueba
+de Buscar con +2 como una acción gratuita.
+Cerrajero instantáneo: rápido. Realiza una prueba
+de Abrir cerraduras o Inutilizar mecanismo con +2
+como una acción gratuita.
+Disparo de francotirador: rápido. No tienes límite
+a la distancia en tu siguiente ataque furtivo.
+Disparo dirigido: rápido. Ignoras los penalizadores por
+distancia con tus ataques a distancia durante 1 asalto.
+Finta intuitiva: rápido. Gana +10 a tu siguiente
+prueba de Engañar para fintar en combate.
+Golpe de gólem: rápido. Puedes afectar con tu ataque
+furtivo a constructos durante 1 asalto.
+Impacto crítico: rápido. Durante 1 asalto obtienes
++1d6 al daño, doblas el rango de amenaza, y ganas +4 a
+las tiradas de ataque para confirmar golpes críticos.
+Mente de flecha: inmediato. Amenazas las casillas
+cercanas con tu arco y disparas sin provocar ataques
+de oportunidad.
+Toque del maestro: rápido. Ganas competencia con
+un arma o escudo tocado durante 1 min/nivel.
+Encan Distraer al asaltante: rápido. Una criatura queda
+desprevenida durante 1 asalto.
+Trans Movimientoacelerado: rápido. Equilibrio, Mov :igilos.
+o Trepar a velocidad normal sin penaliz. a la prueba.
+Retirada expeditiva rápida: rápido. Tu velocidad
+aumenta en 30' durante 1 asalto.
+CONJUROS DE HECHICERO Y MAGO
+(22NIVEL)
+Abjur Postura de dagaconjuro: rápido. Ganas un bonif.
+introspectivo de +2al ataque y al daño sirealizas un ataque
+completo, RD 5 + el nivel del lanzador si luchas a la defensiva, y RD 5/magia si usas la acción de defensa total.
+Adiv Llamamiento al saber auditivo: ganas +4 a las
+pruebas de Escuchar, además de sentido ciego o vista
+ciega si tienes 5 0 más rangos en Escuchar.
+Llamamiento al saber estable: obtienes un bonificador de +4 a las pruebas de Equilibrio y puedes
+mantener el equilibrio sobre superficies impracticables si tienes 5 o más rangos en esa habilidad.
+Encan Rabia descerebrada: el objetivo está obligado a
+atacarte físicamente durante 1 asalto/nivel.
+lus  Entramado de filos: rápido. Tu ataque cuerpo a
+cuerpo atonta a tu oponente.
+Nigro Toque atormentador: inflinges 1d6 +1/nivel de daño;
+también infliges daño de ataque furtivo si lo tienes.
+Trans Arma sónica: el arma tocada inflige +1d6 de daño
+sónico con cada impacto.
+Golpe incorporal: rápido. Tus ataques cuerpo a cuerpo
+golpean como si fueran ataques de toque durante 1 asalto.
+Volar rápido: rápido. Obtienes velocidad de vuelo de
+60' durante 1 asalto.
+CONJUROS DE HECHICERO Y MAGO
+llus Arma espectral: rápido. Utiliza un arma cuasi real
+para llevar a cabo ataques de toque.
+CONJUROS DE HECHICERO Y MAGO
+(42NIVEL)
+Trans Bastón enredador: rápido. Un bastón gana agarrón
+mejorado y puede constreñira los enemigos apresados.
+CONJUROS DE HECHICERO Y MAGO
+(S2£NIVEL)
+Tlus — Forma sombría: obtienes +4 a las pruebas de
+Esconderse, Moverse sigilosamente y Escapismo, y

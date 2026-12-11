@@ -1,0 +1,93 @@
+base +0; Pre -17; Atq o Atq compl -;Espacio/Alcance 1/0; AE
+transmitir conjuros de toque; CE anfibio, comunicarse con su
+amo, evasión mejorada, visión en la penumbra; AL N; TS Fort
+Habilidades y dotes: Avistar +4, Esconderse +21, Escuchar
++4; Alerta.
+Comunicarse con su amo (Ex): Berkich puede comunicarse
+verbalmente con Vadamar. Las demás criaturas no entenderán
+lo que digan si no es mediante ayuda mágica.
+Evasión mejorada (Ex): de verse sometido a un ataque que
+normalmente permite un TS de Reflejos para medio daño,
+Berkich no sufre ninguno si realiza la salvación con éxito y
+sólo la mitad si la falla.
+Transmitir conjuros de toque (Sb): Berkich puede transmitir
+los conjuros de toque de su amo (consulta Familiares, páginas
+44 y 45 del Manual del jugado».
+Habilidades: la coloración de un sapo le proporciona un
+bonificador racial de +4 a las pruebas de Esconderse.
+MENTE SOMBRIA (Ms)
+Un espectro en los pensamientos de los incautos, la mente
+sombría (NdT: aunque hemos utilizado el femenino para el nombre de
+la ase de prestigio, ésta está abierta tanto a mujeres como a hombres)
+se mueve por entre los enrevesados senderos de la mente con la
+misma facilidad con la que se desliza por las oscuras callejuelas
+de la ciudad. Ésta fusiona poderes psiónicos y asombroso
+sigilo en un todo eficaz. Aunque pueden ser espías o ladrones
+capaces, se vena sí mismas como mucho más. Consideran que
+su entrenamiento y sus poderes psíquicos son una extensión
+de un profundo proceso de autoexamen que necesita de las
+metas y motivaciones más secretas de otros.
+Si bien algunas mentes sombrías reciben en secreto adiestramiento por parte de gobiernos, cábalas encubiertas y otras
+organizaciones por el estilo, la mayoría se entrenan en un
+convento distante. Estos ascetas abandonan muchos de los
+objetivos mundanos que tenían antes de unirse al monasterio
+de la Mente sombría, consagrándose en vez de ello aescudriñar
+las mentes y los secretos de otros. El riguroso entrenamiento
+subraya la necesidad de ver los defectos y los entresijos de otros
+como extensiones de sus propias experiencias. Para una de
+ellas, el conocimiento y la verdadera comprensión proceden
+del uso de las motivaciones secretas de otros como un medio
+para alcanzar la conciencia de uno mismo.
+La mayoría de las mentes sombrías comienzan sus carreras
+como psiónicos y más tarde diversifican sus habilidades y
+aptitudes adquiriendo un nivel de pícaro. Los guerreros psíquicos también se sienten atraídos por la clase, aunque es más
+probable que escojan las de explorador o ninja para convertirse en multiclase que no la de pícaro. Si bien los indómitos
+están tan capacitados como los psiónicos para adquirirla,
+pocos de ellos se convierten en mentes sombrías (para una
+información completa referente a las clases y los poderes
+psiónicos, consulta el Manual de psiónica expandido).
+Adaptación: con su excelente selección de habilidades y
+constante progresión de poderes psiónicos, las mentes sombrías
+puede ser remodeladas de manera que ocupen casi cualquier
+hueco. Simplemente cambia los poderes que aprenden de
+manera gratuita para ajustarlos al estilo que le deseas dar ala
+clase. A continuación te ofrecemos dos ejemplos. Los poderes.
+indicados en ellos reemplazan la aptitud 1: nivel de leer pensamientos, la de nublar mente del 3>y la de nublar mente en grupo
+del 92 de la mente sombría.
+Infiltrador cerebral (espía psiónico): 1:: distraer, 3:* forzar
+enlace sensorial, 9:: sonda mental.
+Matapensamientos (asesino psiónico): 1: ocultar el pensa:
+miento, 3%: atontar mediante energía, 95: mente en blanco personal.
+Dado de golpe: de.
+PRERREQUISITOS
+Para poder convertirse en mente sombría, un personaje ha
+de reunir las siguientes características:
+Ataque base: +3.
+Habilidades: Esconderse 5 rangos, Juego de manos 3
+rangos, Moverse sigilosamente 5 rangos.
+Especi
+Especial: capaz de manifestar capullo de ocultación.
+** nivel de manifestador.
+HABILIDADES DE CLASE
+Las habilidades de clase de la mente sombría (y la característica
+clave de cada una) son Abrir cerraduras (Des), Artesanía (Int)
+Autohipnosis* (Sab), Averiguar intenciones (Sab), Avistar
+(Sab), Buscar (Int), Concentración” (Com), Conocimiento de
+psiónica* (Ing), Engañar (Car), Escapismo (Des), Esconder
+(Des), Escuchar (Sab), Inutilizar mecanismo (Int) Juego de
+manos (Des), Moverse sigilosamente (Des), Piruetas (Des)
+Saber (psiónica)* (Ing) y Saltar (Fue).
+*Nueva habilidad o uso de habilidad descrito en el Manual
+de psiónica expandido.
+Puntos de habilidad en cada nivel: 4 + modif. de Int
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio mente
+sombría:
+Competencia conarmas y armaduras: las mentes sombría
+no adquieren ninguna competencia con armas ni armadurss
+Poderes conocidos: a cada nivel indicado en la tabk
+adjunta, una mente sombría obtiene puntos de poder diarios
+adicionales y acceso a nuevos poderes descubiertos comosí
+también hubiese adquirido un nivel en una clase de manifis
+tador psiónico a la que perteneciera antes de añadir la clas
+de prestigio. Sin embargo, no obtiene ningún otro de los

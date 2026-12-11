@@ -1,0 +1,93 @@
+Kenku, Gue 1." nivel
+Humanoide Mediano (kenku)
+Dado de golpe: 1d8-1 (3 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas)
+CA: 17 (Destreza +2, camisote de malla +4,
+broquel +1), toque 12, desprevenido 15
+Ataque base/Presa: +1/+1
+Ataque: garra +1 c/c (1d3) o espada corta +2 c/c
+o arco corto +3 distancia (1d6/x3)
+Ataque completo: 2 garras +1 c/c (1d3) o espada corta +2 c/c
+o arco corto +3 distancia (1d6/x3)
+Frente/Alcance: 5/5
+Ataques especiales: =
+Cualidades especiales: aliado mayor, imitar, visión en la penumb
+Tiros de salvación: Fort +1, Ref +2, Vol +0
+Características: Fue 11, Des 14, Con 8,
+Habilidades: Esconderse +1, Montar +2, Moverse
+sigilosamente +0, Saltar 1, Trepar +1
+Dotes: soltura con un arma (espada corta)
+Entorno: llanuras templadas
+Organización: solitario, pareja o banda (3-12)
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: +0
+— La velocidad base de un kenku es 30". |
+— Aliado mayor (Ex): los kenku trabajan excepcionalmente
+bien con sus aliados. Cuando sean ayudados en una prueba de
+habilidad o en un ataque por un aliado, o cuando ellos ayudan
+a otro, un kenku recibe o aplicada un bonificador +3 a su
+prueba o a su ataque (en lugar del bonificador +2 habitual). No
+sólo eso, un kenku gana un bonificador +4 al ataque contra un
+oponente flanqueado por un aliado (el lugar del bonificador +2
+habitual).
+— Imitar (Ex): un kenku puede imitar perfectamente
+sonidos voces y acentos que le sean familiares. Esta aptitud
+no le permite un kenku hablan idiomas que normalmente no
+pueda hablar. Para duplicar la voz de un individuo específico,
+un kenku realiza una prueba de Engañar; un oyente que esté
+familiarizado con la voz imitada debe realizar con éxito una
+prueba opuesta de Averiguar intenciones para descubrir que la l
+voz no es la genuina.
+— Armas naturales: 2 garras (1d3).
+— Bonificador racial +2 a las pruebas de Esconderse y Moverse
+sigilosamente.
+— Visión en la penumbra.
+— Idiomas automáticos: común y kenku. Idiomas adicionales:
+aurano, enano, gnomo, mediano.
+— Clase predilecta: pícaro.
+— Ajuste de nivel: +0.
+Kenku furtivo, Per 1" nivel
+Humanoide Mediano (kenku)
+30' (6 casillas)
+16 (Destreza +2, armadura de cuero +2, broquel +1),
+toque 13, desprevenido 13
+ado) o cachiporra —1 c/c (1d6-1 no letal)
+o arco corto +3 a distancia (1d6-1/x3)
+ado) o cachiporra 1 c/c (1d6-1 no letal)
+oarco corto +3 a distancia (1d6-1/x3)
+ataque furtivo
+ra aliado mayor, encontrar trampas, imitar,
+visión en la penumbra
+Abrir cerraduras +7, Avistar +3, Buscar +3,
+Disfrazarse +6, Engañar +6, Esconderse +6, Escuchar +3,
+Inutilizar mecanismo +5, Juego de manos +5, Moverse
+sigilosamente +6, Piruetas +5, Reunir información +6
+Iniciativa mejorada
+llanuras templadas
+solitario, pareja o banda (3-12)
+estándar
+normalmente neutral maligno
+según clase de personaje
+OS KENKU EN EBERRON
+Una red de espías kenku que se llaman a sí mismos la Noche
+veloz, se ha infiltrado en varias ciudades a través de Khorvaire.
+La Noche veloz mantiene lugares secretos de reunión (llamados "aguileras”) en Zarash'ak (la Marca sombría), el Gran risco
+(Droaam), Sharn y Starilaskur (Breland), Cráneo del draco
+(Darguun), Taer Valaestas (Valenar) y Nuevo trono (Q'barra).
+Los gremios de ladrones y asesinos kenku prevalecen por igual;
+el mayor de estos gremios se llama la Bandada del ojo sombrío,
+con base en Starilaskur.
+El majestuoso maestre del gremio Ojosombrío (NM hembra
+kenku Pcr 8/Asn 4), tiene un plumaje blanco que testifica su
+avanzada edad y existe el rumor de que está buscando un sucesor
+digno.
+OS KENKU EN FAERÚN
+Los kenku habitan ciudades por todo el sur de Faerún y tienen
+un gran gremio de ladrones y asesinos aunque está poco organizado, llamado los Zarpadagas, con base en Espolón de Zazes.
+Los kenku que viven en las naciones orientales de Veldorn y
+Estagund pueden remontar sus antepasados muy al este, hasta
+Kara-Tur.

@@ -1,0 +1,9 @@
+Espacio
+y alcance
+Gargantuesco [largo]
+Espacio; 4 casillas [20”]
+Alcance: 3 casillas [157]
+Con arma de alcance: 6 casillas
+Espacio:4 casillas [207]
+Alcance: 4 casillas [107]
+Con arma de alcance: 8 casillas [407]

@@ -1,0 +1,66 @@
+Las moles sanguíneas son cuerpos reanimados mediante la infusión de sangre de víctimas inocentes, fruto de rituales oscuros
+e inimaginables. Sus cuerpos abotargados están llenos de una
+viscosidad sanguinolenta y otros fluidos impíos, lo cual les concede la capacidad de absorber una cantidad asombrosa de daño
+antes de caer.
+Aunque los guerreros moles sanguíneas son la forma más
+común de este muerto viviente, los nigromantes y sacerdotes más
+viles a menudo crean versiones más grandes y feroces, como los
+gigantes o aplastadores.
+GUERRERO MOLE SANGUÍNEA
+Puede que antaño esto haya sido un hombre, pero ahora no es más
+que un horror hinchado con venas dilatadas que surcan toda su pálida
+piel. Trozos de tela raída son todo lo que cubre su amorfo cuerpo. Sus
+ojos vacíos se posan sobre vosotros y se lanza hacia adelante agitando
+unos puños enormes.
+GUERRERO MOLE SANGUÍNEA VD 4
+Muerto viviente Mediano siempre NM
+Inic -1; Sentidos visión en la oscuridad 60', visión en la penumbra;
+Avistar +0, Escuchar +0
+Idiomas comprende las órdenes de su creador
+CA 11, toque 9, desprevenido 11 (-1 Des, +2 natural)
+Inmune inmunidades de muerto viviente
+Debilidades frágil
+Vel 20' (4 casillas)
+Espacio 5'; Alcance 5'
+Atq base +5; Prs +8
+Características Fue 16, Des 9, Con-—, Int—, Sab 10, Car 1
+CE atiborrado de sangre, rasgos de muerto viviente
+Dotes —
+Habilidades Avistar +0, Escuchar +0
+Avance ver texto
+Frágil (Ex): un guerrero mole sanguínea
+sufrirá 1d6 puntos de daño adicional
+cada vez que sufra al menos 1 punto
+de daño de un arma cortante o
+perforante.
+Atiborrado de sangre (Ex): un
+guerrero mole sanguínea
+siempre obtiene el máximo
+de pg posibles de cada DG.
+Además, obtiene un bonificador
+de 2 pg por cada DG.
+GIGANTE MOLE SANGUÍNEA
+Parece como si la hinchada piel de este colosal gigante abotargado
+estuviese a punto de rasgarse. Gruesas venas recorren todo su cuerpo,
+y en algunos puntos su mole ondula como contuviese una gran cantidad de fluidos.
+GIGANTE MOLE SANGUÍNEA VD 6
+Muerto viviente Grande siempre NM
+Inic -2; Sentidos visión en la oscuridad 60”, visión en la penumbra;
+Avistar +0, Escuchar +0
+Idiomas comprende las órdenes de su creador
+CA 13, toque 7, desprevenido 13 (-1 tamaño, -2 Des, +6 natural)
+inmune inmunidades de muerto viviente
+Debilidades frágil
+Vel 20' (4 casillas)
+Espacio 10'; Alcance 10'
+Atq base +7; Prs +22
+Características Fue 33, Des 6, Con -, Int -, Sab 10, Car 1
+CE atiborrado de sangre, rasgos de muerto viviente
+Dotes —
+Habilidades Avistar +0, Escuchar +0
+Avance ver texto
+Frágil (Ex): como el guerrero mole sanguínea.
+Atiborrado de sangre (Ex): como el guerrero mole sanguínea.
+Aplastador mole
+sanguínea
+nte mole sanguínea Guerrero mole sanguinea

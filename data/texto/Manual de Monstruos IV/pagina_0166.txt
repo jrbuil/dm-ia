@@ -1,0 +1,114 @@
+TAJADOR DE LA PROGENIE VERDE
+Una forma dracónica salta del agua, hendiendo el aire con alas
+provistas de garras y espolones afilados en sus puntas. La cresta de
+su frente, que se extiende por su lomo, sugiere que esta bestia tiene
+algún punto en común con los dragones verdes.
+TAJADOR DE LA PROGENIE VERDE VD 7
+Bestia mágica Grande (sangre dracónica) siempre LM
+Inic +7; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +9, Escuchar +8
+Idiomas dracónico
+CA 19, toque 12, desprevenido 16; Esquiva, Movilidad (-1
+tamaño, +3 Des, +7 natural)
+Inmune ácido, parálisis, sueño
+Vel 50” (10 casillas), Nd 50”; Ataque elástico
+C/C 2 alas filosas +15 cada una (2d6+6/18-20/x3) y mordisco
+Espacio 10'; Alcance 5' (10' con mordisco)
+Opciones de ataque crítico aumentado, impacto mágico
+Acciones especiales arma de aliento
+CONOCIMIENTO SOBRE LOS TAJADORES
+DE LA PROGENIE VERDE
+Los personajes con rangos en Saber (arcano) pueden aprender más
+cosas sobre los tajadores de la progenie verde. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores. Quienes reconozcan el linaje de estas criaturas
+también podrán hacer uso de una prueba de Saber (religión) para
+aprender más.
+Saber (arcano)
+CD Resultado
+17 Esta criatura es un tajador de la progenie verde, una
+sádica bestia mágica relacionada con los dragones
+verdes. Este resultado revela todos sus rasgos de
+bestia mágica.
+22  Lostajadores de la progenie verde son inmunes al ácido,
+la parálisis y los efectos de sueño. Tienen un arma de
+aliento ácida, así como alas con espolones y cuchillas
+muy afiladas, con las que fustigan a sus presas.
+27 Los tajadores de la progenie verde viven para matar y
+prefieren emboscar a sus rivales, acercándose y
+alejándose sin cesar para ir despedazándolos poco a poco.
+32 Los tajadores de la progenie verde forman parejas
+estables que defienden sus nidos con ferocidad. Uno
+vigila los huevos mientras el otro caza, sin alejarse mucho
+para poder responder a cualquier sonido de alarma.
+Saber (religión)
+CD Resultado
+17 Los tajadores de la progenie verde forman parte de la
+progenie de Tiamat.
+22 Los saltadores de la progenie verde pueden ser
+hallados entre otros adoradores de Tiamat.
+27  Losejércitos de Tiamat emplean a los tajadores de la
+progenie verde como tropas de choque,
+aprovechándose de su ferocidad y pasión por la
+sangre.
+I [lA
+Características Fue 22, Des 17, Con 16, Int 5, Sab 15, Car 12
+CD bendición de Tiamat (ácido), respiración acuática
+Dotes Ataque elástico, Esquiva, Iniciativa mejorada, Movilidad
+Habilidades Avistar +9, Escuchar +8, Nadar +14, Saltar +22
+Avance 11-19 DG (Grande); 20-30 DG (Enorme)
+Crítico aumentado (Ex): las alas filosas de un tajador de la
+progenie verde tienen un rango de amenaza de crítico de 18
+a 20, y causan triple daño con cada crítico confirmado.
+Arma de aliento (Sb): cono de 20', una vez cada 1d4 asaltos,
+daño 5d6 por ácido, Reflejos CD 18 mitad.
+El daño del arma de aliento aumenta 1d6 por cada 2 DG
+adicionales de la criatura.
+Bendición de Tiamat (ácido) (Sb): todos los engendros de la
+progenie de Tiamat a 5' de un tajador de la progenie verde
+obtienen inmunidad al ácido.
+Respiración acuática (Ex): un tajador de la progenie verde puede
+respirar bajo el agua de forma indefinida, e incluso emplear
+su arma de aliento mientras está sumergido.
+Habilidades: los tajadores de la progenie verde disponen de
+un bonificador +8 racial a sus pruebas de Saltar. También
+cuentan con un bonificador +8 racial a sus pruebas de
+Nadar realizadas para llevar a cabo alguna acción especial o
+evitar un peligro. Siempre pueden elegir 10 en sus pruebas
+de Nadar, incluso aunque estén distraídos o amenazados.
+También pueden realizar una acción de correr mientras
+nadan, siempre que sea en línea recta.
+Llamados coloquialmente “rastrillos” por los elfos del bosque u
+otros habitantes de la foresta, los tajadores de la progenie verde
+son depredadores voraces que acechan en bosques y pantanos.
+Debido a que sus alas modificadas ya no sirven a su propósito
+original, estas criaturas no pueden volar, pero sí saltar distancias asombrosas.
+Estrategía y tácticas
+Los tajadores son cazadores sagaces que emplean a la perfección
+las tácticas de guerrilla. Suelen permanecer al acecho bajo el
+agua o entre la maleza, empleando su Ataque elástico con gran
+eficacia. Saben que alguno de sus ataques alcanzará un punto
+vital, acabando de un golpe con su víctima.
+Contra varios enemigos, un tajador solitario maniobrará para
+alcanzar a todos los que pueda con su arma de aliento, incluso
+aunque provoque ataques de oportunidad. Un tajador rodeado
+tratará de abrirse paso para huir, concentrándose en el enemigo
+que parezca más débil hasta que tenga vía libre.
+Los tajadores son rivales mucho más peligrosos en grupo.
+Son lo bastante inteligentes como para concentrar sus ataques
+sobre un enemigo concreto, en principio aquel que presente
+la mayor amenaza para ellos. Emplearán sus armas de aliento
+con alegría, ya que todos ellos son inmunes al ácido y pueden
+salpicarse mutuamente sin consecuencias.
+Encuentros de ejemplo
+Los tajadores pueden hallarse en solitario o en parejas estables,
+oal servicio de los ejércitos de Tiamat.
+Pareja (NE 7 o 9): el grupo se topa con el nido de un par de
+tajadores de la progenie verde. Sólo hay uno presente, vigilando
+los huevos, que atacará con furia a losintrusos. Una veziniciado
+el combate, el tajador avisará a su pareja con un rugido rasposo.
+Su compañero llegará en 1d4 asaltos y tratará de acabar con algún
+PJ en la periferia del combate.
+Grupo (NE >10): tres o más tajadores aúnan sus esfuerzos
+para cazar a una presa de gran tamaño o masacrar a muchas más
+débiles.

@@ -1,0 +1,106 @@
+frente al frío, independientemente de si se permite un TS o si
+su salvación tiene éxito.
+Subtipo incorporal: algunas criaturas son incorporales por
+naturaleza, mientras que otras (como las que se convierten en
+fantasmas) pueden adquirir este subtipo. Una criatura incorporal carece de cuerpo físico. Sólo pueden causarles daño otras
+criaturas incorporales, armas mágicas o criaturas que ataquen
+como si las llevasen, o los conjuros y aptitudes sortílegas o
+sobrenaturales. Son inmunes a todo tipo de ataque no mágico.
+Incluso cuando sean alcanzadas por conjuros o armas mágicas,
+dispondrán de un 50% de probabilidades de ignorar el daño infligido por dicha fuente corporal (excepto los efectos de fuerza,
+como los proyectiles mágicos, la energía positiva o negativa o
+los ataques de armas con la aptitud fantasmal). Aunque el agua
+bendita tampoco es mágica puede afectar a los muertos vivientes
+incorporales, pero estos siempre cuentan con el 50% de probabilidades de ignorar dicho ataque.
+Los ataques de una criatura incorporal atraviesan (ignoran)
+las armaduras, escudos y armaduras naturales, aunque los bonificadores de desvío y los efectos de fuerza (como una armadura
+de mago) funcionan de forma normal contra ellas. Los ataques no
+mágicos realizados por una criatura incorporal con un arma de
+cuerpo a cuerpo no tendrán efecto sobre las criaturas corporales, y cualquier ataque realizado por una criatura incorporal en
+cuerpo a cuerpo con un arma mágica contra una criatura corporal sufrirá un 50% de probabilidad de fallo, excepto aquellos
+realizados con un arma fantasmal.
+Cualquier equipo llevado o transportado por una criatura
+incorporal también será incorporal mientras permanezca en
+su posesión. Un objeto abandonado por la criatura perderá su
+cualidad incorporal (y la criatura perderá su capacidad para
+manipularlo). Si una criatura incorporal usa un arma arrojadiza o
+a distancia, el proyectil se volverá corporal nada más ser lanzado
+y podrá afectar a los objetivos corporales de forma normal (sin
+probabilidad de fallo). Los objetos mágicos en posesión de una
+criatura incorporal funcionan de forma normal, en lo referente
+a su efecto sobre la criatura u otro objetivo. De forma similar, los
+conjuros lanzados por una criatura incorporal pueden afectar a
+las criaturas corporales de forma normal.
+Una criatura incorporal no dispone de bonificador de armadura natural, pero posee un bonificador de desvío a la CA iguala
+su bonificador de Carisma (como mínimo +1, incluso aunque la
+puntuación de Carisma de la criatura no sea lo bastante alta).
+Una criatura incorporal puede entrar en objetos sólidos o
+atravesarlos a voluntad, pero deben permanecer adyacentes al
+exterior del objeto, por lo que no podrán atravesar un objeto
+cuyo espacio sea más voluminoso que ellos. Pueden sentir la
+presencia de criaturas y objetos en una casilla adyacente a su
+ubicación real, pero los enemigos dispondrán de ocultación
+total (50% de probabilidad de fallo) contra una criatura incorporal que se encuentre dentro de un objeto. Para ser capaz de
+ver más allá del objeto en el interior del que esté y atacar con
+normalidad, la criatura incorporal tendrá que salir de él. Una
+criatura incorporal dentro de un objeto posee cobertura total,
+pero cuando ataque a una criatura que esté fuera del objeto sólo
+dispondrá de cobertura, por lo que una criatura en el exterior
+que disponga de una acción preparada podrá golpearla mientras
+le ataca. Una criatura incorporal no puede atravesar efectos de
+fuerza.
+Las criaturas incorporales pueden atravesar y actuar en el
+agua con la misma facilidad con que lo hacen en el aire y no
+pueden caer o sufrir daño por caída. No pueden realizar intentos de presa o derribo, ni tampoco sufrirlos ellas. De hecho, no
+pueden efectuar ninguna acción física que implique mover o
+manipular a un rival o su equipo, ni tampoco verse afectadas por
+tales acciones. Las criaturas incorporales no pesan y no activan
+trampas que se disparen por presión.
+Una criatura incorporal se mueve en silencio y, si no quiere,
+no podrá ser oída mediante pruebas de Escuchar. Carece de
+puntuación de Fuerza, por lo que se aplicará su modificador de
+Destreza tanto a sus ataques en cuerpo a cuerpo como a distancia. Los sentidos no visuales, como el olfato o la vista ciega, no
+son efectivos contra criaturas incorporales, o al menos no totalmente. Estas tienen un sentido innato de la dirección y pueden
+moverse a máxima velocidad incluso cuando no puedan ver a
+dónde van.
+Subtipo legal: por lo general, este subtipo se aplica solamente
+a ajenos originarios de los planos Exteriores de alineamiento
+legal. La mayoría de las criaturas con este subtipo también
+tienen alineamientos legales; no obstante, si su alineamiento
+cambiase, retendrían su subtipo. Cualquier efecto que dependa
+del alineamiento afectará a una criatura de este subtipo como si
+fuese legal, sin importar su verdadero alineamiento. La criatura
+también sufrirá los efectos relacionados con su alineamiento
+real. Una criatura con el subtipo legal superará las reducciones
+de daño de sus enemigos como si sus armas naturales, así como
+cualquiera que empuñe, fuesen de alineamiento legal (consulta
+“Reducción de daño”, más atrás).
+Subtipo maligno: por lo general, este subtipo se aplica
+solamente a ajenos originarios de los planos Exteriores de alineamiento maligno. Los ajenos malignos también son conocidos
+como infernales. La mayoría de las criaturas con este subtipo
+también tienen alineamientos malignos; no obstante, si su alineamiento cambiase, retendrían su subtipo. Cualquier efecto
+que dependa del alineamiento afectará a una criatura de este
+subtipo como si fuese maligna, sin importar su verdadero alineamiento. La criatura también sufrirá los efectos relacionados
+con su alineamiento real. Una criatura con el subtipo maligno
+superará las reducciones de daño de sus enemigos como si sus
+armas naturales, así como cualquiera que empuñe, fuesen de alineamiento maligno (consulta Reducción de daño', más atrás).
+Subtipo nativo: este es un subtipo que sólo se aplica a algunos
+ajenos. Estas criaturas tienen antepasados mortales o una fuerte
+conexión con el plano Material, y pueden ser revividas, reencarnadas o resucitadas de igual forma que cualquier otra criatura
+viva. Las criaturas de este subtipo son nativas del plano Material
+(de ahí el nombre del subtipo).
+Al contrario que los auténticos ajenos, los ajenos nativos
+deben comer y dormir.
+Subtipo plaga: una plaga consiste en una gran cantidad de
+criaturas Minúsculas, Diminutas o Menudas que actúan como
+un solo ser. Una plaga posee las particularidades de su tipo,
+excepto las que se indican a continuación. Una plaga posee un
+solo valor de DG y pg, un único modificador de iniciativa, un
+único tipo de velocidad y una única CA. Una plaga efectúa los
+TS como una sola criatura.
+Una única plaga ocupa una casilla (si está compuesta por criaturas no voladoras) o un cubo (si es de criaturas voladoras) de 10'
+de lado, pero su alcance será de 0”, como el de las criaturas que la
+componen. Para atacar, tendrá que moverse al espacio ocupado
+por un rival, lo que provocará ataques de oportunidad. Puede
+ocupar el espacio de una criatura de cualquier tamaño, debido
+a que puede arremolinarse a su alrededor a libertad. Una plaga

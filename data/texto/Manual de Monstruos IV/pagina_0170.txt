@@ -1,0 +1,112 @@
+Os enfrentáis a un ser insustancial, de belleza casi cruel. Se parece a un
+elfo pequeño, pero su sonrisa salvaje y sus ojos brillantes como gemas
+delatan que hay algo más.
+ROBAGOZOS VD 5
+Fata Mediana (incorporal) normalmente NM
+Inic +7; Sentidos sentir emociones 60', visión en la penumbra;
+Avistar +12, Escuchar +12
+Idiomas común, khen-zai (Manuscrito infernal, pag. 59), silvano
+CA 17, toque 17, desprevenido 14 (+3 Des, +4 desvío)
+Probabilidad de fallo 50% (incorporal)
+pg 27 (6 DG); RD 5/hierro frío
+Vel volar 30” (perfecta) (6 casillas)
+C/C toque incorporal +6 (1d4 Car)
+Espacio 5'; Alcance 5'
+Atq base +3; Prs —
+Acciones especiales drenar emociones
+Características Fue —, Des 17, Con 12, Int 13, Sab 12, Car 19
+CE rasgos de incorporal
+Dotes Alerta, Iniciativa mejorada, Rastrear
+Habilidades Averiguar intenciones +10, Avistar +12, Diplomacia
++8, Disfrazarse +4 (+6 actuando), Engañar +13, Esconderse
++16, Escuchar +12, Intimidar +6, Saber (los Planos) +5, Saber
+(Naturaleza) +8, Supervivencia +10 (+12 en entornos naturales
+al aire libre)
+Avance por clase de personaje; Clase predilecta pícaro; ver texto
+Sentir emociones (Sb): esta aptitud funciona igual que el sentido
+ciego, excepto porque el robagozos sólo puede detectar la
+presencia y posición de las criaturas vivas.
+Drenar emociones (Sb): cuando un robagozos haya reducido a
+una criatura viva a Carisma 0, podrá drenar por completo
+sus emociones como acción estándar. Una criatura que
+sufra este drenaje no podrá ser afectada por bonificadores
+o penalizadores de moral, entrar en furia, ni recibir los
+beneficios de cualquier otra aptitud o rasgo derivados de
+la inspiración o la emoción (como la música de bardo). La
+criatura afectada también será inmune a los efectos de miedo.
+El efecto de drenar emociones sólo puede ser contrarrestado
+encontrando y destruyendo al robagozos que lo causó, o
+mediante un conjuro de quitar maldición lanzado sobre la
+víctima dentro del radio de efecto de otro conjuro de sacralizar.
+Habilidades: los robagozos tienen un bonificador +4 racial a sus
+pruebas de Esconderse.
+Bellos, cautivadores y crueles más allá del entendimiento de los
+mortales, los robagozos cazan pasiones, se alimentan del miedo
+y se deleitan con las emociones que roban a los demás. Antaño
+sufrieron la esclavitud bajo el yugo de sus amos etéreos, pero
+ahora acechan en las calles de las ciudades o vagan por los bosques
+junto a otras fatas.
+ESTRATEGIAS Y TÁCTICAS
+Los robagozos individuales seducen a los mortales con sus palabras
+y hechos, a menudo con la intención de causar felicidad o amor,
+que suele ser de su gusto sobre todo si se condimenta con un toque
+de sorpresa y miedo. Si se ve obligado a luchar por su alimento, un
+robagozos permanecerá en combate el tiempo justo para reducira
+un rival a Carisma 0. Después usará su aptitud para drenar emociones y huirá para digerir en paz las pasiones que haya robado.
+Un grupo de robagozos empezará su ataque con una emboscada,
+ocultándose parcialmente dentro de objetos sólidos. Aunque no son
+invisibles, estas criaturas incorporales disfrutan de un excelente
+bonificador racial a sus pruebas de Esconderse y siempre se aprovecharán de sombras, basura, maleza y demás escondites. Si logran el
+factor sorpresa, atacarán a un solo objetivo para drenarlo hasta dejarlo
+indefenso. Sus reflejos superiores les dan una gran oportunidad de
+coger a sus rivales desprevenidos tras el asalto de sorpresa, lo cual
+podría facultarlos para incapacitar a un segundo objetivo.
+ENCUENTROS DE EJEMPLO
+Los robagozos a menudo trabajan en grupo para alimentarse con
+mayor eficacia. Estas bandas consumirán cualquier emoción
+intensa disponible; el miedo es la más común, sobre todo cuanto
+más se alimenten de una víctima. Los robagozos a veces se unen a
+otras fatas crueles, que emplean sus aptitudes para incapacitar a objetivos que luego serán drenados por los robagozos de su Carisma y
+emociones. Tras ellos no quedan más que cascarones desamparados,
+que muchas veces renuncian a lo que ya no se puede llamar vida.
+Individuo (NE 5): los robagozos solitarios son una amenaza
+en entornos urbanos, o en algún otro lugar donde las emociones
+sean intensas, como un campo de batalla. A veces, es posible que
+estas criaturas estén explorando nuevos territorios de caza, o sean
+las únicas supervivientes de un grupo mayor.
+Bromistas siniestros (NE 8): un pixi rencoroso disfruta
+castigando a los mortales que invaden su territorio, empleando
+sus flechas adormecedoras o el baile irresistible de Otto, para dejar
+después que sus dos colegas robagozos drenen sus emociones.
+ECOLOGÍA
+Los robagozos llevan una extraña existencia dual. Están ligados al
+plano Etéreo, pero siempre están hambrientos de las emociones
+de las criaturas del mundo material.
+Los antepasados de los robagozos fueron fatas oscuras, que se
+alimentaban de las emociones de los mortales ordinarios. Cuando
+los descarnados etéreos, o khen-zai como se llaman a sí mismos
+CONOCIMIENTO SOBRE LOS ROBAGOZOS
+Los personajes con rangos en Saber (los Planos) o Saber (Naturaleza) pueden aprender más cosas sobre los robagozos. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+15 Este es un robagozos, una fata ligada al plano Etéreo.
+Este resultado revela todos sus rasgos de incorporal.
+20  Eltoque incorporal de un robagozos anula la
+esperanza. Estas criaturas se alimentan de las
+emociones de los seres inteligentes.
+25 Losrobagozos son esclavos fugados de los
+descarnados etéreos, quienes ahora los persiguen.
+Saber (Naturaleza)
+CD Resultado
+15 Esteesun robagozos, una fata urbana. Este resultado
+revela todos sus rasgos de fata.
+20  Losrobagozos están vinculados al plano Etéreo y no
+pueden adoptar una forma sólida. Este resultado
+revela todos sus rasgos de incorporal.
+25 Eltoque incorporal de un robagozos anula la
+esperanza. Estas criaturas se alimentan de las
+emociones de los seres inteligentes.
+30 Losrobagozos fueron transformados en criaturas
+etéreas por una raza antigua.

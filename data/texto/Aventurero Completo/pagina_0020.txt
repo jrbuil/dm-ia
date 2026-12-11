@@ -1,0 +1,90 @@
+utilizarla él mismo más tarde. Esta aptitud afecta únicamente
+alos que tienen al robaconjuros como objetivo, no aquellos de
+efecto o área. Sin embargo, no puede absorber un conjuro de
+nivel más alto que el de los que puede sustraer con su aptitud
+de robar conjuro (ver anteriormente).
+Para absorber un conjuro, debe realizar con éxito una
+prueba de nivel (1420 + el nivel de clase de robaconjuros).
+El fallo significa que el conjuro tiene su efecto habitual,
+mientras que el éxito, en cambio, significa que el robaconjuros no sufre ningún efecto por parte de ese conjuro y que
+puede lanzarlo más tarde (o utilizar su energía para lanzar
+uno de los suyos conocidos) como si lo hubiese sustraído
+con su aptitud de robar conjuro. Su límite habitual al total
+de niveles de conjuros robados continúa aplicándose.
+A 20? nivel o superior, un robaconjuros puede utilizar la
+energía del conjuro robado como una acción inmediata (ver
+pág. 137), ya sea para lanzar de nuevo el original o uno de los
+suyos conocidos utilizando la energía del robado.
+Vista arcana (St): comenzando a 9*nivel, un robaconjuros
+puede utilizar vista arcana como una acción rápida (ver pág.
+137) un número de veces al día igual a su modificador de
+Carisma (mínimo 1). Su nivel de lanzador es equivalente a
+su nivel de clase.
+Descubrir conjuros (Ex): un robaconjuros de 13"nivel o
+superior que le sustraiga un conjuro a un lanzador mediante
+su aptitud de robar conjuro conoce de manera automática
+los nombres de todos los demás que éste tenga preparados
+o conozca que sean del mismo nivel que el del robado. Este
+conocimiento le permite escoger mejor con qué conjuros
+hacerse en ataques posteriores.
+Por ejemplo, un robaconjuros de 132 nivel que robe desintegrar a un hechicero enemigo también descubriría los
+nombres de todos los demás conjuros de nivel 6* conocidos
+por ese último.
+Robar resistencia a conjuros (Sb): al llegar a 15? nivel,
+un robaconjuros puede utilizar un ataque furtivo para robar
+temporalmente parte o toda la RC de una criatura. Cuando
+impacte un oponente con un ataque furtivo puede optar por
+no infligir 3d6 puntos de daño de éste y reducir a cambio la
+ROBACONJUROS Y PSIONICA
+Una campaña que incluya personajes psiónicos, tal como se describen en el Manual de psiónica expandido, tendría cabida de manera
+lógica para robaconjuros de tendencia psiónica.
+Si éstá es común en tu juego, tienes dos opciones. La primera es
+permitir que los robaconjuros afecten tanto a conjuros como a poderes psiónicos; la segunda es crear una nueva clase, el robapsiónica,
+que funciona de manera idéntica al robaconjuros excepto que sus
+aptitudes especiales tan sólo afectan a estos poderes.
+RC del objetivo en 5. Asimismo, gana RC igual a 5 +su nivel
+de clase (hasta un valor máximo igual a la RC original del
+objetivo). Si éste es voluntario, puede hacer esto con un toque
+como una acción estándar.
+La RC robada beneficia al robaconjuros durante un númen
+de asaltos igual a su modificador de Carisma (mínimo 1)y
+entonces regresa a la criatura objetivo. Si ésa procede deun
+efecto temporal (como un conjuro), desaparece cuando su
+duración expira. Un robaconjuros no puede utilizar de nuew
+esta aptitud contra la misma criatura hasta que la RC quele
+ha sido robada regrese a ésta.
+CONJUNTO INICIAL DEL
+ROBACONJUROS MEDIANO
+Armadura: cuero tachonado (CA +2, penalizador del
+armadura —1, velocidad 20' 10 1b).
+Armas: ballesta ligera (1d6, crit. 19-20/x2, inc. de distancia
+so, 2 1b, perforante).
+Lanza (1d6, crit. x3, inc. de distancia 20 3 1b, perforante)'
+Selección de habilidades: escoge una cantidad de habi
+lidades igual a 6 + tu modificador de Int.
+Penalizador
+Habilidad Rangos Caract.  dearmadura
+Abrir cerraduras 4 Des =
+Avistar 4 Sab ==
+Buscar 4 Int =
+Concentración 4 Con -
+Conocimiento de conjuros 4 Int =-
+Esconderse 4 Des 5)
+Escuchar 4 Sab -
+Inutilizar mecanismo 4 Int -
+Moverse sigilosamente — 4 Des a
+Piruetas 4 Des a
+Saber (cualquiera) 4 Int =
+Dote: Iniciativa mejorada.
+Equipo: mochila con odre de agua, raciones de viaje part
+un día, petate, saco, pedernal y acero. Linterna con capucha,
+3 pintas de aceite. Caja con 10 virotes.
+Oro: 4d4 po.
+En cualquier caso, un robaconjuros que pueda afectar a poderes
+psiónicos los trata como si fueran conjuros del mismo nivel, lo que:
+le permite robar, absorber o descubrir poderes psiónicos conocidos
+de la misma manera que hace con los conjuros. Sin embargo, no!
+puede aumentar un poder robado, ni siquiera si tiene disponibles
+sus propios puntos de poder. Trata las aptitudes pseudopsiónicas
+como aptitudes sortílegas a efectos del robo de éstas por parte del
+robaconjuros.

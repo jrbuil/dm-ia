@@ -1,0 +1,123 @@
+Cer del Oro hutminoso: hacha de bacalla, "Armida"
+Gruumde lanza, “Esriza sangrienta”
+Hevoncaus espada larga, "Portadora de justicia”
+Hector: mangual, Verdugo A
+Koni espadón, “Kelmar”
+Meradin: martillo de guerra, “Maralma"
+Neralk guadaña, "Siegavwidas'
+Obad-Har bastón, “Tocatormentas”
+Olidimiiara: estoque, “Golpeavelor" |
+Peloro traza, “Cerrosolar” 1
+San Cuthbert; maza pesado, “la Maza de Cuthbert”
+Verna daga, "Reflexión"
+Vte Jos: daga, "Discreción”
+Yondolla espada corta, Cormudaga”
+Biei: martillo de guerra, “Martillo de la Jstició”
+Caos; hacha de batalla, “Filo del cambio"
+Ley espada, "Espada de la verdad”
+Mal: mangual ligero, “Azote de almas!
+Arma mágica
+Fransfmutación
+Nivel: Cl 1, Guerra 1, Her/Magt, Pld 1
+Componentes: Y, 5, EFD
+Tiempo de lanzamiento: 1 acción estándar
+Alcance: toque
+Objetivo: arma tocada
+Duración: 1 minfnivel
+Tiro de salvación: Voluntad niega Unofenzivo,
+objeto] ——
+Resistenciaa conjuros; si (inobemalvo, objeto)
+Este conjuro concede aun arma un bonificador +1
+de mejora en las Hradas de ataque y daño (un bonificador de mejora no se apila con el boniticador +1
+alas tiradas de ataque de las armas de gran calidad).
+No puedes lanzar este conjuro sobre 14m artma
+natural, porejemplo un impacto sn arroa |
+gue debes utilizar colmillo mágico) El impacto sin ar
+ma de un monje es considerado como Un arma, y
+por lo tanto puede ser mejorado cón este conjura.
+Arma mágica mayor
+[ransmutación
+¡Nivel Cl a, Her Mag 3, Fld 3
+Componentes: Y, 5, M¿ED
+Tiempo de lunszamiento: 1 scción escindar
+Alcance: corto (25 + 5% niveles)
+Objetivo: un arma o $0 proyectiles (todos los
+cuales han de esteren contacto enel
+momento del lonzamiento)
+Duración: 1 h'nivel
+Tiro de salvación: Voluntad niega (inobenstvo,
+objero)
+Resistencia a conjuros: si (inofensivo, objeto)
+| Esteconjuro funciona como arma mágica, salvoen
+| que proporciona y un sema un bonificador de mejontal ataque y daño de +1 porcada cuatro niveles. A
+de lanzador (miximo +5).
+Cira posibilidad es afectara un máximo de 50
+flechas, piedras o virotes. Todos Jos proyectiles de
+ban ser del mismo tipo y estar formando un grupo
+(por ejemplo, dentro de un mismo carcajl. Los provectiles (no asi las armas arrojadizas) pierden su
+tminsiitación eb cuento son utilizados (considera
+arrojadizas, a efectos de esté conjuro)
+Componente material arcano; cal en polvo y car, Este conjuro agosta uns única planta de cualhá, | quier tamaño, Uno criatura tipo planta afectada
+| tecibe 1d6 puntos de daño por nivel (máximo
+madura de mago i5d6) y puede intentar un TS de Fortaleza para
+Conjuración (creación) [feria] medio daño. Una planta que no ses una criatura
+Nivel: HcrMag 1 icomounácbol o unacbasto) no recibe salvación |
+Componentes: VS, E se marchita y muere de manera inmediata, |
+Tiempo de linramiento: 1 acción estándor Este conjuro no Hene efecto en el suelo ni en la |
+Alcance toque vida vegetal de los alrededores. +4
+Objetivo: criatura tocada. ==
+Duración: 1 h/nivel (D) Astucia de Zorro all
+Tiro de salvación: Voluntad niega [inofensivo) Transmuración E
+Resistencia a conjuros: no Nivel: Brd 2, Her Mag 2
+| Componentes: Y, S, M
+Un campo de fuerza invisible, pero tangible. ro- Tiempo de lanzamiento: 1 acción estándar
+dea al receptor de la armador de mogo, propor Alcance: toque
+cionindole un bonificados +4 de armadura-a le Objetivo: criatura tocada
+CALA] contrario que la armadura mundana, la de Duración: | min¿nivel
+este conjuro no impone ningún penalizador de Tiro de salvación: Voluntad niega (inofensivo)
+armedura, no de lugar a fallo de conjuro arcano Resistencia a conjuros: si (inofensivo)
+nitedoce la velocidad. Al estar hecha de fuerza,
+las criaturas incorporales no pueden atrevesar la La criatura tranemutada por este conjuro se vuelarmas de mago lgual que hacen con la normal, ve más inteligente. El conjuro otorga tun bonifl-
+Paso un fragmento de cuero curado. cador +4 de mejota a la Inteligencia, proporcio
+Es nando los beneficios usuales las habilidades
+sesino fantasmal relacionadas con la misma. Los magos (y otros
+¡Musión (fontasmagoria) [enujenador, miedo] lanzadores de conjuros que se basen en la Intel
+Nivel: Her Mag4 ¡gencis) que reciban este conjuro no obrene con
+Componentes: VS. Juros adicionales por el aumento de la caracteris-
+Tiempo de lanzamiento: l acción estándar | Tica, pero sí ven aumentadas les CID de sus
+Alcance: intermedio (100' + 10mivel) | conjuros, Este conjuro no proporciona puntos
+Objetivo: una criarura viva - de habilidades adicionales.
+Duración: instantánea | Pe oponsite material arcano; rnos cuantos pe
+Giro de salvación: Voluntad descree (si se lo una pizca de heces de un zorro,
+| iteracrón con el conjuro) y, a continuación, | |
+| Fortaleza parcial; ver texto ¡ Ástucia de zorro en grupo
+¡Resistencia a conjuros: si. == j Tronsiutación
+Nivel: Erd 6, Hch'Mag é
+Creas la imagen fintasmal de la crigrura más ré- Alcance: cotto (25'+ 5/2 niveles)
+rrible que pueda imaginar el receptor, combi Objetivos: una criatura nivel (dos receptores
+nando sus miedos inconscientes para crear algo | —clmilesquiera no pueden distarinás de 30')
+que pueda visualizar: la bestia más horrible, Sola: La
+mente el teceptor del conjuro podrá wer al asési- | [Este conjuro funciona ¿omo astucia de zorro, sa
+no fantasmal; tú sólo yerás:una figura vaga. Al! woen que afecta varias craruras,
+principio, el receptor tendrá derecho.a un 15 de
+Voluntad para darse cuenta de que laimagenno  Atontar
+es teal. Si el tiro falla, el asesino entrarí en con- Encantamiento compulsión) Jenajenador]
+tactocon él y la victima tendrá que realizar un TS, Nivel: Bod 0, Her/Mag 0
+de Fortaleza pará evitar morir de miedo, Incluso Componentes: Y, 5, M
+aunque el TS de Fortaleza tenga éxito, el receptor Tiempo de lanzamiento: lección estándar |
+sufrirá 3dé puntos de daño, Alcance: corto (25 + 4/2 niveles) +
+Si la victima descree con éxito y, ademas, ¡le- Objetivo: uno criorura homanoide de4 DG
+va puesto un primo dy telepatía, podrá volver a la como máximo nn
+bestia contra tl. 51 eso sucede, deberás conseguir Duración: 1 asalto
+descreer o serás el objerivo de su ataque mortal Tiro de salvación: Voluntad niega
+de miedo. Resistencia a conjuros: si
+solar Este encantamiento nubla la mente de un hu-
+Migromancia manoide de hasta 4 DG, impidiéndole llevara
+Nivel: Drd 4, Hcr/Mag 5 cabo acción alguna Los humanoides con 5 DG o
+Componentes: Y 5, ED más no resultarán afectados, Un receptor ont
+Tiempo de lanzamiento: 1 acción estándar do no estará aturdido, por lo que quienes inten:
+Alcance: toque ten agredidle no obrendrán beneficios especioles
+Objetivo: una planta en sus ataques,
+Duración: instantánea Componente material: unas hebras liadas de lo-
+Tiro de salvación: Fortaleza mitad, ver texto ná tro material similar.
+¡Resistencia a conjuros; sl e

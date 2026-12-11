@@ -1,0 +1,70 @@
+DIAGONES ESMERALDA POR EDADES
+Edad Tamaño DG (pg) Fue Des Con Int Sab Car
+Combate
+Los áragones esmeralda desconfían bastante de los visitantes, y sus
+ptridas están erizadas de trampas ocultas y alarmas, tanto mágicas
+tomo mundanas. Si estas medidas no bastaran para disuadir a los
+iisitantes, el dragón esmeralda, en principio, permanecerá oculto
+(consu invisibilidad mejorada, si dispone de ella), pero revelará su
+presencia si su tesoro o sus crías son descubiertos,
+Cuando ataca, el dragón esmeralda prefiere cegar a sus oponentescon una mube brumosa, y cargar después (o si está volando, engamrasus oponentes). Estos dragones son los menos reticentes de
+todosa entablar combates cuerpo a cuerpo con sus enemigos antes
+dedebilitarlos concienzudamente a distancia.
+Contra enemigos que lleguen por mar, el dragón esmeralda normilmente conjurará una tormenta, o utilizará su cola para destruir
+todos los navíos que pueda alcanzar (primero los mástiles, luego los
+tsscos), Si la criatura es dada a la benevolencia, puede que simplemente deje a los barcos sin viento, que los pierda en la niebla, o que
+parta algunos de los mástiles antes de permitirles ponerse trabajo-
+Ímente a salvo, Alternativamente, el dragón esmeralda podría
+simplemente conducir los casi indefensos barcos hasta el lugar que
+ÁTITUDES DE LOS DRAGONES ESMERALDA POR EDADES
+Edad Velocidad Iniciativa CA
+toque 11, despr
+toque 10, despr
+toque 10, desp
+togue 9, despre:
+toque 9, despre:
+toque É, despre:
+toque 3, despre
+toque 8, despre'
+toque 3, despre:
+toque 6, despre:
+toque 6, despre
+toque'6, despre
+Banif. de  Salw. Salv. Salv. Arma de Presencia
+ataque — Fort Ref Vol aliento (CD) pavorosa CD RE
+elija, examinar detenidamente la tripulación y el cargamento, y
+después quedarse el navío como tesoro o pedir un rescate por el
+barco y su contenido,
+Arma de aliento (Sb): el dragón esmeralda exhala un cono de
+ensordecedora energía sónica. Además de necesitar una salvación
+de Reflejos para evitar el daño sónico, toda criatura en el cono deberá tener éxito en una salvación de Fortaleza (con la misma CD) o
+quedará ensondecida durante 1d4 asaltos, más 1 asalto por categoria
+de edad del dragón.
+Aptitudes sortílegas: A voluntad —conocimiento de leyendas;
+3/diía: esculpir sonido, invisibilidad mejorada, nube brumosa.(Si usas el
+Manual de Psiónica, sustituye conocimiento de leyendas por el poder
+psiónico leer un objeto; esculpir sonido, por el poder psiónico controlay el sonido, e invisibilidad mejorada por el poder psiónico muisibilidad amplificada). El nivel de lanzador varía con la edad; salvación
+CD 10 + modificador de Carisma del dragón + nivel del conjuro
+Poderes psiónicos(8t): 3/d1ia—clanandiencia clarividencia, 1mstador) varía con la
+detectabilidad, El nivel de lanzador (o de man
+edad; salvación CD 10 + modificador de Carisma del dragón + nivel del conjuro (o del poder).
+Aptitudes especiales Nivel lanzador
++5 natural), Leer un objeto, viaje entre planos,
+venido 16 inmunidad sónica
+venido 18
+, Invisibilidad mejorada 1,
+venido 21
++14 natural), Nube brumosa 35
+venido 23
+venido 26
++20 natural), Conocimiento de leyendas Fr
+venido 28
+venido 31
++26 natural), Clariaudiencia ¿clarmidencia, 1
+venido 34 indetectabilidad
+venido 37
+432 natural), Esculpir sonido ES2
+venido 38
+venido 41
++38 natural), Escudo de prudencia 8.
+venido 44

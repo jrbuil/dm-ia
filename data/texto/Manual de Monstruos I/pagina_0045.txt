@@ -1,0 +1,114 @@
+GELATINA OCRE
+Cieno Grande
+Iniciativa: —5
+Velocidad: 10' (2 casillas), Tr 10'
+CA: 4 (-1 tamaño, —5 Des), toque 4, desprevenido 4
+Ataque base/Presa: +4/+10
+Ataque: golpetazo +5 c/c (2d4+3 más 1d4 ácido)
+Ataque completo: golpetazo +5 c/c (2d4+3 más 1d4 ácido)
+Espacio/Alcance: 10'/5'
+Ataques especiales: ácido, agarrón mejorado, constreñir 2d4+3
+1d4 ácido
+Cualidades especiales: división, rasgos de cieno, vista ciega ha
+Salvaciones: Fort +8, Ref 3, Vol -3
+Características: Fue 15, Des 1, Con 22, Int—, Sab 1, Car 1
+Habilidades: Trepar +10
+Dotes: —
+Entorno: marjales templados
+Organización: solitario
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+(Enorme)
+Ajuste de nivel: —
+Esta criatura se asemeja a
+una ameba gigante de
+color amarillo oscuro.
+La gelatina ocre rezuma
+y fluye poco a poco
+por los suelos, paredes
+y techos con facilidad,
+colando su cuerpo
+maleable bajo las puertas
+y a través de las rendijas
+en busca de comida.
+Puede crecer hasta
+llegar a un diámetro
+de unos 15' y adquirir
+un grosor de cerca de
+unas 6”, pero ello no le
+Pudin negro
+Cieno Enorme
+Iniciativa: a
+Velocidad: 20 (4 casillas), Tr 20'
+CA: 3 (-2 tamaño, —5 Des), toque 3, desp
+Ataque base/Presa: +7/+18
+Ataque: golpetazo +8 c/c (2d6+4 más 2d6 áci
+Ataque completo: golpetazo +8 c/c (2d6+4 más 2d6 ác;
+Espacio/Alcance: 15/10
+Ataques especiales: ácido, agarrón mejorado, constreñir
+Cualidades especiales: dividirse, rasgos de cieno, vista cieg
+Salvaciones: Fort +9, Ref-2, Vol -2
+Características: Fue 17, Des 1, Con 22,
+Int—, Sab 1, Car 1
+Habilidades: Trepar +11
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Ajuste de nivel: o
+impedirá comprimir su cuerpo para introducirse en rendijas tan pequeñas.
+como de 1” de ancho. Un espécimen típico pesa unas 5.600 lb. | ma
+| gol
+Combate IE ar
+Una gelatina ocre intenta envolver y estrujar a su presa. tie:
+Ácido (Ex): la gelatina ocre segrega un ácido digestivo que disuelve on
+solamente la carne. Todo golpe cuerpo a cuerpo o ataque de constreñir cie
+inflige daño por ácido, se
+Agarrón mejorado (Ex): para utilizar esta aptitud, la gelatina ocre, | dia
+debe acertar con su ataque de golpetazo. Entonces puede intentar efectuar tie
+más una presa como acción gratuita sin provocar un ataque de oportunidad. un
+Si tiene éxito en la prueba de presa resultante inmoviliza a su oponente y de
+sta 60' puede constreñir. 21
+Constreñir (Ex): la gelatina ocre inflige daño automático por golpe-. sal
+tazo y ácido con una prueba con éxito de Presa. el
+Dividir (Ex): los ataques con armas cortantes o perforantes y los| Ce
+ataques de electricidad no infligen daño a esta criatura. En su lugar, la
+gelatina ocre se divide en dos criaturas idénticas, cada una con la mitad de. (E
+puntos de golpe de la original (redondea hacia abajo). Una gelatina con10, ap
+puntos de golpe o menos no puede dividirse y muere si llega a Opuntosde | ati
+golpe. A
+Habilidades: una gelatina ocre posee un bonificador. | un
+racial de +8 a las pruebas de Trepar y siempre pr
+puede elegir 10 en tales pruebas, op
+incluso si está apresurada o
+amenazada, da
+PUDIN NEGRO pe
+La criatura parece ser poco más.
+que una masa casi redonda de. lin
+alguna sustancia viscosa negra. ¡cr
+El pudin negro se desliza, ¿nc
+y ondula por terrenos
+subterráneos en busca de pr
+alimento. es
+Un pudin negro típico
+mide 15' de lado a lado y 2' de PU
+grueso, y pesa unas 18.000 lb, Lc
+Combate
+El pudin negro ataca agarrandoy Cor
+estrujando a su presa. La
+Pudin negro anciano
+Cieno Gargantuesco
+revenido 3 1 (4 tamaño, —5 Des), toque 1, desprevenido 1 h
+do) golpetazo +19 c/c (3d6+12 más 3d6 ácido) E
+do) golpetazo +19 c/c (3d6+12 más 3d6 ácido) A
+2d6+4 y ácido 2d6 ácido, agarrón mejorado, constreñir 2d8+12 y ácido 2d6 A
+1 hasta 60' dividirse, rasgos de cieno, vista ciega hasta 60' E
+Int—, Sab 1, Car 1
+Trepar +16 ¿S;
+subterráneo Le
+solitario B
+ninguno JE
+neutral (siempre) O
+gantuesco) — V

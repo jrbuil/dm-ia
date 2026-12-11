@@ -1,0 +1,94 @@
+curado mediante reparación, Nose le puede revivir o resucitar U
+bágil tiene una visión en la oscuridad de 60 de distancia,
+Debilidades: un efecto de frío retarda a un trabágil durante 3
+tos, y un efecto de fuego lo retarda durante 1.
+"ONSTRUCCIÓN
+El cuerpo de un trabágil consta de una carcasa
+hecha de la aleación de un metal precioso Mevible que pesa 500 libras. Cuesta crearlo
+35.000 po, lo que incluye 15.000 po para el
+cuerpo. Ensamblar el cuerpo requiere una
+si prueba con éxito (CD 16) de Arte (escultura) u
+IS, Oficio (albañil). El creador debe tener un nivel
+E 18 y debe poder lanzar conjuros arcanos. Com-
+FE pletar los rituales consumen 1.600 PX del creador y
+e requiere de los conjuros geas/empeño, acelerar, deseo huma:
+Ed lado y polimorfar cualquier cosa.
+> IRAMPAVERDE
+A Planta Enorme
+5 Iniciariva: +0
+Velocidad: 10
+toque 8, desprevenido 16
+Ataques: +4 golpetazos H6c/ey
+ty mordisco +11 c/c
+g Daño: golpetazo 2d4 +9, mordisco 1d6+4
+l Frente/Alcance: 10x 10/15
+E Ataques especiales: bruma mortal, agarrón mejorado, eng
+Cualidades especiales: Inmunidad al ácido, rasgos de plar
+' sentido silvano
+d Salvaciones: Fort +12, Ref +4, Vol +4
+z Características: Fue 29, Des 10, Con 18, Int 3, Sab 11, Car
+Terreno/Clima: colinas templadas o cálidas, llanuras o ma:
+] Organización: solitario, pareja o recubrimiento (3-8)
+Valor de desafío: 10
+Tesoro: mnguno
+Alineamiento: neutral siempre)
+Avance: 13-18 DG (Enorme); 19-36 DG (Gargantuesco)
+Las trampaverdes son monstruos vegetales que caminan y puebl
+lindes de algunos campamentos humanoides. Estas plantas carm:
+no son valientes, prefieren emboscar a una presa solitaria que se
+acercado demasiado a ellas, Las trampaverdes descansan por la nc
+cazan muy activamente durante las horas de luz, colocándose e
+lugar durante el día, si no hay muchas presas en una zona determ
+Una trampaverde es una versión mayor y mas fuerte de la:
+atrapamoscas, con un tallo grueso, verde (parecido a un tror
+cuatro zarcículos que cuelgan como si fueran enredaderas, Ct
+la criatura abre su boca, muestra unas fauces rosas moteadas
+unas espinas alineadas como si fueran dientes; cuando la cierra
+busto 1 rondoso Unatra mpaverde
+n Tra tructura bucal parece un simple
+posee unas Tdlces ¿are iculosas L le suven para desplaza: sí.
+asal
+COMBATE
+Tras colocarse en un lugarapr
+piado, la Lal npaverde
+espera a que pase la presa. Se lanza sobre la primera
+criatura viviente que nota, utilizando sus zarciculos
+dara agarrar a la presa y llevarla hasta sus fauces.
+Una trampaverde muy hambrienta, o gravemente herida, emana una bruma mortal
+para debilitar a sus oponentes y oscure
+cer su visión, Aunque a veces se pueden encontrar muchas trampaverdes juntas, no
+comparten la presa y por lo tanto no
+se ayudan en el combare, a menos que
+haya muchas victimas potenciales.
+Bruma mortal (Sb): dos veces al
+día, una trampaverde puede emitir
+tuna bruma ácida, que funciona como
+un conjuro de bruma ácida, salvo
+cuando se indica lo contrario. La zona de la bruma mortal mide 40 de
+alto y tiene un mdio de 60. Dentro
+de esta zona toda visión, incluida
+la visión en la oscuridad, se re
+lentro
+EY ducea5. Una criatur
+RGM de estos $', tene media ocultación (los ataques contra ella
+tienen un 20% de posibilidades de fallo). Las criaturas
+más alejadas tienen una ocultación total (50% de posibilidades de fallo, el atacante no puede utilizar la vista para siallir tuar al objetivo), Toda criatura que intente atravesar la bruta, ma mortal, avanza a una décima parte de la velocidad normal, y cada
+uno de sus ataques cuerpo a cuerpo y tiros de daño cuerpo a cuerpo se
+llevan un penalizador de circunstancia -2, La bruma mortal evita los atab ques efectivos con arma a distancia, excepto los rayos mágicos y simila
+——— res. Además de oscurecer la visión, la bruma mortal es altamente ácida.
+sjales En cada asalto, la niebla supone 3d8 puntos de daño ácido a toda criatuta y objeto dentro de ella (sin tiro de salvación). Un viento muy fuerte
+(31+ millas! hora) dispersa sus vapores en 1d2 asaltos, es decir, el etecto
+dura 3d6+1 asaltos, La trampaverde no se ve afectada por su propia bru
+ma mortal y puede moverse y luchar dentro de ella sin problemas.
+Agarrón mejorado (Ex): si una trampaverde golpea aun oponente
+que es al menos una categoría menor que la suya, con un golpetazo inan las flige daño normal, e intenta iniciar ina presa como acción gratuita, sin
+VORAS provocar un ataque de oportunidad (bonificador de presa +26). Si corr
+haya sigue inmovilizar, puede arrastrar al oponente hacia sus fauces con otra
+che y prueba de presa con éxito, infligiendo daño por mordisco automático, y
+1 OO entonces intentará tragárselo en el siguiente asalto. Igualmente, la
+mada. trampaverde tiene la posibilidad de realizar la presa con normalidad, o
+renus simplemente puede usar sus zarcículos o fauces para agarrar al opo
+ICO) y nente (penalizador 20 en prueba de presa, pero la trampaverde no se
+ando considera apresada). En cualquier caso, cada prueba de presa con éxito
+con en asaltos sucesivos, automáticamente inflige daño de golpetazo o por
+da es mordisco, segun Cort esponda.

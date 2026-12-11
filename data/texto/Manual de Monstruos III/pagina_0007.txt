@@ -1,0 +1,99 @@
+cador de la característica relevante. La CD del TS aparece en la
+descripción de la criatura junto con la característica en la cual
+está basada la CD.
+Salvaciones
+Este apartado proporciona los modificadores a los TS de Fortaleza, Reflejos y Voluntad de la criatura, y tienen en cuenta su
+tipo, su modificador por puntuación de característica y cualquier
+cualidad especial que afecte a sus TS.
+Características
+Este apartado muestra las seis características de la criatura, en
+orden habitual: Fue, Des, Con, Int, Sab, Car. Excepto cuando se
+especifique lo contrario, se presupone que cada criatura tiene el
+conjunto de puntuaciones de característica habitual antes de los
+ajustes raciales; 11, 11, 11, 10, 10, 10. Para determinar los ajustes
+raciales de característica de cualquier criatura, resta 10 a cualquier
+puntuación de característica par y resta 11 a cualquier puntuación
+de característica impar (las excepciones aparecen en la sección
+de Combate, en la descripción de cada criatura). La mayoría de
+las características funcionan tal y como aparecen descritas en el
+Capítulo 1 del Manual del jugador, excepto en lo siguiente.
+Fuerza: tal y como se indica en el Manual del jugador, los cuadrúpedos pueden llevar cargas mayores que los bípedos. Cualquier criatura con cuatro o más miembros móviles puede cargar
+como un cuadrúpedo, incluso si no utiliza necesariamente los
+miembros a la vez. Por ejemplo, los dragones emboscadores
+pueden llevar cargas como si fueran cuadrúpedos.
+Inteligencia: una criatura puede hablar todos los idiomas que
+aparecen en su descripción, más un idioma adicional por cada
+punto de su bonificador de Inteligencia. Cualquier criatura con
+una Inteligencia de 3 o mayor entiende al menos un idioma
+(común, a menos que se diga lo contrario).
+Ausencia de características: algunas criaturas carecen de puntuaciones en ciertas características. Estas criaturas no tienen una
+puntuación 0 en la característica; en realidad carecen totalmente
+de esa característica. El modificador para una característica sin
+puntuación es +0. Otros efectos de las características sin puntuación se describen con más detalle en el glosario.
+Habilidades
+Este párrafo proporciona las habilidades de la criatura, junto con el
+modificador de cada habilidad (incluyendo ajustes por características,
+penalizaciones por armadura y cualquier bonificador debido a dotes
+o rasgos raciales). Todas las habilidades descritas son habilidades cláseas, a menos que la criatura posea una clase de personaje (aparece en
+su descripción). El tipo de la criatura y su puntuación de Inteligencia
+determinan el número de puntos de habilidad que tiene.
+La sección de habilidades en la descripción de cada criatura
+resume los bonificadores raciales y otros ajustes a los modificadores de habilidad para una mayor claridad; estos bonificadores no
+se deberían sumar a los bonificadores de habilidad enumerados.
+Un asterisco junto a la característica relevante y en la sección de
+Habilidades de la descripción de la criatura indica un ajuste condicional, que sólo se aplica en ciertas condiciones (por ejemplo,
+un despeñador obtiene un bonificador racial adicional de +4 a las
+pruebas de Esconderse en zonas de terreno rocoso o montañoso).
+Tendencias naturales: algunas criaturas simplemente no están
+hechas para cierto tipo de actividades físicas. Los elefantes, a pesar
+de su gran puntuación en Fuerza, son malísimos saltando. Los
+cocodrilos gigantes, aún teniendo una puntuación alta en Fuerza,
+no trepan muy bien. Los caballos no pueden caminar sobre la cuerda
+floja. Si para ti esta claro que una criatura en particular no está hecha
+para realizar una determinada actividad física, puedes decidir que la
+criatura sufre una penalización de —8 a las pruebas de habilidad que
+desafíen sus tendencias naturales. En circunstancias extremas (por
+ejemplo, una marsopa intentando una prueba de Trepar) puedes
+decidir que la criatura falla la prueba automáticamente.
+Dotes
+Este párrafo indica las dotes que la criatura posee. La descripción
+de la criatura puede contener información adicional si la dote
+funciona de manera diferente a la descripción de las dotes que aparecen al final de este libro o el Capítulo 5 del Manual del jugador.
+A veces, una criatura posee una o más dotes adicionales, marcadas con una A superíndice %. Las criaturas no suelen tener a
+menudo los prerrequisitos para una dote adicional. Si esto ocurre, la
+criatura aún puede utilizar la dote. Si deseas modificara tu gusto a la
+criatura con nuevas dotes, puedes reasignar sus otras dotes, pero no
+sus dotes adicionales. Una criatura no puede tener una dote que no
+sea una dote adicional si no tiene los prerrequisitos para esa dote.
+Entorno
+Este párrafo indica el tipo de clima y terreno donde la suele habitar
+la criatura. Describe su tendencia, pero no es exclusivo. Un dinosaurio golpeador sangriento, por ejemplo, tiene como entorno los
+bosques cálidos, pero también se le puede encontrar en las llanuras cálidas, los bosques templados o en cualquier entorno como
+animal compañero. Consulta el Capítulo 3 de la Guía del Dungeon
+Master para saber más acerca de los tipos de terreno y el clima.
+Organización
+Este apartado describe los tipos de grupo que la criatura puede formar.
+Un conjunto de números entre paréntesisindica cuantos adultos preparados para el combate se encuentra en cada tipo de grupo. Muchos
+grupos también tienen un número de no combatientes, expresado
+como porcentaje de la población combatiente. Los no combatientes
+incluyen a los jóvenes, los débiles, los esclavos u otros individuos
+sin inclinaciones para luchar. La sección de “Sociedad' de la criatura
+puede incluir datos adicionales acerca de los no combatientes.
+Si la organización incluye el término “domesticado”, la criatura
+normalmente sólo se encuentra en compañía de otras criaturas,
+a la cual sirven de alguna manera.
+Valor de desafío (VD)
+Esta sección proporciona el nivel medio de un grupo de aventureros
+para el que una criatura de esta raza sería un encuentro de dificultad
+moderada. Considera un grupo de cuatro personajes a plena potencia
+(con todos sus PG, todos sus conjuros y el equipo adecuado para sus
+niveles). Con una suerte razonable, el grupo debería ganar el encuentro sufriendo algo de daño pero ninguna baja. Para obtener másinformación acerca de los VD, consulta la Guía del Dungeon Master.
+Tesoro
+Este apartado describe cuánto tesoro posee la criatura y hace
+referencia a la tabla 3-5: tesoro, en la Guía del Dungeon Master. En
+la mayoría de los casos, una criatura tiene objetos de valor en su
+guarida o en su hogar y no los transporta cuando viaja. Las criaturas
+inteligentes que poseen tesoro útil y transportable (como objetos
+mágicos) suelen llevarlos y usarlos, dejando los objetos voluminosos
+en su hogar. Consulta el glosario para obtener más detalles acerca de
+la descripción de tesoros en la entrada de cada monstruo.

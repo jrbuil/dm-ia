@@ -1,0 +1,113 @@
+KASTIGHUR
+El cuerpo de este repulsivo demonio se hincha a causa de sus músculos.
+Su voluminosa cabeza cuenta con dos largos cuernos, mientras que sus
+fuertes patas terminan en pezuñas hendidas. La mayoría de su cráneo
+queda oculta bajo un enorme yelmo de acero, que ha sido remachado
+a su nuca. Una coraza amarrada a su cuerpo le ofrece protección
+adicional, por si su grueso pellejo fuese poco.
+KASTIGHUR VD 1
+Ajeno Enorme (caótico, extraplanario, maligno, tanar'ri) siempre CM
+Inic -1; Sentidos olfato, visión en la oscuridad 60; Avistar +19,
+Escuchar +19
+Aura presencia espantosa (60', CD 18)
+Idiomas abisal, celestial, dracónico; telepatía 100'
+CA 23, toque 7, desprevenido 23 (-2 tamaño, -1 Des, +7 armadura,
++9 natural)
+pg 172 (15 DG); RD 10/hierro frío o bueno
+Inmune ácido, electricidad, veneno
+Resiste frío y fuego 10; RC 17
+Vel 30' (6 casillas) con coraza; base 40'
+Espacio 15'; Alcance 15'
+Opciones de ataque Apresurar aptitud sortílega (teleportar),
+Arrollar mejorado, Ataque poderoso, Carga poderosa,
+Embestida mejorada, atraído por el miedo, carga aturdidora
+(5d6+12), golpe alineado (caótico, maligno)
+Aptitudes sortílegas (NL 18):
+A voluntad: caída de pluma, teleportar (sólo a sí mismo)
+Características Fue 27, Des 8, Con 25, Int 8, Sab 12, Car 8
+CE rasgos de tanar'ri
+Dotes Apresurar aptitud sortílega* (teleportar), Arrollar mejorado,
+Ataque múltiple, Ataque poderoso, Carga poderosa,
+Embestida mejorada, Rastrear*, Soltura con una aptitud
+(presencia espantosa)
+Habilidades Averiguar intenciones +13, Avistar +19, Buscar +8,
+Concentración +15, Conocimiento de conjuros +8, Diplomacia
++1, Escuchar +19, Intimidar +17, Saber (dungeons) +4, Saber
+(Naturaleza) +6, Saber (los Planos) +5, Supervivencia +19
+(+21 en otros planos, +21 siguiendo rastros, +21 en entornos
+al aire libre, +21 bajo tierra)
+Avance 16-30 DG (Enorme); 31-45 (Gargantuesco)
+Posesiones coraza +2
+Presencia espantosa (Sb): un kastighur puede inspirar terror al
+atacar o cargar. Las criaturas afectadas deberán superar un TS
+de Voluntad contra CD 18 o quedar estremecidas, sin poder
+librarse de tal condición mientras permanezcan a 60” o menos
+del demonio. La CD del TS se basa en Carisma e incluye ya el
+bonificador por la dote Soltura con una aptitud.
+Atraído por el miedo (Ex): un kastighur se deleita atacando a rivales
+aterrados, por lo que obtiene un bonificador +2 a las tiradas de
+ataque contra criaturas estremecidas, asustadas o despavoridas.
+Carga aturdidora (Ex): un kastighur suele empezar el combate
+cargando contra un rival. Además de los beneficios y
+restricciones habituales de una carga, esto permite al demonio
+realizar un único ataque de cornada con un bonificador de
++23, que causa 5d6+12 puntos de daño. La criatura impactada
+deberá superar un TS de Fortaleza (CD 25) o quedar aturdida
+durante 1 asalto. La CD del TS se basa en Fuerza.
+Crueles y sádicos, los kastighur actúan como cazadores o guardias
+de las prisiones de los tanarri. En combate, se pueden teleportar
+por el campo de batalla y emplear sus cargas aturdidoras para
+incapacitar y aterrar a sus rivales.
+Estrategias y tácticas
+A los kastighur les encanta la lucha cuerpo a cuerpo y se enzarzan en los combates con gran deleite. Cargarán contra sus rivales
+tanto como puedan, intentando aturdirlos o estremecerlos con
+sus letales golpes.
+Un kastighur suele empezar el combate cargando contra un rival,
+deteniéndose al límite de su alcance (15. Si logra aturdirlo, volverá a
+cargar al turno siguiente contra el mismo objetivo, acercándose hasta
+quedar adyacente para atacar con su golpetazo. A partir de entonces
+empezará a realizar ataques completos con sus cuernos y puños,
+pudiendo causar un daño dantesco gracias a su Ataque poderoso.
+Un kastighur puede teleportarse a voluntad, además de poder
+emplear tres veces al día la dote Apresurar aptitud sortílega para
+teleportarse como acción rápida. En combate hará uso de ese poder
+para alejarse unos 10' de un enemigo y poder cargarle a continuación. Estas criaturas también pueden emplear su teleportación para
+atacar a una criatura voladora, apareciendo justo sobre ella con la
+intención de apresarla y echarla a tierra de golpe.
+Los kastighur hacen uso de estas tácticas de teleportación con
+cierta aprensión, ya que no poseen la aptitud de teleportar mayor
+compartida por muchos infernales y normalmente notienen tiempo
+para familiarizarse con los campos de batalla. Son reacios a teleportarse grandes distancias, e incluso el uso que hagan de esta aptitud
+en combate será para desplazarse distancias lo más cortas posibles.
+Encuentro de ejemplo
+Dado que los kastighur no poseen medios fiables para moverse de un
+plano a otro, suelen depender de demonios más poderosos o incluso
+objetos mágicos para viajar de esa forma. Los kastighur también disfrutan enormemente del dolor y la miseria que pueden causar en el plano
+Material, siempre que un poderoso lanzador de conjuros maligno los
+convoque mediante un umbral o aliado mayor de los Planos.
+Un encuentro con un kastighur debería enfatizar sus tácticas de
+carga y lo mucho que disfruta aterrando a los demás. Estos demonios pueden aliarse con otras criaturas que causen miedo (como
+dragones malignos) o que les ofrezcan apoyo con armas o poderes
+a distancia. Los aliados voladores son una combinación especialmente potente.
+CONOCIMIENTO SOBRE LOS KASTIGHUR
+Los personajes con rangos en Saber (los Planos) pueden aprender más
+cosas sobre los kastighur. Cuando un personaje realice una prueba con
+éxito descubrirá estos datos, incluyendo los de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+15 Esta horrible criatura es, sin duda, un demonio de
+algún tipo. Este resultado revela todos sus rasgos de
+ajeno.
+21 Un kastighur es un tipo de tanar'ri y comparte muchos
+de los rasgos de esa raza, pero también es inmune al
+ácido. Es muy difícil de herir y resistente a casi toda la
+magia.
+26 Estos demonios actúan como carceleros y cazadores del
+Abismo. Un kastighur adora cargar contra sus enemigos
+y empalarlos con sus cuernos. El golpe físico de un
+kastighur es suficiente para aterrar a sus víctimas.
+31 A diferencia de muchos tanar"ri, un kastighur se
+teleporta con ciertos riesgos y puede terminar en un
+lugar distinto al deseado. A veces es capaz de
+teleportarse en un parpadeo, cambiando de posición y
+atacando antes de que nadie pueda reaccionar.

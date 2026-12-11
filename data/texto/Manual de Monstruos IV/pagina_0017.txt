@@ -1,0 +1,109 @@
+Cualidades especiales: una momia de telaraña pierde todas las
+cualidades especiales de la criatura base. A cambio obtiene sentido
+de la vibración a 60' y las cualidades descritas a continuación:
+Reducción de daño (Ex): el reseco cuerpo muerto viviente de una
+momia de telaraña está cubierto por telarañas gomosas, lo cual le
+concede una reducción de daño 3/-.
+Inmunidad a las telarañas (Ex): el movimiento de una momia de
+telaraña no se ve alterado por las telarañas, incluidas las creadas
+por el conjuro del mismo nombre.
+Vulnerabilidad al fuego (Ex): una momia de telaraña sufre la mitad
+más (+50%) del daño normal de los ataques basados en fuego.
+Adhesiva (Ex): las momias de telaraña son increíblemente pegajosas. Cualquier arma que las golpee se quedará adherida a menos
+que su portador supere un TS de Reflejos (CD 10 + 1/2 de los DG
+de la momia + el modificador de Fue de la momia). Las criaturas
+que empleen ataques naturales quedarán apresadas automáticamente si fallan la salvación. Liberar un arma o extremidad de las
+redes de estas momias requiere una prueba de Fuerza contra una
+CDiigual a la del TS de Reflejos.
+Anfitriona de nidada (Ex): cuando una momia de telaraña
+Pequeña o mayor resulte destruida, una nidada de arañas de las
+tumbas quedará libre y podrá actuar en el siguiente asalto.
+Dotes: como criaturas sin mente, las momias de telaraña pierden todas las dotes de la criatura base, aunque obtienen Dureza y
+Gran fortaleza como dotes adicionales.
+Habilidades: una momia de telaraña pierde todas las habilidades de la criatura base. Su velocidad de trepar le concede
+un bonificador +8 racial a las pruebas de Trepar. Las momias de
+telaraña siempre pueden elegir 10 en ellas, incluso aunque estén
+apresuradas o amenazadas.
+Avance: —.
+Ajuste de nivel: —.
+NIDADA DE ARAÑAS DE LAS TUMBAS
+Se os acerca un enjambre de arañas de un color rojo intenso, cada una
+del tamaño de un puño.
+NIDADA DE ARAÑA DE LAS TUMBAS VD 2
+Bestia mágica Menuda (plaga) siempre NM
+Inic +5; Sentidos sentido de la vibración 60', visión en la oscuridad
+60', visión en la penumbra; Avistar +11, Escuchar +11
+Idiomas —
+CA 17, toque 17, desprevenido 12 (+2 tamaño, +5 Des)
+Resiste mitad de daño de armas perforantes y cortantes
+Debilidades vulnerabilidades de plaga
+C/C enjambre (1d6 más veneno)
+Espacio 10”; Alcance 0'
+Atq base +3; Prs —
+Opciones de ataque distracción, veneno (CD 13, 1d4 pg/1d4 pg)
+Características Fue 7, Des 20, Con 15, Int 1, Sab 16, Car 2
+CE caminar por la red, esencia sepulcral, rasgos de plaga
+Dotes Alerta, Voluntad de hierro
+Habilidades Avistar +9, Esconderse +11*, Escuchar +9, Moverse
+sigilosamente +7*, Saltar +2, Trepar +13
+*Las nidadas de arañas de las tumbas obtienen un
+bonificador +8 racial adicional a sus pruebas de Esconderse
+y Moverse sigilosamente, cuando estén las telarañas de otras
+arañas de las tumbas.
+Avance —
+Distracción (Ex): Fortaleza CD 13, mareado 1 asalto. La CD del TS
+se basa en Constitución.
+Veneno (Ex): igual que la araña de las tumbas.
+Caminar por la red (Ex): una nidada de arañas de las tumbas puede
+moverse por las telarañas de una araña de las tumbas a su
+velocidad de trepar, y determinar con exactitud la ubicación de
+cualquier criatura que esté en contacto con las hebras de la tela.
+Esencia sepulcral (Ex): igual que la araña de las tumbas.
+Habilidades: las nidadas de arañas de las tumbas disfrutan de
+un bonificador +4 racial a sus pruebas de Avistar, Esconderse
+y Escuchar, un bonificador +8 racial a sus pruebas de Trepar
+y un bonificador +10 racial a sus pruebas de Saltar. Una
+nidada de araña de las tumbas siempre puede elegir 10 en
+sus pruebas de Trepar, incluso aunque esté apresurada o
+amenazada. La nidada emplea su modificador de Destreza
+para en sus pruebas de Trepar, en lugar del de Fuerza.
+Las nidadas son peligrosas por sí mismas, pero mucho más cuando
+está presente mamá araña. La nidada avanzará para engullira cualquier criatura atrapada en la red de la araña de las tumbas.
+ESTRATEGIAS Y TÁCTICAS
+Las arañas de las tumbas, las nidadas de arañas y las momias de
+telaraña luchan de forma directa y sin tapujos cuando se hallan
+solas. Si forman un grupo mixto, las arañas de las tumbas ignorarán su propia seguridad si sus retoños (nidadas o momias) están
+en peligro. Empleará sus telarañas contra los enemigos de aspecto
+más peligroso, para que las nidadas puedan engullirlos mientras
+están atrapados.
+ENCUENTROS DE EJEMPLO
+Las arañas de las tumbas, las nidadas de arañas y las momias
+pueden formar encuentros individuales, pero las amenazas más
+serias provienen de las combinaciones entre ellas.
+Individuo (NE 6): una araña de las tumbas acaba de mudarse
+a un territorio de caza más abundante, cerca de algunas granjas
+aisladas. Hasta el momento sólo han desaparecido un puñado de
+ovejas y un perro, pero ahora que la araña está lista para poner sus
+huevos, buscará de forma agresiva un anfitrión humanoide.
+Nido (NE 8): el rastro de la última cacería de una araña de las
+tumbas lleva directamente asu guarida cubierta de telarañas. Dos
+momias de telaraña vagan por el lugar, mientras que una nidada de
+arañas corretea por las telas. La araña de las tumbas permanecerá
+oculta hasta que los PJs ataquen, para saltarles por la espalda.
+ECOLOGÍA
+Las arañas de las tumbas son carnívoras y devoran presas que van
+desde conejos a caballos. No obstante, su ciclo vital exige que
+vivan cerca de humanoides, humanoides monstruosos o gigantes,
+para poder reproducirse.
+Todas las arañas de las tumbas adultas son capaces de engendrar huevos. Cuando esté lista para ponerlos, cada araña buscará
+un cadáver adecuado (o fabricará uno), pondrá en él sus huevos
+y envolverá el cadáver con sus telarañas. El cuerpo anfitrión se
+alzará como una momia de telaraña y protegerá a su creadora. Los
+huevos eclosionan con rapidez y las pequeñas arañas empezarán
+a alimentarse de los órganos internos de su anfitrión. Bajo condiciones ideales, las crías de araña pasarían entonces a atacarse
+mutuamente hasta que sólo una araña plenamente formada emerja
+del cuerpo varias semanas después. No obstante, las momias de
+telaraña suelen ser destruidas antes de que se complete el proceso de maduración, lo cual libera una nidada de arañas de las
+tumbas inmaduras. En algunas ocasiones inusuales puede llegar
+a formarse una araña de las tumbas madura a partir de estas crías
+liberadas prematuramente, pero sin el entorno protector de las

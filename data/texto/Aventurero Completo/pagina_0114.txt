@@ -1,0 +1,80 @@
+dela dote se especifique lo contrario. Activar una
+considera un ataque a menos que la activación pu
+daño directamente a un objetivo.
+OLFATO [SALVAJE]
+Puedes agudizar tu sentido del olfato.
+Prerrequisitos: forma salvaje.
+Beneficio: puedes gastar un uso diario de form
+obtenerla aptitud de olfato (ver pág. 309 del Manual
+de monstruos) durante 1 hora por DG. Mientras este beneficio está en efecto, puedes
+detectar a oponentes que se encuentren a 30
+o menos mediante tu sentido del olfato.
+Además, si tienes la dote Rastrear puedes
+seguir el rastro de criaturas mediante el olfato.
+Conservas este beneficio sin importar la forma
+en la que te encuentres.
+PRESA SALVAJE [SALVAJE]
+Mientras estás transformado en la forma de un a
+salvaje, puedes desgarrar violentamente a cualqu
+2 criatura a la que consigas apresar.
+s Prerrequisitos: forma salvaje, ataque furtivo.
+ES Beneficio: mientras estés en una forma salvaj
+IN siempre que tengas éxito en una prueba de presa p
+3 infligir daño a una criatura que ya tienes apres
+$ puedestambiénsumaraéste tudaño de ataque
+3 furtivo. Lascriaturas no vulnerables a un
+ataque furtivo no sufren este daño
+adicional.
+SENTIDO CIEGO
+[SALVAJE]
+Puedes presentir criaturas que no puedes ver.
+Prerrequisitos: rasgo de clase de forma salvaje,
+4rangos.
+Beneficio: puedes gastar un uso diario de forn
+paraobtenersentido ciego durante 1 minuto por DG
+te permite determinarla posición de una criatura q
+hallea30'0 menossiestá en tu línea de efecto (ver?
+309 del Manual de monstruos). Conservas este benefi
+sin importar la forma en la que te encuentres.
+TREPAR COMO UN MONO
+[SALVAJE]
+Puedes mejorar tu capacidad para trepar.
+Prerrequisitos: forma salvaje.
+Beneficio: puedes gastar un uso diario de forn
+para obtener una velocidad trepando igual a tu
+táctica terrestre durante 10 minutos por DG. Esta d
+re proporciona un bonificadorracial de +8 alas pru
+leéstasnose — Treparyte permite elegir 10en éstas, incluso si estás apresurado
+diera infligir oteamenazan.
+VISTA DE HALCON [SALVAJE]
+Puedes mejorar tu agudeza visual.
+Prerrequisitos: Forma salvaje, Avistar 4 rangos.
+Beneficio: puedes gastar un uso diario de forma salvaje para
+asalvaje para obtener un bonificador de +8 a tus pruebas de Avistar durante
+1 hora por DG. Mientras este beneficio esté en efecto, sufres
+tan sólo la mitad del penalizador habitual por incremento de
+distancia (4 a los ataques a distancia por éste en vez de 2) y
+un penalizador de -1 a las pruebas de Avistar por cada 20' de
+distancia (en vez por cada 10”). Conservas este beneficio sin
+importar la forma en la que te encuentres.
+VISTA DE JAGUAR [SALVAJE]
+Puedes ver en la oscuridad como un felino,
+— Prerrequisitos: forma salvaje, Avistar
+de 2 rangos.
+nimal > Beneficio: puedes gastar un uso
+diario de forma salvaje para obtener
+visión en la penumbra durante
+1 hora — porDG.Además, obtienes
+un bonificador de +4
+a todas las pruebas de
+Avistar. Conservas este
+beneficio sin
+importar
+la forma
+en la que te
+encuentres.
+Presa salvaje
+1asalvaje
+velocidad
+ote también
+bas de

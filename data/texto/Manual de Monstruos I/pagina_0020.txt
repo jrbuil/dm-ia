@@ -1,0 +1,96 @@
+Un insecto segmentado enorme,
+con patas delgadas, cada una de
+ellas terminada en una garra
+afilada, emerge del suelo en
+medio de un estallido de
+piedra y fango. Un resistente
+escudo de quitina marrón
+¡cubre completamente su f'
+cuerpo, y unos brillantes Ñ
+Ojos negros miran por +
+“encima de unas mandí- /
+¿bulas poderosas.
+El ankheg es un monstruo
+excavador al que le gusta
+la carne fresca.
+El ankheg tiene
+¡seis patas, y algu-
+¿nos ejemplares son
+¿más bien amarillentos
+envezde marrones. Miden
+aproximadamente 10' de largo y pesan unas 800 lb.
+Un ankheg excava con sus patas y mandíbulas. Por regla general no crea un
+túnel utilizable posteriormente, pero puede construir uno excavando a la mitad
+de velocidad. A menudo perfora un tortuoso túnel, hasta 40' por debajo de la
+:superficie, en la fértil tierra de los bosques o granjas. El túnel tiene unos 5' de
+'altoyancho, y entre 60 y 150' de largo ([1d10x5] x10). Los extremos huecos del
+túnel sirven como guaridas temporales para dormir, comer o hibernar.
+Losankheg pueden comer materia orgánica descompuesta, pero pre-
+'fieren la carne fresca. Aunque un ankheg hambriento podría matar a un
+“granjero, la criatura resulta muy beneficiosa para las granjas. Su sistema de
+«túneles dota al suelo de conductos para el aire y el agua, mientras que sus
+¡desperdicios añaden ricos nutrientes.
+COMBATE
+Normalmente, un ankheg permanece entre 5 y 10' por debajo de la
+superficie hasta que sus antenas detectan la cercanía de una presa. Llegado
+ese momento, excava hacia arriba para atacar (trata esto como una carga,
+aunque sin embargo el ankheg no necesite moverse 10'antes de atacar).
+Los agrupamientos de ankheg comparten el mismo territorio, pero
+no cooperan entre sí. Si varios atacan, cada uno intentará agarrar a un
+enemigo diferente. Si no hay suficientes objetivos, dos podrían agarrar a la
+misma criatura tirando cada uno para su lado.
+Agarrón mejorado (Ex): para usar esta aptitud, el ankheg debe acertar
+con suataque de mordisco. Entonces puede intentar efectuar una presa como
+acción gratuita sin provocar un ataque de oportunidad. Si el ankheg sufre daño
+¡después de agarrar a su presa, se retirará hacia su túnel a su velocidad táctica
+“terrestre (y no a su velocidad minadora) arrastrando a su víctima consigo.
+Escupir ácido (Ex): un chorro de ácido de 30' de largo, una vez cada 6
+horas; daño 4d4 por ácido, CD de Reflejos 14 para mitad de daño. Uno de
+estos ataques vacía la reserva de ácido del ankheg durante 6 horas. Durante
+este tiempo, no podrá escupir ácido ni infligir daño por ácido. La CD de la
+salvación utiliza el bonificador de Constitución.
+Los ankheg no utilizan esta aptitud a menos que estén desesperados o
+se sientan frustrados. La mayoría de las veces escupen ácido cuando ven
+reducidos por debajo de la mitad sus puntos de golpe o cuando no han
+tenido éxito agarrando a su oponente.
+¡Ajeno Grande (extraplanario, legal, maligno)
+Dados de golpe: 6d8+12 (39 pg)
+Iniciativa: +1
+Velocidad: 50' (10 casillas)
+CA: 20 (1 tamaño, +1 Des, +10 natural), toque 10, desprevenido 19
+Ataque base/Presa: +6/+14
+Ataque: garra +9 c/c (2d6+4)
+Ataque completo: 2 garras +9 c/c (2d6+4) y mordisco 4 c/c (4d6+2)
+Espacio/Alcance: 10/10
+Ataques especiales: nube negra
+Cualidades especiales: RC 19, visión
+en la oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +6, Vol +7
+Características: Fue 19, Des 13, Con 14,
+Habilidades: Averiguar intenciones
++11, Avistar +11, Diplomacia +5,
+Equilibrio +10, Escuchar +11,
+Esconderse +6, Mov. sigilosamente
+Dotes: Ataque elástico,
+Esquiva, Movilidad
+Entorno: el campo de
+batalla infernal de
+Aqueronte
+Organización:
+solitario o bandada (5-8)
+Ankhcg
+Valor de desafío: 5
+Tesoro: doble estándar
+Alineamiento: legal maligno (siempre)
+Avance: 7-12DG (Grande); 13-18 (Enorme)
+Ajuste de nivel: —
+Una gran criatura se yergue sobre sus cuatro patas zancudos. Tiene un cuerpo
+rechoncho parecido al de un ave, casi del tamaño de un poni pequeño, que se
+balancea sobre sus patas. Está cubierta de un plumaje que varía entre el marrón y el
+rojo, y sus temibles garras y pico brillan como metal pulido.
+Las aquerenas son enormes aves de 15' de alto incapaces de volar, que habitan
+en el plano infernal de Aqueronte y sólo se encuentran en otros lugares de
+forma ocasional. Son malignas, inteligentes y tienen un carácter de depredador, con un destacable gusto por la tortura.
+Estas criaturas hablan infernal. Pesan sobre unas 750 lb.
+SGARDINHA
+Aquerena

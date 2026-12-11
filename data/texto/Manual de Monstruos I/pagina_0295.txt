@@ -1,0 +1,114 @@
+de las criaturas de este libro están creadas utilizando las puntuaciones de
+característica normales: 11, 11, 11, 10, 10, 10, ajustadas por los modificadores raciales. Si estás dando a una criatura una clase de PJ, como guerrero o
+druida, utiliza las puntuaciones de característica de élite antes de los ajustes
+raciales: 15, 14, 13, 12, 10, 8. Por ejemplo, el troll cazador (en la ficha del troll)
+es un explorador y utiliza las puntuaciones de élite, que han sido posteriormente modificadas por los ajustes raciales del troll (Fue +12, Des +4, Con
++12, Int -4, Sab —2, Car —4). Las criaturas con clases de PNJ, tales como
+adepto o combatiente, utilizan las puntuaciones corrientes de 13, 12, 11, 10,
+9, 8. El orco combatiente que figura en este libro es un ejemplo.
+Calcular el VD: asignar un VD es un juicio subjetivo, no una ciencia
+exacta, lo que significa que tú tienes control sobre cuál debería ser el VD de
+un monstruo con niveles de clase. Si encuentras una combinación de clase
+que mejora las aptitudes de un monstruo de un modo significativo, o no tan
+significativamente como suponen estas indicaciones, deberías modificar su
+VD como parezca lógico. Mejor que te equivoques valorando en exceso: si a
+un monstruo le asignas un VD mayor de lo que se merece, es menos probable
+que aniquile a un grupo completo que si te equivocas en el otro sentido.
+Niveles de clase asociados
+Los niveles de clase que incrementan los puntos fuertes existentes en un
+monstruo se denominan niveles de clase asociados. Cada nivel de clase
+asociado a un monstruo incrementa su VD en 1.
+Bárbaro, explorador, guerrero y paladín son clases asociadas para una
+criatura que confía en sus aptitudes de combate. Por ejemplo, si añades un
+nivel de guerrero, bárbaro, explorador o paladín a un gigante de la escarcha, esto incrementa de forma directa los puntos fuertes del monstruo y
+en consecuencia es un nivel de clase asociado.
+Explorador y pícaro son para una criatura que confía en el sigilo para
+sorprender a sus enemigos, o en la utilización de una habilidad para
+proporcionarse una ventaja. Por ejemplo, el demonio babau es 'astuto y
+furtivo y tiene un ataque furtivo como aptitud especial. Pícaro es una clase
+asociada para esta criatura.
+Una clase de lanzador de conjuros es una clase asociada para una criatura
+que ya tenga la aptitud de lanzar conjuros como un personaje de la clase en
+cuestión, debido a que los niveles de monstruo en la clase de lanzador de
+conjuros se apilan con su aptitud innata de lanzar de conjuros. Por ejemplo, un
+rakshasa lanza conjuros como un hechicero de 7? nivel Si adquiere un nivel
+de hechicero, lanzará conjuros como un hechicero de 82 nivel.
+Niveles de clase no asociados
+Si añades un nivel de clase que no potencia los puntos fuertes de una criatura
+(como añadir un nivel de hechicero a un gigante de la escarcha), el nivel de
+clase se considera no asociado, y las cosas se hacen un poco más complicadas.
+Añadir un nivel de clase no asociado a un monstruo incrementa su VD en 1/2
+por nivel hasta que uno de sus niveles no asociados iguala a sus DG originales.
+Llegados a este punto, cada nivel adicional de la misma clase o de una similar
+se considerará asociado e incrementará el VD del monstruo en 1.
+Por ejemplo, los gigantes de la escarcha tienen 14 DG. Después de que
+hayas añadido 14 niveles de hechicero (y +7 a su VD), cualquier nivel más
+de hechicero se considerará asociado. Añadir un nivel más de hechicero
+incrementará el VD de este gigante de la escarcha en concreto en 1.
+Los niveles de clases de PNJ siempre se tratan como no asociados.
+CÓMO AÑADIR DADOS DE GOLPE
+Cuando mejores un monstruo añadiendo DG, utiliza la Tabla 4-4 para determinar el efecto en el VD de la criatura. Ten en cuenta que muchos monstruos
+que avanzan añadiendo DG también incrementan en tamaño. No apiles este
+incremento de VD con cualquier incremento por niveles de clase.
+Por lo general, una vez hayas doblado el VD de una criatura, deberías
+vigilar cuidadosamente cualquier incremento adicional en sus aptitudes.
+Añadir DG a una criatura incrementa varias de sus aptitudes, y un incremento radical podría no seguir esta progresión de forma indefinida. Compara el ataque base, bonificadores a los TS, y cualquier CD de sus aptitudes
+especiales que se hayan mejorado del monstruo por el incremento de DG
+con personajes típicos del nivel apropiado y ajusta el VD como corresponda.
+TasLa 4-4: INCREMENTO AL VD DE MONSTRUOS MEJORADOS
+Tipo original de la criatura Incremento de VD
+Aberración, cieno, constructo, elemental, fata, gigante +1 por cada 4 DG
+humanoide, muerto viviente, planta, sabandija añadidos
+Animal, bestia mágica, humanoide monstruoso +1 por cada 3 DG
+añadidos
+Ajeno, dragón, niveles de clase no asociados +1 por cada2DGo
+2 niveles añadidos
+Niveles de clase directamente asociados +1 por nivel
+añadido
+Otros modificadores:
+Tamaño incrementado a Grande o mayor +1 al VD A
+Puntuaciones de caract. del monstruo de élite” +1 al VD
+El monstruo posee ataques o cualidades especiales que
+mejoran de forma significativa su eficacia en combate +2 al VD
+El monstruo posee ataques o cualidades especiales que
+mejoran su eficacia en combate de una manera menor +1 al VD
+Plantilla añadida + mod. al VD
+de la plantilla
+* No apliques este incremento si estás avanzando a un monstruo mediante
+niveles de clase (se supone que los monstruos avanzados por niveles de
+clase utilizan las puntuaciones de élite).
+INCREMENTAR TAMAÑO
+Por lo general, al incrementar el tamaño de un monstruo aumentamos su eficacia en combate. Las criaturas Grandes obtienen incrementos en Fuerza, alcance,
+y otros beneficios. Aplica este modificador si incrementas el tamaño de una criatura por encima de tamaño Mediano y junto a cualquier otro incremento.
+Sin embargo, ten cuidado. Los monstruos que se benefician de un tamaño
+menor pueden perder eficacia debido a un incremento de tamaño. Por
+ejemplo, un grilio obtiene bonificadores a la CA y al ataque por ser Menudo,
+y una Destreza reducida debido a un incremento de tamaño perjudicaría su
+aptitud de Sutileza con las armas. Los monstruos que no se beneficien de los
+incrementos de tamaño, no deberían avanzar de esta manera por ese mismo
+motivo.
+CÓMO AÑADIR APTITUDES ESPECIALES
+Puedes añadir cualquier tipo de aptitud sortílega, sobrenatural, o extraordinaria a una criatura. Como con un nivel de clase, deberías determinar lo mucho
+o poco que esa aptitud añade al repertorio de las que ya posee la criatura. Un
+grupo de aptitudes que funcionen en conjunto deberías tratarlas como un
+único modificador para este propósito. Si la aptitud (o combinación de aptitudes) incrementa de forma significativa la eficacia en combate del monstruo,
+incrementa su VD en 2. Las aptitudes menores incrementan el VD de la criatura en 1, y las que son realmente intranscendentes no incrementan el VD en
+absoluto. Si las aptitudes especiales que obtiene un monstruo no están relacionadas con una clase o incremento de DG, este incremento del VD se apila.
+Un ataque especial significativo es aquel que tiene una buena probabilidad de
+incapacitar o lisiar a un personaje en un asalto; la aptitud de rasgadura del roll, si
+bien es peligrosa, no le convierte en más peligroso de una forma significativa de lo
+que es, pero la mirada de confusión de una mole sombría puede poner personajes
+fuera de combate cada asalto. Una cualidad especial significativa es la que disminuye seriamente la vulnerabilidad del monstruo a los ataques normales, talescomo
+la resistencia a conjuros o las inmunidades de un muerto viviente. No añadas este
+factor dos veces si un monstruo tiene a la vez ataques y cualidades especiales.
+Asegúrate de equilibrar tu cálculo de esas aptitudes con el VD normal
+del monstruo. Proporcionar a un monstruo de VD 15, construido para el
+combate cuerpo a cuerpo, la aptitud de lanzar fuerza de toro una vez al día es
+bastante intranscendente, considerándolo todo en conjunto. Probablemente
+no haría subir el VD en nada, o como máximo, en 1. Sin embargo, si le proporcionas esa misma aptitud a un monstruo de combate cuerpo a cuerpo de
+VD 1, eso se convierte en bastante significativo: incrementa el VD en 2.
+Añadir bastantes aptitudes siempre es problemático. Habitualmente, los
+monstruos solamente aparecen 'en escena' un periodo corto de tiempo. Si
+le das a un monstruo más aptitudes especiales de las que es capaz de utilizar
+en un único encuentro, sencillamente puede ser que hayas incrementado su
+complejidad sin obtener una mejora real.

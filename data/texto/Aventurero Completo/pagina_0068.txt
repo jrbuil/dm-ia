@@ -1,0 +1,90 @@
+TasLa 2-18: EL MAGO DAGACONJURO.
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+22 +1 +0 +3 +3 Invocación del cuchillo
+58 $3 +1 +4 +4  Dagaconjurardoble
+32 +6 +2 +6 +6  Lanzamientoarcano
+102 +7 43 +7 +7 Ráfagadedagaconjuros
+Dagaconjurar doble (Ex): al adquirir niveles, la conexión
+entre la capacidad de lanzamiento de conjuros de un mago
+dagaconjuro y su estilo de lucha con dos dagas se fortalece. A
+5*nivel y superior, uno de ellos puede retener la descarga de un
+conjuro de toque por cada daga que empuñe. Debe especificar
+qué daga retiene cuál de estos conjuros en el momento del
+lanzamiento de éstos. Si una de estas dagas deja sus manos, el
+conjuro se disipa de inmediato (a menos que fuera arrojada por
+el mago con la aptitud lanzamiento arcano; ver más adelante)
+Infusión arcana (Sh): en el 7? nivel y superior, un mago
+dagaconjuro puede infundir poder de conjuros arcanos en sus
+dagas, lo que le permite temporalmente infligir daño adicional
+por energía. Para utilizar esta aptitud, debe perder de su memoria
+un conjuro arcano preparado (o renunciar a un espacio de conjuro potencial para el día silos lanza como un hechicero), y elegir
+una de las dagas que esté empuñando y un tipo de energía (fuego,
+frio o electricidad) cuandola activa. La daga escogidainflige 1d6
+puntos de daño adicional del tipo de energía elegida. Este efecto
+tiene una duración de tantos asaltos como nivel tenga el conjuro
+sacrificado. Utilizar esta aptitud varias veces en la misma daga
+no apila los efectos, ni siquiera si se escogen distintos tipos de
+energía. Si se arroja la daga, el daño por energía se aplica a ese
+ataque, pero el efecto se disipa inmediatamente.
+Utilizar esta aptitud es una acción rápida que no provoca
+ataques de oportunidad (consulta Acciones rápidas y acciones
+inmediatas, pág. 137).
+Lanzamiento arcano (Ex): a 8” nivel y superior, un mago
+dagaconjuro puede imbuir sus dagas arrojadizas de poder de
+conjuros arcanos. Puede transmitir un conjuro de toque con
+una daga arrojadiza comosi estuviera llevando a cabo un ataque
+cuerpo a cuerpo. Si la daga impacta, el conjuro de toque se
+descarga contra la criatura u objeto alcanzado. De no alcanzaral
+objetivo deseado, ésta vuelve al mago justo antes de su siguiente
+turno (como si tuviera la aptitud especial de retornante; ver
+pág. 225 de la Guía del Dungeon Master) y conserva el conjuro
+como si hubiese fallado con un ataque cuerpo a cuerpo.
+Ráfaga de dagaconjuros (Ex): a 10*nivel, un mago dagaconjuro puede combinar el lanzamiento de conjuros con una
+ráfaga de ataques de daga. Cuando utiliza esta aptitud, puede
+Conjuros diarios/conocidos
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+apresurar un conjuro como parte de un ataque completocon
+sus dagas. Esto no influye en el nivel efectivo del conjuro.
+Para ello, debe tener al menos un ataque cuerpo a cuerpo
+en cualquier asalto en el que utilice esta aptitud, y no puede
+llevar a cabo ninguno con nada que no sea una daga (aunque
+si un conjuro lanzado junto con esta aptitud precisa de uni
+tirada de ataque, puede realizar el de éste).
+Un mago dagaconjuro puede utilizar esta aptitud un número:
+de veces al día igual a su modificador de Destreza (mínimo!)
+EJEMPLO DE MAGO DAGACONJURO
+Vadamar Lyrr: elfo Mag 5/Pcr 2/Máj 7; VD 14; humanoide
+Mediano; DG 5d4 más 9d6; pg 48; Inic +5; Vel 30, CAM
+toque 17, desprevenido 15; Atq base +8; Pre +9; Atq +12 0/0
+flecha de gran calidad); Atq compl +12/+7 c/c (1d4+3/1920,
+distancia (1d8/x3, arco largo con flecha de gran calidad); AE
+ataque furtivo +3d6, conjuros, dagaconjurar, dagaconjurar
+doble, infusión arcana, invocación del cuchillo; CE beneficios
+del familiar, encontrar trampas, evasión, familiar (sapo)
+rasgos de elfo, visión en la penumbra; ALNB; TS Fort+3, Rel
++14; Vol +9 (+11 contra encantamientos); Fue 13, Des 20(18
+sin guantes de destreza +2), Con 10, Int 16, Sab 10, Car 8.
+Habilidades y dotes: Artesanía (fabricación de armaduras)+8,
+Artesanía (fabricación de armas) +8, Avistar +13, Buscar+7
+Concentración +15, Conocimiento de conjuros +20, Escom:
+derse +16, Escuchar +6, Inutilizar mecanismo +5, Moverst*
+sigilosamente +14, Piruetas +18, Saber (arcano) +11, Saber (los
+Planos) +10, Saltar +10, Trepar +8; Ataque elástico, Combate
+con dos armas, Esquiva, Inscribirrollo de pergamino”, Mis
+tría en conjuros! (desplazamiento, invisibilidad, toque vampiro)
+Movilidad, Soltura con un arma (daga). |
+Idiomas: dracónico, común, elfo; orco, silvano.
+Además, Vadamar puede transmitir un conjuro de toquif
+con un ataque de daga (ya sea uno cuerpo a cuerpo de toque
+o uno normal, pero no si la arroja).
+Ataque furtivo (Ex): Vadamar inflige 3d6 puntos de
+daño adicional cuando flanquea a un oponente o siempa

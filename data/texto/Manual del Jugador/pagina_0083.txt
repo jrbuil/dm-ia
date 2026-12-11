@@ -1,0 +1,115 @@
+SUPERVIVENCIA (SAB)
+Utiliza esta habilidad para seguir rastros, cazar animales salvajes, guiarsa
+no y salvos un gropo a través de los yermos, identificar señales que indiquen la presencia de 0s0s lechuza en la zona, predecir el clima o eyitar
+arenas movedizas y demás peligros naturales.
+Prueba: puedes alimentarte y sobrevivir en la ioturaleza, o ayudar a
+porros a hacerlo. La tabla siguiente proporciona las CO para varias 1ubeas
+que requieren pruebus de Supervivencia.
+Esta habilidad no 1e permite seguir rastros dificiles salvo que seas un
+explorador o tengas la dote de Rastrear ¿consulta la sección Restriccio
+nes! más adelante)
+CD de Supervivencia Tarea
+10 Apañartelas ala intemperie, Desplazarte (corno
+máximo) a 1/2 de tu velocidad terrestre
+mientras cazas y forrajeás (sin necesidad de
+acurreir ape ni veeses)]. Puedes consegulr
+comido y agua para: otra persona por cada
+puntos en que tu prueba supere la CO-10,
+15 Chtener +2 en todos los tiros de salvación de
+Fortaleza rente a un clima adyerso rilertras te
+mueves [como máximo) a lá mitod de tu
+velocidad terrestre u obtener un bonificador +4
+quiedándote quieto, Puedes conceder es05
+mismos bonificadores a otro personaje por cada
+puro en que tu prueba supere la CD13
+15 Evitar perderse o 5er víctima de peligros
+naturales, corno lás arenas Movedizas.
+15 Predecir el clima con haste 24 horas de
+antelación. Por cada 5 puntos por los que tu
+prueba de Supervivencia supere la CD de 15,
+puedes predecir con antelación el clima de un
+día adicional
+Varta Segulr rastros [consulta la dote Rastrear).
+Acción: varia. Una única prueba de Supervivencia puede representar las
+actividades de varias horas o de un dia entero, Una pruebade Supervivencia
+realizada para encontrar astros es, como mínimo, una acción de esalto completo, y puede requeric ás Tiempo, 2 discreción del DM.
+Muevos intentos: varía, Al arreglirichas a la intemperie u obtener bonificadoresa los TS de Formaleza, deberás realizarana pruebacada 24 horas. El resul:
+tado de la mistra se aplicará hásta que puedas reales lsigulente prueba, Para
+evitar perderte o ser victima de peligros naturales, realizaris uno pruebo siern
+pre que Li situación do requiera. Mo se permiten nuevos intentos para evitar
+perderse en una simación concreta o para librarse de un peligro natural concreto. Paryencontmarrastros, puedes repetir una prueba Éallada despues de 1 hora (en el exteriorbo de 10 minutos (en el interior) de búsqueda.
+Restricciones: aunque cualquiera puede utilizar Supervivencia para en
+contar restros (independientemente de la CD), o para segult cistos cuande la CO de la tarea es de 10 6 menor, sólo un explorador (o un personaje
+con lo dote Rastreár, consulta la pág. 101) puede utilicar Supervivencia para
+seguir rastros cuando la tarea tiene una CO mayor.
+Especial: si tienes 5:0 más mngosen Supervivencia, puedes determi
+nar atlomáticamente dónde está el norte auténtico en relación contigo
+Los exploradores obtienen un bonilicador en sus tiradas de Supervivencia al usar esto habilidad para obtener información acerce de un énemigo predilecto (ver pig. 39)
+Si tienes la dote Autosuficiente, obtienes un bonificador +2-n las
+pruebas de Supervivencia
+Sinergia: si tienes 5 0 más rangos en Supervivencia, obtienes un bonificador +2 en lis proebas de Saber (nituraleza].
+Sitienes 5 0 más magos en Saber (dungeons|), tecibes un bonificador
+¿2 en las pruebas de Supervivencia que teulices bajo tierra
+5i tlenes $ 0omás rangos en Sober (naturaleza), obtienes un bonificador +2 en lis pruebas de Supervivenela realizadas en entornos naturales
+de la superficie (acuáticos, desiertos, bosques, colinas, pantanos, móntañás y llanuras)
+Sitienes 5 6 más rangos en Saber (geografia), obtienes tn bonificador
+¿2:60 las pruebas de Supervivencia realizadas para evitar perderte o para
+evitar peligros naturales.
+Sitienes 5 0 más rangos en Saber (los Planos), obtienes un bonificador
++Ten las pruebas de Supervivencia realizadas en otros planos,
+Si cienes 5 o mis rangos en Buscar, obtienes un bonificador +2 en la
+pruebas de Supervivencia par encontrar o seguir MAstros,
+TASACIÓN CINT)
+Esta habilidad se utiliza para localizar una aprigoedad en medio de tinos
+trastos viejos, encontrar una lujosa espada antigua entre les reliquias de
+una familia élfica o distinguir una Joya de gran calidad entre un mentón
+de baratijas fabricadas para pasar por buenas.
+Prueba: puedes tasar objetos corrientes o muy conocidos con tna praeba
+de Tisacióna CD 12 Un fallo significa que lo habrás tasado entre el 50 y 190%
+desuvalorreal El DM tirará en secreto 2d6+3, multiplicará el resultado por
+ti y de nuevo porel valor seal del objeto, y ese cifra seri el resultado de la +
+sación (en el cago de un objeto corriente o muy conocido, tus posibilidades
+de calcular su valor conan margen de error del 10% son muy altás a pesar de
+haber fallado la prueba; en tal coso, habrás acertado por pura suerte],
+Los objeros raros o jexoticos requieren tna prueba con exdto con (na
+CDde 15, 20 0 incloso más. Si la pruebo tiene éxito, habrás estimado el
+valor correctamente, tun falló indicará que no puedes valorar el objero.
+Una lupa (pág, 130) te concederá un banif +2 de circunstancia en las prose:
+bes de Tasación cuando estés saminando un objeto pequeño o dotado de gan
+detalle, como por ejemplo una gema. Lina balanza de mercader (pág, 129) te
+concederá un bonil 42 de ciocunstancia en las pruebas de Tasación cuando se
+trate de objeros que deban evaluarse según su pesa, incluyendo rodo aquello
+que esté hecho con merales preciosos. Estos bonificadares se apilan.
+Acción: tasar un objeto requiere 1 minuto (10 acciones de ¿salto com
+pleto consecutivas).
+Nuevos intentos: no. No puede intentarse de nuevo ¿on el mistno
+objeto, se haya tenido dadto o 16,
+Especial: los enanos obtienen un bonificador+2 racial al tasar objeros
+deroco o metal porque escio familiarizados con todo tipo de piezas valio:
+sas (especialmente aquellas fabricadas de piedra o metal).
+El amo de un familiar cuervo (consolea Lo betta lateral Eumiliares, pág.
+44) obtiene un bonificador +3.en lis pruebas de Tasación.
+Un personaje con la dote Aplicado obtiene un bonificador +2 en las
+pruebas de Tasación.
+Sinergia: sí tienes 5 omás rangos en una habilidad de Artesanía, obtienes un bonificador+2 en las pruebas de Tasación relativas a objetos he
+chos con ella (consulta Artesania, pág 671
+No entrenada: con los objetos corrientes, un fallo en una prueba no
+entrenada indica que el personaje no logra tasario. Un éxito con un obje
+tonto o exótico significa que éste se tasa entre el 50 y 150% de su valore
+TRATO CON ANIMALES (CAR; SOLO ENTRENADA)
+Utiliza esta habilidad para que los caballos de tu carro tiren de él por un
+terreno escabroso, adiestrar un perro paraque vigile un hogar, criar aun
+oseezno lechuza para que se convierta eá to mascota fiel o enserrar a tun te
+tinosgurio a "hablar" cuando le des la orden de hacerlo,
+Prueba: la CD depende de lo que intentes hacer
+Tarea CD de Trato con animales
+Controlar a in animal tú
+“Presionar” a un animal 25
+Enseñar un trues a un animal 15.020
+Entrenara un animal para un fin 15020
+Criara un animal salvaje: 15+DG del animal
+Fin co Fin CD
+Combate montado 20 Caza 20
+Lucha 20 Actuación 15
+WMigltancia 20 Monta 15
+Tareas pesadas 15

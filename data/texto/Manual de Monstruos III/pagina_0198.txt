@@ -1,0 +1,102 @@
+CÓMO CREAR UN VEGETAL
+“Vegetal” es una plantilla heredada que se pueden añadir a cual-
+. quier animal, bestia mágica, dragón, fata, gigante, humanoide
+monstruoso o humanoide corpóreos (denominados a partir de
+ahora como la criatura base).
+Un vegetal utiliza todas las estadísticas y aptitudes de la criatura base excepto las siguientes.
+Tamaño y tipo: el tipo del vegetal no cambia, pero posee
+rasgos de planta totalmente desarrollados (ver a continuación).
+Clase de armadura: el bonificador de armadura natural de la
+criatura base aumenta en 7.
+Ataque: un vegetal retiene todos los ataques de la criatura
+base y también gana un ataque de golpetazo sino lo tenía. Si la
+criatura base puede utilizar armas, el vegetal retiene esta aptitud.
+Una criatura con armas naturales conserva sus armas naturales.
+Un vegetal luchando sin armas utiliza su ataque de golpetazo o
+su arma natural principal (si la tiene). Un vegetal armado con un
+arma utilizada su golpetazo o el arma, como desee.
+Ataque completo: un vegetal luchando sin armas utiliza su
+ataque de golpetazo (ver anteriormente) o sus armas naturales
+(si las tiene). Si esta armado con un arma, normalmente utiliza
+el arma como su ataque principal junto con un golpetazo u otra
+arma natural como ataque natural secundario.
+Daño: los vegetales tienen ataques de golpetazo. Si la criatura
+base no posee esta forma de ataque, utiliza el valor de daño apropiado de la siguiente tabla de acuerdo al tamaño del vegetal. Las
+criaturas que tengan otro tipo de armas naturales retienen sus
+antiguos valores de daño o utilizan el valor apropiado de la tabla
+siguiente, el que sea mejor.
+Tamaño Daño
+Minúsculo 1
+Diminuto 1d2
+Menudo 1d3
+Pequeño 1d4
+Mediano 1d6
+Grande 1d3
+Enorme 2d6
+Gargantuesco 2d8
+Colosal 4d6
+Aptitudes sortílegas: un vegetal con una puntuación de
+Sabiduría de 8 o más gana aptitudes sortílegas dependiendo
+de sus DG, como se indica en la siguiente tabla. Las aptitudes
+son acumulativas; por ejemplo, una quimera vegetal (9 DG)
+puede utilizar enmarañar una vez al día, convocar aliado natural
+II una vez al día, hablar con las plantas tres veces al día y convocar aliado natural IV una vez al día. El nivel de lanzador es
+igual a los DG de la criatura y la CD de la salvación se basa en
+el Carisma.
+DG Aptitudes
+1-2  Enmarañar1/día
+3-5 Convocar aliado natural II 1/día
+6-7 Hablar con las plantas 3/día
+8-10 Convocar aliado natural IV 1/día
+11-12 Comandar plantas 1/día
+13-15 Convocar aliado natural VI 1/día
+16-18 Animar las plantas 1/día
+19-20 Convocar aliado natural VII! 1/día
+21+ Controlar plantas 1/día y
+convocar aliado natural IX 1/día
+Cualidades especiales: una criatura vegetal tiene todas las
+cualidades especiales de la criatura base, más las siguientes cualidades especiales.
+Reducción del daño (Ex): una criatura vegetal tiene RD 5/cortante.
+Visión en la penumbra (Ex): la criatura gana visión en la penumbra, que le permite ver el doble de bien que un humano a la luz
+de las estrellas, la luna, una antorcha y condiciones similares de
+iluminación. Retiene su capacidad de distinguir los colores y
+detalles con esas condiciones.
+Rasgos de planta: un vegetal es inmune a venenos, efectos mágicos de sueño, parálisis, polimorfismo, aturdimiento y conjuros y
+aptitudes enajenadoras (efectos de encantamientos, compulsiones, fantasmagorías, pautas y moral). No sufre daño adicional de
+los impactos críticos.
+Bonificadores de habilidad (Ex): el pelo y la piel de un vegetal
+parecen corteza y hojas. Si la criatura tenía alas, ahora son
+como hojas o follaje y cada parte de la criatura tiene un aspecto
+distintivo similar a una planta del cual varía con las estaciones.
+Es verde claro al principio de la primavera, oscureciéndose
+durante el verano. En otoño, se torna amarillo, naranja o rojo
+como una hoja caduca. En el invierno, es de un color marrón
+seco. Un vegetal tiene un bonificador +4 a las pruebas de
+Esconderse y Moverse sigilosamente en entornos naturales de
+la superficie.
+Vulnerabilidad al fuego (Ex): las criaturas vegetales son vulnerables al fuego. Un vegetal sufre adicionalmente la mitad del daño
+(+50%) normal del fuego, sin importar si se permite un TS o si su
+TS fue un éxito un fracaso.
+Entorno: cualquier entorno natural de la superficie.
+Valor de desafío: igual que la criatura base +2.
+Organización: igual que la criatura base, excepto que la
+mayoría de un grupo sería la criatura base solamente con un
+vegetal.
+Ajuste de nivel: +3.
+LOS VEGETALES EN EBERRON
+Los vegetales habitan los bosques y las junglas de todo Khorvaire y Aerenal. Los elfos de Aerenal tienen monos y babuinos
+vegetales como mascotas, mientras que los elfos de Valenar
+cazan lagartos vegetales por deporte (utilizando sus pieles para
+fabricar ropas y armadura). Una tribu de medianos salvajes
+vegetales llamada Feryk habita en las junglas de Xen'drik. Los
+Feryk, que veneran a un grupo de ent venerables conocidos
+como la Arboleda viridiana, trataban y comerciaban con los
+visitantes, pero una horrible plaga de origen desconocido ha
+corrompido a la Arboleda viridiana y ha convertido a los Feryk
+en una tribu salvaje.
+LOS VEGETALES EN FAERÚN
+El folclore dice que los lugares donde Silvanus tocó el suelo en
+Toril son especialmente fértiles y bendecidos. Un lugar donde
+Silvanus estuvo un tiempo contiene más que su magia, exhibiendo grandes árboles y plantas frondosas. Las leyendas dicen
+que un niño concebido o nacido en uno de estos lugares podría
+obtener la bendición del Padre bosque y ser uno con la naturaleza, un vegetal.

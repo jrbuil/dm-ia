@@ -1,0 +1,99 @@
+que si tuvieran una puntuación de característica elevada, como se indica
+en la tabla 6-9. Un conjuro adicional puede añadirse a cualquier nivel de
+sortilegios que el discípulo del dragón ya sea.capaz de lanzar.
+Si un personaje pertenece a más de una clase lanzadora de conjuros, debe decidir a cuál de ellas añade los conjuros adicionales cuando los gana. .
+Una vez que se ha aplicado un conjuro adicional, no puede cambiarse. ;
+Aumento de armadura natural (Ex): en 1, 4” y 7* nivel, un discípu- |
+¿lo del dragón adopta una apariencia más dracónica. Su piel desarrolla di- |
+minutas escamas iridiscentes, casi invisibles al principio pero más eviden- |
+¿tes en niveles superiores. Esto aumenta la armadura natural que posea (si
+¡es el caso), como se indica en la tabla 6-9 (las cifras representan el aumen-
+¡tototal que se adquiere). A medida que su piel se endurece, el discípulo del
+dragón se aproxima cada vez más al aspecto físico de su progenitor.
+Garras y mordisco (Bx): en 2; nivel, un discípulo del dragón obtiene
+ataques de garra y mordisco (si no los tiene ya). Usa los valores siguientes
+o el valor de daño de los ataques base de garra y mordisco del discípulo,
+¿los que sean mejores.
+¡Tamaño Daño mordisco Daño garra
+¡Pequeño 1d4 1d3
+Mediano 1d6 1d4
+Grande 1d8 1d6
+Se supone que un discípulo del dragón es competente con estos ataques.
+Cuando realice un ataque completo utilizará su bonificador de ataque total con el ataque de mordisco, pero sufrirá un penalizador de —S en los ata-
+¡ques de garra. La dote Ataque múltiple (consulta el Manual de monstruos)
+¡reduce este penalizador hasta —2 solamente,
+Impulso de característica (Ex): a medida que un discípulo del dra-
+| gón obtiene niveles en su clase de prestigio, sus puntuaciones de caracte-
+¿rística se incrementan tal como se indica en la tabla 6-9, Estos incremen-
+¡tos se apilan y se obtienen igual que si fuera mediante el ayance de nivel.
+Arma de aliento (Sb): en 3." nivel, un discípulo del dragón adquiere
+un arma de aliento menor, derivada de su antepasado dracónico, El tipo y
+la forma dependen de la variedad de dragón, cuya herencia comparta
+(consulta más adelante). Sea cual sea el antepasado, el arma de aliento inflige 2d8 puntos de daño del tipo de energía apropiado.
+En 7/ nivel, el daño se eleva a 4d8 y, cuando el discípulo alcanza su apo-,
+teosis del dragón, en 10 nivel, adquiere su máximo potencial con 6d8, In- |
+dependientemente de su fuerza, el arma de aliento puede utilizarse una |
+vez al día, según estipulan todas las reglas sobre armas de aliento de dra- |
+gones (consulta el Manual de monstruos), con las salvedades aquí expuestas.
+La CD del arma de aliento es 10 + nivel de clase + modificador de Con.
+Un arma de aliento en forma de línea tiene 5' de altura, 5 de anchura y 60'
+de longitud. Una en forma de cono tiene una longitud de 30'.
+Sentido ciego (Ex): en 5* nivel, el discípulo del dragón adquiere sentido ciego con un alcance de 30'. Valiéndose de sentidos distintos de la vista,
+como un olfato u oído agudizados, el discípulo percibe cosas que no puede
+Lyer. Lo habitual es que no necesite realizar pruebas de Avistar o Escuchar
+para detectar y descubrir la localización de criaturas que se encuentren
+dentro del alcance de su aptitud de sentido ciego, siempre y cuando tenga
+línea de efecto hasta ellas, Los oponentes que el discípulo del dragón no
+pueda ver seguirán beneficiándose de ocultación total frente a él, y éste
+TABLA 6-9: EL DISCÍPULO DEL DRAGÓN
+Ataque Salv, Salv. Salv.
+Nivel base Fort Ref Vol E:
+tendrá las posibilidades habituales de fallar cuando se ataca a enemigos con,
+ocultación, Los seres con sentido ciego siguen perdiendo los bonificadores|
+de Destreza en la CA contra ataques ejecutados por criaturas queno pue- |.
+dan ver. En 10” nivel, el alcance de esta aptitud aumenta a 60. J
+¿Variedad de dragón” Arma de aliento
+¿Azul Línea de relámpago
+Blanco Cono de frío
+Negro Línea de ácido ¿
+¿Rojo Cono de fuego A
+¡Verde Cono de gas corrosivo (ácido) ]
+Argénteo Cono de frío a
+Bronce Línea de relámpago
+Cobre Línea de ácido e ; De
+Dorado Cono de fuego j
+Oropel Línea de fuego ES
+¿* Puede haber otros tipos de discípulos del dragón, utilizando Giras; ls
+variedades de dragón como antepasados.
+Alas (Ex): en 92 nivel, un discípulo del dragón desarrolla un par de
+alas dracónicas. En ese momento puede volar a una velocidad igual a su,
+velocidad normal terrestre, con una maniobrabilidad regular. |
+Apoteosis del dragón: en 10* nivel, un discípulo del dragón es plenamente consciente de su herencia dracónica y adopta la plantilla de semidragón (consulta el Manual de monstruos). Su arma de aliento alcanza su
+potencia máxima (como se hadicho anteriormente), y. obtiene +4 en Fuerza y +2 en Carisma. Su bonificador de armadura natural se incrementa a +4,
+iy adquiere visión en la penumbra, visión en la oscuridad de 60, inmuni-,dad a los efectos de dormir y parálisis, e inmunidad contra el tipo de ener-/
+gía en el que se base su arma de aliento (consultar con anterioridad)...
+DUELISTA. oi —l
+El duelista (llamado a veces espadachín) es un guerrero dúctil einteligente, en- |
+trenado para hacer ataques precisos con armas ligeras, como el estoque, En
+combate, saca el máximo partido de sus rápidos reflejos e ingenio. En vez. de
+llevar una armadura pesada, los duelistas piensan que la mejor manera de protegerse es evitando completamente ser golpeados. Muchos duelistas son guerreros o exploradores, pero también encontramos numerosos pícaros o bardos.
+Los magos, hechiceros y monjes pueden ser duelistas sorprendentemente buenos, dado que sus clases no suelen llevar armadura y se benefician muchísimo
+de las habilidades con armas que proporciona el duelista. Algunos paladines y
+bárbaros que se desvían bastante de su arquetipo se convierten en duelistas.
+Los PNJs duelistas suelen ser solitarios buscando aventuras o hacerse 1icos rápidamente. En ocasiones, trabajan en grupos reducidos y muy coordinados, luchando con tácticas de equipo.
+Dado de golpe: d10.
+Prerrequisitos
+Para convertirse en duelista, un personaje ha de reunir las siguientes características:
+Ataque base: +6. A
+Habilidades: Interpretar 3 rangos, , Piruetas 5 rangos.
+Dotes: Esquiva, Movilidad, Sutileza con un arma.
+pecial Conjuros adicionales
+mento de armadura natural (+1) 1
+arras y mordisco, impulso de característica (Fue +2) 1
+"ma de aliento (2d8) 0
+¡mento de armadura natural (+2), impulso de característica (Fue +2) 1
+tido ciego 30' 1
+1pulso de característica (Con +2) 1
+'ma de aliento (4d8), aumento de armadura natural (+3) 0
+ipulso de característica (Int +2) 1
+oteosis del dragón, sentido ciego 60' 0

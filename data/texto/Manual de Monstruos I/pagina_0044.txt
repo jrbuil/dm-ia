@@ -1,0 +1,110 @@
+ar NO
+Los cienos son criaturas amorfas que solamente viven para comer. Habitanen zonas subterráneas de todo el mundo, recorriendo cavernas, ruinas
+“y dungeons en busca de materia orgánica, ya sea viva o muerta.
+OMBATE
+ienos atacan a toda criatura que se encuentran. Arremeten con sus
+podos o, sencillamente, envuelven a sus oponentes con sus cuerpos,
+ylosácidos que segregan les ayudan a atrapar o digerir a sus presas.
+| Vista ciega (Ex): todo el cuerpo del cieno es un órgano sensorial primitivo que puede averiguar la posición de una presa, situada en un radio
+$0, por medio del olfato y la yibración.
+aa 10' (2 casillas)
+(5 Des), toque 5, desprevenido 5
+“Ataque base/Presa: +2/+3
+Ataque: golpetazo +3 c/c (1d6+1 más 1d6 ácido)
+e completo: golpetazo +3 c/c (1d6+1 más 1d6 ácido)
+cio/Alcance: 5'/5'
+es especiales: ácido, agarrón mejorado, constreñir 1d6+1 más
+ldsácido
+¡Cualidades especiales: inmunidad al frío y al fuego, rasgos de cieno,
+transparente, vista ciega hasta 60'
+¡Salvaciones: Fort +6, Ref—4, Vol -4
+erísticas: Fue 12, Des 1, Con 21, Int—, Sab 1, Car 1
+torno: marjales fríos
+Orga ización: solitario
+lor de desafío: 4
+oro: ninguno
+“Alineamiento: neutral (siempre)
+“Avance: 4-6 DG (Mediano); 7-9 (Grande)
+Ajuste de nivel: —
+lo que parecía ser sencillamente un charco de agua es de hecho un horror legamoso que se mueve y flota como algún tipo de protozoo gigantesco.
+Hasta que se mueve o ataca, el cieno gris parece un inofensivo charco de
+agua, un tramo de arena húmeda o una sección de piedra mojada.
+Un cieno gris puede crecer hasta un diámetro de 10' y un grosor de
+as 6”. Un ejemplar típico pesa unas 700 1b,
+Combate
+Esta críatura golpea a sus oponentes con su cuerpo, igual que las serpientes.
+Ácido (Ex): el cieno gris segrega un ácido digestivo que disuelve con
+pidez el material orgánico y el metal, pero no la piedra. Cualquier golpe
+en combate cuerpo a cuerpo o de constreñir inflige daño por ácido. Las
+armaduras y vestiduras se disuelven y vuelven inútiles inmediatamente
+sino tienen éxito en una salvación de Reflejos (CD 16). Toda arma de
+madera o metal que golpee al cieno gris también se disolverá inmediatamente si no tiene éxito en una salvación de Reflejos (CD 16). La CD de la
+«salvación utiliza el bonificador de Constitución.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el cieno gris debe
+ertar con su ataque de golpetazo. Entonces puede intentar efectuar una
+acomo acción gratuita sin provocar un ataque de oportunidad. Si
+tiene éxito en la prueba de presa resultante inmoviliza a su oponente y
+[puede constreñir,
+Constreñir (Ex): el cieno gris inflige daño automático por golpetazo y
+o.con una prueba con éxito de Presa. La ropa y armadura del oponente
+frirán un penalizador —4 a las salvaciones de Reflejos contra el ácido.
+Transparente (Ex): un cieno gris es difícil de identificar, incluso en
+condiciones óptimas, y advertir la presencia de uno requiere una prueba
+de Avistar (CD 15). Las criaturas que fallen al advertir la presencia de un
+cieno gris y choquen contra él serán golpeadas de forma automática por
+un ataque de golpetazo y sufrirán daño por ácido.
+UBO GELATINOSO
+Cieno Enorme
+Iniciativa: —5
+Velocidad: 15' (3 casillas)
+CA: 3 (2 tamaño, —S Des), toque 3, desprevenido 3
+Ataque base/Presa: +3/+11
+Ataque: golpetazo +1 c/c (1d6 más 1d6 ácido)
+Ataque completo: golpetazo +1 c/c (1dé más 1d6 ácido)
+Espacio/Alcance: 15'/10'
+Ataques especiales: ácido, envolver, parálisis
+Cualidades especiales: inmunidad a la electricidad, rasgos de cieno,
+transparente, vista ciega hasta 60'
+Salvaciones: Fort +9, Ref —4, Vol —4
+Características: Fue 10, Des 1, Con 26, Int —, Sab 1, Car 1
+Habilidades: —
+Dotes: —
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 3
+Tesoro: 1/10 monedas, 50% bienes (sólo de metal o piedra), 50% objetos
+(sólo de metal o piedra)
+Alineamiento: neutral (siempre)
+Avance: 5-12 DG (Enorme); 13-24 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura se parece a un grueso muro de protoplasma transparente y oscilante.
+El casi transparente cubo gelatinoso recorre lentamente los pasillos de los subterráneos y los suelos de las cavernas, absorbiendo carroña, criaturas y basura.
+Los materiales inorgánicos quedan atrapados y pueden verse en el interior
+del cuerpo del cubo. Un cubo gelatinoso típico mide 15' de lado y pesa unas
+50.000 Ib, aunque se sabe de la existencia de especímenes mucho mayores.
+combate
+El cubo gelatinoso ataca golpeando con su cuerpo a la presa. Puede azotar
+con un seudópodo, pero lo más normal es que envuelva a sus oponentes.
+Ácido (Ex): el ácido de un cubo gelatinoso no inflige daño alguno al
+metal ni a la piedra.
+Envolver (Ex): a pesar de moverse lentamente, el cubo gelatinoso puede
+sencillamente echarse encima de criaturas Grandes o de menor tamaño como
+acción estándar, aunque en los asaltos en que envuelva a un oponente no podrá
+realizar su ataque de golpetazo. El cubo solamente tiene que ponerse sobre
+sus enemigos, afectando a cuantos pueda con su movimiento. Los oponentes
+podrán efectuar ataques de oportunidad contra el cubo, pero, en tal caso, no
+tendrán derecho a realizar un TS. Los que no efectúen ataques de oportunidad
+tendrán que superar su salvación de Reflejos (CD 13) o serán envueltos. Con
+un éxito, serán empujados hacia atrás o hacia un lado (a elección del propio
+oponente) a medida que el cubo avance. Las criaturas envueltas quedarán
+expuestas a los ataques de parálisis y ácido del cubo, y se considerarán apresadas
+y atrapadas dentro del cuerpo del monstruo. La CD de la salvación utiliza el
+bonificador de Fuerza e incluye un bonificador racial de +1.
+Parálisis (Ex): los cubos gelatinosos segregan un limo anestésico. Toda víctima golpeada por el cubo en cuerpo a cuerpo o envuelta por éste deberá tener
+éxito en una salvación de Fortaleza (CD 20) o quedará paralizada durante 3d6
+asaltos. El cubo puede envolver automáticamente a todo oponente paralizado.
+La CD de la salvación utiliza el bonificador de Constitución.
+Transparente (Ex): los cubos gelatinosos son difíciles de identificar,
+incluso en condiciones óptimas, y advertir la presencia de uno requiere una
+prueba de Avistar (CD 15). Las criaturas que fallen al advertir la presencia de
+un cubo gelatinoso y choquen contra él serán envueltas de forma automática.

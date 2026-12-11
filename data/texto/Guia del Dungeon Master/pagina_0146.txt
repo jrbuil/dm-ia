@@ -1,0 +1,102 @@
+TABLA 5-3: ARMAS ASIÁTICAS o
+¡Armas simples Precio Daño (P) Daño (M)
+'Armas a distancia
+Dardos de cerbatana (20) 1 po =
+Armas-marciales- - -
+¿Armas cuerpo a cuerpo ligeras
+Wakizashi? Ñ 300 po _1d4 1d6
+Armas exóticas
+Armas cuerpo a cuerpo ligeras
+Kusari-gama3 ——TOpo 104 1d6
+Armas cuerpo a cuerpo a una mano
+El peso-es-inapreciable. ——
+¡2 Salvo que se indique, el wakizashi se considera una espadasqorta: de gran n cali
+3 Este arma tiene alcance. A
+4 Salvo que se indique, la katana se considera una espada bastarda de gran cali
+TABLA 5-4: ARMAS RENACENTISTAS ————————
+Armas exóticas (armas de fuego) Precio Daño (P) Daño (M)
+Armas a distancia a una mano
+Armas a distancia a dos manos
+Armas explosivas! Precio Daño Radio
+Bomba de humo 70.po Humo
+1 Para usarlas, no hace falta tener competencia con bombas ni bombas de hum
+|? Consulta la descripción. pla.
+|__Armas de fuego renacentistas: las armas de fuego deberían ser tratadas
+[como cualquier otra arma de proyectil a distancia. La Competencia con arma
+[exótica (armas de fuego), garantiza a una criatura competencia con todas las ar-
+¡mas de fuego; de notenerla, las tiradas de ataque suftirán un penalizador de 4,
+| Pólvora: aunque la pólvora arde (1 onza se consume en 1 asalto e ilumina
+ligual que un cetro solar) o incluso explota bajo condiciones adecuadas, se
+¡utiliza principalmente para propulsar una bala fuera del cañón de una pisto-
+Lla o fusil, o para formar parte de una bomba (ver más adelante), Se necesita
+luna onza de pólvora para disparar una bala. La pólvora.se vende en barriletes (con capacidad para 15 libras y con un peso total de 20 libras, y.un valor
+de 250 po la unidad) y en cuernos para pólvora que la salvaguardan del agua.
+(con una capacidad y un peso total de 2 libras, y un precio de 35 po por un¿
+cuerno repleto de pólvora). Si la pólvora se moja, no puede usars
+Balas: este tipo de proyectiles de plomo, grandes y redondos, se ven)
+den en bolsas de 10, por 3 po. Una bolsa de balas pesa 2 libras. q
+Pistola: este arma de fuego permite un solo disparo y para recargarla ha- |
+ce falta una acción estándar. E
+Mosquete; el mosquete permite un solo disparo y para recargarlo hace
+falta una acción estándar. La
+Armas explosivas renacentistas: no hace falta competencia para usar
+estos explosivos, Para lograr impactar con.una de estas armas es necesario
+¿realizar con éxito un ataque de toque a distancia, dirigido contra una casilla.
+Un impacto directo con un arma explosiva implica que el arma ha alcanza-
+¡do ala criatura a la que iba dirigida y que todos los que estén dentro del ra-
+¿dio de explosión, incluyendo esa criatura, sufren el daño indicado.
+Aunque el explosivo no acierte, sigue cayendo en algún lugar, Tira 1d8
+para determinar la dirección en la que se desvía el tiro, el 1 indica que
+vuelve hacia el lanzador, y de 2 a 8 se cuenta en el sentido de las agujas del
+reloj, alrededor de la casilla objetivo (consulta el diagrama oportuno en el
+Manual del jugador). Después, cuenta 1 casilla más allá de la que era objetivo por cada incremento de distancia del ataque. ————
+Bomba: esta bomba redonda de pólvora debe encenderse antes de ser lanzada, y encenderla se considera una acción de movimiento, El explosivo inflige
+¿2d6 puntos de daño por fuego, Los se hallen dentro del radio de explosión pue-
+¡denrealizar una salvación de Reflejos (CD 15) para sufrir sólo la mitad del daño. .
+-Bomba. de humo: esta bomba cilíndrica debe encenderse antes de ser.
+anzada, y encenderla se considera una acción de movimiento. Dos asalos después de encenderla, este explosivo inocuo genera una nube de hu- |
+¡mo de 20' de radio (como un conjuro de nube brumosa). Un viento mode- |
+rado (211 mph) dispersará el humo en 4 asaltos, mientas que uno fuerte
+(21 mph) lo hará en tan solo 1 asalto. +
+Crítico Incremento de distancia. Peso Tipo de daño
+x2 VO AA É 2 b Perforante
+e E. 1 jua
+x2 — 31b Cortante
+lad, E |
+Crítico Incremento de distancia == ——Tipo. la daño
+x3 50' 3 lb Perforante
+de explosión Incremento de distancia Peso Tipo de daño
+Sy 10' 1 lb Fuego
+Tecnología actual y futurista a j
+| También podrías crear una ambientación con una tecnología muy avanza- |
+¿da. Puede que una nave espacial proveniente de una civilización mucho |
+más desarrollada aterrizara o se estrellara en tu mundo de campaña, El |
+impacto podría haber sucedido hace mucho tiempo y la nave espacial se,
+habría acabado convirtiendo en un dungeon muy especializado y_miste-|
+rioso, donde encontrásemos una clase especial de magia (tecnología avan-|
+zada) y de monstruos (extraterrestres y robots que sobrevivieron al accidente). O quizás la civilización avanzada era nativa del mundo de campaña
+pero desapareció hace tiempo, dejando atrás restos de sus antiguas ciudades repletas de extraños secretos, que ahora se han convertido en lugares
+de aventura. En este tipo de campañas, podrías decidir que muchas de las
+extrañas criaturas que se encuentran enel mundo son el producto de una
+antigua ingeniería genética, Otra posibilidad sería que algunos miembros
+¿de una civilización avanzada hubieran llegado a tu mundo de campaña
+con su ciencia avanzada y.se] hubieran acabado convirtiendo en protecto:
+con aquellos que y sirvieran n bien. dz
+No importa la excusa que utilices para introducir objetos de tecnología
+avanzada en tus partidas, lo importante es que siempre deberían ser tratados como objetos mágicos muy raros o artefactos (difíciles o imposibles de
+reproducir). Considerarlos artefactos (consulta la página 277) es lo más
+aconsejable, No deberían dominar el juego, pero podrían servir como distracción ocasional. Es bastante divertido para algunos jugadores que alguna vez sus personajes utilicen un arma muy potente contra un dragón, en
+lugar de una espada, y puede resultar bastante divertido encontrarse con
+un robot de guerra en un dungeon en lugar de con una banda de trolls. Pero. en un juego de fantasía, la mayoría de los jugadores no quieren que esto suceda a diario. mea
+Algunas armas con tecnología avanzada se detallan más adelante. Es- ,
+tas armas no tienen especificado el coste, porque no pueden ser manu- ;
+facturadas. Sólo pueden ser encontradas como artefactos. 3 J
+Las estadísticas de estas armas también te muestran cómo. puedes de-|
+finir el impacto en. tu campaña de aquellas cosas con las que quizás no se-1
+| pas qué hacer, Dado que probablemente tienes una buena idea de cómo]
+es una pistola, o un láser, puedes contemplar esas situaciones con bastan-¿.
+¿te fundamento. Por ejemplo, podrías querer desarrollar una trampa que |
+| dispare grandes agujas rápidamente. Podrías utilizar las estadísticas de un
+| fusil de repetición o extrapolarlas de aquello que tu quieras. Cuando des-
+Jcribas la trampa, incluso podrías describírsela a los jugadores diciendo
+que es parecida a una ametralladora, para que lo entiendan mejor.

@@ -1,0 +1,79 @@
+Estrategias y tácticas
+Las cuchillas en el viento son cazadoras de manada. Buscan juntas
+a sus presas y juntas las despedazan.
+En combate, las cuchillas en el viento hacen buen uso de su
+Ataque en vuelo, acercándose por oleadas, realizando pasadas
+rasantes con sus garras y volviendo a remontar el vuelo. Esto les
+asegura que sólo los enemigos que preparen sus ataques tendrán
+oportunidad de golpearlas en cuerpo a cuerpo, a la vez que
+maximizan el número de cuchillas en el viento que pueden
+atacar.
+La influencia de su brutal deidad tutelar las lleva a preferir los ataques completos (con la posibilidad de desgarradura)
+contra enemigos heridos. Si no, las criaturas permanecerán
+cerca de un rival sólo si tiene poca armadura o es fácil de
+impactar (porque no esté protegido por efectos mágicos, por
+ejemplo).
+GUADAÑA EN EL VIENTO
+Una criatura con gruesos músculos y extremidades muy largas,
+cubiertas por lengúetas de pellejo correoso, se impulsa por el aire
+con su extensa cola fustigando el aire tras de sí. En las puntas de
+sus alas, cortas garras óseas aferran el viento como si apresasen la
+carne de una presa invisible. El estrecho cráneo del ser está coronado
+por chaparras protuberancias parecidas a una cornamenta, y sus
+fauces están abarrotadas de colmillos afilados. Se protege con
+un camisote de mallas y sobre su espalda lleva cruzado un
+carcaj con varias jabalinas.
+GUADAÑA EN EL VIENTO VD 4
+Ajeno Grande (extraplanario) siempre CM
+Inic +1; Sentidos visión en la oscuridad 60', sentidos agudos;
+Avistar +10, Escuchar +10
+Idiomas aurano, canción del viento
+CA 18, toque 10, desprevenido 17 (-1 tamaño, +4 armadura, +1
+Des, +4 natural)
+Vel 10' (2 casillas), VI 60' (regular); Ataque en vuelo, Viraje brusco
+A distancia jabalina +9 (1d6+5)
+Espacio 10”; Alcance 10'
+Atq base +8; Prs +17
+Opciones de ataque critico aumentado, crítico temible, rasgadura
+Características Fue 21, Des 12, Con 14, Int 9, Sab 11, Car 8
+Dotes Ataque en vuelo, Competencia con armaduras ligeras,
+Viraje brusco
+Habilidades Avistar +10, Equilibrio +1, Escuchar +10, Intimidar
++9, Moverse sigilosamente +9, Piruetas +5, Saber (los Planos)
++10, Supervivencia +10 (+12 en otros planos), Trepar +21
+Avance por clase de personaje; Clase predilecta guerrero; ver
+texto
+Sentidos agudos (Ex): igual que la cuchilla en el viento.
+Crítico aumentado (Ex): las garras de una guadaña en el viento
+son increíblemente afiladas. Su rango de amenaza de golpe
+crítico es de 18 a 20 en la tirada de ataque natural, y causan
+triple daño si lo confirman. Las garras de una guadaña en el
+viento no pueden ser afectadas por efectos como afiladura,
+que mejoren aún más su rango de amenaza.
+Crítico temible (Ex): igual que la cuchilla en el viento.
+Rasgadura (Ex): igual que la cuchilla en el viento.
+Guadaña en el viento
+Las guadañas en el viento son los guerreros, nobles, sacerdotes 5
+y tiranos de los filos en el viento. Criaturas brutales y violentas, S
+con un apetito voraz por la carne cruda, las guadañas en el viento
+planean por sus dominios con el porte de la realeza. Al igual que
+otros filos en el viento, fueron creadas por Erythnul, dios de la
+matanza, y se deleitan viendo cumplidos sus más salvajes deseos
+de muerte y terror.
+“..en las profundidades de Pandemónium los peligros son
+múltiples, entre los cuales se cuentan los filos en el viento,
+que cazan y matan con gran fervor rebanando a sus presas
+con cuchillas invisibles; convócalos con suma cautela...”
+—+Extracto de Sobre las convocaciones.
+Estrategias y tácticas
+Las guadañas en el viento son asesinas astutas que usarán cualquier estratagema para lograr sus objetivos, ya sea cazando en
+solitario o mediante manadas de cuchillas en el viento.
+La táctica de combate favorita de una guadaña en el viento es
+un Ataque en vuelo a través de un grupo de rivales, con la intención de estremecer a sus objetivos gracias a su aptitud de crítico
+temible. Seguirá haciendo esto hasta que sus enemigos se hayan
+dispersado, momento en el que elegirá a las criaturas aisladas
+para atacarlas con sus garras o mordisco. Varias guadañas en el
+viento pueden cooperar para acelerar el proceso de dispersión
+del enemigo, y después combinar sus ataques sobre algún enemigo separado del grupo (con preferencia por los lanzadores de
+conjuros).
+Cuando cazan con las cuchillas en el viento, las guadañas dejarán que sus primas pequeñas lideren la carga, empleándolas como

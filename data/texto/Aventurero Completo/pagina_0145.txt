@@ -1,0 +1,94 @@
+de presa que causes golpeando a un Objetivo: tú
+enemigo con el bastón enredador. Puedes Duracis
+minuto (D)
+intentar apresar criatura de hasta una
+categoría de tamaño mayor a la tuya. Puedes utilizar cántico de concentración para
+Si tu prueba de presa tiene éxito, las apartar de la mente distracciones y centrar
+enredaderas de tu bastón constriñen a — tu atención. Obtienes un bonificador de
+tu enemigo, infligiéndole 2d6 puntos — circunstanciade+1alastiradas. deataque y
+de daño (puedes elegirinfligirdañono — pruebasdehabilidades ycaracterísticashasta
+letal en vez daño normal si asílo deseas). — queelconjurofinalice. Noesnecesario que
+Entonces tienes dos opciones: te concentres en el cántico de concentración,
+Liberar: liberas a tu enemigo de la — perodebescontinuarmurmurando lassílapresa. Algunas enredaderas siguen afe-— basdelcanto para mantenerel conjuro. Por
+rradas a éste, dejándole enredado hasta lo tanto, no puedes hablar, utilizar efectos
+que la duración del conjuro termine. — de música de bardo o lanzar conjuros con
+Puedes atacar a distintos enemigos componentes verbales mientras cántico de
+en los asaltos siguientes con tu bastón — concentración esté activo.
+envedador, potencialmente apresándolos Deshacer cántico de concentración es
+oconstriñéndolos. una acción inmediata.
+Mantener: mantienes la presa. En
+asaltos posteriores, infliges daño por
+constricción con una prueba de presa
+con éxito. Entonces puedes elegir liberar o mantener la presa otra vez.
+Foco: un bastón.
+BUSQUEDA
+INSTANTANEA
+Adivinación
+Nivel: Asn 1, Exp 1,
+Hcr/Mag 1
+Componentes: V, S
+Tiempo de lanzamiento: 1
+acción rápida
+Alcance: personal
+Objetivo: tú
+Duración: 1 asalto
+CAPA MARINA
+Puedes realizar una prueba de Buscar Transmutación
+eneste asalto como unaacción gratuita, — Nivel: Drd 5, Hcr/Mag 6
+para la cual obtienes un bonificador Componentes: V, S, FD
+introspectivo de +2. Tiempo de lanzamiento: 1 acción
+A estándar
+CANTICO DE. Alcance: toque
+CONCENTRACIÓN Objetivo: criatura tocada
+Encantamiento (compulsión) Duración: 1 hora/nivel (D)
+[enajenador] Tiro de salvación: Voluntad niega
+Nivel: Brd 1 (inofensivo)
+Componentes: V Resistencia a conjuros: sí (inofensivo
+Tiempo de lanzamiento: 1 acción
+estándar El receptor conserva su forma pere
+Alcance: personal adopta una apariencia acuosa verd:
+azulada. Mientras se halle bajo el
+agua, actúa como si estuviera bajo los
+efectos de contorno borroso, libertad de
+movimiento y respiración acuática y no
+sufre daño no letal por la presión del
+agua o por hipotermia mientras dure
+el conjuro. En cambio, cuando esté
+fuera del agua (o incluso de manera
+parcial), no obtiene ninguno de estos
+beneficios excepto el de respiración
+acuática. El receptor puede salir y entrar
+de nuevo en el agua sin que ello finalice
+el conjuro.
+CERRAJERO
+INSTANTANEO
+Adivinación
+Nivel: Asn 1, Hcr/Mag 1
+Componentes: V, S
+Tiempo de lanzamiento: 1 acción
+rápida
+Alcance: personal
+Objetivo: tú
+Duración: 1 asalto
+Puedes realizar una prueba
+de Inutilizar mecanismos
+o de Abrir cerraduras en este
+asalto como una acción gratuita, para la cual obtienes
+un bonificador introspectivo de +2.
+CORO ARMÓNICO
+Encantamiento (compulsión)
+[enajenador]
+Nivel: Brd 3
+Componentes: V, S, F
+Tiempo de lanzamiento: 1 acción
+estándar
+Alcance: corto (25' + 5/2 niveles)
+Objetivo: una criatura viva
+Duración: Concentración, hasta 1
+asalto/nivel
+Tiro de salvación: Voluntad niega
+(inofensivo)
+Resistencia a conjuros: sí
+Coro armónico te permite mejorar la
+y capacidad de lanzamiento de conjuros
+deotro lanzador. Hasta que su duración

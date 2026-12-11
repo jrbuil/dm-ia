@@ -1,0 +1,104 @@
+cador de ataque furtivo por alguna otra causa (como niveles de pícaro),
+los bonificadores de daño se apilan.
+Lista de conjuros del guardia negro
+Los guardias negros escogen sus conjuros de la siguiente lista;
+1 nivel: arma mágica, causar miedo, convocar monstruo 1”, corromper ayma, curar heridas leves, fatalidad, infligir heridas leves.
+22 nivel: campanas fúnebres, convocar monstruo 1E*, curar heridas moderadas,
+Lesplendor de águila, estallar, fuerza de toro, infligir heridas moderadas, oscuridad.
+3." nivel: contagio, convocar monstruo LL, curar heridas graves, infligir heridas graves, oscuridad profunda, protección contra los elementos.
+4: nivel: convocar monstruo.IV*, curar heridas críticas, infligir heridas críticas, libertad de movimiento, veneno.
+*Sólo criaturas malignas.
+Corromper arma
+Los guardias negros tienen acceso a un conjuro especial: corromper arma;
+que es la versión opuesta del conjuro de paladín bendecir arma (consulta
+¿el Manual del jugador). En lugar de mejorar la efectividad del arma contra
+¿enemigos malignos (como sucede con el conjuro de paladín), corromper
+arma hace que un arma sea más efectiva contra enemigos buenos.
+Paladines caídos
+Los guardias negros que poseen niveles en la clase de paladín (es decir,
+que ahora son ex paladines) adquieren aptitudes adicionales cuanto mayor haya sido su nivel como paladín. Aquellos que han probado la luz del
+¿bien y la justicia y se han apartado de ella, son los peores villanos.
+Un paladín caído que se convierte en guardia negro gana todas las ap-
+¡titudes adecuadas que se describen a continuación, según la cantidad de
+niveles que posea el personaje como paladín:
+1-2: castigar al bien 1/día (aparte de la aptitud que adquieren los guar-
+¡dias negros en 2; nivel, por lo que un paladín caído guardia negro puede
+¿castigar al bien dos veces al día en total).
+3-4: imposición de manos. Una vez al día, el guardia negro puede usar
+esta aptitud sobrenatural para curarse a sí mismo o a su siervo infernal,
+un daño igual a su bonificador de Carisma X su nivel,
+5-6: daño del ataque furtivo incrementado en +1d6, Castigar.al bien 2/día,
+7-8: convocación infernal. Una vezal día, el guardia negro puede usar un
+conjuro de convocar monstruo I para llamar a una criatura maligna, Para este
+conjuro, el nivel de lanzador es el doble del nivel de clase del guardia negro.
+9-10: compañero muerto viviente. Además del siervo infernal, el guardia negro gana (en 5” nivel) un esqueleto o zombi Mediano como compañero. Este compañero no puede ser reprendido ni expulsado y gana todos los bonificadores especiales de siervo infernal cuando el guardia
+negro asciende de nivel, Castigar al bien 3/día.
+11 o más: preferido de las deidades oscuras. No hay.nada que agrade más
+a las deidades malignas que ver un corazón puro corrompido y, por esto, un
+paladín de esta envergadura gana inmediatamente un nivel de guardia negro
+por cada nivel de paladín que intercambie, Por ejemplo, un personaje que
+tenga 12 niveles como paladín puede convertirse al instante en guardia ne-
+| gro de 10? nivel, con todas sus aptitudes, si decide perder 10 niveles de paladín (aunque su nivel de personaje no varía). Obviamente, se trata de un intercambio provechoso por todos los lados, puesto que el personaje maligno
+ya ha perdido muchos de los beneficios que había ganado por tener esos niveles de paladín. Sin embargo, con la pérdida de niveles de paladín, el personaje no gana aptitudes adicionales por ser paladín caído. Es decir, un paladín
+caído de 15? nivel podría convertirse en guardia negro de 10? nivel/paladín
+de S? y disfrutar de las tres primeras aptitudes de este apartado, gracias a los
+cinco niveles de paladín que mantiene el personaje. Castigar al bien 4/día.
+El siervo infernal del guardia negro
+¿Al alcanzar 5.* nivel o más adelante, un guardia negro puede llamara un mur-
+¡ciélago, gato, rata terrible, caballo, poni, cuervo o sapo infernales para que le
+| sirvan (consulta el Manual de monstruos para las estadísticas básicas de estas
+criaturas), Esta criatura puede utilizarse como guardián (por ejemplo, el murciélago), como ayudante (por ejemplo, el gato) o como montura (por ejemplo, el caballo). El siervo del guardia negro gana, más adelante, DG y aptitudes especiales, basadas en el nivel de personaje de su amo (consulta la tabla).
+Un guardia negro sólo puede tener un siervo infernal a la vez, Si éste lle-|
+gase a morir, podría llamar a otro después de un año y un día. El nuevo,
+siervo infernal tendrá todas las aptitudes acumuladas que poseería un/
+¿siervo del nivel actual del guardia negro.
+| Nivel de DG Ajuste de. Ajuste
+personaje  adicio. .armad, natural de Fue Int Especial
+; 4 compartir conjuros, /
+compartir TS, vínculo de |
+empatía
+guardia negro .)
+h | Nivel de personaje: el nivel de personaje del guardia negro (su nivel de
+¿guardia negro más el nivel de su clase original).
+| DGadicionales: DG adicionales de ocho caras (d8), cada uno de los cuales
+gana el modificador de Constitución, como es habitual. Los DG adicionales
+mejoran el ataque y las salvaciones base del siervo, del modo normal.
+Ajuste de armadura natural: se trata de una mejora del bonificador de
+armadura natural que ya posea el siervo.
+Ajuste de Fue: añade esta cifra a la puntuación de Fuerza del siervo.
+Int: la puntuación de Inteligencia del siervo (un siervo infernal es más
+listo que los animales normales de su especie). —
+¿Las aptitudes que se mencionan en la columna Especial dela tabla están
+descritas a continuación. E )
+Evasión mejorada (Ex): si el siervo sufre un ataque que. ponmalmes]
+te permite un TS de Reflejos para sufrir sólo la mitad del daño, no sufrirá.
+daño alguno si supera la salvación, y sólo la mitad si lo falla, Ll
+Compartir conjuros; a discreción del guardia negro, cualquier con-.
+juro (pero no cualquier aptitud sortílega) que lance sobre sí mismo puede afectar a la vez a su siervo. El siervo debe encontrarse a menos de 5' en
+el momento del lanzamiento para recibir el beneficio. Si la duración del
+conjuro es distinta de la instantánea, dejará de afectar al sieryo si se aleja
+! más de 5”, y no volverá a beneficiarse de él aunque regrese junto al guar-
+L dia negro antes de que finalice la duración, Además, el personaje podrá
+lanzar sobre su siervo un conjuro cuyo objetivo sea “tú” (como si fuera un
+¿conjuro de toque a distancia) en lugar de ejecutarlo sobre sí mismo. Un
+guardia negro y su siervo podrán compartir conjuros aunque éstos no
+afecten normalmente a criaturas del tipo del siervo (bestias mágicas).
+Compartir Tiros de salyación: en sus TS, el siervo utilizará su salvación base o la del guardia negro, la que sea más favorable de las dos. El sirviente aplica sus propios modificadores de característica, y no comparte
+ningún otro de los bonificadores que el guardia negro pueda poseer en
+sus salvaciones (como los que se deban a la magia o a dotes).
+Vínculo de empatía (Sb): el guardia negro comparte con su siervo un
+vínculo de empatía que tiene un alcance máximo de 1 milla. El guardia negro no puede vera través de los ojos de su siervo, pero ambos podrán comu: |
+nicarse telepáticamente. Debido a la naturaleza limitada del vínculo, sólo
+pueden transmitirse contenidos emocionales generales (como miedo, hambre, felicidad, curiosidad). Ten presente que la escasa Inteligencia del siervo
+infernal de un guardia negro limita lo que la criatura es capaz de comunicar
+o entender, e incluso los siervos inteligentes ven el mundo de forma distinta a los humanos, con lo que los malentendidos son siempre posibles, l
+Gracias al vínculo de empatía que comparten, el guardia negro poseerá |
+la misma relación que su siervo con un objeto o lugar.
+Comunicarse con el guardia negro (Ex): si el nivel de personaje dell
+| guardia negro es 13* o superior, éste y su siervo podrán comunicarse verbal: |
+mente como si estuyieran hablando un idioma común. Las demás criaturas
+no entenderán lo que se digan si no es mediante ayuda mágica. 4
+Lazo de sangre (Ex): si el nivel de personaje del guardia negro es 16. 0su-
+| perior, el siervo obtendrá un bonificador de +2 en todos sus ataques, pruebas
+¿y salvaciones si ve que el guardia negro está siendo amenazado o dañado (el
+bonificador durará mientras la amenaza sea patente y directa).

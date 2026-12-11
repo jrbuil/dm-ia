@@ -1,0 +1,102 @@
+cualquier dirección que deseen como si estuvieran volando con maniobrabilidad perfecta.
+Sigilo y detección bajo el agua: lo lejos que puedas ver bajo el agua depende de la claridad del agua, Por lo general, las criaturas pueden ver 4d8x10'
+siel agua es clara, y 1d8X10' si está turbia. El agua en movimiento siempre es ,
+turbia, a no ser que sea un río particularmente grande, de movimiento lento, |
+Es difícil encontrar cobertura u ocultación para esconderse bajo el |
+lagua (excepto si se está en el fondo marino). Las pruebas de Escuchar y.|
+[Moverse sigilosamente funcionan con normalidad bajo el agua. ¿
+¡—Iwisibilidad: una criatura invisible desplaza agua al moverse, y. deja]
+ltras de sí una “burbuja” visible con la forma de su cuerpo donde el agua
+¡fue desplazada. La criatura aún tiene ocultación (20% de probabilidad de
+fallo) pero no es total (50% de probabilidad de fallo).
+Combate bajo el agua
+Las criaturas terrestres pueden tener considerables di-
+¡ficultades cuando luchan. en el agua. El agua afec-
+¡tala CA de una criatura, a las tiradas de ataque,
+pal daño yal movimiento. En algunos casos
+¡Jos oponentes de una criatura pueden conseguir un
+bonificador a los ataques. Los efectos es- *
+tán resumidos en la
+tabla 3-22 y se aplican $
+¡sel personaje está á
+¡nadando, caminan-
+[doen agua que le cubra
+[hasta el pecho, o camiinando por el fondo.
+, Ataques a distan- $
+¡cia bajo el agua: las
+larmas arrojadizas son
+lineficaces bajo el agua,
+incluso cuando se lanzan
+desde tierra. Los ataques
+con otras armas a distancia
+sufren un penalizador de
+-2 en las tiradas de ataque por cada 5' de agua que
+atraviesen, además de los pena- *
+lizadores normales por alcance.
+Ataques por tierra: los personajes que naden o floten.en el
+agua desde la superficie, o que caminen por agua que les cubra al
+menos hasta el pecho, tienen cober-
+¿na mejorada (bonificador +8 a la CA, bonificador.+4 a las salvaciones de Re-
+¡Mejos) con respecto a los oponentes en tierra. Los oponentes en tierra que
+¡usen libertad de movimiento ignoran esta cobertura cuando realizan ataques
+[cuerpo.a cuerpo contra objetivos que estén enel agua. Una criatura completamente sumergida tiene cobertura total contra oponentes que estén en tierra a no ser que esos oponentes dispongan de efectos de libertad de movimiento. Los efectos mágicos no se ven afectados, excepto los que requieren tiradas
+de ataque (que se tratan como cualquier otro efecto) y los efectos de fuego.
+Fuego: el fuego no mágico (incluyendo el fuego de alquimista) no arde
+bajo el agua. Los conjuros o efectos sortilegos con el descriptor de fuego son
+ineficaces bajo el agua a no ser que el lanzador realice una prueba de Conocimiento de conjuros (CD 20 + nivel del conjuro). Si la prueba tiene éxito, el
+¿conjuro crea una burbuja de vapor en vez de su abrasador efecto normal, pe-
+¡roporlo demás el conjuro funciona como se describe. Un efecto de fuego so-
+¡brenatural no es eficaz bajo el agua a no ser que su descripción diga.otra cosa,
+| La superficie de una masa de agua bloquea la línea de efecto de cualquier
+| conjuro de fuego. Si el lanzador ha realizado una prueba de Conocimiento de
+¡conjuros para hacer que el conjuro de fuego pueda usarse bajo el agua, la superficie aún bloquea la línea de efecto del conjuro. Por ejemplo, una bola de fue- |
+go lanzada bajo el agua no puede dirigirse a criaturas que estén en la superficie, |
+Inundaciones
+En muchas zonas al aire libre, los desbordamientos de ríos son un suceso
+común. En primavera, la nieve derretida puede aumentar los arroyos y 1í- |
+os que alimenta. Otros sucesos catastróficos, como lluvias torrenciales o |
+¿la destrucción de un embalse pueden causar también inundaciones.
+| Durante una inundación, los ríos se vuelven más anchos, más profun-
+¡dos y más rápidos. Supón que un río crece 1d10+10' durante la inundación, y que su anchura se incrementa 1d4Xx50%. Los vados pueden desaparecer durante días, los puentes pueden ser arrollados, e incluso los ,
+¿barcos puede que no sean capaces de atravesar un río crecido.
+Un río crecido hace las pruebas de Nadar una categoría más difíciles
+(las aguas tranquilas se vuelven agitadas, y las agitadas tormentosas). Los
+ríos también se vuelven un 50% más rápidos.
+» CLIMA
+A veces el clima puede jugar un papel
+importante en una aventura (la lluvia
+puede borrar las huellas, una tormenta eléctrica puede forzar a los aventu-,
+reros a buscar refugio, o un vendaval
+puede retrasar la salida de su barco.
+Situaventura implica pasar mucho tiempo al aire libre, crea una
+tabla aleatoria para determinar las
+condiciones climáticas de un
+área en particular, Las condiciones locales pueden tener un,
+efecto dramático en el clima.
+Las áreas de altitud elevada
+suelen ser mucho más frías
+que las tierras bajas, por!
+ejemplo, La presencia de |
+una cordillera puede |
+hacer que en un área adyacente ala misma caigan pocas precipitaciones. La tabla
+3-23; tiempo atmosférico aleatorio, es
+una tabla climática
+apropiada para
+uso general, y
+puedes usarla como base de tus propias tablas climáticas. Los términos de la
+tabla se definen del siguiente modo:
+Calma; el viento es flojo (0 a 10 millas/h).
+10 2C] más frío durante la noche.
+Ola de frío: temperaturas de -10 “E [-20C].
+Aguacero; trátalo como la lluvia (ver 'Precipitaciones', a continuación), pero entorpece la visión como la niebla. Provoca riadas (ver a continuación). Un aguacero dura 2d4 horas.
+Ola de calor: aumento de las temperaturas de +10 %E [+5 “C]
+9F [Sa 10C] menos por la noche.
+[5 a 10C] menos por la noche. !
+Tormenta de gran potencia (vendaval/ventisca/huracán/tormado): la veloci- |
+dad delos vientos supera las 50 millas/h (consulta la tabla 3-24: efectos del vien- |
+¡10). Además, las ventiscas van acompañadas de fuertes nevadas (1d3' de precipitación) y. los huracanes yan acompañados de aguaceros (ver a continuación)...
+Los vendavales duran 1d6 horas. Las ventiscas duran 1d3 días. Los huracanes |
+| pueden durar hasta una semana, pero el mayor impacto sobre los personajes se
+| produce en un período de 24 a 48 horas, cuando el centro de la tormenta se des-
+¡plaza por el área donde se encuentran. La vida de los tornados es corta (1d6x10
+minutos) y forman parte de un sistema de tormentas eléctricas.

@@ -1,0 +1,62 @@
+¿Quién es el si
+Ataque completo
+En este apartado aparecen descritos todos los ataques físicos que
+realiza la criatura cuando utiliza una acción de asalto completo
+para realizar un ataque completo. Proporciona el número de
+ataques, junto con el arma, el bonificador de ataque y el tipo E
+de ataque (cuerpo a cuerpo o a distancia). El primer párrafo es
+para el arma principal de la criatura, y el bonificador de ataque
+incluye modificadores por tamaño y Fuerza (para ataques cuerpo
+a cuerpo) o Destreza (para ataques a distancia). Una criatura con
+la dote Sutileza con un arma puede utilizar su modificador de
+Destreza en sus ataques cuerpo a cuerpo.
+El resto de las armas son secundarias, y los ataques realizados
+con ellas reciben una penalización de —5 al ataque, no importa
+cuántos sean. Las criaturas que posean la dote Ataque múltiple
+(consulta el glosario) solamente sufren una penalización de -2 a
+sus ataques secundarios.
+El daño que hace cada ataque aparece entre paréntesis. Todos
+los ataques hacen siempre al menos 1 punto de daño, incluso si /
+la sustracción de una tirada reduce el resultado a O o menos.
+El daño del ataque principal de una criatura incluye su
+modificador de Fuerza al completo (1 1/2 veces su bonificador
+de Fuerza si el ataque es realizado con la única arma natural de
+la criatura) y aparece en primer lugar. Los ataques secundarios
+solamente suman la mitad del bonificador por Fuerza y aparecen
+en segundo lugar entre paréntesis.
+Si algunos ataques poseen algún efecto especial además del
+daño (veneno, enfermedad, consunción de energía, y demás), esa
+información aparecerá aquí.
+A menos que se especifique lo contrario, las criaturas que utilicen armas naturales infligen doble daño en los golpes críticos.
+Armas manufacturadas: las criaturas que utilizan espadas,
+arcos, lanzas y similares utilizan las mismas reglas que los personajes.
+El bonificador para ataques con armas a dos manos es 1 1/2 veces el
+guiente:
+modificador por Fuerza de la criatura (si tiene un bonificador), y aparece en primer lugar. Las armas con la mano torpe solamente añaden
+la 1/2 del bonificador de Fuerza y son las segundas entre paréntesis.
+spacio/Alcance
+En este párrafo se describe cuánto espacio ocupa la criatura en el
+tablero de batalla para luchar eficazmente, asi como lo cerca que
+tiene que estar para amenazar a un oponente. El número antes de
+la barra oblicua es el espacio de la criatura o cuánto mide en pies un
+lateral de la criatura (consulta el párrafo sobre tamaño en el glosario
+para obtener más detalles). Por ejemplo, una criatura con un espacio
+de 15' ocupa un cuadrado de 3 x 3 casillas en el tablero de batalla. El
+número que aparece después de la barra oblicua es el alcance natural
+de la criatura. Si la criatura posee un alcance excepcional debido a
+un arma, tentáculo o algo similar, el alcance aumentado y su fuente
+se proporcionan entre paréntesis al final del párrafo.
+taques especiales y cualidades especiales
+Muchas criaturas tienen aptitudes poco habituales, que pueden
+ser formas de ataque especiales, vulnerabilidad o resistencia
+a ciertos tipos de daño y sentidos aumentados, entre otros. La
+descripción de cada monstruo divide esas aptitudes en ataques
+especiales y cualidades especiales. La última categoría incluye
+defensas, vulnerabilidades y otras aptitudes especiales que no
+sean tipos de ataque. Una aptitud especial normalmente está clasificada como extraordinaria (Ex), sobrenatural (Sb) o sortílega
+(St). Consulta el glosario para ver las definiciones de las aptitudes
+especiales. Se proporciona información adicional (cuando es
+necesaria) en la descripción de la criatura.
+Cuando una aptitud especial permite un TS, el tipo de salvación y la CD del TS aparecen en la descripción. La mayoría de
+los TS contra aptitudes especiales tienen la CD calculada de la
+siguiente manera: 10+1/2 DG raciales del atacante + el modifi-

@@ -1,0 +1,98 @@
+queno todas mejoran de otra manera éstos rasgos después del
+10? nivel. Estas dotes adicionales se ganan además de la que
+todos los personajes obtienen cada tres niveles (de acuerdo
+con la tabla 6-19: experiencia y beneficios épicos según el
+nivel, pág. 206 de la Guía del Dungeon Master).
++ No ganas ningún rasgo de clase nuevo, ya que no se han
+descrito para estos niveles. Los que tienen una progresión que
+se ralentiza o se detiene antes del 10*nivel y aquellos con una
+lista limitada de opciones no mejoran cuando ganas niveles
+épicos, como tampoco lo hacen aquellos que se obtienen en
+un solo nivel,
+EJEMPLO DE PROGRESIÓN DE UNA
+CLASE DE PRESTIGIO EPICA:
+FISGÓN DE DUNGEONS
+Si planeas aventurarte a entrar en complejos de dungeons
+infestados de trampas, no hay nada mejor que llevar contigo
+al fisgón de dungeons épico.
+Dado de golpe: ds.
+Puntos de habilidad en cada nivel adicional: 8 +
+modificador de Int.
+Sentido delas trampas (Ex): el bonificadora las tiradas de
+Reflejos para evitar trampas de un fisgón de dungeons épico
+y su bonificador de esquiva a la CA contra trampas aumentan
+en 1 por cada tres niveles por encima del 102.
+Augurio (St): un fisgón de dungeons épico puede utilizar
+augurio una vez adicional al día por cada tres niveles por
+encima del 9%
+Maestría en habilidades (Ex): un fisgón de dungeons
+épico puede aplicar el efecto de maestría de habilidades a una
+habilidad de clase adicional cada vez que adquiere un nuevo
+nivel
+Sentido ciego (Ex): un fisgón de dungeons épico puede
+utilizar sentido ciego una vez al día adicional por cada cinco
+niveles por encima del 10%.
+Dotes adicionales: un fisgón de dungeons épico obtiene
+una dote adicional cada tres niveles por encima del 10.
+Nivel de clase
+del fisgón de dungeons — Especial
+me Maestría en habilidades
+122 Augurio 4/día
+e Dote adicional,
+sentido de las trampas +5
+152 Augurio 5/día, sentido ciego 3/día
+16: Dote adicional,
+sentido de las trampas +6
+182 Augurio 6/día
+192 Dote adicional,
+sentido de las trampas +7
+202 Sentido ciego 4/día
+DOTES EPICAS
+Las dotes que ofrecemos a continuación están disponibles
+únicamente para personajes de nivel épico, es decir, aquellos
+de al menos 21." nivel. Las versiones de estas dotes aquí
+presentadas reemplazan a cualesquiera otras anteriormente
+publicadas con el mismo nombre.
+Acróbata legendario [épica]
+Puedes mantener el equilibrio y hacer piruetas con más
+facilidad que una persona normal.
+Prerrequisito: Des 21, Equilibrio 24 rangos, Piruetas 24
+rangos.
+Beneficio: puedes ignorar cualquier penalizador a las
+pruebas que se aplique por movimiento acelerado mientras
+mantienes el equilibrio (ver pág. 73 del Manual del jugador),
+por hacer piruetas aceleradamente (ver pág. 79 del Manual del
+jugador) o por correr mientras mantienes el equilibrio sobre
+una superficie estrecha o mientras pirueteas (ver páginas 99
+y 101 en este libro).
+Normal: sin esta dote, sufres un penalizador de =S a las
+pruebas de Equilibrio y uno de 10 a las de Piruetas cuando
+intentas moverte a tu velocidad completa como una acción de
+movimiento, o uno de -20 a las pruebas de ambas habilidades
+cuando corres mientras mantienes el equilibrio sobre una
+superficie estrecha o mientras haces piruetas.
+Alquimia mejorada [épica]
+Puedes crear objetos y sustancias alquímicos mucho más
+poderosos que los normales.
+Prerrequisitos: Int 21, Artesanía (alquimia) 24 rangos.
+Beneficio: siempre que crees un objeto o sustancia
+alquímicos (sin incluir venenos), puedes elegir hacerlo más
+poderoso de lo habitual sumando 20 a la CD necesaria para
+crearlo y multiplicando su precio por 5.
+Un objeto o sustancia alquímico aumentado inflige el
+doble del daño habitual (de causar alguno), tiene el doble de
+duración (si tiene), suma 2 a la CD de la salvación (en caso de
+tener) y afecta a un área el doble de extensa de lo habitual (de
+tener área). Si el objeto o sustancia no se ajusta a ninguna de
+estas categorías, no puede ser afectado por esta dote.
+Por ejemplo, un frasco de fuego de alquimista aumentado
+inflige 2d6 puntos de daño (o 2 puntos de daño porsalpicadura
+atodos los blancos en un radio de 10) y arde durante 2 asaltos
+adicionales después de alcanzar al blanco (en vez de 1). La CD
+de salvación para extinguir las llamas es de 17.
+Escalador legendario [épica]
+Puedes trepar rápidamente con mucha más facilidad que una
+persona normal.
+Prerrequisit
+rangos.
+Des 21, Equilibrio 12 rangos, Trepar 24

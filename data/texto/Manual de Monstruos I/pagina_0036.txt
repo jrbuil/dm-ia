@@ -1,0 +1,116 @@
+Esta extraña criatura es casi tan alta como un ser hurano, pero ahí es donde
+termina todo parecido. Tiene un cuerpo similar a una bolsa que se aguanta
+sobre una única piema poderosa, que termina en un pie prensil. Su rostro está
+situado en el centro de su cuerpo, con cuatro ojos y una gran boca. Cuatro
+brazos largos, con articulaciones múltiples, se extienden desde su cuerpo, cada
+“uno terminando en unos dedos largos y delgados.
+ys birladores etéreos son extrañas criaturas con una cierta afición por
+bbatar baratijas a los transeúntes. Su capacidad para moverse rápidaente entre los planos Etéreo y Material hace de ellos unos ladrones de
+bolsas espectaculares.
+“Viven en el plano Material, donde llenan sus madrigueras con toda
+clase de desechos. Prefieren los lugares solitarios e inaccesibles, como
+“los fondos de los pozos o minas abandonados, cuevas alpinas o
+sótanos de edificios en ruinas.
+Los birladores etéreos no hablan.
+MBATE
+irlador etéreo merodea en busca de posibles
+¡objetivos, utilizando su aptitud de excursión
+etérea para moverse sin ser visto, y a menudo a
+través de objetos sólidos. Una vez ha localizado un
+posible objetivo, entra en el plano Material, intentando
+pillar a su víctima desprevenida. La criatura intenta coger un
+objeto, y, a continuación, retirarse
+de muevo rápidamente al plano
+éreo. No le importará soltar
+eliberadamente un mordisco para distraer a su objeivo. Una vez se ha asegurado
+baratija, se escabulle de nuevo
+La guarida para admirar su
+botín. Cuando resulta malheido, un birlador etéreo
+'escapará en lugar
+de continuar la
+hucha,
+Varios ardidessencillos pueden
+daral traste con el ataque de un birlador. A menudo, los individuos de mente
+despierta pueden recuperar un objeto robado con sólo arrebatárselo por la
+fuerza antes de que la criatura pueda escapar (utiliza las reglas para efectuar
+unintento de desarmar, del Manual del jugador). Otros llevan a la vista algunas
+baratijas para que la criatura las coja. Los birladores son conocidos por tener
+olfato para la magia, por lo que los objetos encantados con los conjuros de aura
+mágica de Nystul o llama continua a menudo acostumbran a resultar irresistibles
+paraellos, especialmente si también son llamativos, Por fortuna, este ser suele
+- ¡quedar satisfecho con una única pieza de botín.
+Detectar magia (Sb): los birladores etéreos pueden detectar magia
+¡como el conjuro, a voluntad (como si fuera lanzado por un lanzador de
+"conjuros de 5 nivel).
+Excursión etérea (Sb): el birlador etéreo puede ir del plano Etéreo al
+Material como parte de cualquier acción de movimiento, y volver como
+acción gratuita, Puede permanecer en el plano Etéreo durante 1 asalto
+antes de volver al Material. Por lo demás, la aptitud es idéntica al conjuro
+excursión etérea lanzado por un lanzador de conjuros de *15.0 nivel.
+Habilidades: los birladores etéreos poseen un bonificador racial de
+«Salas pruebas de Juegos de manos, y UN bonificador racial de +4 a las de
+Avistar y Escuchar.
+Bocón ba:
+Aberración Mediana
+Dados de golpe: 4d8+24 (42 pg)
+Iniciativa: +1
+Velocidad: 10' (2 casillas), Nd 20'
+CA: 19 (+1 Des, +8 natural), toque 11, desprevenido 18
+Ataque base/Presa: +3/+3
+Ataque: mordisco +4 c/c (1) y escupitajo +4 toque a distancia (1d4 ácido
+más ceguera)
+Ataque completo: 6 mordiscos +4 c/c ( 1) y escupitajo +4 toque a
+distancia (1d4 ácido más ceguera)
+Espacio/Alcance: 5/5'
+Ataques especiales: absorción de sangre, agarrón mejorado, control
+del suelo, barbotar, envolver, escupitajo
+Cualidades especiales: amorfo, RD 5/contundente, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +4, Vol +5
+Características: Fue 10, Des 13, Con 22, Int 4, Sab 13, Car 13
+Habilidades: Avistar +9, Escuchar +4, Nd +8
+Dotes: Reflejos rápidos, Sutileza con las armas
+Entorno: subterráneo
+Pri . Organización: solitario
+y > "a Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (normalmente)
+Avance: 5-12 DG (Grande)
+Ajuste de nivel: —
+Esta criatura malsana
+tiene un cuerpo con la
+forma y la fluidez de
+una ameba. Su superficie
+posee el color, aunque no
+la consistencia, de la
+carne humana. Sobre
+el cuerpo de la criatura, se
+forman y desaparecenconstantemente
+innumerables ojos
+y bocas cuajadas de
+$, dientes, que a menudo
+LS son reabsorbidas por la masa corporal,
+incluso mientras están apareciendo.
+rbotante
+El bocón barbotante es una criatura horrible que parece salida de las pesadillas de un lunático. Aunque no es maligna, tiene sed de fluidos corporales y parece preferir la sangre de las criaturas inteligentes.
+De vez en cuando, la disposición de ojos y bocas del bocón barbotante
+se asemejan a un rostro, pero la mayoría de las veces no guardan relación
+unos con otros.
+Estas criaturas miden unos 3' de largo y entre 3 y 4 de alto y pesan unas
+Los bocones barbotantes pueden hablar común, pero rara vez pronuncian algo que no sea un barboteo.
+COMBATE
+Los bocones barbotantes atacan disparando hebras de carne protoplásmica, terminada cada una de ellas en uno o más ojos y una boca que
+muerde a su enemigo. Cada asalto, un bocón puede lanzar un total de seis
+miembros de este tipo.
+Absorción de sangre (Ex): después de haber agarrado a un oponente,
+otra prueba con éxito de Presa permitirá que esa boca se pegue a la víctima.
+Esta boca infligirá automáticamente daño por mordisco y absorberá
+sangre, infligiendo un daño de 1 punto de Constitución cada asalto. Una
+boca puede ser arrancada (infligiendo 1 punto de daño a la víctima) con
+una prueba con éxito de Fuerza (CD 12) 0 cercenada mediante una prueba
+con éxito de Romper arma (la boca tiene 2 puntos de golpe). Una boca
+cercenada continúa mordiendo y absorbiendo sangre durante 1d4 asaltos
+después de tal ataque.
+Toda criatura cuya Constitución se vea reducida a O morirá.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el bocón debe acertar con su ataque de mordisco. Entonces puede intentar efectuar una presa
+como acción gratuita sin provocar un ataque de oportunidad.

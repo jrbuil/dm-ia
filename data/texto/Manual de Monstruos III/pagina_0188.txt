@@ -1,0 +1,103 @@
+TROLL DE LOS BOSQUES Cc
+¿Gigante Mediano
+Iniciativa: +7
+« Velocidad: 30' (6 casillas), Tr 20'
+CA: 18 (Destreza +3, natural +5), toque 13, desprevenido 15
+Ataque base/Presa: +3/+6
+Ataque: garra +6 c/c (1d4+3 más veneno) o jabalina +6 a
+distancia (1d6+3 más veneno)
+Ataque completo: 2 garras +6 c/c (1d4+3 más veneno) y
+mordisco +1 c/c (1d4+1) o jabalina +6 a distancia (1d6+3 más
+veneno)
+Frente/Alcance: 5/5'
+Ataques especiales: veneno
+Cualidades especiales: curación rápida 5, olfato, visión en la
+oscuridad 90, visión en la penumbra
+Tiros de salvación: Fort +9, Ref +4,
+Vol +1
+Características: Fue 17, Des 16,
+Habilidades: Avistar +5,
+Esconderse +6 (+8 en
+entornos selváticos o
+boscosos), Escuchar +5,
+Supervivencia +5,
+Trepar +11
+Dotes: Iniciativa mejorada,
+Rastrear
+Entorno: bosques
+templados
+Organización: solitario,
+banda (2-8) o partido de
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento:
+normalmente caótico
+maligno
+Avance: según clase de
+personaje
+Ajuste de nivel: +5
+Esta criatura tiene la postura simiesca y la piel verde Troll de lo
+rugosa de un troll, pero solamente tiene el
+tamaño de un humano grande. Su mirada y su postura dan
+muestras de una inteligencia mayor que lo que su aspecto de
+troll sugiere.
+Más pequeños y más astutos y otros trolls, los trolls de los
+bosques pueden ser tan peligrosos como sus parientes mayores
+para aquellos que los subestimen. Aunque carecen del tamaño
+y de la fuerza de los trolls más grandes, su inteligencia les
+permite llevar a cabo tácticas sofisticadas que otros trolls no
+pueden igualar.
+Dotados con una mente tan capaz como la de un humano
+medio, un troll de los bosques toma ventaja de sus increíbles
+poderes de recuperación y de sus astutas técnicas de lucha. Un
+troll de los bosques adulto mide entre 6 y 6 1/2de altura y pesa
+unas 250 lb.
+Los trolls de los bosques hablan gigante.
+OMBATE
+Los trolls de los bosques son cazadores astutos y organizados,
+y prefieren utilizar emboscadas. Cuando es posible, arrojan sus
+jabalinas desde la seguridad de los árboles y se lanzan sobre sus
+presas debilitadas. Utilizan tácticas sofisticadas que se centran
+en su aptitud de curación rápida, dividiendo una partida de
+guerra en oleadas de cazadores. Si la primera oleada se encuentra
+a enemigos peligrosos, esos cazadores se retiran para que sus
+heridas se curen mientras la segunda y subsiguientes oleadas
+continúa en el ataque. Utilizando esta táctica, una partida de
+guerra casi nunca pierde a un cazador en combate.
+Veneno (Ex): herida, Fortaleza CD 17, daño inicial y secundario 1d6 Con. Los trolls de los bosques fabrican sus propios +
+venenos especiales hechos con su saliva, con los cuales cubren
+sus jabalinas y sus garras. La CD de la salvación se basa en la
+Constitución.
+Habilidades: un troll de los bosques tiene un
+bonificador racial +8 las pruebas de Trepar
+y siempre puede elegir 10 en una prueba
+de Trepar, incluso si está amenazado o
+apresurado.
+La piel de un troll de los bosques
+cambia poco de color, permitiéndole que se camufle con su entorno
+y concediéndole un
+bonificador racial +2
+a las pruebas de Esconderse. En entornos boscosos, este bonificador aumenta
+hasta +4.
+LOS TROLLS DE
+LOS BOSQUES EN
+EBERRON
+Los trolls de los bosques son amenazas habituales por todo Khorvaire, habitando los bosques de
+Zilargo, Darguun, Valenar, Qbarra,
+Karrnath y Breland. Se encuentran
+incluso en mayor número en las junglas de Xendrik. Aunque han sido
+s bosques cazados hasta casi su extinción en
+Aerenal por los elfos que viven allí, algunos continúan
+poblando las junglas más profundas de la isla continente.
+LOS TROLLS DE LOS BOSQUES
+EN FAERUN
+Los trolls de los bosques habitan muchos de los bosques más
+frondosos de Faerún. Los trolls que habitan en el bosque Khondal son conocidos como “verrugas almizcleras” debido a las
+verrugas y pústulas que cubren su piel. Estas pústulas expelen un
+horrible aroma que hace arder los ojos. Todas las criaturas vivas
+(excepto los trolls de los bosques) a menos de 10'de un troll de
+los bosques almizclero debe realizar un TS de Fortaleza CD 17 o
+quedarán cegadas durante 2d4 asaltos. Las criaturas que realicen
+con éxito su TS no pueden ser afectadas por el almizcle cegador
+de ese mismo troll de los bosques durante 24 horas. La CD de la
+salvación se basa en la Constitución.

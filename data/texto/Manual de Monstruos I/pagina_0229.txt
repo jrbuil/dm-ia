@@ -1,0 +1,119 @@
+utilizar una de estas aptitudes (cuyo uso se considera acción de asalto y un
+completo) las tres sagas de la tríada no pueden distar más de 10' unas ence
+de otras y todas deben participar.
+Una vez al mes, toda tríada que no tenga un ojo de saga puede crear Des
+uno a partir de una gema valorada, como minimo, en 20 po (consulta a del ;
+continuación). pers
+Ojo de saga una
+Un ojo de saga es una gema mágica creada por una tríada de sagas. No E
+parece ser más que una piedra semipreciosa, pero una gema de
+visión o un efecto parecido revelarán que se trata de unojo 5
+que debería estar en un cuerpo. Á menudo, el ojo de saga se__48
+utiliza como un anillo, broche u otro adorno. Cualquiera 4
+de las tres sagas que lo crearon podrá ver a través de él 70
+cuando lo desee, siempre que criatura y objeto se
+encuentren en el mismo plano. Destruir un ojo
+de saga infligirá 1d10 puntos de daño a cada
+miembro de la tríada y cegará durante 24
+horas a la que sufra mayor daño.
+SAGA
+Ajeno Mediano
+(extraplanario, maligno)
+Dados de golpe: 8d8+32
+Iniciativa: +1
+Velocidad: 20' (4 casillas)
+toque 11, desprevenida 21
+Ataque base/Presa: +8/+12
+Ataque: mordisco +12 c/c (2d6+6
+más enfermedad)
+Ataque completo: mordisco
+enfermedad)
+Espacio/Alcance: 5'/5'
+Ataques especiales: acoso
+onírico, aptitudes sortílegas
+Cualidades especiales:
+inmunidad a dormir, frío,
+fuego, hechizo y miedo,
+reducción del daño 10/hierro
+frío y mágica, RC 25
+Salvaciones: Fort +12*, Ref +9*,
+Características: Fue 19, Des 12, Con 18,
+Habilidades: Averiguar intenciones +13, Avistar +15, Concentración
++15, Conocimiento de conjuros +11, Diplomacia +5, Disfrazarse +1 in
+(+3 a actuar), Engañar +12, Escuchar +15, Intimidar +14, cc
+Montar +12 se
+Dotes: Alerta, Combatir desde una montura, Conjurar en al
+combate El
+Entorno: los yermos grises del Hades pi
+Organización: solitaria, montada (1, en pesadilla) o tríada (3, en p
+pesadillas) et
+Valor de desafío: 9 sé
+Tesoro: estándar
+Alineamiento: neutral maligno (siempre) PI
+Avance: 9-16 DG (Mediana) T
+Ajuste de nivel: — la
+Este ser tiene la apariencia de una mujer humana repulsivamente fea. +
+Su carne tiene el color violeta azulado de una contusión y está cubierta e
+de verrugas, ampollas y llagas abiertas. Tiene un pelo negro desgreñado u
+os dientes, irregulares y amarillentos. Sus ojos arden como carbones,
+ndidos, despidiendo un denso resplandor rojo.
+viadada y completamente maligna, la saga nocturna es una criatura
+olano del Hades que ansía constantemente la carne y las almas de
+onas inocentes.
+Ina saga nocturna mide y pesa aproximadamente lo mismo que
+mujer humana.
+as sagas nocturnas hablan común, infernal, abisal y celestial.
+COMBATE |
+La saga nocturna ataca a las criaturas buenas nada
+más verlas, siempre que las probabilidades de éxito
+le sean favorables.
+Estas criaturas desgarran la armadura y la,
+carne con sus mortíferos dientes. Les encanta :
+utilizar dormir y, a continuación, estrangular a los
+afectados por el conjuro.
+Las armas naturales de una saga nocturna, así como,
+cualquier arma que esgrima, se consideran como de
+alineamiento maligno para los efectos de sobreponerse a la reducción del daño. Sus armas naturales
+se consideran como armas mágicas para los efec
+tos de sobreponerse a la reducción del daño.
+Aptitudes sortílegas: a voluntad:
+detectar el bien, detectar el caos, detectar el mal,
+detectar la ley, detectar magia, dormir (CD
+12), polimorfar (solamente a sí,
+misma), proyectil mágico y rayo.
+de debilitamiento (CD 12). Estas.
+aptitudes son como los conju:,
+ros lanzados por un lanzador.
+de 82 nivel. La saga nocturna,
+puede utilizar etereidad a volunnocturna tad como si fuera un lanzador
+de 162 nivel, siempre y cuando
+posea su piedra corazón (consulta
+más adelante al respecto).
+Enfermedad (Ex): fiebre
+demoníaca: mordisco, salvación
+Fortaleza (CD 18), periodo
+de incubación 1 día; daño:
+1dé6 Constitución. Cada
+día a partir del día en que
+" falle la salvación, la víctima
+/ ! deberá superar otra salvación
+de Fortaleza (CD 18) o sufrirá la
+pérdida de 1 punto de Constitución.
+-CD de la salvación utiliza el bonificador de Constitución.
+Acoso onírico (Sb): la saga nocturna puede visitar los sueños de
+dividuos caóticos o malignos, por medio de una presea especial
+mocida como piedra corazón que la vuelve etérea, luego haciendo que
+quede flotando sobre la criatura. Una vez ha invadido los sueños de
+guien, se queda junto a su víctima atormentándolo hasta el amanecer,
+durmiente padece sueños que le atormentan y, al despertar, sufre la
+rdida de 1 punto de Constitución. El durmiente morirá cuando su
+intuación de Constitución se vea reducida a O. Solamente otro ser,
+éreo podrá detener a esta intrusa, haciendo frente y derrotando al.
+ga nocturna.
+"DRA CORAZÓN
+ada saga nocturna lleva su presea, conocida como piedra corazón, que,
+ira instantáneamente cualquier enfermedad contraída por su porta-|
+ora. Además, la piedra corazón otorga un bonificador de resistencia
+> a todos los TS (este bonificador ya está incluido en el bloque de
+stadísticas). Ninguna saga nocturna que pierda su amuleto podrá
+tilizar etereidad hasta lograr fabricar otra, lo que le llevará un mes,

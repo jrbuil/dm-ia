@@ -1,0 +1,109 @@
+—>DENOR DE LAS SABANDIJAS
+Humanoide monstruoso Grande
+Iniciativa: +5
+CA: 30 (Destreza +5, natural +11, tamaño —1, cuero tachonado +1
++4, broquel de gran calidad +1), toque 14, desprevenido 30
+Ataque base/Presa: +25/+34
+Ataque: cimitarra de hierro frío +2 +30 c/c (1d8+6/15-20) o
+mordisco +28 c/c (1d8+4 más veneno) o arco largo compuesto
++1 (bonificador Fue +4) +30 a distancia (2d6+5/x3)
+Ataque completo: cimitarra de hierro frío +2 +30/+25/+20/+15 c/
+(1d8+2 más veneno) y aguijón +26 c/c (1d6+2 más veneno); o
+arco largo compuesto +1 (bonificador Fue +4) +30/+25/+20/+15
+a distancia (2d6+5/x3)
+Frente/Alcance: 10/10'
+Ataques especiales: agarrón mejorado, aptitudes sortílegas, comandar
+sabandijas, constreñir 1d6+4, nube de sabandijas, veneno
+Cualidades especiales: esquiva asombrosa, evasión,
+inmunidad a los conjuros y aptitudes enajenadoras, RC 25,
+regeneración S, visión en la oscuridad 60'
+Tiros de salvación: Fort +17, Ref +22, Vol +18
+Características: Fue 19, Des 21, Con 22, Int 18, Sab 13, Car 17
+Habilidades: Averiguar intenciones +10, Avistar +19, Buscar
++14, Concentración +20, Conocimiento de conjuros +11
+(descifrar pergaminos +13), Diplomacia +5, Equilibrio +20,
+Esconderse +20, Escuchar +8, Moverse sigilosamente +10,
+Piruetas +27, Saber (arcano) +9, Saber (naturaleza) +15, Saltar
++40, Supervivencia +1 (en la superficie o seguir rastros +3),
+Trepar +20, Usar objeto mágico +26 (pergaminos +28)
+Dotes: Ataque elástico, Ataque múltiple, Ataque poderoso,
+Conjurar en combate, Crítico mejorado (cimitarra), Disparo a
+bocajarro, Disparo preciso, Esquiva, Movilidad
+Entorno: subterráneo
+Organización: solitario, pareja o grupo (3-6)
+Valor de desafío: 17
+Tesoro: estándar incluyendo sus posesiones (ver texto)
+Alineamiento: normalmente neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+Esta criatura de aspecto insectoide que se encuentra ante ti,
+erguida sobre sus patas de langosta, mide 12' de altura. Tiene
+cuatro brazos, dos de los cuales esgrimen una espada y un escudo,
+sujetados con sus manos quitinosas, mientras que los otros dos
+brazos están rematados con grandes pinzas de escorpión. Bajo su
+armadura, su cuerpo esta cubierto con una quitina verde y negra.
+Entre su boca sobresalen unas pinzas y detrás de la criatura se
+mueve una cola de escorpión. Mientras avanza, el caparazón
+de escarabajo que se encuentra a su espalda se abre y cierra de
+manera intermitente, haciendo que las dos grandes alas de avispa
+que se encuentran en su interior crujan como hojas secas.
+Los señores de las sabandijas son criaturas muy solitarias que merodean por lugares subterráneos y visitan las junglas de la superficie
+en busca de criaturas manipulables que puedan esclavizar bajo su
+dominio. Los señores de las sabandijas tienen un gran poder sobre
+las sabandijas y ven su dominio sobre otras criaturas como una
+extensión natural de su derecho divino a gobernar.
+Los señores de las sabandijas casi nunca trabajan juntos debido
+a los celos que sienten unos de otros; algunos señores de las
+sabandijas que han colaborado entre ellos a menudo han enviado
+asus esclavos a combatir contra los del otro para decidir la primacía. El ganador tiene al otro señor de las sabandijas como vasallo
+y, si es del género opuesto, también como pareja. .
+Los señores de las sabandijas no crean nada por si mismos; por
+el contrario rapiñan los objetos que utilizan de otras culturas u
+obligan a sus esclavos a. que les fabriquen objetos como tributo.
+Valoran especialmente los objetos mágicos debido a su habilidad
+natural para utilizar ese tipo de objetos. Un señor de las sabandijas mide 12' de altura y pesa 1.500 lb. s
+Los señores de las sabandijas hablan varios idiomas en un
+esfuerzo para aprender más acerca de la magia de otras criaturas. La
+mayoría hablan común, dracónico, élfico, enano e infracomún.
+COMBATE
+Los señores de las sabandijas son combatientes fuertes, pero
+prefieren dejar a sus acólitos sabandijas que luchen por ellos. Los
+señores de las sabandijas utilizan de manera inteligente sus objetos mágicos y aquellos que recogen de sus enemigos caídos.
+Comandar sabandijas (Sb): un señor de las sabandijas puede
+obligar a las sabandijas a cumplir su voluntad. Como una acción
+estándar, un señor de las sabandijas puede escoger a una sabandija
+que se encuentre a menos de 100” La sabandija debe realizar un TS de
+Voluntad CD 25 o será controlada. El control tiene el mismo efecto
+que el conjuro dominar monstruo lanzado a 20 nivel. Un señor de las
+sabandijas puede comandar hasta 10 sabandijas a la vez.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un
+señor de las sabandijas debe impactar con un ataque de garra. A
+continuación puede intentar comenzar una presa como acción
+gratuita sin provocar ataques de oportunidad. Si gana la prueba
+de presa, consigue un agarre y puede constreñir. Un señor de las
+sabandijas puede utilizar bien su modificador fuerza o bien su
+modificador de Destreza para las pruebas de presa.
+Constreñir (Ex): un señor de las sabandijas inflige automáticamente daño por garra cuando realiza con éxito una prueba de presa.
+Veneno (Ex): herida, Fortaleza CD 28, daño inicial y secundario 1d8 Con. La CD de la salvación se basa en la Constitución.
+Aptitudes sortílegas: a voluntad: repeler sabandijas (CD 17);
+5/día: convocar plaga (solo arañas); 3/día: marabunta, plaga de insectos, sabandijas gigantes. Nivel de lanzador 20-.
+Nube de sabandijas (Sb): un señor de las sabandijas esta
+rodeado constantemente por una nube de 5' de radio compuesta
+por insectos reptantes y voladores de todo tipo. La nube otorga al
+señor de las sabandijas ocultación frente a cualquier criatura que
+se encuentre fuera de la nube de sabandijas.
+Además, cuando un señor de las sabandijas acaba su movimiento
+a 5' o menos de una criatura o dentro del espacio de una criatura,
+esta sufre 2d6 puntos de daño y debe realizar un TS de Fortaleza
+CD 28 o quedará mareada durante 1 asalto. La CD de la salvación
+se basa en la Constitución. El daño de la nube de sabandijas puede
+reducirse con RD, pero incluso las criaturas que no sufren daño
+alguno quedan mareadas. Las sabandijas y otros señores de las
+sabandijas son inmunes a los efectos de esta nube.
+Las sabandijas que forman la nube no son afectadas por el
+conjuro de repeler sabandijas ni efectos similares. Los efectos que
+podrían dañar a las sabandijas que forman la nube no surten
+efecto debido a que aparecen instantáneamente más sabandijas
+para reemplazar a las que se pierden.
+Un señor de las sabandijas puede desactivar o activar su nube de
+sabandijas como acción gratuita. Si no desactiva la nube, sufre una penalización 10 a las pruebas de Esconderse y Moverse sigilosamente.

@@ -1,0 +1,104 @@
+Tentáculo sensitivo (Ex): el tentáculo de un grim
+mente ataca de manera independiente. La criatura pu
+su ataque contra ciertos objetivos, pero la naturalez
+del tentáculo le permite moverse y flexionarse en cc
+obstaculizar las otras capacidades de combate de la cx
+grimórlock Sin mente que haya atrapado con éxito a u:
+con su tentáculo puede atacar a otra criatura sin pe
+siempre y cuando la criatura se encuentre a menos de
+Inmunidades (Ex): un grimórlock Sin mente pc
+nidad al ácido, ataques de mirada, conjuros y aptitudes enajenadoras (efectos de
+hechizo, pauta, compulsión, fantasmagoría y moral), efectos visuales, ilusiones
+y otras formas de ataque que se base en la
+visión. También es inmune al daño de características,
+consunción de características y consunción de energía.
+Anfitrión de azotamentes (Sb): los amosilícidos de un grimórlock Sin mente se dan cuenta
+instantáneamente si la criatura sufre algún
+daño, se marcha fuera del alcance de su control o es el objetivo de cualquier magia.
+Como resultado de este vínculo, los
+amos pueden, como acción estándar, ver
+y oír a través de los ojos y los oídos de su
+grimórlock Sin mente vinculado hasta
+un radio de cinco millas. Mantener este
+enlace requiere que un azotamentes
+se concentre, pero dicho azotamentes permanece consciente
+del entorno que le rodea y puede
+moverse con normalidad.
+Finalmente, cualquiera de los
+tres amos puede tomar el control del grimórlock Sin mente
+a voluntad, igual que el conjuro
+dominar persona (sin TS). Mientras controla al grimórlock Sin
+mente de esta manera, un azotamentes pueden manifestar sus
+propias aptitudes psiónicas a través
+del grimórlock Sin mente, como si la
+criatura estuviera manifestando ella misma la aptituc
+Cualquiera de los poderes psiónicos del azotamentes u
+esta manera puede afectar ó tener como objetivo a cri.
+se encuentren dentro de alcance, línea de visión y líne
+de la criatura Sin mente. Por ejemplo, un azotamentes
+lizar desplazamiento de plano para enviar al grimórlock.
+a otro plano, o podría enviarse a sí mismo a otro plan
+el azotamentes podría utilizar sugestión sobre un objeti
+viendo a través de los ojos del grimórlock Sin mente.
+Habilidades: las criaturas Sin mente tienen un b
+racial +4 a las pruebas de Engañar, Escapismo e .
+“Además, la piel gris oscuro del grimórlock le ayuda e
+en su terreno nativo, concediéndole un bonificador r
+las pruebas de Esconderse cuando la criatura se enc
+terreno de montaña o subterráneo.
+CÓMO CREAR UNA CRIATURA
+SIN MENTE
+“Criatura Sin mente” es una plantilla que se puede
+cualquier aberración, ajeno, animal, bestia mágica, dr
+órlock Sin gigante, humanoide monstruoso o humanoide viviente (denoede dirigir minado a partir de ahora 'criatura base”) que sea de tamaño entre
+a psiónica Menudo y Enorme.
+)mbate sin Una criatura Sin mente utiliza todas las estadísticas y aptituiatura. Un des especiales de la criatura base excepto las siguientes.  *
+na criatura Clase de armadura: el bonificador de armadura natural se
+ralización,  incrementaa 4 (esto se suma a cualquier bonificador de armadura
+10. natural que la criatura base).
+see inmu- Ataques: una criatura Sin mente gana un ataque
+de tentáculo. A voluntad, la criatura puede
+formar un tentáculo (que se parece a un
+tentáculo de azotamentes de tamaño
+mucho mayor) a partir del légamo psiónico que se encuentra en su cráneo. Este
+tentáculo surge de la cabeza de la criatura Sin mente y puede atacar con un
+alcance de 5” más que el alcance normal
+de la criatura base.
+Si la criatura base utiliza armas, la criatura
+Sin mente retiene esta habilidad. Una criatura con armas naturales mantiene esas armas
+naturales. Una criatura Sin mente que luche
+sin armas utiliza los ataques naturales principales de la criatura base o el ataque de tentáculo si
+la criatura base no posee armas naturales. Cuando
+tiene un arma, normalmente utiliza dicha arma.
+Ataque completo: una criatura Sin mente
+luchando sin armas utiliza las armas naturales
+de la criatura base o su ataque de
+tentáculo si la criatura base no posee
+armas naturales. Si dispone de un
+arma, utiliza el arma para realizar su
+ataque completo.
+Daño: una criatura Sin mente gana un
+ataque de tentáculo. Incluso si la criatura base
+poseía un ataque de tentáculo, utiliza el daño
+que aparece en la tabla inferior para su nuevo tentáculo. Además, una criatura Sin mente gana la aptitud
+de agarrón mejorado con su tentáculo (consulta “Ataques
+Grimórlock sin mente especiales”, a continuación).
+l psiónica. Tamaño Daño del tentáculo
+ilizado de Menudo 1d3
+xturas que Pequeño 1d4
+de aforo Mediano 1d6
+puede uti- Grande 1d8
+A Enorme 2d6
+Sin mente
+). Además, Ataques especiales: una criatura Sin mente retiene todos los
+10 que este ataques especiales de la criatura base y también gana las siguientes aptitudes especiales.
+anificador Cono de légamo (Sb): una vez al día como acción estándar, una
+[ntimidar. criatura Sin mente puede expelir el légamo cargado psiónicasconderse mente de su cabeza en un cono de 30”. Este ataque inflige 1d6
+acial +102 ¡puntosde daño por ácido por cada DG que posean la criatura Sin
+uentra en mente (máximo 20d6). Un TS de Reflejos (CD 10 + 1/2 de los DG
+raciales de la criatura Sin mente + modificador Con de la criatura
+Sin mente) reduce el daño a la mitad. Además, cualquier criatura
+que sufra daño con la rociada de légamo sufre una penalización
+—2 a las salvaciones de Voluntad y esta aturdida durante 1d4+1
+: añadir a asaltos (un TS de Fortaleza anula el aturdimiento; la CD es igual
+agón, fata, que la anterior). El légamo psiónico se vuelve a llenar por si solo

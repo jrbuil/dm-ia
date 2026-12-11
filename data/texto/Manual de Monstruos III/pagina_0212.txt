@@ -1,0 +1,104 @@
+víctima es alcanzada por un ataque cuerpo a cuerpo oa distancia. Cada
+* consunción de energía con éxito infligirá uno o más niveles negativos
+(el texto descriptivo indicará cuántos). Cuando un ataque que produzca consunción de energía resulte en un golpe crítico, consumirá
+el doble de la cantidad indicada. Salvo que se indique lo contrario, por
+cada nivel negativo que inflija a su oponente, la criatura consumidora
+recuperará 5 puntos de golpe (10 con un golpe crítico). Estos puntos
+de golpe temporales durarán un máximo de 1 hora.
+Por cada nivel negativo, el oponente afectado sufrirá un -1 en
+todas sus pruebas de habilidad y característica, ataques y salvaciones,
+y perderá 1 nivel efectivo o DG (siempre que el nivel se utilice para
+un cálculo o tirada de dado). Si es un lanzador de conjuros, perderá
+también un espacio del conjuro del nivel más alto que pueda ejecutar y (si es aplicable) un conjuro preparado de ese mismo nivel; esta
+pérdida persistirá hasta que se elimine el nivel negativo.
+Los niveles negativos permanecen hasta haber transcurrido 24
+horas o hasta ser eliminados por medio de un conjuro, como restablecimiento. En ese momento, el oponente afectado debe intentar una
+salvación de Fortaleza con CD 10 + 1/2 de los DG raciales de la criatura
+consumidora + el modificador de Carisma de la criatura consumidora
+(la CD exacta se indicará en el texto descriptivo de la criatura). Con
+un resultado de éxito, el nivel negativo desaparece sin causar daño
+alguno a la víctima. Con un fallo, el nivel negativo desaparece, pero
+nivel de la criatura también se verá reducido en 1. Debe efectuarse un
+TS diferente para cada nivel negativo que se posea.
+Convocar (St): una criatura con la aptitud de convocar puede
+llamar a otras criaturas específicas de su raza de una manera muy
+parecida el conjuro convocar monstruo, pero por lo general solamente
+tiene una posibilidad limitada de éxito (tal y como se especifica la
+ficha de la criatura). Tira d%, si falla ninguna criatura responde a la
+convocación. Las criaturas convocadas regresan de forma automática
+a dónde proceden después de 1 hora. Una criatura que acaba de ser
+convocada no puede utilizar su propia actitud de convocar durante 1
+hora.
+La mayoría de las criaturas con esta aptitud no la utilizan a la
+ligera, debido a que las deja en deuda con la criatura convocada. Por
+regla general, solamente la utilizan cuando es necesario para salvar
+sus propias vidas.
+A cada actitud de convocar se le proporciona un nivel de conjuro
+adecuado para los cálculos referentes a las pruebas de Concentración
+eintentos de disipar a la criatura convocada. Tal y como se menciona
+en la Guía del Dungeon Master, no se otorgan recompensas de experiencia por monstruos convocados.
+Curación rápida (Ex): una criatura con la cualidad especial de
+Curación rápida recupera puntos de golpe a un ritmo excepcionalmente veloz, normalmente 1 ó más puntos por asalto, según se indique en la ficha de la criatura (por ejemplo, un troll de las cavernas
+tiene Curación rápida 8). Excepto por lo que se dice aquí, la Curación
+rápida será considerada igual que la natural (consulta el Manual del
+jugador). Esta actitud no sirve para recuperar los puntos perdidos a
+causa de la inanición, la sed o la asfixia, ni permite a la criatura regenerar ni, salvo que se diga lo contrario, reengancharse fragmentos
+corporales que haya perdido.
+Dado de golpe racial: es el tipo de DG que posee un monstruo
+en virtud del tipo de criatura que es. Los DG obtenidos mediante
+las adquisición de niveles de clase no son DG raciales. Por ejemplo,
+el armand guardián que describimos en este libro es una criatura
+de 17 DG debido a sus nueve niveles de hechicero, pero posee 8 DG
+raciales (la misma cantidad que un armand típico sin ningún nivel
+de clase).
+Desgarramiento (Ex): una criatura con este ataque especial
+obtiene ataques naturales adicionales cuando efectúa una presa
+sobre sus enemigos. Normalmente, un monstruo solamente puede
+atacar con una de sus armas naturales mientras está efectuando una
+presa, pero por regla general una criatura con la actitud que Desgarramiento obtiene dos ataques de garra adicionales que solamente
+puede utilizar contra un enemigo apresado. Los ataques de Desgarramiento no sufren el penalizador habitual de —4 por atacar con un
+arma natural mientras está efectuando una presa.
+Un monstruo con la aptitud de Desgarramiento debe comenzar
+su turno apresando para utilizar este ataque especial, no puede
+empezar una presa y desgarrar en el mismo turno.
+Engullir (Ex): si la criatura que posee este ataque especial
+comienza su turno con un oponente inmovilizado en su boca (consulta 'Agarrón mejorado' en este mismo glosario), puede intentar
+una nueva prueba de Presa (como si intentara inmovilizar a su oponente). Si tiene éxito, la criatura se tragará a su víctima e infligirá
+al oponente daño de mordisco. Salvo que se indique lo contrario,
+el oponente podrá tener, como máximo, una categoría de tamaño
+menos que la criatura engullidora.
+Ser engullido tiene varias consecuencias, que dependen de la
+criatura que engulle. Una criatura engullida se considera que esta
+inmovilizada, mientras que la criatura que engulle no lo está. La
+víctima puede intentar abrirse paso cortando con cualquier arma
+ligera cortante o perforante (la cantidad de daño necesario para
+liberarse figurará en la descripción de la criatura), o sencillamente
+puede intentar escapar de la presa. La CA del interior de una criatura que engulle es normalmente 10 + 1/2 del bonificador de su
+armadura natural, sin modificadores por tamaño o Destreza. Si la
+criatura engullida se libera de la presa, el éxito la sitúa de nuevo
+en la boca del atacante, donde puede ser mordida o tragada de
+nuevo.
+Enlace telepático (Ex): las criaturas con esta aptitud comparten
+una conciencia comunal, lo que les permite comunicarse telepáticamente con otras criaturas de su especie. Un grupo de estas criaturas
+que se encuentre dentro de cierta distancia unas de otras (especificado
+en la descripción de la criatura) están en contacto constante. Si una
+es consciente de un peligro en particular, todas son conscientes. Si
+una del grupo no está desprevenida, ninguna del grupo lo está. No se
+considera que ninguna criatura del grupo está flanqueada a menos que
+todo el grupo lo esté.
+Entorno: esta línea describe un tipo de clima y terreno donde
+se encuentra de forma habitual a la criatura. Esto es una tendencia,
+pero no es algo excluyente. Ten cuenta que estos entornos también
+pueden existir en partes de dungeons debido a efectos mágicos u
+otras interferencias sobrenaturales, o como aspectos de dungeons
+u otros ambientes. El Capítulo 5 de la Guía del Dungeon Master contiene más detalles sobre los tipos de clima y terreno.
+Cualquiera: ningún entorno preferido.
+Frío: clima ártico y subártico. Cualquier zona que tenga condiciones invernales durante la mayor parte del año.
+Templado: cualquier zona que tenga unas estaciones alternas cálidas y frías.
+Cálido: clima tropical y subtropical. Cualquier zona que tenga
+condiciones veraniegas durante la mayor parte del año es cálida.
+Acuática: agua dulce o salada.
+Desiertos: cualquier área seca con poca vegetación.
+Bosques: cualquier área cubierta con árboles.
+Colinas: cualquier zona accidentada pero que no sea de terreno
+montañoso.

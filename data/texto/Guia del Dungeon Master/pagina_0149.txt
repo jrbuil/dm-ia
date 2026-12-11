@@ -1,0 +1,115 @@
+Los personajes que sufran caídas. en un plano con gravedad alta, sufrirán 1d10 puntos de daño por cada 10' caídos, hasta un máximo de 20d10.
+Ingrávido: en un plano con este rasgo, los seres flotan sin más.en el aire, a
+menos de que dispongan de otros medios. que otorguen una dirección al
+empuje de la gravedad (como la magia o la fuerza de voluntad). EN
+Gravedad direccional objetiva: en un plano con este rasgo, la fuerza de la grave-4,
+¡dad es igual que en el plano Material, pero la dirección no es la tradicional “hacia 4
+labajo' al suelo. Puede ser en dirección a cualquier objeto sólido, hacia unángulo +,
+| de la superficie del propio plano, o incluso hacia arriba, dando lugar a un mun-4
+¿do donde todos tendrían que estar colgados.como lámparas o caer hacia el vacío. 1
+Además, la gravedad direccional objetiva puede cambiar de un sitio a otro. |
+¡La dirección hacia donde se “cae” puede variar, y es posible que los seres des-
+¿cubran de repente que están cayendo hacia arriba (como en el conjuro invertir gravedad) o andando por las paredes.
+En los planos con gravedad direccional objetiva, los viajeros suelen ser cautos, ya que nadie quiere descubrir por el método doloroso que el pasillo de 100'
+¿de largo que tiene delante se ha convertido en un foso de 100' de profundidad.
+¡ Gravedad direccional subjetiva: en un plano con este rasgo, la fuerza de la
+¡gravedad es igual que en el plano Material, pero cada ser escoge la direc-4
+¡ción de su empuje. En un plano de estas características la gravedad no se 4
+ejerce sobre objetos sueltos ni criaturas sin conciencia. Un entorno de es- |
+te tipo puede llegar a resultar absolutamente desorientador para los recién llegados, pero resulta común en planos “sin peso”, como el del aire.
+En un plano con gravedad direccional subjetiva, los personajes pueden moverse con normalidad alo largo de una superficie sólida si se imaginan el “hacia
+abajo” cerca de sus pies. Si está suspendido. en medio del aire, un personaje “vue-
+Ll”. con sólo escoger hacia dónde es “hacia abajo” y “cayendo' en esa dirección.
+| Un ser “cae” 150' en el primer asalto y 300' en. cadauno delos siguientes. El mo-
+Lvimiento sólo puede ser en línea recta, y para que alguien se detenga ha de fre-
+[nar su propio movimiento, cambiando la dirección que ha escogido.como “abajo” (de nuevo, moviéndose 150' en el primer asalto. y. 300” en los siguientes).
+Es necesaria una prueba de Sabiduría de CD 16. para designar una nueva
+¡dirección para la gravedad como acción gratuita (esta prueba se puede realiizar una vez por asalto). Los personajes que fallen la prueba reciben un bonificador de +6.en las siguientes, hasta que logren superarla.
+Tiempo: la velocidad del fluir del tiempo puede variar en diferentes
+planos, aunque dentro de un mismo plano. se mantiene constante. El
+tiempo cobra importancia cuando alguien se mueve de un plano a otro, +
+aunque para el viajero sigue transcurriendo a la misma velocidad...———4
+Dicho de otro modo, el tiempo siempre es subjetivo para quien lo expe-.,
+rimenta. Si alguien se queda detenido en un lugar durante un año a causa
+de la magia, cuando se termine ese tiempo, pensará que tan sólo han pasado unos segundos, mientras que paratodos los demás habrá pasado un año.
+La misma subjetividad se aplica.a distintos planos. Es posible que los
+viajeros se den.cuenta de que recuperan o pierden tiempo a medida que
+se mueven entre los planos, pero, desde su punto de vista, el tiempo siempre pasará de forma natural.
+, — Tiempo normal: este rasgo describe el modo en que transcurre el tiempo
+Len el plano Material. En un plano con tiempo normal, una hora es igual
+¡que en el plano Material. A menos que se diga lo contrario, los planos de la
+| cosmología de D8rD están sujetos a las condiciones del tiempo normal.
+Intemporal: en los planos.con este rasgo, el tiempo sigue transcurriendo, pero sus efectos se atenúan. Consulta la descripción del plano Astral,
+en la página 154, para ver un ejemplo. de cómo puede afectar el rasgo de
+intemporal a ciertas actividades y. condiciones como el hambre, la sed, el
+envejecimiento, los efectos del veneno, y la sanación,
+El peligro de un plano intemporal reside en el hecho de que cuando alguien lo abandona y entra en otro.en-el que el tiempo transcurre de la forma
+habitual, las condiciones como el hambre y el envejecimiento.se aplican re-
+¡troactivamente. Un personaje que no haya comido nada en una década en un
+¡plano intemporal, tendrá un hambre voraz, y uno que se haya quedado. “atraipado” a la edad de 20 durante 50 años, pasará a.tener 70 en un parpadeo. Las
+¿historias del folclore tradicional hablan de lugares donde los héroes viven va-
+Lriossiglos y se convierten en polvo tan pronto.como se marchan.
+Forma y tamaño: la forma y tamaño de los planos varía entre uno y
+otro. La mayoría (entre ellos todos los que pertenecen a la cosmología del |
+D8D) son infinitos o, al menos, tan grandes que bien podrían serlo.
+planos.con este rasgo se extienden de forma interminable].
+Poo albergar elementos finitos en su interior (por ejemplo,
+mundos esféricos). También pueden consistir en una expansión quel.
+¡avanza hacia ambos lados, como un mapa que se extiende eternamente.
+1 Rasgos mórficos: este rasgo mide la facilidad con que se puede alte-
+Lrar la naturaleza básica de un plano. Algunos planos responden al pensamiento inteligente, mientras que otros tan sólo pueden ser manipulados
+[por criaturas de enorme poder. También los hay que experimentan res-.
+¿puestas ante los esfuerzos físicos o mágicos.
++ Morfología alterable: emun-plano con este rasgo, hito
+pr (y siguen siendo lo que son) a menos que se vean afectados por una fuerza |
+fisica o por la magia. En un plano alterable se puede construir un castillo, reani-,
+mar una estatua o plantar una cosecha, modificando el entorno cercano através
+de un esfuerzo reconocible. Salvo que se diga lo contrario, todos los planos de la;
+cosmología de D8zD (a excepción de los Exteriores) poseen este rasgo..————4
+Altamente mórfico: las características de un plano con este rasgo cambian ,
+_¿con tanta frecuencia que resulta difícil conseguir que unazona en particular se
+[mantenga estable. Estos planos reaccionan drásticamente ante determinados ;
+conjuros, el pensamiento inteligente o la fuerza de la voluntad, mientras que ,-
+_Lotros cambian sin razón aparente, En la cosmología de D8zD, el Limbo es un
+"plano altamente mórfico. a
+Divinamente mórfico: algunos seres res inicos específicos (los dioses y gran,
+des poderes similares) tienen la aptitud de alterar los objetos, las.criaturas y ]
+el paisaje de los planos con este rasgo. Los personajes normales consideran ,
+que estos planos son parecidos a los alterables, puesto. que pueden ser afec- |
+tados por conjuros y el esfuerzo físico, pero los. dioses.son capaces de hacer,
+que estos lugares cambien de forma drástica e instantánea, levantando,
+¡grandes reinos sin esfuerzo alguno. Todos los. p. lanos Exteriores, salvo el,
+¿Limbo, son divinamente mórficos, razón por la que los dioses viven allí. ;
+Rasgos elementales y de energía SN =)
+En la cosmología de D8D, todas las cosas están ereadasa pu de la]
+unión de cuatro elementos básicos y dos tipos de energía. Los.elementos.|
+son tierra, aire, fuego y agua, y las energías, positiva y negativa.._—— y
+En el plano Material, estos elementos y energías están en armonía, ya que
+todos están presentes en él. Cada plano Interior está dominado por un elemento o tipo de energía. Existen otros planos que pueden mostrar distintos
+aspectos típicos de este rasgo. En la cosmología del D4D hay numerosos
+' planos que carecen de rasgos elementales o de energía. En la descripción de
+un plano tan sólo se mencionan estos rasgos cuando forman parte de él.
++ Predominio de agua: los planos.con este rasgo son en su mayoría líquidos. Probablemente, los visitantes que no sean capaces de respirar en el agua
+oalcanzaruna bolsa de aire terminarán ahogándose (consulta la página 303).
+Las criaturas del subtipo.fuego se sienten extremadamente incómodas en
+los planos con este rasgo, y las que están hechas de este elemento, como los
+elementales de fuego, sufren 1d10 puntos de daño por asalto.
+Predominio de aire: espacio abierto en su mayoría, los planos con este
+rasgo tan sólo contienen un puñado de piedras flotantes u otros elementos.
+Porlo general su atmósfera es respirable, aunque un plano de estas características también puede albergar nubes de gas tóxico. Aunque no sufren ningún daño real, las criaturas del subtipo tierra (como los elementales de tie- :
+rra) se sienten incómodas en planos con predominio de aire, ya que apenas
+contienen tierra natural con la que estar. en contacto, si la hay.
+Predominio de fuego: los planos con este rasgo están formados por llamas
+que arden continuamente sin agotar su fuente de combustión. Los planos con
+predominio de fuego resultan extremadamente peligrosos para los seres del |
+plano Material, y los que no posean resistencia o inmunidad contra el fuego se |
+consumiránrápidamente, La madera, el papel y la tela que estén desprotegidos, ;
+así como.otros materiales inflamables, arderán casi de inmediato,. y los perso-,
+najes que lleven puesta una vestimenta inflamable sin aii ala]
+¿harán (consulta Ja página 304). Además de esto, los seres sufrirán 3d10. puntos
+de daño a.causa del fuego por cada asalto que permanezcan. enun plano de es-
+¿tas características. Las criaturas del subtipo agua se sienten extremadamente in- 1
+¡cómodas en los planos con este rasgo, y las que están hechas de este elemento, |.
+| comolos elementales de agua, sufren el doble de daño por asalto.
+| Aumgue estas características son aplicables a cualquier zona del plano
+Elemental del fuego, las condiciones son mucho peores en lugares como fo-

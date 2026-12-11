@@ -1,0 +1,120 @@
+YUAN-TI HÍBRIDO
+Humanoide monstruoso Mediano
+Dados de golpe: 7d8+7 (38 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 30 (+1 Des, +4 natural, +3 cuero tachonado de gran calidad, +2
+¡escudo pesado de gran calidad), toque 11, desprevenido 19
+e base/Presa: +7/+9
+Ataque: cimitarra de gran calidad +10 c/c
+(1d6+2/18-20) o arco largo de gran calidad
+| (bonificador +2 a Fue) +9 a distancia
+¿Ataque completo: cimitarra de gran
+y mordisco +4 c/c (1d6+1 más
+veneno); o arco largo de gran
+calidad (bonificador +2 a Fue)
+' spacio/Alcance:; 5/5
+¡Ataques especiales: aptitudes
+sortílegas, producir ácido,
+veneno
+Cualidades especiales: delectay
+veneno, forma alternativa,
+olfato, poder camaleónico, RE
+16, vis ión en la oscuridad
+hasta 60'
+alraciones: Fort +3, Ref +6,
+¡Características: Fue 15, Des
+Car16
+Habilidades: Artesanía o
+¡- Saber(dos cualesquiera) +14,
+Avistar +16, Concentración +11,
+Esconderse +10*, Escuchar +16
+Dotes: Alerta, Esquiva, Iniciativa
+mejorada, Lucha a ciegas*, Pericia
+en combate
+Entorno: bosques cálidos
+Organización: solitario, pareja,
+puracasta, 2-5 híbridos y 24 |
+abominaciones), o tribu (20-
+160 puracasta, 10-80 híbridos
+y 10-40 abominaciones)
+Valor de desafío: 5
+Tesoro: doble estándar : E
+¡Alineamiento: caótico maligno q ES AA
+| (normalmente) , Xp p G
+¡Avance: según clase de personaje . |
+Ajuste de nivel: +5 Tuan-ti puracasta
+Este ser se parece a un humano ágil y flexible, de caderas estrechas, con
+facciones afiladas y ojos que no parpadean. Su piel está cubierta de escamas
+brillantes y una cabeza de serpiente, completa con largos colmillos y lengua
+bifurcada, se alza sobre sus hombros.
+Como los puracasta, los yuan-ti híbridos parecen casi humanos, pero
+¡Siempre poseen rasgos serpentinos evidentes.
+Los rasgos serpentinos de un híbrido pueden reflejar los de cualquier
+variedad de serpiente venenosa, así pues un híbrido puede tener la capucha
+de una cobra o las pautas en sus escamas en forma de diamante como las
+víboras. Por regla general estos rasgos son uniformes en una única comitiva
+¡de yuan-ti y a menudo señalan el rango dentro de la tribu.
+Un yuan-ti híbrido mide y pesa aproximadamente lo mismo que un
+humano.
+Combate
+Habitualmente los híbridos se apartan del combate cuerpo a cuerpo mientras los puracasta entran en él, utilizando su poder camaleónico para esconderse mientras debilitan a sus oponentes con sus aptitudes sortílegas. Si
+todos los puracasta caen, los híbridos se unirán a la refriega en su lugar.
+Aptitudes sortílegas: 3 al día: causar miedo (CD 14), enmarañar (CD
+14), trance animal (CD 15); 1 al día neutralizar veneno (CD 17), oscuridad
+profunda, sugestión (CD 16). Estas aptitudes son como los conjuros
+> RS a, lanzados por un lanzador de conjuros de 8 nivel. La CD de
+Po '£) , la salvación utiliza el bonificador de Carisma.
+: Poder camaleónico (St): un yuan-ti híbrido puede cambiar
+psiónicamente su coloración y la de su equipo
+para que coincida con la
+del entorno, concediéndole un bonificador de
+circunstancia de +10 a las
+pruebas de Esconderse.
+Producir ácido (St): el cuerpo
+del yuan-ti híbrido tiene el
+poder psiónico de exudar
+ácido, infligiendo 3d6 puntos
+de daño por ácido a todo
+el que lo toque, incluyendo
+a una criatura impactada
+por su ataque de mordisco.
+Si el híbrido está apresando y
+sujetando a un enemigo cuando
+utilice este poder, su abrazo inflige
+5d6 puntos de daño por ácido,
+El ácido quedará inerte cuando
+» ,. se separe del cuerpo del yuan-ti y éste es
+N inmune a sus efectos.
+Veneno (Ex): herida, salvación
+Fortaleza (CD 14); daño inicial
+y secundario 1d6 puntos de
+Constitución. La CD de la
+salvación utiliza el bonificador de Constitución.
+Habilidades: *los
+1 yuan-ti híbridos que utilicen su poder camaleónico
+obtienen un bonificador
+de circunstancia de +10 a
+las pruebas de Esconderse.
+Tuan-ti
+TP, abominación
+» Variantes de híbridos
+Du» Las estadísticas anteriores reflejan a la forma más común de yuanti híbrido, con la cabeza y piel escamosa de una serpiente, pero por
+A lo demás rasgos humanos.
+AN Sin embargo, la maldición de los yuan-ti produce una amplia
+2 variedad de híbridos, que manifiestan su naturaleza serpentina de
+diversas maneras.
+Para generar un yuan-ti híbrido al azar, tira un d% y consulta la tabla
+siguiente.
+d% Variedad de híbrido
+01-40 como el descrito anteriormente
+41-60 cabeza humana, pero sus brazos son serpientes (2 ataques
+ataques de mordisco en vez de 1, daño 1d4+2 más veneno)
+61-80 Cola de serpiente además de piernas humanas
+(velocidad 30”, nadar 15', puede constreñir a criaturas
+de tamaño Pequeño o menores infligiendo 1d4+3
+puntos de daño)
+81-100 Cola de serpiente en vez de piernas humanas
+(velocidad 20”, nadar 15', trepar 15”, pude constreñir
+a criaturas de tamaño mediano o menores infligiendo
+1d6+3 puntos de daño)

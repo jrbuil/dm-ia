@@ -1,0 +1,82 @@
+Linnorm gris
+Dragón Enorme
+Iniciativa: +0
+toque 8, desprevenido 27
+Ataques: mordisco +18 c/c y 2 garras +16 c/
+y coletazo +16 eje
+Daño: mordisco 2d6+7 garra 2d843,
+coletazo 2d6+10 más veneno
+Frente/Alcance: 10x30/410'
+Ataques especiales: — arma de aliento, aplastar 2d8+10,
+veneno, aptitudes sortilegas,
+conjuros
+Cualidades espec.: vista ciega120', RD 15/+1,
+inmunidades, sentidos agudos,
+Salvaciones: Fort +13, Ref +8, Vol +10
+Caracteristicas: Fue 24, Des 11, Con 20,
+Habilidades: Averiguar intenciones +12
+Avistar +17, Buscar+14,
+Concentración +20, Conoc.
+de conjuros +13, Diplomacia +7,
+Engañar +11, Escuchar +17,
+Escudriñar +16, Intimidar +5,
+Nadar +15, Saber (arcano) +16
+Dotes: Alerta, Ataque en vuelo, Ataque
+múltiple, Engarro
+Terreno/Clima: cualquier colina o montaña
+Organización: solitario
+Valor de desafío: 20
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+de volvera utilizar el arma de aliento, independientemente de
+ferentes tipos que pueda tener El chorro que sale del arma de
+siempre comienza en la boca del linnorm y se extiende en la dir
+que él elíja, en un área tal y como se indica en la descripción. C
+Li utiliza, el linnorm puede elegir configurar su arma dealiento
+ma de línea o un cono. Las dimensiones exactas dependen de l:
+dad del linnorm (ver las descripciones individuales), pero las
+son siempre de $' de alto y $ de ancho y los conos tienen la misn
+plitud de altura, anchura y longitud. Si el arma de aliento inflige
+toda criatura presa en esta zona puede intentar una salvación de
+jos (verlas descripciones individuales de las CD) para llevarse Le
+del daño. Las 5 lvaciones contra las armas de á liento no dañinas 1
+la misma CD, pero los tipos varian como se indica.
+Linnorm aterrador Linnorm rasgacadáveres
+Dragón Colosal Dragón Gargantuesco
+toque 1, desprevenido 31 toque 5, desprevenido 33
+c 2 mordiscos +27 c/c y 2 garras +25 c/c mordisco +37 c/c y 2 garras +35 c/c
+y coletazo +25 c/c y coletazo +35 c/c
+mordisco 4d8+15 más consunción — mordisco 4d6+13 más consunción de
+de energía, garra 4d6+7, energía, garra 2d8+6, coletazo
+armas de aliento, aplastar 4d8+22, armas de aliento, aplastar 4d6+19,
+consunción de energía, aptitudes consunción de energía, aptitudes
+sorrilegas, conjuros, barrido con la sortilegas, conjuros, barrido con la
+inmunidades, sentidos agudos, inmunidades, sentidos agudos,
+Avistar +26, Buscar +24, Averiguar Intenciones +32, Ávistar
+Concenrración 430, Conoc. de +32, Buscar +30, Concentración +30,
+conjuros +21, Diplomacia +7, Conocimiento de conjuros +28,
+Engañar +24, Escuchar +26, Diplomacia +10, Engañar +28,
+Escudriñar +24, Intimidar +7 Esconderse +15, Escuchar +32,
+Nadar +23, Saber (arcano) +24 Escudriñar +25, Intimidar +6, Nadar
+Alerta, Apresurar aptitud sortilega, — Alerta, Ampliar conjuro, Apresurar
+Ataque en vuelo, Araque múltiple, — aptitud sortilega, Ataque en vuelo,
+Ataque poderoso, Engarro Ataque múltiple, Ataque poderoso,
+Engarro, Hendedura
+cualquier terreno cualquier terreno
+solitario solitario
+estándar doble estándar
+caótico maligno (siempre) neutral maligno (siempre)
+21-26 DG (Colosal 29-34 DG (Gargantuesco)
+los di- Aplastar (Ex): un linnorm que vuela puede aterrizar sobre lo;
+Liento oponentes que sean de tres o más categorías inferiores a la suya co
+:cción mo acción estándar. Un ataque por aplastamiento afecta a tantas
+nando criaturas como quepan bajo el cuerpo del linnorm. Toda criatura en
+=n for- la zona afectada debe conseguir una salvación de Reflejos (CDig
+“varie- al del arma de aliento del linnorm), o resultará sujeto automátics
+líneas mente, y recibirá la cantidad establecida de daño contundente
+13 am- Posteriormente si el linnrom decide mantener la sujeción, se
+daño, considera un ataque normal de presa. Mientras está sujeto, el opo
+Refle- nente recibe un daño por aplastamiento en cada asalto
+mitad Barrido con la cola: un linnorm puede barrer con su cola como
+jenen acción estándar. El barrido afecta a las criaturas que sean cuatros
+más caregorías inferiores a la suya dentro de un semicírculo con un

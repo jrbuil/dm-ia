@@ -1,0 +1,84 @@
+TasLa 1-1: El BATIDOR
+Ataque  Salude  Salde  Salvde
+Nivel base Fort Ref. Vol
+Enel 3" nivel, un batidor gana un bonificador de capacidad
+de +1 a la CA durante cualquier asalto en que se mueva al
+menos 10” Este bonificador se aplica tan pronto como se haya
+desplazado 10, y dura hasta el inicio de su siguiente turno.
+Éste aumenta en 1 cada cuatro niveles obtenidos por encima
+Un batidor pierde esta aptitud cuando lleva armadura media
+o pesada o una carga mediana o pesada. Si obtiene la aptitud
+de hostigar de otra clase, los bonificadores se apilan.
+Esquiva asombrosa (Ex): a partir del 22nivel, un batidor
+no puede ser pillado desprevenido y reacciona ante el peligro
+antes de lo que sus sentidos le permitirían normalmente.
+Consulta el rasgo de clase de bárbaro, pág. 26 del Manual del
+jugador.
+Fortaleza de combate (Ex): a 2" nivel, un batidor gana un
+bonificador de capacidad de +1 a las salvaciones de Fortaleza
+y alas pruebas de iniciativa. Éste aumenta a +2 en el 112 nivel
+y a +3 al alcanzar el 20”. Sin embargo, pierde esta aptitud
+cuando lleva armadura media o pesada o una carga mediana
+o pesada.
+Movimiento rápido (Ex): comenzando en el 3" nivel, un
+batidor gana un bonificador de mejora de +10'a su velocidad
+táctica terrestre. En el 11? nivel, éste se incrementa a +20".
+Consulta el rasgo de clase de monje, pág. 51 del Manual del
+jugador.
+Un batidor pierde esta aptitud cuando lleva armadura media
+o pesada o una carga mediana o pesada.
+Pisada sin rastro (Ex): desde el 3: nivel, un batidor no
+puede ser rastreado en un entorno natural. Consulta el rasgo
+de clase de druida, pág, 51 del Manual del jugador.
+Especial
+Encontrar trampas, hostigar (+1d6)
+Esquiva asombrosa, fortaleza de combate +1
+Hostigar (+1d6, +1 CA), movimiento rápido +10',
+pisada sin rastro
+Dote adicional
+Evasión, hostigar (+26, +1 CA)
+Zancada perfecta
+Hostigar (+2d6, +2 CA)
+Camuflaje, dote adicional
+Hostigar (+3d6, +2 CA)
+Sentido ciego 30'
+Fortaleza de combate +2, Hostigar (+3d6, +3 CA),
+movimiento rápido +20'
+Dote adicional
+Hostigar (+4d6, +3 CA)
+Esconderse a plena vista
+Hostigar (+4d6, +4 CA)
+Dote adicional
+Hostigar (+5d6, +4 CA)
+Libre movimiento
+Hostigar (+5d6, +5 CA)
+Dote adicional, fortaleza de combate +3, vista ciega 30"
+Dotes adicionales: en el 4? nivel y cada cuatro niveles
+posteriores (8%, 122, 16?y 205), un batidor obtiene una dote adicional, la cual debe seleccionar de la siguiente lista: Acrobático,
+Ágil, Aguante, Alerta, Ataque elástico, Atlético, Braquiacióni;
+Desenvainado rápido, Disparo a bocajarro, Disparo a la carrera,
+Disparo lejano, Disparo preciso, Escuchar lo invisible,
+Esquiva, Gran fortaleza, Iniciativa mejorada, Lucha a ciegas,
+Movilidad, Nadar mejoradoj, Observador rápidot, Pericia en
+combate, Rastrear, Recarga rápida, Reflejos rápidos, Sentido
+del peligroj, Soltura con una habilidad, Voluntad de hierro.
+Debe cumplir con todos los prerrequisitos para la dote
++ Nueva dote descrita en el Capítulo 3.
+Evasión (Ex): a partir del 5* nivel, un batidor puede evitar
+el daño de ciertos ataques si realiza con éxito una salvación
+de Reflejos. Consulta el rasgo de clase de monje, pág. 51 del
+Manual del jugador.
+Zancada perfecta (Ex): comenzando en el 6. nivel, un
+batidor puede moverse a través de cualquier tipo de terreno
+que reduzca el movimiento (maleza, escombros y terreno
+similar) a su velocidad normal sin sufrir daño o ningún otro
+tipo de impedimento.
+Esta aptitud no le permite moverse rápidamente por terreno
+que requiera una prueba de Trepar o Nadar para atravesarlo, ni
+puede moverse con más rapidez a través de terreno o maleza
+que haya sido manipulada mágicamente para obstaculizar el
+movimiento.
+Un batidor pierde esta aptitud cuando lleva armadura media
+o pesada o una carga mediana o pesada.
+Camuflaje (Ex): al llegaral 8*nivel, un batidor puede utilizar
+la habilidad de Esconderse en cualquier tipo de terreno natural.

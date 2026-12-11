@@ -1,0 +1,83 @@
+a AS
+Una figura con capa está envuelta entre las sombras. Tiene
+garras de pájaro en lugar de manos o pies. Bajo la capucha de su
+túnica puedes distinguir rasgos de pájaro; unos ojos pequeños y
+negros, un pico negro y plumas de color pardo rojizo.
+Los kenku evolucionaron a partir de los avianos, aunque ya no
+poseen alas o la capacidad de volar. Unas plumas suaves y oscuras
+cubren la cabeza y el torso del kenku, aunque sus largos brazos y
+piernas carecen de éstas.
+De carácter egoísta y secreto en sus asuntos, los kenku se
+reúnen en grandes ciudades, acechan en callejones oscuros y
+acumulan oro robado. No suelen viajar solos, por el contrario
+prefieren acechar las calles en pequeñas bandas, mientras traman
+planes para amasar más riqueza y poder. Debido a su predilección
+por los lugares oscuros y sombríos, a menudo son utilizados
+como matones, ladrones, espías y asesinos.
+El kenku suele medir 5' de altura. Debido que sus huesos son
+parcialmente huecos, apenas pesa 75 lb.
+Los kenku hablan común y su propio lenguaje, el kenku.
+COMBATE
+Bajo sus anodinas túnicas, los kenku esconden una variedad
+de herramientas útiles y armas. Despiadados pero cobardes, los
+kenku normalmente huyen o se rinden en el mismo instante en
+que las cosas les empiecen a ir mal.
+El guerrero kenku descrito aquí tiene las siguientes puntuaciones de característica antes de los ajustes raciales: Fue 13, Des
+Aliado mayor (Ex): los kenku trabajan excepcionalmente
+bien con sus aliados. Cuando sean ayudados en una prueba de
+habilidad o en un ataque por un aliado, o cuando ellos ayudan
+a otro, un kenku recibe o aplica un bonificador +3 a su prueba
+o a su ataque (en lugar del bonificador +2 habitual). No sólo
+eso, un kenku gana un bonificador +4 al ataque contra un
+oponente flanqueado por un aliado (el lugar del bonificador +2
+habitual).
+Kenku
+Imitar (Ex): un kenku puede imitar perfectamente sonidos,
+voces y acentos que le sean familiares. Esta aptitud no le permite
+a un kenku hablar idiomas que normalmente no pueda hablar.
+Para duplicar la voz de un individuo específico, un kenku realiza _
+una prueba de Engañar; un oyente que esté familiarizado cori la
+voz imitada debe realizar con éxito una prueba opuesta de Averiguar intenciones para descubrir que la voz no es la genuina.
+Habilidades: los kenku tienen un bonificador racial +2 a las
+pruebas de Esconderse y Moverse sigilosamente.
+EL KENKU FURTIVO
+Un kenku furtivo utiliza sus habilidades para servir a criaturas
+más poderosas como espía o asesino. En combate, se basa en
+su furtividad, su cooperación y su iniciativa para sobrevivir.
+Además de sus armas, un kenku furtivo lleva su propio juego de
+herramientas de ladrón.
+El kenku pícaro presentado aquí posee las siguientes puntuaciones de característica antes de los ajustes raciales: Fue 10, Des
+Combate
+Un kenku furtivo utiliza sus habilidades de pícaro de manera
+efectiva, prefiriendo trabajar con un aliado para flanquear y realizar ataques furtivos contra un enemigo.
+Ataque furtivo (Ex): si un kenku furtivo ataca a un enemigo
+cuando este es incapaz de defenderse eficazmente contra su
+ataque, puede atacar un punto vital para realizar daño adicional. Básicamente, el ataque de pícaro de un kenku inflige daño
+adicional cada vez que su objetivo no pueda beneficiarse de su
+bonificador de Destreza a la CA (tenga o no bonificador en esa
+característica) o cuando el kenku pícaro pueda flanquear a su
+objetivo. Dicho daño equivale a +1dé en 1:* nivel y aumenta en
+1d6 cada dos niveles de pícaro subsiguientes. Este daño adicional
+no se multiplica cuando el kenku pícaro logra propinar un golpe
+crítico con un ataque furtivo.
+Encontrar trampas (Ex): un kenku furtivo puedo utilizar la
+habilidad de Buscar para localizar trampas cuando la tarea tiene
+una CD mayor de 20 y puede utilizar la habilidad de Inutilizar
+mecanismo para desactivar trampas mágicas.
+LA SOCIEDAD DE LOS KENKU
+Los kenku nacen como los pájaros y habitan en nidos familiares, la mayoría de los cuales se encuentran dentro o cerca de
+grandes ciudades. A la edad de nueve años, un joven adulto
+kenku abandona su nido natal para siempre y se vale por si
+mismo, normalmente juntándose con pequeños grupos de
+kenku de carácter parecido. Los kenku adulto permanecen
+en estos grupos para obtener protección mutua y beneficios.
+Unos pocos se marchan para establecerse solos o se unen a
+otros tipos de criaturas que valoran los servicios que un kenku
+puede proporcionar.
+LOS KENKU COMO PERSONAJES
+Los personajes kenku tienden hacia la neutralidad; aunque la
+mayoría de los kenku son malignos, los kenku neutrales y neutrales buenos también existen. Los kenku prefieren la clase de
+pícaro y a menudo progresan en la clase de prestigio de asesino.
+Los clérigos kenku son raros, pero aquellos que existen normalmente veneran a Vecna, el dios de los secretos.
+Los kenku poseen los siguientes rasgos raciales.
+— Destreza +2, Fuerza —2.

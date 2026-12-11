@@ -1,0 +1,99 @@
+Vínculo animal (Ex): un señor de los animales establece
+'nlazo con los animales de su grupo elegido (ver más adelante).
+'Cana un bonificador de +4a las pruebas de Trato con animales y
+las de empatía salvaje realizadas para influir en animales de su
+grupo escogido. Si ya posee el rasgo de compañero animal, suma
+'sunivel de clase al efectivo de druida para determinar los DG
+adicionales, aptitudes especiales, etc. de su compañero animal.
+Los ocho grupos de animales aquí incluidos, junto con
+ejemplos sacados del Manual de monstruos, son los siguientes:
+Señor de las aves: águila, águila gigante”, cuervo, halcón,
+lechuza, lechuza gigante”.
+Señor de los caballos: caballo (todos), poni, poni de guerra.
+Señor de los felinos: gato, guepardo, león, león terrible,
+kopardo, tigre, tigre terrible.
+Señor de los lobos: lobo, lobo terrible.
+Señor de los ofidios: serpiente constríctor, serpiente constríctorgigante, víbora (todas).
+Señor de los osos: oso negro, oso pardo, oso polar, oso terrible.
+Señor de los primates: mandril, mono, simio, simio terrible.
+Señor de los tiburones: tiburón (todos), tiburón terrible.
+*Incluimos estas criaturas aunque no son del tipo animal.
+Primer tótem: en el 2"nivel, un señor de losanimales obtiene
+unbonificador de +4-a las pruebas realizadas con una habilidad
+enparticular, determinada por su grupo elegido tal y como sigue.
+¡Señor de las aves: Avistar; Señor de los caballos: Saltar; Señor de los
+¡flinos: Moverse sigilosamente; Señor de los lobos: Supervivencia;
+Señor delos ofidios: Escapismo; Señor de los osos: Intimidar; Señor
+delosprimates: Trepar; Señor de los tiburones: Nadar.
+Visión en la penumbra (Ex): a 2? nivel, un señor de los
+Animales gana visión en la penumbra, lo que le permite ver
+el doble de bien que los humanos a la luz de las estrellas, de
+lluna, de una antorcha y demás situaciones en que haya una
+iliminación escasa. Cuando se encuentra en tales condiciones, conserva la capacidad de distinguir colores y detalles.
+Siyatienevisión en la penumbra proporcionada por otra fuente
+[tomosuraza), ésta mejora, permitiéndole verel triple de bien que
+lshumanos en situaciones similares de escasa iluminación.
+Aspecto salvaje (Sb): al llegar a 3:* nivel y superiores, un
+señor de los animales puede adoptar una faceta de los animales
+desugrupo elegido. Asumir un aspecto salvaje es una acción
+típida que no provoca ataques de oportunidad (ver Acciones
+pidas y acciones inmediatas, pág. 137). A menos que se indique
+Ibcontrario, el efecto tiene una duración de 1 minuto por nivel.
+Rede utilizar esta aptitud una vez al día a 3: nivel, más una
+vzadicional diaria por cada tres niveles que obtenga a partir
+del3= (dos veces diarias en el 6. y tres en el 99).
+Cuando un señor de los animales alcanza el 7? nivel, su
+aspecto salvaje se vuelve más poderoso, tal y como se describe
+'másadelante.
+Siun señor de los animales tiene la aptitud forma salvaje,
+puede gastar un uso diario de ésta para asumir suaspecto salvaje
+(la duración es la normal de esta última). De tener ya un ataque
+natural del tipo ganado poresta aptitud, usa la cifra de daño que
+sea mayor mientras ésta esté activa. Si blande un arma mientras su
+aspecto salvaje está en efecto, puede utilizarlos ataques naturales
+obtenidos como armas secundarias naturales si hace servir ésta
+como ataque principal, siempre y cuando continúen disponibles
+(por ejemplo, un señor de los primates no podría utilizar un
+ataque de garra secundario si empuña un arma a dos manos).
+Señor de las aves: a un señor de las aves le crecen alas emplumadas que le permiten volar a su velocidad táctica terrestre
+(maniobrabilidad regular). A 7 nivel, la duración aumenta a
+10 minutos por nivel.
+Señor de los caballos: la velocidad de un señor de los caballos,
+así como la de cualquier caballo sobre el que cabalgue, mejora
+en 10' durante 1 hora por nivel. A 7? nivel, el aumento de
+velocidad mejora en 20".
+Señor de losfelinos: un señor delos felinos obtiene dos ataques
+de garra principales. Cada una inflige 1d4 puntos de daño (o
+1d3 puntos para señores de los felinos Pequeños). Si carga,
+puede atacar con ambas al final de ésta. A 7?nivel, el daño por
+las garras aumenta a 1dó puntos (o 1d4 en caso de Pequeños).
+Señor de los lobos: un señor de los lobos gana la aptitud olfato
+(ver pág. 309 del Manual de monstruos) durante 10 minutos por
+nivel. A 7? nivel, la duración aumenta a 1 hora por nivel.
+Señor de los ofidios: un señor de los ofidios gana un mordisco
+venenoso como ataque natural principal durante 1 asalto por
+nivel. Éste inflige 1d4 puntos de daño (1d3 puntos para señores
+delas serpientes Pequeños). La CD dela salvación de Fortaleza
+por el veneno es de 10 + el nivel de señor de los animales + el
+modificador de Con e inflige daño inicial y secundario de
+1d3 puntos de Constitución. A 7? nivel, el daño por mordisco
+aumenta a 1d6 puntos (o 1d4 en caso de Pequeños) y el inicial
+y el secundario por veneno a 1d4 puntos de Constitución.
+Señor de los osos: un señor de los osos gana dos ataques de
+garra principales. Cada una inflige 1d4 puntos de daño (o 1d3
+puntos para señores de los osos Pequeños). Si impacta a un
+oponente con ataque de garra, puede iniciar una presa como
+una acción gratuita sin provocar ataques de oportunidad. A
+pesar de todo, el señor de lososos todavía debe seguir todas las
+demás reglas normales para presa. A 7? nivel, el daño por las
+garras aumenta a 1d6 puntos (o 1d4 en caso de Pequeños).
+Señor de los primates: un señor de los primates obtiene dos
+ataques de garra principales. Cada una inflige 1d4 puntos
+de daño (o 1d3 puntos para señores de los simios Pequeños).
+Si impacta a un oponente con ambos ataques, le desgarra
+infligiéndole 2d4 puntos de daño adicional (o 2d3 puntos para
+aquellos Pequeños), más 1 1/2 veces su bonificador de Fuerza.
+A 7? nivel, el daño de las garras aumenta a 1d6 puntos (o 1d4
+en caso de Pequeños) y el de desgarramiento a 2d6 (o 244).
+Señor de los tiburones: un señor de los tiburones gana un
+mordisco devastador como ataque natural principal. Éste

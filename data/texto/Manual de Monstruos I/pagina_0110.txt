@@ -1,0 +1,107 @@
+Enano, combatiente de 1." nivel
+Humanoide Mediano (enano)
+dos de golpe: 1d8+2 (6 pg)
+20' con cota de escamas (4 casillas), velocidad base
+16 (+4 cota de escamas, +2 escudo pesado),
+toque 10, desprevenido 16
+e base/Presa: +1/+2
+hacha de guerra enana +3 c/c (1d10+1/x3)
+oarco corto +1 a distancia (1d6/x3)
+aque completo: hacha de guerra enana +3 c/c (1d10+1/x3) o arco
++1 a distancia (1d6/x3)
+pacio/Alcance: 5/5
+ques especiales: rasgos de enano
+Cualidades especiales: rasgos de enano, visión en la oscuridad hasta 60'
+'Salvaciones: Fort +4*, Ref +0*, Vol:1*
+Características: Fue 13, Des 11, Con 14, Int 10, Sab 9, Car 6
+Artesanía (herrería) +2, Artesanía (mampostería) +
+Avistar +2, Escuchar +2, Tasación +2
+Soltura con un arma (hacha de guerra enana)
+montañas templadas (de las profundidades: subter
+Organización: equipo (2-4), escuadra (11-20 más 2 sargentos de 3:
+no combatientes, más 1 sargento de 3." nivel por c
+10 adultos, 5 tenientes de 5* nivel y 3 capitanes de
+Valor de desafío: 1/2
+Te monedas estándar; bienes doble; objetos estándar
+ineamiento: legal bueno (normalmente)
+[de las profundidades: legal neutral o neutral
+(normalmente)]
+: según clase de personaje
+e de nivel: +0
+erefiere; una aptitud natural que tienen muchas oportunidades de poner en
+“práctica y perfeccionar en sus hogares de piedra.
+— Familiaridad con armas: los enanos consideran al hacha de guerra
+“enana y al urgrosh enano (consulta el capítulo 7* del Manual de jugador)
+“como armas marciales en lugar de cómo armas exóticas,
+— Estabilidad: los enanos son excepcionalmente estables cuando están
+de pie, Un enano obtiene un bonificador de +4 a las pruebas de caracterís-
+“tica para resistir el ser embestido o derribado cuando está de pie sobre el
+“suelo (pero no cuando esté trepando, volando, nadando o en cualquier otra
+“situación en la que no esté apoyado firmemente sobre el suelo).
+— Bonificador racial de +2 a los TS contra venenos. “No reflejado en las
+cantidades que figuran en la ficha.
+—Bonificador racial de +2 a los TS de Voluntad contra conjuros y efec-
+“tossortílegos. “No reflejado en las cantidades que figuran en la ficha.
+-—Bonificador racial de +1 a las tiradas de ataque contra orcos (incluyendo
+[semiorcos) y trasgoides (incluyendo grandes trasgos, osgos y trasgos).
+— Bonificador de esquiva +4 contra criaturas del tipo 'Gigante' (tales
+como ogros, trolls y gigantes de las colinas).
+— Bonificador racial de +2 a las pruebas de Tasación en lo referente a
+¿objetos de piedra o metal.
+- —Bonificador racial de +2 a las pruebas de Artesanía en lo referente a
+piedra o metal. $
+— Idiomas automáticos: común, enano. Idiomas adicionales: gigante,
+gnomo, infracomún, orco, térraro, trasgo.
+— Clase predilecta: guerrero.
+ñ combatiente enano que te presentamos aquí posee las puntuaciones de L
+característica siguientes, antes de los ajustes raciales: Fue 13, Des 11, Con
+INSOCIEDAD ENANA
+Los enanos prefieren vivir en ciudades subterráneas que construyen alrede-
+¿dor de sus minas, aunque algunos viven en puestos avanzados de la superficie. Talladas en la piedra sólida, estas ciudades tardan siglos en acabarse,
+Duérgar, combatiente de 1." nivel
+Humanoide Mediano (enano)
+20 20' con cota de mallas (4 casillas), velocidad base 20'
+17 (+4 cota de mallas, +2 escudo pesado), toque 10,
+desprevenido 17
+martillo de guerra +2 c/c (1d8+1/x3) o ballesta ligera +1 a
+orto martillo de guerra +2 c/c (1d8+1/x3) o ballesta ligera +1 a
+aptitudes sortílegas, rasgos de duérgar
+rasgos de duérgar, visión en la oscuridad hasta 60'
+2, Artesanía (herrería) +2, Artesanía (mampostería) +2, Avistar +2,
+Escuchar +3, Moverse sigilosamente-4, Tasación +2
+Dureza
+ráneo) subterráneo
+"nivel equipo (2-4), escuadra (9-16 más 2 sargentos de 3:* nivel y
+ada combatientes, más 1 sargento de 3.* nivel por cada 5 adultos,
+7“ nivel) 3-6 tenientes de 6 nivel y 1-4 capitanes de 92 nivel)
+monedas estándar; bienes doble; objetos estándar
+legal maligno (normalmente)
+según clase de personaje
+pero se mantienen en pie durante eras. La sociedad enana está organizada
+en clanes, con distintas líneas familiares dentro de cada uno. Cada clan está
+dirigido por un gobernante hereditario, normalmente un rey o reina, descendiente directo del fundador del clan. Los enanos son firmemente leales a su
+familia, clan, monarca y gente, considerado como un todo; en los conflictos
+con otras razas, incluso los enanos neutrales tienden a ponerse de parte de su
+gente. Estos vínculos les han ayudado a sobrevivir a generaciones de luchas
+contra las criaturas malignas que viven bajo tierra.
+Una ciudad enana tiene una cantidad de miembros no combatientes
+(normalmente, los jóvenes, ancianos y algunos adultos) igual al 30% de la
+población guerrera. Las mujeres son tan numerosas como los varones, y
+son aceptadas en cualquier grupo social, incluido el de los combatientes.
+Los clanes suelen centrarse en uno o dos tipos de artes, como la herrería, la fabricación de armas y armaduras, la creación de joyas, la ingeniería o
+la mampostería. Para evitar especializarse demasiado, envían a sus jóvenes
+como aprendices a otros clanes, práctica que también ayuda a fomentar
+la unidad. Como esta raza puede vivir mucho tiempo, tales aprendizajes
+pueden durar muchos años, incluso hasta bien entrada la edad adulta.
+La principal deidad enana es Moradin, dios creador de la raza y patrón
+de los herreros y otros hábiles artesanos.
+UBRAZAS
+La información anterior se refiere a los enanos de las colinas, la variedad
+más común. Existen otras subrazas importantes, que se diferencian en lo
+siguiente de sus parientes de las colinas.
+luérgar
+Llamados a veces “enanos grises”, estos seres malignos viven en el inframundo.
+La mayoría de los duérgar son calvos (incluso las mujeres) y visten
+ropas de tonos pardos, diseñadas para confundirse con la piedra. En sus
+guaridas pueden llevar joyas, pero siempre deslustradas. Hacen la guerra a
+los demás enanos, incluso aliándose de vez en cuando con otros habitantes del inframundo.

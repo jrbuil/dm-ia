@@ -1,0 +1,110 @@
+El frente principal de un incendio (el lado a favor del viento) puede
+avanzar más rápido de lo que puede correr un humano (supón120' por asalto para vientos de fuerza moderada). Una vez que una parte del bosque está en llamas, permanece así durante 2d4X<10 minutos antes de morir entre
+cenizas humeantes. Los personajes a los que el incendio forestal pille des- |
+prevenidos puede que descubran que el frente principal del incendio avan-)
+¿za a más velocidad que ellos, atrapándoles cada vez más entre sus garras, |
+¿Dentro de los límites de un incendio forestal, un personaje se enfren- |
+ta a tres peligros: el daño por calor, quedarse atrapado en el fuego y lain-)
+¿halación de humo. A ML)
+Daño por calor: quedarse atrapado dentro de un incendio forestal esin- |
+¿cluso peor que verse expuesto al calor extremo (ver Peligros del calor, pág.
+¿303). Respirar el aire hace que el personaje sufra 1d6 puntos de daño por
+asalto (sin salvación). Además, un personaje debe realizar una salvación de
+Fortaleza cada 5 asaltos (CD 15,+1:por cada prueba previa) o sufrirá 1d4puntos de daño no letal. Si aguanta la respiración puede evitar el daño letal, pe-
+¿ro no el no letal, Los que lleven ropa pesada o algún tipo de armadura sufren
+¿un penalizador 4 a sus TS. Además, los que lleven armadura de metal o en- +
+¿tren en contacto con metal muy caliente sufren los mismos efectos que con | +
+¡un conjuro de calentar metal (ver el Manual del jugador).
+Prenderse fuego; los personajes engullidos por el incendio forestal |
+corren el riesgo de ver como se prenden fuego sus ropas, efectos, etc.
+cuando el frente principal del incendio les rebase, y cada minuto posterior (ver Comenzar a arder”, pág. 304).
+Inhalación de humo: los incendios forestales producen de forma natural una gran cantidad de humo. Un personaje que respire humo denso
+¿deberá realizar una salvación de Fortaleza cada asalto (CD 15, +1 por cada
+¡prueba previa) o pasará ese asalto tosiendo y sin poder respirar. Un per-
+¡sonaje que esté así durante 2 asaltos consecutivos sufre 1dé puntos de da-
+Lño no letal. El humo también oscurece la visión, proporcionando oculta-
+¿ción a los personajes que estén en su interior. _
+TERRENO DE MARJAL aa
+[Existen dos categorías de marjal: los páramos, que son relativamente secos, y los pantanos, que están encharcados, Ambos están rodeados a menudo por lagos (descritos en 'terreno acuático, a continuación) que en realidad es una tercera categoría del terreno encontrado en los marjales. .
+La siguiente tabla describe las características del terreno que se encuen- |
+tra en los marjales. Los porcentajes se refieren al terreno de marjal típico |
+y no representan las posibilidades exactas de que una casilla determinada |
+contenga el elemento de terreno,
+CARACTERÍSTICAS DEL TERRENO DE MARJAL
+———————ategoría de marjal———
+Páramo ; Pantano
+Ciénaga superficial 20% 40%
+Ciénaga profunda 5% 20%
+¿Maleza rala 30% 20%
+Maleza espesa 10% 20%
+Ciénagas: si una casilla forma parte de una ciénaga profunda, tiene
+barro profundo o agua estancada de más o menos 1' de profundidad. Moverse por una casilla con una ciénaga profunda cuesta 2 casillas de movimiento, o los personajes pueden nadar si lo desean. Las criaturas Pequeñas o inferiores deben nadar para moverse a través de una ciénaga
+profunda. En una ciénaga profunda es imposible hacer Piruetas.
+El agua de una ciénaga profunda proporciona cobertura a las criaturas
+Medianas y superiores. Las criaturas Pequeñas obtienen cobertura mejorada (bonificador +8 a la CA, bonificador +4 en las salvaciones de Réfle-
+¿Jos). Las criaturas Medianas o más grandes pueden agacharse como una
+¡acción de movimiento para obtener esta cobertura mejorada, Las criatu-
+Lras.con esta cobertura mejorada sufren un penalizador -10 en los ataques
+q criaturas que no estén bajo el agua.
+Las casillas de ciénaga profunda suelen estar agrupadas y rodeadas por |
+¿un cerco irregular de casillas de ciénaga superficial.
+Tanto las ciénagas profundas como las superficiales aumentan 2 la CD]
+de las pruebas de Moverse sigilosamente.
+-Maleza: los arbustos, juncos y otras hierbas altas de los marjal
+cionan como la maleza en el bosque (ver anteriormente). Una casilla que
+forme parte de una ciénaga no puede tener también maleza. —Y
+Arenas movedizas: las zonas de arenas movedizas presentan una en!
+¿gañosa apariencia sólida (similar a la maleza o la tierra despejada).que'
+¿puede atrapar a los personajes. incautos. A quien se aproxime a una zona
+¿de arenas movedizas a paso normal se le permite una prueba de Supervi-
+¡vencia CD 8 para avistar el peligro antes de pisarlo, pero los personajes
+que corran o carguen no tienen ninguna posibilidad de detectar una cié-
+¿haga oculta antes de meterse en ella. Una zona típica de arenas movedi-|
+zas tiene 20 de diámetro; el impulso de un personaje que cargue o corra]
+le llevará hasta 1d2x5' dentro de las arenas movedizas... O
+Efectos de las arenas movedizas: los personajes que estén sobre arenas movedizas deberán realizar una prueba de Nadar de CD 10 cada asalto simple-/
+mente para mantenerse a flote, o una prueba de Nadar de CD 15 para mo-!
+verse 5' en cualquier dirección que deseen. Si un personaje atrapado falla.
+y£sta prueba por 5.0 más, se hunde bajo la superficie y empieza a ahogarse
+Jen cuanto no pueda aguantar más la respiración (ver la descripción de la ha-;
+¿bilidad Nadar en el Manual del jugador, yAhogarse, pág. 303 de este libro)...
++ Los personajes que estén por debajo de la superficie de una ciénaga!
+pueden nadar de vuelta a la superficie con una prueba de Nadar con éxi- 4
+to (CD 15, +1 porasalto consecutivo que estén bajo la superficie). +,
+Rescate: sacar aun personaje atrapado en unas arenas movedizas puede ser!
+difícil. El rescatador necesita una rama, una media lanza, una cuerda o.una he-:
+rramienta similar que le permita alcanzar a la víctima con un extremo. Después |
+deberá realizar una prueba de Fuerza CD 15 para tirar con éxito de la víctima, y,
+la víctima deberá hacer una prueba de Fuerza de CD 10 para quedarse agarrado, |
+ala rama, palo o cuerda, Si la víctima no logra agaras deberá haceruna pue.
+¿ba de Nadar de CD 15 inmediatamente para mantenerse en la superficie, Si,
+ambas pruebas tienen éxito, la víctima es acercada 5'alazonasegura.
+Setos: comunes en los marjales, los setos son marañas de piedras, ti
+rra y arbustos espinosos.
+Los setos estrechos funcionan como paredes bajas, y cruzarlos « cuesta]
+15' de movimiento. - ñ
+Los setos anchos tienen más de 5' de altura y ocupan casillas enteras |
+Proporcionan cobertura total, igual que una pared. Cuesta 4 casillas de
+movimiento moverse a través de una casilla con un seto ancho; las criaturas que tengan éxito en una prueba de Trepar de CD 10 necesitan sólo
+2 casillas de movimiento para atravesarla.
+TABLA DE ENCUENTROS DE EJEMPLO PARA UN MARJAL
+TEMPLADO (NE 9)
+d% Encuentro A AN NE medio
+01-07 1 hidra de once cabezas 10
+12-15 1 dragón negro joven adulto 9
+16-19 1d4+2 PNJs kóbold, hechiceros de 5* nivel 9
+39-45 1d4+2 PNJs trasgos, pícaros de 5. nivel JM
+54-63 1d4 fuegos fatuos 9
+64-70___1d4 zombis, desgarradores grises 9
+71-81 1 desgarrador gris 3
+82-91 1 sororal de sagas (saga marina, annis, saga cetrina)______ 8
+98-100 1 broza movediza A
+do los pantanos, tienen árboles igual que los bosques, generalmente a
+¡cimados en pequeños grupos. Hay senderos que conducen a través.
+marjales, serpenteando para evitar las zonas cenagosas. Al igual qu
+¿bosques, los senderos permiten el movimiento normal y_no proporcio-|.
+) ¿nan la oc ocultación que proporciona la maleza. Y L
+| _Sigilo y detección en un marjal: en un páramo, la distancia máxima en la
+neusrcica para detectar la presencia cercana de otras criaturas
+puede tener éxito es 6d6X10'. En un pantano, la distancia es de 2d8x10,
+otros elementos: del el terreno de marjal: algunos marjales, ES 3

@@ -1,0 +1,107 @@
+puede moverse a través de casillas ocupadas por enemigos y
+viceversa sin penalizaciones, aunque la plaga provocará ataques
+de oportunidad al hacerlo. Una plaga puede moverse a través de
+grietas o agujeros lo bastante grande como para que los atraviesen las criaturas que la componen.
+Una plaga de criaturas Menudas consiste en unas 300 criaturas no voladoras, o 1.000 voladoras; una de criaturas Diminutas
+estará formada por unas 1.500 criaturas terrestres o 5.000 voladoras, y una plaga de criaturas Minúsculas la compondrán
+unas 10.000 criaturas de cualquier tipo. Las plagas de criaturas
+no voladoras incluyen muchas más de las que podrían caber
+normalmente en un espacio de 10' de lado, debido que están
+apretujadas y por lo generan se arrastran unas por encima de
+otras y de sus presas al atacar. Las plagas más grandes se representan mediante varias plagas individuales (una plaga de 150.000
+ciempiés consistiría en 10 plagas de ciempiés, cada una de las
+cuales ocuparía un espacio de 10' de lado). El área ocupada por
+una plaga grande es totalmente moldeable, aunque por regla
+general la plaga permanecerá en casillas contiguas.
+Rasgos: una plaga no posee partes frontal o posterior diferenciadas, por lo que no será vulnerable a golpes críticos ni
+flanqueos. Una plaga compuesta por criaturas Menudas sufrirá
+la mitad de daño de armas cortantes y perforantes. Una que esté
+formada por criaturas Diminutas o Minúsculas será inmune al
+daño de todas las armas.
+Al reducir a una plaga a O pg se dispersará y desparecerá,
+aunque el daño infligido hasta ese momento no mermará sus
+aptitudes de ataque o resistencia a los ataques. Las plagas nunca
+se quedan grogui o moribundas como resultado del daño
+sufrido. Igualmente, tampoco pueden ser derribadas, apresadas
+o embestidas, ni ellas mismas pueden realizar ningún ataque de
+presa.
+Una plaga es inmune a cualquier conjuro o efecto que afecte a
+una cantidad concreta de criaturas (incluyendo aquellos con un
+solo objetivo, como desintegrar), con la excepción de los efectos
+enajenadores (compulsiones, fantasmagorías, hechizos, pautas
+y efectos de moral) si la plaga posee puntuación de Inteligencia
+y mente colectiva. Los conjuros o efectos que afecten a un área,
+como armas deflagradoras o muchos conjuros de evocación,
+infligirán la mitad más de daño (+50%) a las plagas.
+Las plagas compuestas por criaturas Diminutas o Minúsculas
+pueden verse afectadas por los vientos fuertes, como los creados
+por el conjuro ráfaga de viento. Afin de determinar los efectos del
+viento sobre una plaga, considérala como una criatura del mismo
+tamaño que aquellas que la constituyen (consulta “Los vientos,
+en la página 95 de la GDM). Por ejemplo, una plaga de langostas
+(criaturas Diminutas) puede ser dispersada por un viento severo.
+Los efectos del viento causan 1d6 puntos de daño no letal por
+nivel de conjuro (o DG: de la criatura que lo origine, como por
+ejemplo el torbellino de un elemental de aire). Una plaga que
+quede inconsciente como resultado del daño no letal quedará
+dispersa, y no se volverá a forma hasta que sus pg excedan su
+daño no letal.
+Ataque de enjambre: las criaturas del subtipo plaga no efectúan
+ataques cuerpo a cuerpo normales. En su lugar, infligen daño
+automático a cualquier criatura cuyo espacio estén ocupando al
+final de su movimiento, sin necesidad de una tirada de ataque.
+Los ataques de enjambre no se encuentran supeditados a una
+posibilidad de fallo por cobertura u ocultación. En los apartados Ataque y Ataque completo de su bloque de estadísticas no
+figura ningún bonificador de ataque, sino la palabra “enjambre”.
+La cantidad de daño causado por una plaga depende de sus DG,
+como se indica a continuación:
+DG: Daño base del
+de la plaga ataque de enjambre
+Los ataques de una plaga no son mágicos, salvo que se indique
+específicamente en la descripción de la criatura. Por regla general, una criatura que posea una RD suficiente para reducir el
+daño de un ataque de enjambre a 0, seaincorporal, o posea otras
+aptitudes especiales, podría obtener inmunidad (o al menos,
+resistencia) a los ataques de una plaga. Algunas plagas también
+poseen otros ataques especiales, como absorción de sangre, ácido
+o veneno, además del daño normal infligido.
+Las plagas no amenazan a las criaturas que estén en su casilla,
+por lo que no podrán realizar ataques de oportunidad con su
+ataque de enjambre. Sin embargo, distraen a los enemigos cuyas
+casillas ocupen, tal y como se indica a continuación.
+Distracción (Ex): cualquier criatura viva vulnerable al ataque
+de una plaga, que comience su turno con una plaga en su casilla,
+quedará mareada durante 1 turno; un TS de Fortaleza (CD 10 +
+1/2 de los DG: de la plaga + el modif. de Con de la plaga; la CD
+exacta se indicará en la descripción de la plaga) con éxito negará
+este efecto. Lanzar un conjuro o concentrarse en uno dentro del
+área ocupada por una plaga requiere una prueba de Concentración (CD 20 + nivel del conjuro). Emplear una habilidad que
+requiera paciencia o concentración bajo dichas circunstancias
+requerirá una prueba de Concentración contra CD 20.
+Subtipo reptiliano: estas criaturas son escamosas y, por regla
+general, de sangre fría. El subtipo reptiliano solamente se utiliza
+para describir a un grupo de razas humanoides, no a los animales
+o monstruos que sean reptiles verdaderos.
+Subtipo sangre dracónica: una criatura con el subtipo sangre
+dracónica posee una intensa afinidad con los dragones, lo cual
+significa que cualquier conjuro, efecto, poder o aptitud que afecten a los dragones también la afectarán a ella. El subtipo permite
+a la criatura que lo posea emplear objetos mágicos normalmente
+restringidos a los dragones, así como a coger dotes que tengan
+el subtipo como prerrequisito. Este subtipo de sangre dracónica
+también hace a la criatura que lo posea vulnerable frente a los
+efectos dañinos que afecten a los dragones.
+El subtipo sangre dracónica no confiere el tipo dragón ni
+ningún rasgo asociado a él. Por ejemplo, no concede a la criatura
+presencia pavorosa.
+Los dragones podrán acceder de forma automática a cualquier
+clase, clase de prestigio, nivel de sustitución racial, dote, poder o
+conjuro que requiera el subtipo sangre dracónica. Las criaturas
+aparecidas en este libro que entran dentro del subtipo sangre
+dracónica incluyen a todas las progenies de Tiamat (consulta
+las páginas 131y s.s.). Si una de estas criaturas obtuviese el tipo
+dragón, perdería el subtipo sangre dracónica.
+Subtipo tanar'ri: muchos demonios pertenecen a la raza de
+ajenos malignos como tanarri.
+Rasgos: los tanarri poseen los siguientes rasgos (a menos que
+se indique lo contrario en la descripción de la criatura).
+— Inmunidad a la electricidad y al veneno.
+—RE 10 (electricidad, frío y fuego).

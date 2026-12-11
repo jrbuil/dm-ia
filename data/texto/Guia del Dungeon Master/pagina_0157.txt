@@ -1,0 +1,100 @@
+Un mapa de la Gran caverna sombría es similar al de cualquier dungeon, sólo que se extiende más allá de lo que cabe en el plano Material. Esta caverna es una mezcla de cavernas naturales y pasadizos trabajados con
+elegancia. Las puertas, los corredores y las habitaciones tienen tantas posibilidades de tener trampas como los dungeons más mortales, y se pue-,
+de encontrar casi cualquier monstruo al acecho en su guarida o siguien-¿
+do a los PJs por los pasillos. M
+EL PLANO ELEMENTAL DEL FUEGO ]
+En el plano Elemental del fuego todo está iluminado. El suelo noes más;
+| que un gran revestimiento sin fin de llamas continuas comprimidas, El
+aire ondula con el calor de las tormentas de fuego continuas, y el líquido más común no es el agua sino el magma. Los océanos son de
+lava líquida y las montañas exudan lava líquida. Es
+un crematorio para viajeros poco preparados y un lugar poco confortable incluso
+¿para los aventureros con experiencia.
+El fuego. sobrevive sin combusti-
+¿ble niaire, y los objetos inflamables
+¡que entran en el plano se consu=
+men rápidamente, Parece como”,
+si las llamas elementales se alimentaran las unas a las otras
+para producir continuamente un paisaje ardiente.
+El plano Elemental del
+¡fuego tiene los siguientes
+| rasgos.
+¿+ Predominio de fuego.
+»_ Magia mejorada: los conjuros y las aptitudes
+sortílegas con descriptores de fuego se
+pueden considerar maximizadas y ampliadas (como
+si usaran las dotes Maximizar
+conjuro y Ampliar conjuro, aunque no necesitan un espacio de conjuro de mayor nivel). Los conjuros y
+las aptitudes sortílegas que ya estén maximizadas y am- e
+pliadas no se ven afectadas.
++ Magia obstruida: quedan obstruidos los conjuros y las aptitudes sortílegas que useno creen
+agua (se incluyen las convocaciones de elementales de agua y de ajenos con subtipo de agua, además de todos los conjuros divinos del dominio de
+Agua). El plano
+Ejemplo de lugar en el plano del fuego:
+la ciudad de Oropel
+La ciudad de Oropel está poblada por ifrit muy poderosos y muchos la
+consideran sus capital y su hogar. Los ifrit están por todo el plano Elemental del fuego e incluso los que están más alejados de la ciudad de Oropel tienen un pacto de lealtad y de fidelidad con el gran sultán, que gobierna la ciudad desde su palacio flamígero. Se dice que el sultán es un
+ifriti de gran poder que ha librado grandes hazañas. El sultán recibe el
+consejo de varios nobles elementales. Sus sirvientes más directos, tanto
+en la ciudad como en el plano Material son seis pachás de gran poder. E
+La ciudad está situada en el centro de una semiesfera de oropel de 40
+millas de anchura, que a su vez flota sobre un gran disco de obsidiana
+lagrietada situado en el corazón del plano Elemental del fuego, Hay escalJeras de basalto ardiente y corrientes llameantes de aire que permiten lle-
+| gar hasta la base de las bien defendidas puertas de la ciudad. Las criaturas
+voladoras pueden sobrepasar las murallas, pero los ifrit.mno verán con muy
+buenos ojos.alos intrusos que rehusen presentarse en una de las puertas |
+de la ciudad,
+La ciudad de Oropel es el lugar más conocido del plano Elemental del,
+fuego, y. es el lugar más visitado por los viajeros del plano Material. El ai-;
+re es algo más fresco aquí; no inflige daño (a diferencia de todos los de-|
+más sitios de este plano con predominio de fuego), pero no quiere decir;
+¿que la ciudad de Oropel sea hospitalaria. Cada pared de oropel está al ro-
+¿jo vivo, y el contacto ocasional con las paredes inflige 1d6 puntos de daño
+¿por fuego cada asalto.
+Incluso los adoquines de hierro están al rojo vivo, e infligen 1 punto
+de daño por fuego cada asalto. Sin la ayuda de la magia, los visitantes en,
+¡seguida se retuercen de dolor y arden por las calles, 4
+La ciudad también tiene un rasgo de alineamiento levemente. maligno.)
+Las criaturas buenas que entren en la ciudad de Oropel sufrirán un penalizador de —2 en todas las pruebas basadas en el Carisma, Este alineamiento se debe en parte a la gran cantidad de portales fijos que conducen a,
+los Nueve infiernos de Baator que hay tras las murallas de la ciudad. |
+Es muy común ver diablos en su interior, que
+llegan aquí tanto en misiones de sus
+señores infernales, como para,
+llevar regalos y tributos a la,
+corte del gran sultán.
+Para hacer un mapa de,
+encuentro de la ciudad,
+de Oropel, usa las reglas
+de la sección Aventuras
+urbanas' (Capítulo 3),
+excepto que los edificios,
+tienen la mitad de la altu-!
+ra que tendrían en unaj.
+ciudad del plano Material,
+y la mayoría poseen una;
+plétora de escalinatas,
+cornisas y balcones!
+exteriores. Incluye al-.
+gunos estanques de
+magma (que infligen
+2d6 puntos de daño por
+fuego a los personajes que
+los atraviesan y 20d6
+puntos de daño por fuego alos que estén sumergidos del todo). Algunos
+pedestales y candelabros
+) escupen chorros de llamas cada 1d4 asaltos
+(infligiendo 5d6 puntos de daño por fuego a
+todos los que estén a menos de 20' en el momento de
+iniciativa 0; Reflejos CD 14 reduce a la mitad). _
+En el centro de la ciudad es donde están las torres más altas y las.
+grandes fuentes de llamas. Aquí es donde está el Palacio llameante del
+Gran sultán de todos los ifrit y en él está el Trono de carbón desde donde gobierna. Se dice que en su interior hay maravillas increíbles e incontables tesoros. Cualquier invitado no deseado que intente llevarse
+una sola moneda o cualquier baratija del tesoro del sultán encontrará
+una muerte segura.
+mental del fuego
+'NCUENTROS EN EL PLANO ELEMENTAL DEL FUEGO (NE 10) |
+d% Encuentro NE medio |
+16-40 1 elemental de fuego anciano EA! +
+41-60 1d4+2 salamandras medias 10 4
+61-75] salamandra noble E 10
+76-90 1 elemental de fuego mayor 9
+197-100 1 elemental de fuego Enorme 7

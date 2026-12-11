@@ -1,0 +1,93 @@
+ante las criaturas del plano Material, siempre y cuando éstas no lleven
+encima una cantidad importante de metales preciosos y minerales de
+los que los xorn se alimentan, y que pueden oler hasta a 20' de distancia.
+Pueden ser muy agresivos cuando buscan comida, especialmente en el
+plano Material, donde el sustento resulta más difícil de encontrar que en
+suplano natal.
+Su modalidad de ataque preferida es esperar bajo una superficie de
+¡piedra hasta que los enemigos se ponen a su alcance, momento en que
+lemergen de repente. Los grupos de xorn suelen enviar a uno de los suyos
+ala superficie a hacer un trato para obtener comida mientras los demás
+¡se sitúan para realizar un ataque por sorpresa.
+| Atravesar tierra (Ex): los xorn pueden deslizarse a través de la roca, la
+tierra y casi cualquier otro suelo (exceptuando el metálico) tan fácilmente
+como los peces nadan en el agua. Al excavar, no dejan tras de sí ningún
+túnel ni agujero, ni crea la más mínima perturbación en la superficie ni
+ningún otro signo de su presencia. Si se lanza un conjuro de remover tierra
+en un lugar en el que esté excavando un xorn, el efecto hará retroceder
+30'a la criatura, dejándola aturdida durante 1 asalto, a no ser que tenga
+éxito en una salvación de Fortaleza de CD 15.
+¡Visión periférica (Ex): los ojos simétricamente dispuestos de un xorn
+le permiten mirar en odas direcciones, lo que le proporciona un bonificador racial de +4 a sus pruebas de Avistar y Buscar. Un xorn no puede ser
+flanqueado.
+A Óóu
+¡Bestia mágica Enorme
+Iniciativa: +6
+Velocidad: 20' (4 casillas), Vl 60' (regular)
+¡CA: 18 (2 tamaño, +2 Des, +8 natural), toque 10, desprevenido 16
+¡Ataque base/Presa: +12/+25
+Ataque: mordisco +15 (2d8+5) o lanza sónica +12 toque a distancia (6d6)
+¡Ataque completo: mordisco +15 (2d8+5) y 2 garras +13 c/c (1d6+2) o
+lanza sónica +12 toque a distancia (6d6)
+Espacio/Alcance: 15'/10'
+Ataques especiales: explosión, lanza sónica
+Cualidades especiales: inmunidades, vista ciega
+hasta a 120', vulnerabilidad al sonido
+Salvaciones: Fort +11, Ref +10, Vol +5
+Características: Fue 20, Des 14, Con 17, Int  ,.
+Habilidades: Escuchar +12, Moverse y
+sigilosamente +10 >
+Dotes: Aguante, Ataque en vuelo, Ataque múltiple, Engarro, Iniciativa
+mejorada
+Entorno: montañas templadas
+Organización: solitario o nidada (2-4)
+Valor de desafío: 9
+Tesoro: ninguno
+Alineamiento: neutral (a menudo)
+Ayance: 13-16 DG (Enorme); 17-36 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura parece un reptil volador de color verde amarillento sin ojos,
+con alas carnosas, una cola larga y una gran aleta en su espalda. Un único
+cuerno sobresale de su cabeza de cocodrilo.
+El yrzak, un extraño depredador de los yermos desolados, aterroriza a la
+región en la que habita como si se tratara de un dragón siempre hambriento.
+Esta criatura es ciega y percibe el sonido y el movimiento por medio
+de un órgano especial situado en su larga lengua. Un solo cuerno sobresale de su cabeza de cocodrilo, emitiendo poderosos rayos de sonido concentrado. La criatura es de color verde amarillento, con las alas y la aleta
+más amarillas y la cabeza y el cuerpo más verdes. Sus dientes también son
+de color amarillo.
+Los yrzak son taimados y astutos. Son omnívoros, pero prefieren
+comer carne. Sitúan sus nidos en sus elevadas y aisladas guaridas de montaña, y pueden viajar durante días en busca de comida, volviendo sólo de
+vez en cuando. A veces se les puede ver descendiendo en picado más de
+100' de altura, intentando captar el rastro de alguna presa.
+Un yrzak mide unos 20' de largo, con una envergadura de alas de 40' y
+pesa aproximadamente 5.000 lb.
+A pesar de su inteligencia, los yrzak no hablan.
+COMBATE
+El yrzak prefiere atacar desde el aire, “bombardeando” el terreno con
+sus ataques sónicos o agarrando y dejando caer a sus presas y finalmente aterrizando para devorar los restos machacados.
+Explosión (Sb): el yrzak puede disparar su lanza sónica contra el
+suelo, una roca grande, una pared de piedra, etc., para generar una
+5 _ explosión de fragmentos pétreos. Este ataque inflige 2d6 puntos
+» A de daño perforante a todo el que esté en un radio de 10' del
+centro del efecto.
+Esto cuenta como un uso de la lanza sónica y, por tanto,
+sólo puede emplearse 1 vez cada 2 asaltos, y nunca en el
+asalto siguiente a haber atacado con la lanza
+A a, Sónica.
+2 a Inmunidades: los yrzak
+A son inmunes a los ataques
+de mirada, efectos visuales,
+ilusiones y demás formas
+de ataque que dependan
+de la vista.
+Lanza sónica (Sb): 1 vez
+cada 2 asaltos, el yrzak puede
+concentrar energía sónica en
+forma de un rayo de 60' de
+5 largo. Esto es un ataque de
+== toque a distancia que
+inflige 6dé puntos de daño a
+un solo objetivo.
+Vista ciega (Ex): el yrzak
+puede averiguar la posición de
+todos los enemigos en un radio de 120', considerándose ciego más allá de esa distancia. Estas criaturas son invulnerables

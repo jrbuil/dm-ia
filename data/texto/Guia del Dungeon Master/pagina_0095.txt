@@ -1,0 +1,106 @@
+TABLA 3-23; TIEMPO ATMOSFÉRICO ALEATORIO
+d% Tiempo atmosférico Clima frío
+01-70 Normal Frío, calma
+71-80 Revuelto Ola de calor (01-30) u ola de frío (31-
+81-90 Inclemente Precipitación (nieve)
+91-99 Tormenta Tormenta de nieve
+100 Tormenta de gran potencia Ventisca
+1 El clima templado incluye bosques, colinas, llanuras, marjales, montañas y zo
+2El invierno es frío, el verano es cálido, la primavera y el otoño son moderados.
+3 Sólo en invierno; de otro modo, considéralo una tormenta eléctrica (01-75).0 |
+4 Sólo.en invierno; de otro modo, considéralo un huracán (01-50) o un tornado
+Precipitaciones: tira un d% para ver si la precipitación es niebla (01-30), lluvia/nieve (31-90) o aguanieve/granizo (91-00). La nieve y el aguanieve sólo se
+producen cuando la temperatura está por debajo de los 30 “EF [=1 %C], La mayoría de las precipitaciones duran 2d4 horas. Por su parte, el granizo dura sólo
+¿1d20 minutos aunque normalmente va acompañado de 1d4 horas de lluvia.
+Tormenta (tormenta de arena/tormenta de nieve/tormenta eléctrica): los vien-/.
+¡tos.son severos (de 30.a.50 millas/h) y la visibilidad se reduce en 3/4. Las tor- 1.
+¿mentas duran 2d4-1 horas. Ver Tormentas a continuación, para más detalles, |
+a 10 C] menos durante la noche.
+Ventoso: las velocidades de los vientos van de moderadas a fuertes (de
+10 a 30 millas/h); consulta la tabla 3-24.
+Lluvia, nieve, aguanieve y granizo
+¿El mal tiempo frecuentemente ralentiza o detiene el viaje y hace virtual-
+| mente imposible navegar de un punto a otro, Las lluvias torrenciales y las
+¡ventiscas oscurecen la visión tan eficazmente como una niebla densa.
+| — La mayoría de precipitaciones son en forma de lluvia, pero.en condi-
+¡ciones de mucho frío pueden ser de nieve, aguanieve o granizo. Todos los
+¡tipos de precipitaciones van seguidos de un instante de frío en el que la
+¡temperatura desciende desde por encima del punto de congelación has-
+¡ta 30%F (19C) o menos (ver “Peligros del frío, pág. 304).
+Lluvia: la lluvia reduce la visibilidad a la mitad de la distancia, provocando un penalizador —4 a las pruebas de Avistar y Buscar. Tiene el mismo efecto sobre llamas, ataques con armas.a distancia y pruebas de Escuchar que el viento severo (consulta la página siguiente).
+Nevada: mientras cae, la nieve tiene los mismos efectos en la. visibili- |. |
+dad, los ataques con armasa distancia y pruebas de habilidad que la lhsial
+y cuesta 2 casillas de moyimiento entrar en una zona cubierta de nieve.
+Un día de nevada deja 1d6” de nieve en el suelo,
+Nevada fuerte: la nevada fuerte tiene los mismos efectos que la nevada normal, pero también restringe la visibilidad como la niebla (ver Niebla, más adelante). Un día de nevada fuerte deja 1d4' de nieve en el suelo, y. cuesta 4 casillas
+de movimiento. entrar en una casilla donde haya nevado fuerte. Las nevadas
+fuertes acompañadas por vientos fuertes o severos puede dar lugar a ventis-
+¿queros de 1d4x5' de profundidad, sobre todo alrededor de objetos lo bastante
+| grandes para desviar el viento (una cabaña o una tienda grande, por ejemplo).
+¡¿—Hay.un 10% de posibilidades de que una nevada fuerte vaya acompa-
+¿ada de rayos (ver Tormenta eléctrica, a continuación).
+Aguanieve: esencialmente es lluvia helada. El aguanieve tiene el mismo efecto que la lluvia mientras cae (excepto que la probabilidad de apagar llamas protegidas es del 75%).y.el mismo efecto que la nieve una vez
+aposentada sobre el suelo, -
+Granizo: el granizo no reduce la visibilidad, pero el sonido del granizo
+al caer hace que las pruebas de Escuchar sean más difíciles (4). A veces
+(probabilidad del 5%), el granizo puede ser lo suficientemente grande como para producir 1 punto de daño letal (por tormenta) atodo aquello que
+¿se halle al raso. Una vez aposentado sobre el suelo, el granizo produce el
+¡mismo efecto en el movimiento que la nieve,
+Tormentas
+| Los efectos combinados de las precipitaciones (0 el polvo) y el viento que
+acompaña a todas las tormentas reducen la visibilidad en 3/4, confiriendo
+un penalizador -8 a todas las pruebas de Avistar, Buscar y Escuchar. Las tor- |
+mentas imposibilitan los ataques con armas a distancia, excepto las de ase- 1
+Clima templado! Desierto
+Lo normal para la estación? Caluroso, calmado
+00) Ola de calor (01-50) u ola de frío (51-100) Caluroso, ventoso
+Precipitación (lo normal para la estación) Caluroso, ventoso
+Tormenta eléctrica, tormenta de nieve? Tormenta de arena
+Vendaval, ventisca*, huracán, tornado Aguacero
+nas acuáticas cálidas.
+Las regiones de marjales son siempre más templadas en invierno. Y
+dio, que sufren un penalizador +4 al ataque. Automáticamente apagan velas,
+antorchas y llamas desprotegidas similares, provocan que las llamas protegi/
+das (como las de las linternas) oscilen, y hay un 50% de probabilidades de:
+que las apaguen. Consulta la tabla 3-24: efectos del viento, en la pág, 95, pa.
+¿ta conocer posibles efectos en criaturas que se hallen al raso y sin cobijo du-
+Lrante una tormenta, Las tormentas se podrían dividir en tres tipos: j
+-+—Tormenta de polvo (VD 3); estas tormentas del desierto difieren del resto en,,
+4que no hay precipitaciones. En su lugar, la tormenta de polvo arrastra finos
+granos de arena que enturbian la visión, atenúan las llamas desprotegidas e,
+incluso pueden sofocar las protegidas (50% de probabilidades). La mayoría,
+de las tormentas de polvo van acompañadas de vientos severos y dejan tras |
+de sí un manto de 1d6” de arena. No obstante, hay una probabilidad del 10%.
+de una gran tormenta de polvo acompañada por vientos con la magnitud de
+un vendaval (consulta esa sección y la tabla 3-17; efectos. del viento). Estas.
+tormentas de polyo mayores causan 1d3 puntos de daño no letal cada asalto!
+a cualquiera sorprendido en el exterior y sin refugio; también llevan: sans
+¿go el peligro de acabar asfixiado (consulta las “Reglas de ahogarse, en la pág.
+304; a diferencia delo allí mencionado, los personajes iaa una;
+protección similar no. comenzarán a asfixiarse hasta un número de asaltos
+equivalente a 10 yeces su puntuación de Constitución). Las tormentas de
+polvo mayores dejan 2d3-1” de fina arena tras de sí. ene el
+Tormenta de nieve: además del viento y las precipitaciones comunes a.
+otras tormentas, las de nieve dejan tras de sí 1d6” de nieve en el suelo.
+Tormenta eléctrica: además del viento y las precipitaciones (normalmente lluvia, aunque en ocasiones también granizo), las tormentas eléctricas van acompañadas de rayos, que pueden suponer un peligro para los
+personajes que no estén a cubierto (especialmente aquellos con armadu-
+¿ra metálica). Como regla general, supón un rayo por minuto durante una
+¿hora en el centro de la tormenta. Cada rayo causa 1d10 dados de ocho de
+daño por electricidad, Una de cada diez tormentas eléctricas va acompañada de un tornado (consulta.más adelante).
+Tormentas de gran potencia: los vientos a gran velocidad y las precipitaciones torrenciales reducen la visibilidad a cero, lo que hace imposibles las tiradas de Avistar y Buscar, todos los ataques con armas a distancia y las pruebas
+de Escuchar, Las llamas no protegidas se apagan automáticamente, e incluso
+las protegidas. se apagan con una probabilidad del 75%. Las criaturas sorprendidas en la zona pueden realizar una salvación de Fortaleza (CD 20) o hacer
+frente alos siguientes efectos dependiendo de su tamaño (ver tabla 3-24). Estas tormentas se dividen en los cuatro tipos que vienen a continuación:
+Vendaval; vayan.o.no acompañados de algún tipo de precipitación, los
+vendavales pueden causar un daño considerable, simplemente por la
+fuerza de sus vientos,
+“Ventisca: la combinación de vientos a gran velocidad, fuertes nevadas (generalmente 1d3') y un frío intenso (consulta Peligros del frío, en la pág. 304) ha-.
+cen que las ventiscas sean muy peligrosas para quienes no vayan preparados.
+Huracán: además de los vientos a velocidades realmente altas y una in-!
+tensa lluvia, los huracanes yan acompañados de inundaciones. ce
+93). La mayoría de las aventuras son imposibles en esas condiciones.
++ Tornado: una de cada diez tormentas eléctricas va copada
+tordo A LS z A
+Niebla
+¡Sea en forma de nubes bajas o de bruma levantándose desde el nivel del
+|suelo, la niebla impide toda visibilidad (incluyendo la visión en la oscuridad) más allá de 5, Las criaturas que se hallen a 5' gozan de ocultación (los

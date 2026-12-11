@@ -1,0 +1,106 @@
+Un demonio jurapenado puede intensificar esos sust
+dirigiéndolos como una acción gratuita contra un objetivo ¿
+menos que pueda entenderlo. Cada asalto puede cambiar de
+tivo a voluntad (esto también es una acción gratuita, aunc
+. víctima anterior podría sufrir efectos duraderos de los sus
+de pérdida, como se explica más abajo). Estos susurros inte
+cados tienen efectos distintos, dependiendo de los caprich:
+demonio jurapenado y de sus tácticas.
+Cualquier criatura que haya sucumbido tanto al aura d
+dida como a la aptitud de leer mentes recibe una penalizació
+cional de -2 a cualquier TS para resistir los susurros del den
+jurapenado.
+Dolor futuro: el demonio jurapenado susurra acerca
+de las pérdidas que están por llegar y de la futilidad de
+resistirse contra estas pérdidas inevitables. La criatura objetivo queda aturdida 2 asaltos (Voluntad
+CD 24 niega). Este es un efecto de miedo.
+Gran vacío: un
+demonio jurapenado susurra
+acerca de las grandes pérdidas de la historia;
+genocidios y crímenes en masa,
+grandes tragedias y sacrificios que
+no ayudaron a un bien mayor. La
+criatura queda confusa durante 5 asaltos
+(Voluntad CD 24 niega)
+Pérdidas pasadas: un demonio jurapenado
+describe las pérdidas del pasado de la criatura:
+objetivo, tanto reales como imaginarias. La cria-*
+tura queda atontada durante 3 asaltos mientras
+contempla todas las pérdidas de su vida (Volun- |
+tad CD 24 niega).
+Susurros de pérdida es una aptitud >,
+enajenadora que sólo funciona contra
+criaturas que posean una Inteligencia de 3 o
+mayor. La criatura que tenga éxito en un TS
+contra los susurros de pérdida es inmune a
+este efecto, pero no a otros efectos, durante
+24 horas. Nivel de lanzador 20”. La CD de la ¿
+salvación se basa en el Carisma. BAN
+Leer la mente (Sb): una vez por asalto, *
+como acción gratuita, un demonio jurapenado puede
+leer la mente de un oponente (Voluntad CD 24 niega).
+Esta aptitud funciona exactamente como el conjuro  /
+= detectar pensamientos (nivel de lanzador 20), excepto
+que el efecto es inmediato. Un oponente que falle este
+TS y que también haya sucumbido ante el aura de pérdi
+demonio jurapenado tiene más probabilidades de caer ar
+susurros de pérdida (ver arriba).
+La criatura que tenga éxito en el TS es inmune a la aptit
+leer la mente del demonio jurapenado durante las próxin
+horas. La CD de la salvación se basa en el Carisma.
+Voluntad resistente (Ex): los demonios jurapenados,
+unos maestros en la manipulación mental, son especial:
+resistentes contra aptitudes similares. Tienen un bonif
+racial +4 a los TS contra aptitudes y conjuros enajenadores
+Telepatía (Sb): los demonios jurapenados pueden co
+carse telepáticamente con cualquier criatura a menos de 10
+tenga un idioma.
+IrToOS, Habilidades: un demonio jurapenado posee un bonificador
+160'0 racial +8 a las pruebas de Esconderse, Moverse sigilosamente y
+obje- Supervivencia.
+pue la _.
+urros TACTICAS ASALTO POR ASALTO
+nsifi- Un demonio jurapenado comienza un encuentro escondido
+s del (utilizando invisibilidad e indetectabilidad), espiando a sus posibles
+oponentes y utilizando sus aptitudes de leer la mente y detectar
+e pér- magia para estimar sus poderes y sus intenciones. Una vez que
+n adi- piensa que su aura de pérdida y sus aptitudes enajenadoras tienen
+10nio una opción, se teleporta en medio de sus enemigos.
+Asalto 1: disipar magia mayor sobre el objetivo que tenga
+más auras mágicas (detectado mediante su aptitud sortílega
+detectar magia).
+Asalto 2: bruma mental contra sus enemigos para
+debilitar sus TS de Voluntad.
+Asalto 3: debilidad mental sobre un lanzador de
+conjuros.
+Asalto 4: teleportar mayor lo más cerca posible
+de los enemigos, exponiéndolos a su aura
+de pérdida. Utiliza susurros de pérdida contra el enemigo que pueda
+ser más peligroso.
+Asalto 5: utiliza azote sacrílego
+o realiza un ataque completo.
+Continua con sus susurros de
+pérdida.
+LOS DEMONIOS
+JURAPENADOS EN
+EBERRON
+Los demonios jurapenados se
+alimentan de la desesperación
+que impregna las tierras devastadas por la Última guerra. Las
+naciones que han sufrido las
+mayores pérdidas, como Aundair, Thrane, Karrath, Breland
+y las tierras Enlutadas (anteriormente Cyre), son excelentes
+hogares para estos demonios. También son atraídos hacia ciudades como
+Sharn, donde se han reunido muchos refugia-
+Demonio jurapenado dos de la posguerra.
+ta del LOS DEMONIOS JURAPENADOS EN
+te los FAERUN
+Faerún ha tenido abundantes guerras y los demonios jurapeudde nados son atraídos hacia lugares donde persiste el dolor de la
+1as 24 guerra. A menudo acechan en templos derruidos dedicados
+a los dioses muertos como Myrkul y Bhaal, alimentándose
+alser de la desesperación de los clérigos abandonados. También se
+mente esconden entre las masas, nutriéndose con la angustia de los
+icador  zhayinos, rashemíes, cormyrianos, sembianos y otras gentes
+: que han perdido a sus seres amados ante la horda teigana y otros
+muni- invasores similares.
+0 que

@@ -1,0 +1,128 @@
+TasLa 3-2: DOTES
+Dotes generales Prerrequisitos
+Aprovechado Des 15, Reflejos de combate
+Ataque en salto Saltar 8 rangos, Ataque poderoso
+Braquiación Saltar 4 rangos, Trepar 4 rangos
+Caballero ascético Castigar al mal,
+impacto sin arma mejorado
+Canción persistente Música de bardo
+Cazador ascético Enemigo predilecto,
+Impacto sin arma mejorado
+Concentración Concentración 15 rangos
+extraordinaria
+Conjuro camuflado Interpretar 9 rangos, música de bardo
+Conocimiento oscuro Música de bardo o conocimiento
+Distracción mejorada? — Engañar 4 rangos
+Escuchar lo invisible Escuchar 5 rangos, Lucha a ciegas
+Experto táctico Des 13, Reflejos de combate,
+ataque base +2
+Fuerza de personalidad Car 13
+Golpe hábil Int 13, Avistar 10 rangos,
+Pericia en combate, ataque furtivo
+Golpe mortal Iniciativa mejorada, ataque base +2
+Hombre de mundo Int 13
+Impacto arrasador Capacidad para lanzar conjuros arcanos
+o divinos de nivel 37, ataque furtivo
+Impacto asombroso Ataque base +6, ataque furtivo
+Impacto doble? Combate con dos armas,
+Combate con dos armas mejorado
+Inquisidor devoto Ataque furtivo, castigar al mal
+Intérprete devoto Ataque furtivo, música de bardo
+Intérprete versátil Interpretar 5 rangos
+Intuición de combate? — Averiguar intenciones 4 rangos,
+ataque base +5
+Lanzamiento brutal” _
+Lanzamiento poderoso! Fue 13, Ataque poderoso,
+Lanzamiento brutal
+Lanzamiento de conjurosConcentración 3 rangos
+en movimiento.
+Lanzarse para cubrirse — Salvación base de Reflejos +4
+Lucha con dos armas Fue 13, Combate con dos armas
+desmesuradas*
+Mago ascético Impacto sin arma mejorado,
+lanzamiento de conjuros arcanos
+espontáneos de nivel 22
+Música adicional Música de bardo
+Natación mejorada Nadar 6 rangos
+Observador rápido Avistar 5 rangos, Escuchar 5 rangos
+Oído verde Interpretar 10 rangos, música de bardo
+Pícaro ascético Ataque furtivo,
+impacto sin arma mejorado
+Precisión de conjuros Conocimiento de conjuros 15 rangos
+extraordinaria
+Provocador* Car 13, ataque base +1
+Rastreador devoto Rastrear, castigar al mal, empatía salva
+Reflejos intuitivos -
+Sentido del peligro Iniciativa mejorada
+Subsónico Interpretar 10 rangos, música de bardo
+Tasar objeto mágico Conoc. de conjuros 5 rangos, Saber
+(arcano) 5 rangos, Tasación 5 rangos
+Trampero táctil =
+Vínculo natural Compañero animal
+Vuelo mejorado Aptitud de volar
+Beneficio
+Bonif. de +4 a las tiradas de ataque de los ataques de oportunidad
+Doblas el daño por Ataque poderoso en una carga con éxito
+Mueves por los árboles a la velocidad terrestre normal
+Los niveles de monje y paladín se suman para el daño de impacto
+sin arma y castigar al mal
+Aumentas la duración de tus efectos de música de bardo
+Los niveles de monje y explorador se suman para el daño de
+impacto sin arma, el bonificador de enemigo predilecto mejora la
+CD de aturdimiento
+Te concentras en un conjuro como una acción de movimiento o
+una rápida
+Lanzas conjuros disimuladamente como parte de una interpretación
+Ganas un +4 a las pruebas conocimiento de bardo o conocimiento
+Usas Engañar para crear una distracción, y luego Esconderse como
+una acción de movimiento
+Determinas la posición de un objetivo por el sonido, en vez por de
+la vista
+Todos los aliados ganan un bonificador de +2 al ataque y al daño
+durante un asalto contra un objetivo al que hayas impactado con
+un ataque de oportunidad
+Sumas el modif. de Car, en vez del de Sab, a las TS de Voluntad
+ignoras la armadura, natural o no
+Golpe de gracia como una acción estándar
+Usas cualquier habilidad, incluso las “sólo entrenadas”
+Empleas un uso de conjuro para ganar bonificadores al ataque yal
+daño contra constructos o muertos vin
+Limitas al objetivo a una sola acción durante 1 asalto
+Átacas una vez con cada mano como una acción estándar
+Usas castigar al mal y ataque furtivo para atontar a un enemigo
+Los niveles de paladín y bardo se apilan para castigar al mal y
+música de bardo
+Tratas una serie de habilidades de Interpretar como si tuvieran los
+mismos rangos que en la que tengas más
++1 al ataque contra oponente con el que estuvieras enzarzado en el
+asalto anterior
+Usas Fue en vez de Des para las tiradas de ataque con armas arrojadi
+Ataque poderoso con armas arrojadizas
+Lanzas un conjuro y te mueves al mismo tiempo
+Tiras de nuevo un TS de Reflejos fallido, pero acabas tumbado
+Tratas un arma a una mano en la mano torpe como si fuera ligera
+Los niveles de monje y hechicero se apilan para bonificador a la CA
+(basado en Car), sacrificas conjuro para obtener bonificador
+impacto sin arma
+Ganas inmediatamente 5 puntos de habilidad
+Ganas cuatro usos adicionales al día de música de bardo
+Doblas tu velocidad nadando
+Avistar y Escuchar como acciones gratuitas, +2 a las pruebas de iniciativa
+Afecta a plantas con tu aptitud de música de bardo
+Los niveles de monje y pícaro se apilan para el daño de ataque
+furtivo, el ataque furtivo sin arma gana CD de aturdimiento mejorada
+Excluyes a una criatura del área de un conjuro
+El objetivo sólo te ataca a ti
+e Una montura especial se convierte en compañero animal, y los
+niveles de paladín y explorador se apilan para castigar al mal y
+empatía salvaje
+Sumas el modif. de Int, en vez del de Des, a las TS de Reflejos
+Tiras de nuevo iniciativa una vez al día
+Produces efectos de música de bardo muy suavemente
+Usas Tasación para determinar las propiedades de un objeto
+mágico
+Sumas el modificador de Des, en vez del de Int, a las pruebas de
+Buscar e Inutilizar mecanismo
+Sumas +3 al nivel de druida efectivo al determinar las aptitudes del
+compañero animal
+La maniobrabilidad de vuelo mejora en un nivel

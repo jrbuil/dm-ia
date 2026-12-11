@@ -1,0 +1,108 @@
+todas las criaturas que se encuentren a menos de 10' de cualquiera
+de los dos escarabajos. Tres escarabajos a 5 o menos utilizando
+esta actitud, generan un temblor que afecta a todas las criaturas a
+menos de 15' de cualquiera de los escarabajos de difuntos.
++ Lascriaturas con estabilidad o que sean consideradas estables
+contra los intentos de derribo, reciben un bonificador a su TS
+de Reflejos como si hubieran sido derribadas (de esta manera,
+un enano recibiría un bonificador +4 en su TS para resistir ser
+derribado). La CD de la salvación se basa en la Fuerza.
+Campanada sónica (Sb): una vez al día, un escarabajo de
+difuntos puede emitir un cono de energía sónica desde la campana quitinosa que se encuentra encima de su cabeza. El cono
+tiene 30' de largo y se activa como una acción estándar. Las criaturas dentro del cono sufren 10d6 puntos de daño sónico (Reflejos
+CD 22 mitad). Un escarabajo de difuntos es inmune a su propio
+ataque de campanada sónica y a los de otros escarabajos de difuntos. Los escarabajos de difuntos que atacan en grupo utilizan esta
+actitud instintivamente para curar a sus compañeros una vez que
+varios de ellos han recibido daño (consulta curación sónica, más
+abajo). La CD de la salvación se basa en la Constitución.
+Pisotear (Ex): Reflejos mitad CD 24. La CD de la salvación se
+basa en la Fuerza.
+Curación sónica (Sb): por cada 5 puntos de daño que haría
+un ataque sónico contra un escarabajo de difuntos, la criatura
+cura 1 punto de daño que haya sufrido, en lugar de recibir el daño
+sónico. Si un escarabajo de difuntos recibe más curación que el
+máximo de sus puntos de golpe, los puntos de golpe adicionales
+se pierden (la criatura no gana puntos de golpe temporales por
+exponerse al daño sónico). Un escarabajo de difuntos no recibe
+TS contra ataques que hagan daño sónico.
+Habilidades: los escarabajos sónicos tienen un bonificador
+racial +8 a las pruebas de Avistar, Escuchar y Equilibrio.
+ESCARABAJO DE DIFUNTOS MENOR
+Sabandija Grande
+Iniciativa: +1
+Velocidad: 40' (10 casillas); Ec 10'
+CA: 20 (Destreza +1, natural +9), toque 11, desprevenido 19
+Ataque base/Presa: +4/+8
+Ataque completo: 2 garras +8 c/c (1d10+4) y mordisco +6 c/c
+Frente/Alcance: 5/5
+Ataques especiales: chillido, desgarrar 2d10+6, estremecer la
+tierra, pisotear 2d8+6
+Cualidades especiales: curación sónica, inmunidad al sonido,
+olfato, rasgos de sabandija, visión en la oscuridad 60'
+Tiros de salvación: Fort +9, Ref +3, Vol +2
+Características: Fue 18, Des 12, Con 18, Int-, Sab 11, Car 11
+Habilidades: Avistar +6, Escuchar +6, Equilibrio +5, Saltar +8
+Dotes: Alerta”, Ataque múltiple*, Ataque natural mejorado
+(garra)?
+Entorno: subterráneo
+Organización: solitario o colonia (12-24 más 3-12 escarabajos
+de difuntos)
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+[o o— )JPJPJPunmn
+Los escarabajos de difuntos menores son el equivalente a los
+obreros en una colonia de escarabajos. Se encargan de buscar
+comida, construir y expandir la colonia y sirven como primera
+línea de defensa si la colonia es atacada. Aunque no son tan
+potentes como los escarabajos de difuntos normales, en grupos,
+estos obreros pueden ser igual de mortales. Un escarabajo de
+difuntos menor mide de 4 a 5' de largo y pesa 180-200 lb.
+Combate
+Al igual que sus parientes mayores, los escarabajos de difuntos
+menores buscan atacar en grupo, utilizando su actitud de estremecer la tierra y sus chillidos sónicos para dañar a sus enemigos +
+y curarse unos a otros. Una diferencia clave en la estrategia
+cuando los escarabajos de difuntos menores y los escarabajos
+de difuntos normales combaten juntos, parece ser que es una
+táctica instintiva. Los escarabajos de difuntos menores atacan
+en línea como unidad, mientras que los escarabajos de difuntos
+normales se reúnen juntos detrás de sus parientes menores. De
+esta manera, el ataque de campanada sónica de un escarabajo de
+difuntos normal afecta a más escarabajos menores en su radio
+de acción. Debido a su actitud de curación sónica, la cual es más
+potente que la que posean los especimenes mayores, un escarabajo de difuntos menor es capaz de luchar mucho más tiempo de
+lo esperado. Combinado con sus propios chillidos, los escarabajos de difuntos menores parecen más resistentes, si es que no lo
+son en realidad, que sus parientes mayores.
+Desgarro (Ex): si un escarabajo de difuntos menor impacta
+con sus dos ataques de garra, desgarra la carne de su oponente.
+Este ataque inflige automáticamente 2d10+6 puntos de daño
+adicional.
+Chillido (Sb): una vez por día, un escarabajo de difuntos
+menor puede emitir un cono de energía sónica desde la campana quitinosa que se encuentra encima de su cabeza, igual que
+un escarabajo de difuntos normal. Sin embargo, el cono del
+escarabajo de difuntos menor tiene 20' de largo y las criaturas
+en su interior sufren 5dé puntos de daño sónico (Reflejos CD 17
+mitad). La CD de la salvación se basa en la Constitución.
+Estremecer la tierra (Ex): esta aptitud funciona igual que
+la aptitud de estremecer la tierra de un escarabajo de difuntos
+normal, excepto que el TS de Reflejos tiene CD 17. Los escarabajos de difuntos menores y normales son inmunes a las aptitudes
+de estremecer la tierra de otros escarabajos, así como a los suyos
+propios. La CD de la salvación se basa en la Fuerza.
+Pisotear (Ex): Reflejos mitad CD 17. La CD de la salvación se
+basa en la Fuerza.
+Curación sónica (Sb): esta aptitud funciona igual que la curación sónica de los escarabajos de difuntos normales, excepto que los
+escarabajos de difuntos menores curan un punto de daño porcada
+3 puntos de daño sónico que hubieran sufrido normalmente. 3
+Habilidades: los escarabajos de difuntos menores tienen un
+bonificador racial +4 a las pruebas de Avistar, Escuchar y Equilibrio.
+LOS ESCARABAJOS DE DIFUNTOS
+EN EBERRON
+Los escarabajos de difuntos fueron utilizados como monturas
+por las legiones guerreras en el antiguo Imperio Dhakaan. La
+antigua dinastía de grandes trasgos persiste en una serie de
+ruinas por todo Khorvaire y los escarabajos de difuntos habitan
+varios de esos lugares. También acechan en las profundidades de
+Khyber, donde sus ominosas campanadas sónicas a veces pueden
+ser escuchadas a millas de distancia.

@@ -1,0 +1,101 @@
+AAA
+Rasgos de clase
+Los personajes que adquieran niveles raciales de varag, integrados
+con una clase estándar, obtendrán los siguientes rasgos.
+Nivel de clase: la columna del Nivel de clase, en la tabla
+de clase racial de varag, indica si el varag obtiene un nivel de
+clase estándar al nivel racial correspondiente. Algunos niveles raciales ofrecen un nivel de clase estándar, mientras que
+otros conllevar una aptitud específica de la raza. Los niveles de
+clase conceden todos los beneficios asociados con el aumento
+de nivel, incluyendo otro DG y la mejora del ataque base, TS y
+puntuaciones de característica, así como cualquier otro rasgo
+de clase.
+Dado de golpe racial: entre los niveles 1 y 5 los varag no disponen de niveles de clase. En lugar de ello, obtienen DG y aptitudes
+raciales.
+Anivel 1, el primer DG racial del varag le concede 8 pg y ataque
+base +0, así como unos TS de Fort +0, Ref +2 y Vol +0. A nivel 1 el
+varag también obtiene un número de puntos de habilidad igual a
+(2 + modificador de Int [mínimo 1]) x 4. Sus habilidades de clase
+son Moverse sigilosamente, Saltar y Supervivencia.
+A nivel 2, el varag obtiene un segundo DG racial (+1d8 pg) y
+ataque base +1, así como unos TS de Fort +0, Ref +3 y Vol +0. A
+nivel 1 el varag también obtiene un número adicional de puntos
+de habilidad igual a 2 + modificador de Int (mínimo 1).
+Anivel 4, el varag obtiene un tercer DG racial (+1d8 pg) y ataque
+base +0, así como unos TS de Fort +1, Ref +3 y Vol +1. A nivel 4 el
+varag también obtiene un número adicional de puntos de habilidad igual a 2 + modificador de Int (mínimo 1).
+Rasgos básicos de los varag: los varag tienen los siguientes
+rasgos raciales básicos.
+— +2 a Fuerza, -4 a Inteligencia
+— Tamaño Mediano: los varag no tienen bonificadores ni
+penalizadores especiales debido a su tamaño.
+— Humanoide (trasgoide): un varag es un humanoide con el
+subtipo trasgoide.
+— La velocidad táctica terrestre de los varag es de 40.
+— Visión en la oscuridad hasta 60".
+— Bonificador +4 racial a las pruebas de Moverse sigilosamente
+y bonificador +4 racial a las pruebas de Rastrear al usar el olfato.
+— Idiomas automáticos: trasgo. Idiomas adicionales: común,
+dracónico, enano, gigante, infernal, orco.
+— Clase predilecta: batidor (El aventurero completo).
+Armadura natural (Ex): la piel de un varag es correosa y
+se endurece aún más a medida que la criatura crece en edad y
+experiencia. A nivel 1, un varag dispone de un bonificador +1 de
+armadura natural. A nivel 3, dicho bonificador aumenta a +2. A
+nivel 5, el bonificador llega al máximo de +3.
+Dote: al igual que cualquier otro personaje, un PJ varag obtiene
+una dote a nivel 1 y otra a cada total de DG divisible entre 3. Estas
+dotes se suman a cualquier otra dote adicional concedida como
+rasgo de clase o por otra causa.
+Aumentos de puntuación de característica: a nivel 2 la
+Destreza de un personaje varag aumenta 2 puntos. A nivel 3, su
+Constitución aumenta 2 puntos. A nivel 4, su Destreza vuelve a
+aumentar otros 2 puntos. A nivel 5, es su Fuerza la que aumenta
+2 puntos.
+Cada vez que obtenga un total de DG divisible entre 4, el personaje varag también podrá aumentar una de sus puntuaciones
+de característica en 1 punto, igual que cualquier otro personaje.
+El jugador elegirá qué puntuación aumentar, elección que será
+permanente a partir de entonces.
+Olfato (Ex): a nivel 2 el varag obtiene la aptitud de olfato, pero
+con un alcance de sólo 10' en lugar de los 30' normales. A partir
+de nivel 3 el alcance aumentará a 20”. A partir de nivel 4 ya tendrá
+un alcance de 30' que es lo normal para esta aptitud.
+Correr: a nivel 2 un varag obtiene Correr como dote adicional.
+Moverse sigilosamente: a nivel 3, el bonificador racial del
+varag a sus pruebas de Moverse sigilosamente aumenta a +8. Tras
+llegar a nivel 5, un varag siempre podrá elegir 10 en sus pruebas
+de Moverse sigilosamente, incluso aunque esté apresurado o
+amenazado.
+Ataque elástico: a nivel 5 un varag obtiene Ataque elástico
+como dote adicional.
+Estadísticas esenciales
+Puedes elegir la edad, altura y peso iniciales de tu personaje varag,
+basándote en las características típicas descritas en el apartado
+de Ecología y las edades aleatorias aquí descritas. Si no, puedes
+emplear las siguientes tablas para determinar esos datos al azar.
+EDAD INICIAL ALEATORIA
+Bárbaro, Bardo, Clérigo,
+batidor, explorador, druida,
+hechicero, guerrero, mago,
+Raza Madurez picaro paladín monje
+EFECTOS DEL ENVEJECIMIENTO
+Mediana Edad
+Raza edad Viejo Venerable máxima
+Varag 16 años 24 años 32 años +2d8 años
+ALTURA Y PESO ALEATORIOS
+Altura  Modif.a Peso Modif.
+Raza base la altura base al peso
+LOS VARAG EN EBERRON
+Hace mucho tiempo, Khorvaire era dominio absoluto de los
+grandes trasgos, que criaban a trasgos y osgos como esclavos y
+combatientes. De igual forma, antaño los varag trabajaban para
+los grandes trasgos. Con la caída del imperio dhakaani, los varag
+quedaron libres para vagar por todo el continente, saqueando y
+matando a suantojo. De todos los trasgoides, los varag son los más
+propensos a alejarse de Darguun u otras tierras de humanoides.
+LOS VARAG EN FAERÚN
+Los varag se han ganado con facilidad un rincón propio en Faerún
+por la pura fuerza de sus brazos. Más fuertes que trasgos y grandes
+trasgos, los varag son un desafío incluso para los osgos. Cuando
+llega el momento de salir de un apuro dándole a la neurona, no
+obstante, los osgos siempre llevan la de ganar.

@@ -1,0 +1,93 @@
+un viaje, pagándoles con objetos mágicos que ellos mismos
+han creado. En otras ocasiones, simplemente envían a sus
+aliados a expediciones de adquisición, proveyéndoles de
+cuanto conocimiento sea posible sobre sus misiones.
+Adaptación: si bien los gnomos son famosos por su artesanía mágica, no poseen el monopolio del oficio. Esta clase
+sería apropiada para una organización secreta de arcanistas
+creadores de objetos que no tienen porqué pertenecer a
+esta raza. Si cambias el prerrequisito de conjuros a divinos,
+también sería adecuada para clérigos de deidades conocidas
+por sus diestras creaciones sin par, como Moradin.
+Dado de golpe: d4.
+PRERREQUISITOS
+Para poder convertirse en maester, un personaje ha de reunir
+las siguientes características:
+Raza: gnomo.
+Habilidades: Artesanía (cualquiera) 8 rangos, Usar objeto
+mágico 4 rangos.
+Dotes: dos dotes cualquiera de fabricación de objetos.
+Conjuros: 5: nivel de lanzador de conjuros arcanos.
+HABILIDADES DE CLASE
+Las habilidades de clase del maester (y la característica clave
+de cada una) son Artesanía (Int), Concentración (Con),
+Conocimiento de conjuros (Int) Inutilizar mecanismo (Int),
+Saber (arcano) (Int), Saber (arquitectura e ingeniería) (Int),
+Tasación (Int) y Usar objeto mágico (Car).
+Puntos de habilidad en cada nivel: 4 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio maester:
+Competencia con armas y armaduras: los maester no
+adquieren ninguna competencia con armas ni armaduras.
+Dote adicional: a 1: y 5? nivel, un maester recibe una
+dote adicional de fabricación de objetos. Debe cumplir con
+los prerrequisitos de ésta para elegirla.
+Fabricación veloz (Ex): un maester puede fabricar objetos
+mágicos a la mitad del tiempo habitual necesario (un día de
+trabajo por cada 2.000 po de precio base; mínimo un día).
+Conjuros diarios/conocidos: a partir del 22 nivel, un
+maester obtiene nuevos conjuros diarios (y conjuros conocidos, de ser aplicable) como si también hubiese adquirido un
+nivel en una clase lanzadora de conjuros a la que perteneciera
+antes de añadir la clase de prestigio. Sin embargo, no obtiene
+ningún otro de los beneficios que hubiese conseguido un
+personaje de aquella clase. Si tiene más de una de éstas antes
+de convertirse en maester, debe decidir a cuál de ellas añade
+el nuevo nivel para determinar los conjuros diarios y los
+conocidos.
+Identificación (St): un maester de 3: nivel o supera!
+puede determinar las propiedades mágicas de un objen
+mágico manipulándolo durante 1 minuto y superando un;
+prueba de Conocimiento de conjuros (CD 10 + el nivel de
+lanzador del objeto). El maester no puede elegir 10 en
+prueba, ni tampoco repetirla (poro que tampoco puede elegi
+20). Por lo demás, esta aptitud funciona como identificar.
+EJEMPLO DE MAESTER
+Pinker Bachin: gnomo Mag 5/Mes 2; VD 7; humano
+12, desprevenido 13; Atq base +3; Pre —3; Atq +0 Atq col
++1 c/c (1d4-2, bastón); AE aptitudes sortílegas, conjuros
+CE beneficios del familiar, fabricación veloz, familiar (rat
+rasgos de gnomo, visión en la penumbra; AL LN; TS For
+Habilidades y dotes: Artesanía (alquimia) +15, Concentració
++12, Conocimiento de conjuros +15 (+17 para descifrar rollos
+de pergamino), Escuchar +4, Saber (arcano) +12, Tasación
+(+9 para objetos alquímicos), Usar objeto mágico +7 (+9 par
+rollos de pergamino); Aptitudes mágicas, Elaborar poción
+Fabricar armas y armaduras mágicas”, Fabricar objeto ma
+villoso, Fabricar varita, Inscribir rollo de pergamino?.
+Idiomas: común, gnomo; dracónico, enano, infracomún.
+Aptitudes sortílegas: 1/día: hablar con los animales (sól
+mamíferos que vivan en madrigueras, duración 1 minu);
+luces danzantes, prestidigitación, sonido fantasma (CD 12).
+Fabricación veloz (Ex): Pinker puede fabricar ol
+mágicos en la mitad del tiempo habitual necesario (un díade
+trabajo por cada 2.000 po de precio base; mínimo un día).
+Familiar: el familiar de Pinker es una rata llamada War:
+nbar. Ésta utiliza la salvación base de Pinker siempre quese
+mejor que la suya. Las aptitudes y características de la ratase
+resumen más adelante.
+Beneficios del familiar: Pinker obtiene beneficios
+especiales por tener un familiar. Wannbar le confiere un
+bonificador de +2 a los TS de Fortaleza. Pinker y Wannba
+comparten las cualidades especiales de vínculo y comparti
+conjuros.
+Alerta (Ex): Wannbar proporciona a su amo Alerta siemp
+y cuando se encuentre a 5' o menos de él.
+Compartir conjuros (Ex): Pinker puede hacer que cualquia
+conjuro que lance sobre sí mismo afecte también a Wan
+si ésta está a 5' o menos en el momento de hacerlo. Además
+puede lanzar un conjuro con un objetivo de “tú” sobres
+familiar.
+Vínculo de empatía (Sb): Pinker puede comunicarse tel
+ticamente con su familiar hasta una distancia de 1 milla.Hl
+amo posee la misma relación que tenga su familiar con lo
+objetos o lugares.

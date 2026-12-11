@@ -1,0 +1,111 @@
+un 10% de posibilidades de recuperarla conciencia y pasara estar incapacitado, de lo contrario, perderá 1 punto de golpe,
+Estremecido: un personaje estremecido sufre un penalizador de -2
+en las tiradas de ataque, los TS y las pruebas de habilidad y característica.
+Estremecido es un estado de miedo menos riguroso que asustado o 4
+despavorido. —
+Exhausto: un personaje exhausto se mueve la mitad de suvelocidad ysu-)
+lamples; un personaje exhausto] pasa a estar tiendo. Un personaje fnigado] )
+¿queda exhausto si lleva a cabo alguna otra actividad que suela causar fatiga, | ¿
+¡ Expulsado: afectado por un intento de expulsar muertos vivientes, |
+¿Los muertos vivientes expulsados huyen durante 10 asaltos (1 minuto),
+utilizando los mejores y más rápidos medios de que dispongan. Si no
+pueden huir, quedarán aterrados.
+Fascinado: un ser fascinado ha quedado arrebatado por un efecto sobrenatural o un conjuro. La criatura se queda en pie o se sienta tranquilamente,
+¿sin hacer nada salvo prestar atención al efecto que le ha fascinado, durante
+¿tanto tiempo como éste dure. Sufre un penalizador de —4 en las pruebas de |
+¿habilidad que se hacen de forma refleja, como Avistar y Escuchar. Cualquier |
+joer potencial, como un enemigo aproximándose, permite a la criatura ¿
+fascinada un nuevo TS contra el efecto que ha originado su estado. Cualquier amenaza obvia, como alguien desenvainando un arma, lanzando un
+conjuro o apuntando a la criatura fascinada con un arma a distancia, hace
+que el efecto se rompa inmediatamente. Un aliado de la criatura fascinada
+puede liberarla del efecto si la agita con fuerza como acción estándar.
+Fatigado: un personaje fatigado no puede correr ni cargar y sufre un pe-
+¿nalizador de -2 en su Fuerza y Destreza. Llevar a cabo alguna acción que
+¡suela causar fatiga, hace que el personaje fatigado pase a estar exhausto. Los
+| personajes fatigados dejan de estarlo tras 8 horas de descanso completo.
+, — Frenado: incapaz de moverse hacia delante por una fuerza opuesta
+¡que lo detiene, como pudiera ser el viento, Las criaturas frenadas mien-
+¡tras se encuentran en el suelo simplemente se paran. Las voladoras, re-
+¿troceden una distancia especificada en la descripción del efecto.
+| Grogui: un personaje está grogui cuando el daño no letal que ha sufri-
+| do. es exactamente igual a sus puntos de golpe actuales. En este estado, un
+personaje puede llevar a cabo una única acción de movimiento o estándar
+por asalto (aunque no ambas, ni tampoco acciones de asalto completo)...
+Un personaje cuyos puntos de golpe actuales son superiores al daño
+no letal que ha sufrido, deja de estar grogui, Si el daño no letal supera sus
+puntos de golpe actuales, queda inconsciente.
+Incapacitado: un personaje está incapacitado cuando tiene O puntos. sde +
+golpe, o cuando tiene puntos de golpe negativos pero se ha estabilizado y está consciente. Un personaje incapacitado puede realizar una única acción estándar o de movimiento por asalto (pero.no ambas, del mismo modo no puede emprender acciones de asalto completo). Su velocidad se reduce a la
+mitad, Llevar a cabo acciones de moyimiento.no le hace arriesgarse a sufrir
+más heridas, pero realizar una acción estándar (o de cualquier otro tipo, que
+¿el DM considere extenuante, incluidas algunas acciones gratuitas como lan-
+¿zar un conjuro apresurado) le causará 1 punto de daño tras completarla. A
+¿menos que la acción sane sus heridas, el personaje incapacitado se encontra-
+¿rá con puntos de golpe negativos y estará moribundo.
+Un personaje incapacitado con puntos de golpe negativos los recupera de forma natural si recibe ayuda, De otro modo, cada día tiene un 10% de probabilidad
+de empezar a recuperarse de forma natural (a partir de ese mismo día); en caso
+contrario, pierde un punto de golpe. Una vez que un personaje sin asistencia comienza a recuperar puntos de golpe naturalmente deja de estar en peligro de perder más puntos de golpe (incluso si su puntuación actual está en negativos).
+Inconsciente: sin sentido e indefenso. La inconsciencia puede venir
+por tener entre 1 y -9 puntos de golpe, o porque la cantidad de daño no le-
+¿tal exceda la de puntos de golpe actuales.
+¡ — Incorporal: sin tiene cuerpo físico, Los seres incorporales. son inmu-.
+s a cualquier forma de ataque no mágico, Sólo pueden ser heridos por
+pte ser incorporal, armas mágicas +1 o mejores, conjuros, efectos sortílegos o efectos sobrenaturales (consulta Incorporalidad', en la sección de |
+¿Aptitudes especiales de este mismo capítulo).
+Indefenso: un personaje indefenso está paralizado, inmovilizado, atado,
+durmiendo, inconsciente o, por cualquier otra causa, completamente a mer;
+ced del oponente. Se considera que un objetivo indefenso tiene una Destre- ,
+za de O (modificador de —5). Los ataques cuerpo a cuerpo contra un alguien |
+indefenso obtienen un bonificador de +4 (equivalente a atacar a un objetivo.
+tumbado), pero los ataques a distancia no obtienen ningún bonificador espe- |
+¿cial. Los pícaros pueden realizar ataques furtivos contra objetivos indefensos.
+¡_ Como acción de asalto completo, un personaje puede asestar un golpe
+¿de gracia a un enemigo indefenso con un arma cuerpo a cuerpo. También
+puede usar la ballesta o el arco si se halla adyacente al objetivo. El atacante
+golpea de forma automática. y consigue un golpe crítico (un pícaro tam-,
+¿bién causa su bonificador al daño por ataque furtivo contra un enemigo ;
+lindefenso cuando asesta un golpe de gracia). Si el defensor sobrevive, de- ;
+be superar una salvación de Fortaleza (CD 10 + daño causado) o morirá.
+Dar un golpe de gracia provoca ataques de oportunidad,
+Una criatura que sea inmune a los críticos no sufre daño crítico, ni
+tampoco le es necesario hacer salvaciones de Fortaleza a fin de evitar morir por causa del golpe de gracia.
+Invisible: visualmente indetectable. Un ser invisible gana un bonifica-
+¿dor de +2 en sus tiradas de ataque contra oponentes visibles e ignora los bonificadores de Destreza a la CA (si los hay) de sus enemigos (consulta Inyi- ,
+¿sibilidad”, en la sección de Aptitudes especiales de este mismo capítulo).
+Mareado: que experimenta malestar estomacal. Las criaturas marea- ,
+das (también “nauseadas”) son incapaces de atacar, lanzar conjuros, concentrarse en conjuros o hacer cualquier cosa que requiera atención. La
+única acción que un personaje en tal estado puede hacer es una única acción de movimiento por turno. = -
+Moribundo: un personaje moribundo no puede realizar acciones, ya
+que está inconsciente y al borde de la muerte, Sus puntos de golpe se si- |
+¡túan entre 1 y—9,. Al final de cada asalto (a partir de aquél en que el per- |
+sonaje descendió por debajo de O puntos de golpe), el personaje tira d% |
+para ver si se estabiliza, Tiene un 10% de posibilidades de volverse estable. ,
+Si no lo consigue, perderá 1 punto de golpe. Cuando un personaje mori |
+bundo alcanza —10 puntos de golpe está muerto. ]
+Muerto: los puntos de golpe del personaje quedan reducidos 2-10, sucons |
+titución desciende hasta O, o muere directamente por un conjuro u otro efecto.
+El alma del personaje abandona su cuerpo. Los personajes muertos no pueden
+beneficiarse de la curación normal, ni tampoco de la mágica, pero pueden ser
+devueltos a la vida mediante la magia. Un cuerpo muerto se descompone de la
+forma habitual, a menos que esté conservado mágicamente. No obstante, cuando un efecto mágico devuelve la vidaa un personaje muerto, también hace que
+su cuerpo recupere toda su salud, o. el estado en que se encontraba cuando perdió la vida (dependiendo del conjuro o medio empleado). Sea como fuere, los
+personajes resucitados no deben preocuparse por el rigor mortis, la descomposición o los problemas similares que suelen afectar a los cadáveres.
+Paralizado: un personaje paralizado se ha quedado completamente quieto y esincapaz de moverse o actuar, como con el conjuro inmovilizar persona.
+En este estado, las puntuaciones efectivas de Destreza y Fuerza de un personaje son 0 y.se encuentra indefenso, pero puede llevar a cabo acciones puramente mentales. Una criatura alada que esté volando en el momento de
+quedar paralizada, dejará de agitar sus alas y caerá; si está nadando, no podrá
+seguir haciéndolo y correrá riesgo de ahogarse. Cualquiera puede atravesar
+el espacio ocupado por una criatura paralizada, sea o no su aliada, pero una
+casilla en la que se encuentra un ser paralizado cuenta como 2.
+Petrificado: un personaje petrificado ha sido convertido en piedra y se
+considera que está inconsciente. Si un personaje petrificado se resquebraja. o se rompe, pero los trozos sueltos se unen al cuerpo en el instante de
+convertirse de nuevo en carne, no sufrirá daño alguno. Si le falta algún trozo al cuerpo petrificado de un personaje cuando se convierte de nuevo en |
+carne, seguirá faltándole en su nuevo estado y el DM tendrá que impo- |
+nerle una pérdida en los puntos de golpe, o alguna debilidad permanente, |
+Sujeto: inmovilizado (aunque no indefenso) a causa de una presa. |
+¡  Tumbado: el personaje está tendido en el suelo, En esta posición, un,
+atacante sufre un penalizador de —4 en las tiradas de ataque cuerpo a cuer-/
+¿po y no puede utilizar armas a distancia (excepto la ballesta). Un defensor |
+¡tumbado gana un bonificador de +4 en su CA contra ataques a distancia,
+¡pero sufre un penalizador de —4 contra los ataques cuerpo a cuerpo.
+| —Levantarse es una acción equivalente a moverse que provoca un ataque
+de oportunidad,

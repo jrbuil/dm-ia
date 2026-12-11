@@ -1,0 +1,102 @@
+automáticamente en 24 horas. La CD de la salvación se basa en la
+Constitución.
+Constreñir (Ex): una criatura Sin mente gana la aptitud de
+constreñir a su víctima si realiza con éxito una prueba de presa.
+Cuando constriñe, uno de sus tentáculos inflige daño basado
+en el tamaño de la criatura (consulta la tabla siguiente), más su
+bonificador de Fuerza x1 1/2.
+Tamaño Daño de constricción
+Menudo 1d3
+Pequeño 1d4
+Mediano 1d6
+Grande 1d8
+Enorme 2d6
+Agarrón mejorado (Ex): para utilizar esta aptitud, una criatura Sin
+mente debe impactar con su tentáculo a una criatura de su categoría de tamaño o menos. A continuación puede intentar comenzar
+una presa como acción gratuita sin provocar ataques de oportunidad. Una criatura Sin mente tienen un bonificador racial +4 a las
+pruebas de presa que realiza con su tentáculo. Si la criatura base
+gana la prueba de presa, establece un agarre y puede constreñir.
+Tentáculo sensitivo (Ex): el tentáculo de una criatura Sin mente
+puede atacar por sí mismo. La criatura puede dirigirlo para
+que ataque a ciertos objetivos, pero la naturaleza psiónica del
+tentáculo le permite moverse y flexionarse en combate sin
+obstaculizar las otras capacidades de combate de la criatura. Un
+grimórlock Sin mente que haya atrapado con éxito a una criatura
+con su tentáculo puede atacar a otra criatura sin penalización,
+siempre y cuando la criatura se encuentre a una distancia igual
+al alcance del tentáculo.
+Cualidades especiales: una criatura Sin mente retiene todos
+los ataques especiales de la criatura base y también gana las
+siguientes aptitudes especiales.
+Reducción del daño (Ex): una criatura Sin mente tiene RD 5/
+mágica.
+Inmunidades (Ex): una criatura Sin mente posee inmunidad
+al ácido, conjuros y aptitudes enajenadoras (efectos de hechizo,
+compulsión, pauta, fantasmagoría y moral). También es inmune
+al daño de características, consunción de características y consunción de energía.
+Anfitrión de azotamentes (Sb): tres azotamentes forman un vínculo con cualquier criatura Sin mente que creen. Un azotamentes
+distinto no puede vincularse a una criatura Sin mente después de
+que esta haya sido creada. Los amos de la criatura se dan cuenta
+instantáneamente si la criatura sufre algún daño, sale fuera del
+alcance de su control o si es el objetivo de cualquier magia.
+Como resultado de este vínculo, los amos pueden, como
+acción estándar, ver y oír a través de los ojos y oídos de su criatura
+Sin mente vinculada hasta un alcance de 5 millas. Mantener
+este enlace requiere que un azotamentes se concentre, pero el
+azotamentes sigue consciente de su entorno y puede moverse
+con normalidad.
+ASES TE EEES AA E ES IA
+CÓMO IDENTIFICAR A UNA CRIATURA SIN MENTE
+Un observador puede darse cuenta de la existencia de los agujeros en
+la cabeza de una criatura Sin mente realizando una prueba de Avistar
+CD 10, o teniendo éxito en una prueba enfrentada de Avistar contra la
+habilidad de Disfrazarse de la criatura si está intentando esconder su
+SA ER AN TERR TS TRAS RSS OR
+Finalmente, cualquiera de los tres amos puede asumir el control
+de la criatura Sin mente, a voluntad, igual que el conjuro dominar
+monstruo (sin salvación). Cuando controla a la criatura Sin mente
+de esta manera, un azotamentes puede manifestar sus propias aptitudes psiónicas innatas a través de la criatura Sin mente, como si
+la criatura estuviera manifestando ella misma la aptitud psiónica.
+Cualquiera de los poderes psiónicos del azotamentes utilizado de
+esta manera puede tener como objetivo o afectar a criaturas que se
+encuentren dentro de alcance, línea de visión y línea de efecto de
+la criatura Sin mente. Por ejemplo, un azotamentes puede utilizar
+desplazamiento de plano para enviar a la criatura Sin mente a otro
+plano, o podría enviarse a sí mismo a otro plano. Además, el azotamentes podría utilizar sugestión sobre un objetivo que este viendo
+a través de los ojos de la criatura Sin mente.
+Resistencia a conjuros (Ex): una criatura Sin mente gana RC igual
+al 10 +sus DG.
+Características: cambian las de la criatura base tal y como
+Habilidades: las criaturas Sin mente tienen un bonificador
+racial +4 a las pruebas de Engañar, Escapismo e Intimidar. El
+resto es igual que la criatura base.
+Dotes: una criatura Sin mente gana Alerta, Gran fortaleza y
+Reflejos de combate, si la criatura base reúne los prerrequisitos y
+no posee estas dotes.
+Organización: solitario.
+Valor de desafío: +1.
+Tesoro: estándar.
+Alineamiento: normalmente legal maligno (una criatura Sin
+mente esclavizada posee el alineamiento de sus amos ilícidos,
+mientras que una criatura Sin mente desvinculada tiene el alineamiento de la criatura base).
+Ajuste de nivel: +3.
+LAS CRIATURAS SIN MENTE
+EN EBERRON
+Las criaturas Sin mente se pueden encontrar por todo Khyber
+y su presencia normalmente anuncia la cercanía de un enclave
+ilícido en la zona. Los ilícidos a menudo injertan antenas, mandíbulas con pinzas y tentáculos desgarradores en sus guardianes
+Sin mente para dotarles de una apariencia más horrible y una
+aptitud más vil. Algunos azotamentes lo hacen para impresionar
+a sus pares y a sus rivales, mientras que otros se esfuerzan para
+emular o sobrepasar el ingenio de sus maestros daelkyr.
+LAS CRIATURAS SIN MENTE EN FAERÚN
+Los azotamentes de la infraciudad de Oryndoll (especialmente
+miembros del credo Abismal de la ciudad) crean criaturas Sin
+mente para aterrorizar a los no ilícidos por toda la Infraoscuridad. Los quaggozh son de lejos los sujetos más habituales para
+experimentar la creación de criaturas Sin mente, aunque los
+ilícidos siempre están creando nuevas y horribles variedades de
+criaturas Sin mente.
+verdadera naturaleza. La criatura recibe un bonificador +5 a su prueba,
+porque el cambio de apariencia solamente son pequeños detalles (consulta el Manual del jugador).
+Si la cabeza de la criatura está cubierta por un casco o alguna otra
+cosa, recibe un bonificador adicional +5 a sus pruebas de Disfrazarse.

@@ -1,0 +1,120 @@
+Ataque completo: 2 garras +20 c/c (1d6+8) y mordisco +15 c/c (1d8+4)
+Espacio/Alcance: 5/5
+Ataques especiales: abalanzarse, agarrón mejorado, aptitudes
+sortílegas, desgarramiento 1d6+8, rugido
+Cualidades especiales: aura protectora, inmunidad a la electricidad y
+la petrificación, imposición de manos, RD 10/maligna y plateada, RC
+28, resistencia al frío 10 y al sonido 10, telepatía animal, visión en la
+oscuridad hasta 60', visión en la penumbra
+Salvaciones: Fort +13 (+17 contra veneno), Ref +11, Vol +10
+Características: Fue 27, Des 17, Con 20, Int 14, Sab 14, Car 15
+Habilidades: Averiguar intenciones +17, Avistar +17, Concentración
++12, Diplomacia +4, Equilibrio +22, Esconderse +22, Escuchar +17,
+Intimidar +10, Moverse sigilosamente +22, Saber (uno cualquiera)
++17, Saltar +35, Supervivencia +17
+Dotes: Ataque elástico, Esquiva, Movilidad, Rastrear, Soltura con una
+aptitud (rugido)
+Entorno: los campos benditos del Elíseo
+Organización: solitario o manada sedentaria (4-9)
+Valor de desafío: 12
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: neutral bueno (siempre)
+Avance: 13-18 DG (Mediano); 19-36 DG (Grande)
+Ajuste de nivel: —
+Esta criatura parece un humanoide poderoso de casi G' de alto, cubierto con un
+pelaje corto dorado. Su cabeza tiene apariencia leonina, con un hocico corto y
+una melena oscura exuberante. Sus brazos terminan en garras poderosas, y su
+boca contiene hileras de dientes largos y afilados.
+Una de las formas de guardinal más poderosas, los leonales son tan regios
+como lo son los leones en el plano Material. Como enemigo, puede ser de
+igual modo tan aterrador, lanzando potentes rugidos y desgarrando con
+sus garras afiladas como cuchillas.
+Combate
+A los leonales les gustan que sus batallas sean
+tan directas como sea posible. Empiezan con
+un rugido para desestabilizar a sus enemigos, y
+entonces continúan con un frenesí de ataques de
+garras y mordiscos. Se
+coordinan muy bien
+con sus compañeros
+de manada, cubriéndose los flancos unos
+a otros y lanzando
+ataques devastadores.
+Las armas naturales
+de un leonal, así como
+cualquier arma que pueda
+esgrimir, se consideran como de
+alineamiento bueno en lo referente a
+sobreponerse a la RD.
+Abalanzarse (Ex): si un leonal
+carga contra un enemigo, puede efectuar un ataque completo, incluyendo
+dos ataques de desgarramiento.
+Agarrón mejorado (Ex): para utilizar
+esta aptitud, el león debe acertar con su
+ataque de mordisco. Entonces puede intentar efectuar una presa como acción gratuita
+sin provocar un ataque de oportunidad,
+Si tiene éxito en la prueba de presa
+resultante inmoviliza a su oponente y puede efectuar un
+ataque de desgarramiento. :
+Aptitudes sortílegas: a voluntad: bola +7
+de fuego (CD 15), detectar pensamientos, inmovilizar +
+Guiralón
+monstruo (CD 17), muro de fuerza, polimorfar; 3 al día curar heridas críticas (CD.
+16), neutralizar veneno, quitar enfermedad; 1 al día sanar (CD 18). Estas aptitudes.
+son como los conjuros lanzados por un lanzador de 10? nivel. La CD dela:
+salvación utiliza el bonificador de Carisma. |
+Aura protectora (Sb): esta aptitud proporciona un bonificador de desvío ala
+CA de +4 y un bonificador de resistencia a losTS de +42 cualquiera que se encuen:
+tre hasta 20' del leonal, contra ataques realizados o efectos creados por criaturas
+malignas. Por los demás, esto actúa como un efecto de círculo mágico contra el mal y
+un globo menor de invulnembilidad, ambos de 20 de radio lanzados por un lanzador.
+de conjuros de nivel equivalente alos DG del leonal (los beneficios defensivosdel.
+círculo no están incluidos en el bloque de estadísticas del leonal),
+Desgarramiento (Ex): bonificador de ataque +20 c/c, daño 1d6+8.
+Rugido (Sb): un leonal puede rugir hasta 3 veces al día, Cada rugido emite
+una onda expansiva en forma de cono de 60 que duplica los efectos de un conjuro.
+de palabna sagrada e inflige 2d6 puntos de daño adicionales por daño sónico(CD.
+de Fortaleza 20 niega). La CD de la salvación utiliza el bonificador de Carisma.
+Habilidades: los leonales poseen un bonificador racial de +4-a las pruebas
+de Equilibrio, Esconderse, y Moverse sigilosamente.
+Bestia mágica Grande
+Iniciativa: +3
+Velocidad: 40' (8 casillas), Tr 40'
+CA: 16 (1 tamaño, +3 Des, +4 natural), toque 12, desprevenido 15
+Ataque base/Presa: +7/+17
+Ataque completo: 4 garras +12 c/c (1d4+6) y mordisco +7 c/c (1d8+3)
+Espacio/Alcance: 10'/10'
+Ataques especiales: rasgadura 2d4+12
+Cualidades especiales: olfato, visión en la oscuridad hasta 60, visión
+en la penumbra
+Salvaciones: Fort +7, Ref +8, Vol +5
+Características: Fue 26, Des 17, Con 14, Int 2, Sab 12,
+Car 7
+Habilidades: Avistar +6, Moverse sigilosamente +8,
+Trepar +14
+Dotes: Dureza (2), Voluntad de hierro
+Entorno: bosques cálidos
+Organización: solitario o compañía (5-8)
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 8-10 DG (Grande); 11-21 DG (Enorme)
+Ajuste de nivel: —
+A primera vista, esta criatura parece un gorila albino, pero tiene cuatro
+brazos. También posee dientes afilados como cuchillas y largas garras.
+Los guiralones son los primos salvajes y mágicos de los gorilas,
+Son agresivos, están sedientos de sangre, son sumamente
+territoriales e increíblemente fuertes.
+Cuando se mueven por el suelo, estas criaturas caminan
+sobre sus piernas y brazos inferiores. Un guiralón adulto mide
+cerca de 8' de altura y posee un amplio pecho, estando cubierto
+por un grueso pelaje de un blanco inmaculado. Pesan unas 800 Ib.
+COMBATE
+Los guiralones atacan a todo lo que entra en su territorio, incluso a
+otros de su misma especie. Su beligerancia sin sentido es lo único.
+que controla la cantidad de individuos de la especie. A pesar de todo,
+Moa estas criaturas demuestran bastante astucia,
+Normalmente, un guiralón solitario se oculta en las
+ramas de los árboles o bajo un montón de hojas y maleza,
+mostrando sólo su nariz. Cuando atisba u olfatea a su
+presa, ataca cargando. La criatura coge a las presas lo

@@ -1,0 +1,108 @@
+caótico. La mayoría de las criaturas que tienen este subtipo también
+tienen alineamientos caóticos; sin embargo, sisualineamiento cambiase,
+a pesar de todo mantendrían el subtipo. Cualquier efecto que dependa
+del alineamiento afectará a una criatura de este subtipo como si fuera
+de alineamiento caótico, sin que importe el alineamiento que tenga
+verdaderamente. La criatura también sufrirá los efectos conforme a su
+alineamiento verdadero. Una criatura con el subtipo “caótico supera la
+RD como si sus armas naturales y cualquier arma que utilice tuviera
+alineamiento caótico (consulta la Reducción del daño, anteriormente).
+Subtipo constructo viviente: un constructo viviente es un nuevo
+subtipo de constructo, un ser creado con consciencia y libre albedrío
+a través de poderosos y complejos encantamientos de creación. Los
+constructos vivientes combinan aspectos tanto de los constructos
+como de las criaturas vivas, como se detalla continuación.
+Aspectos: un constructo viviente obtiene sus DG, progresión de
+ataque base, salvaciones y puntos de habilidad de la clase que seleccione.
+Rasgos: un constructo viviente poseen los siguientes rasgos (a menos
+que se especifique lo contrario en la descripción de una criatura).
+— Al contrario que otros constructos, un constructo viviente
+tiene puntuación de Constitución. Un constructo viviente no gana
+puntos de golpe adicionales por tamaño, pero gana (o pierde) puntos
+de golpe adicionales debido al bonificador (o penalizador) de Constitución igual que las demás criaturas vivas.
+— Al contrario que otros constructos, un constructo viviente no
+posee visión en la penumbra o visión en la oscuridad.
+— Al contrario que otros constructos, un constructo viviente no
+es inmune a los efectos enajenadores.
+— Inmunidad al veneno, efectos de sueño, parálisis, enfermedad,
+náusea, fatiga, agotamiento y consunción de energía.
+— Un constructo viviente no puede curarse el daño de manera
+natural.
+— Al contrario que otros constructos, los constructos vivientes
+sufren los efectos de los impactos críticos, efectos que requieran
+un TS de Fortaleza, muerte por daño masivo, daño no letal, aturdimiento, daño a las características, consunción de características y
+efectos de muerte o nigromancia.
+— Al contrario que otros constructos, un constructo viviente
+puede utilizar la acción de correr.
+— Los constructos vivientes pueden ser afectados por conjuros que
+tengan por objetivo a criaturas vivas así como por aquellos que tengan
+por objetivo a constructos. El daño sufrido por un constructo viviente
+se puede curar mediante un conjuro de curar heridas leves o reparar
+daños leves, por ejemplo, y un constructo viviente es vulnerable al conjuro de dañar. Sin embargo, los conjuros de la subescuela de curación
+sólo tienen la mitad de su efecto con un constructo viviente.
+— Un constructo viviente reacciona de manera algo distinta a
+Otras criaturas vivas cuando queda reducido a O puntos de golpe. Un
+constructo viviente con O puntos de golpe está incapacitado, igual que
+una criatura viva. Sólo puede realizar una sola acción de movimiento
+o acción estándar cada asalto, pero un esfuerzo intenso no provoca
+riesgo de mayores daños. Cuando sus puntos de golpe son menores
+que O y mayores que —10, un constructo viviente queda inerte. Está
+inconsciente e indefenso y no puede realizar ningún tipo de acción.
+Sin embargo, un constructo viviente inerte no pierde puntos de golpe
+adicionales a menos que sufra más daño, igual que una criatura que está
+estable.
+— No puede ser resucitado o revivido.
+— No necesitan comer, dormir o respirar, pero aún se pueden
+beneficiar de los efectos de conjuros y efectos mágicos consumibles
+como festín de los héroes y pociones.
+— No necesitan dormir, pero deben descansar ocho horas antes
+de preparar conjuros.
+Subtipo extraplanario: éste es un subtipo que se aplicaa cualquier
+criatura cuando esté en un plano diferente del suyo originario. Una
+criatura que viaje por los planos puede ganar o perder este subtipo
+según vaya de plano a plano. Este libro supone que los encuentros con,
+criaturas tiene lugar en el plano Material, y que cada criatura euyo
+plano originario no sea el plano Material posee el subtipo extraplanario' (pero no lo poseería si estuviera en su plano natal). Cada criatura
+extraplanaria mencionada en este libro posee un plano natal citado
+en su descripción. Estos planos natales están sacados de la cosmología
+de la Gran rueda del juego de D8zD (consulta el Capítulo 5 de la Guía
+del Dungeon Master). Si tu campaña utiliza una cosmología diferente,
+deberás asignar planos natales distintos a las criaturas extraplanarias.
+Las criaturas no clasificadas como extraplanarios són originarias
+del plano Material, y obtienen el subtipo 'extraplanario' si abandonan el plano Material. Ninguna criatura posee el subtipo 'extraplanario' cuando se encuentre en un plano Transitivo; los planos
+Transitivos en la cosmología del D8zD son el plano Astral, el plano
+Exterior y el plano de la Sombra.
+Subtipo frío: una criatura con el subtipo frío' posee inmunidad
+al frío. Posee vulnerabilidad al fuego, lo que significa que sufre la
+mitad más de daño (+ 50%) de lo normal del fuego, independientemente de si se permite un TS o si de la salvación tiene éxito o falla.
+Subtipo fuego: una criatura con el subtipo fuego' posee inmunidad al fuego. Posee vulnerabilidad al frío, lo que significa que sufre
+la mitad más de daño (+ 50%) de lo normal del frío, independientemente de si se permite un TS o de si la salvación tiene éxito o falla.
+Subtipo incorporal: las criaturas incorporales carecen de cuerpo
+físico. Sólo pueden infligirles daño otras criaturas incorporales, las
+armas mágicas o criaturas que golpeen como armas mágicas y los conjuros y aptitudes sortílegas o sobrenaturales. Son inmunes a todo tipo
+de ataques no mágicos. Incluso cuando son alcanzadas por conjuros o
+armas mágicas, tienen un 50% de ignorar todo el daño infligido por esa
+fuente corporal (exceptuando los efectos de fuerza, como el proyectil
+mágico, la energía positiva negativa o los ataques de las armas con la actitud fantasmal). Aunque el agua bendita no es un ataque mágico, puede
+afectar a los muertos vivientes incorporales, pero un impacto con agua
+bendita tiene un 50% de no afectar a una criatura incorporal.
+Las criaturas incorporales carecen de armadura natural, pero
+poseen un bonificador de desvío igual a su modificador de Carisma
+(siempre con un mínimo de +1, aún cuando la puntuación de Carisma
+de la criatura no conceda normalmente tal bonificador).
+Las criaturas incorporales pueden entrar en objetos sólidos o atravesarlos a voluntad, pero deben permanecer adyacentes al exterior del
+objeto y por ello no pueden atravesar un objeto cuyo espacio sea más
+voluminoso que ellas mismas. Pueden sentir la presencia de criaturas
+y objetos en una casilla adyacente a su localización real, pero los enemigos poseen ocultación total (50% de posibilidad de fallo) contra una
+criatura incorporal que se encuentre dentro de un objeto. Para ser capaz
+de ver más allá del objeto en el que está dentro y atacar con normalidad,
+la criatura incorporal debe emerger. Una criatura incorporal dentro
+de un objeto posee cobertura total, pero cuando ataque a una criatura
+fuera del objeto solamente tendrá cobertura, poro que una criatura en
+el exterior con una acción preparada puede golpear mientras la ataca.
+Una criatura incorporal no puede atravesar efectos de fuerza.
+Sus ataques atraviesan (ignoran) las armaduras, escudos y armaduras naturales, aunque los bonificadores de desvío y los efectos
+de fuerza (como una armadura de mago), funcionan perfectamente
+contra ellas. Las criaturas incorporales pueden atravesar y actuar
+en el agua con la misma facilidad con que lo hacen en el aire y no
+pueden caer o sufrir daño por caída. No pueden derribar o efectuar

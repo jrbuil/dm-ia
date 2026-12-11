@@ -1,0 +1,116 @@
+Glifo custodio (explosión): VD 4, conjuro; disparador por conjuro; sin rearme; efecto de conjuro (glifo custodio [explosión],.clérigo de 5:'nivel, TS Reflejos [CD 14] mitad de daño, 2d8 ácido); blancos múltiples (todos los blancos en 5”); Buscar (CD 28); Inutilizar mecanismo (CD 28). Coste; 350 po por
+contratar a un PNJ lanzador de conjuros. y
+Habitación inundable: VD 4; mecánica; disparador de localización; /-
+¡rearme automático; blancos múltiples (todos los blancos en una habiza:|
+| ción de 10Xx10)) inevitable; activación retardada (5. asaltos); líquido; Buscar |
+|(CD 17); Inutilizar mecanismo (CD 23). Precio. de mercado: 11.200 po. j
+Trampa de dardo envenado: VD 4; mecánica; disparador de localización; ,
+| rearme manual; Atq +15 a distancia (1d4+4 más veneno, dardo); blancos múlti- |
+Uples (1 dardo por blanco en una zona de 1010) veneno (veneno de ciempiés
+| monstruoso Pequeño, TS Fortaleza [CD 10] resiste, 1d2 Des/1d2 Des); Buscar
+(CD 21); Inutilizar mecanismo. (CD 22). Precio de mercado: 12.090 po.
+Trampa de foso; VD 4; mecánica; disparador de localización; rearme
+manual; TS Reflejos (CD 20) evita; 80. de profundidad ( 8d6, caída); Buscar
+¡(CD 20); Inutilizar mecanismo (CD 20). Precio de mercado: 3.000 po.
+Trampa de foso con estacas: VD 4; mecánica; disparador de localización; re- +
+arme manual; TS Reflejos (CD 20) evita; 60' de profundidad (6d6, caída); estacas |
+¿de foso (Atq +10 cuerpo a cuerpo, 1d4 estacas por blanco para 1d4+5 cada una);
+"Buscar (CD 20); Inutilizar mecanismo (CD 20). Precio de mercado: 4.000 po. |
+Trampa de foso de boca ancha con estacas: VD 4; mecánica; disparador de
+localización; rearme manual; TS Reflejos (CD 20) evita; 20 de profundidad (2d6,
+caída) blancos múltiples (el primer blanco en cada una de dos casillas de 5' adyacentes); estacas de foso (Atq +10 cuerpo a cuerpo, 1d4 estacas por blanco para
+:4d4+2 cada una); Buscar (CD 18); Inut, mec, (CD 25). Precio de mercado: 7.200 po.
+| Trampa de foso oculto: VD 4; mecánica; disparador de localización; rear-
+Lme manual; TS Reflejos (CD 20) evita; 40' de profundidad (4d6, caída); blancos
+¿múltiples (el primer blanco en cada una de dos casillas de 5' adyacentes); Bus-
+| car (CD 25); Inutilizar mecanismo (CD 17). Precio de mercado: 6,800.po.
+| Trampa de guadaña en el muro: VD 4; mecánica; disparador de localiza-
+| ción; rearme automático; Atq +20 cuerpo a cuerpo (2d4+8/x4, guadaña); Bus-
+¡car (CD 21); Inutilizar mecanismo (CD 18). Precio de-mercado: 17.200 po.
+Trampa de impronta de la serpiente sepia: VD-4; disparador por conjuro;
+sin rearme; efecto de conjuro (impronta de la. serpiente sepia, mago de 5 nivel, TS Reflejos [CD 14] niega); Buscar (CD 28); Inutilizar mecanismo (CD
+28). Coste: 650.po por contratar a un PNJ lanzador de conjuros,
+Trampa de lanzar maldición: VD.4, dispositivo mágico; disparador de]
+contacto (detectar el caos); rearme automático; efecto de conjuro (lanzar mal- |
+dición, clérigo de 5 nivel, TS Voluntad [CD 14] niega); Buscar (CD 28); id
+tilizar mecanismo (CD 28). Coste: 8.000 po,.640 PX. j
+Trampa de rayo relampagueante: VD 4; dispositivo mágico; disparador de
+proximidad (alarma); rearme automático; efecto de conjuro (rayo relampagueante, mago de 5: nivel, TS Reflejos [CD 14] mitad de daño, 5d6 eléctrico); Buscar (CD.28); Inutilizar mecanismo (CD 28). Coste: 7.500 po, 600 PX.
+Trampas de VD Su
+_ Descarga de dardos: VD 5; mecánica; disparador de localización; rearme
+| manual; Atq +18 a distancia (1d4+1, dardo); blancos múltiples (dispara 1d8
+| dardos por blanco en una zona de 10'X10) Buscar (CD 19); Inutilizar me-
+| canismo (CD 25). Precio de.mercado: 18.000 po.
+Estatua móvil asesina; VD. 5; mecánica; disparador de localización; rearme
+automático; desarme por interruptor oculto (Buscar [CD 25)); Atq +16 cuerpo a
+cuerpo(1d12+8/X3, gran hacha); blancos múltiples (ambos brazos atacan); Buscar
+(CD 25); Inutilizar mecanismo (CD 18). Precio de mercado: 22.500 po.
+Muro con estacas envenenadas: VD 5; mecánica; disparador de localización;
+rearme manual; Atq +16 cuerpo acuerpo (14844 másveneno, estaca) blancos múltiples (el blanco más próximo en cada una de dos casillas de S'adyacentes); veneno
+(veneno de araña monstruosa Mediana, TS Fortaleza [CD 12] resiste, 1d4 Fue/1d4
+¿Fue) Buscar (CD 17); Inutilizar mecanismo (CD 21). Precio de mercado: 12.650 po.
+Pomo de puerta embadurnado con veneno de contacto: VD 5; me-
+[cánica; disparador de contacto (unido); rearme manual; veneno (vomicalia,
+|TS Fortaleza [CD 13] resiste, 0/3d6 Con); Buscar (CD 25); Inutilizar meca-
+|nismo.(CD.19).. Precio de mercado: 9.650 po.
+Trampa de asesino fantasmal: VD 5; dispositivo mágico; disparador de
+proximidad (alarma cubriendo toda la habitación); rearme automático;
+efecto de conjuro (asesino fantasmal, mago de 7 nivel, TS Voluntad [CD 16].
+descree y TS Fortaleza [CD 16] parcial); Buscar (CD 29); A
+Trampa de bola de fuego: VD 5; dispositivo mágico; disparador de a
+tacto; rearme automático; efecto de conjuro (bola de fuego, mago de 8: nivel,,
+po Reflejos [CD 14] mitad de daño,.gd6 fuego); Buscar (CD 28); Inutilizar'
+| Trampa de desplome: VD 5; mecánica; disparador de localización; rel arme manual; Atq +15.c/c(6d6); blancos múltiples (puede golpear a todos.
+los personajes en dos casillas adyacentes especificadas); Buscar (CD 20),
+_¿Inutilizar mecanismo (CD 25). Precio de mercado: 15.000.po....——— |
+Trampa de foso; VD 5; mecánica; disparador de localización;. poste
+manual; TS Reflejos (CD 20) evita; 100' de profundidad (10d6, caída); Bus-,
+car (CD 20); Inutilizar mecanismo (CD 20). Precio de mercado; 5.000 po,
+Trampa de foso con estacas: VD 5; mecánica; disparador de localización; 1e-,
+arme manual; TS Reflejos (CD 25) evita; 40 de profundidad (4d6, caída); blancos
+múltiples (el primer blanco en cada una de dos casillas de 5' adyacentes); estacas.
+| de foso (Atq +10 cuerpo a cuerpo, 1d4 estacas por blanco para 1d4+4. cada una)
+¿Buscar (CD 21); Inutilizar mecanismo (CD 20). Precio de mercado; 13.500 po
+| Trampa de foso con estacas (80” de profundidad): VD 5; mecáni
+| disparador de localización; rearme manual; TS Reflejos (CD 20) evita; 80
+de profundidad (8d6, caída); estacas de foso (Atg +10 cuerpo.a cuerpo, 1d4,
+estacas por blanco para 1d4+5 cada una); Buscar (CD 20); Inutilizar meca,
+nismo (CD 20), Precio de mercado; 5.000 po. del |
+Trampa de foso oculto: VD 5; mecánica; disparador de Jocalización;1 rear-)
+me manual; TS Reflejos (CD 20) evita; 50' de profundidad (5d6, caída); blancos
+múltiples (el primer blanco en cada una de aca
+car (CD 25); Inutilizar mecanismo (CD 17). Precio de mercado; 8.500. po....
+Trampa de fuego: VD 5; conjuro; disparador por conse
+¿to de conjuro (tnmpa de fuego, mago de 7* nivel, TS Reflejo [CD.16] mirada
+daño, 1d4+7 fuego); Buscar (CD 29); Inutilizar mecanismo (CD 29
+305 po por contratar a un PNJ lanzador de conjuros. LE -
+Trampa de inundación: VD 5; dispositivo mágico; disparador dep proxi:
+midad; rearme automático; no hay tirada de ataque (mira la nora); Buscar (CD.
+20); Inutilizar mecanismo (CD 25). Nota: la habitación se inunda en 4 asaltos.
+(consulta Reglas de ahogarse, en la pág. 303). Precio de mercado: 17,500 po,.
+Trampa de vapor de polvo de ungol: VD 5; mecánica; disparador de loc+
+lización; rearme manual; gas; blancos múltiples (todos los blancos.en-una habi
+tación de 10X10”) inevitable, activación retardada (2 asaltos); veneno (polvo de
+ungol, TS Fortaleza [CD 15] resiste, 1 Car/1d6.Car +1 consunción Car; Buscar
+(CD 20); Inutilizar mecanismo (CD 16). Precio de mercado: 9.000 po.
+Trampasde VD6
+Bloques con estacas desdecisecho: VD: 653 mecánica; disparador de localización; rearme por reparación; Atq +20 cuerpo a cuerpo (6d6, estacas)
+blancos múltiples (todos los blancos en una zona de 1010”) Buscar (CD
+24); Inutilizar mecanismo (CD 20). Precio de mercado: 21.600 po.
+Cuchillas giratorias envenenadas: VD 6; mecánica; disparador de tiempo;
+rearme automático; desactivación por cerradura oculta (Buscar [CD 25], Abrir cerraduras [CD 30]); Atq +10 cuerpo a cuerpo (1d4+4/19-20 más veneno, daga); veneno (veneno de gusano púrpura, TS Fortaleza(CD 24) resiste, 1d6 Fue/2d6 Fue).
+blancos múltiples (un blanco en cada una de tres casillas de 5 predeterminadas);
+Buscar (CD 20); Inutilizar mecanismo (CD-20). Precio de mercado: 30.200 po.
+Descarga de lanzas: VD 6; mecánica; disparador de proximidad; rearme por reparación; Atq +21 a distancia (1d8, lanza); blancos múltiples (1d6
+lanzas por blanco en una zona de 10X10'); Buscar (CD 26); Inutilizar mecanismo (CD 20). Precio de mercado: 31.200 po. |
+Glifo custodio (explosión): VD 6; conjuro; disparador por conjuro; sin rearme,
+efecto de conjuro (glifo custodio [explosión], clérigo de 16'nivel, TS Reflejos[CD14]1
+mitad de daño, £d8 sónico); blancos múltiples (todos los blancosa 5) Buscar (CD |
+28); Inut. mec. (CD28). Coste: 680 po por contratar a un PNJ lanzador de conjuros,
+Habitación comprimidora: VD 6; mecánica; disparador de tiempo; rear:
+me automático; desactivación por interruptor oculto (Buscar [CD 25);
+¿queseunen (12d6, aplastamiento); blancos múltiples (todos los blancosen una
+l habitación de 1010); inevitable; activación retardada (4 asaltos); Buscar (CD!
+/20); Inurilizar mecanismo (CD 22). Precio de mercado: 25,200 po.
+| Muro desplomable: VD 6; mecánica; disparador de proximidad; sin
+es Atg +20. cuerpo a cuerpo (8d6. Bloques de roca); blancos múltiples

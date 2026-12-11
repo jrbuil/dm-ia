@@ -1,0 +1,119 @@
+Constreñir (Ex): un híbrido con cola de serpiente inflige daño adicional (1d4+3 si tiene piernas, o 1d6+3 si no) con una prueba de presa
+con éxito contra una criatura lo suficientemente pequeña como para
+constreñirla.
+YUAN-TI ABOMINACIÓN
+Humanoide monstruoso Grande
+Dados de golpe: 9d8+27 (67 pg)
+Iniciativa: +5
+CA: 22 (1 tamaño, +1 Des, +10 natural, +2 escudo pesado de gran
+calidad), toque 10, desprevenido 21
+Ataque base/Presa: +9/+17
+Ataque: cimitarra de gran calidad +13 c/c (1d8+4/18-20) o arco largo de
+gran calidad (bonificador +4 a Fue) +10 a distancia (2d6+4/x3)
+Ataque completo: cimitarra de gran calidad +13/+8 c/c (1d8+4/18-20)
+y mordisco +7 c/c (2d6+3 más veneno) o arco largo de gran calidad
+(bonificador +4 a Fue) +10/+5 a distancia (2d6+4/x3)
+Espacio/Alcance: 10'/10'
+Ataques especiales: agarrón mejorado, aptitudes sortílegas, aversión,
+constreñir 1d6+6, producir ácido
+Cualidades especiales: detectar veneno, forma alternativa, poder
+camalcónico, RC 18, visión en la oscuridad hasta 60'
+Salvaciones: Fort +6, Ref +7, Vol +11
+Características: Fue 19, Des 13, Con 17, Int 20, Sab 20, Car 18
+Habilidades: Artesanía o Saber (dos cualesquiera) +17, Avistar +19,
+Concentración +15, Esconderse +8*, Escuchar +19, Moverse
+sigilosamente +12
+Dotes: Alerta”, Esquiva, Iniciativa mejorada, Lucha a ciegas?,
+Movilidad, Pericia en combate
+Entorno: bosques cálidos
+Organización: solitario, pareja, banda (3-4), comitiva (2-13 puracasta,
+2-5 híbridos y 2-4 abominaciones), o tribu (20-160 puracasta, 10-80
+híbridos y 10-40 abominaciones)
+Valor de desafío: 7
+Tesoro: doble estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +7
+Esta criatura se parece a una gran serpiente, excepto en que sus ojos tiene una
+mirada de inteligencia maligna que la traicionan y en que posee dos corpulentos
+brazos humanoides.
+Las abominaciones yuan-ti son serpientes monstruosas con brazos
+parecidos a los humanos, Los rasgos serpentinos de una abominación
+pueden reflejar los de cualquier variedad de serpiente venenosa, así
+pues una abominación puede tener las escamas relucientes de una
+mamba negra o la cabeza triangular de una víbora. Por regla general
+estos rasgos son uniformes en una única comitiva de yuan-ti y a
+menudo señalan el rango dentro de la tribu.
+Una abominación yuan-ti mide entre 8 y 12' de largo y pesa entre
+Combate
+Las abominaciones son los cerebros de la sociedad yuan-ti, y empujan
+a sus parientes menores a combatir mientras se quedan a retaguardia.
+Mientras sus subordinados luchan, las abominaciones contemplan
+cuidadosamente lo que ocurre, identificando a los enemigos más peligrosos y sus aptitudes más preocupantes, luego intentan neutralizar a
+esos enemigos con sus amplias aptitudes sortílegas y psiónicas.
+Agarrón mejorado (Ex): para usar esta aptitud, la abominación con
+cabeza de serpiente debe tener éxito con su ataque de mordisco a una
+criatura Grande o menor. Entonces puede intentar efectuar una presa como
+acción gratuita sin provocar un ataque de oportunidad. Si tiene éxito en la
+prueba de presa resultante inmovilizará a su oponente y podrá constreñir.
+Aptitudes sortílegas: a voluntad: enmarañar (CD 15), trance animal
+(CD 16); 3 al día neutralizar veneno (CD 17), oscuridad profunda, sugestión,
+(CD 16); 1 al día miedo (CD 18), polimorfar funesto (CD19; solamente en,
+forma de serpiente). Estas aptitudes son como los conjuros lanzados,
+por un lanzador de conjuros de 10" nivel. La CD de la salvación utiliza,
+el bonificador de Carisma.
+Aversión (St): una abominación yuan-ti puede crear psiónicamente
+un efecto de compulsión que dirige contra una criatura situada en un
+radio de 30'. El receptor debe tener éxito en una salvación de Voluntad
+(CD 22) o sentirá aversión hacia las serpientes durante 10 minutos. Los.
+receptores afectados deben mantenerse al menos a 20' de cualquier,
+tipo de serpiente o yuan-ti, ya esté vivo o muerto; si se encontrara,
+menos de esa distancia, se alejaría. Un receptor incapaz de huir, o uno,
+atacado por serpientes o yuan-ti, se verá anonadado por la repugnan:
+cia. esta repugnancia reduce la puntuación de Destreza en 4 puntos,
+hasta que el efecto se desvanezca o el sujeto ya no se encuentiea!
+menos de 20' e una serpiente o un yuan-ti. Por lo demás, esta aptitudes
+igual al conjuro antipatía lanzado por un lanzador de 162 nivel, La CD
+de la salvación utiliza el bonificador de Carisma.
+Constreñir (Ex): la abominación inflige 1d6+6 puntos de daño E.
+una prueba con éxito de presa.
+Poder camaleónico (St): una abominación yuan-ti puede cambiar psiónicamente su coloración y la de su equipo para que coincida con la del.
+entorno, concediéndole un bonificador de circunstancia de +10 a las
+pruebas de Esconderse.
+Producir ácido (St): el cuerpo de una abominación yuan-ti tiene el
+poder psiónico de exudar ácido, infligiendo 3d6 puntos de daño por.
+ácido a todo el que lo toque, incluyendo a una criatura impactada por.
+su ataque de mordisco. Si la abominación está apresando y sujetando.
+a un enemigo cuando utilice este poder, su abrazo inflige 5d6 pl
+de daño por ácido. El ácido quedará inerte cuando se separe del cuerpo.
+del yuan-ti y éste es inmune a sus efectos.
+Veneno (Ex): herida, salvación Fortaleza (CD 17); daño inicial] Ñ
+secundario 1d6 puntos de Constitución. La CD de la salvación utiliza;
+el bonificador de Constitución.
+Habilidades: una abominación yuan-ti siempre puede elegir 10.en
+las pruebas de Trepar, incluso si está apresurada o amenazada,
+Esta criatura posee un bonificador racial de +8 a cualquier prueba '0
+de Nadar para efectuar cualquier acción especial o evitar un peligro,
+Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en línea recta.
+*Las abominaciones yuan-ti que utilicen su poder camaleónico obtienenun
+bonificador de circunstancia de +10 a las pruebas de Esconderse.
+OO ZARCICULOS
+Planta Enorme
+Dados de golpe: 9d8+54 (94 pg)
+Iniciativa: —1
+Velocidad: 20' (4 casillas)
+desprevenido 16
+Ataque base/Presa: +6/+23
+Ataque completo: mordisco +13 c/c (2d8+9) y 2 zarcillos +8 c/c
+Espacio/Alcance: 15'/15'
+Ataques especiales: agarrón mejorado, engullir, parálisis |
+Cualidades especiales: rasgos de planta, regeneración 10, visión en |
+penumbra J
+Salvaciones: Fort +12, Ref +2, Vol +4 de
+Características: Fue 28, Des 9, Con 22, Int 3, Sab 8, Car 3 El
+Habilidades: Avistar +1, Esconderse +9, Escuchar +1, Moverse /
+sigilosamente +1
+Dotes: Alerta, Ataque poderoso, Sigiloso, Voluntad de hierro
+Entorno: bosque templados
+Organización: solitario

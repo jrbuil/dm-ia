@@ -1,0 +1,114 @@
+deel que saltaste. Igual que con el salto de longitud, lu Crresdobleiino.
+comienzas comiendo al menos 20.
+Distancia de salto de altura! CD de Saltar”
+E pa J
+MEA 3
+¿No incluye el alcance wertical. vera continuación.
+* Requiere una carrera iniclal de. 20', Sin esta, debla la CD.
+Obviamente, la dificultad de alcanzar una determinada alrura depende
+¡del tamaño de un personajeo criatura. El alcance vertical máximo (la al-
+¡io que puede alcanzar la criotura sin saltar) para una criatura media de |
+¡uodeterminado tamaño se muestra en lo tabla siguience. Lin humano tel
+(pico, como cualquier criatura Mediana, puede alcanzar una altura de $,
+sin saltar, Los cuadrúpedos (como los caballos) no tienen el mismo qlconce vertical que los bipedos, por lo que debes tratarlos como si tuvieran
+unecategoria de tamaño menos.
+Tamaño de la criatura Alcance vertical
+Colosal 128"
+¡Gargantuesco ab
+¿Encirprse 372
+¡Grande 16
+¡Mediano y
+¡Pequeño 4 nn
+¡Menudo El
+¿Dimánuto L =_—
+¡Minásculo 12"
+Sully encima: puedes saltar sobre un objeto de laaltura dem cintura,
+como Und mesa o roca pequeña, con una prueba de Saltara CD 10. Hacer.
+sto Cent como un movimiento de 16, por lo que si tu velocidad «e de,
+30), puedes moverte 20), y trás ello saltar sobre un mostrador, No necesi
+fs una carrera inicial para saltar encima de algo, par lo que la CD nase/
+dobla sino da realizas |
+Saltar hacia abajo: si saltas intenclonadomente hacia abajo desde una altura, sufres menos daño que si te hubieses caído. La CD para saltar hacia
+abijo es de-15, No necesitas uno carrecainicial para ello; por lo que la CD
+nose dobla sino la realizas.
+Si tienes éxito en da proeba, el daño de caída se calcula como si hubisss caido desde una altura 10 menor de La real. Asi, si salras desde tuna al-
+¿arade tan sólo 10 no recibes daño alguno, y sisaltas desde una altura de
+¡Mñsotres daño como si sólo hubieses caído 10.
+¡¿—Acción: ninguna. Una pruebe de Saltar se incluye en el movimiento,
+pardo que es parte de una acción de movimiento. Sitequedas sin movi
+miento en medio de un salto. tu siguiente acción (sea en este Turno o, sl
+enecesirio, en el siguiente) debe ser uno acción de movimiento para
+completar el salto,
+Especial: los efectos queammentan tu movimiento también aumentan
+to distancia de salto, ya que tu prueba está modificada por tu velocidad,
+Sitienes la dote de Correr. cecibes un bonificador 44. en las pruebas de
+Saltar en todos los saltos realizados después de una curreca inicial.
+Los medianos. obtienen tun bonificador +2 racial enosus pruebas de Sal-
+¡urporser gentes ágiles y atléticas,
+Sitienes la dote Aceobárico, recibes un bonificador +2 en las pruebas
+leslar — —=
+Sinergia. si tienes 50 másangosen Piruetas, obtendrás un bonifics
+¡me endos pruebas de Saltar, E |
+Si tienes 5.0 ms rungos en Saltar, recibes un bonificador +2 en la
+pruebas de Piruetas.
+SANAR (SAB) |
+Utiliza est habilidad para evitar que muera un amigo herido de grave |
+dad, para ayudar a otros a recuperarse conomayor rapidez de sus heridas, |
+para evitar que Un compañero sucumbe por culpa del aguijón de un dra.
+¿co, o para tratar una enfermedad.
+/-— Prueba: la CD yel efecto dependerán de lo que intentes hacer
+Tarea ED de Sanar
+Primeros auillós 15
+¿Cuidados a larso plazo 14
+Tratar una herida de abrojo, brotar de espinos o pltdros puntiagudas 15
+Tratar un veneno O del veneno
+Tratar una enfermedad CD de la enfermedad
+Primeorrsamclios: los primeros auxillos suelen servir para salvar ú un
+personaje moribundo, Cuando un personaje tiene puntos de golpe nega-
+¿tivos y continús perdiendo más (al ritmo de 1 porasalto, 1 por hora o 1
+¿por día), esta habilidad te permite estabilizar su situación. Un personaje
+Jestable no recuperaci puntos de golpe, pero si dejará de perderlos lcon-,
+¿sulto Monbundo, en la pág. 145)
+Cuidados d hergo plazo: proporcionar cuidados a largo plzo implica tratar
+ala persona berida durante un dis como minimo. Si tienes éxito en tu prueba de Sanar, el paciente recupera puntos de vida o de caracteristica (que se
+hayan perdido por daño temporal) dl doble del ritmo normal 2 puntos de
+golpe por nivel por 8 horas de descanso total cada día, 0 4 puntos de golpe
+por nivel por cada día entero de descanso total; 2 puntos de caracreristica
+porá horas de descanso total cada día, 0 4 puntos de cometeristica por cada,
+¿día comple to de descanso total. Puedes atender a un máximo de 6 pacien- |
+tesale vez yonecesitarás ciertos materiales 5 vendas, iÍmpguentos ec.) que,
+pueden obtenerse sin problemas en las tierras habitadas,
+Proporcionar cuidados a largo plazo contará como actividad seligada|
+pura el sinador (que no puede darse cuidados a luego plazo 4 si mismo. |
+Tratar ua herida de abrmajo, brotorde espinas o piedras puntiagudas: toda cria.
+tura que pise un abrojo verá su welocidad reducida a la mitad de la normal.
+Una pruebe con éxito de Sanar eliminará sta penalización al movimiento,
+Una criavara que baya resultado herida porun conjuro de brotar de 0s>
+pinaso predras puntiagudas deberá tener exito ensuselvación de Reflejos o
+sufrirá heridas que reducirán su velocidad en 1,/3, Otro personaje podrá
+ayudarle a eliminar esta penalización dedicando 10 minutos a vendar sus
+heridas y teniendo éxito enana prueba de Soñar con une CD equivalentea lo salvación del conjuna.
+Tratan venche: creta veneno sipnificiatender a un personaje que
+haya sido envenenado y vayaca sufrir más daño (o algún otro efecto) por
+culpa de éste. Debes realizar una prueba de Sanar cada vez que la victima
+haga un TS contre veneno; el envenenado usará el resultado de to tirada
+cuando sea mejor que el de su TS.
+Tratar una enfermedad: tratar uno enfermedad significa atender a un
+personaje enfermo. Debes realizar una prueba de Sanar cada vez. que la
+victima haga un TS contra los ebectos de la enfermedad; el paciente usará
+el resultado de tu tirada cuando sea mejor que el de su TS,
+Acción: proporcionar primeros auxilios, tretor una herido o tratar un
+veneno es una acción estándar, Tratar na enfermedad o atender a una
+ertatuca hecida porun conjuro brotar de espinas. o prédres puntiagudas re
+quiere LO minutos de trabajo. Proporcionar cuidados a largo plazo requiere 8 horas de sctividad ligera.
+Nuevos intentos: varía. En general, no puedes intentar de nuevo tna
+prueba de Sanar sin tener evidencias de que la prueba anterior £all6. Por ,
+ejemplo, hasta que un personaje envenenado no hace un TS contra la he.
+cida envenenado que has tratado, no sabes si tu prueba de Sanar tuvo dxd- |
+too na por lo queno puedes realizar un nuevo intento. Siempre puede |
+¡repetirse una prueba pura proporcionar primeros amálios, suponiendo.
+que el objetivo del intento previo siga estando vivo. en,
+Especial: n personaje con la dote Autosuficiente obtiene un bonifi-
+¿cador+2e0 du pruebas de Sanar
+¿El material de curandero (pág. 136) te proporciona un bonificador +2
+(de circunstancia en los pruebas de Sanar,

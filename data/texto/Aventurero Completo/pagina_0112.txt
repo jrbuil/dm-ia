@@ -1,0 +1,92 @@
+cualquier ataque de este tipo restante contra otros oponentes,
+de la forma habitual). No obstante, una criatura provocada
+todavía puede lanzar conjuros, realizar ataques a distancia,
+moverse o llevar a cabo otras acciones con normalidad. El uso
+de esta dote restringe tan sólo los ataques cuerpo a cuerpo.
+Especial: un guerrero puede elegir Provocador como una
+de sus dotes adicionales de clase.
+¡RASTREADOR DEVOTO
+Has encontrado el equilibrio entre tu entrenamiento forestal
+y tu devoción al adiestramiento religioso, fundiendo ambos
+aspectos en un todo perfecto.
+Prerrequisitos: Rastrear, castigar al mal, empatía salvaje.
+Beneficio: si tienes niveles de paladín y de explorador,
+éstos se apilan para calcular los bonificadores de daño adicional infligido por tu aptitud de castigar al mal y de tu rasgo
+de clase de empatía salvaje. Esta dote no te proporciona usos
+diarios adicionales de castigar al mal.
+Si tienes tanto el rasgo de clase montura especial como el
+de compañero animal, puedes designar a la primera como
+éste. La montura gana todos los beneficios de ambos rasgos.
+Por ejemplo, la montura especial de un paladín de 5? nivel/
+explorador de 6” nivel tendrá un bonificador de +4 a los DG,
+un ajuste de armadura natural de +6, Fuerza +2, Destreza +1,
+dos trucos adicionales e Inteligencia 6, así como las aptitudes
+especiales de compartir conjuros, compartir TS, evasión
+mejorada, vínculo y vínculo de empatía.
+Además, puedes adquirir libremente niveles de las clases
+de paladín y de explorador. Sin embargo, debes continuar
+siendo legal bueno para conservar tus aptitudes de paladín
+y adquirir niveles de esta clase. Asimismo, todavía sufres los
+penalizadores a los PX por tener varias clases con dos o más
+niveles de diferencia.
+REFLEJOS INTUITIVOS
+Tu agudo intelecto te proporciona un asombroso don para
+evitar efectos peligrosos.
+Beneficio: sumas tu modificador de Inteligencia (en vez del
+de Destreza) a tus salvaciones de Reflejos.
+SENTIDO DEL PELIGRO
+Eres un individuo inquieto.
+Prerrequisitos: Iniciativa mejorada.
+Beneficio: una vezal día, puedes tirar de nuevo una prueba
+de iniciativa que acabes de realizar, y utilizas la mejor de las
+dos. Debes decidir tirar de nuevo antes de que comience el
+asalto,
+SUBSÓNICO
+Tu música puede afectar incluso a aquellos que no la oigan
+conscientemente.
+Prerrequisitos: Interpretar 10 rangos, música de bardo.
+Beneficio: puedes producir música o poesía de una manen:
+tan sutil que los oponentes no la perciben, aunque tus aliados
+siguen ganando todos los beneficios habituales de tu música
+de bardo. De manera similar, puedes afectar a los adversarios
+que se hallen dentro del alcance con tu música, si bien, a no
+ser que te vean interpretando o tengan algún otro modo de
+descubrirlo, no pueden determinar el origen del efecto.
+TASAR OBJETO MÁGICO
+Tu capacidad para calcular el valor de un objeto y tu conoci
+miento de la magia te permiten determinar las propiedades
+exactas de uno mágico sin utilizar el conjuro identificar o
+magia similar.
+Prerrequisitos: Conocimiento de conjuros 5 rangos, Saber
+(arcano) 5 rangos, Tasación 5 rangos.
+Beneficio: si sabes que un objeto es mágico, puedes utilizar Tasación para identificar sus propiedades. Sin embargo,
+este uso de Tasación todavía precisa de 8 horas de trabajo
+ininterrumpido y consume materiales especiales por valor
+de 25 po. La CD de la prueba es de 10 + el nivel de lanzador
+del objeto.
+TRAMPERO TACTIL
+Puedes confiar en tus rápidos reflejos y tus hábiles dedos
+en vez de en tu intelecto a la hora de registrar una sala ol
+desactivar una trampa.
+Beneficio: sumas tu bonificador de Destreza (en vez del
+de Inteligencia) en todas tus pruebas de Buscar o Inutilizar
+mecanismo.
+Además, no sufres ningún penalizador en estas pruebas
+debido a oscuridad o ceguera.
+VÍNCULO NATURAL
+Tu vínculo con tu compañero animal es excepcionalmente
+fuerte.
+Prerrequisitos: compañero animal.
+Beneficio: suma 3 a tu nivel de druida efectivo para
+determinar los DG y trucos adicionales, aptitudes especiales
+y otros bonificadores que recibe tu compañero animal (ver
+pág. 36 del Manual del jugador). Este bonificador nunca puede
+hacer que tu nivel de druida efectivo supere a tu nivel de
+personaje.
+VUELO MEJORADO
+Ganas una maniobrabilidad de vuelo mayor de lo habitual.
+Prerrequisitos: aptitud de volar (de manera natural,
+mágicamente o mediante cambio de forma).
+Beneficio: tu clase de maniobrabilidad de vuelo mejora
+en una (de torpe a mala, de mala a regular, de regular a buena
+o de buena a perfecta).

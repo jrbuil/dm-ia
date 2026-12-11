@@ -1,0 +1,92 @@
+— Idiomas automáticos: común, orco. Idiomas adicionales: enano,
+gigante, gnoll, infracomún, trasgo.
+— Clase predilecta: bárbaro.
+SEMIORCO
+Estos cruces de orco y humano pueden encontrarse tanto en la sociedad orca
+como en la humana (donde su situación varía de acuerdo a los sentimientos
+locales), o en sus propias comunidades. Los semiorcos suelen heredar una
+buena combinación de las características físicas de sus padres. Son tan altos
+como los humanos y algo más fuertes, gracias a sus músculos. Tienen un
+color verdoso, la frente inclinada, unos colmillos sobresalientes, dientes pro-
+- minentes y un vello corporal áspero. Los semiorcos que han vivido entre los
+orcos o cerca de ellos tienen cicatrices, siguiendo la tradición orca.
+Rasgos de semiorco: los semiorcos poseen los rasgos raciales siguientes.
+o —+2 Fuerza, -2 Inteligencia, 2 Carisma.
+— Tamaño Mediano.
+— La velocidad táctica terrestre de un semiorco es de 30".
+— Visión en la oscuridad hasta 60".
+— Sangre de orco: para todos los efectos relacionados con la raza, un
+¡semiorco es considerado como un orco. Por ejemplo, los semiorcos son
+igualmente vulnerables a los efectos que afectan a los orcos debido a los
+antepasados que tienen de esa raza, y pueden utilizar los objetos mágicos
+que solamente pueden ser utilizados por orcos.
+— Idiomas automáticos: común, orco. Idiomas adicionales: abisal,
+dracónico, gigante, gnoll, trasgo.
+— Clase predilecta: bárbaro.
+A OSO
+'¡Humanoide Mediano (trasgoide)
+¿Dados de golpe: 3d8+3 (16 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 17 (+1 Des, +3 natural, +2 cuero, +1 escudo ligero), toque 11,
+desprevenido 16
+Ataque base/Presa: +2/+4
+Ataque: maza de armas +5 c/c (1d8+2) o jabalina +3 a distancia (1d6+2)
+Ataque completo: maza de armas +5 c/c (1d8+2) o jabalina +43 a
+distancia (1d6+2)
+Espacio/Alcance: 5'/5'
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la oscuridad hasta 60'
+Salvaciones: Fort +2, Ref +4, Vol +1
+Características: Fue 15, Des 12, Con 13, Int 10, Sab 10, Car 9
+Habilidades: Avistar +4, Esconderse +4, Escuchar +4, Moverse
+sigilosamente +6, Trepar +3
+Dotes: Alerta, Soltura con un arma (maza de armas)
+Entorno: montañas templadas
+'Organización: solitario, banda (2-4) o partida (11-20 más 150% de no
+Ñ combatientes, 2 sargentos de 22 nivel y 1 líder de 22. 5% nivel)
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Este humanoide salvaje y musculoso mide 7' de altura. Un pelaje áspero cubre
+la mayor parte de su cuerpo. Su boca está llena de largos y afilados colmillos, y
+su nariz guarda cierto parecido con la de un oso.
+Los osgos (también llamados bugbears), los más grandes y fuertes de los
+¡trasgoides, son más agresivos que sus parientes más pequeños. Esas criatu-
+¡ras viven para cazar a toda criatura más débil que ellas.
+La nariz es la causa del origen de su nombre, aunque estas criaturas no
+¡están relacionadas con los osos. Su piel resistente y garras afiladas también
+se asemejan a las de estos animales, pero sin embargo las manos de un
+osgo son mucho más diestras que las zarpas de un oso. Las garras de estas
+criaturas son demasiado pequeñas para ser utilizadas como armas eficaces.
+Los osgos hablan el trasgo y el común.
+Osgo
+METIA
+COMBATE
+Los osgos prefieren tender emboscadas a sus oponentes siempre que sea
+posible. Cuando cazan, suelen enviar exploradores por delante del grupo
+principal que, si detectan a la presa, vuelven para dar la noticia y reunir
+refuerzos. Los osgos atacan de forma coordinada y sus tácticas son, si no
+brillantes, sí acertadas.
+Habilidades: los osgos poseen un bonificador racial de +4 a las pruebas de Moverse sigilosamente.
+LA SOCIEDAD DE LOS OSGOS
+Los osgos prefieren habitar en regiones montañosas templadas con muchas
+cuevas, donde viven en unidades tribales pequeñas, liderada cada una por un
+único osgo, normalmente el más grande y feroz. En todas ellas hay el mismo
+número de jóvenes que de adultos. Los niños no se unen a los adultos en el
+combate, pero lucharán para protegerse a sí mismos o a sus madrigueras.
+Sólo tienen dos objetivos reales en la vida: la comida y el tesoro, y consideran que las presas y los intrusos son una valiosa fuente de ambas cosas.
+Estas criaturas, extremadamente codiciosas, aprecian cualquier cosa que
+brille, incluidas las armas y armaduras, y nunca pierden una oportunidad de
+aumentar sus reservas mediante el robo, el saqueo o las emboscadas. En raras
+ocasiones, tratan de negociar con otros seres si creen que pueden ganar algo,
+pero no son negociadores hábiles, perdiendo la paciencia con rapidez si tales
+encuentros se alargan demasiado. A veces se los ha encontrado dirigiendo a
+trasgos y grandes trasgos, a los que atemorizan despiadadamente.
+Los osgos sobreviven principalmente gracias a la caza, y comen cualquier cosa que logren derribar, Toda criatura es una fuente legítima de
+comida, incluyendo a los monstruos e incluso sus parientes más pequeños. Cuando la caza escasea, hacen una nueva incursión y emboscada para
+llenar sus marmitas y hacer un buen estofado.
+La mayoría de osgos adoran a una deidad llamada Hruggek, que se
+deleita con las emboscadas seguidas de un frenético combate.

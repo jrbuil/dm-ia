@@ -1,0 +1,118 @@
+MEFIT DE HIELO
+Ajeno Pequeño (aire, extraplanario, frío)
+niciativa: +7
+Velocidad: 30' (6 casillas), VL50' (perfecta)
+¿CA:18 (+1 tamaño, +3 Des, +4 natural), toque 14, desprevenido 15
+¡Ataque base/Presa: +3/-1
+Ataque: garra +4 c/c (1d3 más 1d4 frío)
+Ataque completo: 2 garras +4 c/c (1d3 más 1d4 frío)
+¡Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+alidades especiales: curación rápida 2, inmunidad al frío, RD 5/
+mágica, visión en la oscuridad hasta 60, vulnerabilidad al fuego
+"Salvaciones: Fort +3, Ref +6, Vol +3
+Características: Fue 10, Des 17, Con 10, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +9, Esconderse +13, Escuchar +6, Moverse
+sigilosamente +9, Uso de cuerdas +3 (+5 con ataduras)
+Dotes: Esquiva, Iniciativa mejorada
+Entorno: plano Elemental del aire
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+“Tesoro: estándar
+“Alineamiento: neutral (normalmente)
+¿Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+criatura alada tiene la apariencia de un humano en miniatura hecho de
+elo y nieve, con la piel transparente.
+Lo. méfit de hielo provienen del plano Elemental del aire.
+Estas criaturas tienen una actitud fría y distante, Miden cerca de 4' de
+to y pesan aproximadamente 30 lb.
+Los méfit de hielo hablan común y aurano.
+Combate
+Aptitudes sortílegas: 1 vez por hora: proyectil mágico como el conjuro lanzado por un lanzador de 3:* nivel; 1 vez al día: helar metal (CD 14) como el
+conjuro lanzado por un lanzador de 6 nivel. La CD de la salvación utiliza
+el bonificador de Carisma.
+Arma de aliento (Sb): cono de fragmentos de hielo de 10, daño 1d4 por
+frío, CD de Reflejos 12 para mitad de daño. Las criaturas vivas que fallen
+su salvación sufrirán congelación en la piel y los ojos, a no ser que posean
+inmunidad al frío o estén protegidas contra él. Esto les impondrá un penalizador de 4 a la CA y un penalizador—2 a las tiradas de ataque durante 3 asaltos. La CD de la salvación utiliza el bonificador de Constitución e incluye un
+bonificador racial de +1.
+| Curación rápida (Ex): un méfit de hielo sólo se cura cuando está en
+¡contacto con un fragmento de hielo de tamaño Menudo, como mínimo, o
+¡sila temperatura está en el punto de congelación o por debajo de éste.
+IÉFIT DE MAGMA
+Ajeno Pequeño (extraplanario, fuego)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas), VL SO" (regular)
+CA: 16 (+1 tamaño, +1 Des, +4 natural), toque 12, desprevenido 15
+Ataque base/Presa: +3/-1
+¿Ataque: garra +4 c/c (1d3 y 1d4 fuego)
+¡Ataque completo: 2 garras +4 c/c (1d3 y 1d4 fuego)
+¡Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+Cualidades especiales: curación rápida 2, inmunidad al fuego, RD 5/
+mágica, visión en la oscuridad hasta 60', vulnerabilidad al frío
+Salvaciones: Fort +3, Ref +4, Vol +3
+Características: Fue 10, Des 13, Con 10, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +6, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +7, Esconderse +11, Escuchar +6, Moverse
+sigilosamente +7, Uso de cuerdas +1 (+3 con ataduras)
+Dotes: Esquiva, Iniciativa mejorada
+Entorno: plano Elemental del fuego
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: 4-6 DG (Pequeño); 7-9 DG (Mediano)
+Ajuste de nivel: +3 (allegado)
+Esta criatura alada tiene la apariencia de un humano en miniatura de aspecto
+brutal, hecho de roca fundida y lava incandescente.
+Los méfit de magma provienen del plano Elemental del fuego.
+Estas criaturas son ignorantes y de pocas luces. Miden unos 4' de altura
+y pesan aproximadamente 60 lb.
+Los méfit de magma hablan común e ígnaro.
+Combate
+Aptitudes sortílegas: una vez por hora, el méfit de magma puede utilizar cambiar de forma, convirtiéndose en un charco de laya de 3' de diámetro y
+6” de profundidad. Su RD en esta forma mejorará basta 20/mágica y, aunque
+no podrá atacar mientras esté en forma de lava, sí podrá utilizar otras aptitudes sortílegas. Podrá moverse a una velocidad de 10', pero será incapaz de
+“correr”, En esta forma, el méfit puede pasar a través de agujeros pequeños o
+aberturas estrechas, incluso por simples rendijas. El toque del charco prende
+los materiales inflamables, como el papel, la paja o la madera seca.
+Una vez al día, el méfit de magma puede usar pirotecnia (CID 14), como
+el conjuro lanzado por un lanzador de 62 nivel pudiendo utilizarse a sí
+mismo como fuente de fuego sin infligirse daño alguno. La CD de la salvación utiliza el bonificador de Carisma.
+Arma de aliento (Sb): cono de magma de 10', daño 1d4 por fuego,
+CD de Reflejos 12 para mitad de daño. Las criaturas vivas que fallen su
+salvación sufrirán quemaduras en la piel y los ojos, a no ser que posean
+inmunidad al fuego o estén protegidas contra él. Esto les impondrá un
+penalizador de -4 a la CA y un penalizador —2 a las tiradas de ataque
+durante 3 asaltos. La CD de la salvación utiliza el bonificador de Constitución e incluye un bonificador racial de +1.
+Curación rápida (Ex): el méfit de magma sólo se cura cuando está en
+contacto con magma, lava o una llama que tenga, como mínimo, el tamaño
+de una antorcha,
+MÉFIT DE POLVO
+Ajeno Pequeño (aire, extraplanario)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +7
+Velocidad: 30' (6 casillas), Vl 50' (perfecta)
+CA: 17 (+1 tamaño, +3 Des, +3 natural), toque 14, desprevenido 14
+Ataque base/Presa: +3/—1
+Ataque: garra +4 c/c (1d3)
+Ataque completo: 2 garras +4 c/c (1d3)
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, arma de aliento, convocar méfit
+Cualidades especiales: curación rápida 2, RD 5/mágica, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +6, Vol +3
+Características: Fue 10, Des 17, Con 10, Int 6, Sab 11, Car 15
+Habilidades: Avistar +6, Diplomacia +4, Disfrazarse +2 (+4 a actuar),
+Engañar +8, Escapismo +9, Esconderse +13, Escuchar +6, Intimidar
++4, Moverse sigilosamente +9, Uso de cuerdas +3 (+5 con ataduras)
+Dotes: Esquiva, Iniciativa mejorada
+Entorno: plano Elemental del aire
+Organización: solitario (1), banda (2-4 méfit de variedades diversas) o
+turba (5-12 méfit de variedades diversas)

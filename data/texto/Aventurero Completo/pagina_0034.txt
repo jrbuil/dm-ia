@@ -1,0 +1,96 @@
+treza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+no son vulnerables a éste. Zaadi puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Compañero animal (Ex): Zaadi tiene una guepardo
+llamada Rula como su compañero animal (ver el Manual de
+monstruos, pág. 273). Su truco adicional es ataca.
+Beneficios del compañero animal: Zaadi y Rula
+comparten las cualidades especiales de vínculo y compartir
+conjuros.
+Compartir conjuros (Ex): Zaadi puede hacer que cualquier
+conjuro que lance sobre sí misma afecte también a su compañera animal si ésta está a 5” o menos en el momento de
+hacerlo. Además, puede lanzar un conjuro con un objetivo
+de “tú” sobre Rula.
+Vínculo (Ex): Zaadi puede controlar a Rula como una acción
+gratuita. Además, gana un bonificador de circunstancia de +4
+a todas las pruebas de empatía salvaje y Trato con animales
+realizadas con relación a su guepardo.
+Dagaconjurar (Ex): Zaadi puede lanzar un conjuro con
+componentes somáticos y materiales incluso cuando empuña
+una daga en cada mano. Si sostiene cualquier otra cosa que no
+sea una daga, debe tener al menos una mano libre para lanzar
+un conjuro que requiera alguno de estos componentes. Lanzar
+un conjuro de esta forma provoca ataques de oportunidad de
+la forma habitual. Además, Zaadi puede transmitir un conjuro
+de toque con un ataque de daga (ya sea uno de toque cuerpo
+a cuerpo o uno normal, pero no si la arroja).
+Encontrar trampas (Ex): Zaadi puede encontrar, desarmareo desactivar trampas con una CD de 20 o superior. Puede
+utilizar la habilidad de Buscar para localizar trampas mágicas
+y la de Inutilizar mecanismo para desactivarlas (CD de 25 +
+el nivel del conjuro utilizado para crearlas). Si su resultado
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+o desarmarla.
+Forma salvaje (Sh): dos veces al día, Zaadi puede transformarse en un animal de tamaño entre Menudo y Grande y
+revertir después a su forma original, como con un conjuro de
+polimorfarse. Sus formas preferidas son las de león y guepardo.
+Esta aptitud tiene una duración de 9 horas o hasta que revierta
+a su forma humana.
+i Zaadi utiliza su aptitud de forma
+Carras como daga
+salvaje para asumir forma animal mientras empuña sus
+dagas mágicas, incorpora los bonificadores de mejora y las
+cualidades especiales de éstas a los ataques naturales de su
+nueva forma. Cada uno de sus ataques de garra obtiene un
+bonificador de mejora de +1 (de su daga +1 y su daga afilada
++) y uno de ellos, la aptitud especial de afilada (de la segunda
+daga). Los beneficios duran mientras la forma salvaje esté en
+efecto.
+Pisada sin rastro (Ex): Zaadi no deja huella cuando
+se mueve por entornos naturales, por lo que no puede ser
+rastreada.
+Resistir la atracción de la naturaleza (Ex): Zaadi obtiene
+un bonificador de +4.en los TS contra las aptitudes sortílegas
+de las fatas.
+Zancada forestal (Ex): Zaadi puede atravesar terreno
+natural con arbustos espinosos, brezos, cubierto por malezay
+similar a velocidad normal y sin sufrir daño, o verse perjudicada de otro modo. No obstante, los terrenos que hayan sido
+manipulados mágicamente para obstaculizar el movimiento
+sí que le afectarán.
+Conjuros de druida preparados (8?nivel de lanzador): 0: curar
+heridas menores, detectar magia, detectar veneno, leer magia, luz,
+orientación divina; 1%: enmarañar (CD 14), fuego feérico, hechizar
+animal (CD 14), niebla de obscurecimiento, zancada prodigiosa;
+22 convocar plaga, filo flamígero (+9 toque c/c), fuerza de ton,
+resistir energía; 3: colmillo mágico mayor, curar heridas modera:
+das, dominar animal (CD 16), veneno (+9 toque c/c, CD 16); 4%
+descarga flamígera (CD 17), libertad de movimiento.
+Posesiones: armadura de cuero fortificante leve +1, daga afilada
++1, daga +1, arco corto con 20 flechas, 2 pociones de piel robliza
+(+2), poción de invisibilidad, rollo de pergamino de resistencia
+de oso, rollo de pergamino de gracia felina, 5 po.
+EJECUTOR DE LA CANCIÓN
+En toda la ciudad, ni siquiera el más vil de los asesinos infunde
+más respeto que los ejecutores de la canción nocturna. Pueden!
+estar en cualquier parte y golpear en cualquier momento. No
+puedes escapar a sus asombrosos sentidos y, lo peor de todo,
+a menudo trabajan en equipos de élite.
+Los ejecutores del Gremio de la canción nocturna (Ver
+pág. 167) se concentran en el combate basado en el sigilo
+que los pícaros con frecuencia aprenden, aunque renuncian
+a algunos de los aspectos de ser un ladrón relacionados con
+los juegos de manos y la persuasión. Sin embargo, no son
+meros secuaces; son mortíferos oponentes que golpean desde
+posiciones ocultas y se mueven silenciosamente detrás de sus
+enemigos. En combate, sumeta es eliminar a sus adversarios,
+no luchar, por lo que atacan rápidamente desde las sombras
+y no les preocupan el honor o la lucha justa, desdeñando
+burlonamente semejantes ideales como infantiles.
+Los pícaros son los personajes que más a menudo se convier:
+ten en ejecutores de la canción nocturna, aunque tambiénse
+sabe de bardos, guerreros y exploradores urbanos que adoptan
+la clase. De vez en cuando un mago o un hechicero es capaz

@@ -1,0 +1,110 @@
+Características: la Destreza de un esqueleto aun
+puntuación de Constitución o Inteligencia, su Sabid
+Carisma a 1.
+Habilidades: un esqueleto no posee habilidades.
+Dotes: un esqueleto pierde todas las dotes de la c;
+Iniciativa mejorada.
+Entorno: cualquiera, por regla general el mismo
+Organización: cualquiera.
+Valor de desafío: dependiendo de sus DG, com:
+siguiente:
+Dados de golpe Valor de desafio
+Tesoro: ninguno.
+Alineamiento: neutral maligno
+(siempre).
+Avance: según la criatura base (o — si la
+criatura base avanzaba según clase de personaje).
+Ajuste de nivel: —.
+—— ESTIRGE
+Bestia mágica Menuda
+Dados de golpe: 1d10 (5 pg)
+Iniciativa: +4
+Velocidad: 10' (2 casillas), Vl 40 (regular)
+desprevenida 12
+Ataque base/Presa: +1/-11 (+1 cuando está aferrad:
+Ataque: toque +7 c/c (aferrarse)
+Ataque completo: toque +7 c/c (aferrarse)
+Espacio/Alcance: 2 1/2, 0'
+Ataques especiales: absorción de sangre, aferrarse
+Cualidades especiales: visión en la oscuridad hast
+penumbra
+Salvaciones: Fort +2, Ref +6, Vol +1
+Características: Fue 3, Des 19, Con 10, Int 1, Sab 1
+Habilidades: Avistar +4, Esconderse +14, Escuchar
+Dotes: Alerta, Sutileza con las armas
+Entorno: marjales cálidos
+Organización: nidada (2-4), enjambre (5-8) o band:
+Valor de desafío: 1/2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: —
+Ajuste de nivel: —
+Esta criatura de aspecto desagradable parece un cruce en
+mosquito gigante. Tiene unas alas membranosas de m
+cuerpo peludo, ocho patas articuladas que terminan en |
+una probóscide parecida a una aguja.
+La estirge es una criatura parecida a un murciélago,
+sangre de los seres vivos. Aunque una a solas supone un
+la mayoría de los aventureros, en grupo pueden ser una
+Su coloración va del rojo Óxido al marrón rojizo, c
+por abajo. La probóscide es rosa en la punta, volviénd
+nenta en +2, no tiene El cuerpo de una estirge mide alrededor de 1' de largo, con una enver,
+uría cambia a 10 y su gadura de alas de 2' y pesa cerca de 1 lb.
+COMBATE ¿
+iatura base y obtiene. La estirge ataca aterrizando sobre su víctima, encontrando un punto.
+vulnerable y clavando su probóscide en la carne. Esto es un ataque de
+de la criatura base, toque, y solamente puede dirigirse contra criaturas de tamaño Pequeño.
+o superior. Y
+o indicaos en la tabla Absorción de sangre (Ex): la estirge consume sangre, infligiendow
+daño de 1d4 puntos de Constitución en cualquier asalto en que comience:
+su turno aferrada a una víctima. Una vez ha consumido 4 puntos de Con
+titución, se suelta y sale volando para digerir la comida. Si una vicili
+muere antes de saciar el apetito de una estirge, ésta se desengancharáy
+buscará un nuevo objetivo. ]
+Aferrarse (Ex): si la estirge acierta con un ataque de toque, utiliza.
+ochos pinzas para pegarse al cuerpo de su oponente. Una estirge aferrada
+está apresando de forma eficaz a su víctima. La criatura pierde su bonif+
+cador de Destreza a la CA y tiene CA 12, pero se aferra a su presa con gran:
+tenacidad, Las estirges poseen un bonificador racial de +12 a las pruebas,
+de presa (ya incluido en la línea de ataque base/presa de su ficha).
+Una estirge aferrada puede ser golpeada con un arma o efectuar
+presa sobre ella. Para arrancar a una estirge aferrada mediante una presa,el
+oponente debe conseguir un resultado de 'sujeto' contra la estirge, 1
+FTIN'
+Gigante Grande
+Dados de golpe:
+2 Iniciativa: +3 E
+Velocidad: 30' con
+armadura de pieles (6 8
+velocidad base 40'
+natural, +3 armadura de pieles), toque$,.
+desprevenido 18
+Ataque base/Presa: +7/+17
+Ataque: maza de armas +12 c/c (2d6+6)0
+jabalina +5 a distancia (1d8+6)
+e Ataque completo: 2 mazas de armas
+SA +12 c/c (2d6+6) o 2 jabalinas +5 a distancia
+QQ Espacio/Alcance: 10'/10'
+Ataques especiales: —
+Cualidades especiales: combate con dos
+y armas superior, visión en la penumbra
+a 60', visión en la
+2, Car 6 Salvaciones: Fort +9, Ref +2, Vol +5
++4 Características: Fue 23, Des 8, Con E
+Habilidades: Avistar +10, Buscar +1, Escuchar +10
+ida (9-13) Dotes: Alerta, Ataque poderoso, Iniciativa mejorada, Voluntad
+de hierro
+Entorno: colinas frías
+Organización: solitario, banda (2-4), comitiva (1-2 más 1-2 osos pardos)
+partida (3-5 más 1-2 osos pardos) o colonia (3-5 más 1-2 osos pardos y
+7-12 orcos O 9-16 trasgos) y
+Valor de desafío: 6 e
+tre un murciélago y un Tesoro: estándar |
+urciélago, un pequeño Alineamiento: caótico maligno (normalmente)
+unas pinzas afiladas, y Avance: según clase de personaje
+Ajuste de nivel: +5
+que se alimenta de la Este gigante grande y pesado tiene dos cabezas. Cada cabeza tiene un rosti.
+peligro pequeño para porcino con una mandíbula grande como una pala y unos caninos inferiores.
+amenaza formidable. protuberantes como los colmillos de un jabalí. El resto de sus dientes son
+on un amarillo sucio grandes y están picados. Su pelo fibroso está sucio, al igual que el resto de
+ose gris en la base. la criatura.

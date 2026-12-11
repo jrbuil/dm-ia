@@ -1,0 +1,107 @@
+Constructo Grande
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 28 (natural +19, tamaño —1), toque 9, desprevenido 28
+Ataque base/Presa: +14/+22
+Ataque: golpetazo +17 c/c (1d6+4 más 1d8+5 energía negativa
+más parálisis)
+Ataque completo: 2 golpetazos +17 c/c (1d6+4 más 1d8+5
+energía negativa más parálisis)
+Frente/Alcance 10/10'
+Ataques especiales: aptitudes sortílegas, polvo sofocante,
+toque hiriente, toque paralizante
+Cualidades especiales: inmunidad a la magia, provocar
+locura, rasgos de constructo, RD 10/perforante y magia,
+visión en la oscuridad 60' visión en la penumbra
+Tiros de salvación: Fort +6, Ref +6, Vol +6
+Características: Fue 18, Des 10, Con —, Int=, Sab 11,
+Car 11
+Habilidades: —
+Dotes: —
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 15
+Tesoro: monedas no; bienes no; doble objetos
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Esta figura humanoide está vuelta de la cabeza a los pies con
+tiras de pergamino y páginas de tomos polvorientos. Trozos de
+cinturones mágicos hechos jirones, túnicas y cotas de mallas
+parece que integran al azar esta figura.
+Un grisgol es una criatura terrible compuesta por objetos mágicos rotos y gastados, animados por un poderoso lanzador de
+conjuros que ha aprovechado el espíritu de un liche. Su esqueleto
+está fabricado de viejos bastones y cetros y su piel está hecha de
+pergaminos envueltos como si fueran los ropajes funerarios de
+una momia. Entre los tejidos se pueden encontrar anillos, brazaletes, fragmentos de cuero y cotas de malla y objetos similares.
+Dentro de la criatura hay restos de viales vacíos de pociones,
+ungiientos y aceites, que asemejan vagamente a los órganos
+internos. Normalmente lleva una capa o una túnica inscrita con
+runas. Unos pequeños puntos de luz roja brillan bajo la capucha
+o el antiguo yelmo.
+Ubicada dentro del constructo, entre los restos de objetos,
+se encuentra la filacteria original del liche. A menos que uno
+conozca qué es lo que anima al grisgol, la filacteria parece otra
+pieza más de basura mágica gastada, colocada al azar dentro del
+constructo.
+Desde lejos, un grisgol parece una momia, incluso se mueve de
+manera parecida. Cuando camina, se puede escuchar el tintineo
+de los viales de cristal chocando unos con otros, las salpicaduras
+de los viales y botellas que aún conservan algo de líquido, el roce
+del cuero, la fricción de la madera y el hueso uno contra el otro,
+y sobre todo, el sonido del papel, como si las páginas de un tomo
+fuesen movidas por una ligera brisa. Pequeñas volutas de humo
+negro surgen de las oquedades de su cuerpo. Un grisgol deja un
+residuo de hollín oleoso sobre todo lo que toca.
+Un grisgol es un constructo mágico en todos los sentidos,
+poseyendo todos los rasgos nativos de los gólem además de
+las habilidades del liche que le proporciona energía. El toque
+hiriente y paralizante de un grisgol es el mismo que el de un
+liche y el constructo retiene una parte de las actitudes de lanzamiento de conjuros del liche original. Un grisgol sólo lanza
+los conjuros inscritos por su creador en los pergaminos y en las
+páginas del libro que conforman su piel. Sin embargo, los conjuros que puede lanzar un grisgol están restringidos a los niveles
+de conjuros, dominios y especializaciones (un mago, clérigo o
+hechicero de 20: nivel) que el liche puede lanzar.
+Destruir un grisgol no destruirá al liche que lo anima. Para
+matar al liche, su filacteria debe ser destruida después de que el
+grisgol sea destruido. De lo contrario, el liche es libre de volver
+a su forma física en 1d10 días. El liche huido retiene todos los
+poderes y habilidades que tenía antes de su cautiverio. El liche
+buscará venganza contra cualquiera que posea su filacteria y
+contra el mago, hechicero o clérigo que le atrapó en el cuerpo del
+grisgol.
+Un grisgol mide unos 8' de altura y pesa unas 400 lb. Sabe
+todos los idiomas conocidos por el liche cuya filacteria da vida al
+grisgol.
+COMBATE
+Un grisgol es tenaz e incansable, siguiendo de manera explícita
+las instrucciones de su creador sin ninguna estrategia. Por tanto,
+la utilización de conjuros por parte de un grisgol está programada
+de antemano por su creador, a no ser que el creador se encuentre a
+menos de 60' del gólem y sea capaz de darle órdenes.
+Polvo sofocante (Ex): golpear al grisgol con cualquier tipo
+de objeto que no sea un arma perforante ocasiona que surja de
+la criatura una nube de polvo sofocante cargada de enfermedades. Todos los que se encuentren en un radio inferior a 10'
+deben realizar un TS de Fortaleza CD 23 o sufrirán 1d4 puntos
+de daño a la Constitución. Aquellos que fallen el primer TS
+de Fortaleza, deben realizar otro TS de Fortaleza CD 23 (ajustado por su nueva puntuación de Fortaleza) o contraerán la
+enfermedad de la muerte viscosa (consulta la Guía del Dungeon
+Master) en 24 horas. La CD de la salvación está basada en la
+Fuerza.
+Toque hiriente (Ex): igual que el del liche que lo estimula,
+el toque de un grisgol inflige 1d8+5 puntos de daño de energía
+negativa a las criaturas vivas (Voluntad CD 19 mitad). La CD de
+la salvación se basa en el Carisma.
+Toque paralizante (Sb): el ataque de golpetazo de un grisgol
+causa parálisis permanente a menos que el objetivo tenga éxito
+en un TS de Fortaleza CD 19. Quitar parálisis o cualquier conjuro
+que pueda quitar una maldición liberará a la víctima (consulta la
+descripción del conjuro lanzar maldición, en el Manual del Jugador). El efecto no puede ser disipado. Cualquiera que esté paralizado por un grisgol parece muerto, aunque una prueba de Avistar
+CD 20 o una prueba de Sanar CD 15 revelará que la victima está
+viva. La CD de la salvación se base en el Carisma.
+Aptitudes sortílegas: un grisgol está creado con la capacidad
+de usar 10 conjuros diferentes como aptitudes sortílegas (1 por
+cada nivel del O al 99), cada uno de ellos una vez por día. Estos conjuros pueden variar dependiendo de los deseos del creador y bien
+son conjuros de clérigo (si el liche que le da vida era un clérigo) o
+son conjuros de mago/hechicero (si el liche que le da vida era un
+hechicero o un mago). La mayoría de los creadores escogen conjuros simples, ya que consideran que la falta de inteligencia del

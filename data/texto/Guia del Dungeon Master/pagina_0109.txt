@@ -1,0 +1,90 @@
+(Int), Oficio (Sab), Saber (todas las habilidades se adquieren individualmente) (Int), Sanar (Sab), Supervivencia (Sab) y Trato con animales (Car).
+Consulta el Capítulo 4: habilidades, del Manual del jugador, para las descripciones de las habilidades,
+Puntos de habilidad en el 1: nivel: (2 + modificador de Int) Xx 4, |
+Puntos de habilidad cada nivel adicional: 2 + modificador de Int. /
+Rasgos de clase ALO!
+| Estoso son los rasgos de la clase de PN]J adepto. j
+_ Competencia con armas y armaduras: los adeptos son competen- L
+[tes con todas las armas sencillas. Los adeptos no son competentes con ar- |
+¿maduras ni escudos. E
+_Conjuros: un adepto lanza. conjuros divinos (el mismo tipo de conjuros que utilizan los clérigos, druidas, exploradores y paladines), que se escogen de la lista de conjuros del adepto (ver más adelante). Como los clérigos, los adeptos preparan los conjuros con antelación, pero, a diferencia
+¡de los primeros, no pueden lanzar espontáneamente conjuros de curar o
+¿infligir. +
+¿Bara preparar o lanzar un conjuro, un adepto ha de poseer como míni- |.
+mo una puntuación de Sabiduría igual a 10 + el nivel del conjuro (Sab 101
+para conjuros de nivel 0, Sab 11 para conjuros de 1: nivel, etcétera). La ,
+CD del TS contra el conjuro de un adepto es 10 + el nivel del conjuro + el
+modificador de Sabiduría del adepto.
+A diferencia de los magos, los adeptos no adquieren sus conjuros de
+rollos de pergamino ni de libros, ni los preparan estudiándolos. En lugar
+de ello meditan o rezan, recibiéndolos como inspiración divina o a través
+¡de la fuerza interior de su fe. Deben elegir una hora del día para, rogando
+Lo meditando, recibir su cantidad diaria de conjuros. El tiempo de descan-
+Lso del adepto no influye en esto.
+| Como los demás lanzadores de conjuros, un adepto puede lanzar tan só-
+¿Jo un número determinado de conjuros de un determinado nivel por día. La
+| cantidad básica diaria de conjuros se muestra en la tabla 42: el adepto. Además, recibe conjuros adicionales por día si posee una puntuación elevada de
+| Sabiduría (consultar la tabla 1-4: modificadores de característica y conjuros
+l adicionales, en el Manual del jugador). Si la tabla señala que obtiene O conjuros de un nivel determinado por día (por ejemplo, O conjuros de 2* nivel en
+el caso de un adepto de 4? nivel), únicamente ganará los conjuros adicionales de ese nivel que le permita conseguir su puntuación de Sabiduría.. ¿
+Cada adepto tiene su propio símbolo sagrado (como foco diyino) de- |
+pendiendo de la tradición mágica de la que provenga. L
+Convocar familiar: en 2 nivel, un adepto puede llamara un familiar, ¿
+del mismo modo que un hechicero o mago. Consulta el Manual del jugador para más información.
+Equipo inicial
+2d4 x 10 po de valor de equipo.
+Lista de conjuros del adepto
+| Los adeptos escogen sus conjuros de la lista siguiente:
+¡Nivel 0: crear agua, curar heridas menores, detectar magia, leer magia, luz,
+Lorientación divina, purificar comida y bebida, remendar, sonido fantasma, toque
+de fatiga.
+1: nivel: bendecir, causar miedo, comprensión idiomática, curar heridas leves, detectar el bien, detectar el caos, detectar el mal, detectar la ley, dormir, manos
+ardientes, niebla de obscurecimiento, orden imperiosa, protección contra el bien,
+protección contra el caos, protección contra el mal, protección contra la ley, soportar los elementos. A SME A É<
+2? nivel: auxilio divino, curar heridas moderadas, fuerza de.toro, gracia felina, imagen múltiple, invisibilidad, lentificar veneno, oscuridad, resistencia de
+¿0so, rayo abrasador, resistir energía, telaraña, trance animal, ver lo. invisible.
+¡3% nivel contagio, curar heridas graves, don de lenguas, lanzar maldición,
+llama continua, luz del día, neutralizar veneno, oscuridad profunda, quitar en-
+Jfermedad, quitar maldición, rayo relampagueante, reanimar a los muertos.
+1 42nivel: creación menor, curar heridas críticas, muro de fuego, piel pétrea, po-
+¡limorfar, restablecimiento.
+S2 nivel: comunión, creación mayor, muro de piedra, polimorfar funesto, re- 1
+vivir. a los muertos, romper encantamiento, sanar, visión verdadera. ¿
+ARISTÓCRATA
+Los aristócratas normalmente son individuos educados y adinerados
+gran alcurnia, Los aristócratas son las personas ricas y políticamente i
+fluyentes que hay. en el mundo. A ellos se les ha otorgado la libertad de
+ladiestrarse en los campos de su elección y de viajar ampliamente. Alte!
+¿ner acceso a los mejores bienes y. oportunidades, muchos aristócratas se
+¡hacen individuos formidables. Algunos incluso se van de aventuras con
+| guerreros, magos y otras clases, aunque estas actividades no pasan de ser,
+una mera diversión. El aristócrata es una clase de personaje potencial, al
+_¿que tiene una impresionante selección de habilidades y un respetab
+|trenamiento en combate, A
+Sin embargo, ser aristócrata (Ari) no es una elección. sino una posi.
+ción en la cual se ha nacido. Un aristócrata no puede ser un personaje con.
+múltiples clases, a menos que su primer nivel sea de aristócrata. Lama;
+yoría de veces, tendrás que reservar la clase de aristócrata para los diri-,
+gentes, sus familiares y los cortesanos. Pa.
+TABLA 4-3: EL ARISTÓCRATA bs +
+¿Nivel Ataque S. de -S. de S. de
+¡de PNJ base EE RES VOL 4
+Habilidades de clase.
+Las habilidades de clase. del aristócrata (y su característica clave) son: Averiguar intenciones (Sab), Avistar (Sab), Diplomacia (Car), Disfrazarse
+(Car), Engañar (Car), Escuchar (Sab), Falsificar (Int), Hablar un idioma,
+Interpretar (Car), Intimidar (Car), Montar (Des), Nadar (Fue), Reunir información (Car), Saber (todas las habilidades se adquieren individualmente) (Int), Supervivencia (Sab), Tasación (Int) y Trato con animales
+(Car). Consulta el Capítulo 4: habilidades, del Manual del jugador, para las.
+descripciones de las habilidades.
+Puntos de habilidad en el 1.* piel (4 + modificador de Int) x 4
+Puntos de habilidad cada nivel adicional: 4 + modificador de Int.
+Rasgos de clase
+Estos son los rasgos de la clase de PNJ: aristócrata.
+Competencia con armas y armaduras: el aristócrata es competente |
+con todas las armas sencillas y marciales y con todas las armaduras yes,
+cudor_ E Eat
+Equipo inicial — COM
+6d8 x 10 po de valor de A AA
+COMBATIENTE EN
+[El combatiente es un. luchador fuerte y recio, que carece de la astucia y q
+lentrenamiento especializado del guerrero, de las habilidades a campo
+abierto y de supervivencia del bárbaro o del explorador, o del énfasis en

@@ -1,0 +1,82 @@
+Enemigo especíal (Ex): un soldado abejal puede elegir un tipo
+de criatura como enemigo especial. Esta aptitud es similar a la de
+Enemigo predilecto de los exploradores, y el soldado puede elegir de
+la misma lista (ver el epigrafe del Explorador, en el capítulo 3 del Manual del jugador). Un soldado puede elegir un solo enemigo especial.
+El soldado recibe un bonificador de +3 para las pruebas de Averiguar intenciones, Avistar, Engañar, Escuchar y Supervivencia,
+siempre que esté usando estas habilidades contra su enemigo especial. El soldado también recibe este mismo bonificador para las tiradas de daño contra criaturas del tipo elegido,
+REINA
+En la cumbre de la sociedad abejal se encuentra la reina, que gobierna con poder absoluto. Todos los abejales de su reino viven y mueren
+a sus órdenes. Aunque ha nacido para gobernar, la reina suele pedir
+su opinión al consejo antes de acometer decisiones importantes.
+La reina elige un compañero de entre los vasallos del consejo, y
+cría personalmente a las futuras reinas. En cada ciudad colmena
+hay de una a cinco reinas jóvenes, además de la reinante. Cada una
+de estas reinas jóvenes tiene las mismas estadísticas que un vasallo.
+Combate
+Una reina abejal puede lanzar poderosos conjuros si se la amenaza, y su veneno es más virulento que el de cualquier otro abejal.
+No obstante, no suele entrar en combate, ya que depende principalmente de sus soldados para protegerla.
+Zumbido (Sb): salvación de Fortaleza CD 21.
+Agarrón mejorado (Ex): el bonificador de presa para una rei-
+Veneno (Ex): una reina inocula su veneno (salvación de Fortaleza
+CD 20) con cada ataque de aguijón que tenga éxito. El daño inicial y
+secundario es el mismo (1d2 puntos de consunción de Fuerza).
+Conjuros: una reina abejal puede lanzar conjuros divinos como
+un druida de 167 nivel (conjuros/día 6/7/6/6/5/5/3/3/2; salvación
+CD 15 + nivel del conjuro)
+SOCIEDAD DE LOS ABEJALES
+La ciudad colmena es el centro de la atareada sociedad abejal. Los
+vasallos zumban aquí y allá, asegurándose de que los servicios importantes de la ciudad siguen funcionando, mientras que vigilantes patrullas de soldados mantienen la paz y defienden la colmena
+de amenazas externas. Los abejales son muy imperialistas, aunque
+no se preocupan tanto de conquistar a Otras razas como de construir nuevas ciudades colmena. Sin embargo, esta meta les hace
+entrar en conflicto con casi cualquier otra raza que encuentran, ya
+que las sociedades que se cruzan en su camino deben luchar por el
+espacio y los recursos o ser expulsadas por la civilización abejal.
+Cuando una ciudad colmena crece demasiado, se entrega a una
+de las reinas jóvenes una sustancia llamada jalea real, que la convierte en una reina plenamente desarrollada. La nueva reina toma
+entonces veinte vasallos y cinco soldados y parte para formar una
+nueva ciudad colmena en un emplazamiento previamente elegido.
+PERSONAJES ABEJALES
+Aunque la sociedad de los abejales es extremadamente rigida, en la colmena hay suficiente libertad como para que un abejal pueda elegir su
+profesión libremente. Aun asi, relativamente pocos abejales desean
+progresar corno personajes. Para aquellos que lo hacen, la clase pred:
+lecta es druida para las reinas y vasallos y explorador para los soldados
+El nivel efectivo de personaje de un PJ abejal es su nivel de clase
+más el modificador adecuado: +3 para los vasallos, +11 para los sold»
+dos, +21 para las reinas. Por ejemplo, un vasallo druida de 15 nivel tie
+ne un NEP de 4, y es el equivalente de un personaje de 4: nivel
+ACECHADOR DE LAS DUNAS
+Ajeno Mediano (tierra, maligno)
+Dados de golpe: 6d8+12 (39 pg)
+Iniciativa: +4
+Velocidad: 40', Tr 20'
+CA: 17 (+7 natural), toque 10, desprevenido 17
+Ataques: golpetazo +9 c/c
+Daño: golpetazo 1d8+4
+Frente/Alcance: 5x 5/5
+Ataques especiales: beso de muerte, alarido
+Cualidades especiales: rasgos de ajeno, RD 10/+1, rastreo
+mejorado, salto, RC 20
+Salvaciones: Fort +7, Ref +5, Vol +7
+Características: Fue 16, Des 10, Con 14, Int 13, Sab 15, Car 11
+Habilidades: Avistar +8, Buscar +7, Equilibrio +6, Esconderse
++6, Escuchar +9, Intimidar +4, Moverse sigilosamente 49,
+Piruetas +9, Saber (naturaleza) +4, Saltar +5, Trepar +19
+Dotes: Alerta, Iniciativa mejorada
+Terreno/Clima: desierto o subterráneo/cualquiera
+Organización: solitario
+Valor de desafío: 9
+Tesoro: ninguno
+Alineamiento: neutral maligno (siempre)
+Avance: 7-12 DG (Mediano); 13-18 DG (Grande)
+Los acechadores de las dunas son criaturas nativas del plano elemental de la tierra, aunque a menudo se les puede encontrar también en los Yermos grises del Hades. Estos monstruos se deleitan
+con la maldad, y su único placer es extenderla como una plaga
+Desprecian el plano Material y lo evitan tanto como les sea posible. Incluso así, a veces son convocados allí por personajes malignos para matar a alguien o para llevar a cabo otras tareas
+El acechador de las dunas tiene aspecto humanoide. Mide aproximadamente 7 de alto, pero sería más alto si se le estirara o se le
+obligara a permanecer erguido. Tiene la cabeza triangular, y el cuello le nace Cerca de la parte superior de ésta, lo que provoca que la
+puntiaguda barbilla, la boca dentuda y la cara lasciva le cuelguen
+bajo los hombros. El cuerpo desgarbado del acechador de las dunas
+carece de pelo, y su piel roja, polvorienta y áspera, no tiene poros,
+La combinación de piernas cortas, brazos largos y postura encorvada hace que las manos le arrastren por el suelo. Sus dedos, tanto los
+de las manos como los de los pies (cuatro en cada extremidad), son
+largos y huesudos. La criatura posee unos hombros descomunales
+y un enorme pecho, que termina en una cintura y caderas delgadas,

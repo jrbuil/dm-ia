@@ -1,0 +1,104 @@
+' Niveles superiores pl
+A medida que los personajes obtengan m más .niveles, los siguientes puntos
+se harán cada vez más patentes:
++ Los personajes son muy resistentes. Sus valores de salvación, de CA y
+puntos de golpe son todos altos. >>
++ Los personajes pueden sobrevivir a muchos encuentros antes de ne-/ |
+| cesitar descanso. En los niveles superiores, es raro que la necesidad del
+| reposo sea relevante. ¿ )
+|» Los personajes pueden proporcionarse su propia comida, sus propios ob-)
+¡jetos mágicos y su propia curación. Incluso pueden resucitarse uno a otro...
++ Llegados a cierto punto, los personajes pueden hacer casi cualquier cosa. |
+¡Incluso si el mago del grupo no conoce el conjuro desintegrar, puedes ponerles delante una barrera que sólo pueda cruzarse con un desintegrar y hacerte a laidea de que el grupo será capaz de cruzarla; pueden conseguir acceso al conjuro en cuestión de alguna manera o utilizar sus otros recursos
+para alcanzar el mismo objetivo. A niveles superiores, no tengas miedo de
+ponerles delante cualquier tipo de desafío. En los niveles superiores todos
+¡los tipos de acción del personaje (movimiento, resistencia, infligir daño, |
+| influir en los demás, acumular información y adaptación a las tetris
+cias y entornos) tienen unas posibilidades más altas de triunfar. )
+A medida que la campaña progresa, los PJs se van haciendo más poderosos mediante el ascenso progresivo de niveles, la adquisición de dinero y
+objetos mágicos y el labrarse una reputación. Debes equilibrar cuidado-
+'samente este avance con desafíos cada vez mayores, tanto con los enemireos que tengan que vencer como con las hazañas que deban realizar.
+— Sin embargo, además de eso, tendrás que observar. con atención a los PJs
+ly asegurarte de que no se descontrolen a causa de supoderincrementado, ni
+! dejen de utilizar lo que se pone a su disposición. Así como depende de ellos
+¡el tomar decisiones respecto al avance de sus personajes y.alo que hacer con
+¡sus habilidades recién adquiridas, es cosa tuya el mantener el control de la
+¡campaña, mantener el equilibrio (consulta Mantener el equilibrio de la par-
+[tida, enla página 13), y ocuparte de que todo vaya sobre ruedas...
+Riqueza del personaje
+Una de las formas con que puedes mantener un control mensurable. so-,
+bre el poder de los PJs es a través de una estricta vigilancia de su riqueza,
+incluidos sus objetos mágicos. La tabla 5-1: riqueza del personaje según el]
+nivel, se basa en una media de los tesoros hallados en un promedio de en-+
+cuentros comparada con los puntos de experiencia adquiridos en dichos
+encuentros. Utilizando. esa información, puedes determinar la cantidad
+de riqueza que un personaje debe tener en función de su nivel.
+La línea básica de la campaña del juego D8zD emplea esta directriz de
+“riqueza según el nivel” como base para el equilibrio en las aventuras.
+Ninguna aventura para personajes de nivel 7, por ejemplo, requerirá o supondrá que el grupo posea un objeto mágico que cueste 20.000 po.
+TABLA 5-1: RIQUEZA DEL PERSONAJE SEGÚN EL NIVEL
+¡Nivel del sz Nivel del
+| personaje Riqueza... Personaje Riqueza
+92 SOL Dicta DO: DO
+ds descontrolados. .
+El poder puede escaparse de las manos; el pod cótrompe, A.medida que |
+¡su poder crece, los PJs pueden hacer cosas que manifiesten su arrogancia |
+o su desprecio hacia los que están por debajo de ellos. Un guerrero de 10?
+nivel puede tener la sensación de que ya no tiene que seguir tratando con
+respeto al duque porque puede derrotar con una sola mano a todos los ,
+soldados de éste. Un mago poderoso puede sentirse tan imparable como |
+para ponerse a lanzar caprichosamente bolas de fuego a uno y otro lado en |
+medio de la ciudad. Del mismo modo que es estupendo que los PJs dis- |
+¡fruten de sus habilidades a medida que suben de nivel (pues esa es la
+Lidea), no debe permitirse.que hagan lo que les venga en gana. Ni siquiera
+¿los personajes de nivel alto van por ahí impunes.
+Los jugadores deben tener en cuenta un hecho: siempre hay alguien
+más poderoso. Debes organizar tu mundo con la idea de que los PJs, aun-,
+¿que especiales, no son únicos. Otros personajes, muchos de ellos lo bastan-,
+te poderosos, han llegado antes que los PJs. Las instituciones influyentes;
+han tenido que tratar con individuos muy poderosos mucho antes. de que
+aparecieran los PJs. El duque puede disponer de algún poderoso combatiente o guerrero a su servicio como apoyo para cuando alguien se pase de ,
+la raya. Las autoridades de la ciudad probablemente tendrán una varita de |
+negación o un pergamino de campo antimagía para manejara los magos des-
+| controlados. La cuestión es que los PNJs con recursos estarán preparados
+[ para los grandes peligros. Cuanto antes se den cuenta los PJs de esto, menos ;
+¡probable será que se desboquen en el mundo de tu campaña.
+Quizás desees crear tu propio mundo, Es una tarea que supone todo un desafío y resulta gratificante, pero. también puede requerir demasiado tiempo.
+Una vez que decidas crear tu propio mundo, te enfrentarás a una serie
+de elecciones. ¿Haces que se parezca al mundo conocido y-urtilizas la historia y el saber del mundo real, o creas algo completamente diferente?|
+J¿Lo sacas todo de tu ambientación de ficción favorita. o.creas todo por ti
+¿mismo? ¿Funcionan las leyes de la física tal como las conocemos,.o el |
+mundo es plano y está cubierto por una cúpula de estrellas? ¿Urilizas las.,
+razas, clases y equipo estándar que aparecen en el Manual del jugador olos.,
+creas nuevos? Sólo estas preguntas ya instan al desaliento pero, para aquellos que aman el crear mundos, también son emocionantes. /
+Por tanto, ¿cómo empiezas? Hay dos formas de crear tu propio mundo
+de campaña. S
+De dentro a fuera: empieza con una zona pequeña y construye hacia
+fuera. No te preocupes de cómo es el mundo o, ni siquiera, de cómo.es un
+reino. Concéntrate primero en una sola villa o en un solo pueblo que, preferiblemente, tenga cerca un dungeon.o cualquier otro sitio susceptible
+de aventuras. Expándelo lentamente y sólo cuando lo necesites. Cuando
+los PJs estén preparados para abandonar la zona inicial (lo que no tiene
+por qué ocurrir antes de 10 0-más sesiones de juego, dependiendo de tus
+primeras aventuras), expándelo hacia fuera en todas las direcciones para
+que estés preparado sea donde.sea que quieran ir. Con el tiempo, habrás
+desarrollado un reino completo, donde todo se habrá derivado de aquello
+que mejor se haya acomodado a tu punto de comienzo original, Sigue
+con otras comarcas vecinas y determina las estructuras políticas de cada
+una. Mantén tus notas lo más fieles y actualizadas posibles mientras juegas porque si no, puede que un día, por ejemplo, levantes rumores sobre
+hostilidades con un reino vecino antes de haber creado ese reino.
+La ventaja de este método radica en que no necesitas trabajar mucho
+para empezar. Idea un área pequeña (probablemente con una comunidad
+reducida) diseña una aventura y. empieza, Este método también te asegura que no desarrollarás zonas de la campaña que nunca serán visitadas por
+los PJs y que podrás ir creando cosas (y.cambiarlas) a medida que avances.
+De fuera a dentro: empieza con una visión general, dibuja el mapa de
+todo un continente o una parte de él. De forma alternativa puedes empe-.
+zar con un diseño a gran escala de cómo interactúan una serie de reinos y |
+naciones o crear la siluera de un vasto imperio. Puedes incluso empezar,
+con una cosmología, decidiendo como interactúan las deidades con el
+¡mundo, la situación del mundo en relación con otros mundos y cuál es la,
+imagen del mundo tomado como un todo. Sólo después.de haber alcanza-|
+¿do este nivel en el diseño conceptual deberías centrarte en una zona en,
+| particular, Cuando empieces con.un trabajo más.detallado, trabaja a gran
+Lescala poniendo primero las bases y luego ve descendiendo hasta la pe-
+| queña escala con todos sus detalles. Por ejemplo, después de haber creado
+el mapa de tu continente, escoge un solo reino e invéntate al gobernante

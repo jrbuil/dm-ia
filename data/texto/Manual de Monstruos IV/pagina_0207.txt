@@ -1,0 +1,113 @@
+provocan ataques de oportunidad y jamás requieren una prueba
+de Concentración. Salvo que se diga lo contrario, toda aptitud
+sobrenatural tendrá un Nivel de lanzador igual a los DG: de la
+criatura.
+El TS (si ha lugar) contra una aptitud sobrenatural será de 10 +
+1/2 de los DG: de la criatura + el modif. de Car de la criatura.
+Aptitudes sortílegas (St): estas aptitudes son mágicas, funcionan igual que los conjuros (aunque no lo sean, por lo que carecen
+de componentes verbales) y resultan afectadas por la resistencia
+a conjuros (RC) si el conjuro al que la aptitud imita o se asemeja
+puede serlo también.
+Por regla general, las aptitudes sortílegas poseen un límite de
+usos. Una aptitud sortílega que pueda ser empleada “a voluntad”
+carece de límite de uso. Salvo que se indique lo contrario, utilizar
+una de estas aptitudes se considerará acción estándar y emplearla
+mientras se esté amenazado provocará ataques de oportunidad.
+Es posible efectuar una prueba de Concentración para utilizar
+una aptitud sortílega a la defensiva y evitar los ataques de oportunidad, igual que cuando se lance un conjuro. Las aptitudes
+sortílegas pueden ser interrumpidas igual que los conjuros. Sin
+embargo, no pueden ser empleadas a modo de contraconjuro ni
+ser contrarrestadas.
+En las criaturas dotadas de estas aptitudes, el nivel de lanzador
+indicado servirá para definir la dificultad de disipar sus efectos
+sortílegos y concretar cualquier variable dependiente del nivel
+(tales como alcance o duración) que puedan poseer. El NL de la
+criatura nunca afectará al tipo o cantidad de aptitudes sortílegas
+que pueda poseer; a veces, el NL indicado será inferior al nivel
+que un personaje lanzador de conjuros necesitaría para ejecutar
+el conjuro del mismo nombre. Si no se especifica ningún NL,
+éste será igual a los DG: de la criatura.
+El TS (si ha lugar) de una aptitud sortílega será de 10 + el nivel
+del conjuro al que se asemeja o imita la aptitud + el modif. de
+Car de la criatura.
+Algunas aptitudes sortílegas reproducen conjuros que
+funcionan de forma distinta según los lancen personajes de
+clases distintas, por ejemplo visión verdadera. Se supone que
+las aptitudes sortílegas de un monstruo son las versiones para
+hechiceros/magos. Si el conjuro en cuestión no es uno de la lista
+de hechicero/mago, considéralo por defecto como perteneciente
+a clérigo, druida, bardo, paladín y explorador, por este orden.
+Arma de aliento (Sb): el ataque de un arma de aliento suele
+causar daño y a menudo se basa en algún tipo de energía (como
+el fuego). Estas armas de aliento permiten un TS de Reflejos para
+sufrir mitad de daño(CD 10+ 1/2 de los DG raciales del atacante
++ modif. de Con del atacante; la CD exacta se indicará en la descripción de la criatura). Una criatura siempre será inmune a su
+propia arma de aliento, a menos que se especifique lo contrario.
+Algunas armas de aliento permiten TS de Fortaleza o Voluntad,
+en lugar de Reflejos.
+Arma manufacturada: algunos monstruos emplean armas
+manufacturadas para atacar. Las criaturas que usan espadas,
+arcos, lanzas y armas parecidas siguen las mismas reglas que
+los personajes, incluyendo las referentes a ataques adicionales
+por ataque base elevado y penalizadores por combatir con dos
+armas. Esta categoría también incluye las “armas improvisadas”;
+objetos que se pueden encontrar en cualquier sitio, tales como
+rocas o maderos, que una criatura podría utilizar en combate
+(en principio se considerará como tal cualquier arma que no sea
+intrínseca de la criatura).
+Ciertas criaturas combinan ataques con armas naturales y
+manufacturadas cuando realizan ataques completos. Cuando
+lo hagan de esta manera consideraremos el ataque con el arma
+manufacturada como ataque principal, salvo que se especifique
+lo contrario en la descripción de la criatura (el hecho de utilizar
+un arma manufacturada consumirá la mayor parte de su atención), y cualquier otro realizado con sus armas naturales como
+secundarios. Estos ataques secundarios no interfieren con un
+ataque principal como lo hace un ataque con la mano torpe,
+pero sufren el penalizador habitual -5 (2 con la dote Ataque
+múltiple), incluso si el arma natural utilizada es normalmente
+el arma principal de la criatura.
+Arma natural: las armas naturales son armas que forman
+parte física de una criatura. Una criatura que efectúe un ataque
+cuerpo a cuerpo con un arma natural se considera armada y no
+provocará ataques de oportunidad. De igual modo, amenazará
+cualquier espacio que pueda dentro de su alcance.
+Al utilizar armas naturales, las criaturas no obtienen ataques adicionales por un ataque base elevado. La cantidad de
+ataques que una criatura puede efectuar con sus armas naturales depende del tipo de ataque: por regla general, una criatura
+puede efectuar sólo un ataque de mordisco, un ataque por cada
+garra o tentáculo, un ataque de cornada, un ataque de aguijón
+o un ataque de golpetazo (aunque las criaturas Grandes con
+brazos o extremidades similares pueden efectuar un ataque de
+golpetazo con cada brazo). Consulta la descripción individual
+de cada monstruo para ver más detalles al respecto.
+Salvo que se especifique lo contrario, un arma natural posee
+una amenaza de crítico de un 20 natural.
+Cuando una criatura posea más de un arma natural, una de
+ellas (o, a veces, un par o grupo de ellas) será la principal. Todas
+las demás armas naturales serán secundarias.
+El arma principal es la que figura en la línea de Ataque de la
+criatura, así como la primera en la línea de Ataque completo. El
+arma natural principal de una criatura es su ataque más eficaz,
+por regla general a causa de su fisiología, su entrenamiento o
+un talento innato para usarla. Un ataque con el arma natural
+principal utiliza el bonificador total de ataque de la criatura. Los
+ataques con las armas naturales secundarias son menos eficaces
+y se efectúan con un penalizador -5 a las tiradas de ataque, sin
+importar cuántos sean (aquellas criaturas que tengan la dote
+Ataque múltiple sólo sufren un penalizador -2 a sus ataques
+secundarios). Este penalizador se aplicará incluso cuando la
+criatura realice un único ataque con un arma natural secundaria,
+ya sea como parte de una acción de ataque completo o un ataque
+de oportunidad.
+Las armas naturales están clasificadas por tipo, igual que el
+resto de armas. Á continuación se enumeran las más comunes:
+Aguijón: la criatura apuñala con un aguijón o similar, que
+causa daño perforante. Los ataques de aguijón suelen causar
+daño adicional por veneno, además del causado en pg.
+Cornada: la criatura empala a su rival con un cuerno, asta o
+similar, que causa daño perforante.
+Garra o zarpa: la criatura desgarra con un apéndice afilado,
+que causa daño perforante y cortante.
+Golpetazo o manotazo: la criatura castiga a sus oponentes con
+una extremidad, que causa daño contundente.
+Mordisco: la criatura ataca con sus fauces, causando daño perforante, cortante y contundente.
+Tentáculo: la criatura azota a sus rivales con un poderoso tentáculo, que causa daño contundente (y a veces cortante).

@@ -1,0 +1,109 @@
+Después vienen las velocidades de cualquier otra forma de
+movimiento, si la posee.
+C/C y A distancia: normalmente, estos apartados ofrecen
+información sobre todos los ataques físicos que la criatura
+pueda realizar cuando ejecute una acción de ataque completo.
+El primer ataque descrito será el predilecto de la criatura, normalmente un ataque en cuerpo a cuerpo de algún tipo, aunque
+es posible (consulta el ejemplo que hay más abajo) que sea un
+ataque a distancia. Si la criatura sólo puede realizar un ataque
+(por ejemplo, cuando realiza una acción de ataque), emplea el
+primer bonificador indicado. A veces una criatura dispone de
+opciones separadas para ataques individuales y completos. Por
+ejemplo, un explorador mediano con las dotes Disparo rápido
+y Disparos múltiples podría tener estos apartados:
+A distancia arco largo +1 +8 (2d6+2/x3) con Disparos múltiples o
+A distancia arco largo +1 +10/+10/+5 (1d6+1/x3) con Disparo rápido
+C/C espada larga de gran calidad +8/+3 (1d6/19-20)
+Cada grupo de ataques va precedido por un encabezado en
+negrita, que indica si esos ataques son a distancia o cuerpo a
+cuerpo. Después viene el nombre del arma empleada, el modificadoral ataque, la cantidad de daño causada por cada ataque con
+éxito, e información sobre los golpes críticos. Si el arma posee
+las características de crítico “por defecto” (amenaza con un 20 y
+daño x2), esta parte de la información se omitirá.
+Espacio y alcance: este apartado define el lado del cuadrado
+que ocupa la criatura sobre el tablero de batalla, así como lo lejos
+que llega el alcance natural de la criatura, y también información
+sobre cualquier arma de alcance que use.
+Atq base: el Ataque base indica el bonificador de ataque base
+de la criatura, sin ningún modificador.
+Prs: este apartado ofrece el bonificador de presa de la criatura
+(ataque base + modificador por tamaño + bonificador de Fue).
+Opciones de ataque: las aptitudes especiales que la criatura
+puede emplear para modificar sus ataques normales aparecerán
+aquí. Estas aptitudes pueden incluir dotes como Ataque poderoso o Pericia en combate, o aptitudes especiales como castigar
+el mal o derribo.
+Acciones especiales: este apartado indica cualquier acción
+especial que la criatura pueda usar en su turno, en lugar de los
+ataques normales.
+Equipo de combate: las posesiones que la criatura pueda
+decidir usar en su turno aparecen aquí. Estos objetos pueden
+incluir dosis de veneno (aplicados, no naturales), pergaminos,
+pociones, varitas, bastones, cetros u objetos maravillosos.
+Conjuros conocidos o Conjuros preparados: este apartado
+aparece sólo en el caso de lanzadores de conjuros. Aparecerá
+como “Conjuros conocidos” en el caso de hechiceros y miembros de otras clases que no preparen conjuros, y como “Conjuros
+preparados” en el caso de magos, clérigos y aquellos que deban
+prepararlos por adelantado. Comienza con el Nivel de lanzador
+(NL) de la criatura para sus conjuros. Si sus tiradas para superar
+la resistencia a conjuros se basan en otro número que no sea
+su NL (porque disponga de la dote Conjuros penetrantes, por
+ejemplo), su modificador total se indicará tras la expresión “pen.
+conjuros”. Los conjuros conocidos se listan desde el nivel más
+alto hasta el 0, y cada conjuro incluye el bonificador de ataque
+y CD (si ha lugar). Si el personaje puede lanzar conjuros con
+diferentes NL, dicha información se especificará en los conjuros
+pertinentes.
+El bloque de estadísticas de un clérigo también incluye el
+nombre de su deidad (si la tiene) y los Dominios a los que tiene
+acceso. Cada conjuro de dominio que tenga preparado se señalará con una D en superíndice. Los poderes concedidos de sus
+dominios pueden aparecer como opciones de combate, resistencias, o quizá no aparezcan en ningún sitio, si sólo modifican
+datos reseñados en algún otro apartado.
+Puntos de poder/día y Poderes conocidos: este apartado
+indica el número de puntos de poder diarios a los que puede
+tener acceso un personaje psiónico, así como cualquier poder
+psiónico que conozca. Al principio del todo aparecerá el Nivel
+de manifestador de la criatura. Los poderes conocidos se listarán
+del nivel más alto al menor, y cada uno de ellos incluirá el bonificador de ataque y CD (si ha lugar). Si el personaje puede lanzar
+poderes con diferentes NM, dicha información se especificará
+en los poderes pertinentes.
+Aptitudes sortílegas: cualquier aptitud sortílega que posea
+la criatura aparecerá aquí. Este apartado comienza con el NL
+de la criatura para dichas aptitudes. Igual que en el caso de los
+conjuros, este apartado también incluirá los bonificadores de
+ataque y CDs donde sea apropiado.
+OTRA INFORMACIÓN
+La mayoría de la información incluida aquí no será relevante
+durante un encuentro de combate con la criatura.
+Características: las puntuaciones de característica de la
+criatura se indican aquí, en el orden habitual (Fue, Des, Con,
+Int, Sab y Car).
+CE: cualquier cualidad especial que no se haya reseñado en
+otro lugar, aparecerá aquí.
+Dotes: este apartado indica todas las dotes que posea la criatura, incluidas las que ya hayan aparecido en otros lugares del
+bloque de estadísticas.
+Habilidades: este apartado muestra todos los modificadores
+de habilidad en los que la criatura posea rangos. También se
+muestran los modificadores de las habilidades sobre las que se
+apliquen bonificadores raciales, de sinergia u otros, aunque la
+criatura no posea rangos en ellas.
+Posesiones: este apartado no es más que una lista de los
+objetos que la criatura lleva consigo. La expresión “equipo de
+combate” aparecerá primero, si es pertinente, para recordarte
+las demás posesiones que se han indicado con anterioridad.
+Libro de conjuros: este apartado compila los conjuros del
+libro de conjuros de la criatura, si tiene uno. La anotación “conjuros preparados más” indica que los conjuros que la criatura
+tiene preparados también se incluyen en su libro, pero no se
+repiten por brevedad.
+La porción final del bloque de estadísticas consiste en párrafos que explican algunas aptitudes especiales incluidas en otros
+apartados anteriores, en el orden en que aparecen.
+ESTRATEGIAS Y TÁCTICAS
+Esta sección contiene consejos sobre cómo jugar a la criatura.
+¿Prefiere cargar al combate, o atacar a distancia? ¿Seinclina más
+por las armas o los conjuros? ¿Es un monstruo solitario o tiende
+a agruparse en hordas?
+ENCUENTROS DE EJEMPLO
+Las antiguas fichas de monstruo disponían de un apartado
+de una línea llamado Organización. Este apartado añade más
+profundidad y detalle. La sección de encuentros incluye NE
+de ejemplo y a menudo también algún nombre o ganchos de
+aventura.

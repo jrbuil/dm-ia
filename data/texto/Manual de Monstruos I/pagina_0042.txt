@@ -1,0 +1,96 @@
+Ataques especiales: limo
+corrosivo
+Cualidades especiales:
+inmunidad al ácido, sentido
+de la vibración hasta 60,
+transformar piedra, visión en
+la oscuridad hasta 60'
+ciones: Fort +12, Ref +6,
+¡Características: Fue 27, Des 13,
+ilidades: Avistar +20,
+Escuchar +20, Moverse
+sigilosamente +17, Saber
+(dungeons) +14, Saber
+(naturaleza) +4, Supervivencia
++14 (+16 en subterráneo)
+lotes: Alerta, Ataque poderoso,
+eza, Gran fortaleza,
+Iniciativa mejorada, Lucha
+aciegas
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 9
+Tesoro: ninguno
+“Alineamiento: neutral
+(normalmente)
+45 DG (Gargantuesco)
+juste de nivel: —
+¿Una criatura enorme excava a través de la pared de roca maciza. Su cuerpo
+psoso con forma de lágrima brilla cubierto de limo, y utiliza las garras romas de
+peo: grandes apéndices en forma de aleta para apartar los escombros.
+El cavador es una criatura rara que vive en las profundidades de la tierra,
+excavando a través de la roca maciza con la ayuda de un limo corrosivo que
+segrega a través de su piel de aspecto rocoso.
+Los cavadores son criaturas tímidas y generalmente inofensivas, pero
+sesabe de la existencia de ejemplares salvajes y agresivos con una vena
+asesina. Se alimentan de piedra e incluso pueden devorar a criaturas como
+losxorn y los elementales de tierra. Un cavador que excave a través de roca
+deja tras de sí un túnel utilizable de unos 10' de diámetro.
+El limo que recubre a los cavadores es altamente corrosivo. La criatura
+come disolviendo la roca con su limo y empujando la sustancia viscosa
+resultante bajo su cuerpo, del que prácticamente toda la parte inferior
+corresponde a su boca.
+Los cavadores comen rocas, pero también les gusta incluir en su dieta
+'algunos minerales no metálicos a modo de condimento, al igual que a
+los humanos les gustan las especias. Los aventureros podrían conseguir
+información y ayuda de un cavador ofreciéndole minerales sabrosos
+(normalmente gemas) o “aperitivos” (tales como monedas). El metal les
+emborracha; algunos cavadores se vuelven adictos a él y se convierten en
+una amenaza para los mineros y todo el que transporte equipo metálico.
+Un cavador mide unos 15' de largo y 10' de ancho, y pesa unas 6.000 lb.
+Los cavadores hablan térraro e infracomún.
+COMBATE
+“Uncavador prefiere luchar desde sus túneles, que utiliza para proteger sus
+flancos mientras arremete con sus aletas.
+Cuando un cayador espera problemas, puede construir un panal de
+íneles en un área, dejándolos la mayoría de ellos cerrados con capas de
+iedra de 16 2 pulgadas de grosor, La criatura puede disolver con rapidez
+cubierta de piedra y aparecer para atacar de improviso.
+Limo corrosivo (Ex): los cavadores producen un limo, parecido a
+una mucosidad, que contiene una sustancia altamente corrosiva. El limo
+resulta particularmente eficaz contra la piedra.
+Cavador
+Un simple toque de un cavador inflige 2dé6 puntos de daño de ácido a
+criaturas u objetos orgánicos. Contra criaturas u objetos metálicos, inflige
+4d8 puntos de daño, y contra criaturas u objetos pétreos (incluyendo
+elementales de tierra), 8d10 puntos de daño. El ataque de golpetazo del
+cavador deja una mancha de limo que inflige 2d6 puntos de daño por el
+contacto y otros 2d6 puntos en cada uno de los 2 asaltos siguientes. El limo
+puede quitarse con agua o un ácido débil, como el vinagre, pero con una
+cantidad significativa (al menos un cuarto de galón, unos dos frascos).
+La armadura y ropa del oponente se disuelven y quedan inutilizadas inmediatamente, a no ser que su dueño tenga éxito en una salvación de Reflejos (CD
+22). Las armas que golpeen a la criatura también se disolverán inmediatamente,
+ano ser que su portador tenga éxito en una salvación de Reflejos (CD 22).
+Las criaturas que ataquen al cavador con armas naturales sufrirán el
+daño del limo cada vez que sus ataques acierten, a no ser que tengan éxito
+en una salvación de Reflejos (CD 22). Las CD de todas estas salvaciones
+utilizan el bonificador de Constitución.
+Transformar piedra (Ex): un cavador puede alterar su limo para
+ablandar temporalmente la piedra en lugar de disolverla. Una vez cada
+10 minutos, el cavador puede ablandar y dar forma a 25' cúbicos de roca,
+igual que con un conjuro de transformar piedra lanzado por un lanzador de
+conjuros de 15 nivel.
+o —)ICENTAURO
+Humanoide monstruoso Grande
+Dados de golpe: 4d8+8 (26 pg)
+Iniciativa: +2
+Velocidad: 50' (10 casillas)
+CA: 14 (-1 tamaño, +2 Des, +3 natural), toque 11, desprevenido 12
+Ataque base/Presa: +4/+12
+Ataque: espada larga +7 c/c (2d6+6/19-20) o arco largo compuesto
+(bonificador +4 a Fue) +5 a distancia (2d6+4/x3)
+Ataque completo: espada larga +7 c/c (2d6+6/19-20) y 2 pezuñas
++3 c/c (1d6+2) o arco largo compuesto (bonificador +4 a Fue) +5 a
+distancia (2d6+4/x3)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —

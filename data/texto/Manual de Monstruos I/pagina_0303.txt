@@ -1,0 +1,114 @@
+AVANCE
+Esta línea proporciona una medida para definir lo dura que será la criatura
+si decides que aumente sus DG. Por regla general, una criatura debería ser
+capaz de tener hasta tres veces su cantidad original de DG (esto quiere
+decir que una criatura con 3 DG podría ser capaz de avanzar hasta 9 DG).
+La mayor parte de criaturas se harán más grandes si les añades un montón
+de DG, por lo que deberías escoger un punto en que cambie el tamaño de
+la criatura. Por ejemplo, la línea de Avance de una criatura vegetal Grande
+con 3 DG podría decir: 4-5 DG (Grande); 6-9 DG (Enorme). Consulta la
+tabla 5-1 para orientaciones respecto a tamaño y DG.
+Algunos monstruos no tienen puntos obvios de cambio entre categorías de tamaño. En estos casos, probablemente querrás fijar el punto de
+cambio entre tamaños cuando se haya añadido 1/2 del máximo de los
+DG. Por ejemplo, una aberración Grande con 4 DG podría avanzar hasta
+12 DG. Debido a que añadirás hasta 8 DG, la línea de Avance de la criatura
+podría decir: 5-8 DG (Grande); 9-12 (Enorme).
+VALOR DE DESAFÍO
+Esto señala para qué nivel de grupo la criatura sería un buen encuentro de dificultad moderada. Un grupo de cuatro personajes a tope (con todos sus puntos
+de golpe y conjuros, y una variedad de equipo adecuado para sus niveles) debería ser capaz de ganar el encuentro con algún daño, pero sin bajas, teniendo una
+suerte razonable. Esta victoria no debería consumir más del 20% de los recursos
+del grupo (puntos de golpe, conjuros, y objetos mágicos consumibles).
+Asignar un VD adecuado puede ser difícil. Las dos herramientas básicas para determinar el VD son la comparación y la comprobación.
+Cómo comparar el VD
+La manera más sencilla y rápida de evaluar el VD de tu monstruo es compararlo
+con monstruos parecidos en un ámbito apropiado de VD. Empieza con el VD
+objetivo que has utilizado para diseñar tu monstruo. Utiliza el listado de Monstruos por VD' (consulta la página 318) para recopilar una lista de monstruos
+cuyos VD correspondan al de tu monstruo más o menos 1. Por ejemplo, si tu
+VD objetivo es 7, deberías examinar detenidamente monstruos de VD 6, 7 y 8.
+Para pulir tu lista, busca monstruos con tipos o métodos semejantes (que
+tengan ataques físicos similares, que utilicen aptitudes sortílegas o ataques
+especiales parecidos, etc). Una vez hayas reducido tu lista de monstruos
+semejantes a una cantidad manejable, mira cómo es tu monstruo en comparación con los demás, utilizando las siguientes comprobaciones:
+¿Tiene tu monstruo más o menos DG?
+¿Tiene tu monstruo una CA mejor o peor?
+¿Tiene tu monstruo un bonificador de ataque más alto o más bajo?
+¿Inflige tu monstruo más o menos daño?
+¿Posee tu monstruo más ataques especiales mortíferos?
+¿Posee tu monstruo aptitudes sortílegas cuyo mayor nivel de conjuro sea
+mayor o menor que las aptitudes sortílegas de los monstruos comparables?
+¿Tiene tu monstruo defensas especiales que no tengan los demás
+monstruos?
+Si tu monstruo es claramente superior a la mayoría de los monstruos
+comparables, probablemente tu VD objetivo es demasiado bajo. Intenta
+ajustar el VD subiéndolo en 1 o 2, luego busca una nueva lista de monstruos con la que deberías comparar el nuevo VD y ver cómo se comporta.
+Si tu monstruo no es evidentemente tan duro como la mayoría de los
+monstruos comparables, reduce tu VD en 1 o 2 y busca una lista nueva de
+monstruos con los que compararlo.
+Cómo comprobar el VD
+La mejor manera de fijar el VD de un monstruo es ver cómo se comporta en
+el juego. Esto puede llevar su tiempo, pero probablemente te proporcione la
+mejor información sobre qué tan buen desafío resulta ser tu monstruo.
+Para comprobar en el juego el VD de un monstruo, utiliza el procedimiento siguiente:
+Crea un “grupo de comprobación” que consista en cuatro personajes
+cuyos niveles igualen al del VD objetivo de tu monstruo +2. Cada personaje debería ser creado utilizando las puntuaciones de característica normales y el equipo de un PJ de su nivel. Si es posible incluye a un clérigo,
+un guerrero, un mago y un pícaro. Para esto puedes utilizar copias de los
+personajes de tus jugadores, pero si tus PJs son fuera de lo normal, tus, í
+resultados pueden resultar erróneos. |
+Crea un encuentro típico con el monstruo que utilice dos de esas cria: 7
+turas (dos monstruos de VD X son un encuentro adecuado para cuatro PJs
+de nivel X + 2). Para monstruos sencillos, debería bastar una habitación y
+una puerta, pero si has diseñado a tu monstruo para emboscar a grupos o
+que haga un buen uso de un entorno concreto, probablemente deberías
+probar al monstruo en el tipo de entorno en que esperes utilizarlo cuando
+lo hagas aparecer en una sesión real de juego.
+Permite que los PJs empiecen el encuentro con conjuros o efectos cuya
+duración se mida en 10 minutos por nivel o más activos,
+Asigna a todos los combatientes una tirada de iniciativa de 10, modificada
+por sus modificadores normales de iniciativa (para las comprobaciones sean
+equilibradas, querrás que todo el mundo tenga un 10 en su tirada de iniciativa).
+Desarrolla el encuentro varias veces e intenta tácticas y planes diversos.
+para los monstruos.
+Si el VD propuesto es el apropiado, los PJs deberían ser capaces de ganar el
+encuentro con algún daño, teniendo una suerte razonable. Esta victoria no,
+debería consumir más del 20% de los recursos del grupo (puntos de golpe, |
+conjuros, y objetos mágicos consumibles). En el caso de monstruos de VD
+alto (digamos 11 o más), la muerte ocasional de un PJ no está fuera de lo pre-.
+visible para el VD del monstruo, ya que habitualmente grupos de ese nivel
+pueden devolver a la vida a personajes muertos con bastante facilidad.
+Si tu monstruo parece demasiado peligroso, prueba de nuevo el encuentro con un único monstruo; esto te permitirá comprobar cómo se comporta
+el monstruo como un combatiente solitario cuyo VD es igual al nivel del
+grupo. Si el grupo se encarga del monstruo sin ningún problema, prueba:
+a incrementar la cantidad de monstruos a tres o cuatro (lo que reduciría de
+forma efectiva el VD del monstruo en 1 o 2). Puedes necesitar ajustar el nivel
+del grupo y volver a probar el monstruo otra vez contra su nuevo VD. j
+Función del monstruo y VD
+Una manera rápida y chapucera de verificar dos veces tu asignación de VD
+es comparar los DG de tu monstruo con su VD. Dependiendo de su función, los monstruos necesitan una cantidad más alta de DG, una cantidad
+más baja, o una cantidad normal en comparación con su VD,
+Evalúa a tu monstruo y decide cuál es su función básica: batallador, emboscador, usuario de magia, usuario de ataques especiales, o amenaza múltiple,
+Batallador: el monstruo utiliza principalmente habilidades de combate para amenazar al grupo y posee pocas aptitudes especiales. Ejemplos:
+animal terrible (cualquiera), broza movediza, desgarrador gris, gigante
+(cualquiera), huargo, minotauro. El VD de un batallador debería estar
+entre 1/3 y 2/3 de sus DG.
+Emboscador: el monstruo depende del sigilo y de los ataques por
+sorpresa para amenazar al grupo. Ejemplos: ahogador, araña de fase, derro,
+enredadera asesina, mimeto, morfolito. El VD de un emboscador debería
+estar entre 1/2 de sus DG y sus DG.
+Usuario de magia: los mejores ataques del monstruo son sus conjuros
+o aptitudes sortílegas. Ejemplos: abolez, azotamentes, lamia, lilenda, ninfa,
+El VD de un usuario de la magia debería estar entre sus DG y sus DG+2,
+siempre que los conjuros que utilice fueran apropiados para un lanzador
+de conjuros cuyo nivel fuera el mismo de los DG del monstruo (si fueran
+menos de lo esperado, probablemente se podría definir mejor a tu monstruo como un emboscador o batallador).
+Usuario de ataques especiales: el monstruo es peligroso debido a un
+ataque especial que puede utilizar. Ejemplos: arpía, basilisco, dragón (cual:
+quiera), incorpóreo, medusa, vampiro. El VD de un usuario de ataques
+especiales debería estar entre 2/3 de sus DG y sus DG. |
+Amenaza múltiple: el monstruo combina dos o más de las funciones.
+anteriores. Por ejemplo, muchos demonios y diablos combinan las funcio-:
+nes de batallador y usuario de magia, mientras que un azotamentes combina.
+las funciones de usuario de magia y usuario de ataques especiales. Los
+dragones con una aptitud significativa de lanzar conjuros con frecuencia
+' combinan las funciones de batallador, usuario de magia y usuario de ataques
+especiales. El VD de una amenaza múltiple debería estar entre 3/4 de sus
+DG y sus DG +2.

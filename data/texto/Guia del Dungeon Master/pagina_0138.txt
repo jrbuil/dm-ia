@@ -1,0 +1,108 @@
+- —— ¡€_EIPXPXMRm<X SA
+logía general, no sólo porque los PJs pasarán más tiempo enáreas civilizadas,
+sino también porque los jugadores tienen experiencias reales con las que
+medir sus experiencias en el juego cuando se encuentran entre otra gente.
+En general, la gente vive en los sitios más convenientes posibles, Intenta situar su comunidad cerca de recursos hídricos y alimenticios, en climas con
+fortables y cerca de sitios que favorezcan el transporte (mares, ríos, tierras lla-
+¡nas para construir caminos y cosas por el estilo), Desde luego, siempre hay.
+excepciones, como una villa en el desierto, una comunidad aislada en las |
+[montañas y una ciudad secreta en medio de un bosque o en la cima de una
+¿meseta. Pero siempre hay una razón para estas excepciones: la ciudad ez j-
+¡ma de la meseta se sitúa allí por motivos defensivos y la comunidad aislada en |
+llas montañas existe porque la gente de allí quiere alejarse del resto del mundo.
+¿La tabla 5-2: generación aleatoria de comunidades, muestra una escala
+de diferentes tamaños de comunidades. Las comunidades pequeñas son
+mucho más comunes que las grandes. En general, la cantidad de gente que
+vive en pequeñas villas y comunidades más grandes debería ser de un 1/10
+¡aun 1/15 de las personas que viven en pueblos, villorrios, aldehuelas o incluso fuera de cualquier comunidad. Podrías crear una metrópolis en el
+tro del mundo civilizado con 100.000 personas, pero tal comunidad <
+bería ser una excepción, no la regla. Cuanto más se acerque la localización |
+de una ciudad a los parámetros ideales (cercanía de alimentos y agua, un eli- |
+ma confortable, proximidad de sitios que favorezcan el transporte), más
+grande puede ser. Una ciudad secreta en lo alto de una meseta podría existir, pero es improbable que sea una metrópolis. La gente que vive en las ciudades necesita comida por lo que, si no existen fuentes de comida cercanas
+(granjas, abundancia de animales salvajes, rebaños de ganado, etc.), la counidad necesitará medios de transporte eficaces paraimportar la comida.
+[También necesitará alguna materia prima renovable, como un bosque cer-
+¡cano donde conseguir madera o minerales que extraer, para conseguir algo
+[que pueda intercambiar por la comida importada,
+| Es más probable que las comunidades pequeñas basadas en la agricul-
+[tura se sitúen en los alrededores de una ciudad más grande y ayuden a
+¡proveer de comida a la población de la ciudad. En estos casos, la comuni-
+¡dad más grande es, probablemente, un medio de defensa (una villa amu-
+Irallada, un castillo, una comunidad que alberga una gran cantidad de tropas) para los habitantes de las poblaciones colindantes, de manera que
+puedan buscar refugio o ayuda para su defensa en periodos de necesidad, .
+Aveces, un número de pequeñas comunidades cercanas se agrupan sin
+que exista ninguna más grande en su centro. Los pequeños pueblos y vi
+trios forman una red de apoyo y el señor local ofrece a menudo un castillo o
+fortaleza situada en un lugar central para que se usen como lugares defendi- |
+bles a los cuales los aldeanos puedan huir cuando se vean amenazados. |
+A una escala más grande, las fronteras de los reinos y los países suelen
+coincidir con barreras físicas y geográficas. Los países que reparten sus
+fronteras por llanuras, granjas y colinas suelen tener que pelear mucho
+para defenderlas y han de redibujar sus límites frecuentemente hasta que
+finalmente acaban coincidiendo con barreras naturales. Por ello, las cadehas montañosas, ríos o cambios abruptos en el paisaje deberían marcar las
+¿fronteras de las tierras de tu mundo. 3
+GENERACIÓN DE COMUNIDADES
+Cuando los PJs lleguen a una comunidad y necesites crearla de forma rápida, puedes utilizar el siguiente material. Para determinar aleatoriamente el tamaño de una comunidad, tira en la tabla 5-2, a continuación:
+TABLA 5-2: GENERACIÓN ALEATORIA DE COMUNIDADES
+de Tamaño PR ALA Límite de po
+11-30 Villorrio TADO 100: DO
+* Población adulta. Dependiendo de la raza de la comunidad el número de |
+individuos no adultos estará entre un 10% y un 40% de esta cifra. '
+Población y riqueza de una comunidad ]
+Todas las comunidades tienenn límite de piezas de oro, según su tamaño |
+y población, El límite de piezas de oro (consulta la tabla 5-2) es un indi: |
+cador de qué precio puede tener el objeto más caro disponible en esa co- 1
+¡munidad. Cualquier cosa que sea más cara no va a encontrarse en dicho
+Jlugar, pero algo con un precio inferior probablemente sí estará disponi-
+¡ble, tanto si es un objeto mundano como mágico. Si bien es probable que
+haya excepciones (un poblado recién creado a consecuencia de una mina
+acabada de abrir o una comunidad agrícola que se ha empobrecido debi- ,
+¡do a una larga sequía), éstas son temporales y, en general, todas las comu- ;
+Inidades acaban cumpliendo tales normas. ]
+Para determinar en cualquier momento la cantidad de dinero en efectivo que hay en una comunidad o el valor de un objeto del equipo a la
+venta, multiplica la mitad del límite de po por 1/10 de la población de la,
+comunidad, Por ejemplo, supongamos que un grupo de aventureros que |
+trae un botín (un centenar de gemas de 50 po cada una) llega hasta un vi-
+¿llorrio de 90 habitantes. La mitad de las po por 1/10 de su población son
+¡convertir en monedas nueve gemas del total antes de terminar con las re- ,
+[servas de dinero en metálico de la comunidad. Las monedas no serán todas de reluciente y brillante oro, Seguramente habrá una gran cantidad ,
+de piezas de plata abolladas o gastadas, así como.muchas piezas de cobre, ,
+sobre todo en comunidades pequeñas o muy pobres. |
+Si estos mismos aventureros esperan comprar espadas largas. (con un ,
+precio de 15 po cada una) para los mercenarios que han contratado, descubrirán que en el villorrio tan sólo pueden adquirirse 30 de estas espa",
+das, ya que el mismo límite de 450 po se aplica tanto a lo que compras co- |
+¡mo a lo que vendes. en. una comunidad determinada, ¿
+Centro de poder en una comunidad )
+En ocasiones, lo único que necesita saber el DM acerca de una comunidad |
+es quién ostenta el poder real, Para determinarlo aleatoriamente, utiliza la |
+tabla que hay a continuación, modificando la tirada del d20 según el ta-¿
+maño de la comunidad. Tal y como se indica en la lista de modificadores,
+cualquier comunidad del tamaño de una ciudad pequeña o mayor cuenta
+con más de un centro de poder. Los tipos de centros de poder (convencional, monstruoso, inusual y mágico) se describen más adelante,
+CENTROS DE PODER
+Tamaño de la comunidad —— Modificador a la tirada del d20
+¡Aldehuela -
+Villorrjo_ SERES: 5
+Pueblo +1
+Villa pequeña +2
+Villa grande +3
+Ciudad pequeña +4 (tira dos veces)
+Ciudad grande +5 (tira tres veces)
+Metrópolis +6. (tira cuatro veces)
+d20 Tipo de centro de poder
+13 0 menos Convencional*
+14-13 nn Inusual
+19 o más Mágico
+* El 5% de las comunidades con un centro de poder convencional tienen
+otro de tipo monstruoso, aparte del primero.
+Convencional: la comunidad tiene una forma de gobierno tradicio- ,
+nal: un alcalde, un concejo, un señor feudal que gobierna los alrededores
+como vasallo de un noble más poderoso, un noble que gobierna la comu- |
+nidad como una ciudad-estado. Elige la forma de gobierno que se adapte |
+¿mejor.ala.zona. .
+Monstruoso: «considera el impacto en una comunidad de un diagñn)
+que, de forma ocasional, hace peticiones no negociables y que insiste en |
+iser consultado a la hora de tomar las decisiones más importantes. O una
+¡tribu cercana de ogros a los que se les debe pagar un tributo mensual, o un
+lazotamentes que controla en secreto las mentes de la mayor parte de los
+lugareños, Un poder monstruoso representa cualquier foco de influencia

@@ -1,0 +1,102 @@
+Moviéndose por el suelo veis un insecto metálico que resopla y traquetea, aunque su tamaño es el de un perro grande. Los ojos de cristal que
+cubren casi todo su cuerpo miran en todas direcciones, mientras clava
+sus afiladas pinzas en el suelo y deja escapar un chorro de ácido sobre
+un montón de desperdicios.
+CUCAUTÓMATA VD 1
+Constructo Pequeño siempre N
+Inic +3; Sentidos visión en la oscuridad 60', visión en la
+penumbra, sentido de la vibración 60”; Avistar +0,
+Escuchar +0
+Idiomas —
+CA 14, toque 14, desprevenido 11 (+1 tamaño, +3 Des)
+Inmune inmunidades de constructo
+€/C 2 pinzas +1 cada una (1d4)
+Espacio 5'; Alcance 5'
+Atq base +0; Prs —4
+Acciones especiales arma de aliento
+Características Fue 11, Des 17, Con—, Int -, Sab 11, Car 10
+CE rasgos de constructo
+Dotes —
+Habilidades Avistar +0, Esconderse +7, Escuchar +0, Trepar +8
+Avance 2-3 DG (Pequeño)
+Arma de aliento (Sb): línea de 30', una vez cada 5 asaltos, daño
+3d4 por ácido, Reflejos CD 14 mitad. La CD del TS incluye un
+bonificador +4 racial.
+Habilidades: una cucautómata posee un bonificador +8 racial
+a sus pruebas de Trepar y siempre puede elegir 10 en ellas,
+incluso aunque esté apresurada o amenazada.
+Las cucautómatas son, como su nombre indica, pequeños autómatas diseñados para limpiar los desperdicios de dungeons,
+talleres, etc. Una cucautómata puede controlarse mediante un
+amuleto de mando, mediante el cual su dueño puede darle órdenes sencillas.
+CONOCIMIENTO SOBRE LAS CUCAUTÓMATAS
+Los personajes con rangos en Saber (arcano) pueden aprender
+más cosas sobre las cucautómatas. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (arcano)
+CD Resultado
+n Esta criatura es una cucautómata, un constructo sin
+mente incapaz de razonar por sí mismo. Este resultado
+revela todos sus rasgos de constructo.
+16 Las cucautómatas son unos duros constructos con
+forma de insecto, equipados con unas reservas de
+ácido que se recargan mágicamente y que pueden
+expulsar a unos 30' de distancia.
+21 Las cucautómatas pueden excavar en piedra y tierra, o
+trepar tan rápido como caminan.
+26 El caparazón de una cucautómata presenta una
+hendidura en la que se aloja un medallón de mando.
+Cuando el amuleto está en su sitio, se pueden
+programar las acciones de la criatura.
+ESTRATEGIAS Y TÁCTICAS
+Como constructos sin mente, las cucautómatas se limitan a llevar
+acabo algunas tácticas preprogramadas muy limitadas. La criatura
+atacará sólo para defenderse o si hay alguien en una zona que se le
+haya ordenado limpiar. En ambos casos usará su arma de aliento
+tanto como le sea posible, recurriendo a sus pinzas mientras se
+recarga su reserva de ácido. Una cucautómata también empleará
+su ácido para atravesar posibles obstáculos que haya entre ella y
+su objetivo.
+“Hasta ahora, todos mis esfuerzos por controlar esta
+tontería de cosa han fracasado. Está claro que guarda
+algún secreto que aún se me resiste. Mientras se limite a
+limpiar el dungeon de basura, no tendré ningún problema.
+Pero si en algún momento decidiese que mi familiar
+es un desperdicio... o yo misma... Sin duda, hace falta
+investigar más.”
+—Ultima anotación en el diario de Ingalla Asterian, artífice
+ENCUENTROS DE EJEMPLO
+Las cucautómatas suelen encontrarse en complejos subterráneos,
+habitualmente en cuadrillas de limpieza de hasta seis criaturas.
+También se sabe de hordas que aparecen sobre los campos de
+batalla planarios, representando una grave amenaza para los viajeros desprevenidos.
+Guardián (NE 1): una cucautómata puede ser programada para
+atacar a cualquiera que vea, o a cualquier criatura que no de una
+contraseña preprogramada.
+NE 1: una cucautómata vigila la entrada a la cueva de un bandido. Nunca se aleja más de 30' de la entrada, ni entrará en ella o
+atacará a nadie que esté en su interior. Ignorará a cualquier criatura que pronuncie la contraseña “canela” o agite sumano a modo
+de saludo con sólo dos dedos alzados. Si no, atacará a cualquier
+cosa que se mueva.
+Equipo de limpieza (NE 2-6): en los campos de batalla
+extraplanarios, las cucautómatas eliminan los restos de antiguos
+combates, dejando la zona lista para algún otro enfrentamiento.
+NE 6: en uno de los infinitos campos de batalla de Aqueronte
+yacen los restos de miles de orcos y trasgos, muertos una y otra
+vez en una guerra sin fin. Hace tiempo que la guerra se ha desplazado a otro lugar, pero las apestosas pilas de cadáveres aún
+siguen aquí. Seis cucautómatas se desplazan metódicamente
+por la zona, rociándolo todo con su ácido para disolver cuerpos,
+armas rotas y demás desperdicios. Consideran cualquier cosa
+en su camino como basura digna de ser eliminada y atacarán a
+cualquier criatura que entre en su radio de alcance. Un rival que
+sobreviva más de 1 asalto se convertirá en el objetivo de las seis
+cucautómatas, que dirigirán todos sus chorros de ácido contra
+la “basura” rebelde.
+ECOLOGÍA
+Las cucautómatas son constructos sin mente. No comen, duermen ni respiran. Existen como meras herramientas, que trabajan
+únicamente con el objetivo para el que han sido programadas.
+Seguirán sus instrucciones desde el día de su construcción hasta
+el momento en que se caigan a trozos.
+Cada cucautómata se construye junto a su amuleto de mando.
+Este pequeño disco de metal encajará a la perfección en una
+hendidura practicada en el caparazón de la criatura. Cuando
+el amuleto esté en su ranura, la cucautómata podrá recibir una

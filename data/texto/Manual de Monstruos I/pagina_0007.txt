@@ -1,0 +1,123 @@
+intenta hacer una presa a la criatura. El bonificador de presa incluye todos los
+modificadores que se apliquen a las pruebas de presa de la criatura (ataque base,
+modificador de Fuerza, modificador especial de tamaño, y cualquier otro modificador aplicable, tales como un bonificador racial a las pruebas de presa).
+Ataque
+Esta línea muestra el ataque simple que una criatura realiza con una acción
+de ataque. En la mayoría de los casos, éste es también el ataque que la criatura
+utiliza cuando efectúa un ataque de oportunidad. El apartado de ataque proporciona el arma utilizada (natural o manufacturada), el bonificador de ataque y la
+forma en que éste se efectúa (cuerpo a cuerpo, abreviado como c/c, o a distancia). El bonificador de ataque que se proporciona incluye los modificadores por
+tamaño y Fuerza (para los ataques cuerpo a cuerpo) o Destreza (para los ataques
+a distancia). Una criatura con la dote Sutileza con las armas puede utilizar su
+modificador de Destreza en los ataques cuerpo a cuerpo.
+Si la criatura utiliza ataques naturales, el arma natural que aquí figura es
+el arma natural principal de la criatura (consulta el glosario).
+Si la criatura tiene diferentes armas a su disposición, se mostrarán las
+alternativas, con cada ataque diferente separado por la palabra o.
+Una criatura puede utilizar una de sus armas naturales secundarias (consulta el
+glosario) cuando realice una acción de ataque, pero si lo hace sufre un penalizador
+al ataque, como se describe a continuación en la sección Ataque completo.
+El daño que inflige cada ataque está anotado entre paréntesis. El daño
+infligido por un ataque será siempre como mínimo 1 punto, incluso aunque
+una resta a la tirada de daño reduzca el resultado a Oo menos.
+Ataque completo
+Este apartado muestra todos los ataques físicos que la criatura realiza
+cuando utiliza una acción de asalto completo para efectuar un ataque completo. Proporciona los diversos ataques junto con el arma, el bonificador
+de ataque y la forma de ataque (cuerpo a cuerpo o a distancia). La primera
+anotación corresponde al arma principal de la criatura, con un bonificador
+de ataque que incluye los modificadores por tamaño y Fuerza (para ataques
+cuerpo a cuerpo) o Destreza (para los ataques a distancia). Una criatura con
+la dote Sutileza con las armas puede utilizar su modificador de Destreza en
+los ataques cuerpo a cuerpo.
+Las armas restantes son secundarias, y los ataques que se realizan con ellas
+se efectúan con un penalizador —5 en la tirada de ataque, sin que importe
+cuántos sean. Las criaturas con la dote Ataque múltiple (consulta la página
+303) solamente sufren un penalizador 2 en las tiradas de ataque.
+El daño que inflige cada ataque está anotado entre paréntesis. El daño
+infligido por un ataque será siempre como mínimo 1 punto, incluso
+aunque una resta a la tirada de daño reduzca el resultado a O o menos.
+El daño del ataque principal de una criatura incluye su modificador
+de Fuerza al completo (vez y media su bonificador de Fuerza si el ataque
+es con la única arma natural de la criatura) y figura en primer lugar. Los
+ataques secundarios suman solamente la mitad del bonificador de Fuerza
+de la criatura y figuran en segundo lugar en los paréntesis.
+¿POR QUE UNA REVISION?
+El nuevo juego de Dunceons $ Dracons apareció en el 2000. En los tres años
+que han pasado desde que el sistema de juego d20 revitalizó la industria del JdR,
+hemos recopilado toneladas de datos acerca de cómo se estaba jugando, y consideramos que el Dé¿D debe ser un juego vivo que evolucione de forma constante
+mientras se juega. Utilizando la información recopilada, hemos revisado el juego
+desde los cimientos e incorporado las sugerencias de cada uno a fin de mejorar
+el juego y sus resultados.
+Si esta es tu primera experiencia con el Dé¿D, te damos la bienvenida a un
+mundo maravilloso de aventura e imaginación. Si ya has jugado con la versión
+anterior de este libro, ten por seguro que esta revisión es una prueba de nuestra
+dedicación a la mejora e innovación continua del producto. Hemos actualizado
+las erratas, aclarado las reglas, pulido la presentación y hecho que el juego sea
+mejor de lo que ya era. Esto es una mejora del sisterna d20, no una nueva edición
+del juego. Esta revisión es compatible con los productos existentes, y esos productos pueden utilizarse con la revisión con sólo unos pequeños ajustes.
+¿Qué hay de nuevo en el Manual de monstruos revisado? El libro en su totalidad
+ha sido pulido y aclarado, todo ello en respuesta a vuestras sugerencias y para
+Si cualquier ataque tiene también algún efecto especial además del loco
+daño infligido (veneno, enfermedad, consunción de energía, o similares) tuaci
+esa información se proporciona aquí. res Tr:
+Salvo que se indique lo contrario, las criaturas que utilizan armas natu- criat
+rales infligen el doble de daño en los golpes críticos. quie:
+Armas manufacturadas: las criaturas que utilizan espadas, arcos, del t
+lanzas o armas parecidas siguen las mismas reglas que los personajes. El estár
+bonificador para ataques con armas a dos manos es yez y media el modifi- 10,9
+cador de Fuerza de la criatura (si posee ese bonificador), y figura en primer cutili:
+lugar. Las armas manejadas con la mano torpe suman solamente la mitad L
+del bonificador de Fuerza y figuran en segundo lugar en los paréntesis. 1 de
+Espacio/Alcance port
+Esta línea describe cuánto espacio ocupa la criatura en el tablero de batalla y en dade
+consecuencia el que necesita para combatir eficazmente, así como lo cerca que hace
+debe estar de un oponente para amenazarlo. La cantidad que figura delante de los
+la barra separadora es el espacio de la criatura, o cuántos pies ocupa un lado de PA
+la misma (consulta la Gula del Dungeon Master para detalles adicionales). Por ¿Sut
+ejemplo, una criatura con un espacio de 15' ocupa un espacio de 3 cuadrados del
+por 3 cuadrados en la cuadrícula de batalla. El número situado tras la barra ente
+separadora indica el alcance natural de la criatura. Si la criatura dispone de un 4
+alcance excepcional debido a un arma, tentáculo, etc., el alcance ampliado y su pur
+origen aparecerán indicados entre paréntesis al final de la línea, car
+Ataques y cualidades especiales del
+Muchas criaturas poseen aptitudes insólitas que pueden incluir, entre otras
+cosas, formas especiales de ataque, sentidos agudizados, y resistencia o vulne- Hab
+rabilidad a ciertos tipos de daño. Este apartado en la ficha de los monstruos Esti
+divide estas aptitudes en Ataques especiales (AE) y Cualidades especiales (CE). dor
+Esta última categoría incluirá defensas, vulnerabilidades y demás aptitudes YÍst
+especiales que no sean modalidades de ataque. Una aptitud especial puede ser oa
+extraordinaria (Ex), sortilega (St) o sobrenatural (Sb). Consulta el glosario para en]
+las definiciones de las aptitudes especiales. Cuando sea necesario, la informa- dad
+ción adicional al respecto se proporciona en el texto descriptivo de la criatura, can
+Cuando una aptitud especial permita un Tiro de salvación (TS), el tipo
+y la CD de la salvación figurarán en el texto descriptivo. La mayoría de un:
+los TS contra aptitudes especiales tienen CD que se calculan de la forma bo:
+siguiente: 10 + 1/2 del DG racial del atacante + el modificador de la carac- list:
+terística correspondiente. La CD de la salvación figura en la descripción reli
+de la criatura junto con la característica en que se basa la CD. cur
+pre
+Salvaciones :
+Esta línea indica los modificadores que la criatura tiene en las salvaciones alg
+de Fortaleza, Reflejos y Voluntad. Fue
+Características lac
+Esta línea enumera por orden las seis puntuaciones de característica de la cria- no
+tura en el orden habitual: Fue, Des, Con, Int, Sab y Car Excepto cuando se diga pez
+HE A €» En
+LAA A Á de
+reflejar la forma en que se está jugando en la actualidad. Hemos reorganizado las
+fichas de los grupos de monstruos en formatos de fichas individuales más fáciles Dot:
+de utilizar. Hemos añadido nuevos monstruos haciendo este libro más grande. Es
+También incluimos versiones avanzadas de algunos monstruos para desafiar a ig
+los personajes de nivel más alto. Hemos añadido nuevas dotes para monstruos, dl
+y todas las aptitudes de los monstruos están explicadas en el glosario para una
+fácil consulta. Los monstruos que pueden ser utilizados como personajes juga- qn
+dores tienen los ajustes de nivel y otra información necesaria para facilitar esa
+opción, y hemos actualizado todos los monstruos de forma que obtengan dotes co
+y habilidades de la misma manera que lo hacen los personajes. Hemos añadido rre
+gran cantidad de información acerca de cómo avanzar, singularizar y diseñar ut
+monstruos, y hay otra serie de mejoras a lo largo de todo el libro, tales como pu
+la descripción del monstruo a primera vista, listas de conjuros habituales para Es
+monstruos lanzadores de conjuros, estadísticas adicionales para agilizar el juego Se
+(que incluyen el bonificador de presa y rutinas de ataque completo, y fichas listas
+para jugar para todos los tipos de monstruo. Ebti
+Dale un vistazo y juega una partida. Creemos que te gustará cómo ha
+quedado todo. Es

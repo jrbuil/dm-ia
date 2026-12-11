@@ -1,0 +1,118 @@
+- KAPOACINTH
+Estas primas de la gárgola tienen el subtipo acuático. Tiene una velo
+táctica terrestre de 40' y una velocidad natatoria de 60' (no pueden vo
+se encuentran solamente en entornos acuáticos.
+LAS GÁRGOLAS COMO PERSONAJES
+Las gárgolas llegan a ser excelentes batidores, espías y guerreros. Ca
+de remontarse y volar muy alto en un instante, pueden causar est
+entre sus enemigos atadas a tierra y volver a remontarse a gran altitu
+Los personajes gárgola poseen los rasgos raciales siguientes.
+— +4 Fuerza, +4 Destreza, +8 Constitución, —4 Inteligencia,
+4 Carisma.
+— Tamaño Mediano
+— La velocidad táctica terrestre de una gárgola es
+de 40. También posee una velocidad de vuelo de 60'
+(regular).
+— Visión en la oscuridad hasta 60".
+— Dados de golpe raciales: una gárgola
+comienza con 4 niveles de humanoide monstruoso, lo que le proporciona 4d8 DG, un ataque
+base de +4, y unos bonificadores a los tiros de
+salvación base de Fort +1, Re£+4, y Vol +4,
+— Habilidades raciales: los niveles de
+humanoide monstruoso de una gárgola le proporcionan una cantidad de puntos de habilidad igual a 7 x (2 + modificador de Int). Sus 4
+habilidades de clase (o cláseas) son: Avistar,
+Esconderse y Escuchar. Una gárgola posee
+un bonificador racial de +2 a las pruebas
+de Avistar, Esconderse y Escuchar, y un
+bonificador racial adicional de +8 a las
+pruebas de Esconderse cuando se oculta
+ante un fondo de piedra.
+— Dotes raciales: los niveles de
+humanoide monstruoso de una gárgola
+le proporcionan 2 dotes.
+— Bonificador de armadura natural
+— Cualidades especiales (consulta
+anteriormente): quedar inmóvil, RD
+10/mágica.
+— Idiomas automáticos: común. Idiomas adicionales: aurano, élfico, enano,
+gigante, gnomo, mediano y térraro.
+— Clase predilecta: guerrero.
+— Ajuste de nivel: +5.
+Los genios son criaturas semejantes a los humanos que viven
+en los planos Elementales. Son famosos por su fuerza, astucia y habil
+en la magia de ilusión.
+A veces, los genios utilizan el plano Material como terreno neutral
+que encontrarse con sus semejantes (o combatirlos), o como fuente de:
+llos bienes que no están disponibles con facilidad en sus planos natales
+COMBATE
+Los genios prefieren engañar y ser más astutos que sus oponentes
+embargo, su orgullo no les impide huir, siempre que ello suponga l
+vivo al nuevo día. En caso de ser atrapados, negociarán, ofreciendo tes
+o favores a cambio de sus vidas y su libertad.
+Desplazamiento de plano (St): un genio puede entrar en el plano Astr
+Material y cualquiera de los planos elementales. Esta aptitud puede t
+portar al usuario y a un máximo de $ criaturas más, siempre y cuando.
+puedan unir las manos con el propio genio. Por lo demás, el efecto es ¡
+al del conjuro del mismo nombre lanzado por un lanzador de conjur
+132 nivel,
+DJINNI
+cidad Ajeno Grande (aire, extraplanario)
+lar) y Dados de golpe: 7d8+14 (45 pg)
+Iniciativa: +8
+Velocidad: 20 (4 casillas), Vl 60 (perfecta)
+CA: 16 1 tamaño, +4 Des, +3 natural), toque 13, desprevenido 12
+paces Ataque base/Presa: +7/+15
+ragos Ataque: golpetazo +10 c/c (1d8+4)
+1, Ataque completo: 2 golpetazos +10 c/c (1d8+4)
+Espacio/Alcance: 10'/10'
+Ataques especiales: aptitudes sortilegas, maestría del aire, torbellino
+Cualidades especiales: desplazamiento de plano, inmunidad al ácido,
+telepatía hasta 100', visión en la oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +9, Vol +7
+Características: Fue 18, Des 19, Con 14, Int 14, Sab 15, Car 15
+Habilidades: Artesanía (una cualquiera) +12, Averiguar
+intenciones +12, Avistar +12, Concentración +12,
+Conocimiento de conjuros +12, Diplomacia +4,
+Escapismo +14, Escuchar +12, Moverse sigilosamente .
++14, Saber (uno cualquiera) +12, Tasación +12, Uso
+de cuerdas +4 (+6 con ataduras)
+Dotes: Conjurar en combate, Esquiva, Iniciativa
+mejorada”, Reflejos de combate
+Entorno: plano Elemental del aire
+Organización: solitario,
+compañía (2-4) o partida
+Valor de desafío: 5 (noble 8) .
+Tesoro: estándar
+Alineamiento: caótico bueno
+(siempre)
+(Enorme)
+Ajuste de nivel: +6
+El ser tiene la apariencia de un humano
+bien formado con una complexión
+oscura, pero casi el doble de alto de lo
+normal en un humano.
+Los djinn (singular: djinni) son
+genios del plano Elemental del
+aire. Viven en islas flotantes de
+1. tierra y roca, que miden desde
+E 3.000” hasta varias millas de diámetro
+y están repletas de edificios, patios, jardines, fuentes y esculturas. Cada isla está
+gobernada por el jeque local.
+La estructura social de los djinn está basada en el
+Gárgola gobierno de un califa, al que sirven varios nobles y oficiales
+idad (visires, beys, amires, jeques, alguaciles y maliks). El califa
+gobierna todos los dominios de los djinn situados hasta un
+en el máximo de dos días de viaje, y recibe el consejo de seis visires que le
+que- ayudan a mantener el equilibrio en todas sus tierras.
+Si una fuerza numerosa atacara un territorio, un mensajero (normal:
+mente, el djinni más joven) sería enviado al dominio vecino, que prestaría
+su ayuda y, a su vez, enviaría a otros dos mensajeros para que advirtiesena:
+Sin los siguientes territorios, poniendo sobre aviso a toda la nación.
+egar Un djinni tiene unos 10 1/2' de estatura y pesa en torno a 1.000 lb,
+Oros Estas criaturas hablan aurano, celestial, común e ígnaro.
+al el Combate
+“ANs- Los djinn desdeñan el combate físico, prefiriendo utilizar sus poderes mágicos!
+éstas y aptitudes aéreas contra sus enemigos. Cuando son superados en combate, '
+gual suelen huir y convertirse en un torbellino para hostigar a quienes le sigan.
+s de Aptitudes sortílegas: a voluntad: invisibilidad (sólo a sí mismo); 14l
+día: caminar con el viento, creación mayor (la materia vegetal creada tendrá

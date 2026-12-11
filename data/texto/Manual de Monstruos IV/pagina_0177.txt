@@ -1,0 +1,109 @@
+Planeando sobre las corrientes de aire cálido que serpentean alrededor
+de las columnas podéis ver una serpiente reluciente, con sus membranas parecidas a aletas desplegadas por completo para aprovechartodo
+el viento posible. Sería un espectáculo hermoso, si no fuese por sus
+largos colmillos y la nube de veneno que escupe en vuestra dirección.
+SERPIENTE VOLADORA VD 2
+Animal Mediano siempre N
+Inic +7; Sentidos olfato, visión en la penumbra; Avistar +8,
+Escuchar +8
+Idiomas —
+CA 15, toque 13, desprevenida 12 (+3 Des, +2 natural)
+Vel 20” (4 casillas), Tr 20”, VI 30' (mala); Ataque en vuelo
+Espacio 5'; Alcance 5'
+Atq base +2; Prs +4
+Acciones especiales rociada de veneno
+Características Fue 14, Des 17, Con 15, Int 1, Sab 12, Car 10
+Dotes Arma natural mejorada”, Ataque en vuelo, Iniciativa
+mejorada, Sutileza con las armas*
+Habilidades Avistar +8, Equilibrio +11, Escuchar +8, Trepar +11
+Avance 4-5 DG (Mediano); 6-12 DG (Grande)
+Rociada de veneno (Ex): cono de 20”, una vez cada 6 asaltos,
+ceguera durante 1d4 asaltos, Fortaleza CD 13 mitad. La CD
+del TS se basa en Constitución.
+Habilidades: las serpientes voladoras poseen un bonificador +8 racial
+a sus pruebas de Equilibrio y Trepar, y un bonificador +4 racial
+a sus pruebas de Avistar y Escuchar. Las serpientes voladoras
+emplean su modificador de Destreza en sus pruebas de Trepar,
+en lugar del de Fuerza, y siempre pueden elegir 10 en dichas
+pruebas, incluso aunque estén apresuradas o amenazadas.
+Una serpiente voladora es una rara subespecie de víbora, que
+emplea una especie de aletas para planear de un árbol a otro o
+deslizarse hasta el fondo de un barranco. Su colorido suele ser
+muy hermoso, aunque esto no impide que siempre se muestre
+agresiva. Las serpientes voladoras son las mascotas y guardianes
+predilectas de los yuan-ti.
+ESTRATEGIAS Y TÁCTICAS
+Las serpientes voladoras son criaturas territoriales que atacan sin
+dudar, incluso a enemigos más grandes que ellas.
+Una serpiente voladora adulta tiene un colorido brillante, que
+actúa a la vez como ostentación de orgullo y amenaza inminente.
+Ante la presencia de extraños, el animal se alzará sobre su cola,
+extenderá sus aletas laterales (de forma muy similar a como una
+cobra extiende su capucha) y siseará con fuerza. Sólo avisará una
+vez. Si el intruso sigue acercándose, la serpiente soltará un chorro
+de veneno para intentar expulsarlo.
+Las serpientes voladoras pasan gran parte de su tiempo lejos
+del suelo, ya sea tumbadas en alguna rama o enroscadas en alguna
+columna, formaciones rocosas naturales, muros derruidos, etc.
+Gracias a esta costumbre siempre suelen estar en una posición
+ventajosa para emboscar a posibles presas. Cuando caza, una
+serpiente voladora se queda totalmente quieta. En cuanto un
+objetivo potencial se acerca lo suficiente, la serpiente se lanza
+desde su escondrijo. Cuando esté cerca de la presa extenderá sus
+alas y soltará la primera rociada de su veneno.
+Las serpientes venenosas se muestran hostiles con otros especímenes de su raza, por lo que estas criaturas no cooperarán en
+combate. Una serpiente voladora puede llegarincluso aatacara otra
+antes que a algún enemigo presente. Su inteligencia es de lo más
+primitiva y no adaptan sus tácticas a las situaciones imprevistas.
+A veces los yuan-ti emplean a las serpientes voladoras en sus
+cacerías deportivas, de forma muy similar a como los humanos
+usarían un halcón entrenado. Se las puede entrenar para que
+desarrollen ciertas pautas de ataque, o para que se concentren en
+algún objetivo concreto, pero no son capaces de aprender trucos
+complejos. Gran parte del proceso de entrenamiento de las serpientes voladoras consiste en suprimir sus instintos de lanzarse
+a por otras serpientes voladoras.
+ENCUENTROS DE EJEMPLO
+Lo más probable es que los personajes se topen con una serpiente
+voladora solitaria, en una jungla o ruina abandonada.
+Individuo (NE 2-3): encontrar a una serpiente voladora en el
+suelo es bastante sencillo, por lo que el NE será igual a su VD. Una
+serpiente que cuente con la ventaja de la altura y el ocultamiento
+seguramente logre sorprender al grupo, por lo que el encuentro
+será más peliagudo.
+NE 3: una jungla agobiante, llena de vegetación y brillantes
+pájaros tropicales, ha ocupado las ruinas de una antigua ciudad
+yuan-ti. Sobre una columna cubierta de hiedra acecha una serpiente voladora.
+Partida de caza (NE 5-9): los híbridos yuan-ti disfrutan de
+la caza de humanoides con sus serpientes voladoras entrenadas.
+Estos cazadores pueden ser individuos solitarios, o ir en grupos
+de hasta cuatro integrantes.
+NE 8: Ssivileth y Haassorass son una pareja de híbridos yuan-ti
+que disfrutan cazando a los elfos salvajes que habitan en el bosque.
+Ssivileth tiene una serpiente voladora Grande ala que ha entrenado
+desde su niñez (avanzada a 6 DG), mientras que Haassorass acaba de
+iniciarse en este deporte y aún tiene que entrenar a la suya (Mediana).
+Debido a que este adiestramiento aún no ha sido completado, hayun
+50% de probabilidades de que su mascota no obedezca sus órdenes
+y ataque a un enemigo al azar (incluida la otra serpiente voladora).
+ECOLOGÍA
+Las serpientes voladoras habitan en climas cálidos, normalmente
+en entornos coloristas, nunca cerca de la civilización salvo cuando
+hayan sido domesticadas porlos yuan-ti. Cazan animales y bestias
+mágicas pequeños, con un gusto especial por los lagartos electri-
+CONOCIMIENTO SOBRE LAS SERPIENTES
+VOLADORAS
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre las serpientes voladoras. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+12 Las serpientes voladoras son víboras mutadas que
+pueden planear. Este resultado revela todos sus rasgos
+de animal e información básica sobre las víboras.
+17 Una serpiente voladora es un ofidio agresivo que
+expulsa rociadas de veneno para cegar a sus víctimas.
+22 Las serpientes voladoras han sido criadas por los yuan
+ti, y el pueblo serpentino a veces las emplea como
+mascotas, guardianes, bestias de caza o incluso
+familiares o compañeros animales.

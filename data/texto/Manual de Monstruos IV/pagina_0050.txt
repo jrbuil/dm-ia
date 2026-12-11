@@ -1,0 +1,108 @@
+Una repulsiva avalancha de carne desciende sobre vosotros, ondulando
+como una ola de piel. Verrugas llenas de un espeso líquido amarillo
+explotan constantemente sobre su superficie, estallando con sonoros
+estampidos y rociando el aire con fluidos corrosivos.
+CORRUPTOR VD 9
+Cieno Enorme (acuático) siempre N
+Inic -5; Sentidos ciego, visión ciega 60'; Escuchar -5
+Idiomas —
+CA 3, toque 3, desprevenido 3 (-2 tamaño, -5 Des)
+Inmune ácido, ataques de mirada, efectos visuales, ilusiones;
+inmunidades de cieno
+C/C golpetazo +16 (2d6+15 más 2d6 por ácido)
+Espacio 15'; Alcance 10'
+Atq base +8; Prs +26
+Opciones de ataque envoltura ácida, pisotear 2d6+15 más 2d6
+por ácido
+Acciones especiales estallido ácido
+Características Fue 31, Des 1, Con 29, Int -, Sab 1, Car 1
+CE anfibio, rasgos de constructo
+Dotes —
+Habilidades Escuchar -5, Nadar +18, Trepar +18
+Avance 12-22 DG (Enorme); 23-33 DG (Gargantuesco)
+Envoltura ácida (Ex): el cuerpo de un corruptor produce
+limo corrosivo. Cualquier criatura que golpee o toque
+a un corruptor con su cuerpo, o que lo aprese, sufrirá
+automáticamente 2d6 puntos de daño por ácido. Una criatura
+sólo podrá sufrir daño a causa de esta aptitud una vez por
+turno.
+Pisotear (Ex): Reflejos CD 25 mitad. La CD del TS se basa en
+Fuerza.
+Estallido ácido (Ex): un corruptor puede lanzar un estallido ácido
+como acción estándar. Cualquier criatura en un radio de 20'
+deberá superar un TS de Reflejos (CD 24) o sufrir 6d6 puntos
+de daño por ácido. Un TS con éxito reducirá el daño a la
+mitad. La CD del TS se basa en Constitución.
+Anfibio (Ex): un corruptor puede sobrevivir indefinidamente en
+tierra o en el agua.
+Habilidades: un corruptor disfruta de un bonificador +8 racial
+a sus pruebas de Trepar y siempre puede elegir 10 en ellas,
+incluso aunque esté apresurado o amenazado. Además,
+dispone de un bonificador +8 racial a cualquier prueba de
+nadar realizada para llevar a cabo alguna acción especial o
+evitar un peligro. Siempre podrá elegir 10 en sus pruebas de
+Nadar, incluso aunque esté distraído o amenazado. También
+podrá realizar una acción de correr mientras nada, siempre
+que sea en línea recta.
+Los corruptores, asquerosas bolsas de carne rellena de ácido, son
+el resultado de la degradación de la Naturaleza. Ansían alimentarse de carne y atacan sin razonar a cualquier ser vivo, a la vez
+que disuelven todo su entorno.
+ESTRATEGIAS Y TÁCTICAS
+Un corruptor avanza por instinto contra cualquier objeto o criatura en movimiento de tamaño superior a Menudo para atacar,
+pasando por encima de cualquier cosa en su afán por disolver y
+saborear su carne. Tenaces en su hambre incesante, los corruptores seguirán atacando con obstinación a la primera criatura
+que “saboreen”. Emplearán su estallido ácido cuando su presa
+predilecta y al menos otra criatura estén dentro de su radio de
+acción, o si le cierra el paso una criatura demasiado grande como
+para poder usar su ataque de pisotear con ella. Si un grupo de
+enemigos huye de un corruptor, éste perseguirá únicamente a
+su presa predilecta, eligiendo a la más cercana si aún no ha “probado” ninguna. Cuando su primera presa esté muerta, el cieno
+atacará a la criatura de carne más grande que haya detectado en
+las cercanías; si no hay ninguna, el cieno se dedicará a digerir su
+comida con total tranquilidad.
+Un corruptor ignorará a las criaturas que no pueda “probar”
+mediante su primer ataque, como aquellas inmunes a su ácido
+o que carezcan de carne, al menos hasta que salgan del radio de
+su vista ciega y vuelvan a entrar en él (este cieno sin mente no
+será capaz de reconocer a los nuevos objetos móviles como los
+mismos a los que ya atacó antes). Los muertos vivientes esqueléticos, muchos constructos y las criaturas inmunes al ácido pueden
+eludir todo daño limitándose a no contraatacar tras el primer
+ataque del cieno. Estos cienos parecen saber de forma instintiva
+que otros corruptores no son presas válidas.
+“¡Estúpidos! Los corruptores han venido a castigarnos por
+nuestros pecados contra la Naturaleza. ¿Qué habéis hecho
+para despertar su ira?”
+—-Craggar, druida semiorco, poco antes de su muerte
+ENCUENTRO DE EJEMPLO
+Un corruptor puede aparecer en compañía de otros de su especie,
+o con otras criaturas que devasten el mundo natural.
+Guardias (NE 12): un dragón negro joven adulto emplea a dos
+corruptores como guardianes de su guarida, manteniéndolos en
+un pozo enorme que rodea la entrada sumergida. El dragón, al ser
+inmune al ácido, es ignorado por los cienos y evita que se vayan
+de su puesto llevándoles carne fresca cada vez que regresa a la
+cueva. Los cienos atacarán a cualquier otro que entre en el radio
+de alcance de su vista ciega. El dragón sobrevolará el combate y
+empleará su arma de aliento sobre tantos intrusos como pueda.
+Seguirá usando esta táctica mientras vivan los cienos y su arma
+de aliento parezca hacer daño a sus enemigos. Mientras espera
+a que se recargue su aliento, lanzará escudo y armadura de mago
+sobre su persona. El Manual de monstruos presenta las estadísticas
+CONOCIMIENTO SOBRE LOS CORRUPTORES
+Los personajes con rangos en Saber (dungeons) pueden aprender
+más cosas sobre los corruptores. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores.
+Saber (dungeons)
+CD Resultado
+19 Los corruptores son cienos que escupen ácido y se
+alimentan de carne. Este resultado revela todos sus
+rasgos de cieno.
+24 Los corruptores se sienten igual de cómodos en tierra
+o bajo el agua. Pueden moverse con bastante rapidez y
+también trepan y nadan muy bien.
+29 Los corruptores cobran vida allí donde el entorno
+natural ha quedado mancillado de forma irreparable o
+se han violado las leyes naturales de forma repetida.
+Su apetito de carne es insaciable, y la disuelven
+metódicamente con sus ácidos.

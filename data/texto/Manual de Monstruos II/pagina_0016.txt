@@ -1,0 +1,90 @@
+ta aprirud pueden reconocer olores familiares de a misima maánera de la que un humano reconocería algo familiar con la vista.
+Una cratura con está aptitud puede d etectar a sus oponentes a
+una distancia de 30' por medio de su sentido del oltato. Con el viento a favor, el alcance se incrementa hasta 60% con el viento en contra, disminuye hasta 15. Los olores fuertes, como el humo o la basura podrida, pueden detectarse al doble de la distancia indicada.
+Los olores abrumadores, como el de la mofeta La el hedor d € Sau:
+rión, pueden detectarse al triple de la distancia normal
+Cuando una criatura detecta un olor, no lo percibe como procedente de un punto concreto, sino como algo presente en algún lugar
+dentro del alcance. La criatura puede invertir una acción parcial para
+averiguar la dirección de la que procede el olor, Si se encuentraa So
+menos de l fuente del olor, la eratura puede precisar el punto exacto,
+Una criatura con esta aptitud puede seguir rastros con su olfaro,
+haciendo una prueba de Sabiduría para encontrar o seguir un rastro.
+La CD normal para un rastro fresco es 10 (no importa en qué tipo de
+superficie se haya dejado el rastro). Esta CD aumentará o disminulrá dependiendo de lo fuerte que sea el olor de la presa, del número
+de criaturas rastreadas, y la antigiiedad del rastro. Por cada hora que
+pase desde que se dejó el rastro, la CD aumenta en 2. Por lo demás,
+esta aptitud funciona igual que la dote Rastrear (ver el capítulo 4 del
+Manual del jugador). Las criaturas que rastrean con su olfato ignoran
+los efectos de las condiciones de la superficie y la mala visibilidad.
+Reducción de daño (Sb): la mayoría de las armas (naturales o
+manufacturadas) que golpean a la criarura le hacen menos daño del
+habitual Las heridas de la criatura sanan inmediatamente, o bien
+los impactos se convierten en golpes de refilón (en cualquier caso,
+el oponente es consciente de que su ataque no ha surtido efecto),
+La criatura sufre el daño normal de los ataques de energia (inclu
+dos los no mágicos), conjuros, y aptitudes sortilegas o sobrenatura
+les. A veces, un arma mágica o una criatura que también posea reducción de daño (RD) pueden dañar a la criatura de la forma
+habitual, como se indica más adelante
+El epigrate de la criatura indica la cantidad de daño ignorado
+normalmente entre 5 y 25 puntos) y el tipo de arma capaz de negar
+la aptitud. Por ejemplo, el epígrafe del fantoche dice "RD 5/+1': cada vez que un enemigo alcanza a un fantoche con un arma, el daño
+int igido por ese ataque se reduce en 5 puntos hasta un mínimo de
+0) sin embargo, un arma +1 infligiria daño completo
+Toda arma más poderosa que la que se indica también negara la
+aptitud (ver la Tabla 3-15: Rangos en la reducción de daño, en la
+Guía del Dunceron Master). Por ejemplo, un fantoche (RD 5/+1)
+también recibiría todo el daño de las armas mágicas +2 0 mejores,
+pero no de las armas na mágicas Los bonificadores de mejora de
+naturaleza no mágica (como los de las armas de gran calidad o adamantinas) no permiten que un arma niegue la reducción de daño.
+En lo que se refiere a dañar a otras criaturas que también estén
+dotadas de esta aptitud, las armas naturales de la criatura se consideran del tipo que niegue su propia reducción de daño. Sin embargo, el daño procedente de conjuros (como piel pétrea) no con
+cede tal capacidad. La cantidad de redueción de dano es
+irrelevante. Por ejemplo, una serpiente de bronce (RD 10/+1) infligira daño completo a un fantoche, como sí la serpiente de
+bro nce atacara con un arma +1,
+Regeneración (Ex): es dificil matar a una criatura que tenga esta
+aptitud. Todo el daño sufrido por la criatura se considerará daño ate
+nuado, y la criatura regenerará este daño de forma automática a un
+ritmo fijo por asalto, según se indique en su entrada (por ejemplo, un
+misterio elemental tiene regeneración 10). Algunas formas de até
+que (normalmente, el fuego y el ácido) sí dañan normalmente a la
+criatura. Estos detalles se encuentran en la descripción de la criatura
+Una criatura con regeneración que haya quedado inconsciente
+a causa del daño atenuado puede ser rematada con un golpe de
+gracia (ver Defensores indefensos”, en el capirulo 8 del Manual del
+jugador), pero sólo si el tipo de ataque usado para el golpe de gracia
+inflige daño normal a la criatura.
+Las formas de ataque que no hacen perder puntos de golpe
+(por ejemplo, los efectos de desintegrar y la mayoría de los vene:
+nos) ignoran la regeneración. Asimismo, esta aptitud no regenera los puntos perdidos a causa de la inanición, la sed o la asfixia,
+Regeneración de partes del cuerpo: algunas criaturas poseen una
+forma especial de regeneración que les permite hacer crecer de
+nuevo partes perdidas de su cuerpo, o volver a unir a su cuerpo
+partes o extremidades perdidas. Los detalles se encuentran en la
+descripción de la criatura (por ejemplo, los tentáculoscuros y los
+grell poseen regeneración de tentáculos),
+Resistencia a conjuros (Ex): la criatura puede evitar los etectos
+de los conjuros, aptitudes sortilegas y objetos mágicos que le afecten
+directamente. El epígrafe incluye un valor numérico. Para determi
+nar situn conjuro o aptitud sortilega funciona, el lanzador de conjuros debe realizar una prueba de nivel (1d20 + nivel del lanzador). Siel
+resultado es igual o superioral valor de resistencia a conjuros (RC) de
+la criatura, el conjuro funcionara normalmente, si bien la criatura
+aún puede hacer un tiro de salvación, si tal cosa es posible. (Ver Resistencia a conjuros, en el capítulo 3 de la Guía del Duscron MAsTER),
+Resistencia a la energía (Ex): cada asalto, la criatura ignora parte del daño del tipo indicado (normalmente ácido, electricidad, frio
+o fuego). El epígrafe indica la cantidad y el tipo de daño ignorado,
+Por ejemplo, un dragón gema posee resistencia al fuego 30, lo que
+significa que ignorará los primeros 30 puntos de daño por fuego
+que se le inflijan en cada asalto.
+Resistencia a la expulsión (Ex): la criatura (normalmente un
+muerto viviente) es más difícil de afectar por clérigos y paladines
+(ver Expulsar y reprender' muertos vivientes, en el capitulo 8 del
+Manual del jugador). A la hora de resolver un intento de expulsar,
+reprender, comandar o reforzar muertos vivientes, el bonificador
+indicado debe añadirse a los DG totales de la criatura. Por ejemplo,
+un engendro de Kyuss tiene resistencia a la expulsión +2 y 4 DG.
+Todo intento de expulsar, reprender, comandar o reforzar al en
+gendro se trata como si ésta tuviera 6 DG, si bien ésta tiene 4 DG a
+todos los demás efectos.
+Visión en la oscuridad (Ex): esta aptitud permite que una criatura vea en condiciones de ausencia de luz, hasta la distancia especificada en la descripción de la criatura. La visión en la oscuridad es
+en blanco y negro (es decir, no pueden distinguirse los colores), y
+no permite a la criatura ver algo que no podria ver a plena luz (como una criatura invisible). Una criatura con visión en la oscuridad
+es vulnerable a los ataques de mirada, igual que una criatura sin esta aptitud lo sería a plena luz.

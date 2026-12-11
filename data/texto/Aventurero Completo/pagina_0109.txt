@@ -1,0 +1,50 @@
+INTUICIÓN DE COMBATE
+Tuprofunda comprensión de los movimientos de tu oponente
+y tu sensibilidad natural al curso del combate te permiten
+evaluar con sagacidad las capacidades de lucha de éste.
+Prerrequisitos: Averiguar intenciones 4 rangos, ataque
+base +.
+Beneficio: como una acción gratuita, puedes utilizar
+Averiguar intenciones para evaluar el desafío que te presenta
+unsolo oponente en relación a tu propio nivel/DG (consulta
+lopción de evaluar a un oponente en Averiguar intenciones,
+pág. 98). Obtienes un bonificador de +4 a estas pruebas y
+reduces el resultado a una sola categoría.
+Además, siempre que acometas un ataque contra una
+criatura contra la que realizaste uno cuerpo a cuerpo durante
+«lasalto anterior, ganas un bonificadorintrospectivo de +1 a
+tus tiradas de ataque cuerpo a cuerpo contra ella.
+Especial: un guerrero puede elegir Intuición de combate
+'como una de sus dotes adicionales de clase.
+[ANZAMIENTO BRUTAL
+Has aprendido a arrojar armas con resultados mortíferos.
+Beneficio: puedes sumar tu modificador de Fuerza (en
+vezdel de Destreza) a las tiradas de ataque con armas arrojadizas.
+Normal: un personaje que utilice armas a distancia suma
+su modificador de Destreza a la tirada de ataque.
+Especial: un guerrero puede elegir Lanzamiento brutal como
+una de sus dotes adicionales de clase.
+mxición de combate ayuda a este paladín
+r.a um orco
+LANZAMIENTO DE CONJUROS
+EN MOVIMIENTO
+Tu gran concentración te permite moverte mientras lanzas
+un conjuro.
+Prerrequisitos: Concentración 8 rangos.
+Beneficio: puedes realizar una prueba especial de Concentración (CD 20 + el nivel del conjuro) cuando lances un
+conjuro. Si tienes éxito, puedes lanzarlo y moverte hasta a tu
+velocidad completa como una sola acción estándar (no puedes
+utilizar esta aptitud con uno cuyo lanzamiento requiera
+más de 1 acción estándar). En caso de que la prueba falle,
+pierdes el conjuro y no logras lanzarlo, como si hubieses
+fallado una prueba de Concentración para lanzarlo de manera
+defensiva
+En cualquier caso, continúas provocando ataques de oportunidad por lanzamiento de conjuros por parte de cualquier
+criatura que te amenace en cualquier punto de tu movimiento.
+Puedes lanzar conjuros de manera defensiva mientras utilizas
+esta dote, pero hacerlo aumenta la CD de Concentración a 25
++ el nivel del conjuro.
+LANZAMIENTO PODEROSO
+Has aprendido a arrojar armas con resultados mortíferos.
+Prerrequisitos: Fue 13, Ataque poderoso, Lanzamiento
+brutal.

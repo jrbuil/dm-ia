@@ -1,0 +1,100 @@
+==  TRITURAMENTES
+LARVA DE TRITURAMENTES
+Aberración Pequeña
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 14 (tamaño +1, Destreza +1, natural +2) toque 12,
+desprevenido 13
+Ataque base/Presa: +1/-3
+Ataque: tentáculo +2 c/c (1d6 más 1 Sab) o tentáculo +2 c/c
+toque (1 Sab)
+Ataque completo: 2 tentáculos +2 c/c (1d6 más 1 Sab) o 2
+tentáculos +2 c/c toque (1 Sab)
+Frente/Alcance: 5/5'
+Ataques especiales: daño a la Sabiduría
+Cualidades especiales: percibir pensamientos 20',
+transformación, visión en oscuridad 60'
+Tiros de salvación: Fort +2, Ref +1, Vol +4
+Características: Fue 11, Des 13, Con 15, Int 6, Sab 12, Car 6
+Habilidades: Esconderse +7, Moverse sigilosamente +4
+Dotes: Iniciativa mejorada
+Entorno: subterráneo
+Organización: solitario o grupo (2-5)
+Valor de desafío: 1
+Tesoro: no
+Alineamiento: habitualmente legal maligno
+Avance: 3-6 DG (Pequeño)
+Ajuste de nivel: —
+Este bulto rechoncho de carne descansa sobre cuatro patas gruesas y cortas que sobresalen de los lados de su cuerpo y se curvan
+como las de una araña. Su morro chato y su grueso cuello le confieren la apariencia de un voluminoso bulldog sin pelo, excepto
+por sus piernas extrañamente arqueadas y por los dos tentáculos
+elásticos que ondulan agresivamente en el aire.
+Las larvas de trituramentes son el primer estadio vital de un
+peligroso grupo de aberraciones conocido por su capacidad
+de detectar los pensamientos de las criaturas vivientes y por
+absorber la energía mental de sus víctimas. Las larvas sienten
+un hambre insaciable por la energía mental de la que se alimentan, lo que las hace agresivas y casi imposibles de tratar o
+entrenar. Las larvas son la forma más débil de los trituramentes y su presencia normalmente indica que hay un grupo de
+“ trituramentes guerreros o zenzal más poderosos que se han
+trasladado a la zona.
+Las patas de una larva de trituramentes surgen de la parte
+superior de su cuerpo y tienen articulaciones como las patas
+de una araña, lo que lleva muchos a pensar que estas bestias
+son arañas de carne de cuatro patas. Dos tentáculos elásticos
+sobresalen del torso de la criatura y los utiliza para golpear a sus
+enemigos y absorber su energía mental.
+El toque de un tentáculo de la larva de trituramentes inflige
+daño a la Sabiduría a las criaturas vivas. La larva sobrevive gracias a esta energía mental y una vez que acumulado suficiente,
+puede fabricar una crisálida y transformarse en un guerrero trituramentes más grande y poderoso. Las larvas de trituramentes
+miden unos 2' de largo y pesan cerca de 16 lb.
+Las larvas de trituramentes no hablan, pero pueden entender
+el común y el infracomún.
+Combate
+Las larvas de trituramentes se lanzan rápidamente el combate,
+golpeando al enemigo más cercano con sus tentáculos. Aunque
+no son lo suficientemente astutas como para realizar tácticas
+sofisticadas, una larva intentará emboscar a sus enemigos siempre que le sea posible. Una larva de trituramentes es lo suficientemente perceptiva como para darse. cuenta cuando su ataque
+de tentáculo no penetra la armadura del enemigo; en tal caso,
+intentará realizar ataques de toque en lugar de ataques normales
+cuerpo a cuerpo.
+Percibir pensamientos (Sb): todos los trituramentes son
+sensibles a los pensamientos que emanan de las criaturas vivas.
+Una larva de trituramentes normalmente no necesita realizar”
+una prueba de Avistar o Escuchar para averiguar la ubicación
+de una criatura viviente con una Inteligencia de 3 o más, si se
+encuentra a menos de 20. Cualquier oponente que el trituramentes no pueda ver conserva su ocultación total contra el trituramentes y este tiene las posibilidades de fallo normales cuando
+ataca a enemigos con ocultación. Un trituramentes no tiene su
+bonificador por Destreza a la CA contra ataques de criaturas que
+no puede ver.
+Un trituramentes no necesita tener una línea de efecto para
+detectar una criatura. La aptitud de percibir pensamientos de un
+trituramentes puede penetrar barreras, pero está bloqueada por
+1 de piedra, 1” de metal común, una hoja delgada de plomo o 3'
+de madera o suciedad.
+Cualquier criatura inmune a los efectos enajenadores (como
+un personaje bajo el efecto de mente en blanco) no puede ser detectada con percibir pensamientos.
+Daño a la Sabiduría (Sb): cada vez que una larva de trituramentes impacta a una criatura viva con su ataque de tentáculos
+inflige puntos de daño así como 1 punto de Sabiduría. Una larva
+de trituramentes también puede utilizar el tentáculo para hacer
+un ataque de toque. Si tiene éxito, el ataque de toque no inflige
+puntos de daño pero sigue infligiendo 1 punto de daño a la Sabiduría.
+Si una larva de trituramentes apresa a un oponente, ese oponente sufre 1 punto de daño adicional a la Sabiduría al comienzo
+de cada turno de la larva.
+Por cada punto de daño a la Sabiduría que inflija, la larva de
+trituramentes se cura 2 puntos de golpe. Si una larva ya tiene el
+máximo de sus puntos de golpe totales, obtiene 2 puntos de golpe
+temporales por cada punto de daño a la Sabiduría que inflija.
+Estos puntos de golpe temporales tienen una duración máxima
+de 1 hora.
+Transformación (Ex): una vez que una larva de trituramentes se ha alimentado con suficiente energía mental, puede
+construir un capullo y transformarse en un soldado trituramentes. Una larva debe infligir 20 puntos de daño a la Sabiduría
+antes de poder construir su crisálida. Construir una crisálida
+requiere una semana de trabajo. Una vez que la crisálida está
+completa, la larva debe permanecer dentro de ella durante un
+mes. Al final del mes, emerge de la crisálida como un soldado
+trituramentes.
+La crisálida de una larva de trituramentes tiene una dureza
+de 5 y 45 puntos de golpe (cada crisálida tiene 3” de grosor y 15
+puntos de golpe por cada pulgada de grosor). La resina endurecida de una crisálida es de un color rosa pálido. Una larva
+dentro de la crisálida está indefensa, y muere si la crisálida es
+destruida.

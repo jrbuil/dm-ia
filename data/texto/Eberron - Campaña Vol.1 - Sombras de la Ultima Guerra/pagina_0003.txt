@@ -1,0 +1,101 @@
+INTRODUCCIÓN
+Esta aventura conduce a una compañía de cuatro personajes
+de nivel 2 a través de la angustiosa búsqueda de un antiguo
+artefacto de poder asombroso y terrible. Con algunos
+ajustes menores también se puede adaptar a grupos más
+reducidos o más numerosos.
+Para obtener el máximo de esta aventura, necesitarás
+un ejemplar de cada uno de los siguientes libros de D£D:
+Manual del jugador, Guía del Dungeon Master, Manual de monstruos y
+Escenario de campaña de Eberron.
+TRASFONDO DE LA AVENTURA
+Sombras de la Última guerra continúa los acontecimientos de La
+forja olvidada, la aventura para nivel l incluida en el Escenario
+de campaña de Eberron. En aquella aventura, la compañía aventurera recuperaba un antiguo esquema (parte de un patrón
+de creación empleado por los inventores de la casa Cannith) para Elaydren d'Cannith. Para encontrar este objeto
+debían enfrentarse alos peligros de los niveles inferiores de
+Sharn, a la vez que derrotaban a los agentes del extremista
+forjado, el Señor de los filos.
+¿Por qué Elaydren d'Cannith busca los fragmentos
+de este antiguo patrón de creación? Para comprenderlo,
+deberás comprender la historia reciente de la casa Cannith.
+Cuando la nación de Cyre, hogar ancestral de los Cannith,
+desapareció en una conflagración de energía arcana casi al
+final de la Última guerra, se llevó con ella al patriarca de la
+casa y a muchos otros líderes de la familia.
+En los cuatro años transcurridos desde que Cyre se convirtió en las tierras Enlutadas, en el seno de la casa Cannith
+han aparecido tres facciones. Cannith Occidental, con base en
+Buenpuerto, sirve a Aundair, Thrane y los confines de Eldeen
+y está bajo el mando de Jorlanna d'Cannith. Merrix d'Cannith
+dirige Cannith Meridional, que opera desde Sharn y controla las actividades de la casa en Breland, Zilargo y Darguun.
+Cannith Oriental, con base en Korth, opera en Karrnath, los
+baluartes de Mror y los principados de Lhazaar, bajo la tutela
+de Zorlan d'Cannith. La contratante de la compañía, Elaydren
+d'Cannith, parece estar adscrita ala rama occidental dela familia, pero en realidad sirve a la facción meridional.
+Existen patrones de creación de todo tipo, desde los
+empleados para crear mágicamente objetos mundanos hasta
+los diseñados para fabricar objetos mágicos excepcionalmente
+potentes. El primer esquema, recuperado de una forja perdida
+de la casa Cannith en las entrañas más profundas de Sharn, es
+una de las cuatro partes que conforman uno de esos antiguos
+patrones de creación. Este patrón en concreto no fue desarrollado por la casa Cannith, sino que fue descubierto en el misterioso continente de Xen'drikpor Kedran d'Cannith poco antes
+del inicio de la Guerra de la marca, hace unos 1.500 años.
+¿Qué encontró Kedran? Una de las cuatro partes de
+un patrón, así como una tablilla de piedra que describía
+el propio patrón general. A medida que se recrudecía la
+Guerra de la marca, Kedran escondió el esquema en su
+forja secreta, donde permaneció hasta que los aventureros
+lo sacaron de nuevo a la luz no hace mucho.
+Kedran también preparó cierto número de textos que
+su familia ha empleado alo largo de los siglos. Algunos de
+estos textos describían el propósito de los patrones de creación que estudió y desarrolló en sus viajes a Xen'drik, con
+los cuales la casa Cannith logró crear sus propios patrones
+para el uso de sus artífices y artesanos mágicos. Uno de
+estos textos, el diario que describe la ubicación de la cámara
+oculta de Kedran, se perdió en la noche de los tiempos
+hasta que Bonal Geldem, de la Universidad de Morgrave, lo
+descubrió. De hecho, Geldem trabajaba conjuntamente con
+la Dama Elaydren hasta que un agente del Señor de los filos
+lo asesinó y el diario cayó en manos de los aventureros.
+El texto más valioso de Kedran, que contiene todas sus
+notas sobre el patrón de cuatro partes y los secretos de sus
+poderes de creación, ha estado en manos del Barón Merrix
+d'Cannith y sus parientes más cercanos durante más de 800
+años. También existen dos copias incompletas de este texto;
+una que fue empleada en una instalación de investigación
+secreta de la casa Cannith en Cyre, y otra que está en manos
+de la rama oriental de la familia y sus aliados: la orden de la
+Garra esmeralda. Con la destrucción de Cyre y la pérdida de
+los ancianos de la casa, también se perdió la ubicación de la
+instalación secreta en el país. Justo antes de la destrucción
+de Cyre comenzaron a circular rumores sobre el éxito de las
+investigaciones en este lugar, por lo que se ha iniciado una
+carrera por encontrar estas instalaciones ocultas y los misterios que puedan contener.
+Resumen DE LA AVENTURA
+Tres grupos distintos desean el patrón de Xen'drik y los
+esquemas que lo componen: Cannith Meridional, representada por Elaydren d'Cannith (aunque ella dice trabajar para
+Cannith Occidental); el Señor de los filos y sus seguidores
+forjados, que operan desde las tierras Enlutadas; yla orden de
+la Garra esmeralda (que trabaja conjuntamente con Cannith
+Oriental). La primera parte del patrón, el esquema de Sharn,
+ya ha sido recuperada y está en manos de Cannith Meridional
+gracias a las acciones de los aventureros en La forja olvidada. Se
+cree que el propio patrón y su segundo esquema están en las
+instalaciones de Albohogar; si se puede encontrar el lugar y si
+aún existe en medio de la ruina de las tierras Enlutadas. Un
+tercer esquema ha sido hallado por la orden de la Garra esmeralda, pero nadie ajeno a dicha organización lo sabe aún.
+Los aventureros parten de Sharn, la ciudad de las Torres.
+Una vez más, la dama Elaydren solicita su ayuda y les ofrece una
+generosa recompensa. Desde Sharn, los aventureros deben
+viajar a Darguun para descubrir la localización de Albohogar.
+Después, habrán de adentrarse en las tierras Enlutadas para
+encontrar el siguiente esquema y el patrón de creación al que
+corresponde, antes de que alguien más lo logre.
+LA FORJA OLVIDADA
+Esta aventura funciona mejor si los aventureros han completado antes La forja olvidada, que se puede encontrar en el
+Escenario de campaña de Eberron. Si eliges comenzar directamente
+con esta aventura, entonces algún otro grupo habrá recuperado el primer esquema y la compañía no habrá tenido tratos
+previos con Elaydren d'Cannith. En ese caso, contactará
+con los aventureros porque le parecen aptos, necesita ayuda
+y se está quedando sin tiempo. Ajusta las descripciones y los
+encuentros de manera acorde.

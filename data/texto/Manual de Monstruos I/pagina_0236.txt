@@ -1,0 +1,115 @@
+“modificador de Int). Sus habilidades de clase (o cláseas) son: Escon-
+¡derse y Escuchar. Los sauriones poseen un bonificador racial de +4 a
+lspruebas de Esconderse (+8 en entornos rocosos).
+— Dotes raciales: los niveles de humanoide de un saurión le proporcionan 1 dote. Los sauriones obtienen Ataque múltiple como dote
+adicional.
+— Bonificador de armadura natural de +6.
+— Armas naturales: 2 garras (1d4) y mordisco (1d4).
+— Ataques especiales (ver más arriba): hedor.
+HE Idiomas automáticos: dracónico, Idiomas adicionales: común,
+igante, Orco, trasgo.
+— Clase predilecta: clérigo,
+— Ajuste de nivel: +2.
+== SEMICEJLESTIAL
+La naturaleza mágica de los celestiales les permite cruzarse prácti-
+¡camente con cualquier criatura. Los descendientes de tales uniones,
+los que se conoce como semicelestiales, son criaturas gloriosas y
+extraordinarias.
+Aveces, los celestiales pasan mucho tiempo en los reinos mortales
+para cumplir con sus responsabilidades. Al ser leales y amables, de vez
+en cuando se enamoran de seres mortales: humanos, elfos, unicornios
+y otras criaturas parecidas. El objeto del afecto de un celestial nunca es
+maligno, y siempre posee inteligencia. Estas criaturas siempre correspon-
+«den asu amante inmortal y conciben voluntariamente a sus descendienes, cuidando de ellos mientras el celestial cumple con sus otros deberes.
+Sin importar su forma, los semicelestiales son siempre gentiles y
+todo un placer para los sentidos, pues poseen pieles doradas, ojos bri-
+'llantes, alas angelicales u otros signos de su naturaleza elevada.
+| Aunque nobles y compasivas, estas criaturas suelen sentirse consternadas ante la maldad de sus semejantes, su punto de vista es severo,
+¡ya veces intransigente, frente a instintos perversos o actos malinten-
+¡cionados. Los semicelestiales, que nunca llegan a encajar del todo en
+las sociedades mortales, suelen ser seres individualistas y errantes
+tratando de deshacer entuertos allá donde les resulta posible.
+EJEMPLO DE SEMICELESTIAL
+Este noble caballero parece humano, pero tiene ojos dorados, y un par de
+grandes alas de plumas blancas que se despliegan desde sus hombros.
+En este ejemplo, la criatura base utilizada es un paladín humano de
+92 nivel.
+Semicelestial, paladín humano de 9.* nivel
+Ajeno Mediano (humanoide agrandado, nativo)
+Iniciativa: +1
+Velocidad: 30' (6 casillas), VÍ 60' (buena)
+¿CA; 24 (+1 Des, +2 natural, +11 coraza +2 de mithril y escudo pesado de
+¡acero +2), toque 11, desprevenido 23
+Ataque base/Presa: +9/+14
+Ataque: espada bastarda +2 +17 c/c (1d10+7/19-20) o arco largo
+compuesto de gran calidad (bonificador +4 a Fue) +11 a distancia
+arco largo compuesto de gran calidad (bonificador +4 a Fue) +11/
+Espacio/Alcance: 5'/5
+¡Ataques especiales: aptitudes sortílegas, castigar al mal, conjuros,
+expulsar muertos vivientes 7 al día, luz del día
+¡Cualidades especiales: aura de bien, aura de valor, detectar el mal,
+| expulsar muertos vivientes 7 al día, gracia divina, imposición de
+manos, inmunidad a enfermedades, quitar enfermedad 2/semana,
+reducción del daño 5/mágica, RC 19, resistencia al ácido 10, a la
+electricidad 10 y al frío 10, salud divina, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +14 (+18 contra veneno), Ref +8, Vol +10
+Características: Fue 20, Des 12, Con 18, Int 10, Sab 16, Car 18
+Habilidades: Avistar +7, Concentración +13, Diplomacia +13,
+Montar +11
+Dotes: Armadura natural mejorada, Ataque en vuelo, Ataque
+poderoso, Competencia con arma exótica (espada bastarda),
+Soltura con un arma (espada bastarda)
+Entorno: llanuras templadas
+Organización: solitario
+Valor de desafío: 11
+Tesoro: ninguno
+Alineamiento: legal bueno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +4
+El paladín semicelestial es un campeón del bien, un caballero andante
+cuyo valor frente al peligro es legendario.
+Combate
+El paladín semicelestial se esfuerza por enfrentarse a sus enemigos en
+combate espada contra espada, recurriendo a los ataques en vuelo solamente cuando se enfrenta a varios enemigos peligrosos. Contra una
+criatura maligna poderosa, el paladín semicelestial se preparará para
+el combate cuerpo a cuerpo con sus conjuros y aptitudes sortílegas, y
+luego hará buen uso de su aptitud de castigar al mal.
+Aptitudes sortílegas (semicelestial): 3 al día: protección contra el
+mal; 1 al día: auxilio divino, bendecir, castigo divino (CD 18),curar heridas
+graves (CD 17), disipar el mal (CD 19), neutralizar veneno, quitar enfermedad. Estas aptitudes son como los conjuros lanzados por un lanzador
+de 9? nivel, La CD de la salvación utiliza el bonificador de Carisma.
+Aura de bien (Ex): este paladín semicelestial irradia una fuerte
+aura de bien (consulta el conjuro detectar el bien) como un clérigo de 9.
+nivel de una deidad buena.
+Aura de valor (Sb): este paladín es inmune al miedo (mágico o de
+cualquier otra manera). Todo aliado que se encuentre hasta a 10' de él
+obtiene un bonificador de moral +4 a los TS contra efectos de miedo.
+Castigar al mal (Sb): 2 veces al día, este paladín semicelestial
+puede intentar castigar al mal con un ataque normal cuerpo a cuerpo.
+Añade su bonificador de Carisma +4 a su tirada de ataque e inflige 9
+puntos de daño adicionales (1 por nivel de paladín) si acierta con el
+ataque. Si castiga de forma accidental a una criatura que no es maligna,
+el castigo no tiene efecto pero se considerará utilizado para ese día.
+También, 1 vez al día este paladín semicelestial puede efectuar un
+ataque normal cuerpo a cuerpo sin bonificador adicional que inflige 9
+puntos de daño adicionales a un oponente maligno (éste es un beneficio de la plantilla de semicelestial).
+Detectar el mal (St): a voluntad, este paladín puede utilizar detectar el
+mal, como el conjuro.
+Expulsar muertos vivientes (Sb): este paladín puede expulsar
+muertos vivientes como un clérigo de 6? nivel.
+Gracias divina (Sb): este paladín aplica su modificador de Carisma
+como bonificador a todos sus TS.
+Imposición de manos (Sb): este paladín puede curar hasta 36
+puntos de daño por día.
+Luz del día (Sb): los semicelestiales pueden utilizar luz del día
+(como el conjuro) como una acción estándar.
+Quitar enfermedad (St): este paladín semicelestial puede utilizar
+quitar enfermedad 2 yeces por semana como aptitud sortíilega (éste es un
+rasgo de clase de paladín). También un semicelestial tiene la aptitud de
+utilizar quitar enfermedad como aptitud sortílega (ver más arriba).
+Salud divina (Ex): este paladín es inmune a todas las enfermedades, incluyendo las sobrenaturales y las mágicas (tales como la putridez de momia y la licantropía).
+Conjuros de paladín preparados habituales (2, 1; la CD de la salvación es
+13 + nivel de conjuro): 1. bendecir arma, favor divino; 22: fuerza de toro.
+Posesiones: coraza +2 de mithril, escudo pesado de acero +2, espada bastarda
++2, arco largo compuesto de gran calidad (bonificador +4 a Fue), 10

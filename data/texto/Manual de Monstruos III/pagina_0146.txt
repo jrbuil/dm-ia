@@ -1,0 +1,83 @@
+Elemental Minúsculo (fuego, plaga)
+Dado de golpe: 16d8 (72 pg)
+Iniciativa: +10
+Velocidad: 40' (8 casillas), Vl 40' (buena)
+CA: 25 (natural +1, Destreza +6, tamaño +8), toque 24,
+desprevenido 19
+Ataque base/Presa: +12/-
+Ataque: enjambre (4d6 ,as 3d6 fuego)
+Ataque completo: enjambre (4d6, 3d6 fuego)
+Frente/Alcance: 10/0'
+Ataques especiales: distracción, quemadura
+Cualidades especiales: inmunidad al fuego,
+rasgos de plaga, rasgos de elemental, visión
+en la oscuridad 60', vulnerabilidad al frío
+Salvaciones: Fort +7, Ref +18, Vol +7
+Características: Fue 1, Des 22, Con 10, Int 4,
+Habilidades: Avistar +9, Esconderse +16
+Dotes: Gran fortaleza, Iniciativa mejorada,
+Reflejos rápidos, Soltura con una habilidad
+(distracción), Soltura con una habilidad (quemadura),
+Voluntad de hierro
+Entorno: plano Elemental del fuego
+Organización: solitario, llama (2-4 plagas) o incendio
+(5-8 plagas)
+Valor de desafío: 13
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: -
+Ajuste de nivel: —
+Llamas parpadeantes se mueven por el suelo y por el aire como
+una masa unida. Las llamas crepitan y parpadean, incendiando
+todo lo que tocan.
+Aunque la mayoría de los elementales tienden hacia la neutralidad, las plagas de cenizas son definitivamente malignas.
+Se deleitan infligiendo dolor y causando destrucción. Individualmente no son más que un trozo de ceniza caliente que
+salta de una fogata. Colectivamente, poseen un gran poder
+destructivo.
+Cada elemental que compone una plaga de ceniza habla
+ígnaro, pero comunicarse con un elemental Minúsculo en la
+plaga es virtualmente imposible. El crepitar y el rugido de la
+masa de cenizas ahogan las voces individuales.
+COMBATE
+Una plaga de cenizas comienza atacando a la criatura más cercana. Sin embargo, en los asaltos siguientes atacará a las criaturas
+que demuestren más capacidad para dañarla, especialmente
+aquellos que posean ataques de frío. Al contrario que muchos
+elementales de fuego, las cenizas tienen velocidad de vuelo y con
+frecuencia persiguen a oponentes voladores.
+Quemadura (Ex): el ataque de una plaga de cenizas inflige
+daño como un enjambre además del daño de fuego debido a
+los cuerpos incandescentes de los elementales Minúsculos.
+Aquellos envueltos por las llamas deben tener éxito en un TS de
+Reflejos CD 20 o se prenderán fuego. La llama arde durante 1d4
+asaltos. Una criatura ardiendo puede apagar las llamas con una
+Plaga de cenizas
+acción equivalente a movimiento. La CD de la salvación se basa
+en la Constitución.
+Las criaturas que impacten con armas naturales a una plaga de
+cenizas sufren daño por fuego como si hubiesen sido impactados
+por la plaga de cenizas, y también se prenderán fuego a menos
+que tengan éxito en un TS de Reflejos.
+Distracción (Ex): cualquier criatura viva vulnerable al daño
+de la plaga de cenizas que comience el asalto con la plaga en su
+casilla esta mareado durante 1 asalto; un TS de Fortaleza CD 20
+niega este efecto. Incluso después de un TS con éxito, lanzar
+conjuros o concentrarse en conjuros dentro del área de una
+plaga requiere una prueba de Concentración (CD 20 + nivel del
+conjuro).
+Utilizar habilidades que requieran paciencia o concentración
+requiere una prueba de Concentración CD 20. La CD de la salvación se basa en la Constitución.
+LAS PLAGAS DE CENIZAS
+EN EBERRON
+Las plagas de cenizas son nativas del ardiente plano de Fernia y
+a veces suelen abrirse camino hasta EBERRON cuando Fernia y
+el plano Material coexisten.
+LAS PLAGAS DE CENIZAS
+EN FAERUN
+Las plagas de cenizas crecen en grandes pozos de lava que
+conectan con el plano Elemental del fuego. Transportadas hasta
+la superficie por erupciones volcánicas, pueden arrasar miles
+de acres de los terrenos circundantes. Sin embargo, abundan
+más en la Infraoscuridad, especialmente en las Profundidades
+serpentinas (bajo Tashalar y Lapaliiya), la Brecha ardiente (bajo
+las junglas de Khulb), y las Profundidades engendradoras (bajo
+las montañas Humeantes).

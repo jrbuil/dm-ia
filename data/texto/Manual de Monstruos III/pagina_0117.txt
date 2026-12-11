@@ -1,0 +1,105 @@
+Humanoide monstruoso Mediano (fuego)
+Iniciativa: +3
+Velocidad: 30' (6 casillas); Ec 10'
+CA: 20 (natural +3, Destreza +3, camisote de malla +4), toque
+13, desprevenido 17
+Ataque base/Presa: +6/+8
+Frente/Alcance 5/5
+Ataques especiales: aura flamígera, pulso de arena
+Cualidades especiales: curación rápida 3, forma de arena,
+inmunidad a la ceguera y al fuego, RC 17, RD 5/contundente,
+sentido ciego 30', vulnerabilidad al frío
+Tiros de salvación: Fort +5, Ref +10, Vol +5
+Características: Fue 14, Des 16, Con 16, Int 11, Sab 11, Car 13
+Habilidades: Avistar +4, Escuchar +4, Esconderse +5, Moverse
+sigilosamente +5, Trepar +1, Saltar +4, Saber (naturaleza) +1
+Dotes: Alerta*, Combate con dos armas, Reflejos rápidos”,
+Soltura con un arma (kukri), Sutiliza con un arma
+Entorno: desiertos cálidos
+Organización: solitario, escuadra (2-5 más 1 sargento de 3."
+nivel) o banda (30-60 más 50% de no combatientes más 1
+sargento de 3." nivel cada 10 adultos, 3 lugartenientes de 52
+nivel, 3 capitanes de 7" nivel y 1 cacique de 92 nivel)
+Valor de desafío: 5
+Tesoro: estándar
+Alineamiento: normalmente legal maligno
+Avance: 7
+Ajuste de nivel: +4
+Armado con un par de kukris curvados, las únicas partes de su
+cuerpo que no están cubiertas por ropas con los colores de las
+arenas del desierto, son sus manos de largos dedos y su rostro
+vagamente reptiliano. Su piel, de un color pardo rojizo, es áspera
+y granulosa como la arena. Sus ojos, apenas unas hendiduras
+rasgadas en su rostro, poseen un fiero fulgor carmesí.
+Tan duros y tenaces como los desiertos en los que habitan, los
+harssaf habitualmente no congenian con las demás razas. Los
+harssaf viven y vagan por los grandes desiertos y por los lugares
+inhóspitos del mundo. Parecen hechos del fuego y la arena que
+forman los desiertos donde establecen sus hogares, viviendo en
+grupos nómadas y realizando frecuentes incursiones contra los
+asentamientos que se encuentran dentro o cerca de los desiertos
+en los que habitan.
+Los harssaf suelen vivir aislados, viajando y realizando incursiones a lo largo de grandes extensiones de desierto. A los harssaf
+no les importa matar cuando es necesario, pero no sienten un
+orgullo particular cuando lo hacen. Para los harssaf, matar es una
+habilidad necesaria para sobrevivir a las tormentas de arena venideras que el gran desierto lleva hasta los confines del mundo.
+Tanto los varones como las hembras harssaf miden unos 6' de
+altura y pesan cerca de 190 lb.
+Los harssaf hablan ígnaro y común.
+COMBATE
+Los harssaf prefieren emboscar a sus oponentes, escondiéndose
+en forma de arena entre las dunas cercanas a la frontera del
+desierto o justo debajo del las arenas y utilizando su sentido
+ciego para determinar cuando se acerca un objetivo potencial.
+Una vez enzarzados en combate cuerpo a cuerpo, un harssaf
+prende fuego a sus armas, esgrimiendo sus kukris gemelos con,
+una eficacia mortal. La mayoría de los clanes de harssaf irtéluyen monjes que se especializan en las artes del apresamiento y
+habitualmente se puede encontrar a uno de estos monjes.como
+parte de un grupo de incursores. Estos individuos tienen la
+desagradable tarea de acabar con los lanzadores de conjuros,
+especialmente con aquellos que muestran algún signo de'"poder
+lanzar magia del frío.
+Aura flamígera (Sb): un harssaf puede generar a voluntad
+y como acción gratuita un intenso calor abrasador. Este aura
+adquiere una forma similar a la de un espejismo brillante alrededor del cuerpo del harssaf. Cualquier criatura que se acerque a 5
+o menos del harssaf automáticamente sufre 1d6 puntos de daño
+por fuego cada asalto. Asimismo, cualquier criatura golpeada por
+los ataques de cuerpo a cuerpo del harssaf sufre 1dé6 puntos de
+daño extra por fuego. Solamente las armas metálicas canalizan
+este calor, pero los harssaf rara vez esgrimen armas de madera
+cuando utilizan esta aptitud, ya que suele dejar inservible el arma
+después de unos pocos asaltos.
+Pulso de arena (Sb): una vez al día, como una acción estándar, un harssaf puede generar un pulso de arena que se expande
+en un radio de 30' centrado sobre si mismo. Todas las criaturas dentro del área deben realizar un TS de Reflejos CD 16 o
+sufrirán 3d6 debido a la potente explosión de arena y quedarán
+cegados durante 5 asaltos. Un éxito anula la ceguera y divide
+el daño sufrido a la mitad. La CD de la salvación se basa en la
+Constitución.
+Las criaturas que no se basen en los ojos para ver (como los
+grimórlock) no resultan afectadas por la ceguera, pero, aún así,
+pueden sufrir el daño debido a la explosión de arena. Los harssaf
+son inmunes a los pulsos de arena de otros harssaf.
+Forma de arena (Sb): a voluntad y como una acción gratuita,
+un harssaf puede asumir la forma física de un montón de arena
+móvil. Esta aptitud funciona igual que el conjuro forma gaseosa,
+excepto que el harssaf está compuesto de arena en lugar de vapor
+y no puede volar; los harssaf en forma de arena se deslizan por el
+suelo y pueden escurrirse a través de grietas o agujeros con una
+anchura de menos de un 1/4”,
+LA SOCIEDAD DE LOS HARSSAF
+Los clanes harssaf están muy estructurados y se componen
+de un estricto sistema de castas de batidores y servidores. Los
+servidores abarcan menos de 1/3 de la población total del grupo
+y no obstante siguen siendo guerreros capaces. Consisten sobre
+todo en batidores incapaces de combatir debido a la edad o
+a enfermedades, hembras preñadas, niños pequeños y unos
+pocos artesanos del clan. Los servidores son ciudadanos de
+segunda clase. Los líderes de los clanes siempre surgen de la
+casta de los batidores, compuesta por cualquier varón u hembra
+capaz de luchar.
+Los varones y las hembras gozan de las mismas oportunidades para probar su valor dentro de la casta de los batidores. Sin
+embargo, las hembras que quedan preñadas son relegadas a la
+casta de servidores hasta que sus hijos son lo suficientemente
+mayores como para quedarse solos con el resto de la casta. Sólo
+entonces pueden volver las hembras a la casta de los batidores.
+Por ello, los niños son criados por todo el clan, siendo enseñados por distintos miembros de la casta de los batidores. Estos

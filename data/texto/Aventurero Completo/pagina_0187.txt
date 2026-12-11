@@ -1,0 +1,101 @@
+en cualquier momento, multiplica la mitad del límite de po
+por 1/10 del número de miembros de la organización.
+PASO 5: DEMOGRAFÍA
+Para usar de manera eficaz una organización en el juego,
+debes conocer su composición. Las siguientes directrices
+te permiten determinar las clases y razas más comunes
+representadas y los niveles de los diversos miembros pertenecientes al grupo, desde el líder hasta los asociados de
+menor rango.
+Demografía de las clases
+La mezcla de clases presente en cualquier organización determinada depende de si el grupo es exclusivo (lo que limita su
+afiliación casi totalmente a una sola profesión), mixto (con
+una clase dominante y una pequeña representación de otras)
+ointegrado (lo que incluye miembros de un amplia variedad
+de clases).
+TaBLA 6-5: MEZCLA DE CLASES
+Exclusivo
+Clase principal 96%
+Clase secundaria 2%
+Clase terciaria 1%
+Otras clases 1%
+Mixto
+Clase principal 79%
+Clase secundaria 9%
+Clase terciaria 5%.
+Clase terciaria 3%
+Clase terciaria 2%
+Otras clases 2%
+Integrado
+Clase principal 37%
+Clase secundaria 20%
+Clase terciaria 18%
+Clase terciaria 10%
+Clase terciaria 1%
+Clase terciaria 5%
+Otras clases 3%
+Deberías decidir cuál es la clase principal basándose en el
+tipo, el alineamiento y la ubicación de tu organización. Por
+ejemplo, la mayoría de las basadas en el comercio cuentan con
+expertos como su clase principal, mientras que las religiosas
+tienen en su mayor parte adeptos, clérigos y otros lanzadores
+de conjuros divinos. La mayoría de gremios de ladrones son
+mixtos; de sus miembros, los más son pícaros pero también
+hay bastantes expertos, combatientes, guerreros, bardos y
+otros personajes.
+Una academia de magos típica podría ser exclusiva
+(limitando su afiliación casi por completo a magos puros) o
+mixta (con hechiceros y otros lanzadores arcanos uniéndose
+al conjunto). Es probable que un gremio de aventureros
+sea muy integrado, con miembros de todas las profesiones
+y condiciones sociales. No te olvides de incluir una o más
+clases de PNJs a tu demografía, especialmente combatientes
+y expertos.
+nivel
+Miembros de mayo
+Utiliza las tablas 6-6 y 6-7 para determinar el personaje de
+mayor nivel en la clase principal de tu organización. Tira
+el dado indicado para la clase que hayas decidido que es la
+principal y aplica el modificador basado en el tamaño de la
+comunidad que puedes encontrar en la tabla 6-9.
+Por lo que respecta a las clases secundarias, terciarias
+y otras, utiliza la tabla 6-8 para determinar el personaje
+de mayor nivel basado en el tamaño de la comunidad. Por
+ejemplo, en una ciudad pequeña, el personaje de mayor nivel
+de la clase secundaria de la organización tendrá la mitad del
+resultado obtenido en la tabla 6-6 o la 6-7, mientras que el
+de la terciaria tendrá un cuarto del resultado normal. Los
+personajes de otras clases serán de 1:* nivel.
+TABLA 6-6: MIEMBROS DE MAYOR NIVEL (CLASES DE PJ)
+Clase de PJ Nivel de personaje (clase principal)
+Bárbaro 1d4 + modificador de la comunidad
+Bardo 1d6 + modificador de la comunidad
+clérigo 1d6 + modificador de la comunidad
+Druida 1d6 + modificador de la comunidad
+Explorador 143 + modificador de la comunidad
+Guerrero 1d8 + modificador de la comunidad
+Hechicero 1d4 + modificador de la comunidad
+Mago 144 + modificador de la comunidad
+Monje 1d4 + modificador de la comunidad
+Paladín 1d3 + modificador de la comunidad
+Pícaro 1d3 + modificador de la comunidad
+Tasa 6-7: MIEMBROS DE MAYOR NIVEL (cLases DE PNJ)
+Clase de PNJ Nivel de personaje (clase principal)
+Adepto 1d6 + modificador de la comunidad
+Aristócrata 1d4 + modificador de la comunidad
+Combatiente 204 + modificador de la comunidad
+Experto 3d4 + modificador de la comunidad
+Plebeyo 4d4 + modificador de la comunidad
+En comunidades más grandes, existe una posibilidad de que
+el personaje de mayor nivel de la clase secundaria utilice el
+resultado normal de la tabla 6-6 o la 6—7, y otra de que el de
+la clase terciaria se determine de igual manera que el de la
+secundaria. El de todas las otras clases será de la mitad del
+resultado derivado del de la clase terciaria. Redondea los
+resultados fraccionarios hacia abajo, pero trata cualquiera
+inferior a 1" nivel como éste.
+En cualquier organización, existe una posibilidad de un
+5% de que un solo miembro que no pertenece a las clases
+principal, secundaria o terciarias tenga un nivel igual (o
+superior) al del de mayor nivel de la principal de tu organización. Este personaje podría representar un “comodín”
+en ésta, un miembro único o simplemente un pez fuera
+delagua.

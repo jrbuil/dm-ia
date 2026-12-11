@@ -1,0 +1,82 @@
+Nycaloth
+Ajeno Grande
+(extraplanario, maligno, yugoloth)
++ Iniciativa: +2
+' Velocidad: 40' (8 casillas), VL 90' (buena)
+CA: 23 (natural +12, tamaño —1, Destreza +2),
+toque 11, desprevenido 21
+Ataque base/Presa: +14/4+23
+Ataque: garra +15 c/c (1d6+8 más heridas sangrante
+y 2 garras +10 c/c (1d6+5 más heridas
+sangrantes)* o 4 garras +15 c/c (1d6+8 más
+heridas sangrantes)*
+Frente/Alcance: 10/10'
+Ataques especiales: agarrón mejorado, aptitudes sortílegas,
+convocar yugoloth, desgarramiento +15
+(1d6+5)*, despegar, heridas sangrantes
+Cualidades especiales: inmunidad al veneno y ácido, RC 24,
+RD 10/buena, RE 10 (frío, fuego
+y electricidad), telepatía 100'
+Tiros de salvación: Fort +16, Ref +11, Vol +11
+Características: Fue 20, Des 14, Con 25,
+Habilidades: Averiguar intenciones +10, Avistar +19,
+Buscar +11, Concentración +17, Conocimie
+de conjuros +11, Diplomacia +13, Engañar
+Esconderse +8, Escuchar +19, Intimidar +2
+Moverse sigilosamente +12, Saber (arcano)
+Saber (los Planos) +11, Saltar +19
+Dotes: Alerta, Ataque poderoso, Ataque en vuelo,
+Movilidad*, Soltura con un arma (gran ha:
+Voluntad de hierro
+Entorno: la Eternidad desolada de Gehenna
+Organización: solitario o escuadra (4-8)
+Valor de desafío: 10
+Tesoro: monedas mitad, bienes mitad,
+objetos doble más gran hacha +2
+Alineamiento: siempre neutral maligno
+Avance: 15-24 DG (Grande); 25-33 DG (Enorme)
+Ajuste de nivel: +5
+*Incluye los ajustes debidos a la dote Ataque poderoso.
+Despegar (Ex): un comandante nycaloth puede llevar a
+oponentes de tamaño Grande o más pequeños. Una carga
+media es una criatura que pese entre 936 y 2.132 lb. Una carga
+pesada es una criatura que pese entre 2.133 y 2.800 lb. Un
+comandante nycaloth no puede llevar una carga que pese más
+Desgarramiento (Ex): bonificador de ataque +27, daño
+1d8+6. Un comandante nycaloth que consiga un agarre puede
+Nycaloth comandante
+Ajeno Enorme
+(extraplanario, maligno, yugoloth)
+30' (6 casillas) con coraza +2, V1 60 (buena); velocidad base
+40 Vl base 90' (buena)
+toque 10, desprevenido 31
+s)* garra +27 c/c (1d8+10 más heridas sangrantes)*
+y 2 garras +22 c/c (1d8+6 más herida sangrante)”
+o 4 garras +27 c/c (1d8+6 más herida sangrante)*
+agarrón mejorado, aptitudes sortílegas, convocar
+yugoloth, desgarramiento +27 (1d8+6)*, despegar,
+heridas sangrantes
+inmunidad al veneno y ácido, RC 24,
+RD 10/buena, RE 10 (frío, fuego y electricidad),
+telepatía 100'
+Averiguar intenciones +10, Avistar +26, Buscar +11,
+nto Concentración +25, Conocimiento de conjuros +17,
++13, Diplomacia +20, Engañar +20, Esconderse +9,
+4, Escuchar +26, Intimidar +30, Moverse
++11, sigilosamente +17, Saber (arcano) +17,
+Saber (los Planos) +17, Saltar +24
+Alerta, Ataque poderoso, Ataque vuelo, Crítico mejorado
+cha), (gran hacha), Embestida mejorada, Golpe demoledor,
+Hendedura, Movilidad*, Soltura con un arma (gran
+hacha), Voluntad de hierro
+la Eternidad desolada de Gehenna
+solitario o escuadra (4-8)
+monedas mitad, bienes mitad, objetos doble más gran
+hacha +2 y coraza +2
+siempre neutral maligno
+realizar dos ataques de desgarramiento con sus patas traseras.
+Esto incluye utilizar la dote Ataque poderoso para sufrir una
+penalización de —-3 al ataque y ganar un bonificador +3 al
+daño.
+Aptitudes sortílegas: a voluntad: imagen múltiple, invisibilidad, miedo (CD 18), oscuridad profunda, profanar, teleportar mayor
+(solamente él más 50 1b. de objetos), ver lo invisible.

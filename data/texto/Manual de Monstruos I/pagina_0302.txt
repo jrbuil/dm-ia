@@ -1,0 +1,112 @@
+monstruo una oportunidad decente de tener éxito en sus salvaciones contra
+los ataques del personaje jugador sin hacer que sus ataques sean ineficaces.
+La forma más sencilla de manipular los bonificadores de salvación de
+una criatura es asignando una dote que incremente un bonificador de
+salvación (por ejemplo, Voluntad de hierro). Si no quieres proporcionar
+la dote al monstruo, pero todavía quieres incrementar el bonificador de
+salvación, entonces necesitarás ajustar la puntuación de la característica
+de la que se deriva el bonificador de salvación.
+HABILIDADES
+Asigna cualquier habilidad que creas que debería tener la criatura. La canti-
+¿dad de puntos de habilidad que tiene una criatura depende de su tipo, DG y
+de su Inteligencia; consulta la tabla 5-4, Supón que cada habilidad que escojas
+para la criatura es una habilidad clásea, y que cada rango cuesta 1 punto de
+habilidad. El rango máximo para cualquier habilidad es los DG de la criatura
++3. Una criatura con menos de 1 DG es considerada como si tuviera 1 DG al
+respecto de determinar puntos de habilidad y rango máximo de habilidad.
+TABLA 5-4: PUNTOS DE HABILIDAD SEGÚN TIPO DE MONSTRUO
+Aberración (2 + mod Int, mínimo 1) x (DG +3)
+Ajeno (8 + mod Int, mínimo 1) x (DG +3)
+Animal (2 + mod Int, mínimo 1) x (DG +3)
+Bestia mágica (2 + mod Int, mínimo 1) x (DG +3)
+Cieno* (2 + mod Int, mínimo 1) x (DG +3)
+Constructo* (2 + mod Int, mínimo 1) x (DG +3)
+Dragón (6 + mod Int, mínimo 1) x (DG +3)
+Elemental (2 + mod Int, mínimo 1) x (DG +3)
+Fata (6 + mod Int, mínimo 1) x (DG +3)
+Gigante (2 + mod Int, mínimo 1) x (DG +3)
+Humanoide** (2 + mod Int, mínimo 1) x (DG +3)
+Humanoide monstruoso (2 + mod Int, mínimo 1) x (DG +3)
+Muerto viviente* (4 + mod Int, mínimo 1) x (DG +3)
+Planta” (2 + mod Int, mínimo 1) x (DG +3)
+Sabandija* (2 + mod Int, mínimo 1) x (DG +3)
+* Las criaturas descerebradas no reciben puntos de habilidad o dotes.
+* O por clase de personaje.
+Es importante que tengas en cuenta tu concepto cuando asignes las habilidades. Las criaturas que vivan de la caza necesitarán Avistar, Esconderse y
+Escuchar, y probablemente Moverse sigilosamente. Las criaturas que utilicen
+conjuros o aptitudes sortílegas necesitarán Concentración y posiblemente
+Conocimiento de conjuros. Las criaturas que no tengan una velocidad trepadora o natatoria pueden beneficiarse de Trepar o Nadar. Habilidades tales
+como Equilibrio o Escapismo pueden ser útiles a casi cualquier criatura.
+El modificador de habilidad final de una criatura se compone de:
+rangos de habilidad + modificador de tamaño (para Esconderse) + modificador por tipo de movimiento (para Nadar, Saltar o Trepar) + bonificadores
+raciales (si los hubiera) + bonificador de sinergia (si lo hubiera) + modificador por prueba de armadura (si lo hubiera). También puedes decidir
+comprar dotes que cambien los modificadores de habilidad de la criatura.
+Bonificadores condicionales: si la criatura tiene ajustes condicionales a una habilidad, no los apliques en el apartado de Habilidades. En
+vez de eso, señala el modificador de habilidad con un asterisco y anota el
+modificador condicional en la descripción de la criatura.
+Bonificadores raciales a habilidades: a menudo una criatura necesitará
+un modificador de habilidad mejor de lo que permiten sus estadísticas y puntos
+de habilidades. En tales casos, es una buena idea asignar un bonificador racial
+(que es eficaz todo el tiempo), o un bonificador de circunstancia especial. Por
+ejemplo, muchos grandes felinos obtienen bonificadores a Esconderse y
+Moverse sigilosamente, e incluso bonificadores condicionales mayores a las
+pruebas de Esconderse y Moverse sigilosamente cuando se encuentran en el
+terreno adecuado. Les sería dificil sobrevivir como depredadores sin ellos.
+DOTES
+Todos los monstruos tienen una cantidad de dotes igual a 1 +(1 por cada 3
+DG). Los monstruos deben cumplir los prerrequisitos de las dotes, al igual
+que deben hacerlo los personajes. Si tu concepto de monstruo necesita una
+dote para la que la criatura no está cualificada, piensa en alterar la criatura
+de modo que pueda estar cualificada para ella, o asigna la dote como una
+dote adicional (es correcto que una criatura tenga una dote adicional para la
+que no reúne los prerrequisitos).
+Asigna las dotes teniendo en mente tu concepto de criatura, al igual que
+hiciste con las habilidades. Por ejemplo, las criaturas lanzadoras de conjuros
+pueden beneficiarse de Conjurar en combate. Las criaturas que dependan de
+sus sentidos para localizar a su presa o para advertir el peligro pueden beneficiarse de Alerta. Las criaturas que ataquen mediante emboscadas pueden utilizar Iniciativa mejorada. Cualquier criatura puede beneficiarse de las dotes
+que mejoran los TS (Gran fortaleza, Reflejos rápidos, o Voluntad de hierro).
+A menudo las criaturas débiles pueden beneficiarse de Sutileza con las
+armas, que permite a una criatura utilizar su bonificador de Destreza en ataques cuerpo a cuerpo (muy útil para criaturas Pequeñas, Menudas y Diminutas). De forma parecida, las criaturas muy grandes o fuertes se beneficiarán
+de Ataque poderoso, que les permite convertir puntos de su bonificador de
+ataque en daño adicional.
+ESPACIO/ALCANCE
+Esta línea describe cuánto espacio ocupa la criatura en el tablero de batalla
+y necesita para luchar de una manera eficaz, así como lo cerca que tiene
+que estar un oponente para poder amenazarlo.
+El Espacio/Alcance de una criatura depende de su tamaño, como mostramos en la tabla 7-1: tamaños de criatura (página 314). El espacio de una
+criatura siempre es un área cuadrada, sin que importe cómo sea la forma
+o anatomía de esa criatura, Por ejemplo, un ogro y un caballo ocupan el
+mismo espacio (10”), porque ambos son criaturas Grandes.
+Las criaturas altas (habitualmente, los bípedos) tienen un alcance
+mayor que las criaturas largas. Por ejemplo, un caballo tiene un alcance de
+5', mientras que un ogro tiene un alcance de 10' porque es más alto.
+Algunas criaturas tiene un alcance excepcional debido a la elección de
+algún arma en concreto o a una peculiaridad de su anatomía. Es correcto
+asignar un alcance especial que se aplique a un ataque concreto (tal como
+las hebras del morfolito).
+ENTORNO
+Piensa dónde vive la criatura y escoge un clima (cálido, templado o frío) y un
+terreno favoritos (bosque, colinas, desierto, llanuras, marjal, o montaña).Tu
+monstruo no está limitado a esa combinación de clima y terreno, pero es el
+lugar donde es más probable que se encuentre al monstruo.
+Por lo general las criaturas que no tienen un lugar en el entorno natural
+(especialmente los constructos y muertos vivientes) tienen una entrada
+en esta línea de “cualquiera”. A los ajenos extraplanarios les deberías asignar un plano de origen.
+TESORO
+La mayoría de las criaturas no tendrán tesoro (“ninguno”) o un tesoro
+estándar. Las criaturas muy inteligentes pueden tener un tesoro doble
+o triple. Algunas criaturas pueden acumular solamente algunos tipos de
+tesoro. Consulta la tabla 3-5, en la Guía del Dungeon Master.
+ALINEAMIENTO
+¿Qué alineamiento tendrá tu monstruo? Escoge entre legal, neutral o caótico,
+seguido por bueno, neutral o maligno. Todos los alineamientos tienen un
+calificador: siempre, normalmente o a menudo. Consulta la pág. 305.
+HABILIDADES POR LA VÍA RÁPIDA
+En vez de preocuparte por cada punto de habilidad, una manera sencilla de asignar
+habilidades a un monstruo es sencillamente comprar una serie de habilidades,
+todas con los rangos máximos que pueda tener la criatura. La cantidad de habilidades individuales que puede escoger una criatura es igual a su modificador de
+Inteligencia más el número base de puntos de habilidad que una criatura de su
+tipo recibe por DG. Por ejemplo, los muertos vivientes tienen puntos de habilidad
+iguales a (4 + modif. de Inteligencia) por cada DG, por lo que una criatura muerta
+viviente con una puntuación de Inteligencia de 15 (modif. de Inteligencia +2) sencillamente podría escoger seis habilidades a rango máximo.
+qx _me-ep-O/”S

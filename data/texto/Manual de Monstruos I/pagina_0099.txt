@@ -1,0 +1,93 @@
+de +0, los bonificadores de salvación base de un hechice
+habilidades y habilidades de clase de un hechicero.
+Los personajes pixis poseen los rasgos raciales siguie
+— 4 Fuerza, +8 Destreza, +6 Inteligencia, +4 Sabidu
+— Tamaño Pequeño. Bonificador de +1 a la CA, h
+a las tiradas de ataque, bonificador de +4 a las prueb:
+penalizador 4 a las pruebas de presa, 3/4 de los límites «
+transportable de los personajes Medianos.
+—La velocidad táctica terrestre de un pixi es de 20',T
+velocidad voladora de 60' (buena).
+— Visión en la penumbra.
+— Habilidades raciales: los pixis poseen un bonific:
+las pruebas de Avistar, Buscar y Escuchar.
+— Dotes raciales: un pixi recibe Esquiva como dote a
+— Bonificador de armadura natural de +1.
+— Ataques especiales: aptitudes sortílegas (ver más a
+— Cualidades especiales: invisibilidad mayor, RD 10
+tencia a conjuros igual a 15 + niveles de clase (consulta :
+— Idiomas automáticos: común, silvano. Idiomas a
+gnomo, mediano.
+— Clase predilecta: hechicero.
+— Ajuste de nivel: +4 (+6 si el pixi puede utilizar baile ¡
+Los eladrinesson una raza de celestiales originales del plano de
+lleros y nobles que vagan por el cosmos en busca de gente bu
+Son de espíritu libre, pero también poderosos campeones del
+COMBATE
+Los eladrines son enemigos del mal mortíferos y decidi
+y brillantes en el campo de batalla.
+Rasgos de eladrin: un eladrin posee los rasgos sigui
+tes (salvo que se indique lo contrario en la ficha de ur
+criatura).
+— Don de lenguas (Sb): todos los
+eladrines pueden hablar con cualquier
+criatura que tenga un idioma como si
+usaran el conjuro don de lenguas lanzado
+por un lanzador de 14" nivel Esta
+aptitud siempre está activa.
+— Inmunidad a la electricidad y la petrificación.
+— Resistencia al frío 10 /
+y al fuego 10.
+— Visión en la oscuridad hasta 60' y visión
+en la penumbra.
+BRALANI
+Ajeno Mediano (bueno, caótico, eladrín,
+extraplanario)
+Dados de golpe: 6d8+18 (45 pg)
+Iniciativa: +8
+Velocidad: 40' (8 casillas), VI 100' (perfecta)
+CA: 20 (+4 Des, +6 natural), toque 14, desprevenido 16
+Ataque base/Presa: +6/+10
+Ataque: cimitarra +1 sagrada +11 c/c (1d6+4/18-20) o
+arco largo compuesto +1 sagrado (bonificador »
++4 a Fue) +11 a distancia 0 aa
+(1d8+5/x3) o golpetazo e A
+Ataque completo:
+cimitarra +1 sagrada
+largo compuesto +1 sagrado WAR
+ro, y los puntos de (bonificador +4 a Fue) +11/+6 a distancia (1d8+5/x3) o golpetazo +10 Co
+ntes. Espacio/Alcance: 5'/5' | d
+ría, +6 Carisma Ataques especiales: aptitudes sortílegas, torbellino explosivo
+onificador de +1 Cualidades especiales: don de lenguas, forma alternativa, inmunidad e
+is de Esconderse, a la electricidad y la petrificación, RD 10/hierro frío o maligna, RC e
+le levantar y carga 17, resistencia al frío 10 y al fuego 10, visión en la oscuridad hasta 60,
+visión en la penumbra (
+ambién posee una Salvaciones: Fort +8, Ref +9, Vol +7 | C
+Características: Fue 18, Des 18, Con 17, Int 13, Sab 14, Car 14 y S
+Habilidades: Averiguar intenciones +11, Avistar +13, Concentración S
+idor racial de +2 a +12, Diplomacia +4, Escapismo +13, Esconderse +13, Escuchar +13,
+Montar +6, Moverse sigilosamente +13, Piruetas +13, Saltar +10, Trato a
+dicional. con animales +11, Uso de cuerdas +4 (+6 con ataduras) | Pp
+Dotes: Alerta, Iniciativa mejorada, Lucha a ciegas | S
+rriba). Entorno: los claros boscosos de Arbórea e
+/hierro frío, resis- Organización: solitario, pareja o escuadra (3-5)
+interiormente). Valor de desafío: 6 | a
+dicionales: élfico, Tesoro: monedas no; bienes doble; objetos estándar ] y
+Alineamiento: caótico bueno (siempre) v
+Avance: 7-12 DG (Mediano); 13-18 DG (Grande)
+rresistible de Otto) Ajuste de nivel: +5 | bh
+A D R Í | J El ser que tienes ante ti parece un elfo bajo, robusto, y ancho de espaldas, pero d
+rápido y ágil de movimientos. Su cabello es de un color blanco plateado br:
+> Arbórea. Son caba- llante, y sus ojos son un arco iris de matices en constante cambio. GF
+ena a la que ayudar ] Le
+bien. Los bralani son los más salvajes y fieros de los de su raza, existiendo desde. 1
+su primer latido hasta el último en un frenesí glorioso sin fin. Además de J]
+su forma natural, estas criaturas pueden adoptar la forma de un torbe-: A
+dos, intrépidos llino o ráfaga de polvo, nieve o arena. " (
+Los bralani hablan celes- y
+>n- tíal, dracónico e infernal, ).
+pero pueden comunicarse
+con casi cualquier cria- £
+tura, gracias a su
+aptitud de don J
+de lenguas. ):

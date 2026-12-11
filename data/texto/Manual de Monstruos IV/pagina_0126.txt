@@ -1,0 +1,117 @@
+Vel 30' (6 casillas)
+C/C daga de gran calidad +5 (1d4/19-20)
+A distancia daga de gran calidad +5 (1d4/19-20)
+Atq base +2; Prs +2
+Opciones de ataque ataque furtivo +2d6
+Equipo de combate poción de invisibilidad, poción de reducir
+persona
+Características Fue 10, Des 15, Con 13, Int 10, Sab 10, Car 12
+CE encontrar trampas
+Dotes iniciativa mejorada, Sutileza con las armas
+Habilidades Abrir cerraduras +7, Averiguar intenciones +5, Avistar
++0, Buscar +4, Diplomacia +5, Disfrazarse +9 (+11 actuando),
+Engañar +6, Equilibrio +4, Esconderse +8, Escuchar +0,
+Intimidar +3, Moverse sigilosamente +8, Piruetas +7, Reunir
+información +6, Saber (local) +5, Saltar +2
+Posesiones equipo de combate más armadura de cuero tachonado
++1, 2 dagas de gran calidad, material de disfraz, herramientas
+de ladrón de gran calidad
+Un semiorco nacido en una tribu orca suele cubrir el mismo papel
+que cualquier otro orco. No obstante, es posible que un semiorco
+que prefiera aferrarse a su herencia humana llegue a tener utilidad
+como espía para algún cacique emprendedor.
+En la mayoría de los casos, esta infiltradora se hallará en algún
+asentamiento importante, Entrará en el lugar, haciéndose pasar
+por mercenaria o mercader, y estudiará sus defensas desde dentro.
+Mientras reúne información sin levantar sospechas, también confeccionará mapas de toda la zona. Una infiltradora puede incluso
+adentrarse en las alcantarillas de la urbe, en busca de alguna
+entrada secreta que evite los muros y a sus guardias. Si una secta
+maligna o grupo similar opera en la zona, la infiltradora tratará
+de contactar con él para buscar una alianza.
+La infiltradora semiorca descrita aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales: Fue
+Estrategia y tácticas
+La misión de una infiltradora semiorca es obtener información
+para su tribu y organizar un ataque desde dentro. No es una
+combatiente propiamente dicha. La infiltradora informará de sus
+hallazgos al cacique tribal o liderará algunas incursiones guerrilleras horas antes del ataque principal. Puede abrir una de las puertas
+de las murallas e inutilizar el mecanismo de cierre, asesinar o
+hacerse pasar por un oficial de la milicia, sacar de la cárcel a varios
+presos peligrosos para aumentar la confusión, iniciar incendios,
+etc. Si su mascarada queda al descubierto, huirá tan rápido como
+pueda. Nunca olvidará a quienes le hayan hecho algún mal, regresando a por ellos tan pronto como le sea posible, a ser posible bajo
+otra identidad distinta que le permita acercarse a ellos.
+La competencia marcial de una infiltradora semiorca es floja
+comparada con la del campeón orco típico, pero sus excelentes
+habilidades como pícara la convierten en una rival sutil. Empleará
+Engañar para fintar o crear alguna distracción que le permita huir
+cuando se enfrente en solitario a un enemigo poderoso, además
+de dar buen uso a sus Piruetas para obtener la mejor posición en
+el campo de batalla.
+Si la infiltradora se encuentra en una tribu que está siendo
+atacada, podrá recurrir a un par de estrategias planificadas de
+antemano. Puede esconderse en los límites del campamento o
+en algún pasadizo secundario, emboscando a sus enemigos para
+cogerlos por la espalda. Si no, quizá se haga pasar por una esclava
+para conmover a un grupo de enemigos de buen corazón, con la
+intención de eliminar a su cabecilla cuando llegue el momento.
+PORTAVOZ DE LA PLAGA ORCO
+Un orco pálido y huesudo, embutido en una armadura completa, os
+señala con su garra descarnada mientras murmura terribles palabras
+de muerte y ponzoña.
+PORTAVOZ DE LA PLAGA ORCO VD 7
+Orco vástago impío* Clr 5
+*Plantilla descrita en Heroes of horror (NdT: inédito en castellano)
+Ajeno Mediano (humanoide aumentado, maligno, nativo) CM
+Inic +5; Sentidos visión en la oscuridad 60'; Avistar +4, Escuchar +4
+Idiomas abisal, común, gigante, infernal, orco
+CA 22, toque 13, desprevenido 21 (+1 Des, +9 armadura, +2
+desvío)
+Inmune conjuros y aptitudes enajenadores, veneno
+Resiste ácido, frío y fuego 5; RC 15
+pg 36 (5 DG); curación rápida 4; RD 5/bueno y mágico
+Debilidades sensibilidad a la luz
+Vel 20” (4 casillas) con armadura completa; base 30'
+C/C maza pesada +4 (1d8+1 más impacto sacrílego) y garra -1
+(144 más impacto sacrílego) o
+C/C 2 garras +4 cada una (1d4+1 más impacto sacrílego)
+Atq base +3; Prs +4
+Opciones de ataque impacto sacrílego
+Acciones especiales castigo 1/día (+4 ataque, +5 daño),
+lanzamiento de conjuros espontáneo (infligir), reprender
+muertos vivientes 5/día (+4, 2d6+7, 5), toque mortal 1/día
+Equipo de combate fetiche de plumas de quaal (látigo), poción de
+curar heridas leves
+Conjuros de clérigo preparados (NL 5):
+32: contagio” (toque c/c +4, CD 17), disipar magia, fundirse con
+la piedra
+22: auxilio divino, campanas fúnebres? (CD 16), fuerza de toro,
+inmovilizar persona (CD 16)
+12: causar miedo” (CD 15), curar heridas leves, escudo de la fe,
+perdición (CD 15), reloj de la muerte
+O: crear agua, curar heridas menores, detectar magia, leer
+magia, resistencia
+9: conjuro de dominio; Deidad: Yurtrus (Fes y panteones,
+página 151); Dominios: Destrucción, Muerte
+Aptitudes sortílegas (NL 5):
+3/día: hechizar persona (CD 13), protección contra el bien
+1/día: enervación (toque a distancia +4), profanar
+Características Fue 12, Des 12, Con 14, Int 16, Sab 18, Car 15
+CE hechizo doméstico
+Dotes Conjurar en combate, Iniciativa mejorada
+Habilidades Avistar +4, Concentración +10, Conocimiento de
+conjuros +13, Escuchar +4, Saber (arcano) +8, Saber (los
+Planos) +6, Saber (religión) +11, Sanar +12
+Posesiones equipo de combate más armadura completa +1, maza
+pesada, presea de Sabiduría +2
+Impacto sacrílego (Sb): los ataques naturales o con armas en
+cuerpo a cuerpo de un portavoz de la plaga se consideran de
+alineamiento maligno, a efectos de superar las reducciones de
+daño, y causan 2d6 puntos de daño adicional a las criaturas
+buenas. Heroes of horror.
+Hechizo doméstico (Sb): la madre de un portavoz de la plaga
+actúa como si estuviese bajo el efecto constante de un
+conjuro de hechizar persona, generado por el portavoz de la
+plaga. Heroes of horror.
+Los portavoces de la plaga orcos son los repulsivos representantes de Yurtrus, el dios orco de la pestilencia. Los portavoces de la
+plaga no eligen su vocación, sino que nacen para ella. Las leyendas

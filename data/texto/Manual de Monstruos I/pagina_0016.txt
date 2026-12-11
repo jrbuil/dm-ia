@@ -1,0 +1,117 @@
+Salvaciones: Fort +8, Ref +7, Vol +5
+Características: Fue 22, Des 17, Con 19, Int 2, Sab 12, Car 10
+Habilidades: Avistar +7, Escuchar +7, Trepar +14
+Dotes: Alerta, Dureza, Rastrear*
+Entorno: bosques fríos
+Organización: solitario o pareja
+Valor de desafío: 4
+¿Tesoro: ninguno
+Alineamiento: neutral (siempre)
+¿Ayance: 6-15 DG (Grande)
+Ajuste de nivel: —
+Esta criatura voluminosa, que avanza pegada al suelo, posee una cabeza con
+forma de cuña y tiene el cuerpo cubierto de un pelaje áspero e hirsuto. Sus patas
+son cortas y gruesas, terminando en garras del tamaño de picos.
+¡Se sabe que estas criaturas malhumoradas han llegado a atacar poblados,
+¿destruyendo tanto el ganado como los depósitos de comida, y tienen fama
+¿de ser monstruos muy atrevidos.
+Los glotones terribles crecen hasta alcanzar los 12 de longitud y
+pueden llegar a pesar 2.000 Ib.
+Combate
+El glotón terrible ataca sin motivo a sus oponentes, y no teme a ninguna
+otra criatura.
+Furia (Ex): un glotón terrible que sufra daño en combate entra en una
+¿Cólera bersérker en su próximo turno, arañando y mordiendo como un
+¡loco hasta que él o su oponente estén muertos. En dicho estado obtiene +4
+¿en Fuerza, +4 en Constitución y —2 a la CA. Además, la criatura no puede
+¡poner fin a su furia voluntariamente.
+JABALÍ TERRIBLE
+¿Animal Grande
+Iniciativa: +0
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +6 natural), toque 9, desprevenido 15
+Ataque base/Presa: +25/+17
+Ataque: cornada +12 c/c (1d8+12)
+Ataque completo: cornada +12 c/c (1d8+12)
+Espacio/Alcance: 10'/5'
+Ataques especiales: ferocidad
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +5, Vol +8
+Características: Fue 27, Des 10, Con 17, Int 2, Sab 13, Car 8
+Habilidades: Avistar +8, Escuchar +8
+Dotes: Alerta, Dureza, Voluntad de hierro
+¿Entorno: bosques templados
+Organización: solitario o piara (5-8)
+Valor de desafío: 4
+¡Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 8-16 DG (Grande); 17-21 DG (Enorme)
+Ajuste de nivel: —
+Este jabalí gigante tiene un lomo arqueado tan alto como lo es un humano.
+Posee una protección erizada de púas en su cabeza y espalda, grandes colmillos
+brillantes y unos pequeños ojos furiosos y demoníacos.
+¿Los jabalíes terribles son omnívoros y pasan la mayor parte del tiempo
+¡vagando y escarbando, al igual que hacen los cerdos salvajes normales. Sin
+lembargo, atacarán violentamente a cualquier cosa que se les acerque. El
+¿jabalí terrible crece hasta alcanzar los 12 de longitud y llega a pesar 2.000 lb.
+Combate
+Un jabalí salvaje carga contra sus oponentes, tratando de destriparlos con
+sus colmillos,
+Ferocidad (Ex): el jabalí terrible es un combatiente tenaz que continúa
+luchando sin penalizadores incluso cuando está incapacitado o moribundo.
+LEON TERRIBLE
+Animal Grande
+Dados de golpe: 8d8+24 (60 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +2 Des, +4 natural), toque 11, desprevenido 13
+Ataque base/Presa: +6/+17
+Ataque completo: 2 garras +13 c/c (1d6+7) y mordisco +7 c/c (1d8+3)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento 1d6+3
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +9, Ref +8, Vol +7
+Características: Fue 25, Des 15, Con 17, Int 2, Sab 12, Car 10
+Habilidades: Avistar +7, Esconderse +2*, Escuchar +7, Moverse
+sigilosamente +5
+Dotes: Alerta, Correr, Soltura con un arma (garra)
+Entorno: llanuras cálidas
+Organización: solitario, pareja o manada sedentaria (6-10)
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 9-16 DG (Grande); 17-24 (Enorme)
+Ajuste de nivel: —
+Este león inmenso posee una corta melena y una piel moteada de color tostado,
+pero aquí termina el parecido con un animal normal. Esta criatura monstruosa
+tiene protuberancias óseas alrededor de sus ojos y hombros, con crestas espinosas que recorren toda la longitud de su espalda.
+Los leones terribles son cazadores pacientes, al igual que sus primos más
+pequeños, pero tienen tendencia a cazar presas más grandes.
+El león terrible crece hasta alcanzar los 15' de longitud y puede pesar
+Combate
+El león terrible ataca corriendo tras sus presas, saltando sobre ellas y mordiéndolas y desgarrándolas con sus patas traseras. A menudo se atreve a
+saltar sobre criaturas más grandes que él.
+Abalanzarse (Ex): si un león terrible carga contra un enemigo, puede
+efectuar un ataque completo, incluyendo dos ataques de desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el león terrible
+debe acertar con su ataque de mordisco. Entonces puede intentar efectuar
+una presa como acción gratuita sin provocar un ataque de oportunidad.
+Si tiene éxito en la prueba de presa resultante inmoviliza a su oponente y
+puede efectuar un ataque de desgarramiento.
+Desgarramiento (Ex): bonificador de ataque +12 c/c, daño 1d6+3.
+Habilidades: los leones terribles poseen un bonificador racial de +4 a
+las pruebas de Esconderse y Moverse sigilosamente. *En zonas de hierba
+alta o maleza densa, el bonificador a Esconderse aumenta a +8.
+LOBO TERRIBLE
+Animal Grande
+Dados de golpe: 6d8+18 (45 pg)
+Iniciativa: +2
+Velocidad: 50' (10 casillas)
+CA: 14 (1 tamaño, +2 Des, +3 natural), toque 11, desprevenido 12
+Ataque base/Presa: +4/4+15
+Ataque: mordisco +11 c/c (1d8+10)
+Ataque completo: mordisco +11 c/c (1d8+10)
+Espacio/Alcance: 10/5
+Ataques especiales: derribar
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +7, Vol +6

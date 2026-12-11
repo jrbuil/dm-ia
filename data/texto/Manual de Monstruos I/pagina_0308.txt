@@ -1,0 +1,111 @@
+— La criatura conserva sus puntos de golpe y sus salvaciones.
+— Mantiene cualquier aptitud de lanzar conjuros que tuviera en su forma
+original, aunque debe ser capaz de hablar de forma inteligible para lanzar
+conjuros con componentes verbales y debe tener manos parecidas a las humanoides para lanzar conjuros con componentes somáticos.
+— La criatura se camufla de forma eficaz como una de su nueva forma, y
+obtiene un bonificador de +10 a las pruebas de Disfrazarse si utiliza esta aptitud
+para crear un disfraz.
+Carga poderosa (Ex): cuando una criatura con este ataque especial efectúa
+una carga, su ataque inflige daño adicional además de los beneficios y riesgos
+normales de la carga. La cantidad de daño infligido por el ataque figurará en la
+descripción de la criatura.
+Clase predilecta: un monstruo que adquiere niveles en una clase (o en
+más de una clase) tiene una clase predilecta, al igual que ocurre con los personajes jugadores. De forma adicional, en efecto el DG racial de un monstruo
+también cuenta como clase predilecta: si el monstruo se convierte en un
+personaje multiclase, ni su clase predilecta ni su DG racial contarán cuando se
+determine si sufre una penalización de puntos de experiencia.
+Conjuros: algunas veces una criatura puede lanzar sortilegios arcanos o
+divinos de igual manera que puede hacerlo un miembro de las clases lanzadoras de conjuros (y puede activar objetos mágicos según corresponda). Tales
+criaturas están sujetas a las mismas reglas de lanzamiento de conjuros que los
+personajes, con las siguientes excepciones.
+Una criatura lanzadora de conjuros que carezca de manos o brazos puede
+proporcionar cualquier componente somático que pueda necesitar un conjuro mediante movimientos de su cuerpo. Una criatura semejante también
+necesitará componentes materiales para sus conjuros. Puede lanzar el conjuro
+ya sea tocando el componente requerido (pero no si el componente está en
+posesión de otra criatura) o teniéndolo consigo. Algunas criaturas lanzadoras
+de conjuros utilizan la dote de Abstención de materiales para evitar tenerse
+que preocupar de componentes no muy costosos.
+Una criatura lanzadora de conjuros no es realmente miembro de una clase,
+ano ser que lo diga su ficha, y tampoco obtendrá ninguna aptitud de clase. Por
+ejemplo, una criatura que lance conjuros arcanos como un hechicero no podrá
+obtener un familiar. Una criatura con acceso a sortilegios de clérigo deberá
+prepararlos de la manera normal y recibirá conjuros de dominio si así está
+especificado, pero no recibirá los poderes concedidos de dominio salvo que
+tenga al menos un nivel en la clase de clérigo.
+Constreñir (Ex): tras una prueba con éxito de presa, la criatura puede estrujar
+al oponente, infligiendo daño contundente, La cantidad de daño aparece indicada en la entrada de la criatura. Si el monstruo dispone también de la aptitud
+de Agarrón mejorado (consulta la página 305), infligirá daño por constricción
+además del que cause con el arma empleada para agarrar.
+Consunción de energía (Sb): este ataque mina la energía vital de un
+oponente vivo y tiene lugar de forma automática en cuanto la víctima es
+alcanzada por un ataque cuerpo a cuerpo o a distancia. Cada consunción de
+energía con éxito infligirá uno o más niveles negativos (el texto descriptivo
+indicará cuántos). Cuando un ataque que produzca consunción de energía
+resulte en un golpe crítico, consumirá el doble de la cantidad indicada. Salvo
+que se indique lo contrario, por cada nivel negativo que inflija a su oponente, la
+criatura consumidora recuperará 5 puntos de golpe (10 con un golpe crítico).
+Estos puntos de golpe temporales durarán un máximo de 1 hora.
+Por cada nivel negativo, el oponente afectado sufrirá un 1 en todas sus
+pruebas de habilidad y característica, ataques y salvaciones, y perderá 1 nivel
+efectivo o DG (siempre que el nivel se utilice para un cálculo o tirada de dado).
+Sies un lanzador de conjuros, perderá también un espacio de conjuro del nivel
+más alto que pueda ejecutar y (si es aplicable) un conjuro preparado de ese
+mismo nivel; esta pérdida persistirá hasta que se elimine el nivel negativo.
+Los niveles negativos permanecen hasta haber transcurrido 24 horas o
+hasta ser eliminados por medio de un conjuro, como restablecimiento. En ese
+momento, el oponente afectado debe intentar una salvación de Fortaleza con
+CD 10 + 1/2 de los DG raciales de la criatura consumidora + el modificador
+de Carisma de la criatura consumidora (la CD exacta se indicará en el texto
+descriptivo de la criatura). Con un resultado de éxito, el nivel negativo desaparecerá sin causar daño alguno a la víctima. Con un fallo, el nivel negativo
+desaparecerá, pero el nivel de la criatura también se verá reducido en uno.
+Debe efectuarse un TS diferente para cada nivel negativo que se posea.
+Convocar (St): una criatura con la aptitud de convocar puede llamar a otras
+criaturas específicas de su raza de una manera muy parecida al conjuro convocar
+monstruo, pero por lo general solamente tiene una posibilidad limitada de éxito
+(tal y como se especifica en la ficha de la criatura). Tira 1d9, si se falla ninguna
+criatura responde a la convocación. Las criaturas conyocadas regresan de forma
+automática a donde proceden después de 1 hora. Una criatura que acaba de ser
+convocada no puede utilizar su propia aptitud de convocar durante 1 hora.
+La mayoría de criaturas con esta aptitud no la utilizan a la ligera, debido a
+que las deja en deuda con la criatura convocada. Por regla general, solamente
+la utilizan cuando es necesario para salvar sus propias vidas.
+A cada aptitud de convocar se le proporciona un nivel de conjuro adecuado
+para los cálculos referentes a las pruebas de Concentración e intentos de disipara la criatura convocada. Como decimos en la Guía del Dungeon Master, no se
+otorgan recompensas de experiencia por monstruos convocados.
+Curación rápida (Ex): una criatura con la cualidad especial de Curación
+rápida recupera puntos de golpe a un ritmo excepcionalmente veloz, normalmente 1 o más puntos por asalto, según se indique en la ficha de la criatura (por
+ejemplo, un vampiro tiene Curación rápida 5). Excepto porlo que decimos aquí,
+la Curación rápida será considerada igual que la natural (consulta el Manual del
+jugador). Esta aptitud no sirve para recuperar los puntos perdidos a causa de la
+inanición, la sed o la asfixia, ni permite a la criatura regenerar ni, salvo que se
+diga lo contrario, reengancharse fragmentos corporales que haya perdido.
+Dado de golpe racial: es el tipo de DG que posee un monstruo en virtud
+del tipo de criatura que es. Los DG obtenidos mediante la adquisición de niveles de clase no son DG raciales. Por ejemplo, el azotamentes hechicero que describimos en este libro es una criatura de 17 DG debido a sus nueve niveles de
+hechicero, pero posee 8 DG raciales (la misma cantidad que un azotamentes
+típico sin ningún nivel de clase).
+Desgarramiento (Ex): una criatura con este ataque especial obtiene
+ataques naturales adicionales cuando efectúa una presa sobre sus enemigos.
+Normalmente, un monstruo solamente puede atacar con una de sus armas
+naturales mientras está efectuando una presa, pero por regla general una
+criatura con la aptitud de Desgarramiento obtiene dos ataques de garra adicionales que solamente puede utilizar contra un enemigo apresado. Los ataques
+de Desgarramiento no sufren el penalizador habitual de 4 por atacar con un
+arma natural mientras se está efectuando una presa.
+Un monstruo con la aptitud de Desgarramiento debe comenzar su turno
+apresando para utilizar este ataque especial, no puede empezar una presa y
+desgarrar en el mismo turno.
+Engullir (Ex): si la criatura que posee este ataque especial empieza su turno con
+un oponente inmovilizado en su boca (consulta Agarrón mejorado en la página
+305), puede intentar una nueva prueba de Presa (como si intentara inmovilizar a su
+oponente). Si tiene éxito, la criatura se tragará a su víctima, e infligirá al oponente
+daño de mordisco. Salvo que se indique lo contrario, el oponente podrá tener,
+como máximo, una categoría de tamaño menos que la criatura engullidora.
+Ser engullido tiene varias consecuencias, que dependen de la criatura que
+engulle. Una criatura engullida se considera que está inmovilizada, mientras que
+la criatura que engulle no lo está. La víctima puede intentar puede abrirse paso cortando con cualquier arma ligera cortante o perforante (la cantidad de daño cortante
+a infligir para liberarse figurará en la descripción de la criatura), o sencillamente
+puede intentar escapar de la presa. La CA del interior de una criatura que engulle
+es normalmente 10+1/2 del bonif. de su armadura natural, sin modificadores por
+tamaño o Destreza. Si la criatura engullida se libra de la presa, el éxito la sitúa de
+nueyo en la boca del atacante, donde puede ser mordida o tragada de nuevo.
+Entorno: esta línea describe un tipo de clima y terreno donde se encuentra
+de forma típica a la criatura. Esto es una tendencia, pero no es algo excluyente.

@@ -1,0 +1,92 @@
+2-28: EL VIRTUOSO
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+15 +0 +0 +0 +2 Actuación de virtuoso
+(canción persuasiva),
+música de bardo (fascinar)
+ES +1 +1 +3 Actuación de virtuoso
+(canción preservadora)
+5 42 +1 +1 +4 Actuación de virtuoso
+(canción discordante)
+de +3 +2 +2 +5 Actuación de virtuoso
+(canción de furia)
+9 +4 +3 +3 +6 Actuación de virtuoso
+(melodía abrumadora)
+102 +5 +3 +3 +7 Actuación de virtuoso
+(melodía reveladora)
+'ASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio virtuoso:
+Competencia con armas y armaduras: los virtuosos no
+adquieren ninguna competencia con armas ni armaduras.
+Actuación de virtuoso (Sb): un virtuoso puede utilizar
+"Interpretar para crear efectos mágicos que afecten a aquellos que
+Jerodean. Puede utilizar esta aptitud una vezal día másel nivel de
+virtuoso, con cualquier forma de actuación como parte de ésta. Si
+bienmuchos de los nombres hacen referencia ainterpretaciones
+"musicales, un virtuoso no está realmente tan limitado; por ejemplo,unactor podría interpretar un “soliloquio preservador” o una
+“danza preservadora” en vez de una canción preservadora. Cada
+aptitud precisa de tanto un nivel mínimo de virtuoso como un
+número mínimo de rangos en cualquier habilidad de Interpretar
+para poder utilizarla. Si uno no tiene los rangos necesarios en al
+'menos una habilidad de Interpretar, no gana la aptitud actuación
+devirtuoso hasta que no los adquiera.
+Comenzar un efecto de actuación de virtuoso es una acción
+estándar. Algunas de las aptitudes de ésta requieren concentación, lo que significa que el virtuoso debe elegir una acción
+estándar cada asalto para mantenerla.
+A diferencia de música de bardo, actuación de virtuoso no
+restringe el lanzamiento de conjuros o la activación de objetos
+"mágicos de su intérprete. Si la actuación de un virtuoso precisa
+desonido, uno sordo tiene un 20% de posibilidades de fallar
+cuando intente utilizar la aptitud. De ser así, el intento cuenta
+de todas maneras como un uso diario.
+Siun virtuoso posee el rasgo de clase música de bardo, puede
+gastar dos usos diarios de ésta para producir una actuación de
+virtuoso.
+Canción persuasiva (Ex): un virtuoso con al menos 11 rangos en
+Interpretar puede llevara cabo una actuación que influye en la
+actitud de su audiencia. Trata esto como si fuera una prueba de
+Diplomacia realizada para influenciar la actitud de PNJs (verlas
+páginas 71 y 72 del Manual del jugador) pero reemplazando la de
+Conjuros diarios/conocidos
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+esta habilidad por una de Interpretar. Los espectadores deben
+estar a 30' o menos de él, ser capaces de verle y oírle con claridad y prestar atención voluntariamente a sus actos. Para tener
+efecto, esta aptitud requiere al menos 10 asaltos consecutivos
+de concentración, y puede afectar a una criatura en particular
+solamente una vezal día. Losintegrantes de una audiencia hostil
+no pueden ser influenciados por canción persuasiva.
+Canción preservadora(Sb): un virtuoso de 3% nivel osuperiorcon
+al menos 13 rangos en Interpretar puede sustentar a sus aliados
+moribundos ayudándolesarecuperarse. Cadaasalto que lacanción
+continúe,todoslosaliadosa30'o menos deél pasan aestar estables
+automáticamente (si estaban moribundos) o recuperan 1 punto de
+golpe (si estaban estables y entre 1 y -9 pg). Esto no tiene efecto
+sobre enemigosolos aliados que tengan O puntos de golpeo menos.
+Unvirtuoso puede mantener sucanción preservadora durante un
+máximo de 5 minutos. Ésta es una aptitud enajenadora.
+Canción discordante(Sb): un virtuoso de 5*nivel o superior con
+al menos 15 rangos en Interpretar puede inhibir el lanzamiento
+de conjuros. Cualquier enemigo que se encuentre a 30'o menos
+deél que intente lanzar un conjuro durante una canción discordante debe realizar una prueba de Concentración con una CD
+igual ala prueba de Interpretar del virtuoso para evitar perderlo.
+Un virtuoso puede mantener su canción discordante durante
+10 asaltos.
+Canción de furia (Sb): un virtuoso de 7? nivel o superior con
+al menos 17 rangos en Interpretar puede utilizar su actuación
+para convertir a sus aliados en bersérker furiosos. Cada aliado
+que se encuentre a 30'o menos de él y que pueda verle y oítle
+al virtuoso puede elegir entrar en estado de furia en su turno.
+Esto funciona de la misma manera que la furia del bárbaro, con
+la diferencia de que termina automáticamente si el virtuoso
+deja de actuar. Siel aliado ya posee la aptitud furia, puede elegir
+aplicar el efecto completo de la suya propia, sin gastar uno de
+sus usos diarios. Un virtuoso no puede utilizar canción de furia
+consigo mismo. Ésta es una aptitud enajenadora.

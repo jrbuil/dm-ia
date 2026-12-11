@@ -1,0 +1,119 @@
+Esta figura encorvada y tambaleante podría tomarse por humana, si
+no fuese por los bulbosos ojos húmedos que cubren cada centímetro de
+su piel, así como por la repulsiva lengua prensil que cuelga de su boca
+abierta. Varios cuervos sombríos y translúcidos vuelan en círculos sobre
+su cabeza, con sus picos abiertos en silenciosos graznidos.
+BEBEDOR VÍTREO VD 1
+Muerto viviente Mediano siempre NM
+Inic +8; Sentidos visión en la oscuridad 120'; Avistar +19,
+Escuchar +2
+Idiomas abisal, común, dracónico, infernal
+CA 27, toque 17, desprevenido 23 (+4 Des, +3 desvío, +10 natural)
+Inmune inmunidades de muerto viviente
+Resiste resistencia a la expulsión +6; RC 22
+Vel 30' (6 casillas)
+C/C lengúetazo +12/+7 (2d4+1 más sorber ojo)
+Espacio 5'; Alcance 5' (10' con lengietazo)
+Atq base +7; Prs +8
+Acciones especiales mirada horripilante, sorber ojo
+Aptitudes sortílegas (NL 14):
+A voluntad: detectar pensamientos (CD 15), don de lenguas, ojo
+arcano
+3/día: avizor (CD 21), toque vampírico (toque +11)
+1/día: dedo de la muerte (CD 20), puerta dimensional
+Características Fue 12, Des 19, Con -, Int 18, Sab 15, Car 16
+CE cuervos espectrales, gracia sacrílega, rasgos de muerto viviente
+Dotes Iniciativa mejorada, Reflejos rápidos, Soltura con un arma
+(lengúetazo), Soltura con una aptitud (avizor), Sutileza con las
+armas
+Habilidades Averiguar intenciones +12, Avistar +19,
+Concentración +17, Descifrar escritura +17, Diplomacia +17,
+Engañar +10, Escuchar +2, Intimidar +15, Reunir información
++15, Saber (arcano) +15, Saber (local) +11, Saber (los Planos)
++8, Saber (Naturaleza) +8, Saber (religión) +8, Usar objeto
+mágico +19 (+21 con pergaminos)
+Avance 15-20 DG (Mediano); 21-42 DG (Grande)
+Sorber ojo (Sb): un bebedor vítreo puede emplear su ataque
+de lengúetazo para robar mágicamente la capacidad visual
+de una criatura. Esta aptitud no tiene ningún efecto sobre
+aquellas criaturas que carezcan de visión. Una criatura
+golpeada por la lengua de un bebedor vítreo deberá superar
+un TS de Fortaleza contra CD 20; si lo falla, sus ojos quedarán
+cubiertos de gruesas cataratas lechosas. La criatura no podrá
+ver a más allá de 60', y todos los ataques en cuerpo a cuerpo
+o a distancia que realice dentro de dicho alcance sufrirán
+un 20% de probabilidad de fallo. Este efecto sólo se puede
+eliminar mediante un restablecimiento mayor o milagro, o
+mediante la destrucción del bebedor que le privase de la vista.
+Una criatura que haya perdido su visión de esta forma
+sufrirá un -4 a sus TS de Voluntad contra los rasgos y
+aptitudes sortílegas del bebedor vítreo. La víctima tampoco
+podrá desviar sus ojos para evitar su mirada horripilante
+(consulta más adelante).
+Un bebedor vítreo puede ver a través de los ojos de
+cualquier criatura a la que empañe la vista, empleando su
+capacidad visual normal e íntegra; no sufrirá ninguna de las
+penalizaciones o restricciones de su víctima. El alcance y
+duración de esta aptitud no tienen límite, aunque el bebedor
+sólo puede ver a través de los ojos de una de sus víctimas de
+cada vez. El bebedor podrá usar su propia habilidad de Avistar
+para percibir detalles a través de los ojos de sus víctimas, así
+como beneficiarse de su visión en la oscuridad.
+Mirada horripilante (Sb): el aspecto repulsivo de un bebedor vítreo
+repugna incluso a los más férreos espíritus. Los bebedores
+disponen de un ataque de mirada con un alcance de 60', que
+hace que una criatura quede mareada durante 1 asalto. Un TS
+de Fortaleza contra CD 20 con éxito niega este efecto, pero la
+criatura deberá realizar otro en cada asalto que permanezca
+dentro del área de efecto. La CD del TS se basa en Carisma.
+Cuervos espectrales (Sb): un bebedor vítreo siempre va
+acompañado por unos cuervos espectrales, que lo sirven
+de forma inquebrantable. El bebedor comparte un intenso
+vínculo simbiótico con estas aves; será consciente en
+todo momento de lo que ellas vean y oigan, y podrá darles
+órdenes como acción gratuita. Estas aves son incorporales
+y el bebedor podrá controlarlas mientras permanezcan en
+el mismo plano que él. Los cuervos no son criaturas reales,
+si no más bien objetos creados por el bebedor vítreo. Cada
+cuervo tiene 5 pg y CA 15. Por lo demás, considéralos objetos
+Menudos desatendidos. Cada bebedor contará con la
+compañía de hasta 24 cuervos y, si alguno resultase destruido,
+podría regenerarlos a un ritmo de uno al día.
+Los cuervos tienen una velocidad de vuelo de 100” con
+maniobrabilidad perfecta. No pueden realizar acciones por su
+cuenta, ni hacer nada que afecte físicamente al mundo que los
+rodea. Sólo existen para observar.
+Gracia sacrílega (Sb): un bebedor vítreo suma su modificador de
+Carisma como bonificador a sus TS y como bonificador de
+desvío a su CA. Ya incluidos en las estadísticas.
+Los bebedores vítreos son horrendos sirvientes de Vecna. Estas
+criaturas roban la vista de sus enemigos, dejándolos parcialmente
+ciegos. Pero peor aún, los bebedores vítreos podrán vera través de los
+ojos de sus víctimas. Como siervos de Vecna, los bebedores emplean
+esta aptitud para escudriñar los secretos de eruditos, magos y demás
+gente letrada. El saber que puede acumular un bebedor vítreo es un
+arma tan temible como sus letales aptitudes mágicas y físicas.
+ESTRATEGIAS Y TÁCTICAS
+Los bebedores vítreos se asientan en pueblos, ciudades u otras
+zonas civilizadas. Emplean su aptitud para sorber ojos sobre una
+gran cantidad de animales y personas de la región en la que habiten. Un único bebedor vítreo podría emboscar y robar la vista de
+varios mendigos de una ciudad. Estas víctimas serían centinelas
+involuntarios para la criatura, conformando una red de espías y
+CONOCIMIENTO SOBRE LOS BEBEDORES VITREOS
+Los personajes con rangos en Saber (religión) pueden aprender
+más cosas sobre los bebedores vítreos. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (religión)
+CD Resultado
+21 Esta criatura es un bebedor vítreo, un muerto viviente que
+roba la visión de sus víctimas. Este resultado revela todos
+los rasgos de muerto viviente.
+26 Los bebedores vítreos pueden emplear avizor, dedo de la
+muerte y toque vampírico como aptitudes sortílegas.
+31 Los cuervos espectrales que acompañan a los bebedores
+vítreos son manifestaciones de la energía negativa que los
+animan. El bebedor puede ver cualquier cosa que vean sus
+Cuervos.
+36 Los bebedores vítreos pueden ver a través de los ojos de
+sus víctimas.

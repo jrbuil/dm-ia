@@ -1,0 +1,116 @@
+Una figura que fusiona la Naturaleza en su forma humanoide aparece
+sobre la rama de un árbol. Unas astas curvas y leñosas crecen de su
+cabeza, una melena de hojas se desparrama sobre su espalda, grandes
+espinas sobresalen de sus hombros y el liquen cubre sus muñecas como
+brazaletes. Sus ojos destellan con luz verdosa.
+PRÍNCIPE VERDINAL VD 11
+Fata Mediana normalmente NM
+Inic +12; Sentidos visión superior en la penumbra; Avistar +12,
+Escuchar +12
+Idiomas común, druídico, élfico, silvano
+CA 26, toque 23, desprevenido 18; Esquiva, Movilidad (+8 Des, +5
+desvío, +3 natural)
+Resiste evasión
+Debilidades doble daño por hierro frío
+Vel 40' (3 casillas)
+C/C bastón de los bosques +13/+8 (1d6+6)
+Espacio 5'; Alcance 5'
+Atq base +8; Prs +11
+Equipo de combate bastón de los bosques gastado (actúa como
+un bastón +2 y permite a su portador emplear pasar sin dejar
+rastro a voluntad), varita de proyectiles mágicos (5*)
+Aptitudes sortílegas (NL 16):
+A voluntad: disfrazarse (CD 16), puerta dimensional (sólo
+cuando los puntos de partida y destino están adyacentes a
+un árbol o criatura tipo planta)
+1/día: bastón cambiante, curar heridas críticas, llamar a la
+tormenta de relámpagos (CD 20), muro de espinas, polimorfar
+funesto (CD 20), repeler piedra o metal, semillas de fuego (CD 21)
+Características Fue 17, Des 26, Con 18, Int 16, Sab 15, Car 21
+CE encanto ultraterreno, juramento
+Dotes Conjurar en combate, Dureza mejorada (El combatiente
+completo), Esquiva, Iniciativa mejorada, Movilidad, Rastrear”, Sigiloso
+Habilidades Averiguar intenciones +11, Avistar +12, Buscar +8,
+Concentración +13, Conocimiento de conjuros +10 (+12
+descifrando pergaminos), Diplomacia +14, Disfrazarse +10
+(+12 actuando), Engañar +15, Equilibrio +15, Escapismo +13,
+Esconderse +15, Escuchar +12, Intimidar +17, Juego de manos
++15, Moverse sigilosamente +15, Nadar +8, Piruetas +19, Reunir
+información +7, Saber (arcano) +8, Saber (local) +8, Saber
+(Naturaleza) +10, Saltar +14, Supervivencia +11 (+13 siguiendo
+rastros, +13 en entornos naturales al aire libre), Tasación +8,
+Trato con animales +6, Trepar +8, Usar objeto mágico +19 (+21
+descifrando pergaminos), Uso de cuerdas +8 (+10 con ataduras)
+Avance por clase de personaje; Clase predilecta druida; ver texto
+Juramento (Sb): un príncipe verdinal puede cerrar un poderoso
+trato sobrenatural con otra criatura voluntaria. El trato
+puede referirse a casi cualquier cosa, pero debe incluir algún
+intercambio de servicios o bienes. El príncipe verdinal sólo
+puede pactar un juramento con una criatura de cada vez.
+Si alguna de las dos partes no se atiene a lo pactado, sufrirá
+un -6 a todas sus puntuaciones de característica y quedará
+indispuesta hasta que cumpla el trato. Cuando uno no cumpla
+un juramento, la otra parte será consciente de inmediato del
+hecho y será consciente de inmediato de la distancia y dirección
+del perjuro. Esta detección no funcionará a través de las
+fronteras planarias, pero sí ofrecerá la información de que el
+otro sujeto no se encuentra en el mismo plano.
+Sólo la muerte o un conjuro de deseo o milagro pueden
+terminar con el juramento de un príncipe verdinal antes de
+que se cumpla, o negar las penalizaciones impuestas por la
+ruptura de uno de estos pactos. Cuando el juramento quede
+negado a causa de la muerte o la magia, la otra parte será
+consciente de que el trato ya no sigue en pie, pero no sabrá
+por qué ni dónde se ha producido el hecho.
+Encanto ultraterreno (Sb): un príncipe verdinal suma su bonif. de
+Carisma como bonificador a sus TS, y a su CA como bonif. de
+desvío. Ya incluido en las estadísticas anteriores.
+Los príncipes verdinales acuden en ayuda de aquellos que la necesitan y conceden deseos a los codiciosos, pero quienes cierran un
+trato con estas fatas comprenden demasiado tarde lo que han dado a
+cambio. Tiranos entre las fatas, los príncipes verdinales emplean unas
+aptitudes sortílegas formidables y poderosos objetos mágicos.
+ESTRATEGIAS Y TÁCTICAS
+Un príncipe verdinal lucha de forma muy similar a un hechicero o
+mago. Suele empezar un combate lanzando bastón cambiante para crear
+un aliado ent, que se traba en cuerpo a cuerpo. Entonces el príncipe
+se retirará a un lugar poco accesible, como una rama en lo alto de un
+árbol, desde donde poder lanzar conjuros a sus enemigos y emplear
+sus objetos mágicos. Los príncipes verdinales temen a los enemigos
+que empuñen armas de hierro frío y emplearán repeler piedra o metal
+y muros de espinas para mantenerlos alejados. Si se les traba en cuerpo
+a cuerpo, emplearán Piruetas y puerta dimensional para huir.
+Un príncipe verdinal permanecerá en combate todo el tiempo
+que pueda, empleando curar heridas críticas para sanarse y usando sus
+conjuros y objetos mágicos hasta agotarlos. Si, a pesar de sus esfuerzos, termina en apuros, huirá durante algunos asaltos mediante una
+puerta dimensional para poner tierra de por medio, para después
+esconderse y emplear disfrazarse con la esperanza de engañar a sus
+enemigos. Si tiene éxito en su huída, el príncipe verdinal puede
+regresar al día siguiente al escenario de la batalla para rastrear a sus
+rivales y vengarse mediante alguna emboscada.
+ENCUENTRO DE EJEMPLO
+El primer encuentro con un príncipe verdinal parecerá inofensivo,
+pero algo siniestro. Los príncipes prefieren negociar con quienes se
+crucen y obtener algún juramento favorable. A menudo emplean
+disfrazarse para parecer menos amenazadores y ofrecer su ayuda a
+cambio de algo que deseen. Los príncipes verdinales suelen emplear
+afatas o criaturas de tipo planta malignas como aliados en combate,
+usándolos como escudos vivientes en cuerpo a cuerpo.
+CONOCIMIENTO SOBRE LOS PRÍNCIPES VERDINALES
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los príncipes verdinales. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+21 Esta criatura es un príncipe verdinal, un tipo de fata que
+a menudo ayuda a los demás a cambio de algún
+servicio o regalo. Este resultado revela todos sus rasgos
+de fata.
+26  Lospríncipes verdinales pueden lanzar algunos
+conjuros druídicos y poseen poderosas protecciones
+contra la magia. Al igual que con muchas fatas, las
+armas de hierro frío les causan más daño; incluso más
+de lo normal en otras criaturas de su tipo.
+31 Los príncipes verdinales son malignos y crueles, y
+disfrutan atrapando a otras criaturas con juramentos
+sobrenaturales que a priori les parezcan beneficiosos.

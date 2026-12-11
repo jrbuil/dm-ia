@@ -1,0 +1,107 @@
+Esta sección describe los estados adversos que debilitan, ralentizan o incluso matan a los personajes. Si un personaje se ve afectado por más de
+un estado, aplícalos todos. Si algunos efectos pudieran combinarse, apli- |
+ca el más grave de todos ellos, Por ejemplo, un personaje que está atontado y confuso no puede emprender acciones (atontado es más grave que.
+¿confuso). El personaje confuso pudiera querer atacar a un personaje al azar...
+[pero no es capaz de hacerlo porque además está atontado.
+Abatido: dependiendo de su tamaño, las. criaturas pueden ser abatidas
+por vientos de gran velocidad (consulta la tabla 3-24: efectos del viento,
+¿en la página 95). Las criaturas en tierra caen al suelo por la fuerza del viento. Las voladoras son empujadas hacia atrás 1d6x10".
+Afectado: el personaje sufre un penalizador de -2 en las tiradas de ataque y daño de las armas, los TS y las pruebas de habilidad y característica.
+Apresado: enzarzado en una pelea con llaves y presas o tipos similares
+¿de lucha cuerpo a cuerpo.contra uno o más contrincantes. Un personaje
+papresado tan sólo puede emprender un número limitado de acciones. No
+¡amenaza ninguna casilla y pierde su bonificador de Destreza en la CA (si
+existe) contra oponentes que no estén enzarzados en la presa con él...
+Arrastrado: dependiendo de su tamaño, una criatura puede ser arras- |
+trada por vientos de gran velocidad (consulta la tabla 3-24, en la página 95).
+Una criatura que sea arrastrada por el viento mientras está en el suelo, es derribada y rueda 1d4X10' sufriendo 1d4 puntos de daño no letal por cada 10”.
+Una criatura voladora que se ve arrastrada, retrocede 2d6x10' y sufre 2d6
+puntos de daño no letal, a causa de los golpes y el azote del viento.
+Asustado: una criatura asustada huye lo mejor que puede del origen
+| de su miedo, Si la huída no resulta posible, puede luchar. Cuando está
+¿asustada, una criatura sufre un penalizador de 2 en las tiradas de ataque,
+¿los TS y las pruebas de habilidad y característica. Un ser asustado puede
+¿hacer uso de aptitudes especiales, incluidos los conjuros, para huir (de
+¿hecho, ha de emplear tales medios si suponen la única forma de escapar).
+Este estado es parecido al de estremecido sólo que la criatura debe es-
+¿capar si puede; aterrado es un estado de miedo más extremo..
+Aterrado: el personaje se queda helado de miedo y no puede llevar a
+cabo ninguna acción. Un ser aterrado sufre un penalizador de -2 en su
+CA y pierde el bono de Destreza (si lo tiene), :
+Atontado: la criatura es incapaz de actuar con normalidad. Una criatu-.
+ra atontada no puede llevar a cabo ninguna acción, pero no sufre penaliza- |
+dores en su CA. Lo habitual es que la condición de atontado dure 1 asalto, |
+Aturdido: una criatura aturdida deja caer todo lo que esté en sus.ma-,
+nos, es incapaz de emprender acciones, sufre un penalizador de 2 en su
+CA y también pierde su bonificador de Destreza (si lo tiene).
+Características dañadas: el personaje ha perdido temporalmente 1 o
+más puntos de una o yarias características, que se recuperan a razón de 1
+por día, salvo que se indique lo contrario.en la descripción de lo que causa el daño. Un personaje con Fuerza 0 cae al suelo y está indefenso. Un
+personaje con Destreza O queda paralizado, Uno.con Constitución 0 está
+| muerto, Un personaje con Inteligencia, Sabiduría o Carisma 0 queda inconsciente; consulta “Característica (pérdida de puntuación), en la sec-
+¿ción de Aptitudes especiales' de este mismo capítulo.
+El daño de característica no.es igual que los penalizadores en las puntuaciones de característica, que desaparecen cuando terminan los condicionantes que los originan (estar fatigado, enmarañado, etcétera).
+Características consumidas: el personaje ha perdido de forma permanente 1.0 más puntos de característica. El personaje sólo puede recuperar esos puntos por medios mágicos, Un personaje con fuerza O cae al
+suelo y está indefenso. Un personaje con destreza Q queda paralizado. Uno
+con Constitución O ha muerto. Un personaje con Inteligencia, Sabiduría
+¿O Carisma O está inconsciente; consulta Característica (pérdida de pun-
+¿tuación), en la sección de Aptitudes especiales de este mismo capítulo,
+1 Cegado: el personaje no puede ver. Sufre un penalizador de -2 en su
+|CA y también pierde su bonificador de Destreza (si lo tiene) a la CA, se
+¿mueve a la. mitad de velocidad y sufre un penalizador de —4 en las prue-
+¡bas de Buscar, al igual que en la mayoría de pruebas de habilidad basadas
+en la Fuerza y la Destreza, Todas las pruebas y acciones que dependan de |
+la vista (como leer o las pruebas de Avistar) fallan automáticamente, Se!
+supone que, para un personaje cegado, todos los enemigos tienen oculta- ,
+ción total (50% de posibilidades de fallar).
+A. discreción del DM, los personajes que permanezcan mucho tiempo
+en este estado pueden llegar a superar algunas de estas trabas. j
++ Confuso: las acciones de un personaje confuso se determinan lanzando un
+1d% al comienzo de su turno: 01-10, ataca al lanzador con un arma cuerpo a
+¡cuerpo o a distancia (o se aproxima al lanzador si no puede atacar); 11-20,
+¡actúa con normalidad; 21-50, se limita a balbucear incoherencias; 50-70,
+huye del lanzador con la mayor velocidad posible; 71-100, ataca a la criatu-.
+¿ra más cercana (a efectos de este resultado, un familiar se considera parte.
+¡del propio sujeto). Un personaje confuso que no puede realizar la acción in- |
+dicada simplemente emite un balbuceo incoherente. Los atacantes no disfrutan de ninguna ventaja especial cuando se enfrentana un personaje confuso y, además, cualquier ser que sufra un ataque en este estado, atacará de
+inmediato a sus oponentes en su siguiente turno, siempre y. cuando siga estando confuso cuando éste llegue. Un personaje confuso no realiza ataques de
+¿Oportunidad contra ninguna criatura, a menos que ya esté luchando contra
+¿ella (ya sea debido a su acción más reciente o a haber sido atacado).
+) —Deslumbrado: la criatura es incapaz de ver debido a una sobreesti-,
+¿mulación lumínica de los ojos. Un ser destumbrado sufre un penalizador
+de —1 en las tiradas de ataque y las pruebas de Avistar y Buscar,
+Despavorido: una criatura despavorida debe dejar caer lo que tenga en las,
+manos y huir tan rápido como pueda (en una dirección aleatoria) del origen |
+de su miedo, al igual que de cualquier otro peligro con el que pueda toparse.
+Esto es lo único que puede hacer. Además, la criatura sufre un penalizador de
+—2 en los TS y las pruebas de habilidad y característica. Siuna criatura en este
+estado se ve acorralada, pasará a sentirse aterrada y no atacará, utilizando ge- |
+¿neralmente la acción de defensa total en combate. Un ser despavorido puede |
+¿hacer uso de sus aptitudes especiales, incluidos los conjuros, para huir; de he- |
+cho, debe emplear tales medios si éstos suponen la única forma de escapar...
+Despavorido es un estado de miedo más extremo que estremecido o; |
+asustado. sl =j
+Desprevenido: un personaje que aún no ha actuado en el combate está desprevenido, porque no ha podido reaccionar adecuadamente a la acción. En tales condiciones, pierde su bonificador de Destreza a la CA (si
+lo tiene) y no puede realizar ataques de oportunidad, a
+Energía consumida: al personaje se le imponen uno o más niveles
+negativos, algo que puede provocar una consunción de nivel permanente.
+Siracumula tantos niveles negativos como DG tenga, muere. Cada nivel negativo penaliza a la criatura del siguiente modo: penalizador —1 en
+¿las tiradas de ataque, TS, pruebas de habilidad y pruebas de característica,
+pérdida de 5 puntos de golpe y —1 en su nivel efectivo (a la hora de determinar el poder, duración, CD y. otros detalles de los conjuros y aptitudes
+especiales). Además, un lanzador de conjuros pierde un conjuro, o un espacio de conjuro, del nivel más alto que sea capaz de lanzar.
+Enmarañado: el personaje está enredado. Esta condición dificulta la movilidad, pero no la impide por completo, a menos que las ataduras estén sujetas a
+un objeto inmóvil o aferradas por una fuerza opuesta. Una criatura enmarañada se mueve a la mitad de su velocidad, no puede correr ni cargar y sufre un pe- |
+nalizador de -2 en las tiradas de ataque, además de un -4 en su Destreza. Un
+personaje que intente lanzar un conjuro en este estado debe realizar una prue- |
+ba de Concentración (CD 15 + el nivel del conjuro) para evitar perderlo.
+Ensordecido: un personaje ensordecido no puede oír. Sufre un penalizador de 4 en las pruebas de iniciativa, falla automáticamente las pruebas. de Escuchar y tiene un 20% de posibilidades de fallar al lanzar un conjuro con componentes verbales.
+A discreción del DM, los personajes que permanecen mucho tiempo |
+en este estado pueden llegar a superar algunas de estas trabas, j Í
+Estable: un personaje que estaba moribundo y ha dejado de perder.|
+puntos de golpe (aunque éstos siguen estando por debajo de 0) se encuen-|
+¿tra estable, Ya no está al borde de la muerte, pero sigue inconsciente, Si el |
+personaje se ha estabilizado gracias a la ayuda de otro (mediante una prue-/
+¿ba de Sanar o magia curativa), deja de perder puntos de golpe. Cada hora |
+¿hay.un 10% de posibilidades de que recupere la conciencia y su estado pase '
+la incapacitado (a pesar de que sus puntos de golpe sigan siendo negativos).
+¿Si el personaje se ha estabilizado por sí solo y no ha contado con ayuda, sigue corriendo el riesgo de perder puntos de golpe. Cada hora, tiene

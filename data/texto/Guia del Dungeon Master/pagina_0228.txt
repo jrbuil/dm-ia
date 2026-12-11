@@ -1,0 +1,116 @@
+Nigromancia moderada. NL 9. Fabricar armas y. armaduras mágicas,
+rematar a los vivos. Precio 18.302 po, Coste 9.302 po-+720.PX...
+Daga de plata de gran calidad: esta daga de plata alquímica de gran
+calidad no es mágica. Al serun arma de gran calidad, tiene un bonificador
++1 de mejora a las tiradas de ataque. 4
+Sin aura (no.es mágica). Precio 322 po. zz —
+Daga de ponzoña: esta daga +1 de color negro tiene un borde de sie-]
+ra, Permite al portador infligir un efecto de veneno (como el conjuro, CD.|
+114) sobre una criatura impactada por la hoja una vez al día. El portador 4
+¿puede decidir usar el poder después de que haya impactado. Hacerlo.se¿
+¡considera una acción gratuita, pero el conjuro de veneno debe ser infligi-
+¡do en el mismo asalto en el que impacta la daga.
+.—Nigromancia débil. NL 5. Fabricar armas y armaduras mágicas, veneno.
+Espada arrebatavidas: esta espada larga +2 de hierro negro inflige un
+nivel negativo al conseguir un golpe crítico. El portador de la espada ga-
+¡na 1d6 puntos de golpe temporales cada vez que se asigna un nivel nega-
+¡tivo.a.otro, Estos puntos de golpe temporales duran 24 horas. Un día des-|
+¡pués de haber sido alcanzado, se debe superar una salvación de Fortaleza]
+¡(CD 16) o se pierde un nivel de personaje. EEN
+Nigromancia fuerte. NL 17. Fabricar armas y armaduras mágicas, con- |
+Espada de sutileza: es una espada corta +1 con una hoja delgada de color gris apagado. Esta espada añade un bonificador +4 a las tiradas de ataque
+y daño de su portador cuando esté haciendo un ataque furtivo con ella.
+Ilusión moderada. NL 7. Fabricar armas y armaduras mágicas, contorno
+| Espada de los Planos: esta espada larga tiene un bonificador de me-
+|jora de +1 en el plano Material, pero en cualquier plano Elemental su bo-
+Inificador de mejora se incrementa a +2 (el bonificador de mejora de +2
+¡también se aplica en el plano Material cuando el arma se utiliza contra
+lelementales). tds
+¿—Opera como una espada larga +3 en el plano Astral y en el Etéreo o
+¡cuando se utiliza contra oponentes de cualquiera de estos planos. En
+¡cualquier otro plano, o. contra cualquier ajeno, funciona como una espada
+Evocación fuerte. NL 15. Fabricar armas y. armaduras mágicas, despla-.
+zamiento de plano. Precio 22.315 po. Coste 11.157 po y 5 pp-+893 PX...
+Espada larga de hierro frío, de gran calidad: esta espada larga.no..
+mágica está hecha de hierro frío. Como arma de gran calidad, tiene unbo- 1
+nificador de mejora +1 en las tiradas de ataque. y oa
+Sin aura (no es mágica). precio 330 po
+Estoque punzante; tres veces al día, este estoque +2 hiriente permite a
+su portador hacer un ataque de toque con el arma, que causa 1d6 puntos
+de daño de Constitución debido a la pérdida de sangre, Las criaturas inmunes.a los golpes críticos también lo son al daño de Constitución infligido por este arma. Epa:
++ Nigromancia fuerte. NL 13. Fabricar armas y armaduras mágicas, da-
+¡Flecha adormecedora: esta flecha +1está pintada de blanco y sus plu-
+¡mas también son blancas, Si golpea aun enemigo de manera que pudiera
+infligir daño, en vez de hacer el daño normal explota en energía mágica
+que inflige daño no letal (en la misma cantidad que hubiera infligido el
+daño letal) y fuerza al objetivo a hacerunTS de Voluntad (CD 11) con éxito para no caer dormido, eS
+Encantamiento débil. NL 5, Fabricar armas y armaduras mágicas, dormir. Precio 132 po. Coste 69 po5pp+5PX.
+Flecha asesina: esta flecha +1 está asociada a un tipo o.subtipo particular de criatura. Si impacta contra ese tipo de criatura, el objetivo debe
+¿hacer un TS de Fortaleza (CD-20) con éxito o morirá (o, en el caso de ob-
+¡jetivos novivientes, será destruido) instantáneamente, Ten. en cuenta que ,
+o las. criaturas que estarían normalmente exentas de los TS de For- .
+eza (muertos vivientes y constructos) están amenazados por este ata-
+, Cuando está asociado a una criatura viviente, éste es un efecto de :.
+¡muerte (y por ello custodia contra la muerte protege al objetivo). Para de- |
+terminar el tipo de criatura con la que está asociada la flecha, tira en la si- 1.
+guiente tabla: +
+d% Tipo o subtipo designado a
+01-05 Aberraciones |
+06-08. Ai Ajenos buenos
+09-11 Ajenos caóticos
+12 Ajenos de agua
+A Ajenos de aire
+J 14 Ajenos de fuego
+15 Ajenos de tierra
+16-18 Ajenos legales
+19-21 Ajenos malignos
+22-25 Animales
+26-30 Bestias mágicas
+31-32 Cienos
+33-39 Constructos
+AAA Dragones A a
+46-50 Elementales
+pl 56-62 Gigantes
+43 Humanoides, acuáticos 4
+1 64-65 Humanoides, elfos
+66-67 Humanoides,.enanos. ——
+68 É Humanoides, gnolls
+69 — Humanoides, gnomos
+70-73 Humanoides, humanos
+74 Humanoides, medianos.
+75-79 Humanoides monstruosos
+80-82 Humanoides, orcos IFEDE??
+-) 83-85 Humanoides, reptilianos 4
+86-88 Humanoides, trasgoides
+89-96 Muertos vivientes ¿
+97-98 o Plantas j
+99-100 Sabandijas
+Una flecha asesina mayor funciona igual que una flecha asesina. normal,
+pero la CD para evitar el efecto de muerte es 23.
+Nigromancia fuerte. NL 13. Fabricar armas y armaduras: mágicas, dedo
+de la muerte (para la flecha asesina) o dedo de la muerte intensificado (para la
+flecha asesina mayor). Precio 2.282 po (flecha asesina) 0.4.057 po (flecha asesi-
+(flecha asesina mayor).
+Hacha de batalla adamantina: esta hacha no mágica está hecha de
+adamantita. Al ser un arma de gran calidad, tiene un bonificador +1 de
+mejora a las tiradas de ataque.
+Sin aura (no es mágica). Precio 3. 0107 po.
+Hierro de escarcha: este espadón +3 congelador irradia luz como una
+antorcha.cuando la temperatura del aire se encuentra por debajo de 0” F
+[-18” C]. En esos momentos no se puede ocultar cuando se empuña, ni
+puede apagarse su luz. Su portador está relativamente protegido contra el
+fuego, ya que la espada absorbe los primeros 10 puntos de daño por fuego
+durante cada asalto en el que fuera a.sufrirlos el personaje que la blande,
+El hierro de escarcha extingue todos los fuegos no mágicos en su area.
+Como acción estándar, también puede disipar conjuros de fuego duraderos, como los producidos por un muro de fuego, pero excluye los efectos
+instantáneos, como los producidos por una bola de fuego, una tromba de meteoritos y una descarga flamígera, aunque debes superar una prueba de disipar (1d20 + 14) contra cada conjuro para disiparlo. La CD para disipar
+esos conjuros es 11 + el nivel del lanzador del conjuro de fuego.
+Evocación fuerte, NL 14, Fabricar armas y armaduras mágicas, tormen- |
+ta de hielo, disipar magia, protección contra la energía. Precio 54.475 po. Coste.
+Hoja de la suerte: esta espada corta +2 da a su poseedor un banificador]
++1 de suerte a todos los TS, Su dueño gana también el poder de la buena!
+¿fortuna, que puede usar una vez al día. Esta aptitud extraordinaria permi- |
+¡te a su poseedor volver a hacer una tirada que acaba de hacer. Deberá
+Laceptar el resultado de la nueva tirada, incluso si es peor que la tirada ori-
+¿ginal. Además, una hoja de la suerte puede almacenar hasta 3 conjuros de
+deseo, Cuando. se.tira aleatoriamente, la hoja de la suerte puede contener

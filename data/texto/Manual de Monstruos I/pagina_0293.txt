@@ -1,0 +1,93 @@
+Ataque base/presa: habitualmente las plantillas no cambian el bonificador al ataque base. Si una plantilla modifica el ataque base, la plantilla explica
+cómo se produce el cambio. Los cambios en la puntuación de Fuerza de una
+criatura pueden hacer variar el bonificador de presa, al igual que puede cambiar por su tamaño; consulta al respecto la Tabla 7-1, en la página 314.
+Ataque y ataque completo: la mayoría de las plantillas no cambian
+el ataque base ni los modos de ataque, incluso cuando cambia el tipo de la
+criatura (el ataque base de la criatura es el mismo de una criatura del tipo
+original). Por supuesto, cualquier cambio en las puntuaciones de característica puede afectar a los bonificadores al ataque. Si cambian la Fuerza o la
+Destreza, utiliza el nuevo modificador para determinar los bonificadores
+al ataque. Un cambio en el tamaño del monstruo también cambia su
+ataque base; consulta la Tabla 4-2 al respecto.
+Daño: el daño cambia con la Fuerza. Si la criatura usa un arma a dos
+manos o tiene una única arma natural, se añade 1 1/2 veces su bonificador
+de Fuerza al daño. Si tiene más de un único ataque, como un personaje con
+dos armas o un monstruo con garras y mordisco, añade su bonificador de
+Fuerza a su daño principal y 1/2 del bonificador al resto.
+EJEMPLO DE AVANCE DE UN MONSTRUO
+Un otyugh es una aberración Grande con un avance de 7-8 DG (Grande) y 9siguientes ajustes.
+CÓMO AVANZAR UN OTYUuGH DE 6 DG A 15 DG
+Estadísticas antiguas Estadísticas nuevas
+Tipo/Tamaño: Aberración Grande Aberración Enorme
+Iniciativa: +0 +3
+Velocidad: 20" (4 casillas) 20” (4 casillas)
+toque 9, desprevenido 17 toque 7, desprevenido 1
+Ataque: tentáculo +4 c/c (1d6) tentáculo +14 c/c (1d8+
+Ataque completo: 2 tentáculos +4 c/c (1d6),  2tentáculos +14 c/c (Te
+mordisco 2 c/c (1d4) mordisco +11 c/c (1d6+
+Espacio/Alcance: 10/10* (15' con tentáculos) 15“/15” (25 con tentác
+Ataques especiales: agarrón mejorado, agarrón mejorado, cons
+constreñir, enfermedad enfermedad
+Cualidades especiales: olfato olfato
+Salvación: Fort +3, Ref+2, Vol +6 Fort +10, Ref +4, Vol +1
+Características: Fue 11, Des 10, Con 13, Fue 19, Des 8, Con 17,
+Habilidades: Avistar +6, Esconderse —1*, — Avistar +9, Esconderse -
+Escuchar +6 Escuchar +9
+Dotes: Alerta, Dureza, Soltura Alerta, Ataque múltiple,
+con un arma (tentáculo) Dureza, Gran Fortaleza,
+Iniciativa mejorada, Solt
+con un arma (tentácul
+Espacio/Alcance: una plantilla puede cambiar esta línea si modifica,
+el tamaño del monstruo. El espacio y alcance típico para los monstruos.
+de cada categoría de tamaño figura en la Tabla 7-1: tamaños de criatura.
+(página 314). Recuerda que esta tabla no tiene en cuenta situaciones espe:
+ciales como las hebras de un morfolito.
+Ataques especiales: las plantillas pueden añadir o quitar ataques especiales. La descripción de la plantilla contiene el texto explicativo de los ataques
+especiales, incluyendo cómo determinar las CD de salvación, si es necesario.
+Cualidades especiales: las plantillas pueden añadir o quitar cualidades especiales. La descripción de la plantilla contiene el texto explicativo.
+de las cualidades especiales, incluyendo cómo determinar las CD de sal.
+vación, si es necesario. Incluso si falta esta entrada, la criatura obtiene las
+cualidades especiales asociadas con su nuevo tipo (consulta el Capítulo,
+glosario). |
+Salvaciones base: igual que con los ataques, cambiar el tipo de un:
+monstruo no siempre cambia sus bonificadores a los TS base. Tú solamente necesitas ajustarlos por los nuevos modificadores de Constitución, Destreza o Sabiduría. Sin embargo una plantilla puede determinar
+15 DG (Enorme). Crear un otyugh más poderoso, con 15 DG, requiere los
+Notas
+Nuevo tamaño debido a sus 15 DG.
+Su Con pasa de 13 a 17 por convertirse en Enorme. El otyugh
+conserva su dote de Dureza.
+Su Destreza se reduce de 10 a 8 por convertirse en Enorme;
+adquiere Iniciativa mejorada como nueva dote (una de las dos
+que gana por los +9 DG).
+No hay cambios.
+ural) Su armadura natural se incrementa en +4 por convertirse en
+9 Enorme, pero el modificador de tamaño reduce la CA en 2.
+El ataque base para una aberración de 15 DG es +11. Como
+bonificador de presa suma +4 (Fuerza 19), +8 (tamaño Enorme).
+4) El ataque base de una aberración Enorme de 15 DG es +11
++4 (Fuerza 19) 2 (tamaño Enorme), obteniendo un bonificador
+de ataque principal de +13. El otyugh conserva su dote de Soltura
+con un arma. El incremento de tamaño aumenta el dado de daño
+de d6 a d8, y Fuerza 19 añade un bonificador +4 a las tiradas de daño.
+1344), Como arriba. El otyugh añade la dote de Ataque múltiple, por lo
+-2) que su mordisco secundario es a 2 en lugar de a -5. El incremento
+de tamaño aumenta el daño del mordisco de 1d4 a 1d6, y el otyugh
+añade la mitad de su bonificador de Fuerza al ataque secundario.
+ulos) Espacio y alcance incrementados debido a su tamaño Enorme.
+treñiir, El otyugh puede agarrar y constreñir a criaturas de hasta tamaño
+Grande; gracias al incremento en los DG y Constitución del
+otyugh, la CD de la salvación contra su enfermedad es ahora de 20.
+No hay cambios.
+0) Con 15 DG, las salvaciones normales obtienen un +5 y las 'buenas',
+un +9, ajustadas todas ellas por las puntuaciones de característica. El
+otyugh añade la dote de Gran fortaleza.
+Su Fuerza se incrementa en +8, su Destreza se reduce en —2 y su
+Constitución aumenta en +4.
+3%, Ariadir 9 DG incrementa el rango máximo de habilidad a 18 y a Avistar,
+concede 9 puntos de habilidad (+3 a Avistar, +3 a Esconderse y +3 a
+Escuchar). El penalizador de la habilidad Esconderse sufre un
+incremento de 4 a 8 debido al tamaño Enorme. Todas las
+puntuaciones de habilidad han sido ajustadas según las
+puntuaciones de característica.
+El incremento de 6 a 15 DG proporciona al otyugh seis dotes en
+lugar de tres. Añade Ataque múltiple, Gran Fortaleza e Iniciativa
+ura mejorada.

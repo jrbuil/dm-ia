@@ -1,0 +1,119 @@
+criatura y la criatura sufra daño por ello, el: arma puede lanzar inmediatamente el conjuro sobre la criatura como una acción gratuita si el portador
+lo desea (esta aptitud es una excepción especial a la regla general que dice
+que lanzar un conjuro desde un objeto cuesta al menos tanto tiempo como
+el que sería necesario para lanzar el conjuro de manera normal). Ceguera, |.
+contagio, infligir heridas graves. e inmovilizar persona suelen ser elecciones |
+¡usuales para el conjuro almacenado. Una vez que el conjuro ha sido lanza-|
+|do, el arma está “descargada” y. el lanzador de conjuros puede lanzar cual. |
+| quier otro conjuro con objetivo de hasta 3." nivel sobre el arma. El arma da (
+¿aconocer mágicamente al portador el nombre del conjuro que almacene |
+| en ese momento. Un arma almacenaconjuros obtenida aleatoriamente tie- !
+[ne una probabilidad de un 50% de tener ya un conjuro almacenado.
+_Eyocación fuerte (más el aura del conjuro almacenado). NL 12. Fabricar armas y armaduras mágicas, el creador debe ser un lanzador de nivel
+12* al menos. Precio: bonificador +1.
+Anárquica: un arma anárquica es un arma alineada hacia el caos e imbui-
+¿da con el poder de éste. Hace que el arma tenga alineamiento caótico y de es-
+¡te modo ignora la correspondiente reducción de daño. Inflige un daño adi-
+| cional caótico de 2dé puntos de daño contra todo lo que sea de alineamiento |
+legal. El arma otorga un nivel negativo a cualquier criatura legal que la empu- |
+ñe, que persiste durante todo el tiempo que se sujete el arma y desaparece |.
+cuando deja de blandirse. El nivel negativo nunca implica una pérdida real de
+nivel, pero no puede evitarse de ninguna manera (conjuros de restablecimiento
+incluidos) mientras se sujete el arma. Los arcos, ballestas y hondas encantados
+de esta manera transmiten el poder caótico a su munición.
+Evocación moderada [caótica]. NL-7, Fabricar armas y armaduras mágicas, martillo del caos, el creador debe ser caótico, Precio; bonificador +2.
+|__Arrojadiza; este encantamiento sólo puede ser situado sobre un arma
+[de cuerpo a cuerpo. Un arma de cuerpo a cuerpo encantada con esta apti-
+Irud gana un incremento de distancia de 10' y puede ser lanzada por un
+portador que tenga competencia en el uso normal del arma.
+Transmutación débil. NL 5. Fabricar armas y armaduras mágicas, pie-
+¡dra mágica. Precio: bonificador +L DA
+| Lal
+'imbuida con el do de bes Hles que ñ arma lomas legal
+y de este modo ignora la correspondiente reducción de daño. Inflige un
+daño adicional legal de 2d6 puntos de daño contra todo lo que sea de ali- |
+neamiento caótico. El arma otorga un nivel negativo a cualquier criatura ¿
+caótica que la empuñe, que persiste durante todo el tiempo que se sujete |
+el arma y desaparece cuando deja de blandirse. El nivel negativo buses)
+implica una pérdida real de nivel, pero no puede evitarse de ninguna manera (conjuros de restablecimiento incluidos) mientras se sujete el arma, |
+Los arcos, ballestas y hondas que estén encantados de esta manera transmiten el poder legal a sumunición.
+Evocación mejorada [legal]. NL 7, Fabricar armas y armaduras mágicas, ira del orden, el creador debe ser legal. Precio: bonificador +2.
+Azote: un arma “azote” es mucho más efectiva cuando ataca a un tipo o
+¡subtipo de criatura. Contra el enemigo designado, su bonificador de mejo-
+Lxa efectivo es dos puntos más alto que su bonificador de mejora normal (así
+Luna espada larga +1. es una espada larga +3.contra su enemigo). Es más, infli-
+¡ge 2d6 puntos de daño adicionales contra. su enemigo. Para designar aleatoriamente el enemigo designado para el arma, tira en la siguiente tabla:
+d%e mE Enemigo: designado
+01-05 Aberraciones
+06-08 Ajenos buenos
+09-11 Ajenos caóticos
+Ajenos de agua. la a E
+Ajenos de aire
+Ajenos de fuego
+Ajenos de tierra
+Ajenos legales
+Ajenos malignos
+_Animales
+Bestias mágicas
+Cienos gl
+Constructos 4
+40-45 Dragones +
+46-50 Elementales j
+A ÚÓ Fatas PP. E
+56-62 Gigantes 4
+03 _—— Humanoides, acuáticos a]
++ 64-65 Humanoides, elfos
+4 66-67 -—Humanoides, enanos y
+1:68 Humanoides, gnolls /
+69 _Humanoides, gnomos mn
+2 70-73 Humanoides, humanos
+1.74 Humanoides, medianos E A ]
+75-79 Humanoides monstruosos
+80-82 Humanoides, orcos E AA
+83-85 Humanoides, reptilianos 4
+89-96 Muertos vivientes
++ Conjuración moderada. NL 8. Fabricar armas y armaduras mágicas,
+| convocar monstruo T. Precio: bonificador +2, a
+Buscadora: sólo las armas a distancia pueden tener esta aptitud. El ar;
+ma se dirige hacia el objetivo negando cualquier posibilidad de fallo que |
+pudiera aplicarse,.como algún tipo de ocultación. El portador sigue te- ,
+niendo que apuntar el arma a la casilla correcta (las flechas lanzadas por |
+error hacia un espacio vacío, por ejemplo, no cambian de dirección para,
+golpear a un enemigo invisible, ni siquiera si está cerca). J
+1 Adivinación fuerte. NL 12. Fabricar armas a -
+_verdadera. Precio: bonificador +1.
+Compasiva: este arma inflige 1d6 puntos de daño adicionales, yodo. el]
+daño que inflija se considera daño no letal. A una orden, el arma s:
+esta aptitud hasta que se le vuelva a ordenar hacerlo. Los arcos, balles
+hondas encantados con esta aptitud transmiten el efecto a su munición. /
+Conjuración débil. NL 5. Fabricar armas y armaduras mágicas, curar |
+heridas leves. Precio: bonificador +1. |
+Congeladora: a una orden, un arma congeladora se reviste de un frío
+helado, que no daña a quien sujeta el arma. El efecto permanece hasta que
+se le de otra orden. Las armas congeladoras infligen 1dé puntos de daño
+¿por frío adicionales tras un golpe con éxito. Los arcos, ballestas y hondas
+encantados de esta manera transmiten la energía gélida a su munición.
+_Evocación moderada. NL 8. Fabricar armas y armaduras mágicas, helar
+metal o tormenta de hielo. Precio; bonificador +1...
+Danzante: un arma danzante puede ser soltada (requiere una acción
+estándar) para que ataque por sí misma, Lucha durante 4 asaltos utilizando el ataque base de la persona que la soltó y luego cae. Mientras danza,
+no puede hacer ataques de oportunidad, y la persona que la activó no se
+considera que esté empuñándola. Por lo demás, se considera blandida o
+atendida por dicha criatura para todas las maniobras y efectos que tienen
+como objetivos a objetos (como una acción de romper arma o un conjuro de calentar metal). Mientras danza, ocupa el mismo espacio que el personaje que la activó y puede atacar alos enemigos adyacentes (las armas |
+con alcance pueden atacar a oponentes que estén hasta a 10' de distancia).
+Acompaña a todas partes ala persona que la activó, tanto si se mueve por
+medios físicos como mágicos. Si el portador que la soltó tiene una mano
+libre, puede cogerla mientras ataca.por sí misma mediante una acción
+gratuita, pero cuando la recupera de esta manera no puede danzar (atacar ,
+por sí misma) de nuevo hasta que pasen 4 asaltos. ZA!
+Transmutación fuerte. NL 15. Fabricar armas y armaduras mágicas, +
+animar los objetos. Precio; bonificador +4. TA
+Defensora: un. arma defensora permite a su portador transferir algu- 4
+¿nos o todos los bonificadores de mejora de la espada a su CA.co
+bonificador especial que se apila con todos los demás. Como una acció
+gratuita, el portador elige cómo situar los bonificadores de mejora del ar- |
+¡ma (al principio de su turno antes de utilizar el arma) y-el efecto sobre la |
+¡Láduna hasta su siguiente turno.
+Abjuración moderada. NL 8. Fabricar armas y armaduras mágicas, es-
+'cudo o escudo de la fe. Precio: bonificador +1.

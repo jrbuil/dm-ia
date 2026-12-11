@@ -1,0 +1,115 @@
+Organización: banda (2-3), partida (6-10 más 50% de no combatientes
+más 1 líder de 3" - 6* nivel) o tribu (30-60 más 2 lugartenientes de 3:*
+Valor de desafío: 1
+Tesoro: monedas 1/2; bienes 50%; objetos 50%
+Alineamiento: neutral (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Este humanoide alto parece un cruce entre un humano de complexión poderosa L
+y un lagarto. Tiene manos terminadas en garras, una cola larga, y mandíbulas
+cuajados de dientes.
+Los hombres lagarto son humanoides reptilianos primitivos que pueden
+resultar muy peligrosos si se les provoca.
+Aunque son omnívoros, los hombres lagarto prefieren la carne; el saber
+popular sostiene que estas criaturas prefieren la carne humana, pero esta acusación es en su mayor parte infundada (aunque ciertas tribus sí que se comen
+alos cautivos o a los enemigos muertos). Algunas tribus más avanzadas construyen cobertizos y utilizan armas y escudos; los líderes de tales grupos incluso
+pueden tener equipo robado o intercambiado con otras criaturas inteligentes.
+Por regla general, un hombre lagarto mide de 6' a 7 de altura, siendo sus
+escamas de color verde, gris o marrón. Utilizan su cola, que mide de 3 a 4
+de largo, para mantener el equilibrio, y pueden pesar entre 200 y 250 lb.
+Los hombres lagarto hablan dracónico.
+COMBATE
+Los hombres lagarto luchan de forma desorganizada. Prefieren los asaltos
+frontales y los avances en masa, a veces intentando obligar a los enemigos
+a introducirse en el agua, donde estas criaturas tienen ventaja, Cuando son
+superados en número o su territorio está siendo invadido, colocan trampas,
+planean emboscadas y realizan incursiones para cortar los suministros enemigos. Las tribus avanzadas utilizan tácticas más sofisticadas, y consiguen
+mejores trampas y emboscadas.
+Contener la respiración: un hombre lagarto puede contener su respiración durante una cantidad de asaltos igual a 4 veces su puntuación de
+Constitución antes de correr el riesgo de ahogarse (consulta al respecto la
+Guía del Dungeon Master).
+Habilidades: gracias a sus colas, los hombres lagarto poseen un bonificador racial de +4-a las pruebas de Equilibrio, Nadar y Saltar. Los modificadores de las habilidades que figuran en el bloque de estadísticas incluyen
+un penalizador de armadura a las pruebas de 2 4 a las de nadar) por
+llevar un escudo pesado.
+LA SOCIEDAD DE LOS
+HOMBRES LAGARTO
+Los hombres lagarto tienen una
+sociedad patriarcal en la que
+los miembros más poderosos
+dirigen a los demás. Los
+chamanes ofrecen consejo,
+pero rara vez se convierten
+en líderes. La supervivencia
+es su máxima preocupación,
+y toda tribu amenazada o
+hambrienta hará lo imposible para asegurar su existencia, incluso cometer actos
+considerados abominables por *
+otros humanoides. 4
+La mayoría de las tribus
+viven en pantanos, pero aproximadamente una tercera parte
+de la población lo hace bajo el
+agua, en cuevas con bolsas de aire.
+A menudo, las tribus locales se
+unen contra una amenaza mayor
+Homúnculo
+(lo que incluye tribus hostiles de hombres lagarto) y, a veces, se alían co)
+los locathah o sirven a criaturas más poderosas, como nagas o ¿nene
+En regiones aisladas sobreviven pescando, recolectando y rebuscando|
+comida, y los que viven cerca de otros humanoides realizan incursiones.
+para conseguir comida, suministros y esclavos. Su guarida tiene la mitad:
+de crías no combatientes que de adultos, y 1 huevo por cada 10 adultos.
+La deidad tutelar de los hombres lagarto es Semuanya, cuya mayor
+preocupación es la supervivencia y propagación de los suyos.
+OS HOMBRES LAGARTO COMO PERSONAJES
+La mayoría de los líderes de los hombres lagarto son bárbaros o druidas;
+Los clérigos (chamanes) adoran a Semuanya y pueden elegir dos de los.
+siguientes dominios: Agua, Animal y Vegetal.
+Los personajes hombres lagarto poseen los rasgos raciales siguientes.
+— +2 Fuerza, +2 Constitución, 2 Inteligencia. ]
+— Tamaño Mediano
+— La velocidad táctica terrestre de un hombre lagarto es de 30,
+— Dados de golpe raciales: un hombre lagarto comienza con 2 nive-.
+les de humanoide, lo que le proporciona 2d8 DG, un ataque base de 4,y.
+unos bonificadores a los tiros de salvación base de Fort +0, Ref +3, y Vol
+— Habilidades raciales: los niveles de humanoide de un hombre.
+lagarto le proporcionan una cantidad de puntos de habilidad igual a5x(2.
++ modificador de Int). Sus habilidades de clase (o cláseas) son: Equilibrio,
+Nadar y Saltar,
+— Dotes raciales: los niveles de humanoide de un hombre lagartole.
+proporcionan 1 dote.
+— Competencia con armas y armadura: un hombre lagarto es Pm E
+tente de forma automática con las armas sencillas y escudos. y
+— Bonificador de armadura natural de +5. 3
+— Armas naturales: 2 garras (1d4) y mordisco (1d4).
+— Cualidades especiales (consulta anteriormente)(ver más anal]
+contener la respiración.
+— Idiomas automáticos: común, dracónico. Idiomas adicionales;
+acuano, gnoll, orco, trasgo.
+—- Clase predilecta: druida.
+— Ajuste de nivel: +1.
+Constructo Menudo
+Dados de golpe: 2d10 (11 pg)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), Vl 50 (buena)
+As 14 (+2 tamaño, +2 Des), toque 14, desprevenido 12
+Ataque base/Presa: +1/-8
+Ataque: mordisco +2 c/c (1d4-1 más veneno)
+Ataque completo: mordisco +2 c/c (1d4-1 más
+y > veneno)
+es Espacio/Alcance: 2 1/2' /0'
+Y Ataques especiales: veneno
+Cualidades especiales: rasgos de constructo,
+visión en la oscuridad hasta a 60, visión enla
+penumbra
+Salvaciones: Fort +0, Ref +4, Vol +1
+Características: Fue 8, Des 15, Con —,
+Habilidades: Avistar +4, Esconderse +14,
+Escuchar +4 -
+Dotes: Reflejos rápidos
+Entorno: cualquiera ]
+Organización: solitario |
+Valor de desafío: 1
+Tesoro: ninguno
+ge Alineamiento: cualquiera (igual que su creador)
+Avance: 3-6 DG (Menudo)
+Ajuste de nivel: —

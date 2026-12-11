@@ -1,0 +1,97 @@
+A72 nivel, puede utilizar esta aptitud dos veces al día y el
+bonificador aumenta a +2.
+Si un terror de los mares posee la aptitud infundir valor
+de música de bardo, puede sumar los bonificadores de moral
+obtenidos de ésta para determinar el
+total. Por ejemplo, un bardo de 82
+nivel/terror de los mares de 3.* nivel
+proporcionaría un bonificador de
+moral de +3 a las tiradas de ataque
+y de daño por armas
+Ataque furtivo (Ex): comenzando a 3" nivel, un terror de
+los mares sin honor inflige
+1d6 puntos de daño adicional cuando flanquea
+a un oponente o siempre que su objetivo no
+puede beneficiarse de
+su bonificador de Destreza.
+Este daño adicional se aplica
+alos ataques a distancia si el
+$ objetivo se encuentra a 30' o
+Á menos. Consulta el rasgo de
+E la clase de pícaro, pág. 57 del
+Y Manual del jugador. El daño
+3 adicional se incrementa a
+5 2d6 puntos a 7 nivel. Si un
+3  terrordelos mares sin honor
+consigue un bonificador de
+ataque furtivo de otra fuente
+(como teniendo niveles de
+pícaro), los bonificadores al
+daño se apilan. Daniel
+Carga acrobática (Ex): un
+terror de los mares de 4? nivel o superior puede cargar a través
+de terreno difícil que normalmente ralentizaría el movimiento
+oa través de las casillas ocupadas por aliados que obstaculicen
+su paso. Esta aptitud le permite cargar a través una cubierta
+atestada, saltar desde una superior o balancearse entre dos
+barcos adyacentes para llegar hasta su objetivo. Dependiendo
+de las circunstancias, podría ser necesario que realizara las
+pruebas apropiadas (como Piruetas, Saltar o Uso de cuerdas)
+para conseguir moverse por el terreno.
+Postura estable (Ex): a 4 nivel y superior, un terror de
+los mares se mantiene estable allí donde otros tienen dificultades para permanecer en pie. Cuando esté en equilibrio o
+escalando no se le considera desprevenido y suma su nivel de
+clase como bonificador a las pruebas de Equilibrio o Trepar
+para permanecer en el sitio cuando sufra daño.
+Azote de los mares (Ex): a partir del 5" nivel, un terror de los
+mares sin honor puede infundir miedo asus enemigos. Cuando
+el personaje utiliza Intimidar para desmoralizara
+losenemigos, el intento afectaa todos los que estén
+230'o menos y que puedan verle y oírle, Los efectos
+tienen una duración de un número de asaltosigual
+a su modificador de Carisma (mínimo
+1 asalto). Utilizar azote de los mares
+varias veces no apila los efectos
+Ésta es una aptitud enajenadora
+Suerte al viento (Ex): una vezdl
+día, un terror de los mares honorable de S?nivel o superior puede
+repetir una tirada de ataque,
+prueba de habilidad o aptitud, oTS
+que haya fallado. Debe quedarse condl
+resultado de la tirada repetida, incluso
+si es peor que la original.
+Maestría en habilidades (Ex):
+en el 82 nivel, un terror de los
+mares confía plenamente en su
+capacidad de movimiento. Domina
+las habilidades de Equilibrio, Piruetas,
+Saltar y Trepar hasta tal punto que
+puede elegir 10 con ellas incluso bajo
+presión.
+Luchar hasta la muerte
+(Ex): a 92 nivel y superior
+un terror de los mares honorable
+puede inspirar asus aliados para que
+sigan adelante incluso con todo en
+contra. Cada aliado afectado porsu
+aptitud de alentar a la tripulación
+(ver anteriormente) también
+obtiene temporalmente un
+cantidad adicional de puntos
+de golpe igual a 10 + el bonificador
+de Car del terror de los mares (mínimo 1), un bonificador de
+esquivaa CA igual al bonificador de Car del terror de los mares
+(mínimo +1) y se considera que posee la dote de Duro de pelar
+incluso si no cumple con los prerrequisitos. Estos efectos se
+pierden si el terror de los mares queda inconsciente.
+Motivar a la escoria (Ex): una vez al día, un terror de los
+mares sin honor de 92 nivel o posteriores puede motivar a sus
+aliados matando a un individuo indefenso. Todos los aliados que
+presencien este acto obtienen un bonificador de moral de+24
+las tiradas de daño. Este efecto tiene una duración de 24 horas
+A la mayoría de los terrores de los mares sin honor mo
+les importa si la víctima es un prisionero o un miembro de
+su propia tripulación. De hecho, si el individuo asesinado
+formaba parte de ésta, el bonificador a las tiradas de daño
+aumenta a +4, si bien los aliados también sufren un penaliza
+dor de-2 a los TS de Voluntad mientras dure el efecto.

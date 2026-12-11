@@ -1,0 +1,111 @@
+La criatura que hay ante vosotros se parece a una serpiente gigante
+con torso humanoide. Largos y afilados cuernos rematan su cráneo y
+su cola se divide a unos dos tercios de su largo para terminar en dos
+garfíos de aspecto siniestro. En una mano empuña una maza pesada
+y en la otra un escudo pequeño. Los colores de sus escamas van del
+marrón mate a un rojo oscuro, y siempre está rodeada por un obvio
+halo de calor.
+YUAN-TI ÍGNARO VD 7
+Humanoide monstruoso Grande (fuego) siempre CM
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +8, Escuchar +8
+Idiomas común, Íígnaro, yuan-ti
+CA 19, toque 10, desprevenido 18 (-1 tamaño, +1 Des, +] escudo,
++8 natural)
+inmune fuego
+Debilidades vulnerabilidad al frío
+Vel 30' (6 casillas)
+cornada +13 (1d8+2 más 1d6 por fuego) y coletazo +13 (1d8+2
+más 1d6 por fuego)
+Espacio 10'; Alcance 10'
+Opciones de ataque Ataque poderoso, agarrón mejorado, apresar
+con la cola, constreñir, impacto mágico
+Características Fue 21, Des 13, Con 18, Int 6, Sab 14, Car 11
+Dotes Alerta, Ataque múltiple, Ataque poderoso, Soltura con un
+arma (maza pesada)
+Habilidades Avistar +8, Escuchar +8, Moverse sigilosamente +4,
+Supervivencia +5
+Avance por clase de personaje; Clase predilecta bárbaro; ver texto
+Posesiones escudo ligero de acero, maza pesada
+Constreñir (Ex): un yuan-ti ígnaro causa automáticamente su
+daño por coletazo (incluido el daño adicional por fuego)
+mediante una prueba de presa con éxito. También causa este
+daño cuando emplee su agarrón mejorado en combinación
+con su ataque de coletazo.
+Agarrón mejorado (Ex): para usar esta aptitud, el yuan-ti ígnaro
+debe impactar a un rival de tamaño Grande o menor con su
+coletazo. Entonces podrá iniciar una presa como acción gratuita,
+sin provocar ataques de oportunidad. Si vence en la prueba de
+presa, inmovilizará a su enemigo y podrá constreñirlo.
+Apresar con la cola (Ex): la larga y poderosa cola de un yuanti ígnaro puede enrollarse con facilidad alrededor de un
+enemigo, sin que la criatura pierda su capacidad para
+defenderse o luchar con las armas que empuñe. Si un yuan-ti
+Ígnaro apresa a un rival con su aptitud de agarrón mejorado,
+no perderá su bonificador de Destreza a la CA. Podrá realizar
+una única prueba de presa, cada asalto y como acción rápida,
+contra la víctima apresada de esta forma. El yuan-ti podrá
+llevar a cabo casi todas sus demás acciones de la forma
+habitual; si desea moverse, no obstante, tendrá que acatar las
+reglas habituales para moverse durante una presa.
+El yuan-ti ígnaro perderá la opción de gastar su acción
+rápida para realizar esta prueba de presa, si emplea una
+acción estándar o de asalto completo para apresar al enemigo
+atrapado en su cola. Una vez el yuan-ti haya usado su acción
+rápida para este fin, no podrá realizar otra acción estándar o
+de asalto completo para volver a apresar al enemigo que ya
+esté enroscado en su cola.
+El yuan-ti ígnaro puede emplear ataques con armas o
+naturales contra la criatura que esté apresada en su cola.
+Los ígnaros son el producto de los experimentos de los yuan-ti
+enfocados a la creación de una criatura parecida a una abominación pero con cualidades elementales (en este caso, de fuego). Parte
+del linaje de los yuan-ti ígnaros se remonta a las salamandras, pero
+aún así son básicamente criaturas serpentinas.
+ESTRATEGIAS Y TÁCTICAS
+Los yuan-ti ígnaros son criaturas violentamente agresivas,
+mucho más inclinadas a cargar al combate que a poner trampas o preparar emboscadas. Son guerreros brutales y directos.
+Cuando los yuan-ti deben repeler a invasores, o cuando prefieran
+una demostración de fuerza directa y sin sutilezas, emplearán
+alos ígnaros.
+Si opera en solitario, un yuan-ti ígnaro tratará de inmovilizar a
+los lanzadores de conjuros rivales apresándolos con su cola, para
+después emplear su maza para acabar con los demás enemigos
+que se traben con él. Debido a que los ígnaros son tan crueles,
+no obstante, a menudo reservarán el último ataque de su ataque
+completo para endosarle un mazazo a la criatura que tengan
+apresada en sus colas.
+Cuando trabajen en grupo (normalmente, de entre dos y cuatro
+criaturas), los yuan-ti ígnaros serán sorprendentemente menos
+efectivos. Su sed de sangre anulará por completo su ya de por sí
+reducido intelecto. Cuando un ígnaro aprese con éxito a un rival,
+los demás ignorarán casi por completo a los enemigos aún libres
+para tratar de arrebatarle el juguetito a su compañero en una especie de macabro tuya-mía (la prueba de presa con el resultado más
+alto gana; si es la víctima de la presa la que obtiene el resultado
+mayor, significará que se ha aprovechado de la confusión reinante
+para librarse de los yuan-ti). Una vez que la criatura apresada haya
+muerto o esté lejos de su alcance, los demás volverán a centrar su
+atención en los enemigos restantes. Sin la presencia dominante de
+un yuan-ti más listo, los ígnaros no harán uso de ninguna táctica
+de combate.
+ENCUENTROS DE EJEMPLO
+Los yuan-ti ígnaros suelen luchar para sus amos yuan-ti más
+inteligentes. Aquellos que vaguen en solitario podrían ser super-
+CONOCIMIENTO SOBRE LOS YUAN-TI ÍGNAROS
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los yuan-ti ígnaros. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+17 Esta criatura es un yuan-ti ígnaro, el resultado de
+extraños experimentos genéticos de los yuan-ti con
+elementales. Este resultado revela todos sus rasgos de
+humanoide monstruoso y del subtipo fuego.
+22 Los yuan-ti ígnaros son guerreros agresivos y su sed de
+sangre alimenta su naturaleza ardiente. Su piel abrasa
+al tacto y son inmunes a los ataques de fuego.
+27 La cortante cola bífida de los yuan-ti ígnaros les
+permite apresar y estrujar a sus rivales con un único
+ataque.
+32 Un yuan-ti ígnaro disfruta atrapando a sus enemigos
+en sus anillos. Incluso cuando tenga a una víctima
+inmovilizada, seguirá luchando y esquivando a los
+demás rivales sin problemas.

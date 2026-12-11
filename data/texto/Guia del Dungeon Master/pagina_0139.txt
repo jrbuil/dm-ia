@@ -1,0 +1,109 @@
+(más allá de un peligro en las inmediaciones) ejercido por una entidad
+monstruosa o por seres no naturales de la comunidad en cuestión.
+Inusual: aunque la comunidad puede tener un alcalde o un concejo, el
+auténtico poder está en manos de otros. Puede girar en torno a un gremio,
+una organización de mercaderes, de artesanos, profesionales, ladrones, ase- |
+sinos o militares los cuales, de forma colectiva, disponen de mucha influen- ;
+cia. La aristocracia, sea en forma de uno o varios individuos sin afiliaciones,
+políticas, puede ejercer su influencia a través del dinero; la aristocracia con.
+| prestigio, como pudiera ser un grupo de competentes aventureros, a través |
+¡de sureputación y experiencia; y los sabios ancianos, a través de aquellos que ;
+respetan su edad, su reputación y la sabiduría de la que hacen gala.
+Mágico: este tipo de centro de poder puede estar representado por un
+templo lleno de sacerdotes o un hechicero solitario enclaustrado en una
+torre. Un mago o un clérigo pueden ser los gobernantes oficiales y reales
+del lugar, o simplemente personas de gran influencia.
+Alineamiento de los centros de poder
+¡El alineamiento del gobernante o gobernantes no tiene por qué coincidir |
+| con el alineamiento de todos, o la mayoría, de los miembros de una co-/
+| munidad, aunque normalmente coincide. En cualquier caso, el alinea,
+miento del gobernante influye enormemente en la vida cotidiana de los,
+habitantes de la comunidad. Debido a su organización y naturaleza organizada, gran parte de los centros de poder son legales.
+Para determinar aleatoriamente el alineamiento de un centro de poder, tira un d% y consulta la siguiente tabla. La forma de actuar que tiene
+un centro de poder con un alineamiento determinado, o. cómo éste es vis-
+¡to por la comunidad, se describe a continuación,
+ALINEAMIENTO DEL CENTRO DE PODER
+¿d% Alineamiento dei Alineamiento
+101-35 Legal bueno 64 Caótico neutral
+36-39 Neutral bueno 65-90 Legal maligno
+,40-41 Caótico bueno 91-98 Neutral maligno
+142-61 Legal neutral 99-100 Caótico maligno
+62-63 Neutral
+Legal bueno; una comunidad con un centro de poder legal bueno tiene escrito un conjunto de leyes que mucha gente está deseosa de obede- ,
+cer de forma voluntaria. |
+Neutral bueno: un centro de poder neutral bueno rara vez ejerce in- |
+fluencia sobre sus habitantes, y en su lugar se ofrece a ayudarles cuando;
+lo necesiten.
+Caótico bueno: este tipo de centro de poder ejerce su influencia ayudando a los necesitados y. oponiéndose al coartamiento de las libertades.
+Legal neutral: una comunidad con.un centro de poder legal neutral
+dispone de un conjunto de leyes escritas que se sigue al pie de la letra.
+Quienes están en el poder insisten muy a menudo a los visitantes (y a los
+propios habitantes de la comunidad) en que obedezcan las regulaciones y
+¿las leyes locales.
+Neutral: este tipo de centro de poder raramente ejerce influencia so-
+¡bre la comunidad. Generalmente los que están en el poder prefieren dedicarse a conseguir sus propios objetivos personales.
+Caótico neutral: este tipo de centro de poder es impredecible; ejerce su
+influencia sobre la comunidad en distintos momentos y de distintas formas.
+Legal maligno: la comunidad con un centro de poder de este tipo tiene
+un código de leyes que mucha gente obedece por miedo alos duros castigos.
+Neutral maligno: los habitantes de una comunidad con un centro de
+poder neutral maligno generalmente están oprimidos y subyugados. Tienen un terrible futuro por delante,
+Caótico maligno: los habitantes de una comunidad con un centro de
+poder caótico maligno viven bajo un miedo constante debido alas horri-
+¡bles e impredecibles situaciones que padecen.
+Conflictos entre centros de poder
+Si una comunidad cuenta con más de un centro de poder, y dos o más de
+ellos tienen alineamientos opuestos (tanto si es el bien contra el mal o la.
+ley frente al caos), de alguna manera entrarán en conflicto. Este conflicto;
+no siempre será abierto y a veces los centros de poder en conflictos se so-,
+portarán a regañadientes. j
+Por ejemplo, en una ciudad pequeña hay un gremio de poderosos 11 ma-|
+gos caóticos buenos, pero la ciudad está regida por un aristócrata legal|
+¡bueno. Los magos a veces se exasperan por las rígidas leyes impuestas por
+el gobernador aristócrata y, ocasionalmente, las rompen o se las saltan
+¡cuando esto contribuye a sus (bienintencionados) propósitos. Aun así,
+Ibuena parte del tiempo un delegado del gremio lleva las preocupaciones
+y discrepancias de éstos ante el aristócrata. Éste, a su vez, intenta resolver,
+¿Jos problemas de forma ecuánime.
+Otro ejemplo: en una ciudad grande hay un poderoso. guerrero legal|
+maligno, un templo legal bueno y un aristócrata caótico maligno. Al egoísta aristócrata sólo le interesa su propio beneficio y sus depravados deseos. El guerrero ha creado una pequeña legión de combatientes mientras ,
+está a la espera de expulsar al aristócrata y hacerse con el poder de la ciu- |
+dad. Mientras tanto, los clérigos del templo ayudan a los ciudadanos co-
+¡mo pueden, sin enfrentarse nunca al aristócrata pero ayudando y.apoprando alos que han sufrido a manos de éste.
+Ájito ridades
+Es muy importante saber cómo es la estructura de las autoridades en una ,
+comunidad. La estructura de la autoridad no tiene por qué ser quien está,
+al mando: indica quién mantiene el orden y hace.cumplir lo que dictan
+las autoridades existentes.
+Condestable/capitán de la guardia/corregidor: Esta: posición, generalmente, recae en el combatiente de mayor nivel en la comunidad o
+en uno de los guerreros de mayor nivel. Para determinar aleatoriamente |
+¿Ja clase y el nivel de un condestable de la comunidad, tira un d% y con:
+¿sulta la siguiente tabla: .. pe J
+d% Rango +
+01-60 El combatiente de mayor nivel sl
+61-80 El segundo guerrero de mayor nivel al
+81-100 El guerrero de mayor nivel
+Para determinar el nivel del condestable utiliza las tablas del apartado siguiente.
+Guardias/soldados: por cada 100 miembros de una comunidad (redondeando hacia arriba) hay un guardia o un soldado a jornada completa. Además, en sólo unas horas se puede reclutar para el servicio a un
+hombre sano por cada 20 miembros de la comunidad,
+Otros PNJs de la comunidad -
+Para partidas urbanas detalladas, es importante saber exactamente quién
+vive en la comunidad, Las siguientes líneas te permitirán determinar los
+niveles de los habitantes de mayor poder y luego, extrapolando los datos,
+se pueden determinar el resto de personajes que dispongan de clase que
+allí residen...
+PNJs de mayor nivel para cada clase: usa las tablas siguientes para
+determinar el personaje de mayor nivel para cada clase en una comunidad determinada. Consultando la primera tabla que hay más adelante, po- .
+drás determinar el modificador de comunidad adecuado; después consulta la segunda tabla, tira. el dado que se indica para la clase y aplica el
+modificador para obtener el resultado,
+Un resultado de 0 o menos para una clase de personaje indica que no
+se puede encontrar ningún personaje de ese tipo en la comunidad, El ni-.
+vel máximo para cualquier clase es 20.
+Número total de personajes para cada clase ad
+Usa el método que viene a continuación para determinar los niveles!
+¡de todos los personajes de una comunidad para cada clase en parti-,
+a ae 4
+Para las clases de PJs, si el personaje de mayor nivel es de 220 superior,
+'supón que la comunidad tiene el doble de personajes con la mitad de ese
+¡nivel Si esos personajes están por encima de 1” nivel, supón que por ca-
+¿da uno de ellos, la comunidad cuenta con dos cuyo nivel es la mitad. Sigue así hasta llegar a personajes de 1.” nivel. Por ejemplo, si el nivel del

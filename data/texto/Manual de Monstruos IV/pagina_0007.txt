@@ -1,0 +1,98 @@
+ECOLOGÍA
+¿Dónde viven los monstruos? ¿Qué cazan o comen? ¿Qué los
+caza o se los come? ¿Cuál es su ciclo vital? Cuando sea necesaria,
+la sección de Ecología ofrecerá datos sobre la vida cotidiana del
+monstruo en cuestión.
+Entorno: en este apartado se seguirán usando los términos
+específicos que hemos desarrollado para describir el clima
+(cálido, templado o frío) y el terreno (llanuras, colinas, bosques,
+marismas, montañas o desiertos). Algunas criaturas son subterráneas y por tanto viven bajo tierra. Algunas no tienen cabida
+en un entorno natural (especialmente, constructos y muertos
+vivientes), por lo que pueden encontrarse en cualquier lugar. A
+los ajenos extraplanarios se les asigna un plano de origen, en el
+cual se consideran ajenos nativos. Si se los encuentra en cualquier otro lugar, tendrán el subtipo extraplanario.
+Características físicas típicas: esta sección incluye la altura
+media de una criatura bípeda, o la que sea más adecuada para
+un ser no bípedo, así como su peso. También incluirá cualquier
+diferencia física sustancial entre edades o sexos.
+Alineamiento: el bloque de estadísticas de la criatura indica
+un alineamiento de ejemplo. Aquí se profundiza en el tema. ¿Ese
+alineamiento se da siempre, habitualmente o sólo a veces?
+CONOCIMIENTO
+El Manual de monstruos IV ofrece sobre cada monstruo la información que se puede reunir normalmente mediante una prueba
+de Saber. La descripción de la habilidad de Saber indica que, en
+general, la CD de las pruebas para identificar a los monstruos y
+recordar algún tipo de información útil sobre sus debilidades
+o poderes especiales es de 10 + los DG de la criatura. Por cada 5
+puntos en que la prueba supere esa CD se obtendrá otro retazo
+de información útil (Mdj, página 79).
+Estas reglas son perfectamente válidas para criaturas concretas, pero hay mucho más que decir sobre un tipo de criatura
+genérico. Pensemos en el demonio susurrante, por ejemplo. Es
+una criatura de 15 DG, lo que significa que para identificarlo
+hace falta una prueba de Saber contra CD 25. Esta prueba genérica suele ser suficiente para obtener un dato útil sobre él, pero
+dado que hay otros demonios de apenas 2 DG pululando porahí,
+como los gibados, que comparten muchos de los rasgos de los
+demonios y tanarri, es razonable dar algo más de información
+sobre este monstruo tras la identificación inicial.
+Como regla general, una prueba contra CD 15 o superior
+revelará todos los rasgos del tipo y subtipo de la criatura base,
+tal y como se definen en el glosario. A menudo esto incluirá
+información sobre resistencias a la energía o diversas inmunidades. Por ejemplo, una prueba de Saber (arcano) contra CD
+15 revelará que los dragones poseen muchos puntos de golpe
+(dados de 12 caras), todos los TS buenos, visión en la oscuridad
+hasta 60) y visión en la penumbra. Son inmunes a los efectos de
+sueño mágico y parálisis. Comen, duermen y respiran.
+La información concreta sobre la criatura, como su tipo o
+RD, aptitudes sortílegas o inmunidades, se revelarán mediante
+pruebas contra CDs más altas.
+SOCIEDAD
+" Las criaturas inteligentes suelen formar sociedades propias y
+tienen sus propias normas y filosofía de vida. Aquí encontrarás
+datos sobre su forma de pensar, interacción social, religión o
+gobierno. ¿Cómo se ven a sí mismas, a las demás de su especie
+o a otras razas? ¿Qué es lo que más valoran? ¿Qué es “normal”
+para ellas?
+GUARIDA DE EJEMPLO
+Algunas criaturas disponen de un apartado que detalla una
+guarida de ejemplo, así como las descripciones de sus zonas
+más importantes.
+TESORO TÍPICO
+Esta información muestra los valores de tesoro típicos y las
+preferencias del ser.
+Algunas criaturas no tienen tesoro. Otras disponen de bienes
+que pueden ser detallados al completo en su apartado de Posesiones. En esta sección de su descripción podrás encontrar
+cualquier otro tipo de información al respecto, si es necesaria.
+En el caso de sociedades civilizadas, podrían incluirse objetos
+de arte, joyas y demás ornamentos específicos que esta criatura
+posea.
+Una criatura que haya sido mejorada mediante niveles de clase
+tendrá un tesoro igual al de un PNJ de su VD, no de su nivel
+de clase efectivo. Por ejemplo, un soldado githyanki (guerrero
+3) tiene VD 4 y un NEP de 5 (niveles de clase +2). En este caso,
+poseerá el tesoro de un PNJ de nivel 4.
+PARA LOS PERSONAJES JUGADORES
+Si la criatura puede ser de utilidad para un PJ como compañero
+animal, familiar, aliado planario, montura, monstruo convocado o similar, toda la información relevante aparecerá en este
+apartado.
+CRIATURAS COMO PERSONAJES
+Si una criatura puede ofrecer perspectivas interesantes para su
+interpretación como personaje jugador, esta sección ofrecerá
+sus estadísticas y ajuste de nivel.
+CRIATURAS CON NIVELES DE CLASE
+Si la criatura avanza por clase, pero no es adecuada para su uso
+como PJ, esta sección describirá sus clases predilectas, así como
+alguna otra información sobre su deidad y dominios, u otros
+datos relacionados con las clases.
+CRIATURAS AVANZADAS
+Si una criatura avanza por DG, el apartado Avance de su bloque
+de estadísticas resumirá las fases de dicha progresión. Esta
+sección de la descripción, cuando esté presente, hablará de las
+causas y consecuencias del aumento de tamaño y aptitudes de
+la criatura. Por ejemplo, si se trata de un monstruo subterráneo, ¿es posible que los especímenes más grandes de la especie
+se encuentren a profundidades mayores? ¿Su crecimiento es
+resultado de una buena alimentación, un entorno favorable, la
+edad o mera casualidad?
+CRIATURAS EN EBERRON
+O EN FAERUN
+Estas secciones (no disponibles para todos los monstruos) describen el hueco que ocupa la criatura en el Escenario de campaña
+de EsERRON O de los REINOS OLVIDADOS.

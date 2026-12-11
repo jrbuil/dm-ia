@@ -1,0 +1,88 @@
+Cangrejo de asedio
+Sabandija Gargantuesca (Acuática)
+Iniciativa: 2
+a Velocidad: 60' (12 casillas), Nd 60'
+Destreza —2), toque 14, desprevenido 37
+Ataque base/Presa: +15/+37
+Ataque completo: 4 garras +21 c/c (2d6+10)
+Frente/Alcance: 20/15
+Ataques especiales:  agarrón mejorado, constreñir 2d6+10,
+pisotear 2d6+15
+Cualidades especiales: anfibio, caparazón de fuerza, compartin
+protegido, rasgos de sabandija, RD 15/
+adamantita, visión en la oscuridad 60'
+Tiros de salvación: Fort +25, Ref +12, Vol +14
+Características: Fue 30, Des 6, Con 21,
+Habilidades: Nadar +18
+Dotes: Ataque poderoso”, Gran hendedura?,
+Entorno: aguas cálidas
+Organización: solitario
+Valor de desafío: 14
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 21-31 DG (Gargantuesco);
+32-60 DG (Colosal)
+Ajuste de nivel: -
+Nadar, incluso si está distraído o amenazado. Puede utilizar la acción
+de correr mientras nada, siempre y cuando nade en línea recta.
+CANGREJO DE ASEDIO MAYOR
+Los cangrejos de asedio mayores tienen casi 30' de diámetro,
+miden 20' de altura y pesan más de 130 toneladas.
+Combate
+Un cangrejo de asedio mayor simplemente es una versión mayor
+de un cangrejo de asedio ordinario.
+Pisotear (Ex): Reflejos CD 40 mitad. La CD de la salvación se
+basa en la Fuerza.
+Compartimento protegido (Ex): el espacio para pasajeros de
+un cangrejo de asedio mayor ronda casi los 10' por 20' por 10; puede
+albergar 4 criaturas Grandes o 16 criaturas Medianas o Pequeñas.
+EL CEÑO DE CORAL
+Un ceño de coral es una simple pieza para la cabeza que permite
+al portador controlar a un cangrejo de asedio específico. El portador puede dar órdenes al crustáceo siempre y cuando el cangrejo
+se encuentre a menos de 120) las cuales intentará seguir lo mejor
+que pueda. Cerrando sus ojos, el portador puede ver a través de
+los ojos del cangrejo, permitiéndole una clara visión del campo
+de batalla incluso si se encuentra encerrado por completo dentro
+del hueco del abdomen del cangrejo.
+Si el portador del ceño se encuentra dentro del compartimento
+protegido del cangrejo de asedio cualquier conjuro que lance
+(excepto aquellos que tengan un alcance de toque o personal)
+puede ser dirigido como si el conjuro tuviera su origen en el
+propio cangrejo. Por ejemplo, un mago en el interior del compar-
+Cangrejo de asedio mayor
+Sabandija Colosal (Acuática)
+38 (tamaño —8, natural +28, desvío +10, Destreza —2),
+toque 10, desprevenido 38
+agarrón mejorado, constreñir 2d10+14, pisotear 2d8+21,
+rento anfibio, caparazón de fuerza, compartimento protegido,
+rasgos de sabandija, RD 15/adamantita, visión
+en la oscuridad 60'
+Int, Sab 10, Car 2
+Nadar +22
+Ataque poderoso*, Gran hendedura*
+aguas cálidas
+solitario
+siempre neutral
+33-60 DG (Colosal)
+timento podría utilizar tromba de meteoritos, que se originarían
+en la pinza del cangrejo en lugar de en la mano del lanzador.
+Realizar esto no requiere una acción por parte del cangrejo.
+NL 20;; Fabricar objeto maravilloso, escudriñar, geas/empeño,
+milagro, sabandija gigante, debe ser al menos un lanzador divino
+LOS CANGREJOS DE ASEDIO
+EN EBERRON
+Según se dice, los cangrejos de asedio son la creación de un mago
+gigante de la tormenta que vive en las profundidades del mar Tronante. Estos inmensos cangrejos han atacado a barcos que cruzaban
+el mar Tronante, arrasando millas de costa tanto en Khorvaire como
+en Xendrik e incluso han atacado a los sajuaguín de los Dientes de
+Shargon. Un cangrejo de asedio que atacó la ciudad de Linde tormentoso descargó cuatro chuul antes de regresar al mar. Los chuul
+acabaron con todos los defensores de la ciudad y desde entonces
+ningún otro cangrejo de asedio ha atacado Linde tormentoso.
+LOS CANGREJOS DE ASEDIO EN FAERÚN
+La primera aparición de los cangrejos de asedio fue durante la
+décima Guerra Serós en 720 CV, cuando una princesa sajuaguín llamada Trysskar recibió una visión del dios Sekolah impulsándola a
+que atacase Myt Nantar. Los grupos incursores de sajuaguín utilizaron cangrejos de asedio para destruir todo lo posible de Myt Nantar
+antes de emerger para acabar con los sirénidos y los elfos acuáticos
+que guardaban y protegían la ciudad. Los sajuaguín volvieron a utilizar cangrejos de asedio durante la duodécima Guerra Serós, sobre
+todo para conservar las ciudades sirénidas, shalarin y de los elfos
+acuáticos que habían sido conquistados por su rey, lakhovas.

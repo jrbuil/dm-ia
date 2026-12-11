@@ -1,0 +1,98 @@
+Cantidad: para calcular cuánto veneno eres capaz de crear
+en una semana, realiza una prueba de Artesanía (elaboración
+de venenos) al final de ésta. Si tienes éxito, multiplica el
+resultado de la prueba por su CD. Esta suma es el valor en
+po del veneno que has creado esa semana. Cuando tu total
+de po creadas sea igual o superior al precio de mercado de
+una dosis del veneno, esa dosis estará terminada (es posible
+que a veces seas capaz de crear más de una dosis en una
+semana, dependiendo del resultado de tu prueba y del precio
+de mercado del veneno). Si fallas la prueba de 4 o menos,
+no has logrado progresar esa semana y, de fallarla de 5 o
+más, arruinas la mitad de las materias primas y tienes que
+comprarlas de nuevo.
+'AVERIGUAR INTENCIONES (SAB)
+Puedes evaluar la habilidad en combate de un oponente,
+identificando adversarios particularmente peligrosos o
+vulnerables.
+Evaluar a un oponente: como una acción estándar, puedes
+utilizar Averiguar intenciones para determinar la dificultad
+del desafío que te presenta un adversario, basada en tu nivel
+y la VD de éste. Esta prueba de habilidad está enfrentada a
+la de Engañar del oponente. Para intentar llevar a cabo esta
+tarea, debes poder ver a tu adversario y estar a 30” o menos
+de él. Si le has visto en combate, obtienes un bonificador de
+circunstancia de +2 a la prueba.
+La exactitud de la evaluación depende de en cuánto supera
+tu prueba al resultado de la enfrentada de Engañar. Si tienes
+éxito, puedes obtener la siguiente información:
+Resultado de evaluar
+VD del adversario a un oponente
+40 más inferior a tu nivel/DG Está tirado
+1,263 inferior a tu nivel/DG Fácil
+Igual a tu nivel/DG Una lucha justa
+Igual a tu nivel/DG más 1,203 Un desafío difícil
+Supera tu nivel/DG en 4 o más Una amenaza terrible
+Una evaluación con éxito revela que tu enemigo pertenece
+a una de dos categorías adyacentes (por ejemplo, “Fácil” o
+“Una lucha justa”). Si el resultado de tu prueba de Averiguar
+intenciones supera a la enfrentada de Engañar en 10 o más,
+puedes reducir el resultado a una sola categoría.
+Por el contrario, si el resultado de la prueba de Engañar del
+objetivo es igual o supera ligeramente al tuyo de Averiguar
+intenciones, no obtienes información útil, y silo hace en 50
+más, puedes (a opción del DM) llevarte una falsa impresión,
+por lo que crees que tu oponente es mucho más fuerte o débil
+de lo que en realidad es (las posibilidades de lo uno o lo otro
+son las mismas). Si el resultado de la prueba de Engañar del
+oponente supera al tuyo en Averiguar intenciones en 10 0
+más, tu evaluación es errónea como mínimo en dos categorías
+(por ejemplo, una amenaza terrible podría ser evaluada como
+una lucha justa).
+Especial: la dote Intuición de combate (ver pág. 109)
+concede un bonificador de +4 a las pruebas de Averiguar
+intenciones realizadas para evaluar a oponentes. También te
+permite reducir la evaluación de las capacidades de combate
+de tu adversario a una sola categoría. Por último, hace posible
+que lleves a cabo esta tarea como una acción gratuita.
+Un oponente que sea particularmente vulnerable a una
+rutina de ataque típica (por ejemplo, un vampiro que se
+enfrente a un clérigo de Pelor de nivel alto) cuenta como
+una categoría de desafío inferior; en cambio, uno que sea
+resistente a ésta (por ejemplo, un gólem enfrentándose aun
+pícaro que depende en gran medida de sus ataques furtivos)
+se considera una categoría de desafío superior.
+Nuevos intentos: puedes utilizar esta habilidad con
+oponentes distintos cada asalto.
+DESCIFRAR ESCRITURA (INT)
+Puedes utilizar Descifrar escritura para crear un código
+privado. Este sistema cifrado te permite (a ti o a cualquiera
+con la clave apropiada) anotar información sin arriesgartea
+que otros la lean. Cualquier documento que crees utilizando
+tu código privado tan sólo puede ser leído por ti o por alguien
+que tenga la información adecuada para descodificarlo,
+aunque otros personajes con rangos en Descifrar escritura
+pueden intentar hacerlo. La CD para llevar a cabo un intento,
+de este tipo es de 10 + tu modificador de habilidad total en
+el momento que creas el código (A todos los efectos, “eliges
+10” en una prueba de habilidad para crear el código, y los que
+intentan descodificarlo realizan una de Descifrar escritura
+enfrentada a tu resultado de elegir 10).
+Acción: crear un código requiere una semana de trabajo
+ininterrumpido. El primerintento para descifrar un sistema
+cifrado creado mediante Descifrar escritura requiere un día
+de trabajo ininterrumpido, y los nuevos intentos posteriores,
+una semana cada uno.
+Nuevos intentos: puedes intentar descifrar un código
+privado más de una vez, pero debes invertir mucho tiempoen
+cada nueva tentativa. Cada intento a partir del primero requiere
+una semana de trabajo sin interrupción. El primer intento de
+descifrar un sistema cifrado requiere tan sólo un día.
+DIPLOMACIA (CAR)
+Puedes regatear precios con un mercader, o mediar entre
+grupos en desacuerdo, encontrando una solución a un asunto
+diplomático o legal que sea satisfactoria para todo el mundo
+pese los antecedentes.
+Regatear: puedes utilizar Diplomacia para negociar la
+obtención de bienes o servicios, incluyendo los de naturaleza
+mágica.

@@ -1,0 +1,112 @@
+—— BEREZALUE BATALLA
+Planta Enorme
+Iniciativa: -2
+Velocidad: 30' (6 casillas)
+CA: 30 (natural +24, Destreza —2, tamaño —2), toque 6, desprevenido 30
+Ataque base/Presa: +18/+37
+Ataque completo: 4 golpetazos +28 c/c (2d6+11/19-20)
+Frente/Alcance: 15/10'
+Ataques especiales: agarrón mejorado, descarga de espinas,
+empalar, pisotear 2d6+16
+Cualidades especiales: campo de espinas, rasgos de planta,
+RE 20 (electricidad, fuego), visión en la penumbra, visión en
+la oscuridad 60'
+Salvaciones: Fort +22, Ref +6, Vol +10
+Características: Fue 32, Des 6, Con 27, Int 5, Sab 10, Car 7
+Habilidades: Esconderse +18*
+Dotes: Ataque natural mejorado (golpetazo), Ataque poderoso,
+Crítico mejorado (golpetazo), Embestida mejorada, Golpe
+demoledor, Gran hendedura, Hendedura, Soltura con un
+arma (golpetazo), Voluntad de hierro
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 15
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: 26-50 (Enorme)
+Ajuste de nivel: —
+Esta criatura de seis patas similar a un león posee un cuerpo
+compuesto de parras y espinas retorcidas. Cada uno de sus pares
+de patas, parecidas a las de un gorila, es ligeramente más corto
+que el par anterior; sus miembros anteriores son los más largos,
+el par del medio es ligeramente más corto y el par de miembros
+traseros es el más corto de todos. Grandes espinas sobresalen
+por todo el cuerpo de la criatura, haciendo que sea imposible
+acercarse o moverse alrededor de la misma sin riesgo de sufrir
+graves daños.
+Los brezales de batalla, plantas creadas mágicamente para servir
+como gigantescas máquinas de asedio vivientes, pueden destruir
+fácilmente en el campo de batalla a un gran número de tropas
+menores. Aunque fueron creados para la guerra, los brezales de
+batalla hace mucho que escaparon al control de sus creadores,
+y ahora vagan por los campos y los bosques. Un solo brezal de
+batalla es capaz de destruir un pueblo pequeño, y por esta razón
+es un acontecimiento importante cuando se ve alguno cerca de
+un asentamiento,
+Los brezales de batalla poseen una inteligencia rudimentaria,
+pero carecen de la capacidad para hablar. Las escasas ocasiones en
+las que druidas o lanzadores de conjuros con capacidades similares han sido capaces de comunicarse con ellos, los brezales de
+batalla se han mostrado intratables e insensibles. Unos escasos
+druidas malignos han sido capaces de encontrar medios mágicos
+para controlar a los brezales de batalla, convirtiendo a esas bestias
+en temibles guardianes.
+Los brezales de batalla caminan sobre sus seis miembros, pero
+cuando luchan se mantienen solamente sobre un par de patas,
+moviendo salvajemente sus dos pares de miembros anteriores.
+Un brezal de batalla es tan alto como ancho, y comparado con
+un humanoide de tamaño similar es bastante rechoncho y achaparrado.
+Los brezales de batalla poseen una piel dura y correosa, del
+color del barro seco, aunque algunas de las hebras espinosas que
+surgen de su cuerpo son de color verdoso. Es una planta Enorme
+y un ejemplar puede alcanzar hasta 15' de longitud y pesar hasta
+Los brezales de batalla no hablan, pero entienden palabras y
+frases simples en silvano.
+COMBATE
+Un brezal de batalla no es ni astuto ni imaginativo como para
+utilizar tácticas. Se mueve hacia sus enemigos con su poderosa
+zancada, lanzando descargas de espinas si sus enemigos se mueven
+demasiado como para alcanzarles. Aunque lento para pensar según
+los estándares humanos, un brezal de batalla razona lo suficiente
+como para utilizar de la manera más efectiva sus distintas formas
+de ataque, embistiendo a grandes grupos de enemigos más pequeños, utilizando sus descargas de espinas contra enemigos que
+huyen y moviéndose cerca de los enemigos que entablan el cuerpo
+a cuerpo para exponerlos a sus mortales espinas. Más por accidente
+que por estrategia, los brezales de batalla han desarrollado una
+técnica de lucha que es extremadamente efectiva contra enemigos
+Medianos y más pequeños. Un brezal de batalla se mueve hasta su
+enemigo y utiliza su dote Golpe demoledor, obteniendo un ataque
+de oportunidad gratuito contra su enemigo si la dote tiene éxito,
+debido a que la criatura afectada es empujada a través del área de
+amenaza del brezal de batalla.
+Empalar (Ex): cuando un brezal de batalla comience con
+éxito una presa contra una criatura de tamaño Mediano o menor,
+hay una probabilidad de que la criatura quede empalada en
+alguna de las espinas. Después de que haya comenzado la presa,
+un brezal de batalla puede intentar otra prueba de presa como
+acción gratuita para empalar a la criatura con sus espinas.
+Una criatura empalada permanece indefensa hasta que derrote
+al brezal de batalla en una prueba enfrentada de presa. Siempre
+y cuando la única criatura trabada en una presa con el brezal de
+batalla este empalada, un brezal de batalla no se considera que
+esté apresado (el brezal de batalla no pierde su bonificador a la
+CA por Destreza, mantiene su área de amenaza y puede utilizar
+el resto de sus ataques contra otros oponentes). Cuando realiza
+pruebas de presa contra criaturas empaladas, un brezal de batalla
+recibe una penalización de -20 a las pruebas de presa.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un brezal
+de batalla debe impactar con su ataque de golpetazo. Puede
+entonces intentar comenzar una presa como una acción gratuita
+sin provocar ataques de oportunidad.
+Descarga de espinas (Ex): los brezales de batalla desarrollan
+y mudan sus espinas a un ritmo increíble y, levantándose sobre
+sus patas traseras y lanzando bruscamente sus cuerpos hacia
+delante, pueden lanzar una descarga mortal. Como una acción
+estándar, un brezal de batalla puede lanzar una descarga de
+espinas, centrando la descarga en cualquier lugar a 60” o menos.
+Las espinas causan 8dé puntos de daño perforante a todas las
+criaturas a menos de 10' de radio (Reflejos CD 33 mitad). La CD
+de la salvación está basada en la Fuerza.
+Pisotear (Ex): Reflejos CD 33 mitad. La CD de la salvación
+está basada en la Fuerza.
+Campo de espinas (Ex): las espinas del cuerpo de un brezal
+de batalla sobresalen por el área que rodea a la criatura, causando

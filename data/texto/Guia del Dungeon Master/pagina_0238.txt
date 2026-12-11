@@ -1,0 +1,114 @@
+Mangual: a una orden de su poseedor, « el el cerrose: activa, cam ando: de
+la forma de un cetro normal a la de un mangual doble +3, En esta forma es
+un arma doble, lo que significa que puede usarse cada una de las cabezas
+del arma para atacar (consulta la descripción en el Capítulo 7: equipo del
+Manual del jugador). El portador puede ganar un ataque extra (con la segunda cabeza) al coste de hacer todos los ataques con un penalizador 4
+¡(como si tuviera la dote Combate con dos armas).
+| Una vez al día el portador puede usar una acción gratuita para hacer!
+|que el cetro le garantice un bonificador +4 de desvío a la CA y un bonifi- 1
+¡cador +4 de resistencia a los TS durante 10 minutos. El cetro no necesita
+[estar en forma de arma para otorgar este beneficio. La transformación en |
+¡arma y de nuevo a cetro se considera una acción de movimiento.
+-Encantamiento moderada, NL 9. Fabricar cetro, Fabricar armas y ar-
+Maravillas, de mm. cl bb de las otras es un objeto extraño e impredecible que genera aleatoriamente cierta cantidad de efectos curiosos
+¿cada vez que es usado (la activación del cetro es una acción estándar). Los
+¡efectos usuales se muestran en la tabla que sigue, pero puedes cambiarlos +
+[del la manera que creas que mejor encaje en tu campaña. Los poderes tí mal
+¡picos de este cetro incluyen los siguientes: 4
+d% Efecto maravilloso
+01-05  Ralentizar a la criatura señalada durante 10 asaltos (Vol CD 15 niega).
+06-10 Fuego feérico rodea al objetivo.
+11-15. Induce al portador a creer durante 1 asalto que el cetro funciona
+tal como se indique en una segunda tirada (sin salvación).
+16-20  Ráfaga de viento, pero con la fuerza de un vendaval; consulta
+de Vientos”, página 95 (Fortaleza CD 14 niega).
+21-25. El portador conoce los pensamientos superficiales del objetivo
+l (como en detectar pensamientos) durante 1d4 asaltos (sin salvación).
+_ 26-30 Nube apestosa con un alcance de 30' (Fort CD 15 niega).
+31-33 Cae una lluvia muy intensa durante 1 asalto en un radio de 60'
+centrados en el portador del cetro.
+34-36 Convoca un animal: un rinoceronte (resultado de 01-25 en un
+37-46. Rayo relampagueante (70' de largo, 5' de ancho), 6d6 PAS de
+daño (Reflejos CD 15 mitad).
+47-49 Aparece una bandada de 600 mariposas grandes, y revolotea 4
+durante 2 asaltos, cegando a todos los que estén a menos de |
+25', el portador también quedaría afectado (Reflejos CD 14 niega). j
+50-53 Agrandar persona al objetivo un 50% si está a menos de 60' del |
+cetro (Fort CD-13 niega).
+54-58 Oscuridad en una semiesfera de 30' de diámetro centrada a 30' de
+distancia del cetro. ICA
+59-62 La hierba crece en un área de 160 cuadrados justo delante del cetro, o
+la hierba existente en esa zona crece hasta 10 veces su tamaño normal.
+63-65. Convertir en etéreo cualquier objeto no vivo de hasta 1.000 lb. de
+L3 masa y de hasta 30' cúbicos de tamaño...
+| 66-69 Reducir al portador hasta 1/12 de su tamaño (sin salvación).
+¡70:79 Bola de fuego a un objetivo o en línea recta a 100' de distancia,
+_— 6d6 de daño (RefCD.15 mitad).
+80-84 La invisibilidad cubre al portador del cetro.
+85-87 Hojas de árbol crecen sobre un objetivo si está a menos de 60' del
+cetro. Dura 24 horas.
+88-90 Entre 10 y 40 (10d4) gemas, con un valor de 1 po cada una, son
+disparadas en un pasillo de 30' de largo. Cada gema causa 1 punto
+de daño a cualquier criatura que se encuentre en su camino; tira
+5d4 para conocer el número de impactos y divídelos entre todos
+los objetivos posibles.
+¡91-95 Unos colores resplandecientes bailan y juegan en un área de
+de _40'x30' delante del cetro. Las criaturas dentro del área quedan
+i cegadas durante 1d6 asaltos (Fort niega a CD 15).
+ss: 97 El portador (50% de probabilidad) o un objetivo (50% de
+probabilidad) se vuelven permanentemente azules, verdes o
+púrpuras (sin salvación).
+98-100. De la. carne a la piedra (o de la piedra a la carne si el objetivo ya es |
+de piedra) si el objetivo está a menos de 60' (Fort CD 18 niega). y
+Encantamiento moderado. NL 10. Fabricar cetro, confusión, el creador,
+debe ser caótico. Precio 12.000 po. Hl
+_Marchitante: el cetro marchitante actúa como una maza ligera +1 que |
+no inflige puntos de daño, En vez de ello, el portador causa 1d4 puntos de |
+¿daño de Fuerza y 1d4 puntos de daño de Constitución a cualquier criatu-
+_Lra tocada con el cetro (haciendo un ataque de toque cuerpo a cuerpo). Si
+¡consigue un golpe critico, el daño debido a ese golpe se convierte en una
+consunción permanente de característica. En cualquier caso, e el defensor
+niega el efecto con una salvación de Fortaleza (CD 17). |
+1 Nigromancia fuerte, NL 13. Fabricar cetro, Fabricar armas y.armadu-;
+| ras mágicas, contagio. Precio 25.000 po. j
+Metamágicos: los cetros metamágicos guardan la esencia de la dote
+metamágica pero no cambian el espacio de conjuro del sortilegio que alteran. Todos los cetros descritos aquí son de activación por uso (pero lan: +
+zar conjuros.en un área amenazada aún provoca un ataque de oportuni- |
+dad). Un lanzador sólo puede usar un cetro metamágico sobre cualquier
+conjuro dado, pero se permite que combine un cetro con las dotes meta-
+¿mágicas personales del personaje. En este caso, sólo estas últimas dotes (si,
+Vas tiene) ajustan el espacio de conjuro del sortilegio que se lanza. /
+La posesión de un cetro metamágico no otorga la dote asociada al propietario, sólo la aptitud para usar esa dote determinada un número espe-,
+cífico de veces al día. Un hechicero debe emplear una acción de asalto |
+completo para utilizar un cetro metamágico, como si estuviera usando la
+dote metamágica que éste posee. da
+Cetros de dote metamágica mayores y menores: los « Cetros ; de dote metamágica normales pueden usarse con conjuros de 6: nivel y menores, los cetros menores pueden usarse con conjuros de hasta 3.” nivel, mientras que |
+los cetros mayores pueden usarse con conjuros de hasta 9; nivel. A
+Metamágico, ampliación: el usuario puede lanzar hasta tres conjuros |
+por día, que estarán ampliados igual que si usara la dote Ampliar conjuro. |
+Sin escuela, fuerte, NL 17. Fabricar cetro, Ampliar conjuro; Precio de |
+Metamágico, apresuración: el usuario puede lanzar hasta tres conjuros ;
+por día, que estarán apresurados igual que si usara la dote Apresurar conjuro,
+Sin escuela, fuerte. NL 17. Fabricar cetro, Apresurar conj uro; Precio de
+Metamágico, maximización: el usuario puede lanzar hasta tres conjuros
+por día, que estarán maximizados igual que si usara la dote Maximizar conjuro.
+Sin escuela, fuerte. NL 17. Fabricar cetro, Maximizar conjuro; Precio de
+Metamágico, potenciación: el usuario puede lanzar hasta tres conjuros
+por día, que estarán potenciados igual que si usara la dote Potenciar conjuro.
+Sin escuela, fuerte. NL 17, Fabricar cetro, Potenciar conjuro; Precio de
+Metamágico, prolongación: el usuario puede lanzar hasta tres conjuros por día, que estarán prolongados igual que si usara la dote Conjuros
+prolongados.
+Sin escuela, fuerte. NL 17. Fabricar cetro, Conjuros prolongados; Precio
+Metamágico, silencio: el usuario puede lanzar hasta tres conjuros sin
+componentes verbales por día, igual que si usara la dote Conjurar en silencio.
+Sin escuela, fuerte, NL 17. Fabricar cetro, Conjurar en silencio; Precio
+Negación: este objeto niega los conjuros, funciones sortilegas y funciones de los objetos mágicos. El portador señala con el cetro un objeto
+mágico y un haz de color gris pálido surge hacia delante, atacando como
+un rayo (un ataque de toque a distancia). El rayo funciona como un conjuro de disipar magia mayor, pero sólo afecta a los objetos mágicos, Para negar efectos instantáneos, el portador del cetro necesita haber pe la]
+acción, La prueba de disipar usa el nivel de lanzador del cetro.(15). El ob-]
+¡jetivo no obtiene ningún TS, aunque el cetro no puede negarartefactos (ni
+siquiera artefactos menores). El cetro puede utilizarse tres veces al día. !
+|. Varía, fuerte, NL 15. Fabricar cetro, disipar magia, y deseo limitado o mi-1
+¡lagro. Precio 37.000.-po. a
+| Pitón: este cetro es más slargo que los cetros normales. Tiene una longitud
+l aproximada de 4 y pesa 10]b. Golpea como un bastón +1/+1. Si el usuario lanza el cetro atierra(como una acción estándar), crece hasta convertirse en una

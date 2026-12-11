@@ -1,0 +1,80 @@
+En las profundidades barridas por el viento de Pandemónium,
+donde gélidos vendavales erosionan sus túneles infinitos y crean
+un aullido eterno, las criaturas conocidas como filos en el viento
+revolotean por sus oscuros laberintos matando y destruyendo en
+nombre de Erythnul, su señor y creador. Las guadañas en el viento
+son el tipo de filo en el viento de mayor categoría; las cuchillas en
+el viento son sus parientes menores.
+LOS FILOS EN EL VIENTO EN EBERRON
+Los filos en el viento tienen sus hogares en el cambiante y caótico
+plano de Kythri. En este Caos agitado, practican y perfeccionan
+sus técnicas asesinas con los slaad y githzerai lo bastante desafortunados como para cruzarse en su camino. Los eruditos de las
+guadañas en el viento hablan de una era en la que Kythri estaba
+limítrofe con Eberron, y su gente desató una carnicería sin igual
+en el mundo material.
+Las cuchillas en el viento también se pueden encontrar en
+zonas de manifestación vinculadas con Kythri. Algunas tribus
+han sobrevivido en Eberron desde aquella lejana época en la que
+su plano estuvo limítrofe con él. Forman pequeños grupos en
+zonas montañosas azotadas por el viento, como los picos de Adar
+en el sur de Sarlona o las montañas de las Garras rascacielos en la
+costa septentrional de Xen'drik.
+Erythnul es desconocido en Eberron; en lugar de a este dios, los
+clérigos guadañas en el viento adoran a la Furia, personificando
+la pasión que este dios representa.
+LOS FILOS EN EL VIENTO EN FAERUN
+En el escenario de los REINOS OLVIDADOS los filos en el viento
+fueron creados por Talos el Destructor, como fuerza indómita para
+navegar en sus tormentas y causar una destrucción total a su paso.
+Tienen su hogar en el Corazón de la furia, viajando a Toril cuando
+los llaman los siervos del Señor de la tormenta. Los clérigos de
+Talos a menudo convocan a los filos en el viento para aumentar
+la destrucción causada por los verdaderos creyentes. También se
+rumorea que una pequeña tribu de cuchillas en el viento habita en
+las cercanías del mar de las Estrellas caídas, manteniéndose cerca
+de las regiones montañosas y los acantilados del mar Interior.
+CUCHILLA EN EL VIENTO
+Una criatura larguirucha, toda ella extremidades desgarbadas y piel
+correosa, planea en el aire. En las puntas de sus alas veis unas cortas
+garras afiladas. Su cráneo alargado tiene unas protuberancias nudosas
+semejantes a cuernos, y una boca llena de largos colmillos afilados.
+CUCHILLA EN EL VIENTO VD 1
+Ajeno Pequeño (extraplanario) siempre CM
+Inic +2; Sentidos visión en la oscuridad 60', sentidos agudos;
+Avistar +6, Escuchar +6
+Idiomas aurano, canción del viento
+CA 13, toque 13, desprevenida 11 (+1 tamaño, +2 Des)
+Vel 10' (2 casillas), Tr 10', VI 40' (buena); Ataque en vuelo
+Espacio 5'; Alcance 5'
+Atq base +2; Prs -1
+Opciones de ataque critico temible, rasgadura 2d4+2
+Características Fue 13, Des 15, Con 11, Int 8, Sab 12, Car 6
+Dotes Ataque en vuelo, Crítico mejorado (garra)*, Crítico
+mejorado (mordisco)*
+Habilidades Avistar +6, Equilibrio +4, Esconderse +6, Escuchar
++6, Moverse sigilosamente +7, Piruetas +7, Saber (los Planos)
++4, Supervivencia +6 (+8 en otros planos), Trepar +14
+Avance por clase de personaje; Clase predilecta explorador; ver
+texto
+Sentidos agudos (Ex): una cuchilla en el viento ve cuatro veces
+más que un humano en condiciones de penumbra.
+Rasgadura (Ex): una cuchilla en el viento que impacte con sus dos
+ataques de garra se aferrará a su víctima, desgarrándole la
+carne. Este ataque causará automáticamente 2d4+2 puntos de
+daño adicional.
+Crítico temible (Ex): cuando una cuchilla en el viento logre un
+golpe crítico, todas las criaturas en un radio de 10' deberán
+superar un TS de Voluntad (CD 9) o quedar estremecidas. Se
+trata de un efecto de miedo enajenador. La CD del TS se basa
+en Carisma.
+Habilidades: las cuchillas en el viento disfrutan de un bonificador
++8 racial a sus pruebas de Trepar, y siempre pueden elegir 10
+en ellas, aunque estén apresuradas o amenazadas.
+Las cuchillas en el viento son los exploradores y cazadores de
+los filos en el viento. Criaturas sádicas y sanguinarias, viajan en
+grupos de hasta una docena de criaturas, buscando presas por su
+cuenta o como diversión para sus amos. Creadas por Erythnul,
+el dios de la matanza, las cuchillas en el viento se deleitan con
+el combate y la sangre, y buscan sin descanso nuevos niveles de
+emoción y brutalidad.
+Cuchilla en el viento

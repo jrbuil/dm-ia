@@ -1,0 +1,100 @@
+Ejemplo de PNJ explorador de 5: nivel: gnoll Exp 5; VD 6; humaespada larga de gran calidad) o +11 a distancia (1d8+4/%3 arco largo compuesto de gran calidad [bonificador de Fue +4]); Atq completo +11/+6.1
+cuerpo a cuerpo (1d8+6/19-20, espada larga de gran calidad) o +11/+6.a,
+distancia (1d8+4/X3 arco largo compuesto de gran calidad [bonificador de |
+Fue +4)) o +9/+9/+4 a distancia (1d8+4/x3 arco largo compuesto de gran,
+calidad [bonificador de Fue +4]); AE 5 CE compañero animal, compartir |
+conjuros, enemigo predilecto elfos +4, enemigo predilecto humanos +2, |
+vínculo con el compañero, visión en la oscuridad 60 AL CM; TS Fort +6,
+Habilidades y dotes: Avistar +11, Esconderse +10, Escuchar +15, Moverse sigilosamente +10, Supervivencia +8; Aguante, Ataque poderoso, Desenvainado rápido, Disparo rápido, Soltura con un arma (arco largo compuesto), Rastrear,
+Estilo de combate (Ex): este explorador ha escogido tiro con arco. Obtie-
+¿ne la dote Disparo rápido sin los prerrequisitos habituales. |
+Compañero animal (Ex): este explorador tiene un lobo por compañero
+animal, La criatura es un camarada leal que acompaña al explorador en las
+aventuras que resultan adecuadas para los de su especie. Sus aptitudes y
+características se resumen a continuación.
+Lobo compañero animal: VD ; bestia mágica Mediana; DG 2d8+4; pg
+13, Inic +2; Vel 50, CA 14, toque 12, desprevenido 12; Atq base +1; Prs
++2; Atq +3 cuerpo a cuerpo (1d6+1, mordisco); Atq completo +3 cuerpo
+a cuerpo (1d6+1, mordisco); Espacio/Alcance 5'/5'; AE derribar; CE truco adicional, evasión, olfato, visión en la penumbra; AL N; TS Fort +5,
+Habilidades y dotes: Avistar +3, Esconderse +2, Escuchar +3, Moverse
+sigilosamente +3, Supervivencia +1; Rastrear, Soltura con un arma
+(mordisco).
+Truco adicional: este compañero animal es capaz de aprender un
+truco, aparte de cualquier otro que el explorador decida enseñarle
+(consultar la habilidad de Trato con animales, en el Manual del jugador). Este truco adicional no requiere ningún tiempo de entrenamiento, ni pruebas de Trato con animales, y tampoco cuenta contra
+el límite normal de trucos conocidos por la criatura. El explorador
+escoge este truco adicional y, cuando lo ha hecho, no puede susti-,
+tuirse, ]
+Derribar (Ex): un lobo que golpea con un ataque de mordisco puede |
+intentar derribar a su oponente como acción gratuita, Para más infor-.
+mación, consulta el Manual del jugador.
+Evasión (Ex): si un compañero animal se ve afectado por un ataque
+que normalmente permite un TS de Reflejos para la mitad de daño, no
+recibirá daño alguno si consigue superar el TS.
+Olfato (Ex); puede percibir enemigos que se acercan, descubrir adversarios ocultos mediante el olfato, y rastrear gracias a este sentido.
+Visión en la penumbra (Ex): con poca luz es capaz de ver al doble de
+distancia que un humano,
+Compartir conjuros (Ex): este explorador puede hacer que cualquier
+conjuro que lance sobre sí mismo afecte también a su compañero animal,
+si en ese momento se encuentra a menos de 5”. El explorador también es
+capaz de lanzar sobre. su compañero animal un conjuro que tenga “tú” como objetivo.
+Empatía salvaje (Ex): este explorador es capaz de mejorar la actitud de
+un animal del mismo modo que una prueba de Diplomacia puede hacerlo con los seres inteligentes, Tira 1d20+3, 0 1d20-1 si intenta influenciar a
+una bestia mágica con una puntuación de Inteligencia de 16 2.
+Enemigo predilecto (Ex): este explorador aplica el bonificador señalado
+en sus pruebas de Averiguar intenciones, Avistar, Engañar, Escuchar y
+Supervivencia, cuando utiliza estas habilidades contra este tipo de criatura. Aplica el mismo bonificador en las tiradas de daño de las armas contra
+| dicha criatura,
+Vínculo con el compañero (Ex): este explorador puede manejar a su.compañero animal como acción gratuita, o forzarlo como acción de movimiento, con un bonificador de +4 en las pruebas de empatía salvaje y Trato con animales realizadas con dicho animal.
+Conjuros de explorador preparados (1; salvación CD 12): 1: enmarañat,
+Pertenencias: cuero tachonado +1, espada larga de gran calidad, arco largo,
+compuesto (bonificador de Fue +4), 20 flechas normales, 10 flechas de hie-,
+rro frío, 10 flechas argentadas, ojos de águila, 3 pociones de curar heridas leves,
+| Ejemplo de PNJ explorador de 15; nivel: gnoll Exp 15; VD 16; hudesprevenido 18, Atq base +16; Prs +20; Atq +23 cuerpo.a cuerpo
+¿puesto +2 [bonificador de Fue +4]); Atq completo +23/+18/+13/+8 CUEIPOA,
+puesto +2 [bonificador de Fue +4]); AE +; CE camuflaje, compañero animal,
+enemigo predilecto bestias mágicas +2, enemigo predilecto fatas +2, ene.
+migo predilecto elfos +6, enemigo predilecto humanos +4, evasión, rastre-.
+Lador veloz, visión en la oscuridad 60', zancada forestal; AL CM; TS Fort
+Babilidades y dotes. Avistar +23, Esconderse +25, Escuchar +6, Montar +7...
+¿Moverse sigilosamente +20, Saltar +9, Supervivencia +17, Trato con animales
++13; Aguante, Ataque poderoso, Combate con dos armas mayor, Crítico me,
+jorado (espada larga), Disparo a bocajarro, Disparo preciso, Rastrear, Soltura,
+con un arma (arco largo compuesto), Soltura con un arma (espada corta).!
+Maestría con estilo. de combate (Ex): este explorador ha elegido combate,
+con dos armas. Obtiene la dote Combate con dos armas mayor sin los pre-.
+rrequisitos habituales. er 3
+Camuflaje (Ex): este explorador puede hacer uso de Esconderse en te-!
+irreno que no ofrezca cobertura ni ocultación, E 3
+Compañero animal (Ex): este explorador tiene un lobo terrible por com:
+pañero animal. La criatura es.un camarada leal que acompaña al explora-,
+dor en las ayenturas que resultan adecuadas para los de su especie. Sus a
+titudes y características se resumen a continuación. —
+Lobo terrible compañero animal: VD —; bestia mágica Grande;,
+base +4; Prs +15; Atq +10 cuerpo a cuerpo (1d8+10, mordisco); Atq com:
+pleto +10 cuerpo a cuerpo (1d8+10, mordisco); Espacio/Alcance 10/5;
+AE derribar; CE truco adicional, olfato, visión en la penumbra; ALN;TS
+Habilidades y dotes: Avistar +7, Esconderse +0, Escuchar +7, Moverse
+sigilosamente +4, Supervivencia +2; Alerta, Correr, Rastrear, Soltura
+con un arma (mordisco)...
+_Derribar (Ex): un lobo que golpea con. un ataque de mordisco puede
+intentar derribar a su oponente como acción gratuita. Para más infor:
+mación, consultar el Manual del jugador. _.
+Truco adicional: este compañero animal es capaz de aprender un truco, aparte de cualquier otro que el explorador decida enseñarle (consultar la habilidad de Trato con animales, en el Manual del jugador). Este truco adicional no requiere ningún tiempo de entrenamiento, ni
+pruebas de Trato con animales, y tampoco cuenta contra el límite normal de trucos conocidos por la criatura. El explorador escoge este tru:
+co adicional y, cuando lo ha hecho, no puede sustituirse. |
+Olfato (Ex): puede percibir enemigos que se acercan, descubrir adversarios ocultos mediante el olfato, y rastrear gracias a este sentido,
+Visión en la penumbra (Ex): con poca luz es capaz de ver al doble de
+distancia que un humano.
+Rastreador veloz (Ex): este explorador puede rastrear a velocidad normal
+sin sufrir el penalizador habitual de —5, o hacerlo al doble de velocidad;
+con un penalizador de, tan solo, —10. !
+Empatía salvaje (Ex): este explorador es capaz de mejorar la actitud de,
+un animal del mismo modo que una prueba de Diplomacia puede hacer-/
+¿lo con los seres inteligentes. Tira 1d20+17, o 1d20+13 si intenta influen-|
+ciar a una bestia mágica con una puntuación de Inteligencia de 162.,
+Conjuros de explorador preparados (3/2/1/1; salvación CD 12 + nivel del |
+|conjuro): 1: enmarañar, lentificar veneno, resistir. energía; 2: curar heridas le. |
+| ves, trampa.de lazo; 3:; colmillo mágico mayor; 4*: zancada arbórea.
+Pértenencias: cuero tachonado +3, amuleto de armadura natural +1, anillo de
+protección +1, espada larga +2, espada corta +1, arco largo compuesto +2 (bonifi-

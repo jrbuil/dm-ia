@@ -1,0 +1,106 @@
+Pantanos: cualquier zona baja, plana, anegada de agua; incluyendo
+marismas.
+Montañas: terreno escarpado con elevaciones mayores que las
+colinas.
+Llanuras: cualquier zona más o menos plana que no sea un
+desierto, marismas o bosque.
+Nombre de plano: el plano natal de una criatura extraplanaria.
+Subterráneo: zonas subterráneas.
+Habilidades de clase (o cláseas): cualquier habilidad en la que
+el monstruo haya adquirido un rango o en la que la criatura posea
+un bonificador racial se considera un habilidad de clase (o clásea)
+para esa especie de criatura. Algunos monstruos, como los dragones
+verdaderos, tienen sus habilidades de clase listadas de forma explícita. Puedes determinar las habilidades de clase de otros monstruos
+consultando sus bloques de estadísticas.
+Las criaturas con una habilidad natatoria siempre tienen Nadar
+como habilidad de clase, y del mismo modo las que posean una velocidad trepadora tendrán Trepar. Las habilidades listadas en una ficha
+debido a la sinergia de otros habilidades no son habilidades de clase.
+Por ejemplo, las habilidades de clase de un ssvaklor son Averiguar
+intenciones, Avistar, Engañar, Escuchar, Nadar y Supervivencia.
+Aunque Disfrazarse, Diplomacia e Intimidar se mencionan en el
+bloque de estadísticas de la criatura, su presencia se debe de forma
+exclusiva a los beneficios de sinergia que conceden otras habilidades.
+El bloque de estadísticas también incluye un modificador para Saltar
+debido su velocidad, incluso aunque Saltar no sea un habilidad de
+clase para la criatura.
+Inmunidad: una criatura que posea inmunidad a un efecto
+nunca es dañada (o ayudada) por dicho efecto. Una criatura no puede
+anular una inmunidad para poder recibir un efecto beneficioso.
+Legal: por lo general este subtipo se aplica solamente a los ajenos
+originarios de los planos Exteriores de alineamiento legal. La mayoría
+de las criaturas que tienen este subtipo también tienen alineamientos
+legales; sin embargo, si su alineamiento cambiase a pesar de todo mantendrían el subtipo. Cualquier efecto que dependa del alineamiento
+afecta a una criatura de este subtipo como si fuese de alineamiento
+legal, sin que importe el alineamiento que tenga verdaderamente.
+La criatura también sufrirá los efectos conforme a su alineamiento
+verdadero. Una criatura con el subtipo legal' supera la RD como si sus
+armas naturales y cualquier arma que utilice tuvieran alineamiento
+legal (consulta Reducción del daño” anteriormente).
+Miedo (Sb o St): los ataques de miedo pueden tener varios efectos.
+Aura de miedo (Sb): la utilización de esta aptitud es una acción
+gratuita. El aura puede dejar clavado al oponente (como la desesperación de una momia) o funcionar como el conjuro de miedo (igual
+que el aura de un liche) también pueden ser posibles otros efectos.
+Una aura de miedo es un área de efecto. El texto descriptivo proporcionará el tipo tamaño del área.
+Cono (St) o rayo (Sb) de miedo: estos efectos suelen funcionar como
+el conjuro de miedo.
+Cuando un efecto de miedo permite un TS, se trata de uno de
+Voluntad con CD 10 + 1/2 de los DG raciales de la criatura temible
++ el modificador de Carisma de la criatura temible (la CD exacta
+aparecerá indicará en el texto descriptivo de la criatura). Todos los
+ataques de miedo son efectos enajenadores de miedo.
+Mirada (Sb): un ataque de mirada tiene lugar cuando los oponentes miran a los ojos de la criatura. Este ataque puede tener
+prácticamente cualquier efecto: petrificación, muerte, hechizo, etc.
+Su alcance típico es de 30” pero consulta la ficha de la criatura para
+obtener más detalles al respecto.
+El tipo de salvación para los ataques de mirada varía, pero por regla
+general es de Voluntad o Fortaleza. La CD es 10 + 1/2 de los DG raciales de la criatura miradora + el modificador de Carisma de la criatura.
+miradora (la CD exacta aparecerá indicará en el texto descriptivo de la
+criatura). Un TS con éxito negará el efecto. El ataque de mirada de un
+monstruo aparecerá descrito de forma abreviada en su descripción.
+Todo oponente que se encuentre dentro del alcance de un ataque
+de mirada debe realizar un TS cada asalto, al comienzo de su turno
+y por orden de iniciativa. Solamente serán vulnerables aquellos
+oponentes que estén mirando directamente a la criatura con ataque
+de mirada. Los oponentes disponen de dos maneras de hacer el TS
+evitando mirarla. ;
+Desviar los ojos: el oponente evite mirar al rostro de la criatura, centrando su atención en el cuerpo, fijándose en su sombra, siguiendo
+su imagen en superficies reflectantes, etc. Cada asalto, el oponente
+tendrá un 50% de posibilidades de librarse del TS contra el ataque de
+mirada. Sin embargo, la criatura con ataque de mirada tiene ocultación contra ese oponente.
+Llevar una venda en los ojos: el oponente no podrá verá la criatura
+en absoluto (también puede hacerse dándole la espalda o cerrando
+los ojos). La criatura con ataque de mirada dispondrá de ocultación
+total contra ese oponente.
+Una criatura dotada de esta aptitud puede “mirar activamente”
+como acción de ataque con sólo elegira un objetivo que se encuentre
+asu alcance. El oponente deberá realizar un TS, pero podrá intentar
+evitarlo tal y como se ha descrito anteriormente. Por tanto, es posible
+tener que salvarse dos veces contra la mirada de una criatura en un
+mismo asalto: una vez antes de la acción del oponente y otro durante
+el turno de la criatura.
+Los ataques de mirada pueden afectar a los oponentes etéreos. Si
+no se indica lo contrario, todas las criaturas serán inmune al ataque
+de mirada de los de su propia especie. Los aliados de una criatura con
+ataque de mirada pueden resultar afectados. Se considera que todos los
+aliados de un monstruo con ese ataque están desviando los ojos de la
+criatura, y cada asalto tienen un 50% de posibilidades de no necesitar
+realizar un TS contra el ataque de mirada. La criatura también puede
+cubrirse los ojos, anulando de este modo el ataque de mirada.
+Modalidades de movimiento: las criaturas pueden poseer otras
+modalidades de movimiento además de caminar y correr. Salvo si se
+indica lo contrario de forma específica en la descripción de un monstruo, las modalidades de movimiento serán naturales y no mágicas.
+Excavar (Ec): una criatura con velocidad minadora puede excavar
+un túnel a través de la tierra, pero no a través de la roca, a no ser que
+el texto descriptivo afirme lo contrario. Estas criaturas no pueden
+cargar ó correr mientras excavan. La mayoría de las criaturas minadoras no dejan túneles tras de sí que otros puedan utilizar (ya sea
+porque apilan detrás suyo el material que excavan rellenando el
+túnel o porque realmente no desplazan ningún material cuando
+excavan); consulta las descripciones individuales de las criaturas
+para más detalles al respecto.
+Nadar (Nd): las criaturas con una velocidad natatoria pueden desplazarse por el agua a la velocidad indicada sin necesidad de realizar
+pruebas de Nadar. Además, obtendrán un bonificador racial +8 en las
+pruebas de Nadar para realizar alguna acción especial o evitar un peligro. Siempre podrán elegir 10, aunque estén nadando toda prisa o sean
+amenazadas mientras tanto. Estas criaturas podrán utilizar la acción de
+correr mientras nadan, siempre y cuando lo hagan en línea recta.
+Trepar (Tr): toda criatura que posea una velocidad trepadora obtendrá un bonificador racial +8 en todas las pruebas de Trepar. La criatura
+deberá realizar una prueba de Trepar cada vez que escale una pared o

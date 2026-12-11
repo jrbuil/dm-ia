@@ -1,0 +1,100 @@
+Los enjutos miembros de la criatura esconden una gran fuerza,
+aunque solamente pesa unas 150 lb.
+Los demonios flecha hablan abisal, celestial y dracónico.
++ La munición de los demonios flecha
+Las estadísticas de los demonios flecha presuponen que la
+criatura solamente utiliza flechas no mágicas. Puedes añadir
+otros tipos de flechas al carcaj del demonio, o puedes tirar en
+la siguiente tabla para determinar qué tipo(s) de munición
+especial lleva el demonio, si es que lleva alguna. Cualquier tipo
+de munición en el carcaj del demonio se considera parte de su
+tesoro.
+d% Munición adicional Coste
+41-45 100 flechas de adamantita 305 po
+46-50 100 flechas de hierro frío 10 po
+51-60 100 flechas de plata refinada 15 po
+61-70 50 adamantita, 50 hierro frío 157 po, 5 pp
+50 plata refinada
+50 plata refinada
+COMBATE
+Los demonios flecha prefieren luchar en filas ordenadas
+rodeados por cientos de los suyos. Agrupados en gigantescos batallones, los demonios flecha son capaces de destruir
+ejércitos enemigos enteros. Ahora que a estos demonios se
+les comienza a enviar a otros planos y se les encomiendan
+misiones distintas a las de la guerra convencional, la mayoría
+de los que se los encuentran lo hacen fuera de los campos de
+batalla abisales de los Nueve infiernos o las Capas infinitas del
+Abismo. Al ser esencialmente arqueros, los demonios flecha
+prefieren tener aliados entre ellos y un enemigo, permitiéndoles disparar con comodidad una lluvia de flechas con sus
+arcos gemelos.
+Pequeños grupos de demonios flecha han perfeccionado un
+método poco ortodoxo para participar en batallas. Cuando son
+pocos y trabajan como un equipo, el demonio flecha con más
+puntos de golpe realiza un ataque completo mientras todos
+sus aliados utilizan puerta dimensional para alejarse todo lo que
+puedan y mantener una línea de visión con sus enemigos. Una
+vez que el demonio de vanguardia está herido, utiliza puerta
+dimensional para colocarse detrás del grupo y todos, excepto un
+miembro del grupo, usan puerta dimensional para aparecer a su
+lado, comenzado de nuevo todo el proceso. Utilizando esta táctica, los demonios consiguen realizar el mayor número posible
+de acciones de ataque completo en el terreno y los ataques de
+sus enemigos siempre están dirigidos contra el demonio que
+mejor puede aguantarlos.
+Las armas naturales de un demonio flecha, asi como cualquier
+arma que empuñe, se consideran de alineamiento caótico y
+maligno, a efectos de superar RD.
+Disparar en combate cerrado (Ex): un demonio flecha no
+provoca ataques de oportunidad por disparar un arco mientras
+está amenazado. Además, el demonio flecha puede disparar sus
+arcos para realizar ataques de oportunidad como si amenazase
+las casillas adyacentes con sus arcos.
+Armas desmesuradas (Ex): los demonios flecha pueden
+utilizar arcos de cualquier tipo hasta una categoría de tamaño
+mayor de lo que permitiría su tamaño sin penalización.
+Aptitudes sortílegas: a voluntad: puerta dimensional (él
+mismo más 50 lb. de equipo). Nivel de lanzador 10.
+Convocar Tanarri (St): una vez diaria, un demonio flecha
+puede automáticamente convocar bien a 1dé gibados o bien a
+otro demonio flecha con un 35% de posibilidades de éxito. Esta
+aptitud es equivalente a un conjuro de 4. nivel.
+Arquería simétrica (Ex): el demonio flecha posee la increíble habilidad de utilizar dos arcos a la vez. Cada vez que un demonio flecha pueda realizar un ataque sencillo con un arco, podrá
+disparar con ambos arcos, con —2 a sus ataques en ese asalto. Por
+ejemplo, cuando realiza una acción de ataque, un demonio flecha
+puede disparar una flecha con cada arco con su bonificador de
+ataque normal menos 2 y cuando realiza una acción de ataque
+completo, puede disparar una flecha con cada arco por cada uno
+de sus ataques reiterados (dos flechas con cada arco, cada una con
+una penalización de —2). El bloque de estadísticas ya incluye estos
+bonificadores. Los demonios flecha no sufren penalizadores
+normales por utilizar varias armas, siempre y cuando éstas sean
+Arcos.
+Telepatía (Sb): los demonios flecha se pueden comunicar
+telepáticamente con cualquier criatura que posea un idioma y se
+encuentre a menos de 100".
+CÓMO CONVOCAR UN DEMONIO
+FLECHA
+Un lanzador de conjuros maligno que conozca el conjuro convocar
+monstruo VII puede decidir eliminar permanentemente el babau
+de la lista de criaturas que puede convocar (ya sea con el conjuro
+convocar monstruo VII o con conjuros de convocación mayores).
+Si lo hace, puede reemplazar el babau con el demonio flecha,
+añadiéndolo a la lista de criaturas que puede convocar. Una vez
+que el lanzador de conjuros aprenda conjuros de convocación de
+mayor nivel, puede decidir convocar múltiples demonios flecha
+si ha escogido esta opción.
+LOS DEMONIOS FLECHA
+EN EBERRON
+Los demonios flecha son nativos del plano de Shavarath, donde
+mantienen una guerra constante contra los diablos indígenas de
+ese plano. Comandantes de Cyre y Karrnath desesperados utilizaron demonios flecha convocados para reforzar sus ejércitos en
+los últimos días de la Última guerra.
+LOS DEMONIOS FLECHA EN FAERUN
+En el escenario de REINOS OLVIDADOS, los demonios
+flecha son nativos de las Capas infinitas del Abismo. No obstante, también habitan la Brecha sangrienta, un plano donde
+los demonios y diablos prosiguen con la eterna Guerra de la
+Sangre. Además, la Brecha sangrienta flota entre los planos
+Inferiores, llegando a ser contigua en momentos distintos para
+muchos de ellos. En consecuencia, los demonios flecha pueden
+ser encontrados también en los Eriales de ruina y desesperación, en las Cavernas profundas, el Laberinto de los demonios,
+en el Corazón de la furia, en Mazoadusto, Nishrek y el Trono
+supremo.

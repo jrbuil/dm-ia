@@ -1,0 +1,50 @@
+TABLA 7—26: VARITAS
+Menor Intermedia Mayor  Varita Precio de mercado
+08-10 o — Hechizar animal 750 po 1
+20-22 = = Detectar puertas secretas 750 po
+23-25 — — Agrandar persona 750 po
+29-31 — — Contacto electrizante 750 po
+32-34 = — Convocar monstruo | 750 po
+— 68 08 Hechizar persona, intensificado 11.250 po
+(conjuro 3." nivel)
+Descripciones de las varitas
+| Las varitas son simplemente objetos que almacenan conjuros y por ello
+¿no tienen descripciones especiales. Consulta las descripciones de los
+| conjuros en el Capítulo 11 del Manual del jugador, para los pormenores.
+OBJETOS MARAVILLOSOS
+Éste es un cajón de sastre para cualquier cosa que no encaje en los otros
+grupos. Cualquiera puede utilizar un objeto maravilloso (a menos que se
+especifique otra cosa en la descripción).
+Descripción física: varía,
+Activación: normalmente activación por uso o palabra de mando, pero los detalles varían de objeto a objeto.
+Generación aleatoria: para generar objetos maravillosos de forma aleatoria, tira en la tabla 7-27; objetos maravillosos menores, en la tabla 7-28; objetos
+¿maravillosos intermedios o en la tabla 7—29: objetos maravillosos mayores.
+| Cualidades especiales: tira un d%. Un resultado de 01 indica que el
+objeto es inteligente, un resultado de 02-31 indica que algo (dibujo, inscripción, etc.) proporciona una pista de su función y de 32-100 indica que
+no tiene ninguna cualidad especial. Los objetos inteligentes tienen apti- |
+tudes adicionales y, algunas veces, poderes extraordinarios y finalidades |
+A — = 60 Inmovilizar persona, intensificado 21.000 po,
+= — 66-68  Infligir heridas críticas. — 21.000 po,
+intensificado (42 nivel) E j
+= — 79  Sugestión, intensificado 21.000 po )
+— = 80-82 Convocar monstruo IV FO po.
+1 El coste de creación de una varita de restablecimiento es de 10.500 po, 840
+PX, más 5.000 po para los componentes materiales.
+2 El coste de creación de una varita de piel pétrea.es de 10.500 po, 840 PX,
+más 12.500 po para los componentes materiales.
+especiales. Usa la tabla 7-30: Inteligencia, Sabiduría, Carisma y capacidades de un objeto, tal como se indica si el objeto es inteligente. Los objetos
+maravillosos con cargas nunca pueden ser inteligentes.
+Descripciones de los objetos maravillosos
+Los objetos maravillosos pueden ser configurados para hacer casi cualquier
+cosa, desde crear una brisa hasta mejorar las puntuaciones de característica.
+Los objetos maravillosos estándar están descritos a continuación.
+Abanico de viento: un abanico de viento no aparenta ser más que un .
+instrumento de madera y papiro o tela, con el cual se puede crear una bri- |
+sa refrescante. Pronunciando la palabra de mando, su poseedor hace que |
+el abanico genere un movimiento de aire que simula el conjuro ráfaga de |
+viento. El abanico puede usarse una vez al día sin riesgo, Si se usa más fre- |
+¡cuentemente, hay una probabilidad acumulativa de un 20%. por uso. de,
+que el objeto se despedace en andrajos inúriles y mo mágicos. —
+Evocación débil. NL 5. Fabricar objeto maravilloso, ráfaga de viento, |.
++ Agujero portátil: un agujero portátil es un círculo de tela tejido a partir
+¡de las telarañas de una araña de fase y entretejido con hebras de éter y haces de luz de estrellas. Cuando se abre completamente, un agujero portátil es

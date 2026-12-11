@@ -1,0 +1,100 @@
+72-73 Profanar 200 po Conjuros
+74-75. Quitar parálisis 150 po d%
+76 Ráfaga de viento 150 po 01-02
+77 Reducir animal 150 po 03-04
+84-86  Restablecimiento menor 150 po, 13-14
+96 Transformar madera 150 po 31-33
+97-98  Trepar cual arácnido 150 po 34-39
+Conjuros divinos de nivel 3 48-52
+d%. Conjuro Precio de mercado 53-54
+05-06 Caminar sobre las aguas 375 po: 461:63
+09-14 Círculo mágico contra el bien/ LL. 1.6669
+15-16 Colmillo mágico mayor 375 pol 14-75-76
+19-20 Convocar aliado natural Jl —-375.po! 80-82
+25-26 Crecimiento vegetal 375 po 87-91
+27-30 Curar heridas graves 375.po 92-93
+37-38  Glifo custodio 575. pol
+39-40 Hablar con las plantas 375 po; ¡Conjuros
+41-43  Hablar.con los muertos 375.po d%
+44-45 Infligir heridas graves 375 po 01-04
+46-47 .Lanzarimaldición 375.po 05-08
+48-49 Llama continua 425 po 09
+50-51 Llamar al relámpago 375. po 10
+63-65 Neutralizar veneno 375 po 28-29
+68-69 Oscuridad profunda 375 po 33-35
+73-74 Protección contra O
+la energía A 40
+75-76  Purgar invisibilidad 375 po 41-42
+77-79 Quitar ceguera/sordera. 375 po 43-44
+80-81 Quitar enfermedad 375 po 45-47
+84-85  Reanimar a los muertos 625 po
+88-90 Respiración acuática 375 po 52-54
+91 Sanar a una montura 375 po 55-57
+92-93 Tormenta de aguanieve 375 po 58-60
+96-97 Transformar piedra 375 po 63-65
+100 Visión en la oscuridad 375 po 69-71
+divinos de nivel 4 s 75-77 Resistencia.a conjuros 1.125 po
+Conjuro Precio de mercado | 78-79  Revivir a los muertos 6.125 po
+Adivinación 725 po. 80-83 Romper encantamiento 1.125 po
+Aliado de los planos menor.._1.200 po . 84-85  Sacralizar 6.125 po”
+Ancla dimensional 700 po 86. Símbolo de dolor 2.125 po
+Arma mágica mayor 700 po ¡87 Símbolo de sueño 2.125 po.
+Caparazón antivegetal. 700 po 91-93 Transmutar barro en roca 1.125 po,
+Caminar por el aire 700 po 94-96. Transmutar roca en-barro —1.125.poJ
+_Comandar plantas —— 700 po 97-100 Visión verdadera 1.125 po.
+Contacto herrumbroso 700 po Y Permite que un conjuro de hasta 4* nivel sea
+Controlar las. aguas. . 700 po asociado al área sacralizada o desacralizada.
+Convocar aliado natural IV 700po
+Convocar monstruo. 1Y 700 po Conjuros divinos de nivel 6
+Curar heridas críticas 700 po _d%... Conjuro Precio de mercado
+Custodia contra la muerte 700 po . 01-02 Aliado de los planos 2:400 po
+Discernir mentiras 700 po ¡03-05 Animar objetos 1.650 po
+Don de lenguas 700 po 06-08 Barrera de cuchillas 1.650 po
+Espada sagrada 700 po 09-11 Bastón de conjuro 1.650 po
+Exorcismo 700 po 12-14 Caminar con el viento 1.650 po
+Imbuir aptitud para los conjuros: 700 po 15-17  Caparazón antivida 1.650 po
+Infligir heridas críticas 700 po 18-20 Convocar aliado natural VI 1.650 po
+Indetectabilidad 700 po 21-23 Convocar monstruo YI -—1.650 po
+Inmunidad a conjuros 700. po 24 Crear muertos vivientes 1.650 po
+Libertad de movimiento 700 po 25-28  Curar.heridas.moderadas ——1.650 po
+Piedras puntiagudas 700 po en grupo il EAT
+RECAM 700.po 1-32-34_ De la muerte viviente 2.150 po
+Reencarnar 700 po. Lala muerte
+Repeler sabandijas.. 700.po; ¿35-37 Destierro 1.650 po
+Restablecimiento 800 po; 1-38-41.. Disiparmagia mayor 1.650 po
+Romper encantamiento 700. po ¡ 42-44 Encontrar la senda 1.650 po
+Sabandijas gigantes 700 po l | 45-48 Esplendor de águila 1.650 po
+Veneno 700 po! ¡49-51 Festín de los héroes 1.650 po
+Zancada arbórea 700 po! 1 52-55. Fuerza de toro en grupo 1.650 po
+MEE 56 Geas/empeño 1.650 po
+divinos de nivel 5. E E 57. Glifo custodio mayor 1.650 po
+Conjuro Precio de mercado : 58-61 Gracia felina en grupo 1.650 po
+Arma disruptora 1.125 po 62-64 — Infligir heridas moderadas 1.650 po
+Comandar.mayor 1.125 po | en grupo
+Comunión 1.625 po. (65 Interdicción 4.650 po |
+Comunión.con la naturaleza 1,125 po. 1 66-68 Madera férrea 1.650 po
+Controlar los vientos 1.125 po, |-69-71. Palabra de regreso 1.650 po
+Convocar monstruo V 1.125. po: 1 72-74 — Piedra parlante 1.650 po
+Convocar aliadonatural Y 1,125 po 75-77. Remover tierra 1.650 po
+Crecimiento animal 1.125 po 78-30  Repeler madera 1.650 po
+Curar heridas leves en grupo 1.125 po 81-84 Resistencia de oso en grupo 1.650 po
+Desacralizar 6.125 po! ES Roble guardián 1.650 po,
+Descarga flamígera 1.125 po 86-89 Sabiduría de búho en grupo 1.650'po ,
+Desplazamiento de plano — 1.125 po 1 90-92. Sanar 1.650. po!
+Disipar el bien/el mal/ 1.125 po 93-95 Semillas de fuego 1.650 po |
+el caos/la ley 96... Símbolo de miedo 2.650 po
+Dotar de consciencia 2.375 po 97 Símbolo de persuasión 6.650 po
+Escudriñamiento 1.125 po 93-100 Viajar mediante plantas 1.650 po
+Expiación 3.625 po 1 Se supone un área equivalente. a un cubo de 60'
+Infligir heridas ligeras en grupo 1.125 po Ga
+Llamar a la tormenta 1,125 po Conjuros divinos de nivel 7
+de relámpagos d% Conjuro Precio de mercado
+Marca de la justicia 1.125 po 01-05 Animar plantas 2.275 po
+Muro de espinas 1.125 po 06-10 Bastón cambiante 2.275 po
+Muro de fuego 1.125 po 11-14  Blasfemia 2.275 po
+Muro de piedra 1.125 po 15-16 _ Controlar el clima 2,275 po
+Piel pétrea 1.375 po 17-20 Convocar aliado natural VIl 2.275 po
+Plaga de insectos 1.125 po 21-25 Convocar monstruo VI! 2.275 po
+Poder de la justicia 1.125 po 26-31  Curar heridas graves en grupo 2.275 po
+Polimorfar funesto 1.125 po 32-36 Destrucción 2,275 po
+Rematar a los vivos 1.125 po 37-41  Escudriñamiento mayor 2.275 po

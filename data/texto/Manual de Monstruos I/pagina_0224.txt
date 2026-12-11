@@ -1,0 +1,97 @@
+¡Ataque base/Presa: +4/+6
+¡Ataque completo: 4 garras +6 c/c (1d4+2) o mordisco +6 c/c (1d8+3)
+¡Espacio/Alcance: 5'/5'
+¿Ataques especiales: agarrón mejorado, absorción de sangre, mirada
+paralizante
+Cualidades especiales: inmunidad al fuego, visión en la oscuridad
+hasta 60, vuelo, vulnerabilidad al frío
+Salvaciones: Fort +5, Ref +5, Vol +5
+Características: Fue 14, Des 12, Con 13, Int 3, Sab 13, Car 12
+Habilidades: Avistar +8, Esconderse +8, Escuchar +8, Moverse
+sigilosamente +8
+Dotes: Dureza, Iniciativa mejorada
+Entorno: plano Elemental del fuego
+Organización: solitario, pareja o agrupamiento (3-6)
+Valor de desafío: 5 E
+Tesoro: ninguno A
+Alineamiento: neutral (normalmente) :
+Avance: 5-6 DG (Mediano); 7-12 DG pá
+(Grande)
+Ajuste de nivel: —
+¿Esta criatura vil debe tener al menos una
+docena de garras largas y delgadas que cuelgan
+de su cuerpo bulboso y flotante. Su cabeza redonda
+es casi toda boca, y ésta es, a su vez, casi v
+toda dientes. y
+Los rastos infestan bolsas aisladas ya e
+de planos lejanos, sobre todo en Á
+el plano Elemental del fuego.
+Estas criaturas insaciables,
+flotantes sacos carnosos de
+¡dientes y garras, comen casi conti- | :
+| nuamente. k
+En el fondo, el rasto es una criatura hecha
+de ceniza y ascuas, pero disfruta de la
+Ráv ido
+sangre con un ansia que avergonzaría a la
+mayoría de bestias normales. Un rasto
+tiene una cantidad variable de entre 10 y 15 garras, aunque solamente
+puede utilizar cuatro a la vez.
+Un rasto tiene un cuerpo de casi el tamaño de un perro grande, con una
+cabeza casi tan grande como su cuerpo, y pesa aproximadamente 200 lb.
+COMBATE
+Los rastos atacan con una astucia temible y brutal. Las criaturas paralizan a tantos enemigos como pueden y, a continuación, atacan a los
+que aún se mueven. El rasto puede arañar o morder, pero no
+puede hacer ambas cosas en el mismo asalto.
+Absorción de sangre (Ex): el rasto consume la
+sangre del oponente agarrado, infligiéndole un
+daño de 1 punto de Constitución por asalto que lo
+mantenga inmovilizado.
+Agarrón mejorado (Ex): para utilizar esta aptitud,
+el rasto debe acertar con su ataque de mordisco.
+Entonces puede intentar efectuar una presa
+como acción gratuita sin provocar un ataque de
+oportunidad.
+Mirada paralizante (Sb): parálisis durante
+1d6 asaltos, 30', salvación de Fortaleza (CD 13)
+niega. La CD de la salvación utiliza el bonificador
+de Carisma.
+Vuelo (Sb): un rasto puede cesar o reanudar su vuelo como acción gratuita.
+Cualquier rasto que pierda esta aptitud caerá y sólo podrá realizar acciones
+parciales (ya sea una acción de ataque o de movimiento) cada asalto.
+o O RAVIDO
+Ajeno Mediano (extraplanario)
+Dados de golpe: 3d8+3 (16 pg)
+Iniciativa: +4
+Velocidad: 20' (4 casillas), volar 60'Vl 60' (perfecta)
+CA: 25 (+15 natural), toque 10, desprevenido 25
+Ataque base/Presa: +3/+4
+Ataque: coletazo +4 c/c (1d6+1 más energía positiva) o toque de cola +4
+toque c/c (energía positiva)
+Ataque completo: coletazo +4 c/c (1d6+1 más energía positiva) y
+garra +2 c/c (1d4 más energía positiva); o toque de cola +4 toque c/c
+(energía positiva) y toque de garra +2 toque c/c (energía positiva)
+Espacio/Alcance: 5'/5'
+Ataques especiales: animar objetos, azote de energía positiva
+Cualidades
+e especiales:
+' inmunidad al
+h » ¿7 fuego, visión
+y: 4 en la oscuridad
+' á "hasta 60”, vuelo
+- 7 Salvaciones:
+2 Características: Fue 13, Des 10,
+Habilidades: Avistar +7, Escapismo +6,
+Esconderse +6, Escuchar +7, Moverse sigilosamente
++6, Supervivencia +7, Uso de cuerdas +0 (+2 con ataduras)
+Dotes: Ataque múltiple, Iniciativa mejorada
+Entorno: plano de Energía positiva
+Organización: solitario (1 más 1 objeto animado, como mínimo)
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 4 DG (Mediano); 5-9 DG (Grande)
+Ajuste de nivel: —
+Esta criatura posee un largo cuerpo serpentiforme que se arrastra, flotando sin
+esfuerzo por el aire, y una única garra que sobresale de su parte superior, cerca
+de la cabeza.

@@ -1,0 +1,111 @@
+Pi O +
+Aparecidos por primera vez en el Manual de monstruos, los gnoll
+son humanoides salvajes que se deleitan con la crueldad y siempre están hambrientos de la carne de las criaturas inteligentes.
+Cuando los gnoll posan sus ojos en las obras de la civilización,
+sólo ven las enormes llamas y las masacres que desean infligirles.
+Yeenoghu, el príncipe demoníaco de los gnoll, vigila a sus hijos y
+muestra una sonrisa salvaje con cada atrocidad que cometen.
+BRUJO ARCANO GNOLL SEMIINFERNAL
+Esta humanoide alada con cabeza de hiena, parecida a una criatura de
+cualquier pesadilla, agita sus enormes alas membranosas a medida que
+asciende en el aire. Sus pezuñas hendidas se alzan de la tierra reseca.
+BRUJO ARCANO GNOLL SEMIINFERNAL VD 6
+Hembra Gnoll semiinfernal Bja* 4
+*Clase descrita en El arcano completo
+Ajeno Mediano (humanoide aumentado, nativo) CM
+Inic +2; Sentidos visión en la oscuridad 60”; Avistar +6, Escuchar +6
+Idiomas abisal, común, gnoll
+CA 20, toque 13, desprevenida 18 (+2 Des, +5 armadura, +2
+natural, +1 desvío)
+pg 50 (6 DG); RD 5/mágico, 1/hierro frío
+Probabilidad de fallo 20% contra ataques a distancia (custodia de
+entropía)
+Inmune veneno
+Resiste ácido, electricidad, frío, fuego 10; RC 16
+Vel 30' (6 casillas); volar 30' (regular)
+Atq base +4; Prs +8
+Opciones de ataque Disparo a quemarropa, Disparo preciso,
+castigar al bien 1/día (+6 a daño), impacto mágico
+Acciones especiales explosión sobrenatural (NL 4, toque a
+distancia +7)
+Equipo de combate pergamino de contorno borroso, pergamino de
+gracia felina, 4 pergaminos de curar heridas leves, pergamino
+de partículas rutilantes, pergamino de invisibilidad mayor
+Invocaciones conocidas (NL 4):
+Mínimas (a voluntad): custodia de entropía (como escudo de
+entropía más pasar sin dejar rastro; no puede ser rastreada
+por olfato, pero sí detectada), explosión aterradora' (criaturas
+impactadas por la explosión sobrenatural deberán superar un
+TS de Vol contra CD 15 o quedar asustadas 1 minuto), lanza
+sobrenatural? (explosión sobrenatural alcance 250”)
+1 Invocación de esencia sobrenatural
+2 Invocación de moldeado
+Aptitudes sortílegas (NL 4):
+A voluntad: detectar magia
+3/día: oscuridad
+1/día: azote sacrílego (CD 17), profanar
+Características Fue 16, Des 14, Con 18, Int 14, Sab 13, Car 16
+CE engañar objeto
+Dotes Disparo a quemarropa, Disparo preciso, Flotar
+Habilidades Averiguar intenciones +6, Avistar +6, Conocimiento
+de conjuros +7 (+9 descifrando pergaminos), Diplomacia
++7, Disfrazarse +3 (+5 actuando), Engañar +8, Esconderse
++4, Escuchar +6, Intimidar +7, Moverse sigilosamente +4,
+Saber (arcano) +4, Saber (los Planos) +4, Saber (religión) +4,
+Supervivencia +3, Usar objeto mágico +10 (+12 con pergaminos)
+Posesiones equipo de combate más camisote de mallas +1, capa
+de resistencia +1, anillo de protección +1
+Explosión sobrenatural (St): acción estándar; alcance 60” toque a
+distancia +7; 2d6 de daño. El arcano completo.
+Engañar objeto: cuando realice una prueba de Usar objeto mágico,
+un brujo arcano gnoll semiinfernal podrá elegir 10 incluso
+aunque esté distraído o amenazado. El arcano completo.
+Yeenoghu a menudo concede a los gnoll semiinfernales el poder
+de convertirse en brujos arcanos. Con una bendición tan obvia,
+los brujos arcanos semiinfernales rara vez se enfrentan a alguna
+oposición a su gobierno, y sus aptitudes ocultas se encargan de
+que tales disensiones sean breves. Los gnoll semiinfernales suelen
+engendrar descendencia infernal para reforzar sus posiciones de
+mando, y emplean su carisma e inteligencia inusuales para intimidar o manipular a sus rivales hasta convertirlos en aliados.
+El brujo (NdC: nótese que no usamos el femenino para no inducir a
+confusión con la clase de personaje “bruja”) arcano gnoll semiinfernal
+aquí descrito posee las siguientes puntuaciones de característica,
+antes de los ajustes raciales y aumentos de puntuación caracterís-
+Estrategias y tácticas
+Un brujo infernal gnoll echa a volar en cuanto empieza el combate, flotando muy por encima de sus rivales mientras emplea sus
+pergaminos de protección y mejora sobre sí mismo. Cuando esté
+listo azotará a sus rivales con su explosión sobrenatural, confiando
+en que sus resistencias, reducciones de daño y custodia de entropía lo mantengan a salvo de los conjuros o proyectiles hostiles.
+Empleará su azote sacrílego contra un grupo de enemigos heridos
+y, si es necesario, recurrirá a la oscuridad para huir.
+CLÉRIGA INFERNAL DE YEENOGHU
+Este ser con cabeza de hiena posee un pelaje más oscuro que otros de
+su especie, y sus ojos brillan como sendos carbones al rojo. Ladra una
+orden y comienza a lanzar un conjuro.
+CLÉRIGA INFERNAL DE YEENOGHU VD 4
+Hembra Gnoll infernal Clr 3
+Humanoide Mediano CM
+Inic +4; Sentidos visión en la oscuridad 60'; Avistar +8, Escuchar +8
+Idiomas gnoll
+CA 21, toque 10, desprevenida 21 (+8 armadura, +2 escudo, +1
+natural)
+Vel 20' (4 casillas)
+C/C mangual de gran calidad +8 (1d8+3)
+Atq base +3; Prs +6
+Opciones de ataque castigar al bien 1/día (+5 a daño)
+Acciones especiales lanzamiento de conjuros espontáneo
+(infligir), reprender muertos vivientes 1/día (-2, 2d6+1, 32)
+Equipo de combate poción de piel robliza (+2), 2 pergaminos de
+curar heridas leves, pergamino de escudo de la fe
+Conjuros de clérigo preparados (NL 3):
+22: arma espiritual? (+6 c/c, 1d8+1), curar heridas moderadas,
+resistencia de oso
+12: arma mágica?, causar miedo (CD 14), curar heridas leves,
+perdición (CD 14)
+O: curar heridas menores (2), detectar magia, toque de fatiga
+D: conjuro de dominio. Deidad: Yeenoghu. Dominios: Guerra, Mal
+Características Fue 17, Des 10, Con 16, Int 10, Sab 16, Car 6
+Dotes Competencia con arma marcial (mangual)*, Conjurar en
+combate, Iniciativa mejorada, Soltura con un arma (mangual)*
+Habilidades Avistar +8, Concentración +7, Escuchar +8, Saber
+(religión) +2

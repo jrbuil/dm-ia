@@ -1,0 +1,103 @@
+con éxito una prueba de presa. Esto es una acción estándar que
+no provoca ataques de oportunidad. Si el recolector de cadáveres
+empala con éxito a una criatura, esta sufre 4d8+15 puntos de
+daño y se considera que esta sujeta. Cada asalto la criatura sufre
++ 2d8 puntos de daño debido a que el movimiento del recolector
+de cadáveres causa daño adicional a la criatura empalada. La
+criatura no puede liberarse a menos que supere una prueba de
+Fuerza CD 28. Un éxito indica que la criatura se libera de la púa
+pero sufre 2d8 puntos de daño en el proceso. El fallo significa
+que la criatura sufre 4d8 puntos de daño y continúa sujeta a la
+púa. Un aliado puede intentar liberar a una criatura empalada
+con una prueba de Fuerza CD 20.
+Una vez que un recolector de cadáveres tiene a una criatura o
+criaturas empaladas sobre las púas de su espalda, ya no se considera que esté en una presa y puede atacar a otros oponentes sin
+penalización. No puede utilizar su ataque de golpetazo contra
+oponentes empalados. Las criaturas que se liberan de un recolector de cadáveres se convierten en su objetivo más inmediato y
+urgente. Normalmente persigue a esas criaturas exclusivamente,
+si tiene alguna probabilidad de capturarlas y empalarlas de
+nuevo.
+Las púas de la espalda de un recolector de cadáveres pueden
+sujetar hasta cuatro criaturas de tamaño Mediano, 16 criaturas
+Pequeñas o 64 Diminutas. Las criaturas de tamaño menor a
+Diminutos son demasiado pequeñas para ser empaladas sobre
+las púas de la espalda del recolector de cadáveres, aunque el
+recolector todavía puede infligir 4d8+15 puntos de daño a esos
+oponentes aplastándolos contra las púas de su espalda mediante
+una prueba de presa que tenga éxito una vez que los tenga apresados.
+Inmunidad a la magia (Ex): al igual que los gólem, los recolectores de cadáveres son especialmente resistentes a la magia.
+Sin embargo, esta resistencia adopta una forma ligeramente
+distinta en el recolector de cadáveres.
+Un recolector de cadáveres es inmune a cualquier conjuro
+o aptitud sortílega que permita RC. Además, los conjuros de
+3." nivel o menores que tengan como objetivo al recolector
+de cadáveres rebotan de vuelta contra su lanzador, como si el
+recolector estuviese bajo los efectos de un efecto imbatible de
+retorno de conjuros. Este efecto no puede ser dispersado o anulado, excepto contra conjuros que causen daño eléctrico (ver
+abajo). Los conjuros que causen daño de herrumbre o alteren
+la piedra penetran la inmunidad a la magia. Otros conjuros y
+efectos funcionan de manera distinta contra la criatura, como
+se describe a continuación.
+Un ataque mágico que cause daño sónico ralentiza a un
+recolector de cadáveres (como el conjuro ralentizar) durante
+3 asaltos, sin TS posible. Los conjuros sónicos de 3:* nivel o
+menores son absorbidos por el recolector y no son devueltos a
+su lanzador.
+Un ataque mágico que cause daño eléctrico se absorbe en
+lugar de rebotar. Un ataque de este tipo anula cualquier efecto de
+ralentizar sobre el recolector y cura 1d6 puntos de daño por cada
+6 puntos de daño que hubiese infligido el ataque. Si la cantidad
+de daño curado hace que el recolector de cadáveres exceda sus
+puntos de golpe normales, gana cualquier exceso como puntos
+de golpe temporales.
+Un recolector de cadáveres es afectado por ataques de herrumbre. Además, los ataques mágicos que alteren la naturaleza de la
+piedra, como transmutar roca en barro, le infligen 1dé puntos de
+daño por nivel del conjuro.
+RECOLECTOR DE CADÁVERES MAYOR
+Constructo Enorme
+Iniciativa: +3
+Velocidad: 40' (8 casillas)
+CA: 30 (natural +23, Destreza —1, tamaño —1), toque 7,
+desprevenido 30
+Ataque base/Presa: +26/+48
+Ataque: golpetazo +39 c/c (6d8+14)
+Ataque completo: 2 golpetazos +39 c/c (6d8+14)
+Frente/Alcance: 15/15
+Ataques especiales: agarrón mejorado, arma de aliento,
+empalar, pisotear 6d8+21
+Cualidades especiales: inmunidad a la magia, rasgos de
+constructo, RD 10/adamantita, visión en la oscuridad 60,
+visión en la penumbra
+Salvaciones: Fort +13, Ref +12, Vol +14
+Características: Fue 39, Des 8, Con —, Int 5,
+Habilidades: Avistar +24, Escuchar +24
+Dotes: Alerta, Arrollar mejorado, Ataque natural
+mejorado (golpetazo), Ataque poderoso, Embestida
+mejorada, Gran fortaleza, Gran hendedura, Hendedura,
+Iniciativa mejorada, Iniciativa mejorada, Reflejos
+rápidos, Romper arma mejorado, Soltura con un arma
+(golpetazo)
+Entorno: llanuras cálidas
+Organización: solitario, pareja o escuadra (3-5)
+Valor de desafío: 17
+Tesoro: estándar
+Alineamiento: normalmente legal neutral
+Avance: 36-60 DG (Enorme)
+Ajuste de nivel: -
+El recolector de cadáveres mayor, un impresionante constructo fabricado de manera más sólida que el recolector de
+cadáveres habitual, mide unos 30' de alto y pesa unas 15
+toneladas.
+Combate
+Además de las tácticas afines a todos los recolectores de cadáveres, un recolector de cadáveres mayor también puede decidir
+embestir, arrollar y pisotear a sus oponentes para separarlos y
+pulverizarlos.
+Arma de aliento (Sb): cono de 30', una vez cada 1d4 asaltos,
+gas paralizante, Reflejos CD 27 niega. La CD del TS se basa en la
+Constitución.
+Pisotear (Ex): Reflejos mitad CD 41. La CD de la salvación se
+basa en la Fuerza.
+LOS RECOLECTORES DE CADÁVERES
+EN EBERRON
+Los recolectores de cadáveres se encuentran por todas las
+tierras Enlutadas, rcorriendo lentamente todos los campos de
+batalla.

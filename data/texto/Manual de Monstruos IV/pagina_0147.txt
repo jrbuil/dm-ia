@@ -1,0 +1,110 @@
+RETOÑO DE LA PROGENIE BLANCA
+Una criatura del tamaño de un gnomo se abalanza aullando contra vosotros, hendiendo el aire con dos espadas cortas hechas de hueso. Tiene una
+boca llena de colmillos, en una cabeza parecida a la de los dragones blancos, así como gruesas escamas marfileñas que cubren todo su cuerpo.
+RETOÑO DE LA PROGENIE BLANCA vD1
+Humanoide monstruoso Pequeño (frío, sangre dracónica)
+normalmente CM
+Inic +0; Sentidos visión en la oscuridad 60”; Avistar -1, Escuchar -1
+Idiomas dracónico
+CA 13, toque 11, desprevenido 13 (+1 tamaño, +2 natural)
+Inmune frío
+Debilidades vulnerabilidad al fuego
+Vel 40' (3 casillas), VI 20" (torpe)
+A distancia dardo +3 (1d3)
+Espacio 5'; Alcance 5”
+Atq base +2; Prs -2
+Acciones especiales arma de aliento
+Características Fue 11, Des 10, Con 14, Int 4, Sab 9, Car 9
+Dotes Ataque múltiple, Combate con dos armas”?
+Habilidades Avistar -1, Equilibrio +10, Esconderse +4, Escuchar -1,
+Saltar +4, Trepar +5
+Avance por clase de personaje; Clase predilecta bárbaro; ver texto
+Posesiones 2 espadas cortas, 4 dardos
+Arma de aliento (Sb): cono de 30', una vez cada 1d4 asaltos, daño
+1d6 por frío, Reflejos CD 13 mitad.
+Habilidades: los retoños de la progenie blanca tienen un
+bonificador +5 racial a sus pruebas de Equilibrio y Trepar.
+Los retoños de la progenie blanca viven por y para la violencia.
+Deambulan formando grandes hordas, que se enfrentan con
+cualquiera que se topen.
+Estrategias y tácticas
+Los retoños de la progenie blanca emplean poca estrategia. Todos
+los miembros del grupo cargan contra su objetivo para avasallarlo.
+Algunos atacan con toscas espadas y mordiscos, mientras que los
+que no pueden llegar al combate arrojan dardos y emplean sus
+armas de aliento. Si sus ataques no pueden atravesar la armadura
+de un enemigo, recurrirán a su aliento frío; si ninguna de las
+tácticas da resultado, huirán.
+Encuentros de ejemplo
+Los retoños de la progenie blanca casi nunca están solos. La mayoría de grupos incluye al menos a seis miembros.
+Pareja (NE 2): una pareja de retoños de la progenie blanca, que
+seguramente sean los únicos supervivientes de una batalla reciente.
+NE 2: dos retoños bañados en sangre buscan a otros de los
+suyos tras una lucha a muerte contra los orcos. Transportan dos
+extremidades de orco amputadas como comida.
+Manada (NE 5): los retoños de la progenie blanca se agrupan
+en manadas de unos seis miembros, que forman partidas de
+guerra. Una manada solitaria seguramente se haya separado de
+otro grupo mayor, para atacar a un objetivo independiente.
+NE 5: seis retoños de la progenie blanca examinan el terreno
+por delante de una partida de guerra. Atacarán a cualquier cosa,
+excepto dragones cromáticos u otros engendros de Tiamat.
+Partida de guerra (NE 7-9): una partida de guerra incluye
+entre dos y cuatro manadas. Las partidas de guerra se separan
+de la horda principal, ya sea por orden de algún líder inteligente
+poderoso, o porque los demás retoños estén enfrascados en alguna
+otra actividad, como la puesta de huevos.
+NE 8: doce retoños de la progenie blanca atacan una villa, cargando contra las casas de la periferia en plena noche invernal.
+Han sido enviados para poner a prueba las defensas del lugar por
+un incursor de la progenie negra (consulta la página 151), que
+contempla el combate desde un lugar cercano.
+Horda (NE 10-18): mayores que las partidas de guerra, las
+hordas contienen hasta 150 miembros, todos ellos combatientes.
+Un bárbaro retoño puede ejercer cierto control sobre el grupo,
+pero tampoco es que sea el líder indiscutible.
+NE 11: de las montañas descienden 32 retoños de la progenie
+blanca, liderados por un retoño bárbaro de nivel 5. En su huída
+de los gigantes de la escarcha que atacaron su tribu, destruirán
+cualquier cosa que se cruce en su camino.
+Ecología
+Los retoños de la progenie blanca subsisten como cazadores
+nómadas, en hordas que se mueven como un solo ser. Cuando
+avistan alguna presa, la horda se divide en manadas y partidas de
+guerra. Se aproximarán a su objetivo desde diversos puntos, para
+después cargar a lo loco y matar a tantos como puedan. Dado que
+los retoños no son muy buenos con el sigilo, tales ataques rara
+vez atrapan a todo el grupo de presas. Así pues, cumplen el papel
+de depredadores naturales: las presas más rápidas y saludables
+sobreviven para propagar sus genes.
+Una horda nunca se queda en el mismo sitio mucho tiempo.
+Los retoños abandonarán las regiones que hayan despoblado de
+presas aceptables, o aquellas de las que los expulsen sus habitantes.
+CONOCIMIENTO SOBRE LOS RETONOS
+DE LA PROGENIE BLANCA
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los retoños de la progenie blanca. Cuando un
+personaje realice una prueba con éxito descubrirá estos datos, incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (Naturaleza)
+CD Resultado
+n Esta criatura es un retoño de la progenie blanca, un
+humanoide monstruoso relacionado con los dragones
+blancos. Este resultado revela todos sus rasgos de
+humanoide monstruoso.
+16 Los retoños de la progenie blanca son inmunes al frío y
+vulnerables al fuego. Pueden expulsar conos de frío
+por sus bocas.
+21 Los retoños de la progenie blanca son muy comunes en las
+regiones frías. Viajan en grandes hordas y atacan en masa.
+26 Los retoños de la progenie blanca son nómadas, pero
+se mueven con muy poca planificación. Abandonan las
+tierras a las que hayan despoblado de presas, o cuando
+los expulsen otras criaturas.
+Saber (religión)
+CD Resultado
+11 Los retoños de la progenie blanca forman parte de la
+progenie de Tiamat.
+16  Losretoños de la progenie blanca adoran a Tiamat y en
+sus ejércitos cumplen el papel de tropas de primera
+línea prescindibles.

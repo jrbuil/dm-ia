@@ -1,0 +1,100 @@
+pierde un DG (como cuando pierde un nivel), pierde 1 punto de
+golpe permanentemente.
+Especial: un guerrero puede seleccionar Dureza mejorada
+como una de sus dotes adicionales de guerrero.
+FABRICAR CONSTRUCTO
+[CREACIÓN DE OBJETOS]
+La criatura puede fabricar gólem y demás autómatas mágicos que
+obedecen sus órdenes.
+Prerrequisitos: Fabricar armas y armaduras mágicas, Fabricar objeto maravilloso.
+Beneficio: una criatura con esta dote puede fabricar cualquier
+constructo cuyos prerrequisitos reúna. Encantar un constructo
+requiere un día por cada 1.000 po de su precio de mercado. Para
+encantar un constructo, un lanzador del conjuros debe gastar
+1/25 del precio de mercado en PX y utilizar materias primas que
+cuestan la mitad de su precio.
+Una criatura que posea esta dote puede reparar constructos
+que hayan sufrido daño. La criatura puede reparar en un día de
+trabajo hasta 20 puntos de daño gastando 50 po por punto de
+daño reparado.
+Un constructo recién creado tienen los pg promedio de sus
+GOLPE DEMOLEDOR
+La criatura puede descargar golpes que hagan que sus oponentes
+más pequeños salgan volando como bolos.
+Prerrequisitos: Fue 25, Ataque poderoso, Embestida mejorada, tamaño Grande o mayor.
+Beneficios: como acción estándar, la criatura puede restar -4
+de su tirada de ataque cuerpo a cuerpo y descargar un golpe demoledor. Si la criatura golpea a un oponente corporal más pequeño
+que ella misma con un golpe demoledor, su contrincante deberá
+tener éxito en un TS de Reflejos (CD = daño infligido) o saldrá
+volando 10' en una dirección a elección de la criatura atacante y
+quedará abatido. La criatura atacante solamente puede empujar
+a su oponente en línea recta y, como consecuencia de un golpe,
+el oponente no puede moverse más cerca de la criatura atacante
+de la casilla donde se encontraba al principio. Si un obstáculo
+impide la finalización del movimiento del oponente que ha
+salido volando, tanto el obstáculo como el oponente sufrirán
+1d6 puntos de daño y éste se detendrá en el espacio adyacente al
+obstáculo.
+' SAA
+ACCION RAUDA
+El Manual de miniaturas introduce el concepto de un nuevo tipo de
+acción: la acción rauda. Este concepto de juego no está limitado solamente al juego de miniaturas y puede ser utilizado en el juego normal
+D8.D. La dote Apresurar aptitud sortílega en el Manual de monstruos
+III y algunas dotes, conjuros y objetos en futuros suplementos de
+Dunceons € Dracons utilizarán este concepto. A continuación aparece
+una descripción de cómo funciona.
+Acción rauda: una acción rauda consume una cantidad muy
+pequeña de tiempo, pero representa un gasto mayor de esfuerzo y
+energía que una acción gratuita. Puedes realizar una acción rauda
+por turno sin que afecte a tu capacidad de realizar otras acciones.
+En este aspecto, una acción rauda es igual que una acción gratuita.
+POTENCIAR APTITUD SORTÍLEGA
+La criatura puede utilizar una aptitud sortílega con un efecto
+mayor de lo normal.
+Prerrequisito: aptitud sortílega a 62 nivel de lanzador o
+mayor.
+Beneficio: escoge una de las aptitudes sortílegas de la criatura teniendo en cuenta las restricciones que se comentan más
+adelante. La criatura puede utilizar esa aptitud como una aptitud
+sortílega potenciada tres veces al día (o menos, si sólo puede
+usarse una o dos veces al día).
+Cuando una criatura utiliza una aptitud sortílega potenciada,
+todos los efectos numéricos variables de la aptitud se incrementan en 1/2. Una aptitud sortílega potenciada inflige la mitad
+más de daño, cura la mitad más de puntos de golpe, afecta a la
+mitad más de objetivos y hace lo mismo con todos los factores
+apropiados. Por ejemplo, la actitud potenciada de proyectil mágico
+de una saga marina inflige 1 1/2 veces el daño normal (tira 1d4+1
+y multiplica el resultado por 1 1/2 para cada proyectil). Los TS y
+las tiradas enfrentadas (como las que se hacen cuando un personaje lanza un disipar magia) no resultan afectadas. Las aptitudes
+sortílegas sin variables aleatorias no se ven afectadas.
+La criatura solamente puede seleccionar una aptitud sortílega
+que duplique un conjuro con un nivel menor o igual a la mitad.
+de su nivel de lanzador de conjuros -2 (redondeando hacia abajo).
+Para un resumen, consulta la tabla que figura en la descripción
+de la dote Apresurar aptitud sortílega. Por ejemplo, una criatura
+que utilice sus aptitudes sortílegas como un lanzador de 13nivel
+sólo puede potenciar aptitudes sortílegas que dupliquen conjuros
+de 4% nivel o inferior.
+Especial: esta dote puede elegirse varias veces, pero cada vez
+que la criatura la escoja debe aplicarse a otra de sus aptitudes
+sortílegas.
+SOLTURA CON UNA APTITUD
+Elige uno de tus ataques especiales para que se convierta en más
+potente de lo normal.
+Prerrequisito: ataque especial.
+Beneficios: suma +2 a la CD de todos los TS contra el ataque
+especial con el que tienes soltura.
+Especial: una criatura puede obtener esta dote varias veces,
+pero sus efectos no se apilan, sino que cada vez que le escoge se
+aplica a un ataque especial diferente.
+Sin embargo, solamente puedes realizar una sola acción rauda por
+turno, sin importar el resto de acciones que realices. Puedes realizar
+una acción rauda cada vez que se te permite realizar una acción gratuita. Las acciones raudas normalmente están relacionadas con el
+lanzamiento de conjuros o la activación de objetos mágicos; muchos
+personajes (especialmente aquellos que no lanzan conjuros) nunca
+tienen la oportunidad de realizar una acción rauda.
+Lanzar un conjuro apresurado es una acción rauda (en lugar de una
+acción gratuita, como se indica en la descripción de la dote Apresurar
+conjuro en el Manual del jugador). Asimismo, utilizar una aptitud
+sortílega apresurada es una acción rauda.
+Lanzar un conjuro o utilizar una aptitud sortílega con un tiempo de
+lanzamiento de 1 acción rauda no provoca ataques de oportunidad.

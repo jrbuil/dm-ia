@@ -1,0 +1,90 @@
+d Cervidal
+Ajeno Mediano (bueno)
+Dados de golpe: 448926 pg)
+> Iniciativa: +3
+sl Velocidad: 50
+, CA: 19 (+3 Des, +2 armadura de cuero, +4 natural),
+. desprevenido 16
+a Ataques: 2 golpetazos +8 0/0 y topetazo +6c/0
+a Daño: golpetazo 1d6+4, toperazo 1d342
+E Frente/Alcance: SXS/8
+o Ataques especiales: — carga, aptitudes sortilegas
+] Cualidades espec.: rasgos de ajeno, rasgos de celestial, poderes de
+ds Salvaciones: Fort +6, Ref +7, Vol 47
+Caracteristicas: Fue 18, Des 17, Con 15, Int 12, Sab 17, Car 16
+Habilidades: Concentración +8, Conocimiento de conjuros
+Equilibrio +9, Intimidar +9, Saltar +19, Sanar 4
+Ñ Dotes: Ataque múltiple, Ataque poderoso
+dl Terreno/Clima: Eliseo o bosque/cualquiera
+P— Organización: solitario, pareja, o equipo (3-5)
+E Valor de desafío: 3
+a Tesoro: ninguno
+E Alineamiento: neutral bueno 1 normalmente J
+LO Avance: 5-12 DG (Mediano)
+Combate
+> Los cuernos del cervidal son su arma preferida. Suele empezar el
+mo combate cargando; después usa sus ataques de golpetazo y topeqa tazo pata ganar ventaja en el cuerpo a cuerpo.
+18 Carga (Ex): el cervidal puede bajar la cabeza y cargar contra un
+La oponente, golpeándole con sus lerales cuernos. Además de los beab neficios y Mesgos normales de una carga, esta táctica permite al
+cervidal efectuar un solo ataque de topetazo, que inflige 1d8+6
+puntos de dano.
+Aptitudes sortílegas: a voluntad: hendecir, orden imperiosa, de-
+5% lectar veneno, luz; 1/día: inmovilizar persona, proyectil mágico, sugessd tión. Nivel 97 de lanzador; salvación CD 13 + nivel del conjuro.
+57 Poderes de los cuernos (Sb): un cervidal puede producir varios
+5 efectos con el contacto de sus cuernos: Éstos pueden negar cual
+. quie veneno O enfermedad (como los conjuros neubmilizar veneno y
+uilarenfermedad) en la criatura que tocan, disipar una ilusión (como
+unconjuro dirigido de disipar magia, excepto porque afecta sóloa  (
+ca bs conjuros de la escuela de Husión y tiene éxito automáticamen
+Al tel, o exorcizar (como un conjuro de exorcismo) a una criatura con-
+Mi tocada, conjurada o extraplanaria. Cada uno de estos poderes puede
+to usarse a voluntad como acción estándar. Excepto en lo que se indi-
+JS da, todas estas aptitudes funcionan como los conjuros corresponlientes. Nivel 207 de lanzador; salvación ED 13 + nivel del conjuro.
+zh Habilidades: debido a sus poderosas piernas, los cervidales
+mE reciben un bonificador racial de +8 en las pruebas de Saltar.
+LUPINAL
+Como su nombre indica, los lupinales son criaturas mitad huma-
+Lupinal
+Ajeno Mediano (bueno)
+toque 13, 20 (+5 Des, +2 armadura de cuero, +3 natural),
+toque 15, desprevenido 15
+2 garras +14 c/c y mordisco +9 e
+garra 14. 6, mordisco 1d6+3
+55H EEN
+aura de miedo, agarrón mejorado, aptitudes
+sortilegas, derribo
+los cuernos FaspiOs de ajeno, Cáasgos de celestial, esquivar
+proyectiles, RD 20/+2, olfato
+47, Avistar +17, Concentración +12,
+mpatía animal +13,
+8 Equilibrio +16, Esconderse +16, Escuchar +17,
+Moverse sigilosamente +16, Trepar
+Alerta, Ataque poderoso, Rastrear
+Eliseo o bosque, llanura o colina/cualquiera
+solitario, pareja, o manada
+ninguno
+neutral bueno (normalmente
+9-24 DG (Mediano
+no, mitad lobo. Están constantemente al acecho de intrusiones
+malignas en su territorio, ya sea en el Eliseo o en una parte del
+plano Material que hayan hecho suya. Los lupinales son más pro
+pensos que los cervidales a construir sus hogares fuera del Eliseo
+y ayudara otros seres a rechazar incursiones malignas.
+Quizás a causa de su sociedad, basada en la manada, los lupinales san más legales que otros nativos del Eliseo. Cuando actúan
+en grupo, lo hacen en estrecha colaboración y perfecta armonia
+Ni s1q
+de sus aliados (o incluso más cerca, vía excursión etérea).
+viera los lupinales solitarios suelen estar a más de una hora
+A primera vista, se puede confundiral lupinal con un hombre lobo, con su largo hocico, su pelaje y sus patas caninas, flexionadas hacia atrás. Pero, mientras que los hombres lobo son salvajes y anima
+lescos, los lupinales son inteligentes, majestuosos y desenvueltos
+Sin embargo, son rápidos en enfadarse, y feroces si se les provoca.
+-Oombate
+Los lupinales están excepcionalmente dotados para el combate
+Usan tácticas de manada como rodear asus oponentes, perseguir
+a $us enemigos, y la acción de prestar ayuda) con gran habilidad.
+También suelen emboscar, engañar y perder a sus enemigos
+Aura de miedo (Ex): cuando un lupin aúlla, toda las criatu
+ras situadas hasta a 600' (excepto otros celestiales) que puedan
+oirlo deberán hacer un tiro de salvación de Voluntad (CD 16). Si
+fallan, las criaturas con 7 DG o menos huirán despavoridas durante 4dé asaltos. Las que tengan 8 DG o más quedarán estremecidas durante 4dé asaltos. El éxito niega el efecto. Una vez que
+una criatura ha sido afectada por esta aptitud, o ha tenido éxito en

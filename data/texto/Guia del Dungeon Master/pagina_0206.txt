@@ -1,0 +1,102 @@
+Montura (jinete Mediano) Fue ¿Vuela? Carga
+Camello 18 No 900 lb.
+Caballo de guerra pesado 1 No_————20lb.
+Caballo de guerra ligero 16 No 690 Ib.
+Caballo de guerra celestial pesado 18 No 900 lb. 2
+Caballo de guerra infernal ligero 16 No 690 lb. ,
+¡Lobo terrible E: 25 No 2.400 lb.
+(regular) M1
+¡Araña monstruosa Grande 13 No 600 Ib,
+¡Tiburón Grande? 17 No 520 lb.
+Jabalí terrible 27 No 3.120 lb.
+Glotón terrible z > 22 No 1.560 Ib.
+Águila gigante 18 80' 200 lb,
+| (regular)
+A a (regular) Eo Y
+(regular) j
+Rinoceronte 26 No 2.760 lb.
+León marino? 19 No 700 lb.
+León terrible 25 No 2.400 lb.
+(regular)
+Las expresiones de la columna se refieren al nivel actual del paladín, en com-
+¡paración al nivel en que un tipo de montura en particular se hace disponible,
+¡Por ejemplo, el jabalí terrible puede escogerse como montura cuando un pala-
+¡dín llega a7' nivel, con lo cual, la información que hay enla línea de “Nivel a ni-
+¡vel +2", se aplica a dicha montura cuando el paladín es de nivel Z;, 8"y 9:. Cuan-
+¡do pase a ser de 107 nivel, se aplicará la información de la línea siguiente.
+Nivel del paladín según DG Ajuste de Ajuste de
+dispon, de la montura adicionales armadura natural Fue Int
+Nivel +10 o superior +8 +10 +4 Sud
+Otro ejemplo: un paladín mediano de 15. nivel tiene un lagarto gigante como montura. En la tabla de monturas para jinetes Pequeños, descubrimos que el lagarto gigante está disponible a partir de 6 nivel, con lo
+cual, según la tabla anterior, el paladín tendrá que tener nivel +9, En esa
+línea de la tabla, te das cuenta de que un lagarto gigante que sirva como
+¿montura.a un paladín de 15; nivel, tiene las siguientes características: +6
+¿DG, armadura natural +8, ajuste de Fuerza de +2 e Int 8.
+¡Las monturas de paladín poseen otras aptitudes especiales, aparte de
+¡las mencionadas en la tabla anterior. Para más detalles, consulta “La montura del paladín', en el Manual del jugador.
+Cómo entrenar a una montura inusual
+En el Manual del jugador se habla de cómo entrenar animales en la descripción de la habilidad Trato con animales, Allí se dice que las bestias mágicas
+con una Inteligencia de 1 ó 2 también pueden ser entrenadas mediante esta
+habilidad. Puedes decidir si la habilidad también se aplica a otras criaturas de
+inteligencia similar. VESES A A
+En otros casos, como con las sabandijas, tendrás que realizar preparativos
+¡especiales, si permites que las criaturas sean empleadas como monturas, Es
+pposible que decidas que los trasgos crían y.entrenan un tipo. especial de arañas monstruosas, capaces de actuar como monturas, o quizás te inventes un
+lobjeto mágico que permite a las sabandijas servir de montura mientras lo
+¡llevan puesto. También es posible que decretes que todas las sabandijas de :
+monta han de ser infernales (a tus jugadores puede darles escalofríos la idea |
+de sabandijas celestiales).
+Montura (jinete Pequeño) Fue ¿Vuela? Carga
+Araña monstruosa Mediana n — 115 lb.
+Perro de monta 15 — 300 lb.
+¿Jiburón, Mediano? c1ñ5S 13 — 150]b.
+¡Poni de guerra 15 — 300 Ib.
+¡Perro de monta infernal 15 — 300 lb.
+Poni de guerra celestial 15 2 300 lb.
+Murciélago terrible 17 40' 172.1b.
+4 (buena)
+¡Tejón terrible 14 — 262 lb.
+Comadreja terrible 14 = 262 lb,
+Lagarto Gigante 17 = 390 lb.
+Y Una criatura capaz de volar, así como de moverse por el suelo, utiliza la
+capacidad de carga de la primera línea si está volando,.y si.no..la de la
+segunda línea.
+2 Sólo personajes acuáticos.
+Tradicionalmente, los unicornios sólo permiten que los monten mujeres
+humanas o elfas.
+Fue: la puntuación típica de Fuerza que posee la criatura, según el Manual de
+monstruos. Las criaturas con un tamaño superior (Grande, Enorme o
+gargantuesco) tienen puntuaciones de Fuerza más elevadas y, por
+consiguiente, una capacidad de carga mayor. ds
+¿Vuela?: la velocidad de vuelo de la criatura, en caso de que pueda volar.
+Carga: el peso de la carga más pesada que es capaz de transportar la
+montura (el límite de la carga ligera para las. monturas voladoras,.o la
+carga máxima —el límite de la carga pesada- para las que no vuelan).
+MONTURAS INTELIGENTES
+Las monturas con una puntuación de inteligencia de 5 o superior se parecen
+más a los PN]Js que a las monturas tradicionales. Debido a ello, los personajes |
+deben realizar pruebas de Diplomacia para negociar con estas criaturas lo que ;
+están dispuesta a hacer y lo que no (consulta Cómo influenciar en la actitud :
+de los PNJS, en el Manual del jugador). Cuando la montura y el personaje lleguen a un acuerdo, aún tendrán que realizar un entrenamiento juntos, El
+tiempo de este entrenamiento es igual al que se estipula en la habilidad de
+Trato con animales. Una montura inteligente puede exigir unos cuidados especiales, como un empleado que se dedique exclusivamente a ella, una alimentación especial, e incluso una parte de los tesoros que consiga el grupo.
+LIDERAZGO Y MONTURAS
+Los personajes astutos pueden intentar utilizar la dote Liderazgo para atraer a
+un allegado que pueda servir como montura. Esta dote no permite atraer a una
+montura cuya Inteligencia sea inferior a 4. Si el personaje cuenta ya con una
+montura especial, un familiar o un compañero animal, sufrirá un penalizador
+de—2 en su puntuación de Liderazgo. La tabla que aparece en la sección de Allegados especiales (página 199) incluye algunas criaturas que también pueden
+funcionar como montura; utilízala como pauta si quiere añadir más ejemplos,
+__ COMPAÑEROS ANIMALES
+Los druidas pueden comenzar a jugar con compañeros animales, similares a los allegados, y los exploradores pueden adquirirlos más adelante.
+Usa las siguientes reglas generales para saber qué hacer en situaciones que
+pueden llegar a darse cuando los personajes tienen compañeros animales.
+Aunque las descripciones de las clases del Manual del jugador mencionan qué animales están disponibles como compañeros, se supone que el |
+personaje pasa la mayoría del tiempo en la zona natal de las criaturas y las |
+trata bien, Si gran parte de su tiempo transcurre en el mar, en ciudades o en |
+lugares de cualquier otro tipo, donde los animales no se encuentren cómo- |
+¿dos, cabe la posibilidad de que las criaturas se marchen. Ten presente que |
+manteniéndose leales si ser amigos del personaje les. exige un alto precio.
+El animal sigue siendo un animal. No es una bestia mágica como un familiar o la montura del paladín. Aunque pueda haber aprendido ciertos
+| trucos, no es más inteligente que cualquier otro animal de su especie y
+mantiene todos sus instintos animales. Al contrario que los allegados y se-

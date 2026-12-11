@@ -1,0 +1,109 @@
+SIRVIENTE DE LA COLMENA
+DEMONIACA
+Una criatura insectoide quitinosa y astada, del tamaño aproximado
+de un perro, revolotea en vuestra dirección con sus alas rojizas translúcidas. Con una mueca revela una boca llena de dientes lobunos y se
+lanza a por vosotros con unas garras inquietantemente parecidas a
+manos humanas.
+SIRVIENTE DE LA COLMENA DEMONÍACA VD 2
+Ajeno Pequeño (extraplanario, maligno) siempre NM
+Inic +6; Sentidos visión en la oscuridad 60'; Avistar +7,
+Escuchar +7
+Idiomas —
+CA 15, toque 13, desprevenido 13 (+1 tamaño, +2 Des, +2 natural)
+inmune sonido
+Vel 40' (3 casillas), VI 40" (buena)
+C/C 2 garras +4 cada una (1d4) y mordisco +2 (1d4)
+Espacio 5'; Alcance 5'
+Atq base +3; Prs -1
+Opciones de ataque golpe alineado (maligno), agitación frenética
+Características Fue 11, Des 15, Con 14, Int 2, Sab 13, Car 1
+CE mente colectiva
+Dotes Ataque múltiple, Iniciativa mejorada
+Habilidades Avistar +7, Esconderse +9, Escuchar +7, Moverse
+sigilosamente +5, Saltar +4, Trepar +6
+Avance —
+Agitación frenética (Ex): cuando una reina de la colmena
+demoníaca sufra daño, todos los sirvientes de la colmena
+se agitarán con nerviosa energía. Cuando la reina quede
+reducida a -1 pg o menos, los sirvientes entrarán en un estado
+de agitación frenética. Cada sirviente obtendrá un bonificador
++2 de premura a sus tiradas de ataque y daño, y un ataque
+de garra adicional con su bonificador de ataque más alto
+CONOCIMIENTO SOBRE LAS COLMENAS
+DEMONIACAS
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre las colmenas demoníacas. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+13 Las colmenas demoníacas son colonias de ajenos
+insectoides malignos. Este resultado revela todos sus
+rasgos de ajeno.
+18  Trestipos de criatura forman una colmena demoníaca:
+los demoncillos que forman enjambres, sirvientes
+machos que cazan para el grupo y la reina.
+23  Lossirvientes son las “abejas obreras” de la colmena y
+entran en un estado de frenesí si su reina resulta
+herida o llega a morir. Los enjambres de demoncillos
+emiten un zumbido insoportable que dificulta mucho
+enfrentarse a ellos.
+28 La reina es muy protectora con sus demoncillos y
+emitirá un devastador aullido cuando alguno de sus
+enjambres sea destruido. Los demás miembros de la
+colmena son inmunes a este u otros efectos sónicos.
+agitación durará el resto del encuentro, tras lo cual los
+sirvientes quedarán fatigados durante 10 minutos.
+Mente colectiva (Ex): como los enjambres de demoncillos.
+Los sirvientes de la colmena demoníaca son los obreros y cazadores del grupo. Atacarán a casi cualquier criatura que encuentren,
+y la matarán sin importar su hambre o las necesidades de la
+colmena.
+Estrategias y tácticas
+Como proveedores de la colmena, los sirvientes matan a otras
+criaturas y llevan sus cuerpos de vuelta para que la reina y los
+demoncillos se alimenten. Atacarán a cualquiera que entre en su
+colmena y a cualquier criatura mayor que Minúscula con la que
+se topen mientras forrajean. En combate, los sirvientes prefieren
+avasallar en grupo a un enemigo antes de ir a por el siguiente, a
+menos que haya elementos hostiles amenazando a su reina. En
+tal caso, dividirán sus fuerzas para bloquear el acceso a la reina y
+atacar a quienes se les acerquen.
+ENCUENTROS DE EJEMPLO
+Una colmena demoníaca puede dar pie a encuentros interesantes
+que formen el pilar de una aventura corta. Todos los miembros
+de la colmena deberían estar tan juntos como sea posible, ya que
+rara vez se alejan mucho de su reína. Las aptitudes de la reina,
+sirvientes y demoncillos también se complementan entre sí a la
+perfección. Como resultado, la dificultad de un encuentro con una
+de estas colmenas dependerá en buena medida de las decisiones
+tácticas hechas por los PJs. Desde la perspectiva de los personajes,
+un acercamiento óptimo sería derrotar primero a los sirvientes,
+luego a la reina y por último a los enjambres de demoncillos. De
+esta forma, los monstruos supervivientes no se beneficiarían de
+las aptitudes de los demás.
+Los PJs podrían encontrarse con sirvientes de la colmena
+en misión de caza, solos o en grupos reducidos, para después
+encontrarse con más sirvientes y demoncillos a la entrada de
+la colmena. Las reinas siempre conservan un puñado de sirvientes y enjambres cerca de ellas, en las cámaras de puesta
+e incubación de la colmena. En algunas circunstancias sería
+posible encontrarse con una reina acompañada por guardaespaldas sirvientes y demoncillos, si la colmena está en proceso
+de desplazarse de una guarida que haya quedado inhabitable a
+otro lugar más propicio.
+Escuadrilla de caza (NE 6): cuatro sirvientes de la colmena
+demoníaca vuelan por el bosque, acosando a una pequeña
+manada de ciervos. Cuando las criaturas avisten a los PJs, se
+desviarán para atacarlos. Si los personajes se quedan en la zona
+tras el combate, una nueva escuadrilla de caza aparecerá en breve,
+alertada gracias a la aptitud de mente colectiva de los sirvientes
+muertos.
+Guardías en la entrada (NE 7): dos enjambres de demoncillos revolotean en la entrada a uma colmena demoníaca,
+atentos ante el regreso de una escuadrilla de caza con sus
+presas. También hay dos sirvientes montando guardia, y otros
+dos se acercan al lugar con su víctima del día: un mediano
+moribundo.
+La reina y su corte (NE 9): la reina yace en la cámara de
+incubación de la colmena, protegida por cinco sirvientes y
+con la compañía de tres enjambres de demoncillos. Cuando la
+reina o sus sirvientes detecten alguna amenaza, los enjambres
+se lanzarán contra el enemigo y los sirvientes se encargarán de
+proteger a la reina frente a cualquiera que intente atacarla.

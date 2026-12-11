@@ -1,0 +1,93 @@
+TasLa 4—1: ARMAS
+Armas exóticas Precio  Daño(P)  Daño(M)
+Armas cuerpo a cuerpo ligeras
+Daga desgarradora 35 po 1d3 1d4
+Espada corta de hoja ancha 75po 1d4 1d6
+Armas cuerpo a cuerpo a una mano
+Estoque filorrápido 75 po 1d4 1d6
+Armas cuerpo a cuerpo a dos manos
+Hacha larga 35 po 1d10 1d12
+Bastón largo 15po  1d4/Id4  1d6/1d6
+1 El peso indicado es para armas Medianas. Un arma Pequeña pesa
+que las normales, pero permiten a aquellos diestros en su
+manejo infligir más daño con un ataque bien emplazado.
+Si tienes 5 0 más rangos en Juego de manos y usas una daga
+barbada, obtienes un bonificador de +2 a las tiradas de daño
+de cualquier ataque furtivo con éxito realizado con el arma
+al retorcerse dentro la herida. Este bonificador también se
+aplica (y porlottanto se dobla) alos golpes críticos que tengan
+éxito con el arma.
+Los personajes competentes con
+la daga barbada pueden tratarla
+como si fuera una daga a efectos de
+E aplicar cualquiera de las siguientes
+É — dotes: Crítico mejorado, Especializa-
+S ción en arma, Especialización mayor
+E en arma, Soltura con un arma y
+ES Soltura mayor con un arma.
+$ Espada corta de hoja ancha:
+3 una espada corta de hoja ancha tiene
+una cuchilla y una guarnición más anchas que las
+normales. Esta característica las hace más difíciles
+de esgrimir en combate, pero el diseño permite a
+aquellos diestros en su manejo defenderse mejor
+cuando combaten con cautela.
+Si eres competente con la espada corta de hoja ancha y
+combates a la defensiva o utilizas la maniobra de combate
+de defensa total, ganas un bonificador de esquiva de +2 a la
+CA durante el resto del asalto además de los bonificadores a
+la CA habituales proporcionados por esta maniobra (+2 por
+combatir a la defensiva o +4 por defensa total). Este bonificador también se aplica si eres competente con el arma, tienes
+XÓTICAS DEL COMBATIENTE COMPLETO
+En el Combatiente completo se presentaban varias armas exóticas que
+podían ofrecer ventajas si se les permitía a aquellos especializados en
+el manejo de armas similares aplicar el beneficio de ciertas dotes (en
+concreto, Crítico mejorado, Especialización en arma, Especialización
+mayor en arma, Soltura con un arma y Soltura mayor con un arma)
+también a éstas. Igual que la daga barbada en este libro es lo suficientemente similar a la daga corno para permitir a un personaje tratarla
+comosi fuera una de éstas a efectos de aplicar diversas dotes, considera
+la posibilidad de ampliar este beneficio a las siguientes armas:
+ARMAS
+Crítico Incremento de distancia Peso" Tipo
+19-20/x2 =- Tb Perforante
+3 = 15 lb Cortante
+x2 = 6lb Contundente
+la mitad de esto, y una Grande el doble.
+la dote Peris
+ataque para sumarlos a la CA durante el asalto. Debido asu
+beneficio cuando se combate a la defensiva, la espada corta
+ía en combate y te restas al menos 2 puntos atu
+de hoja ancha es un arma popular para utilizar en la mano
+torpe.
+Los personajes competentes con la espada corta de hoja
+ancha pueden tratarla como si fuera una espada corta a efectos
+de aplicar cualquiera de las siguientes dotes: Crítico mejorado,
+Especialización en arma, Especialización mayor en arma,
+Soltura con un arma y Soltura mayor con un arma.
+Estoque filorrápido: los estoques filorré:
+pido son más largos y estrechos que los
+normales, con hojas especialmente
+ahusadas y pomos cuidadosamente
+equilibrados. El diseño hace que sea
+más difícil de esgrimir de manera adecuada que un estoque normal, pero
+permite a aquellos diestros en su
+manejo desarmar a oponentescon.
+más facilidad y fintar de manera
+más eficaz en combate. La mayoría
+de estos estoques son de al menos!
+gran calidad.
+Si eres competente con el estoque
+filorrápido, obtienes un bonificador
+de +2a las tiradas de ataque enfrentadas
+realizadas para desarmar a un enemigo (incluyendo la quese
+efectúa para evitar ser desarmado en caso de fallar el intento).
+También ganas un bonificador de circunstancia de +2 las
+pruebas de Engañar llevadas a cabo para fintar en combat,
+Arma Trata como
+Boleadoras armadas Boleadoras
+Gran arco Arco largo
+Gran cerbatana Cerbatana
+Gran lanza Lanza larga
+Hacha de asta pesada Alabarda
+Maza de guerra Maza pesada
+Pico terrible Pico pesado

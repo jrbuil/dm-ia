@@ -1,0 +1,71 @@
+Valores de desafío: cría 2; muy joven 3; joven 4; juvenil 7; joven adulto
+10; adulto 12; adulto maduro 15; viejo 17; muy viejo 18; venerable 20;
+sierpe 21; gran sierpe 23.
+Tesoro: triple estándar.
+“Alineamiento: legal maligno (siempre).
+“Avance: cría 6-7 DG; muy joven 9-10 DG; joven 12-13 DG; juvenil 15-16
+DG; joven adulto 18-19 DG; adulto 21-22 DG; adulto maduro 24-25
+DG; viejo 27-28 DG; muy viejo 30-31 DG; venerable 33-34 DG; sierpe
+Ajuste de nivel: cría +5; muy joven +5; joven +5, juvenil +6, OtTOS - 0
+'Una cresta que alcanza su altura máxima detrás de la cabeza comienza justo
+«detrás de sus ojos, recorriendo todo su cuerpo. El olor a cloro impregna al dragón,
+cuyas escamas resplandecen con un intenso fulgor esmeralda.
+Las escamas de una cría de dragón verde son delgadas, muy pequeñas y
+de una tonalidad verdosa tan intensa que casi parecen negras. A medida que
+DRAGONES VERDES POR EDADES
+Tamaño DG (pg) Fue Des Con Int Sab Car
+APTITUDES DE LOS DRAGONES VERDES POR EDAD
+Edad Velocidad Iniciativa CA
+A toque 11, desprev
+desprevenido 17
+desprevenido 20
+toque 9, despreve
+toque 9, desprev:
+toque 8, despreve
+toque 8, desprev
+7 toque 8, despreve
+toque 8, desprev:
+toque 6, despreve
+toque 6, despre,
+toque 6, despreve
+envejece, las escamas crecen y se aclaran, adoptando tonos verdes (como el
+oliva o el esmeralda) que le ayudan a fundirse con el entorno del bosque.
+Los dragones verdes se guarecen en los bosques; cuanto mayores y
+más antiguos sean los árboles, mejor para ellos. Prefieren las cuevas de los
+precipicios y las laderas, y se les puede detectar por su fuerte olor a cloro.
+Aunque se sabe que han llegado a comer prácticamente cualquier cosa
+(incluyendo arbustos y árboles pequeños cuando tienen mucha hambre)
+su alimento preferido son los elfos y duendes.
+ombate
+Los dragones verdes inician el combate con escasa o ninguna provocación, lanzándose contra criaturas de cualquier tamaño. Si la víctima resulta interesante o
+parece muy poderosa, el dragón la acechará para determinar el mejor momento
+para golpear y la táctica más apropiada a utilizar. Si la víctima parece débil, el
+dragón no tardará en demostrar su presencia, ya que disfruta proyocando el
+terror. Algunas veces, el dragón opta por controlar a una criatura humanoide
+mediante la intimidación o la sugestión. Alos dragones verdes les gusta especialmente interrogar a los aventureros para averiguar más acerca de su sociedad y
+capacidades, qué está sucediendo en los alrededores y si hay algún tesoro cerca.
+Arma de aliento (Sb): el dragón verde posee un tipo de arma de
+aliento: un cono de gas corrosivo (ácido).
+Ataque base/ Salv. Salv.  Salv. Arma Presencia
+Presa Ataque Fort Ref Vol aliento(CD)  pavorosa
+Nivel de
+Aptitudes esp. lanzador” RC
+4 natural), — Inmunidad al ácido, — —
+enido 15 respiración acuática
+nido 22
+-16 natural), Reducción del daño 5/mágica 32 19
+nido 25
+19 natural),  Sugestión BS 21
+nido 27
+-22 natural), Reducción del daño 10/mágica 72 22
+nido 30
+25 natural), Crecimiento vegetal 92 24
+nido 33
+-28 natural), Reducción del daño 15/mágica TES 25
+znido 36
+31 natural), Dominar persona 137 27
+nido 37
+34 natural), Reducción del daño 20/mágica 15 28
+enido 40
+37 natural),  Comandar plantas 1zo 30
+nido 43

@@ -1,0 +1,100 @@
+Esta voluminosa criatura se tambalea hacia vosotros sobre sus rechonchas piernas. Sus enormes brazos terminan en garras de aspecto
+cruel. Su acorazado rostro carece de ojos, mientras que varios tentáculos gruesos como cuerdas azotan sin descanso desde sus brazos
+y espalda.
+VOOR VD 4
+Ajeno Grande (extraplanario, maligno, yugoloth) siempre NM
+Inic +2; Sentidos ciego, sentido ciego 120”, Escuchar +11
+Idiomas abisal, infernal; telepatía 100'
+CA 17, toque 11, desprevenido 15; (-1 tamaño, +2 Des, +6 natural)
+Inmune ácido, ataques de mirada, efectos visuales, fuego,
+ilusiones, veneno
+Resiste electricidad y frío 10; RC 15
+C/C 4 tentáculos perforantes +10 cada uno (1d6+6) y 2 garras +8
+cada una (1d6+3)
+Espacio 10'; Alcance 10” (20' con tentáculos)
+Atq base +5; Prs +19
+Opciones de ataque Reflejos de combate, golpe alineado
+(maligno), rasgadura 2d6+9
+Características Fue 22, Des 15, Con 17, Int 5, Sab 8, Car 7
+CE inodoro, rasgos de yugoloth
+Dotes Ataque múltiple, Reflejos de combate
+Habilidades Averiguar intenciones +7, Diplomacia +0, Escuchar
++11, Moverse sigilosamente +10, Supervivencia +7, Trepar +22
+(Gargantuesco)
+Desgarradura (Ex): un voor que impacte con ambos ataques
+de garra se aferrará a su enemigo, desgarrándole la carne.
+Este ataque causa automáticamente 2d6+9 puntos de daño
+adicional.
+Inodoro (Ex): un voor no despide ningún aroma natural y
+normalmente no se le puede detectar a través del olor. Un
+voor que haya entrado en combate en las últimas horas sí
+emite el olor a la sangre de sus enemigos y sí puede ser
+rastreado mediante el olfato, pero sólo a la mitad de la
+distancia normal.
+Habilidades: un voor dispone de un bonificador +8 racial a
+sus pruebas de Trepar, y siempre puede elegir 10 en ellas
+aunque esté apresurado o amenazado. También obtiene un
+bonificador +4 racial a sus pruebas de Escuchar y presa.
+Los voor, conocidos entre los infernales como “azotadores”, son
+brutos voluminosos empleados a menudo como vigilantes y protectores de algún lugar concreto, o guardaespaldas o fuerzas del
+orden entre infernales menores.
+“Desde luego que son bobos, pero el poder de un voor
+proviene de su lealtad, su disposición a esperar lo que sea
+hasta que aparezcan enemigos y su capacidad para acatar
+órdenes. Son siervos prescindibles perfectos”
+—Xerveramas, comandante cornugón de la unidad
+“Dientes del infierno”
+AZOTADOR TEMIBLE
+Un enorme infernal de crueles garras se lanza contra vosotros con
+sus tentáculos fustigantes. Sus retorcidos dientes chasquean en una
+abultada cabeza sin ojos.
+AZOTADOR TEMIBLE VD 9
+Ajeno Enorme (extraplanario, maligno, yugoloth) siempre NM
+Inic +5; Sentidos ciego, sentido ciego 120"; Escuchar +21
+Idiomas abisal, infernal; telepatía 100'
+CA 20, toque 9, desprevenido 19; (-2 tamaño, +1 Des, +11 natural)
+Inmune ácido, ataques de mirada, efectos visuales, fuego,
+ilusiones, veneno
+Resiste electricidad y frío 10; RC 20
+C/C 4 tentáculos perforantes +24 cada uno (1d8+11) y 2 garras
+Espacio 15”; Alcance 15' (30 con tentáculos)
+Opciones de ataque Reflejos de combate, golpe alineado
+(maligno), rasgadura 2d8+16
+Características Fue 32, Des 13, Con 21, Int 5, Sab 8, Car 7
+CE inodoro, rasgos de yugoloth
+Dotes Armadura natural mejorada (2), Ataque múltiple, Iniciativa
+mejorada, Reflejos de combate, Soltura con un arma (garra)
+Habilidades Averiguar intenciones +19, Diplomacia +0, Escuchar
++21, Moverse sigilosamente +19, Supervivencia +17,
+Trepar +37
+Desgarradura (Ex): como el voor estándar; daño 2d8+16.
+Inodoro (Ex): como el voor estándar.
+Los azotadores temibles son voor realmente gigantescos, criados y alimentados para vigilar las fortalezas de los generales
+yugoloth. Estos monstruos pueden montar guardia durante
+milenios, aumentando aún más de tamaño gracias a la carne de
+los intrusos.
+Estrategias y tácticas
+Los voor son mucho más efectivos como guardianes, a la
+paciente espera de que se acerquen enemigos. Su sentido ciego
+a menudo les permite detectar a las criaturas antes de que éstas
+los lleguen a ver a ellos. Si es posible, treparán sobre un muro
+u otro lugar elevado, lo cual les permitirá atacar desde lejos con
+sus tentáculos.
+Un voor solitario es tan propenso air eliminando a sus objetivos
+uno a uno desde cierta distancia, como a cargar de cabeza contra
+ARE SR RA
+CONOCIMIENTO SOBRE LOS VOOR
+Los personajes con rangos en Saber (los Planos) pueden aprender más cosas sobre los voor. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores.
+Saber (los Planos)
+CD Resultado
+14 Esta criatura es un voor, un tipo de yugoloth también
+conocido como azotador. Este resultado revela todos
+sus rasgos de ajeno y yugoloth.
+19 Los voor son ciegos e inmunes al fuego y el veneno.
+Atacan con numerosos tentáculos perforantes y garras
+afiladas.
+24 Los voor no son especialmente inteligentes y a
+menudo son empleados como guardianes de templos
+u otros lugares importantes.

@@ -1,0 +1,123 @@
+ROMPER ARMA
+Puedes utilizar un ataque cuerpo cuerpo cón un arma corainte o contundente para golpear un arma o escudo que u oponente sostenga En-ese ca
+so, sigue los pasos indicados aqui (arocar objetos que un personaje sostenga
+pero que nosc3an 411035 ni escudos también se rataa cont LONEaciod1 L
+TABLA 3-10: DUREZA Y PUNTOS DE GOLPE DE LAS ARMAS, —|
+ARMADURAS Y ESCUDOS CORRIENTES
+Arma o escudo Ejemplo Dureza Fi LN
+¿Hola ligera Espada corta 10 4
+Heojaa una mano Espada larga 10 5
+¿Hoja ados ranas Espadón 10 10
+Asma kpera con mangórmetálico Maza ligera 10 10
+Ame a una meano-con mango metálico. Maza pesada 10 20
+Arma ligera con marigo Hacha de mano 5 Fl
+Arma a una mano con mango Hacha de batalla 5 5
+¿furmáa dos. manos con marga Gran hacha 5 10
+Arma de proyectiles Ballesta 5 sl
+¿Armadura especial bonif
+] Armadura,
+Broquel — 10 E
+Escudo lsera de madera a 3 ?
+Escudo pesado de madera - 5 15
+Escudo ligera de acero -- 10 10
+Escudo pesado de-a0e1o - ww Fl]
+Escudo pavés - 5 Ei]
+' El valor. de pg dado es para armas, armaduras y escudos Medianos. Divide el
+¿lor entre 2 por cada categoria de tamaño pordebajo de Mediano, o
+multiplicado por 2 por cada categoria por encima,
+Varia según el materal, Consulta la tabla 9-5, pág, 166
+| Paso 1: ataque de oportunidad. Provocas un ataque de óporrunidad
+¿por parte del objetivo cuya arma o escudo estés intentando romper (ex-
+¡cepto si tienes la dote de Romper arma mejorado).
+Paso 2: tiradas enfrentadas. El defensory túcrealiziis titadas de ataque enfrentadas cón vuestras rmas Tospocivas El esprimidor de un ar
+maca dos ananos obtiene un bonificador 44 1 esta tirada, y clesgrimidor
+de un arma ligera tecibe un penaltedor 4, 51 los combatientes son de di-.,
+ferentes unaños, el más grande tecibe un boniflicador 44 luticada de |
+ataque por cada categoría de diferencia |
+Paso 3: consecuencias. Si superas al defensor, has logrado conectar un.
+buen golpe Tim daño e infligeselo al arma cvescudo, Consulta la bli 8-10
+dureza y puntos de golpe de las armas armedanis y escudos corrientes, pura
+determinar cuánto daño debes causar aun sera o escudo para destruirlo.
+Si fallos entocinfento de romper pra, no nlliges ningún daño
+Rompecunobico que aleje puedo 650 hmesporte para cuusar daño a tn objeco
+que se lleve puesto 0 se tunsponte no twtiltas una tirada de ataque enfrenseda
+¿Ensu logar, reali simplemente una tirada de arague tonta le CA del objeto.
+¿Ln objeto quese lleve puesto o se trinsporte tiene una CA igual a 10 +su mo
+dibicador de nrnaño + el modibicador de Destes: del portador. Macará un ob
+jeto de este tipo provoca un ataque de oportunidad, igual que aracara un obje
+toesprimido, Para intenta hacer con un objero que leve puesto un defensor
+(como una copa on par de gatos) en lugar de causarle daño, consulta Desar
+mar, pag 156. No puedes tomperloummadurn que leve oro personaje
+ACCIONES ESPECIALES
+Aguí lenes varios modos para cumbiar el momento en el que acrúss du-
+¿inte el combare,combisndo ta lugar enclonden de inicio
+RETRASAR UNA ACCION
+LA oparporremsariunacción, po ación cuado ve lega el curo, pero pue
+¿des hacerlo más tarde, conroral normalidad y enel momento de iniciativa
+que prefieras, Cuando eliges retrisurte, seduces voluntariamente el restultado de mu iniciadya para el resto del combate; Cuando, en un reomento por:
+terior del mismo asalto, llegue nuonueva iniciativa (de valor reducida), po-.
+drás actuar.com normalidad, Puedes especificar tu nueyo momento de ini
+clativivo esperar 3 un momento posterior del asalto pari-actuar, haciendo]
+que mu nueva iniciativa emplece a contar desde-el momentoen que acres |
+Retrisar una acción ult muy útil cuando mecesitas ver qué hacen tus
+¿amigos o enemigos antes de decidiste. El precio que se paga al elegir estaop
+-Lción es perder lo iniciativa; tu personaje no podri recuperar el tiempo emples
+¡dovenésperara verlo que sucede, No obstante, no puedes interrumpir la acción
+! dé tro mediante una acción rermsaada (como harias con una acción preparada)
+Consecuencia de retrasar la iniciativa: tu resultado de iniciativa pas
+¿¡aserel momento en el quezcalizas luacción retrasada; Si llegas basta tust
+¿gulente acción y todavía no has actuado, no tenes porquellevara cabouni;
+acción rerrasado (aunque puedes retrasar de nuevo tu siguiente acción). 51
+levas a cabo una acción retrasado en el siguiente turno, antes de que lego.
+tu tuno normal, tu momento de iniciativa aumenta hastueste nuevo pala
+to en el orden de batalla, y no recibes tu acción normal de escasalto,. |
+PREPARAR UNA ACCIÓN
+¿Estasoción te permite preparicio para actuar anás adelante, una vez haya pr,
+¿do tu puro peto antes de llegar el siguentes Prepararse se considera una qe,
+¿ción estándar, por lo que tanbién podeis moverte adernás, ho provoca Ju:
+ques de oportunidad Cáunque lancción que preparesal podría dar lugaraello!.
+Preparar una acción: puedes prepararunaacción estindar unaacción de |
+movimiento o nú acción grtuios Pon hacerlo, especifica li acción que visa
+realizar y los condiciones en que la llevarás a caba. Por ejemplo puedes espe
+diticar que dispararis una Mecha a cualquiera que pase a través de tna puerta |
+cercana, A continuación, podrás llevara cabo tuación en tespuestea las on.
+diciones indicados en cualquier momento anterior a tu sipulente acción, La
+jueción tendrá lugar justo antes que le acción que la desencadene. Sidi scción |
+desencadenante es parte de los actividades de orro personaje, inverrumpez al!
+oro personaje Siéstesignesiendo capaz de conriccar lo que estaba haciendo. |
+podrá proseguir suacción aná ves que rú compleres tu acción preparada,
+Tu valor de iniciariva cambia Durante el resto del combate, tu resultado
+de iniciativa serásel momento exacto en que hayas llevado acabo la scrión.
+preparado y actuarás justo úntes de que lo haga-el personaje cuya acción h
+haya desencadenado. P A
+Puedes der un paso de $ como parte de tu acción preparada, pero sólo ál
+note habias movido prevtimente durante el asalto: Porejemplo, si te mue
+ves hasta una puerta abierta y res ello prepare: una scción pira atacar oh 0
+espada a cualquiera que se ponga tualcanos, no puedes dar un peso de 5
+Junto con la acción preparada (porque ya habias movido en ese asaltos
+Consecuencias de la preparación en la iniciativa: tu resultado de ini:
+ciutiva pasa a ser el momento en que bayas lleyado a cabo la acción preparo
+di. Si llega tu siguiente scciónyonún nobis lleyado a cabo la que tuvieras pre
+parada, no estarás obligado:a realicarda (aunque podrias preparar la misma
+acción denuevo! Si levas acabo la acción preparada en el asalto-siguiente,
+antes de llegartutorno normal, tu iniciativa se incrementará húste est punto
+en el orden de boralla y mo tendrás derechoa tu sección normal de escasalro.
+Distriera los lanzadores de conjuros: puedes preparar un saque
+contes un lanzador de conjuros, que tengas lugar "si empleza a lanar un sor
+tilegio”, Siloeras infligir daño al larmadoro distraerto de otro moda, este podiría perder el conjuro que estuviera ejecutando (según derermine el res |
+tado desu prueba de Concentración).
+Preparar un contraconjuro: puedes preparar un contraconfuro para
+sirio contra un lanzador de sortilegios (normalmente, dan la condición de
+ejecutarlo "si empiezo a lanzar un conjuro). Lina vez el enemigo haya em
+perido a ejecutar su sortilegio, podris intentar identificarlo con na prueba,
+de Conocimiento de conjuros (CO 15 + nivel de conjuro). Si lo consigues y]
+puedes ejecutar ese mismo sortilegio (es decir, sabes lanzarlo) y lo tienes y
+preparado li esto último es necesario), puedes linzarlo como conticonie|
+¡doy arruinar automaticamente luejecución de uu enemigo, El contraconíe.
+¿to funciona atmque uno de les sorrilegtos sea divino y el omarcano. ——
+Un lanzador de conjuros puede usar distporsmagia (págs. 233) par con
+¡Hrircestar un sortilegió de orro lanzador, pero esto ne siempre funciona |
+Preparar un arma conta una carga: puedes preparar ciertas armas per
+¿orites colocindolas pan recibicuna. caga (corsilta la tabla /-5:armas, en
+Capi 116), Llosa de este tipo que esté preparada inflígirá doble daño
+cuando se logrealcarmaccon ellaa an personaje que espe cargando.

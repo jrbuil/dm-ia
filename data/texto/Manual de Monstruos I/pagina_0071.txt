@@ -1,0 +1,115 @@
+Habilidades: Avistar +6, Esconderse +9, Escuchar +6, Saltar +21
+Dotes: Alerta, Iniciativa mejorada, Reflejos rápidos
+Entorno: bosques templados
+Organización: solitario o manada (3-6)
+Valor de desafío: 6
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 9-12 DG (Mediano); 13-24 (Grande)
+Ajuste de nivel: —
+Esta criatura se yergue sobre dos poderosas patas traseras. Posee una cola larga,
+pero carece de otras extremidades, y tiene una piel cebrada grisácea y guijarrosa.
+Su cabeza estrecha está equipada con una boca succionadora y un orificio con
+forma de tubo en su frente.
+Estos rápidos depredadores conocidos como digestores poseen un ataque
+cruento que puede reducir a un humano a un charco de pulpa viscosa en
+cuestión de segundos. Los digestores pueden acechar prácticamente en
+cualquier sitio donde puedan encontrar una presa, desde los desiertos
+áridos hasta las selvas húmedas,
+Un digestor mide unos 5' de estatura y 7' de largo, desde el hocico a la
+cola, pesando unas 350 lb.
+COMBATE
+El digestor es una máquina de cazar y comer. Cuando no está hambriento,
+lo que es bastante raro, se esconde y evita a las demás criaturas. Cuando caza,
+observa su entorno en busca de una posible víctima; a continuación, carga hacia
+delante y expulsa un chorro de ácido. Si el ataque inicial no mata a la presa, el
+digestor atacará con sus patas traseras hasta que pueda volvera disparar ácido,
+Rociada de ácido (Ex): un digestor puede rociar ácido en un cono de
+20' de largo, infligiendo 4d8 puntos de daño a todo lo que se encuentre en
+el área. Una vez utilizada esta aptitud, no podrá volver a usarla hasta 1d4
+asaltos más tarde. La criatura también puede producir un chorro concentrado de ácido que inflija 8d8 puntos de daño a un único objetivo situado a
+5' o menos, En cualquier caso, una salvación de Reflejos con éxito (CD 17)
+reducirá el daño a la mitad.
+Habilidades: la coloración del digestor le proporciona un bonificador
+racial de +4 a las pruebas de Esconderse. También tiene un bonificador
+racial de +4 a las pruebas de Saltar.
+o DINOSAURIO
+Los dinosaurios (etimológicamente “lagartos terribles”) son bestias antiguas que podrían estar relacionadas con los dragones.
+Entre los rasgos que comparten los dinosaurios depredadores con muchos
+dragones están los dientes afilados, el temperamento salvaje, un desarrollado
+sentido del territorio y una despiadada capacidad para cazar. Los dinosaurios
+herbívoros no suelen ser agresivos, a no ser que estén heridos o defendiendo
+a sus crías, pero pueden atacar si se asustan o se ven acosados.
+Estas criaturas pueden ser de muchos tamaños y formas. Las especies
+mayores son de colores apagados, mientras que las más pequeñas tienen
+una amplia variedad de manchas de colores vistosos. La mayoría de dinosaurios tienen una textura de piel guijarrosa.
+Casi siempre viven en zonas escarpadas o solitarias que los humanoides
+visitan pocas veces: valles montañosos remotos, mesetas inaccesibles, islas
+tropicales y profundos terrenos pantanosos.
+COMBATE
+Los dinosaurios aprovechan su tamaño y velocidad, Los rápidos carnívoros acechan a la presa, ocultándose hasta que pueden ponerse a alcance de
+carga y lanzarse al ataque. Con frecuencia, los grandes herbívoros arrollan
+y pisotean a sus oponentes,
+DEINONICO
+Animal Grande
+Dados de golpe: 4d8+16 (34 pg)
+Iniciativa: +2
+Velocidad: 60' (12 casillas)
+CA: 16 (-1 tamaño, +2 Des, +5 natural), toque 11, desprevenido 14
+Ataque base/Presa: +3/+11
+Ataque: espolones +6 c/c (2d6+4)
+Ataque completo: espolones +6.c/c (2d6+4) y 2 garras delanteras +1
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse
+Cualidades especiales; olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +6, Vol +2
+Características: Fue 19, Des 15, Con 19, Int 2, Sab 12, Car 10
+Habilidades: Avistar +10, Esconderse +8, Escuchar +10, Saltar +26,
+Supervivencia +10
+Dotes: Correr, Rastrear
+Entorno: bosques cálidos
+Organización: solitario, pareja, o manada (3-6)
+Valor de desafío: 3 (
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 5-8 DG (Grande)
+Ajuste de nivel: —
+Este bípedo enjuto de piernas largas posee espolones de aspecto perverso en sus!
+pies y una piel brillantemente coloreada que recuerda.a un pájaro tropical. Es,
+casi tan alto como un humano, y su cola extendida mide al menos dos veces b
+lo que hace de alto.
+Este carnívoro rápido es llamado a veces velocirraptor, aunque el nombre,
+pertenece realmente a una criatura mucho menor, ]
+El deinónico es de un color verde brillante en su espalda y flancos, con;
+una tonalidad mucho más clara del mismo color en su parte inferior. El]
+cuerpo tiene manchas o rayas más oscuras. Su cola se extiende desde la!
+parte trasera de su cuerpo, manteniéndose elevada gracias a una intrincada,
+estructura de soportes óseos, permitiendo así que su peso descanse por.
+completo sobre sus patas traseras. Pesa unas 600 lb,
+Combate
+El deinónico utiliza una terrible combinación de rapidez, antebrazos para
+sujetar, grandes dientes y patas traseras con largos espolones que emplea
+para desgarrar. Caza persiguiendo a su presa, saltando y desgarrándola con
+sus espolones traseros mientras araña y muerde. Los espolones cuentan
+como un único ataque.
+Un deinónico tiene un cerebro relativamente grande para un dinosaurio, y su manada caza con tácticas ingeniosas,
+Abalanzarse (Ex): cuando un deinónico carga, puede efectuar un
+ataque completo.
+Habilidades: un deinónico posee un bonificador racial de +8 a las
+pruebas de Avistar, Esconderse, Escuchar, Saltar y Supervivencia.
+ELASMOSAURIO
+Animal Enorme
+Iniciativa: +2
+Velocidad: 20' (4 casillas), nadar 50'
+CA: 13 2 tamaño, +2 Des, +3 natural), toque 10, desprevenido 11
+Ataque base/Presa: +7/+23
+Ataque completo: mordisco +13 c/c (2d8+12)
+Espacio/Alcance: 15'/10'
+Ataques especiales; -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +15, Ref +9, Vol +4
+Características: Fue 26, Des 14, Con 22, Int 2, Sab 13, Car 9
+Habilidades: Avistar +9, Esconderse -4*, Escuchar +4, Nadar +19
+Dotes: Dureza (2), Esquiya, Gran fortaleza
+Entorno: acuático cálido
+Organización: solitario, pareja o rebaño (5-8)

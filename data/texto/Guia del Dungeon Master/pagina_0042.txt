@@ -1,0 +1,108 @@
+Los PX por interpretación son puramente ad hoc. Esto quiere. e decir
+no hay un sistema para asignar VD a fragmentos de interpretación.
+recompensas deberían ser lo suficientemente grandes.como para ql
+jugador las note, quizás unos 50 PX por nivel de personaje y.avent
+Recompensas por historia y normales.
+¡Puedes usar la recompensa por historia de dos modos: el primer
+convertir todas las recompensas en recompensas por historia. Así,
+Itar monstruos no reportaría directamente PX, aunque permitiría :
+¿Plsobtener lo que necesitan para ganar recompensas por historia, $
+¡gues. este método debes anotar cuidadosamente los PX que los pe
+¡najes podrían estar obteniendo al derrotar a sus enemigos, para así
+der estar seguro de que el tesoro conseguido por los PJs está en l:
+con los puntos obtenidos.
+La segunda forma es la de utilizar las recompensas normales para de
+tar enemigos, pero dando sólo la mitad de la cantidad normal por hac
+¡repartiendo la otra mitad.en forma de recompensa por historia. Este m
+¡do tiene la ventaja de mantener el tesoro ganado en línea con los P
+|_Nosumes simplemente las recompensas por historia a las nor-
+¡males (aunque las compenses con más tesoro) a no ser que quie-
+'ras acelerar la progresión de los personajes.
+PENALIZACIONES A LA EXPERIENCIA (
+Los personajes pueden perder PX al lanzar ciertos conjuros o al crear
+ciertos objetos mágicos. Este desgaste de los poderes personales
+¡cumple una función en el juego: limita y controla estas actividades, a
+llavez que las convierte en interesantes posibilidades en las que los juga
+|dores podrán tomar decisiones importantes, No obstante, en general,
+Ino deberías usar las penalizaciones a la experiencia por ninguna otra r
+¡zón.Si bien las recompensas sirven para alentar el buen comportamier
+10, las penalizaciones no sirven para erradicar el comportamiento no
+¡tan bueno. La mayoría de las veces sólo desembocan en discusiones y (
+¡enfados. Si un jugador se comporta de una forma que no apruebas,.
+[habla con él, Si persiste en su actitud, deja dejugar con él,
+PUNTOS DE EXPERIENCIA Y MUERTE
+Si un personaje toma parte en un encuentro, incluso siquedainc:
+pacitado o muere durante el mismo, obtiene una parte de los PX...
+Siun personaje muere y es revivido, la experiencia concedida se.
+otorga tras regresar de la muerte (y tras mis si procede, un nivel por haber muerto).
+TESORO Y OTRAS RECOMPENSAS 6
+Ano ser que estés inventandote la ayentura sobre la marcha, debes asignar tesoros y preparar encuentros. Las reglas de tesoro y
+otras recompensas.se encuentran en el Capítulo 3: aventuras.
+TRAS EL TELÓN: PUNTOS DE EXPERIENCIA
+La recompensa por encuentros en puntos de experiencia está basada er
+cálculo que 13'33 encuentros para un NE equivalente al de los person:
+jugadores les permiten avanzar un nivel.
+Trece o catorce encuentros parecen pasar rápido. Esto es especialme
+cierto en los primeros niveles, en los que la mayoría de los encuentros en
+que los personajes se ven involucrados son muy adecuados para su nive
+niveles superiores, los PJs se enfrentan a una mayor variedad de NE (n
+inferiores que superiores, si desean sobrevivir) y ganan niveles a una vel
+dad menor. Los personajes de niveles altos tienden también a interact
+más entre ellos y con los PNJs, lo que redunda en un menor número de
+en relación al tiempo jugado.
+Sin olvidar toda esta información, puedes prever vagamente el posi
+avance de tus P]s en el juego. En realidad puedes controlarlo. Tú eres qu
+se encarga de las circunstancias y del funcionamiento de los encuentr
+Puedes predecir a qué nivel llegarán los personajes al templo oscuro y tene
+preparado adecuadamente. Si resulta que erraste en tu predicción, pue:
+que — AAA ¿
+tas _———MUERTE DEL PERSONAJE:
+e el Son cosas que pasan. Ir de aventuras es una empresa de alto riesgo, Los |
+ura. personajes de tu campaña morirán, a veces debido a que fueron teme- |
+Lrarios y a veces porque la suerte estaba en su contra. Afortunadamente,
+_D8zD es un juego, y la muerte no tiene por qué ser el final.
+o) cal | Los conjuros revivir a los muertos, reencarnación, resurrección y resurrección
+ma-| verdadera podrán devolver la vida a los personajes, 'Devolver la vida a los
+los) muertos”, en el Capítulo 10 del Manual del jugador, discute breyemente los |
+isi-] ¿cuatro conjuros. Cualquier criatura a la que le devuelvan a la vida pierde un ;
+rso- | nivel de experiencia, a no ser que lo hagan mediante resurrección verdadera, El |
+po- nueyo total de PX del personaje es la mitad entre el mínimo necesario para
+nea su nuevo nivel y el mínimo necesario para el siguiente, Si el personaje era de
+15 nivel, pierde 2 puntos de Constitución en vez de un nivel. Esta pérdida ¡
+rTo- de nivel o de Constitución no se puede reparar mediante ningún conjuro |
+arlo, mortal, ni siquiera deseo o milagro. Aún así, el personaje revivido puede meéto- ¿jorar su Constitución como siempre (en los niveles 4, 8, 12, 16-y20) y ganar
+Xx. | experiencia en posteriores aventuras para recuperar el nivel perdido. ,
+ANA Revivir a los muertos tiene unas cuantas limitaciones, El lanzador ,
+N Ú p sólo puede revivir a personajes que hayan muerto hace menos de
+Ú un día por nivel de lanzador, El tiempo de lanzamiento es de un
+NS minuto. Cura 1 punto de golpe por DG, pero el cuerpo del perso- |
+AN a naje reviyido debe estar entero. Revivir a los muertos no regenera
+f l y partes.del cuerpo perdidas. Pagar a alguien para que lance revivir
+Ñ Y) alos muertos cuesta 450 po (suponiendo que sea un lanzador de 9*
+Ñ nivel) más 5,000 po para los caros componentes materiales,
+Ñ Reencarnar devuelve la vida a criaturas muertas hace una semana o |
+) J menos, pero en un cuerpo completamente nuevo, El sujeto del con- |
+juro ha de afrontar la misma pérdida de nivel o Constitución que con |
+los otros conjuros, Pagar a alguien para que lance reencarnar cuesta |
+1.280 po (suponiendo que sea un lanzador de 7.* nivel), lo cual lo con- |
+vierte en la opción menos cara. El inconveniente, por supuesto, |
+es que el jugador no tiene control sobre la nueva forma y.,
+puede que no sea bienvenido en una sociedad civilizada.
+Resurrección debe lanzarse dentro de un
+periodo de 10 años por nivel
+de lanzador desde el momento
+de la muerte. Funrel improvisar encuentros para permitirles llegar al nivel esperado, o aumentar
+jes la dificultad de los encuentros en el templo según tus necesidades.
+En las aventuras publicadas siempre podrás leer los niveles que deberían
+nte tener los personajes para el buen funcionamiento de la aventura. Recuerda
+los que esta información está basada tanto en el poder del personaje como en
+. A tesoro. La tabla 5-1:riqueza del personaje según el nivel, Incidia-e
+más tes y directrices sobre cuánto tesoro debería poseer un personaje de un nivel
+ci- determinado. Todo esto se hace a partir de la fórmula que dice que hay (algo
+uar más de) 13 encuentros por nivel y supone que se ha distribuido la media de
+PX tesoro.
+Si usas una aventura publicada pero sueles ser generoso con los puntos
+ble de experiencia, podrías encontrarte con que los personajes de tu grupo no
+ien poseen tanto tesoro como requiere el escenario. Por el contrario, si eres
+os.  tacaño con los PX, los personajes posiblemente ganen más tesoro que niverlo les, Por descontado, si eres generoso, o tacaño, con el tesoro y con los PX, la
+des cosa quedará nivelada.

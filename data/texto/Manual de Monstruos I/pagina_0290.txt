@@ -1,0 +1,102 @@
+Escorpión monstruoso Gargantuesco
+Sabandija Gargantuesca
+Iniciativa: +0
+Velocidad: SO' (10 casillas)
+CA: 24 (-4 tamaño, +18 natural), toque 6, desprevenido 2
+Ataque base/presa: — +15/+37
+Ataque completo: 2 garras +21 c/c (2d6+10) y aguijón +16 c/c (2d6+5
+más veneno)
+Espacio/Alcance: 20/15
+Ataques especiales: agarrón mejorado, estrujamiento 2d6+10, veneno
+Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabandija
+sentido de la vibración a 60'
+Salvaciones: Fort +15, Ref +6, Vol +6
+Características: Fue 31, Des 10, Con 16, Int —, Sab 10, Car 2
+Habilidades: Avistar +4, Esconderse -8, Trepar +14
+Dotes: —-
+Entorno: desiertos cálidos
+Organización: solitario
+Valor de desafío: 10
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Avance: 21-39 DG (Gargantuesco)
+Ajuste de nivel: —
+Habilidades: “las hormigas gigantes poseen un bonificador racial +4
+alas pruebas de Supervivencia cuando rastrean utilizando el olfato y un
+bonificador racial +8 a las pruebas de Trepar. Una hormiga gigante siempre puede elegir 10, incluso si está apresurada o amenazada.
+MANTIS RELIGIOSA GIGANTE
+Sabandija Grande
+¿Dados de golpe: 4d8+8 (26 pg)
+Iniciativa: —1
+Velocidad: 20' (4 casillas), Vl 40' (mala)
+CA: 14 (-1 tamaño, —1 Des, +6 natural), toque 8, desprevenida 14
+Ataque base/presa: +3/+11
+Ataque: garras +6 c/c (1d8+4)
+Ataque completo: garras +6 c/c (1d8+4) y mordisco +1 c/c (1d6+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabandija.
+Salvaciones: Fort +6, Ref +0, Vol +3
+Hormiga obrera gigante Hormi;
+Sabandija Mediana Saband
+Dados de golpe: 2d8 2d8 +2 (
+Iniciativa: +0 +0
+desprevenida 17 desprev
+Ataque base/presa: +1/41 41/43
+Ataque: mordisco +1 c/c (1d6) mordisc
+Ataque completo: mordisco +1 c/c (1d6) mordisc
+Espacio/Alcance: 5/5 5/5
+Ataques especiales:  agarrón mejorado agarrón
+Cualidades especiales: olfato, rasgos de sabandija olfato, r:
+Salvaciones: Fort +3, Ref +0, Vol +0 Fort +4,
+Características: Fue 10, Des 10, Con 10, Fue 14,
+Habilidades: Trepar +8 Trepar +
+Dotes: Rastrearó Rastrea1
+Entorno: llanuras templadas llanuras
+Organización: banda (2-6) o cuadrilla de trabajo (6-11 solitaric
+más 1 hormiga soldado gigante)
+Valor de Desafío: 1 2
+Tesoro: ninguno ningun
+Avance: 3-4 DG (Mediana); 5-6 DG (Grande) 3-4 DG
+Ajuste de nivel: — —
+Escorpión monstruoso Colosal
+Sabandija Colosal
+s0' (10 casillas)
+4 26 (-8 tamaño, —1 Des, +25 natural), toque 1, desprevenido 26
+veneno)
+agarrón mejorado, estrujamiento 2d8+12, veneno
+visión en la oscuridad hasta a 60', rasgos de sabandija, sentido
+de la vibración a 60".
+Ayistar +4, Esconderse -12, Trepar +16
+desiertos cálidos
+solitario
+monedas 1/10; bienes 50%; objetos 50%
+41-60 DG (Colosal)
+Características: Fue 19, Des 8, Con 15, Int-, Sab 14, Car 11
+Habilidades: Avistar +6, Esconderse -1*
+Dotes: —
+Entorno: bosques templados
+Organización: solitaria
+Valor de desafío: 3
+Avance: 5-8 DG (Grande); 9-12 DG (Enorme)
+Ajuste de nivel: —
+Este paciente carnívoro permanece completamente quieto mientras
+espera a que se acerque su presa.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la mantis religiosa
+gigante debe acertar con su ataque de garra. Si tiene éxito en la prueba de
+presa resultante inmoviliza a su oponente y efectúa un ataque de mordisco
+como ataque principal, con su bonificador de ataque completo de +6.
+Habilidades: una mantis religiosa gigante posee un bonificador racial
+de +4 a las pruebas de Esconderse. “Gracias a su camuflaje, el bonificador
+de Esconderse de una mantis rodeada de follaje aumenta a +12.
+ya soldado gigante Hormiga reina gigante
+ija Mediana Sabandija Grande
+atural), toque 10, 17 (=1 tamaño, —1 Des, +9 natural),
+-nida 17 toque 8, desprevenida 17
+mejorado, aguijón de ácido agarrón mejorado
+sgos de sabandija olfato, rasgos de sabandija
+a Rastrear*
+templadas llanuras templadas
+0 banda (2-4) hormiguero (1 más 10-100 obreras y 5-
+20 soldados)
+) monedas 1/10; bienes 50%; objetos 50%
+(Mediana); 5-6 DG (Grande) 5-6 DG (Grande); 7-8 DG (Enorme)

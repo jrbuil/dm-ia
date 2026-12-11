@@ -1,0 +1,105 @@
+Capacidad de carga: una carga ligera para un tormentoso de la
+progenie azul está por debajo de las 1.0401b.; una cargaintermedia
+Los tormentosos de la progenie azul en Eberron
+Los tormentosos de la progenie azul viven en gran número en
+Argonnessen y Xen'drik. Poblaciones más modestas luchan por
+la supervivencia en las regiones más inhóspitas de Khorvaire,
+sobre todo en las fronteras de Q'barra y en Droaam. Los ejércitos
+monstruosos de Droaam aún no han descubierto su utilidad
+como monturas, considerándolas poco más que depredadores
+peligrosos, pero sólo es cuestión de tiempo que la vanguardia de
+sus tropas esté formada por jinetes de tormentoso.
+Los tormentosos de la progenie azul en Faerún
+Muchas criaturas malignas cabalgan sobre tormentosos, incluidos
+miembros del Culto del dragón. Lo que no saben estos jinetes es
+que sus monturas tienen su lealtad depositada en otro ser superior
+a ellos. Los tormentosos de la progenie azul reconocen a otros
+engendros de Tiamat como parientes y se negarán a atacarlos.
+Cuando llegue el momento del asalto de Tiamat al mundo, los
+tormentosos no servirán a ningún otro amo.
+CAZADOR DE LA PROGENIE BLANCA
+Un humanoide con escamas blancas se escurre sobre el hielo, contemplándoos con ojos reptilianos. Su cara se parece a la de un dragón
+blanco, pero con una gran cresta y un morro estirado. Empuña un
+arma de asta de aspecto cruel.
+CAZADOR DE LA PROGENIE BLANCA VD 4
+Humanoide monstruoso Mediano (frío, sangre dracónica)
+siempre CM
+Inic +5; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +6, Escuchar +6
+Idiomas común, dracónico
+CA 17, toque 11, desprevenido 16 (+1 Des, +5 armadura, +1 natural)
+Inmune frío, parálisis, sueño
+Debilidades vulnerabilidad al fuego
+Vel 20” (4 casillas) con coraza; base 30'
+A distancia arco corto +7 (1d6/x3)
+Espacio 5'; Alcance 5” (10' con ronca)
+Atq base +6; Prs +8
+Equipo de combate poción de curar heridas moderadas, poción de
+pasar sin dejar rastro, poción de protección contra el bien, poción
+de resistencia al fuego
+Características Fue 15, Des 12, Con 14, Int 8, Sab 13, Car 10
+CE atravesar el hielo
+Dotes Alerta, Iniciativa mejorada, Rastrear
+Habilidades Avistar +6, Escuchar +6, Supervivencia +8
+Avance por clase de personaje; Clase predilecta bárbaro; ver texto
+Posesiones equipo de combate más coraza de gran calidad,
+ronca, hacha de mano, arco corto con 20 flechas normales y
+10 de hierro frío
+Atravesar el hielo (Sb): los cazadores de la progenie blanca
+ignoran todos los penalizadores al movimiento relacionados
+con la nieve o el hielo sobre el suelo. Siempre superan sus
+pruebas de Equilibrio contra los efectos del hielo, o de
+conjuros o aptitudes especiales con el descriptor “frío”.
+Habilidades: los cazadores de la progenie blanca tienen un
+bonificador +4 racial a sus pruebas de Supervivencia.
+Ii iS
+Los cazadores de la progenie blanca son acechadores implacables
+y astutos de los reinos gélidos. Adoran a Tiamat como la depredadora definitiva.
+Estrategias y tácticas
+Los cazadores de la progenie blanca rastrean a sus presas durante
+millas, manteniéndose fuera de la vista mientras sea posible antes
+de lanzar su ataque. Intentarán atrapar a sus víctimas en algún
+terreno que limite su huída, como placas de hielo a la deriva o
+grietas. Cuando estén seguros de obtener su presa, la acosarán
+con sus arcos cortos y luego se acercarán para cargar con furia.
+En cuerpo a cuerpo se aprovecharán al máximo del alcance de
+sus armas.
+Los grupos de caza prefieren mantener a uno o varios individuos fuera de la vista para supervisar la lucha, que pueden acudir
+como refuerzos cuando sea necesario o para rematar una faena
+bien hecha.
+Bersérker de la progenie blanca
+Este humanoide con escamas blancas tiene un rostro reptiliano con
+una corta cresta y un morro ganchudo. Esgrime una cadena armada,
+aparentemente hecha de hierro oxidado, ondeándola ante sí.
+BERSÉRKER DE LA PROGENIE BLANCA VD 6
+Macho cazador de la progenie blanca Bbr 2
+Humanoide monstruoso Mediano (frío, sangre dracónica) CM
+Inic +6; Sentidos visión en la oscuridad 60", visión en la
+penumbra; Avistar +6, Escuchar +8
+Idiomas común, dracónico
+CA 17, toque 10, desprevenido 17; esquiva asombrosa (+2 Des, +6
+armadura, +1 natural, -2 furia)
+Inmune frío, parálisis, sueño
+Debilidades vulnerabilidad al fuego
+Vel 30' (6 casillas) con coraza; base 40'
+C/C cadena armada de gran calidad +16/+11 (2d4+10) o
+A distancia arco corto compuesto de gran calidad +11/+6
+Espacio 5'; Alcance 5' (10' con cadena armada)
+Atq base +8; Prs +15
+Equipo de combate aceite de arma mágica, 3 pociones de curar heridas
+leves, 3 pociones de fuerza de toro, poción de resistencia al fuego
+Características Fue 24, Des 14, Con 22, Int 6, Sab 12, Car 13
+CE atravesar el hielo, movimiento rápido
+Dotes Alerta, Iniciativa mejorada, Rastrear
+Habilidades Avistar +6, Escuchar +8, Montar +4, Supervivencia +8
+Posesiones equipo de combate más coraza +1, cadena armada de
+gran calidad, hacha de mano, arco corto compuesto (bonif. +5
+Fue) de gran calidad con 20 flechas normales, 5 de adamantita
+y 10 de hierro frío, capa de resistencia +1, cuerda de cáñamo
+(50”), 10 pitones, amuleto de marfil de Tiamat (200 po)
+Atravesar el hielo (Sb): como el cazador de la progenie blanca.
+Cuando no está en furia, el bersérker de la progenie blanca tiene
+las siguientes estadísticas:
+CA 19, toque 12, desprevenido 19
+C/C cadena armada de gran calidad +14/+9 (2d4+7) o
+Características Fue 20, Con 18

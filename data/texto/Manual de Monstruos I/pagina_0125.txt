@@ -1,0 +1,104 @@
+Formícida myrmarca
+Ajeno Grande (extraplanario, legal)
+Iniciativa: +8
+Velocidad: SO' (10 casillas)
+CA: 28 (1 tamaño, +4 Des, +15 natural), toque 13, despr
+Ataque base/Presa: +12/+20
+Ataque: aguijón +15 c/c (2d4+4 más veneno) o jabalina +15
+a distancia (1d6+4)
+Ataque completo: aguijón +15 c/c (2d4+4 más veneno) y mordisco.
+Espacio/Alcance: 10/5'
+Ataques Especiales: aptitudes sortílegas, veneno
+Cualidades especiales: — curación rápida 2, inmunidad al frío, petrificación y
+mente colectiva, RC 25, resistencia a la electricidad :
+al fuego 10 y al sonido 10
+Salvaciones: Fort +12, Ref +12 Vol +11
+Características: Fue 19, Des 18, Con 18, Int 16, Sab 16, Car 17
+Habilidades: Averiguar intenciones +18, Avistar +18, Buscar +1
+Concentración +18, Diplomacia +20, Esconderse
+Escuchar +18, Moverse sigilosamente +19, Saber:
+cualquiera), Saltar +18, Supervivencia +3 (+5 a seg
+Trepar +19
+Dotes: Ataque elástico, Ataque múltiple, Esquiva, Iniciativa
+Movilidad
+Entorno: el nirvana de los mecanismos de Mechanus
+Organización: solitaria, equipo (2-4) o pelotón (1 más 7-18 obreros
+y 6-11 soldados)
+Valor de desafío: 10
+Tesoro: estándar
+Alineamiento: legal neutral (siempre)
+Avance: 13-18 DG (Grande); 19-24 DG (Enorme)
+Ajuste de nivel: EE
+individuos con objetivos, deseos y pensamientos creativos. Sin embargo,
+es muy raro que entren alguna vez en conflicto con los deseos de la reina,
+pues la mayoría de las myrmarcas todavía le son muy leales.
+Las myrmarcas son las comandantes de los ejércitos y líderes de las comunidades formícidas. Son las manos de la reina, cumpliendo sus órdenes y
+asegurando que todo se haga exactamente como ella desea. También cumplen
+un papel secundario erradicando el caos dónde y cuándo sea posible. Aquellos
+que fomentan el desorden, especialmente las criaturas que lo adoran o personifican (como los slaad), son los enemigos odiados de las myrmarcas.
+Una formícida myrmarca mide unos 7' de largo y cerca de 5 1/2 de
+frente. Esta criatura pesa aproximadamente 1.500 lb. y tiene garras capaces de manipular tan cuidadosamente como las manos humanas. Cada
+myrmarca luce un yelmo de bronce para indicar su posición (cuanto más
+elaborado sea éste, mayor será su prestigio).
+Las myrmarcas hablan formícido y común.
+Combate
+Las garras de las myrmarcas son como manos; por tanto, no están diseñadas para el combate. En ocasiones, las myrmarcas atacan a distancia
+empleando jabalinas cubiertas con veneno de sus propios aguijones.
+Estas criaturas luchan con inteligencia, ayudando a las que están por
+debajo ellas (en caso de estar presentes) y dirigiéndolas gracias a la mente
+colectiva. No obstante, si hubiera presentes criaturas caóticas, las myrmarcas irían decididamente a su encuentro para destruirlas.
+Las armas naturales de una formícida myrmarca, así como cualquier
+arma que esgrima, se consideran como de alineamiento legal para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: círculo mágico contra el caos,
+clariaudiencia/clarividencia, detectar el caos, detectar pensamientos (CD 15), hechizar monstruo (CD 17), teleportar mayor; 1 al día: ira del orden (CD 17) y máxima
+Formícida reina
+Ajeno Grande (extraplanario, legal)
+evenida 24 23(-1 tamaño, +14 natural), toque 9, desprevenida 23
+aptitudes sortílegas, conjuros
+veneno, curación rápida 2, inmunidad al frío, petrificación y
+LO, veneno, mente colectiva, RC 30, resistencia a la
+electricidad 10, al fuego 10 y al sonido 10, telepatía
+8, Averiguar intenciones +28, Concentración +28,
++15, Conocimiento de conjuros +28 (+30 a descifrar
+(uno pergaminos), Diplomacia +32, Disfrazarse +5 (+7 a
+uir rastros), actuar), Engañar +28, Escuchar +30, Intimidar +30, Saber (tres
+cualesquiera) +28, Tasación +28, Usar objeto mágico +287 (+30
+para pergaminos)
+mejorada, Abstención de materiales”, Alerta, Contraconjuro mejorado,
+Dote de creación de objeto (una cualquiera), Gran fortaleza,
+Maximizar conjuro, Soltura con una escuela de magia
+(Encantamiento), Voluntad de hierro
+el nirvana de los mecanismos de Mechanus
+solitaria u hormiguero (1 más 100-400 obreras, 11-40 soldados, +7
+capataces con 1 criatura dominada cada uno, y 5-8 myrmarcas)
+doble estándar
+legal neutral (siempre)
+21-30 DG (Enorme): 31-40 DG (Gargantuesca)
+(CD 20). Estas aptitudes son como los conjuros del mismo nombre lanzados
+por un lanzador de 12? nivel. La CD de la salvación utiliza el bonificador de
+Carisma.
+Veneno (Ex): herida, salvación Fortaleza (CD 20); daño inicial y
+secundario 2d6 Destreza. La CD de la salvación utiliza el bonificador de
+Constitución.
+REINA
+Esta criatura parece una hormiga gigantesca hinchada. Sus patas parecen
+atrofiadas y no ser funcionales.
+La formícida reina está sentada en el centro de la ciudad-hormiguero, sin
+mover jamás su hinchada figura de la cámara real. Las myrmarcas más
+leales se encargan de su servicio y protección.
+La reina no puede moverse. Sin embargo, con sus aptitudes telepáticas
+puede enviar instrucciones y recibir noticias de toda formícida que se
+encuentre dentro de su alcance.
+Esta criatura mide unos 10' de largo, tal vez unos 4' de alto y pesa aproxi
+madamente 3.500 lb.
+La reina habla formícido y común, aunque puede comunicarse telepá-.
+ticamente con cualquier criatura.
+La reina no lucha, pues no tiene capacidad para moverse. Si es necesario, un)
+equipo de obreras y myrmarcas (o esclavos dominados) arrastrarán su enorme.
+masa adonde necesite ir. No obstante, esto sucede muy de tarde en tarde y la
+mayoría de las veces, la reina permanece dentro de sus bien defendidas cámaras. |
+A pesar de su absoluta ausencia de actividad física, la reina puede lanzar
+conjuros y utilizar aptitudes sortílegas con excelentes resultados, tanto en
+defensa propia como para proteger su ciudad.
+Combate | |

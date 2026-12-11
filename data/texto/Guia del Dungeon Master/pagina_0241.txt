@@ -1,0 +1,77 @@
+TABLA 7-20: POCIONES Y ACEITES bl
+Menor Intermedio Mayor  Poción o aceite Precio de mercado
+01-10 —  Curarheridas leves (poción) 50 po
+11-13 = = Soportar los elementos (poción) 50 po
+14-15 = — Esconderse de los animales (poción) 50 po
+16-17 — = Esconderse de los muertos vivientes (poción) 50 po.
+120-22 - — Armadura de mago (poción) 50 po
+| 23-25 = — Colmillo mágico (poción) 50 po.)
+26 = — Piedra.mágica (aceite) 50.po./
+27-29 = — Arma mágica (aceite) 50 po
+30 = == Pasar sin dejar. rastro (poción) 50 po
+31-32 — = Protección contra (alineamiento) (poción) 50 po
+33-34 = =- Quitar el miedo (poción) 50 po
+35 = — Santuario (poción) 50 po
+39 = — Garrote (aceite) 50 po
+1-45 05 = Reducir persona (poción) 250 po...
+46-47 06 — Auxilio divino (poción) 300 po,
+51-53 08-10 — Resistencia de oso (poción) 300 po
+82-84 38 12 Restablecimiento menor (poción) 300 po
+85-86 39 = Levitar (poción o aceite) 300 po
+87 40 — Desorientar (poción) 300 po
+90-91 43 = Protección contra las flechas 10/magia.—-300 po 4
+(poción) e
+92-93 44 13 Quitar parálisis (poción) 300 po,
+98-99 49 = Trepar cual arácnido (poción) 300 po
+100 50 15 Alineamiento indetectable (poción) 300 po
+contengan conjuros divinos. El tipo de rollo de pergamino que un
+personaje crea está determinado por su clase. Por ejemplo, los clérigos
+crean rollos de pergamino de conjuros divinos, los magos crean rollos
+| de pergamino de conjuros arcanos y asícon el resto.
++ El usuario debe tener el conjuro.en su lista de clase (ver las listas de
+conjuros del Capítulo 11 del Manual del jugador, para ver los conjuros
+que puede lanzar cada clase).
++ Fl usuario debe tener la puntuación de característica necesaria (por
+ejemplo, Inteligencia 15 para un mago.que lance un conjuro de nivel 5).
+TABLA 7-21: TIPOS DE ROLLOS. DE PERGAMINO
+Tirada d% Tipo. =
+TABLA 7-22: NÚMERO DE CONJUROS EN UN ROLLO DE PERGAMINO
+¡Tipo de rollo de pergamino Número de conjuros :
+Rollo de pergamino menor 1d3 conjuros
+Rollo. de pergamino intermedio 1d4 conjuros
+Rollo de pergamino mayor 1d6 conjuros
+- 56:60 21-28  Curar heridas graves (poción) 50 po |
+== E Luz del día (aceite) 150.04
+LL — 65 33 Elecha flamígera (aceite) 750 po
+Lu 69 39 — Forma gaseosa (poción) 750 po
+=- 70-71 — Colmillo mágico mayor +1 (poción) 750 po
+=- 81 47 Círculo mágico contra (alineamiento) ——730 po
+ES (poción) as a Pes
+Y 87-88 51-52  Indetectabilidad (poción) 750 po
+SÓ 89-91 53-54 Protección contra la energía (tipo) 750 po;
+o ———Apoción) -. NE
+Lo — 94 56 Quitar ceguera/sordera (poción) 750 po,
+= 95 57 Quitar maldición (poción) 750 po,
+= 97 59 Donde lenguas (poción) 750 po
+= 100 61 Caminar sobre las aguas (poción) 750 po;
+= - -65 Esperanza alentadora (poción). —1,050 po]
+= = 66-68  Resistir energía (tipo) 30 (poción) 1.100 po Ml
+= = 70-73 Colmillo mágico mayor +2 (poción) 1.200 po,
+— o 82 Protección contra las flechas 15/magia—_1500 po
+(poción) AS
+— — 83:85 Colmillo mágico mayor+3 (poción) 1.800 po
+= — 8991 Vestidura mágica +3 (aceite) 1.800 po
+—fposión)__——
+— - 98 Colmillo mágico mayor +5 (poción) 3.000 po
+= = 99 Arma mágica mayor +5 (aceite) 3.000 po
+— — 100 Vestidura mágica +5 (aceite) 3.000 po
+Si el usuario cumple todos los requisitos que se acaban de mencionar y
+su nivel de lanzador es al menos igual al nivel de lanzador del conjuro,
+puede activarlo automáticamente sin necesidad de una prueba. Si cumple
+los tres requisitos pero su propio nivel de lanzador es más bajo que el nivel,
+de lanzador del conjuro.en el rollo de pergamino, entonces tiene que hacer una prueba de nivel de lanzador (CD = nivel de lanzador del rollo de
+TABLA. 7-23: NIVELES DE CONJURO DEL ROLLO DE PERGAMINO
+Menor Intermedio Mayor Nivel del conjuro Nivel de lanzador!
+TS NA O -.
+Y 7 ridad 13
+1 Estas cifras suponen que el creador.es un clérigo, druida o mago.

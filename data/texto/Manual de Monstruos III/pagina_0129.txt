@@ -1,0 +1,85 @@
+MASACRADOR PÉTREO INMENSO
+Constructo Enorme
+Iniciativa: +0
+Velocidad: 20' (4 casillas)
+CA: 36 (tamaño —2, natural +28), toque 8, desprevenido :
+Ataque base/Presa: +21/+42
+Ataque: golpetazo +32 c/c (4d6+13)
+Ataque completo: 4 golpetazos +32 c/c (4d6+13)
+Frente/Alcance: 15/10'
+Ataques especiales: golpe atontador, paso atronador,
+pisotear 4d6+19
+Cualidades especiales: lucha en los túneles, rasgos de
+constructo, RC 23, RD 10/adamantita, RE 10 (ácido,
+frío, electricidad y fuego), visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +9, Ref +9, Vol +9
+Características: Fue 37, Des 11, Con —, Int—,
+Habilidades: —
+Dotes: —
+Entorno: subterráneo
+Organización: solitario o grupo (2-4)
+Valor de desafío: 15
+Tesoro: estándar
+Alineamiento: siempre neutral
+Avance: 30-45 DG (Enorme)
+Ajuste de nivel: —
+Este gigantesco autómata parece un gigantesco gato de
+con seis patas. Cuatro gigantescos brazos, similares a mc
+salen de sus dos pares frontales de hombros y está constr
+forma achatada y baja.
+El masacrador pétreo inmenso, uno de los constructos má:
+rosos, es una de las expresiones más mortales de la ingenie
+poder mágico de los enanos. Moldeado a partir de un bloque
+de piedra, el inmenso es un terror en el campo de batalla,
+mente capaz de pasar por encima de hordas de tropas me
+Aunque fue diseñado originalmente por los enanos, los secr
+la creación de constructos masacradores pétreos se han ext
+a Otras razas y los personajes tienen muchas más posibilida
+enfrentarse a uno como enemigo que luchar junto a uno de
+Un masacrador pétreo inmenso tiene aproximadame
+mismo tamaño que un elefante, aunque es proporcional
+más bajo y más ancho. Tiene cuatro gruesos brazos, que s
+de los dos primeros pares de hombros del inmenso.
+Los masacradores pétreos inmensos no pueden hablar
+ducir sonidos vocales, ni tienen ningún color característic
+COMBATE
+Un masacrador pétreo inmenso se lanza directamente al
+bate con la despreocupación y la precisión brutal que mu:
+la mayoría de los constructos. Cuando se enfrenta a un
+grande de enemigos, un inmenso se abre camino pisoteár
+cuando es apropiado y sacudiendo sus brazos.
+Al igual que su contrapartida más pequeña, el masac
+pétreo extirpador (ver anteriormente), un inmenso no
+capacidad de combatir a distancia y está a merced de grupc
+gran movilidad que posean ataques a distancia poderoso
+esta razón, los enanos y otras razas que utilizan masacra
+Masacrador pétreo inmenso
+piedra
+rtillos, pétreos inmensos normalmente los refuerzan con poderosos
+rido de arqueros o lanzadores de conjuros capaces de acabar con enemigos que luchen desde lejos.
+Golpe atontador (Ex): cualquier criatura golpeada por un
+pode-  masacrador pétreo inmenso debe realizar con éxito un TS de
+ría y el Fortaleza CD 240 quedará atontado durante 1 asalto. La CD de la
+sólido salvación se basa en la Sabiduría.
+literal- Paso atronador (Ex): las poderosas pisadas de un masacrador
+-NOres. pétreo inmenso estremecen la tierra. Cualquier criatura a 5' o
+stos de menos de un masacrador pétreo inmenso cuando éste se está
+ndido moviendo, debe realizar un TS de Reflejos CD 24 o caerá al suelo.
+desde LaCD de la salvación se basa en la Sabiduría.
+ellos. Pisotear (Ex): Reflejos CD 37 mitad. La CD de la salvación se
+nte el basa en la Fuerza.
+mente Lucha en los túneles (Ex): un masacrador pétreo inmenso
+urgen tiene una capacidad limitada de rehacer su forma para entrar
+en áreas estrechas. No sufre un penalizador al ataque o a la CA
+o pro- cuando se desliza a través de un espacio estrecho. Consulta la
+o. Guía del Dungeon Master para tener más información acerca de
+atravesar sitios estrechos.
+com CONSTRUCCIÓN
+stran El cuerpo de un masacrador pétreo inmenso está cincelado a
+grupo partir de un único bloque de dura piedra, de igual forma que el
+dolos cuerpo de un gólem de piedra. El inmenso pesa al menos 10.000
+lb. La piedra debe ser de calidad excepcional y costar 10.000 po.
+rador Ensamblar el cuerpo requiere una prueba de Artesanía (escultiene tura) CD 25 o una prueba de Artesanía (mampostería) CD 25.
+Js cOn NL 182, Fabricar constructo, geas/empeño, explosión de sonido,
+s. Por piel pétrea, el lanzador debe ser de al menos 182 nivel; Precio

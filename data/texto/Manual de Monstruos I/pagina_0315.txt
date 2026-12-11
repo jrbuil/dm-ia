@@ -1,0 +1,102 @@
+TABLA 7—1: TAMAÑOS DE LAS CRIATURAS
+Modificador a Modificador Modificador
+Tamaño CA/ataque a Presa a Esconderse Dimensión”
+* Altura en los bípedos; longitud del cuerpo en los cuadrúpedos (del hocico
+** Se supone que la criatura posee la densidad aproximada de un animal co!
+gaseosa pesaría mucho menos.
+Los tesoros pueden incluir monedas, bienes y objetos. Las criaturas pueden
+poseer cantidades variables de cada cosa, en base a lo siguiente:
+Estándar: consulta la tabla 3-5 de la Guía del Dungeon Master y realiza una
+tirada de 1d% por cada tipo de tesoro (monedas, bienes, objetos) en la sección
+de nivel de la tabla que corresponda al VD de la criatura (para los grupos de
+criaturas, utiliza en su lugar el NE).
+Algunas criaturas poseen el doble, el triple o incluso el cuádruple del
+tesoro estándar; en tales casos, realiza dos, tres o cuatro tiradas por cada tipo de
+tesoro.
+Ninguno: la criatura no posee tesoro propio.
+No estándar: algunas criaturas poseen manías o hábitos que afectan al tipo de
+tesoro que reúnen. Éstas emplean las mismas tablas de tesoro, pero con ajustes
+especiales.
+Fracción de las monedas: haz una tirada en la columna de las monedas correspondiente al VD de la criatura, pero divide el resultado tal y como te indicamos.
+% de bienes u objetos: esta criatura posee bienes u objetos sólo algunas veces.
+Antes de comprobar los bienes u objetos, lanza 1d% contra el porcentaje
+indicado. Si tienes éxito, realiza una tirada normal en la columna de bienes
+o la de objetos (lo que aún podría resultar en que no poseyera ningún bien ni
+objeto).
+Doble de bienes u objelos: realiza dos tiradas en la columna apropiada de bienes
+o de objetos.
+Notas entre paréntesis: algunas líneas de bienes u objetos incluyen notas que
+limitan los tipos de tesoro reunidos por la criatura.
+Cuando una nota incluye la palabra “no”, quiere decir que la criatura no
+recoge la cosa en cuestión o no puede quedarse con ella. Si una tirada aleatoria
+obtuviese ese resultado, trátalo en su lugar como “nada”. Por ejemplo, si en la
+línea de “objetos” de una criatura se indicara “no inflamables” y en la tirada
+aleatoria obtuvieras un rollo de pergamino, en vez de eso la criatura no poseería objeto alguno (el rollo de pergamino habrá ardido o la criatura lo habrá
+abandonado).
+Cuando una nota incluye la palabra “sólo”, la criatura se desvivirá por reunir
+tesoro del tipo indicado. Si una línea de bienes indica “sólo gemas”, haz una
+tirada en la columna bienes, pero trata como “gemas” todo resultado de “arte”.
+A veces, será necesario repetir la tirada hasta que aparezca el tipo de objeto
+adecuado. Por ejemplo, si la entrada de “objetos” de una criatura indica “sólo
+no inflamables”, debes realizar una tirada normal en la columna de objetos. En
+caso de obtener un objeto inflamable, debes volver a tirar en esa misma tabla
+hasta obtener uno no inflamable. Si la tabla en la que hayas hecho la tirada sólo
+contiene objetos inflamables, retrocede un paso y vuelve a tirar hasta llegar a
+una tabla que pueda ofrecerte el objeto adecuado.
+Tipo aberración: una aberración tiene una anatomía extravagante, aptitudes insólitas, y propósitos extraños, o cualquier combinación de las tres.
+Aspectos: una aberración posee los aspectos siguientes.
+—DG de.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— Tiro de salvación bueno: Voluntad.
+— Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Alcance (Alto) Espacio Alcance (Largo)
+Peso*: (en casillas) (en casillas) (en casillas)
+hasta la base de la cola).
+riente. Una criatura hecha de piedra pesaría bastante más. Una criatura
+Rasgos: una aberración posee los rasgos siguientes (salvo que se indique lo
+contrario en la ficha de una criatura).
+— Competencia con sus armas naturales, Si tiene una forma más bien.
+humanoide, competencia con todas las armas sencillas y cualquier arma que
+se describa que utilice.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o
+pesada) que se describe que lleve, así como todos los tipos más ligeros. Las
+aberraciones que no se indique que lleven armadura no son competentes con
+ninguna de ellas. Si son competentes con cualquier tipo de armadura también
+lo son con escudos.
+—-Visión en la oscuridad hasta a 60.
+— Las aberraciones comen, duermen y respiran,
+Tipo ajeno: un ajeno está compuesto al menos en parte de la esencia (pero.
+no necesariamente de la materia) del algún otro plano que no es el plano Mate-.
+rial. Algunas criaturas empiezan siendo de otro tipo y se convierten en ajenos.
+cuando alcanzan un estado de existencia espiritual más elevado (o más bajo)...
+Aspectos: un ajeno posee los aspectos siguientes.
+— DG ds.
+— Ataque base igual al total de sus DG (como el guerrero).
+-—Tiros de salvación buenos: Fortaleza, Reflejos y Voluntad.
+— Puntos de habilidad iguales a (8 + modificador de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: un ajeno posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+—- Visión en la oscuridad hasta a 60.
+— Al contrario que la mayoría de criaturas vivas, un ajeno no posee una
+naturaleza dual, sino que su cuerpo y alma forman una unidad. Cuando muere
+un ajeno, no se libera alma alguna. Los conjuros que devuelven el alma a los
+cuerpos, tales como revivir a los muertos, reencarnar y resurrección, no funcionan
+en un ajeno. Se necesita un efecto mágico diferente, tal como desco, deseo limitado, milagro o resurrección verdadera, para devolverlo a la vida. Un ajeno con el
+subtipo 'nativo (consulta la página 312) puede ser revivido, reencarnado o
+resucitado de igual forma que lo puede ser cualquier otra criatura viva.
+— Competencia con todas las armas sencillas y marciales, así como con
+cualquier arma que se mencione en su ficha,
+— Competencia con cualquier tipo de armadura (ligera, intermedia o
+pesada) que se describe que lleve, así como todos los tipos más ligeros. Los
+ajenos que no se indique que lleven armadura no son competentes con ninguna de ellas. Si son competentes con cualquier tipo de armadura también lo
+son con escudos. ]
+—_Los ajenos respiran, pero no necesitan comer o dormir (aunque pueden |
+hacerlo si lo desean). Los ajenos nativos comen, duermen y respiran.
+Tipo animal: un animal es una criatura viva, no humanoide, por lo gene-.
+ral un vertebrado sin aptitudes mágicas y sin capacidad innata para tener un.
+idioma o una cultura, /
+Aspectos: un animal posee los aspectos siguientes (salvo que se indique lo
+contrario en la ficha de una criatura).
+—DG de.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).

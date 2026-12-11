@@ -1,0 +1,114 @@
+Cualidades especiales: visión en la oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +7, Vol +11
+ÑO Características: Fue 21, Des 14, Con 19, Int 16, Sab 19, Car 18
+Habilidades: Averiguar intenciones +18, Avistar +13, Concentración
++19, Conocimiento de conjuros +17, Diplomacia +8, Disfrazarse +4
+(+6 a actuar), Engañar +18, Escuchar +13, Intimidar +6
+] Dotes: Abstención de materiales, Alerta, Conjurar en combate, Esquiva,
+¡Reflejos rápidos
+Entorno: llanuras templadas
+¡Organización: solitaria o nido (2-4)
+Valor de desafío: 10
+! Tesoro: estándar
+“Alineamiento: legal bueno (normalmente)
+Avance: 12-16 DG (Grande); 17-33 DG (Enorme)
+Ajuste de nivel: —
+Esta hermosa criatura parece una serpiente con rostro humano y escamas
+werde-doradas. Una cresta dorada corre desde la parte superior de su cabeza
+¿hasta la punta de su cola. Un suave olor a flores acompaña a la criatura.
+Con frecuencia las nagas guardianas, sabias y buenas, protegen los lugares
+sagrados o montan guardia contra actos malignos.
+Estas criaturas tienden a erizar su cresta cuando se enfadan.
+Las nagas guardianas hablan celestial y común.
+Combate
+¡Lanaga guardiana suele advertir a los intrusos antes de atacar. Cuando su aviso
+lesignorado, puede iniciar un asalto lanzando un conjuro o. escupir veneno.
+| Conjuros: la naga guardiana puede lanzar conjuros como un hechi-
+¡cero de 92 nivel; además, puede lanzar conjuros de la lista de clérigo y de
+¡los dominios de Bien y Ley como si fueran conjuros arcanos, por lo que la
+¡criatura no necesita un foco divino para lanzarlos.
+Conjuros conocidos habituales (6, 7, 7, 7, 5; CD de la salvación 14 + nivel
+de conjuro): O: abrir/cerrar, atontar, curar heridas menores, detectar magia, leer
+magia, luz, mano del mago, rayo de escarcha; 12: armadura de mago, curar heridas
+leves, favor divino, proyectil mágico, retirada expeditiva; 22. detectar pensamientos,
+myo abrasador, restablecimiento menor, ver lo invisible; 32. curar heridas graves,
+disipar magia, rayo relampagueante; 42: invisibilidad mayor, poder divino.
+Escupir (Ex): la naga guardiana puede escupir su veneno a una distancia de hasta 30' como acción estándar. Éste es un ataque de toque a
+distancia sin incremento de distancia. Los oponentes alcanzados deben
+intentar una salvación contra el veneno de la naga para evitar su efecto,
+como hemos indicado anteriormente.
+Veneno (Ex): herida o contacto, salvación Fortaleza (CD 19); daño
+inicial y secundario 2d8 Constitución. La CD de la salvación utiliza el
+bonificador de Constitución.
+NAGA OSCURA
+¡Aberración Grande
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 14 (1 tamaño, +2 Des, +3 natural) toque 11, desprevenida 12
+Ataque base/Presa: +6/+12
+Ataque: aguijón +7 c/c (2d4+2 más veneno)
+Ataque completo: aguijón +7 c/c (2d4+2 más veneno) y mordisco +2
+Espacio/Alcance: 10'/5
+Ataques especiales: conjuros, veneno
+Cualidades especiales: detectar pensamientos, inmunidad al veneno,
+pensamientos protegidos, resistencia a hechizos, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +5, Ref +7, Vol +8
+Características: Fue 14, Des 15, Con 14, Int 16, Sab 15, Car 17
+Habilidades: Averiguar intenciones +8, Avistar +11, Concentración
++13, Conocimiento de conjuros +12, Diplomacia +7, Disfrazarse +5
+(+7 a actuar), Engañar +9, Escuchar +11, Intimidar +5
+Dotes: Abstención de materiales?, Alerta, Conjurar en combate,
+Esquiva, Reflejos rápidos
+Entorno: colinas templadas
+Organización: solitaria o nido (2-4)
+Valor de desafío: 8
+Tesoro: estándar
+Alineamiento: legal maligno (normalmente)
+Avance: 10-13 DG (Grande); 14-27 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura serpentiforme tiene su cuerpo de color púrpura oscuro cubierto de
+finas escamas, haciendo que se parezca a una gran anguila. Su cola termina
+en un aguijón punzante. Su cabeza se parece a la de una anguila pero con una
+cara con rasgos que recuerdan a los humanos.
+Las nagas oscuras son intrigantes y conspiradoras infames. Con frecuencia
+se alían con otras criaturas malignas para conseguir presas y riqueza de
+manera más eficaz.
+Las nagas oscuras hablan común e infernal.
+Combate
+La naga oscura prefiere luchar desde una posición elevada donde tenga una
+buena vista del campo de batalla, a la vez que se mantiene fuera de alcance.
+Conjuros: la naga oscura lanza conjuros como un hechicero de 7. nivel.
+Conjuros de hechicero conocidos habituales (6, 7, 7, 5; CD de la salvación 13 +
+nivel de conjuro): 0: abrir/cerrax, atontar, detectar magia, leer magia, luz, mano
+del mago, rayo de escarcha; 1. escudo, imagen silenciosa, proyectil mágico, rayo de
+debilitamiento, retirada expeditiva; 2: gracia felina, invisibilidad, rayo abrasador;
+32: desplazamiento, rayo relampagueante.
+Detectar pensamientos (Sb): esta criatura puede detectar pensamientos continuamente, igual que con el conjuro homónimo lanzado por
+un lanzador de 92 nivel (CD 15). Esta aptitud siempre está activada. La CD
+de la salvación utiliza el bonificador de Carisma.
+Pensamientos protegidos (Ex): la naga oscura es inmune a toda
+forma de lectura mental.
+Resistencia a hechizos: la naga oscura posee un bonificador racial de
++2 alos TS contra todos los efectos de hechizo (no incluido en el bloque de
+estadísticas).
+Veneno: herida, Fortaleza CD 16 o la víctima cae en un sueño lleno de
+pesadillas durante 2d4 minutos. La CD de la salvación utiliza el bonificador de Constitución.
+o —  NECROFAGO
+Esta criatura inmunda parece ser más o menos humanoide, pero tiene una
+carne putrefacta moteada que dibuja con su tirantez unos huesos casi claramente visibles. Carece casi totalmente de pelo y posee los dientes afilados de un
+carnívoro. Sus ojos brillan como ascuas encendidas en sus cuencas hundidas.
+Los necrófagos, también llamados ghuls, rondan por los cementerios,
+campos de batalla y demás lugares repletos de la carroña que ansían. Estas
+terribles criaturas acechan en los lugares en los que el olor a muerte flota
+en el aire, dispuestas a devorar a los incautos.
+Se dice que los necrófagos fueron creados a partir de la muerte de un
+hombre o mujer que saborearon en vida la carne humana. No se sabe si
+esto es cierto o no, pero explicaría las desagradables costumbres de estos
+muertos vivientes caníbales. Algunos creen que las personas excepcionalmente libertinas y malvadas corren el riesgo de transformarse en necrófagos. La transformación de criaturas vivientes a terribles monstruos
+nocturnos ha trastornado sus mentes, volviéndolos astutos y crueles.
+Los necrófagos hablan los idiomas que conocieran en vida, normalmente, el común.
+COMBATE
+Los necrófagos intentan atacar por sorpresa siempre que les resulta
+posible. Atacan desde detrás de las tumbas, saltan desde los mausoleos y
+surgen de sepulturas poco profundas.

@@ -1,0 +1,107 @@
+a LARA
+Humanoide monstruoso Mediano (fuego)
+Iniciativa: +3
+Velocidad: 30' (6 casillas)
+CA: 18 (natural +2, Destreza +3, armadura de cuero tachonado
++3), toque 13, desprevenido 15
+Ataque base/Presa: +7/+9
+Ataque: alfanjón de gran calidad +10 c/c (2d4+3/18-20 más 1d6
+fuego)
+Ataque completo: alfanjón de gran calidad +10/+5 c/c
+Frente/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, calor, muerte
+agónica
+Cualidades especiales: fuego curativo, inmunidad al fuego,
+inmunidades, RC 18, renacer de las cenizas, visión en la
+oscuridad 60' vulnerabilidad al frío
+Tiros de salvación: Fort +6, Ref +8, Vol +6
+Características: Fue 14, Des 17, Con 15, Int 10, Sab 12, Car 17
+Habilidades: Avistar +8, Concentración +8, Escuchar +8,
+Supervivencia +6
+Dotes: Alerta”, Desenfundar rápido, Dureza mejorada, Gran
+fortaleza*, Potenciar aptitud sortílega (rayo abrasador)
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 6
+Tesoro: estándar, más alfanjón de gran calidad
+Alineamiento: siempre caótico bueno
+Avance: según clase de personaje
+Ajuste de nivel: +5
+Esta criatura de tamaño humano, delgada y alta, porta un
+gigantesco alfanjón en su espalda. Aunque parece casi humano,
+plumas de color rojo y ogro discurren por la parte posterior de
+sus brazos, piernas y mandíbula. En lugar de pelo, su cabeza luce
+unas plumas más grandes. Su piel, de un tono dorado, parece
+irradiar calor interior. Sus ojos emiten un fulgor.
+Se cree que los foelarcas son los descendientes del legendario
+ave fénix. Su brillante y llamativo plumaje y el intenso calor que
+puede generar prueban estos rumores y están más próximos a la
+verdad de lo que muchos se dan cuenta.
+Los foelarcas varían en el plumaje y la coloración de la piel.
+Algunos tienen la piel de un color oxido oscuro mientras que
+otros poseen una piel con un leve matiz dorado. Las plumas
+de estas criaturas no tienen utilidad, pero dan una pista de sus
+antepasados y permiten que los foelarcas se enorgullezcan. Sus
+colores abarcan desde el dorado pálido hasta el rojo oscuro. Los
+foelarcas son más altos que lgs humanos, alcanzando la mayoría
+entre 6 y 6 1/2 de altura. UR foelarca típico pesa alrededor de
+Los foelarcas hablan ígnaro y algunos otros idiomas aprendidos durante sus viajes (común, silvano, élfico, dracónico, celestial
+y así sucesivamente).
+Los foelarcas no se limitan a un tipo de terreno o clima. Prefieren las áreas más cálidas, pero pueden tolerar casi cualquier
+clima habitable. A todos les posee un terrible deseo de viajar. La
+mayoría de los foelarcas pasan sus vidas viajando, descubriendo
+nuevos lugares y nuevas gentes. Como resultado, los foelarcas no
+tienen su propia sociedad, aunque circulan rumores entre los
+descendientes del fénix acerca de ciudades foelarcas en el plano
+Elemental del fuego.
+Otro rasgo que los foelarcas tienen en común es cómo responden ante la injusticia. Los foelarcas atesoran su libertad y la
+libertad de los demás casi más que cualquier cosa. Como resultado, donde quiera que sea amenazada la libertad de una persona,
+un foelarca puede aparecer en escena para ayudar a lucharporla  »
+justicia o la libertad.
+COMBATE h
+El foelarca es un combatiente mortal a distancia y en cuerpo
+a cuerpo. En una lucha, prefiere confiar en su rayo abrasador —. |
+potenciado y en otras aptitudes sortílegas todo el tiempo que — :
+le sea posible, enzarzándose en combate cuerpo a cuerpo con
+su alfanjón solo si es necesario. Atractivo y carismático, es raro
+encontrar solo a un foelarca. Con frecuencia suelen estar acompañados por compañeros que compartan intereses similares, o
+por seguidores leales.
+Muerte agónica (Sb): cuando muere, un foelarca explota
+en una cegadora explosión de fuego que inflige 10d6 puntos de
+daño por fuego a cualquier cosa que se encuentre en un radio de
+20' (Reflejos CD 15 mitad). La CD de la salvación se basa en la
+Constitución.
+Calentar (Ex): un foelarca genera tanto calor, que aquel que
+lo toque sufre 1d6 de daño por fuego. Las armas metálicas del
+foelarca también conducen este calor. Un foelarca puede activar
+o desactivar esta aptitud como acción gratuita.
+Fuego curativo (Sb): cualquier ataque de fuego que normalmente infligiría daño, a un foelarca le cura. Cualquier efecto de
+fuego dirigido contra un foelarca le cura 1 punto de daño por
+cada 3 puntos de daño que sufriría. Si la cantidad curada causa
+que el foelarca sobrepase sus puntos de golpe normales, gana
+cualquier exceso como puntos de golpe temporales. Por ejemplo,
+un foelarca expuesto a una bola de fuego que inflija 30 puntos de
+daño, curaría al foelarca 10 puntos de daño, o proporcionaría al
+foelarca un máximo de 10 puntos de golpe temporales.
+Inmunidades (Ex): un foelarca es inmune a los venenos y
+enfermedades.
+Renacer de las cenizas (Sb): cuando un foelarca es exterminado (reducido a -10 puntos de golpe o menos), su cuerpo
+queda inmolado, dejando solamente cenizas y una crisálida con
+la forma de un pequeño huevo negro de cristal de 6”. El huevo
+permanece en sopor durante 24 horas, después de las cuales
+eclosiona, liberando a un foera totalmente desarrollado (ver a
+continuación).
+Las cenizas y la crisálida que quedan tras la muerte de un
+foelarca pueden utilizarse para resucitar al foelarca, pero la criatura no puede ser revivida por ningún medio. Una vez que un
+foera es liberado de su crisálida, el foelarca no puede ser devuelto
+ala vida por ningún medio. Un conjuro de apacible descanso o una
+magia similar lanzada sobre una crisálida puede evitar que el
+huevo eclosione, permitiendo la posibilidad de que el foelarca sea
+devuelto a la vida más tarde. Sin embargo, una vez que el efecto
+de apacible descanso termina, el huevo eclosionará 24 horas más
+tarde.
+Un conjuro de milagro o deseo, junto con un efecto de resurrección, puede devolver a un foelarca a la vida después de que su
+crisálida haya eclosionado.
+Aptitudes sortílegas: a voluntad: luz, rayo abrasador (CD 15);
+3/día: flamear; 1/día: escudo de fuego (solamente escudo cálido).
+Nivel de lanzador 102. j TR eE

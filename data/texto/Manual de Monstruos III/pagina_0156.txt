@@ -1,0 +1,98 @@
+se encuentre a menos de 20' de un rakshasa ak'chazar cuando
+esté activa esta actitud, queda bajo el efecto de un conjuro de
+infligir heridas moderadas (nivel de lanzador 20.) y además queda
+estremecida durante 1d6+1 asaltos. Las criaturas dentro del área
+pueden realizar un TS de Voluntad CD 24 para sufrir solamente
+la mitad del daño (y para ignorar el efecto de estremecimiento).
+La CD de la salvación se basa en el Carisma.
+Reprender muertos vivientes (Sb): un rakshasa alk'chazar
+puede reprender y comandar muertos vivientes como si fuese un
+clérigo de 20? nivel. Un rakshasa ak'chazar puede realizar hasta
+nueve intentos de reprender al día.
+Aptitudes sortílegas: 3/día: reanimar a los muertos; 2/día:
+controlar muertos vivientes (CD 23), crear muertos vivientes; 1/día:
+atrapar el alma (CD 24), crear muertos vivientes mayores, transmigración (CD 21). Nivel de lanzador 20:.
+Conjuros: un rakshasa al'chazar lanza conjuros como un
+hechicero de 12? nivel. Prefiere los conjuros de las escuelas de
+nigromancia y encantamiento.
+Conjuros de hechicero preparados habitualmente (6/8/8/7/7/6/4): O:
+abrir/cerrar, atontar (CD 17), detectar magia, leer magia, mano de mago,
+perturbar muertos vivientes (+22 toque a distancia), prestidigitación,
+rayo de escarcha (+22 toque a distancia), toque de fatiga (+19 toque
+cuerpo a cuerpo, CD 17); 12: armadura de mago, hechizar persona (CD
+18), toque gélido (+19 toque cuerpo a cuerpo, CD 18), proyectil mágico,
+rayo de debilitamiento (+22 toque a distancia); 2:: atontar monstruo(CD
+19), ceguera/sordera (CD 19), falsa vida, imagen múltiple, toque de idiotez
+(+19 toque cuerpo a cuerpo); 3: detener muertos vivientes (CD 20),
+rayo relampagueante (CD 19), rayo de agotamiento (+22 toque a distancia, CD 20), sugestión (CD 20); 4:: confusión (CD 21), enervación (+22
+toque a distancia), hechizar monstruo (CD 21); 52: dominar persona
+(CD 22), teleportar; 6: desintegrar (+22 toque a distancia, CD 22).
+Habilidades: los rakshasa ak'chazar tienen un bonificador
+racial +4 a las pruebas de Engañar, Diplomacia e Intimidar.
+TÁCTICAS ASALTO POR ASALTO
+Los rakshasa alk'chazar casi munca viajan solos. Normalmente
+están acompañados por varias criaturas muertas vivientes creadas
+mediante reanimar a los muertos, crear muertos vivientes y crear muertos
+vivientes mayores (consulta la barra inferior). Un rakshasa ak'chazares
+un gran mentiroso y embaucador, por lo que debería saber bastante
+acerca de sus oponentes antes de que comience un combate. La criatura utiliza su aptitud de reprender muertos vivientes para mantener
+a sus sirvientes sin inteligencia bajo control y suele realizar tratos
+con los muertos vivientes inteligentes que crea para que le sirvan a
+cambio de poder u otras consideraciones menos apetecibles.
+Una vez que el combate ha comenzado, un rakshasa ak'chazar
+deja que sus seguidores muertos vivientes hagan el trabajo sucio
+del combate mientras él se concentra en tratar con cualquier ata-
+EJEMPLO DE SÉQUITO AK'CHAZAR
+La mayoría de los rakshasa ak'chazar viajan con un séquito de muertos vivientes. Puedes crear tu propio conjunto de muertos vivientes
+(hasta 20 DG) o puedes tirar o elegir entre los propuestos en la
+siguiente tabla. El NE para cualquier encuentro con uno de estos
+séquitos es 15 (el mismo que encontrarse con un rakshasa ak'chazar
+solo).
+cante a distancia. Suele atacar escondido y cuando descubren su
+escondite suele tomarse tiempo para encontrar un nuevo escondrijo antes de reanudar su ataque. En combate, los conjuros de un
+rakshasa ak'chazar son su mejor arma y la criatura es consciente
+de sus limitaciones en combate cuerpo a cuerpo.
+Un rakshasa ak'chazar siempre tiene cuidado de guardar un
+conjuro de teleportar (técnicamente, la casilla de conjuro de 52
+nivel necesaria para lanzar este conjuro) en reserva por si necesita huir rápidamente.
+Antes del combate: armadura de mago; imagen múltiple.
+Asalto 1: atrapar el alma sobre un oponente que piense tenga un
+TS de Voluntad bajo.
+Asalto 2: desintegrarsobre un lanzador de conjuros enemigo, o dominar persona sobre otro objetivo con TS de Voluntad bajo, dirigiendo a
+este individuo para que ataque a cualquiera de sus compañeros.
+Asalto 3: utiliza conjuros ofensivos, concentrándose en mantener al menos algunos cuerpos intactos para experimentos
+posteriores en la creación de nuevos muertos vivientes.
+Asalto 4: repite los conjuros ofensivos o usa transmigración
+sobre un objetivo con un TS de Voluntad bajo. Cuando utiliza
+transmigración en combate de esta manera, un rakshasa ak'chazar
+suele dejar una orden permanente a uno de sus lugartenientes
+muertos vivientes para que destruya la gema que alberga el alma
+del oponente tan pronto como el conjuro tenga éxito.
+Asalto 5: continua con los conjuros ofensivos, usando enervación para eliminar a los oponentes de nivel alto o preparando
+ataques de proyectil mágico para incordiar a los lanzadores de
+conjuros enemigos.
+LOS RAKSHASA AK'CHAZAR
+EN EBERRON
+Muchos de los Señores del polvo son en realidad rakshasa ak'chazar.
+Se recluyen en fortalezas olvidadas bajo los yermos Demoníacos,
+aunque algunos han establecido sus guaridas cerca del corazón de
+la civilización en Khorvaire. Al menos un rakshasa ak'chazar actúa
+desde el interior del Gran risco, en Droaam central, prestando sus
+servicios y sus acólitos muertos vivientes a las hijas de Sora Kell a
+cambio de favores especiales demasiado horribles para nombrarlos.
+LOS RAKSHASA AK'CHAZAR EN FAERÚN
+Los rakshasa ak'chazar suelen establecer sus guaridas en lugares
+donde las guerras, el hambre y las plagas les proporcionan acceso
+total a una gran cantidad de cadáveres que utilizan para sus experimentos nigrománticos. La mayoría procuran pasar inadvertidos;
+sin embargo, se cree que un par de rakshasa ak'chazar actúan en
+la ciudad de Úntalas, ocupada actualmente por el ejército mulhorandino. También tienen operativos provocando malestar en las
+ciudades khessentanas de Cimbar, Luzhkheq y Surenar.
+d% Séquito
+01-10 10 zombis humanos plebeyos
+11-20 6 necrófagos y 2 necrarios
+21-35 5 sombras y 1 incorpóreo
+36-50 4 incorporales
+51-65 3 zombis trogloditas y 1 momia
+66-80 2 esqueletos ettin
+81-90 1 esqueleto troll y 1 mohrg
+91-100 1 ogro zombi y 1 devorador

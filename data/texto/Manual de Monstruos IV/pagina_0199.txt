@@ -1,0 +1,112 @@
+ZURCIDOR MECANICO
+Esta minúscula criatura mecánica revolotea gracias a un par de alas
+que zumban como las de un colibrí. Su diminuto rostro se parece
+vagamente al de un humano, mientras que su cola termina en un
+afilado aguijón.
+ZURCIDOR MECÁNICO VD 1/2
+Constructo Menudo (extraplanario, legal) siempre LN
+Inic +4; Sentidos visión en la oscuridad 60”, visión en la
+penumbra; Avistar +1, Escuchar +1
+Idiomas abisal, celestial, infernal (sólo comprenderlos)
+CA 18, toque 16, desprevenido 14 (+2 tamaño, +4 Des, +2 natural)
+inmune inmunidades de constructo
+Vel 10' (2 casillas), VI 30' (perfecta); Ataque elástico
+C/C aguijón +6 (142-4 más veneno)
+Espacio 2,5'; Alcance 2,5'
+Atq base +0; Prs -12
+Opciones de ataque golpe alineado (legal), veneno (CD 12, 1d4
+Des/1d4 Des)
+Acciones especiales toque reparador
+Características Fue 3, Des 19, Con —, Int 4, Sab 12, Car 10
+CE rasgos de constructo, toque reparador
+Dotes Ataque elástico”, Soltura con una habilidad (Artesanía),
+Sutileza con las armas”
+Habilidades Artesanía (cualquiera) +4, Avistar +1, Esconderse
++12, Escuchar +1
+Avance —
+Veneno (Ex): la CD del TS incluye un bonificador +2 racial.
+Toque reparador (Sb): una vez al día, como acción estándar, un
+zurcidor mecánico puede tocar un objeto o constructo y
+repararle 1d8 puntos de daño.
+Los zurcidores mecánicos viven en el Nirvana de los mecanismos
+de Mechanus, donde cumplen un papel vital en la ecología del
+plano. Los magos y hechiceros del plano Material que se dedican
+ala construcción de constructos también los adoptan, como familiares o guardianes útiles de sus creaciones.
+ENJAMBRE DE ZURCIDORES MECÁNICOS VD 3
+Constructo Menudo (extraplanario, legal, plaga) siempre LN
+Inic +4; Sentidos visión en la oscuridad 60", visión en la
+penumbra; Avistar +3, Escuchar +3
+Idiomas abisal, celestial, infernal (sólo comprenderlos)
+CA 18, toque 16, desprevenido 14 (+2 tamaño, +4 Des, +2 natural)
+Inmune inmunidades de constructo, inmunidades de plaga
+Resiste mitad de daño cortante y perforante
+Debilidades vulnerabilidades de plaga
+Vel 10” (2 casillas), VI 30' (perfecta)
+C/C enjambre (1d6 más veneno y distracción)
+Espacio 10'; Alcance 0'
+Atq base +3; Prs —
+Opciones de ataque distracción, golpe alineado (legal), veneno
+Acciones especiales enjambre reparador, sacrificio del enjambre
+Características Fue 3, Des 19, Con -, Int 4, Sab 12, Car 10
+CE rasgos de constructo, rasgos de plaga
+Dotes Alerta, Soltura con una habilidad (Artesanía)
+Habilidades Artesanía (cualquiera) +7, Avistar +3, Escuchar +3
+Avance —
+Veneno (Ex): la CD del TS incluye un bonificador +2 racial.
+Distracción (Ex): Fortaleza CD 12, mareado 1 asalto. La CD del TS
+se basa en Constitución.
+Enjambre reparador (Sb): un enjambre de zurcidores mecánicos
+puede elegir no dañar a un constructo con su ataque de
+enjambre. Cuando el enjambre ocupe el espacio de un
+constructo al final de su turno, podrá repararle 1 punto de
+daño. El enjambre podrá emplear esta aptitud sobre sí mismo,
+si permanece 1 asalto sin moverse.
+Sacrificio del enjambre (Ex): un enjambre de zurcidores
+mecánicos puede elegir no dañar a un constructo con su
+ataque de enjambre. Cuando el enjambre ocupe el espacio
+de un constructo al final de su turno podrá curarle cierta
+cantidad de daño, hasta el máximo de los pg actuales del
+enjambre. El enjambre perderá una cantidad equivalente de
+pg, a medida que sus miembros se sacrifiquen como materia
+prima para reparar al constructo. Si esta aptitud reduce los pg
+del enjambre a 0, se disolverá.
+ESTRATEGIAS Y TÁCTICAS
+Los zurcidores mecánicos existen para reparar objetos y constructos dañados, pero cuando alguien los altere serán capaces de
+atacar osadamente a cualquier criatura. Los zurcidores se atacarán
+si alguien interfiere en sus tareas de reparación, o si sus amos les
+ordenan hacerlo.
+Estas criaturas pasan la mayor parte de su tiempo volando y se
+aprovecharán al máximo de su velocidad y Destreza, haciendo uso
+de tácticas de hostigamiento con sus aguijones. Primero irán a por
+los no constructos, empleando su veneno para debilitarlos antes
+de pasar a los constructos o muertos vivientes. Si queda dañado
+en combate, un zurcidor mecánico empleará su toque reparador
+sobre sí mismo.
+Los enjambres de zurcidores son más peligrosos. Podrán
+rodear a un objetivo y fustigarlo con sus alas metálicas, mientras
+le inyectan grandes cantidades de veneno. La capacidad de un
+enjambre para curarse a sí mismo repetidamente lo convierte en
+un enemigo aún más peligroso.
+ENCUENTRO DE EJEMPLO
+Los zurcidores mecánicos existen en grandes cantidades en el
+Nirvana de los mecanismos de Mechanus, donde cuidan de su
+entorno y ayudan a los inevitables. En el plano Material suelen
+hacer acto de presencia en compañía de magos u otros personajes
+interesados en los constructos.
+Furia del gólem (NE 8): un gólem de carne se ha vuelto bersérker justo tras su creación y ha matado a su amo. Se abrió paso
+por la fuerza hasta salir del hogar del mago y ahora vaga por las
+calles, seguido por dos enjambres de zurcidores mecánicos. Los |
+zurcidores estaban al servicio del mago, pero estaban en otra sala |
+cuando el gólem lo atacó y no se han enterado de la muerte de su
+amo. Ahora se dedican a seguir al constructo con gran diligencia
+mientras ataca caprichosamente a los lugareños, reparando cualquier daño que sufra.
+ECOLOGÍA
+En Mechanus, los zurcidores mecánicos se afanan por reparar
+las partes dañadas del plano mecanizado y curar a sus habitantes
+constructos, siempre con la meta de mantener el orden perfecto.
+Dado que no son originarios del plano Material, no encajan en su
+ecología de ninguna manera. Una vez traídos aquí, los zurcidores
+mecánicos rara vez abandonan la presencia de su convocador y
+prefieren permanecer bajo techo.
+Los zurcidores mecánicos se alimentan de pequeños trozos
+de metal y óxido a la vez que realizan sus reparaciones. Sus amos

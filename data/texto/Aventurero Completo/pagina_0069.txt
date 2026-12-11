@@ -1,0 +1,98 @@
+que su objetivo no puede beneficiarse de su bonificador de
+Destreza. Este daño adicional se aplica a los ataques a distancia
+siel objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+noson vulnerables a éste. Vadamar puede elegir causar daño
+oletal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Dagaconjurar (Ex): Vadamar puede lanzar un conjuro con
+componentes somáticos y materiales incluso cuando empuñauna
+dagaen cada mano. Si sostiene cualquier otra cosa que nosea una
+diga debe tener al menos una manolibre para lanzar un conjuro
+querequiera alguno de estos componentes. Conjurar de esta forma
+provoca ataques de oportunidad de la forma habitual.
+Dagaconjurar doble (Ex): Vadamar puede retener la
+descarga de un conjuro de toque por cada daga que empuñe.
+Debe especificar qué daga retiene cuál de estos conjuros en
+eImomento del lanzamiento de éstos. Si una de estas dagas
+dejasus manos, el conjuro se disipa de inmediato
+Encontrar trampas (Ex): Vadamar puede encontrar, desarmaro desactivar trampas con una CD de 20 o superior. Puede
+ilizarla habilidad de Buscar para localizar trampas mágicas y la
+deInutilizar mecanismo para desactivarlas (CD de 25 +el nivel
+delconjuro utilizado para crearlas). Si su resultado en Inutilizar
+"mecanismo supera en 10 o más la CD de la trampa, descubre
+cómo desactivarla sin tener que dispararla o desarmarla.
+Evasión (Ex): de verse sometido a un ataque que normalente permite un TS de Reflejos para medio daño, Vadamar
+rosufre ninguno si realiza la salvación con éxito.
+Jamiliar: el familiar de Vadamar es un sapo llamado
+Berkich. Éste utiliza la salvación base de Vadamar siempre
+que sea mejor que la suya. Las aptitudes y características de
+Berkich se resumen más adelante.
+Beneficios del familiar: Vadamar obtiene beneficios
+ispeciales por tener un familiar. Berkich le confiere +3 puntos
+degolpe (incluidos en las estadísticas de Vadamar). Berkich
+y Vadamar comparten las cualidades especiales de vínculo
+y compartir conjuros.
+Alerta (Ex): Berkich proporciona a su amo Alerta siempre
+cuando se encuentre a 5' o menos de él.
+Compartir conjuros (Ex): Vadamar puede hacer que cualquier
+conjuro que lance sobre sí mismo afecte también a Berkich si
+Ésteestáa So menos en el momento de hacerlo. Además, puede
+linzarun conjuro con un objetivo de “tú” sobre su familiar.
+Vínculo de empatía (Sb): Vadamar puede comunicarse telepáticamente con su familiar hasta una distancia de 1 milla.
+Hamo posee la misma relación que tenga su familiar con los
+ibjetos o lugares.
+Infusión arcana (Sh): Vadamar puede infundir poder de
+Onjuros arcanos en sus dagas, permitiéndole temporalmente
+infligir daño adicional por energía. Para utilizar esta aptitud,
+debe perder de su memoria un conjuro arcano preparado. Elige
+una daga que esté esgrimiendo y un tipo de energía (fuego, frío o
+electricidad) cuando activa esta aptitud y ésta inflige 1d6 puntos
+de daño adicionales del tipo de energía escogida. Este efecto
+tiene una duración de tantos asaltos como nivel tenga el conjuro
+sacrificado. Utilizar esta aptitud varias veces en la misma daga
+no apila los efectos, ni siquiera si se escogen distintos tipos de
+energía. Siarroja la daga, el daño por energía se aplica a ese ataque,
+pero el efecto se disipa inmediatamente. Utilizar esta aptitud es
+una acción rápida que no provoca ataques de oportunidad.
+Invocación del cuchillo (Sb): Siempre que Vadamar lance
+un conjuro arcano que inflija daño por energía, puede convertir
+la mitad del causado por éste en daño por corte mágico. La RE
+nosele aplica, pero es posible que la RD sí. Este poder no afecta
+ala capacidad de resistir el conjuro afectado mediante un TS o
+la resistencia a conjuros de una criatura. Utilizar esta aptitud
+no precisa de una acción; su uso es parte de la necesaria para
+lanzar el conjuro afectado. Invocación del cuchillo sólo puede
+afectar conjuros con una duración instantánea.
+Rasgos de elfo: los elfos poseen inmunidad alos conjuros
+y efectos mágicos de dormir. Cuando uno de ellos pase a 5”
+o menos de una puerta secreta u oculta, tendrá derecho a
+una prueba de Buscar para advertir su presencia como si la
+estuviera buscando activamente.
+Conjuros de mago preparados (11*nivel de lanzador): O: detectar
+magia, impacto críticoj; leer magia, luces danzantes, toque de fatiga
+(+12 toque c/c; CD 13); 11: armadura de mago, contacto electrizante (+12 toque c/c), escudo, rayo de debilitamiento (+13 toque
+a distancia); 2%: invisibilidad, postura de dagaconjurof (2), rayo
+abrasador (+13 toque a distancia), toque de idiotez (+12 toque c/c);
+3:: acelerar, desplazamiento, disipar magia, rayo relampagueante
+(CD 16), toque vampírico (+12 toque c/c); 4:: alarido (CD 17),
+enervación (+13 toque a distancia), piel pétrea; 5%: cono de frío
+(CD 18), forma sombríat, 6: heroísmo mayor.
+Libro de conjuros: todos los indicados anteriormente más 0:
+todos los demás; 1: arma mágica, caída de pluma, causar miedo,
+identificar, manos ardientes, proyectil mágico, retirada expeditiva
+rápida;
+filost, flecha ácida de Melf mano espectral, resistencia de oso; 35: arma
+espectrali, arma mágica mayor, muro de viento, runas explosivas; 42:
+convocar monstruos IV, muro de fuego, tentáculos negros de Evard;
+5%: nube aniquiladora, vuelo de largo recorrido; 6:* capa marinaf,
+visión verdadera.
+Nuevo conjuro descrito en el Capítulo 5.
+Posesiones: amuleto de armadura natural +3, anillo de protección
++2, daga +2, daga de adamantita, arco largo con 20 flechas de
+gran calidad, guantes de destreza +2, varita de proyectiles mágicos
+(nivel 99; 10 cargas), varita de invisibilidad (16 cargas), rollo de
+pergamino de acelerar; libro de conjuros, 16 po.
+Berkich, familiar sapo: VD >; bestia mágica Diminuta; DG
+astucia de zorro, convocar monstruo II, entramado de

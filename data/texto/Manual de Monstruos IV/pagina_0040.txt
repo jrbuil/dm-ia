@@ -1,0 +1,114 @@
+Este cuerpo, que avanza a trompicones con paso inestable, consiste en
+una gran esfera de carne putrefacta e hinchada. Sus ojos inyectados
+en sangre se mueven sin cesar y un sonido gorjeante surge de lo más
+profundo de su garganta.
+CAMINANTE DE LA PLAGA VD 3
+Muerto viviente Mediano siempre CM
+Inic -2; Sentidos visión en la oscuridad 60'; Avistar +1, Escuchar +10
+Idiomas comprende las órdenes de su creador
+CA 12, toque 8, desprevenido 12 (-2 Des, +4 natural)
+Inmune inmunidades de muerto viviente
+Vel 20 (4 casillas)
+€/C 2 garras +8 cada una (1d6+4 más toque enfermizo)
+Espacio 5'; Alcance 5'
+Atq base +3; Prs +7
+Opciones de ataque toque enfermizo
+Acciones especiales explosión pútrida
+Características Fue 18, Des 6, Con -, Int 4, Sab 13, Car 3
+CE objetivo hinchado, rasgos de muerto viviente
+Dotes Dureza, Soltura con un arma (garras), Soltura con una
+habilidad (Escuchar)
+Habilidades Avistar +1, Escuchar +10, Trepar +7
+Avance —
+Toque enfermizo (Sb): cualquier criatura viva golpeada por las garras
+de un caminante de la plaga deberá superar un TS de Fortaleza
+contra CD 13, o verse asaltada por un dolor y unas náuseas
+insufribles, que la dejarán indispuesta durante 1 minuto. La CD
+del TS se basa en la Constitución. Las criaturas inmunes a las
+enfermedades no se verán afectadas por esta aptitud.
+Explosión pútrida (Ex): cuando quede reducido a una cuarta
+parte o menos de sus pg iniciales, un caminante de la plaga
+podrá emplear una acción rápida para estallar. Esta explosión
+tiene un radio de 30' y causa 3d6 puntos de daño a todas
+las criaturas en su área. Todas las criaturas vivas afectadas
+quedarán mareadas durante 1 asalto; un TS de Reflejos contra
+CD 15 reducirá el daño a la mitad y negará el mareo. La CD del
+TS se basa en Constitución e incluye un bonificador +2 racial.
+Si queda reducido a 0 pg antes de poder activar esta
+aptitud, el caminante de la plaga se desmoronará en un
+montón de carne putrefacta.
+Objetivo hinchado (Ex): el penalizador -4 por disparar a un
+combate cuerpo a cuerpo no se aplica a los ataques a
+distancia realizados contra un caminante de la plaga. El
+penalizador se sigue aplicando, eso sí, a las demás criaturas
+trabadas en combate con él.
+Un caminante de la plaga es un arma muerta viviente, creada por
+magos y clérigos malignos. Su cuerpo torturado está lleno de carne
+putrefacta, materia en descomposición y demás basura infecta. En
+combate puede explotar voluntariamente si ha sufrido bastante
+daño, rociando la zona adyacente con una metralla vomitiva.
+ESTRATEGIAS Y TÁCTICAS
+Los caminantes de la plaga son demasiado obtusos como para
+actuar de forma independiente; en combate suelen estar liderados
+por sus creadores u otros líderes. Debido a su aptitud de explosión
+pútrida, los caminantes de la plaga suelen avanzar por delante de
+sus aliados. A los grandes trasgos, en concreto, les encanta emplear
+a estas criaturas, ya que sus ejércitos y unidades de combate tienen
+la disciplina suficiente para esperar a que estos seres detonen.
+Los orcos y demás criaturas caóticas se abalanzan a la refriega y
+tienden a sufrir los efectos de las explosiones de los caminantes,
+aunque tal posibilidad rara vezimpide que un clérigo de Gruumsh
+cree y emplee a estos muertos vivientes.
+Los señores de la guerra grandes trasgos más inteligentes
+ordenan a sus arqueros que apunten a los caminantes de la plaga
+cuando entran en contacto con el enemigo, y los lanzadores de
+conjuros malignos suelen lanzar bolas de fuego, rayos relampagueantes y conjuros similares contra ellos. Además de herir a quienes
+estén cerca de sus creaciones, estos conjuros a menudo bastarán
+para activar su explosión pútrida.
+Los muertos vivientes inteligentes, sobre aquellos lanzadores de
+conjuros que puedan crear estos engendros, emparejan a los caminantes de la plaga con sirvientes muertos vivientes incorporales. Si
+el caminante explora, sus compañeros ignorarán el efecto y seguirán luchando tal cual. Esta combinación es especialmente letal
+contra enemigos indispuestos o incapacitados por los mareos.
+ENCUENTROS DE EJEMPLO
+En muchos sentidos, los caminantes de la plaga son máquinas
+de guerra muertas vivientes liberadas en el campo de batalla.
+Un caminante mal empleado puede crear tantos quebraderos de
+cabeza a sus aliados como al enemigo, por lo que estos monstruos
+son populares entre los humanoides o lanzadores de conjuros
+malignos, que tienen la inteligencia y habilidad necesarias para
+trazar planes y emplear tácticas de grupo.
+Trampa viviente (NE 3): los templos de Hextor a menudo
+emplean caminantes de la plaga como trampas vivientes. Los
+sumos sacerdotes hacen que se construya una trampa de foso
+Justo tras las puertas principales del templo. Cuando ataquen los
+intrusos, uno de los clérigos armará la trampa mientras los demás
+fortifican el lugar. En el fondo del foso hay un caminante de la
+plaga. Cuando un atacante caiga en su interior, el resorte de la
+tapa del pozo volverá a su lugar y se cerrará, dejando a la víctima
+atrapada en el fondo con el horror muerto viviente.
+Considera esta trampa como una trampa de foso de VD 2(GDM,
+pag. 71), excepto porque su tapa volverá a cerrarse de golpe tras
+haber sido activada. Esta tapa puede soportar un peso de hasta 400
+lbs. Tiene dureza 5, 10 pg y una CD para romperla de 18. Destruir
+el mecanismo que mantiene la tapa cerrada requiere una prueba
+de Inutilizar mecanismo contra CD 15.
+Equipo(NE 5): un can trasguero, empleado como batidor por un
+señor de la guerra gran trasgo, acompaña a un caminante de la plaga.
+Sigue sus pasos desde lejos y esperaa que un enemigo lo ataque. El can
+CONOCIMIENTO SOBRE LOS CAMINANTES
+DE LA PLAGA
+Los personajes con rangos en Saber (religión) pueden aprender
+más cosas sobre los caminantes de la plaga. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (religión)
+CD Resultado
+13 Esta criatura es un caminante de la plaga, un tipo
+especialmente desagradable de muerto viviente. Este
+resultado revela todos sus rasgos de muerto viviente,
+13 Las mugrientas garras de un caminante de la plaga
+pueden indisponer a una criatura.
+23 Cuando un caminante de la plaga sufre daño suficiente,
+puede detonar en una explosión enfermiza. Si muere de
+golpe, antes de hacer que su cuerpo estalle, sólo se
+desmoronará en un montón de carne podrida.

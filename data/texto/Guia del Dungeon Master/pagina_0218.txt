@@ -1,0 +1,90 @@
+4+5 y se apilan con los bonificadores deatmadura normales (ya .conlos au
+nificadores de escudo y los bonificadores de mejora de los escudos mágicos). Más aún, toda armadura mágica es también una. armadura de gran
+calidad, por lo que los penalizadores de armadura se reducen en 1.
+Además de un bonificador de mejora, la armadura puede tener aptitu- +
+des especiales, como la de resistir golpes críticos. o el ayudar a esconderse.+
+al portador. Las aptitudes especiales cuentan como bonificadores adicio-4
+males a la hora de determinar el valor de mercado de un objeto, p
+imejoran la CA. Un juego de armadura no puede tener un bonificador
+¡efectivo (el de mejora más cualquier otro equivalente por Saa
+¡cial):mayor de +10. Un juego de armadura con una aptitud especial debe |
+ltener, al menos, un bonificador de mejora de +1.
+Una armadura o un escudo pueden estar construidos de un material
+esisugl Tira un d%: 01-95 indica que el objeto es del tipo estándar, y 96-
+100 quiere decir que está hecho de una sustancia especial como la adamantita o el mithril (ver Materiales especiales”, página 283).
+¡- La armadura siempre. se crea de tal manera que, aunque ese tipo de ar-,
+madura venga con botas o guanteletes, esas piezas pueden intercambiare por otras horas o guanteletes mágicos.
+¡Nivel de lanzador para armadura y escudos: el nivel de lanzador |
+de un escudo o armadura mágica con una aptitud especial se da en la des- 1.
+cripción del objeto, Para un objeto que sólo tenga bonificadores de mejora, el nivel del lanzador es tres veces el del bonificador de mejora. Si un
+objeto tiene a la vez un bonificador de mejora y una aptitud especial, se
+debe cumplimentar el mayor de los dos niveles de lanzador requeridos.
+Escudos: los bonificadores de mejora del escudo se apilan con los de la ar-
+[madura, por lo que un escudo grande de acero +1 y una cota de mallas +1 otorgan
+lunbonificadortotal de +9 ala CA. Los bonificadores de mejora del escudo no ;
+pelentan como bonificadoresal ataque o al daño cuando se utiliza el escudo pairagolpear. La aptitud especial “golpeador”, sin embargo, otorga un bonificador
++1 al ataque y al daño (consulta la descripción de la aptitud especial). Podrías,
+¡de hecho, construir un escudo que también actuara como un arma mágica, pe-
+¡nel coste por el bonificador mágico ofensivo debería ser añadido al coste del
+Ibonificador defensivo del escudo: Por ejemplo, un broquel +1 con espinas de eslcudo +1 costaría 3.475.po (15 po por el broquel básico, 150 para que sea de gran ,
+calidad, 1.000 para el bonificador+1 ala CA, 10 po para las espinas, 300 para ha- .
+cerlas de gran calidad, y 2.000 para hacer que las espinas sean-un arma+1).
+De la misma manera que sucedería con la armadura, las aptitudes es-¿
+peciales del escudo se suman al valor de mercado como añadidos al
+ficador del escudo, aunque no mejoren la CA. Un escudo no puede tener
+un bonificador efectivo. (el de mejora más cualquier otro bonificador¿
+equivalente por aptitud especial) mayor. de +10. Un escudo con una aptitud especial debe tener, al menos, un bonificador +1 de mejora.
+Dureza del escudo y puntos de golpe: cada +1 del bonificador de mejora añade 2 a la dureza del escudo y-10 asus puntos de golpe. Por ejemplo,
+un escudo pesado de. acero +3 tiene dureza 16 y 50 pg (verla tabla 8-8 del Manual del jugador, para la dureza y puntos de golpe de los escudos corrientes).
+_Activación: normalmente un personaje se beneficia de una armadura
+lo escudo mágico de la misma manera en que lo hace de una armadura o
+¿escudo mundanos: llevándolos, Si la armadura o el escudo tienen una apititud especial que el usuario necesita activar (como en un escudo animado), entonces el usuario normalmente tendrá que pronunciar la palabra
+de mando (una acción estándar).
+Generación aleatoria: para generar aleatoriamente una armadura ón
+escudo mágicos, primero tira en la tabla 7-2; armadura y escudos, y luego
+en la tabla 73: tipos de armadura aleatorios, o en la tabla 7-4: tipos de escudo aleatorios, según se indique, Utiliza las tablas 7=5: aptitudes especiales de las armaduras, 7-6: aptitudes especiales de los escudos, 7-7; armaduras específicas, o 7-8: escudos específicos, si también. se indica. Por
+¿ejemplo, en la tabla 72, tirando un 94 en la columna Intermedio se indica
+¡una aptitud especial y orra tirada. La segunda tirada es un 29, lo que indica ;
+esultado de 64 enla tabla 7-5: aptitudes especiales de
+uras, indica resistente a la electricidad, Finalmente, una tirada de .
+44en la tabla 7-3: tipos de armadura aleatorios, indica cota de mallas, porlo,
+¡que el resultado es una cota de mallas +2 resistente a la electricidad.
+Armaduras para criaturas inusuales: el coste de la armadura para las
+criaturas que no sean humanoides, así como para las criaturas que no seany
+TABLA.7—5; APTITUDES ESPECIALES DE LAS ARMADURAS
+Menor Intermedia Mayor Aptitud especial Modif. al precio base |
++= 30-84 34-35  Deinvulnerabilidad Bonif. +31,
+LL = 35-89 36-40  Fortificante moderada Bonif. +3),
+- - 59-63 Resistente al ácido, ejondas +42.000 po
+- - 69-73 — Resistente a la electricidad, mejorada +42.000 po |
+- - 79-83 Resistente al sonido, mejorada +42.000 po y
+- - 90. De controlar muertos vivientes. +49,000 po./
+E - 91-92 Fortificante intensa Bonif. +51. |
+- - 93-94 Resistente a conjuros (19) Bonif. +51.
+- - 95 Resistente al ácido, mayor +66.000 po
+- - 96 Resistente al frío, mayor +66.000 po
+- = 97 Resistente a la electricidad, mayor  +66.000 po
+- - 98 Resistente al fuego, mayor +66.000 po
+- = 99 Resistente al sonido, mayor +66.000 po
+100 100 100 Tira de nuevo dos veces? -
+¿1 Añádelo al precio de mercado por.el bonificador de mejora de la tabla 7-2:
+armadura y escudos, para.determinar el precio total de mercado.
+2 Si sale una aptitud especial dos. veces,.sólo cuenta una. Si salen dos
+versiones de la.misma.aptitud especial, utiliza la mejor.
+ni Pequeñas ni Medianas, difiere de los valores que se dan en las tablas 7-3
+y 7-4, tal como se describe en la barra lateral Armadura para criaturas inusuales' en el Capítulo 7 del Manual del jugador. El coste para que sea de gran
+calidad o para cualquier mejora mágica sigue siendo el mismo.
+Descripciones de las aptitudes especiales de las
+armaduras y de los escudos mágicos
+La mayoría de las armaduras y escudos mágicos sólo tienen bonificadores
+de mejora, pero estos objetos también pueden tener las aptitudes especiales detalladas aquí. Una armadura-o un escudo con una aptitud especial debe tener, al menos, un bonificador de mejora +1.
+Animado: si se le ordena, un escudo animado flota dentro de un radio |
+de 2 del portador, protegiéndolo como si éste lo estuviera utilizando, pe- 1
+ro dejando libres sus dos manos. Un escudo sólo protege. a un personaje |
+ala vez. Un personaje con un escudo animado sigue sufriendo los pena-4
+¡lizadores asociados al uso de un escudo, como los de armadura, fallo de |
+conjuro arcano, y .notenercompetenciaenél_______ pi
+Transmutación fuerte. NL 12. Fabricar armas. y. armaduras mágicas, 4
+Lanimar los objetos. Precio: bonificador +2 E
+| _Atrapaflechas: un escudo con esta aptitud atrae A hacistlesamisa
+¿distancia Tiene un honificador de desvío de +1 contra las armas a distancia porque los proyectiles y las armas arrojadizas se lanzan hacia él.

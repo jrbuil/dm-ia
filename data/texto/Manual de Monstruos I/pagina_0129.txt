@@ -1,0 +1,118 @@
+Organización: solitario, compañía (2-4) o partida (6-15)
+Valor de desafío: 8
+Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: legal maligno (siempre)
+Avance: 11-15 DG (Grande); 16-30 DG (Enorme)
+Ajuste de nivel: —
+Este ser se parece a un gigante poderoso con la piel color rojo ladrillo, ojos llameantes, pequeños cuernos y colmillos prominentes.
+Los ifrit (singular: ifriti) son genios del plano Elemental del fuego. Se dice
+que están hechos de basalto, bronce y llamas congeladas.
+La mala fama de los ifrit se debe a su odio a servir a un amo, su sed de
+venganza, su naturaleza cruel y su capacidad para seducir y engañar. Su hogar
+principal es la fabulosa ciudad de Oropel, aunque existen numerosos puestos
+avanzados de estas criaturas a lo largo y ancho del plano Elemental del fuego,
+puestos militares desde los que se vigila u hostiga a las demás criaturas del
+plano. Son enemigos de los djinn y les atacan siempre que los encuentran.
+Los ifrit están gobernados por un gran sultán que vive en la ciudad de
+Oropel. Éste recibe el consejo de varios beys, emires y maliks, en las cuestiones relacionadas con el plano, y de seis grandes bajás, que se ocupan de
+los asuntos en el plano Material.
+La ciudad de Oropel es una enorme ciudadela que alberga a la mayoría
+de los ifrit. Flota sobre las regiones cálidas del plano y está rodeada por lagos
+y mares de fulgente magma. La ciudad descansa sobre una semiesfera de
+oropel resplandeciente, de unas cuarenta millas de diámetro. De las torres
+superiores se elevan los minaretes del gran baluarte del palacio del sultán,
+que, según se dice, esconde en su interior grandes riquezas. Su población
+supera con creces la de cualquier gran ciudad del plano Material.
+Un ifriti tiene unos 12 de estatura y pesa en torno a 2.000 lb,
+Estas criaturas hablan ígnaro, común, aurano e infernal.
+Combate
+Alos ifrit les encanta engañar, aturdir y confundir a sus oponentes, no sólo
+como diversión, también como táctica de combate.
+Aptitudes sortílegas: a voluntad: detectar magia, flamear, pirotecnia (CD
+14) y rayo abrasador (1 rayo solamente); 3 al día: invisibilidad y muro de fuego
+(CD 16); 1 al día, conceder hasta tres deseos (a criaturas que no sean genios),
+forma gaseosa, imagen permanente (CD 18), y polimorfar (solamente a sí mismo).
+Estas aptitudes son como los conjuros lanzados por un lanzador de conjuros
+de 12? nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Calor (Ex): el cuerpo al rojo vivo del ifriti inflige 1d6 puntos adicionales
+de daño por fuego siempre que golpea en cuerpo a cuerpo o, en caso de realizar una presa, cada asalto en que mantenga inmovilizado al oponente.
+Cambiar de tamaño (St): dos veces al día, un ifriti puede cambiar de forma
+mágica el tamaño de una criatura. Esta aptitud funciona igual que un conjuro
+de agrandar persona o reducir persona (el ifriti escoge cuándo utilizar la aptitud),
+excepto que la aptitud también puede funcionar en el ifriti. Una salvación de
+Fortaleza (CD 13) niega el efecto. La CD de la salvación utiliza el bonificador
+de Carisma. Esta aptitud es equivalente a un conjuro de 2* nivel.
+JANNI
+Ajeno Mediano (nativo)
+Dados de golpe: 6d8+6 (33 pg)
+Iniciativa: +6
+Velocidad: 20' (4 casillas), VÍ 15 (perfecta); velocidad base terrestre 30),
+velocidad base voladora 20' (perfecta)
+CA: 18 (+2 Des, +1 natural, +5 cota de mallas), toque 12, desprevenido 16
+Ataque base/Presa: +6/+9
+Ataque: cimitarra +9 c/c (1d6+4/18-20) o arco largo +8 a distancia
+Ataque completo: cimitarra +9/+4 c/c (1d6+4/18-20) o arco largo +8/
++3 a distancia (1d8/x3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, cambiar de tamaño
+Cualidades especiales: aguante elemental, desplazamiento de plano,
+resistencia al fuego 10, telepatía hasta 100, visión en la oscuridad hasta 60'
+Salvaciones: Fort +6, Ref +7, Vol +7 J
+Características: Fue 16, Des 15, Con 12, Int 14, Sab 15, Car 13 j
+Habilidades: Artesanía (dos cualesquiera) +11, Averiguar intenciones 1 +
++11, Avistar +11, Concentración +10, Diplomacia +3, Escapismo il
++6, Escuchar +11, Moverse sigilosamente +6, Tasación +11, Uso de
+cuerdas +2 (+4 con ataduras)
+Dotes: Esquiva, Iniciativa mejorada?*, Movilidad, Reflejos de combate o
+Entorno: desiertos cálidos
+Organización: solitario, compañía (2-4) o partida (6-15) |
+Valor de desafío: 4 Jj
+Tesoro: estándar ]
+Alineamiento: neutral (normalmente) J
+Avance: 7-9 DG (Mediano); 10-18 DG (Grande)
+Ajuste de nivel: +5 A
+Esta criatura tiene la apariencia de un humano alto. Permanece de pie orgullosamente, con un porte regio que es casi palpable.
+Los jann (singular: janni) son los genios más débiles. Están formados a partir,
+de los cuatro elementos y, por tanto, deben pasar la mayor parte de su tiempo
+en el plano Material. Prefieren los desiertos deshabitados y los oasis recóndi-,
+tos, donde pueden disfrutar a un tiempo de intimidad y seguridad. j
+La sociedad de los jann es muy abierta, tratándose de igual manera a
+varones y mujeres. Cada tribu está gobernada por un jeque y uno o dos
+visires. Los jeques excepcionalmente poderosos reciben el título deemiry 1
+en tiempos de necesidad, reúnen y dirigen grandes fuerzas formadas por,
+jann y, a veces, también por aliados humanos. |
+Muchas partidas de jann son nómadas, y viajan de oasis en oasis con sus.
+rebaños de camellos, cabras u ovejas. Estos jann itinerantes parecen com:
+pletamente humanos y a menudo son confundidos con éstos, hasta que,
+se les ataca. El territorio de una tribu de jann puede extenderse cientos de |
+millas en todas direcciones. ñ.
+Los jann hablan común, un idioma elemental (aurano, acuano, ígnaro 0,
+térraro), y un idioma de alineamiento (celestial, abisal o infernal). '
+Combate
+Los jann son físicamente fuertes y valientes, y no se toman a bien los insultos ni los agravios. Si se encuentran con un enemigo al que no puedan
+derrotar en una pelea, utilizan el vuelo e invisibilidad para reagruparse y
+maniobrar hasta una posición más ventajosa.
+Aptitudes sortílegas: 3 al día: hablar con los animales e invisibilidad. Estas
+aptitudes son como los conjuros lanzados por un lanzador de 12> nivel. Una
+vez al día, puede crear comida y agua como si fuera lanzado por un lanzadorde. +
+72 nivel y utilizar excursión elérea durante 1 hora como el conjuro lanzado porun
+lanzador de 122 nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Aguante elemental (Ex): un janni puede sobrevivir en los planos Elementales del agua, el aire, el fuego y la tierra hasta un máximo de 48 horas.
+Si, transcurrido ese tiempo, no logra regresar al plano Material, sufrirá 1
+punto de daño por hora adicional pasado en el plano Elemental, hasta que
+muera o logre regresar al plano Material.
+Cambiar de tamaño (Sh): dos veces al día, un janni puede cambiar de forma
+mágica el tamaño de una criatura. Esta aptitud funciona igual que un conjuro 1
+de agrandar persona o reducir persona (el janni escoge cuándo utilizar la aptitud)
+excepto que la aptitud también puede funcionar en el janni. Una salvación de
+Fortaleza (CD 13) niega el efecto. La CD de la salvación uriliza el bonificador
+de Carisma. Esta aptitud es equivalente a un conjuro de 2? nivel.
+OOOO GIGANTE
+Los gigantes combinan un gran tamaño con una fuerza todavía mayor, lo]
+que les concede una capacidad sin igual a la hora de sembrar la destruc-| $
+ción, para desgracia de toda criatura o cosa lo bastante desafortunada como].
+para interponerse en su camino. J
+Poseen una reputación de toscos y estúpidos, que resulta merecida!
+sobre todo entre las variedades malignas. La mayoría confían ensu
+legendaria fuerza para resolver sus problemas: cualquier dificultad que
+no pueda superarse mediante la fuerza bruta no merece siquiera su pre-

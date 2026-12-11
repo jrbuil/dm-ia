@@ -1,0 +1,101 @@
+o CAMBIANTE
+Cambiante, Gue 1" nivel
+Humanoide Mediano (cambiaformas)
+Dado de golpe: 1d8+1 (5 pg)
+e Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 15 (Destreza +1, cuero tachonado +3, escudo ligero +1), toque
+11, desprevenido 14
+Ataque base/Presa: +1/+2
+Ataque: hacha de batalla +2 c/c (1d8+1/x3) o hacha arrojadiza +2
+a distancia (1d6+1)
+Ataque completo: hacha de batalla +2 c/c (1d8+1/x3) o hacha
+arrojadiza +2 a distancia (1d6+1)
+Frente/Alcance: 5/5
+Ataques especiales: cambio 1/día (colmillos largos)
+Cualidades especiales: rasgos de cambiante
+Tiros de salvación: Fort +3, Ref +1, Vol 4
+Características: Fue 13, Des 13, Con 12, Int 8, Sab 9, Car 6
+Habilidades: Avistar +1, Equilibrio +2, Escuchar +1, Trepar +2,
+Saltar +2
+Dotes: Alerta
+Entorno: llanuras templadas
+Organización: solitario, banda (2-4), grupo (5-12 más 30% de no
+combatientes más 2 ancianos de 3.* nivel y 1 jefe de 5-82 nivel)
+Valor de desafío: 1/2
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: según clase de personaje
+Ajuste de nivel: +0
+Este humanoide ágil tiene una postura encorvada, saltando y
+brincando mientras camina. Su rostro muestra rasgos animales,
+con una nariz ancha y chata, los ojos grandes con cejas pobladas,
+orejas puntiagudas y pastillas densas. Una sonrisa algo amenazante revela unos colmillos afilados.
+Los cambiantes, a veces llamados “licadeudos”, son descendientes
+de humanos y licántropos naturales. Los cambiantes no pueden
+cambiar por completo de forma, pero si adoptar ciertos rasgos animales en un estado al que ellos llaman “el cambio”. Los cambiantes
+han evolucionado hasta formar una raza propia capaz de reproducirse. Tienen su propia cultura distintiva, tradiciones e identidad.
+A A A A A A
+DOTES DE CAMBIANTE
+Las siguientes dotes sólo están disponibles para los personajes cambiantes. Para dotes de cambiante adicionales, consulta el Capítulo 3:
+características heroicas, en el Escenario de campaña de EBerrOoN.
+Rasgo de cambiante adicional [cambiante]
+Manifiestas un segundo rasgo de cambiante cuando cambias.
+Prerrequisitos: cambiante, otras dos dotes de cambiante.
+Beneficio: elige un segundo rasgo de cambiante entre los descritos
+en la sección Rasgos de cambiante. Manifiestas todos los beneficios
+del segundo rasgo excepto el bonificador temporal a la puntuación
+de una característica.
+Agente curativo [cambiante]
+Cuando tu período actual de cambio termina, te curas una cantidad
+limitada de daño.
+Prerrequisitos: cambiante, Con 13.
+La personalidad y comportamiento de los cambiantes se ve influenciada por su naturaleza animal. Muchos son groseros y toscos, mientras
+otros se muestran tranquilos, astutos y solitarios. Así como la mayoría
+delicántropos son carnívoros, los cambiantes poseen una personalidad
+depredadora y en la mayoría de situaciones piensan en términos de
+cazador y presa. Consideran la supervivencia como un desafío y se
+esfuerzan por ser autosuficientes, adaptables e ingeniosos.
+Un cambiante típico mide unos 5 3” y pesa 140 lb. Los cambiantes hablan común y suelen aprender los idiomas de sus vecinos en
+las áreas salvajes y rurales donde viven, incluyendo élfico, gnomo, >
+mediano y silvano.
+COMBATE t y
+Los cambiantes son agresivos y salvajes cuando luchan. Cuando
+se sienten superiores a sus oponentes, suelen acecharlos como a
+presas, permaneciendo escondidos hasta que puedan atacar por
+sorpresa. Evitan a los oponentes más fuertes pero lucharán de
+manera salvaje si se ven obligados a ello.
+Cambio (Sb): un cambiante puede invocar su herencia licantrópica para tener breves estallidos de poder físico. Una vez al día, un
+cambiante puede entrar en un estado que se parece a la furia de un
+bárbaro. Cada cambiante tiene uno de los seis rasgos de cambiante
+(características que se manifiestan durante el cambio de un per
+sonaje). Cada rasgo de un cambiante proporciona un bonificador
++2 a una de las puntuaciones de característica física del personaje
+(Fuerza, Destreza o Constitución) y le concede alguna otra ventaja.
+El cambio es una acción gratuita que dura un número de asaltos igual a 3 +modificador de Con del cambiante (si un rasgo del
+cambiante o cualquier otro efecto incrementa la Constitución del
+personaje, emplea el modificador mejorado). Un cambiante puede
+adquirir dotes para mejorar esta aptitud (ver a continuación). Cada
+dote de cambiante que adquiera un personaje incrementará la
+duración del cambio en un asalto. Por cada 2 dotes de cambiante
+que adquiera un personaje, aumentará en 1 el número de veces
+que pueda invocar la actitud de cambio. De esta manera, un personaje con 2 dotes de cambiante podrá cambiar dos veces al día (en
+lugar de una) y cada uso de la actitud durará un número de asaltos
+igual a S (en lugar de 3) +modificador de Con del cambiante.
+El cambio, aunque está relacionado con la licantropía y se desarrolla a partir de ella, no es ni una infección ni una maldición. No se
+transmite por medio de los ataques de garra o mordisco, ni se puede
+curar a un cambiante; el cambio es una aptitud natural de su raza.
+A A A DS
+Beneficio: cuando terminas un cambio, inmediatamente curas un
+número de puntos de golpe igual a tu nivel de personaje. Este beneficio no tiene lugar si mueres (a —10 puntos de golpe) antes de que
+acabe el período de cambio.
+Defensa de cambiante [cambiante]
+Al bucear más en tus raíces de cambiante, desarrollas la capacidad de
+ignorar parte del daño de cada ataque.
+Prerrequisitos: cambiante, otras dos dotes de cambiante.
+Beneficio: mientras dure el cambio, obtienes RD 2/plata.
+Instintos de cambiante [cambiante]
+Tu herencia te ha proporcionado sentidos agudos y reflejos rápidos,
+así como haber aprendido a confiar en tus desarrollados instintos.
+Prerrequisitos: cambiante.
+Beneficio: ganas un bonificador +1 a las pruebas de Escuchar, Averiguar intenciones y Avistar, así como un +2 a las pruebas de iniciativa.

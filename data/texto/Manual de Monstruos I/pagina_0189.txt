@@ -1,0 +1,115 @@
+Grandullón
+Este humanoide mide un poco más de la mitad de un humano. Tiene una _
+complexión atlética, piel clara y cabello rubio. H
+Los grandullones son bastante raros entre los medianos. In
+Miden unos 4' de alto o más y pesan entre 30 y 35 Ib. Por regla general Ve
+hablan élfico además del común y el mediano, y disfrutan mucho con la Eu
+compañía de los elfos. A
+Rasgos de los grandullones (Ex): estos rasgos son además de los A
+rasgos de mediano piesligeros, excepto donde se diga lo contrario,
+— Bonificador racial de +2 a las pruebas de Avistar, Buscar y Escuchar. Al
+Igual que los elfos, los grandullones que pasan a 5' o menos de una puerta
+secreta u oculta tienen derecho a una prueba de Buscar como si la estuvie- Es
+ran buscando activamente. Este rasgo sustituye al bonifica- A
+dor +2 de los piesligeros a las pruebas de Escuchar. €
+— Los grandullones son menos atléticos que
+los piesligeros y no poseen ningún bonificador a las pruebas de Moverse sigilosamente, Saltar ni Trepar.
+Mediano de las profundidades
+Este humanoide mide un poco menos de
+la mitad de un humano. Tiene unq=
+complexión rechoncha, pero atlética, 4!
+piel rubicunda, cabello negro y liso Y
+ojos oscuros. *
+Estos medianos son más bajos
+rechonchos que la variedad más
+común, los piesligeros.
+Los medianos de las profundidades
+miden sobre los 2 1/2' de altura y pesan
+entre 30 y 35 lb. Les encantan las gemas y
+la mampostería fina, por lo que a menudo
+trabajan como joyeros o talladores de
+piedra. Rara vez se mezclan con los humanos y los elfos, pero les gusta la compañía
+de los enanos y hablan el idioma de éstos
+con fluidez.
+Rasgos de los medianos de las profundidades (Ex): estos rasgos son además de los
+de mediano piesligeros, excepto donde se diga
+lo contrario.
+— Visión en la oscuridad hasta 60".
+— Afinidad con la piedra: al igual
+que los enanos, los medianos
+de las profundidades reciben
+un bonificador racial de +2 a las
+pruebas para advertir las obras
+de mampostería poco
+frecuentes. Algo que no sea
+de piedra, pero que haya sido disfrazado
+para parecerlo, también se contará
+como una obra de este tipo. Con sólo Medusa
+acercarse a 10' o menos de una de esas
+obras, el mediano podrá realizar una prueba como si la cc
+estuviera buscando activamente; además, cuando intente localizar tram- 3
+pas de piedra, podrá utilizar la habilidad Buscar como si fuera pícaro. El v
+mediano de las profundidades también puede intuir la profundidad, sin- j
+tiéndola con la misma naturalidad con la que los humanos pueden indicar a
+qué es “arriba”. Ñ
+— Bonificador racial de +2 a las pruebas de Tasación, así como en
+las pruebas de Artesanía que estén relacionadas con la piedra o el 1
+metal. 1
+Son menos atléticos que los piesligeros y no reciben ningún
+bonificador a las pruebas de Moverse sigilosamente, Saltar ni I
+Trepar. f
+umanoide monstruoso Mediano _
+iciativa: +2
+locidad: 30' (6 casillas)
+aque base/Presa: +6/+6
+serpientes +8 c/c (1d4 más veneno) -
+“aque completo: arco corto +8/+3 a distancia (1d6/x3) o daga +8/+3
+spacio/Alcance: S'/5'
+'taques especiales: mirada petrificante, veneno 1
+1alidades especiales: visión en la oscuridad hasta 60' /
+Salvaciones: Fort +3, Ref +7, Vol +6
+Características: Fue 10, Des 15, Con 12, Int 12, Sab 13, Car 15
+NN. Habilidades: Avistar +8, Diplomacia +4, Disfrazarse +9 (+11a
+actuar), Engañar +9, Intimidar +4, Moverse sigilosamente +8
+Dotes: Disparo a bocajarro, Disparo preciso, Sutileza con
+las armas
+KR Entorno: marjales templados |
+Organización: solitario o sororal (2-4)
+Valor de desafío: 7
+Alineamiento: legal maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: — y
+Aunque a primera vista esta criatura;
+tiene la apariencia de una humana,
+bien proporcionada, un vistazo desde más. |
+cerca revela un rostro horrible, coronado por. una masa de,
+serpientes que se retuercen y sisean en vez de cabello, unos ojos que brillan:
+con un rojo profundo y cruel y una piel escamosa, de color tierra, '
+La medusa (Ndc: hay medusas varones, pero son la excepción) es una criatura
+odiosa y repulsiva, que petrifica a los seres viyos con su mirada. Valora
+los objetos de arte, la joyería fina y la riqueza. A menudo, sus actividades
+e están dirigidas a conseguir estos objetos.
+Este ser no se diferencia de un humano a una
+distancia mayor de 30' (o incluso más cerca, sí
+oculta el rostro). La criatura viste a menudo
+prendas que realcen su cuerpo mientras oculta
+el rostro tras una capucha o velo.
+Las medusas se encuentran casi en
+cualquier clima. Algunas habitan en
+grandes ciudades, trabajando en los bajos
+mundos del crimen para conseguir sus
+j objetivos. Unas cuantas medusas han
+ds formado grupos de atracadores o cábalas de:
+: . o contrabando organizado.
+La medusa típica mide 5' ó 6' de estatura y pesa
+aproximadamente lo mismo que un humano.
+IMBATE
+a medusa intenta disfrazar su verdadera naturaleza hasta que la víctima pre-ista se encuentra dentro del alcance de su mirada petrificadora, empleando:
+segos de subterfugio y engaño para convencerla de que no hay peligro, Utiliza,
+rmas normales para atacar a aquellos que desvían los ojos o sobrevivenasu,
+nirada, mientras sus serpientes venenosas atacan a los enemigos adyacentes.
+Mirada petrificante (Sb): transforma en piedra de forma 8
+ente, 30', salvación de Fortaleza (CD 15) niega. La CD de la salyación
+tiliza el bonificador de Constitución. l
+Veneno (Ex): herida, salvación de Fortaleza (CD 14); daño inicial 1d6
+uerza; daño secundario 2d6 Fuerza. La CD de la salvación utiliza el boniicador de Constitución.

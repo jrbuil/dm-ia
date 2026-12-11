@@ -1,0 +1,114 @@
+CA: la armadura natural mejora en +1, Esto se apila con cualquier
+bonificador a la armadura natural que tenga la criatura base,
+Ataque: un semiinfernal posee 2 ataques de garra y uno de mordisco, y las garras son su arma de ataque principal. Si la criatura base
+puede utilizar armas manufacturadas, el semiinfernal conservará esa
+aptitud. Un semiinfernal que combata sin armas utilizará una garra
+paisdo haga una acción de ataque. Cuando tenga un arma manufactuliada, utilizará la garra como un ataque natural secundario adicional,
+Ataque completo: un semiinfernal que combata sin armas utilizará
+zambas garras y su mordisco para efectuar un ataque completo. Si tiene
+¡unarma manufacturada, la utilizará como ataque principal y usará su
+¡mordisco como ataque natural secundario. Si tiene una mano libre,
+utilizará una garra como un ataque natural secundario adicional.
+Daño: los semiinfernales poseen ataques de mordisco y garra. Si
+la criatura base carece de tales formas de ataque, utiliza los valores de
+daño de la siguiente tabla. De lo contrario, utiliza los que sean mayores
+¿entre los de la criatura base o los indicados a continuación.
+¡Tamaño Daño de mordisco Daño de garra
+. Minúsculo 1 —=
+Diminuto 1d2 1
+Menudo 1d3 1d2
+Pequeño 1d4 1d3
+Mediano 1d6 1d4
+Grande 1d8 1d6
+Enorme 2d6 1d8
+- Gargantuesco 3d6 2d6
+Colosal 4d6 3d6
+Ataques especiales: los semiinfernales conservan todos los
+¡ataques especiales de la criatura base y obtienen el ataque especial
+¡siguiente:
+¿- Castigar al bien (Sb): 1 vez al día, los semiinfernales pueden efectuar
+¡Un ataque normal cuerpo a cuerpo que inflige tantos puntos de daño
+“adicionales como sus DG (para un máximo de 20) a un oponente
+bueno.
+Aptitudes sortílegas: los semiinfernales con una puntuación de
+8.0 más en Inteligencia o Sabiduría poseerán dos o más aptitudes
+sortílegas dependiendo de sus DG, de la siguiente tabla. Las aptitudes
+son acumulativas; un semiinfernal de 4 DG puede utilizar oscuridad del
+mismo modo que profanar, Si no se indica lo contrario, cada aptitud
+podrá ser utilizada una vez al día. El nivel de lanzador es igual a los DG
+de la criatura y la CD de la salvación utiliza el bonificador de Carisma.
+Nivel Aptitudes
+1-2 Oscuridad 3 al día
+3-4 Profanar
+5-6 Azote sacrílego
+7-8 Veneno 3 al día
+9-10 Contagio
+11-12 Blasfemia
+13-14 Aura sacrílega 3 al día, desacralizar
+15-16 Horrible marchitamiento
+17-18 Convocar monstruo IX (sólo infernales)
+19-20 Destrucción
+Cualidades especiales: los semiinfernales poseen las mismas
+cualidades especiales que la criatura base, además de las cualidades
+especiales siguientes:
+.. —Visión en la oscuridad hasta 60".
+.-— Inmunidad al veneno.
++ — Resistencia al ácido 10, a la electricidad 10, al frío 10 y al fuego
+.— Reducción del daño 5/mágica (si tiene 11 DG o menos) o 10/
+¿mágica (si tienen 12 DG o más).
+— Las armas naturales de un semiinfernal se consideran como
+armas mágicas en lo referente a sobreponerse a la reducción del daño.
+— Resistencia a conjuros igual a los DG de la criatura + 10 (máximo
+Características: incrementa de este modo las poseídas por la cria-
+Habilidades: los semiinfernales obtienen puntos de habilidad
+como ajenos y tiene unos puntos de habilidad igual a (8 + modificador
+de Inteligencia) x (DG + 3). No incluyas los DG por niveles de clase en
+este cálculo, el semiinfernal solamente obtiene puntos de habilidad de
+ajeno por sus DG raciales, y obtiene la cantidad normal por sus niveles
+de clase. Trata como habilidades de clase o cláseas las habilidades de la
+lista de la criatura base y como transcláseas las demás.
+Valor de desafío: 4 DG o menos, igual que la criatura base +1; de
+5 DGa 10 DG, igual que la criatura base +2; 11 DG o más, igual que la
+criatura base +3.
+Alineamiento: cualquiera maligno (siempre)
+Ajuste de nivel: +4.
+PERSONAJES SEMIINFERNALES
+Los semiinfernales humanoides suelen poseer una clase de personaje,
+prefiriendo las de clérigo, guerrero, hechicero y pícaro. Con frecuencia, los pícaros y guerreros adquieren, respectivamente, las clases de
+prestigio de asesino y guardia negro. A veces, los no humanoides son
+también clérigos o hechiceros. Los clérigos semiinfernales sirven
+a deidades malignas, como Erythnul, Gruumsh, Hextor, Nerull o
+Vecna.
+Sirénido, combatiente de 1.** nivel
+Humanoide Mediano (acuático)
+Dados de golpe: 1d8+2 (6 pg)
+Iniciativa: +1
+Velocidad: 5 (1 casilla), Nd 50'
+CA: 13 (+1 Des, +2 cuero), toque 11, desprevenido 12
+Ataque base/Presa: +1/+2
+Ataque: tridente +2 c/c (1d8+1) o ballesta pesada +2 a distancia
+Ataque completo: tridente +2 c/c (1d8+1) o ballesta pesada +2 a
+Espacio/Alcance: 5'/5'
+Ataques especiales: -
+Cualidades especiales: anfibio, visión en la penumbra
+Salvaciones: Fort +4, Ref +1, Vol +1
+Características: Fue 13, Des 13, Con 14, Int 10, Sab 9, Car 10
+Habilidades: Avistar +3, Escuchar +3, Nadar +9
+Dotes: Alerta
+Entorno: acuático templado
+Organización: compañía (2-4), patrulla (11-20 más 2 tenientes de 3.
+nivel y 1 líder de 3.**- 6. nivel) o partida (30-60 más 1 sargento de
+3.** nivel por cada 20 adultos, 5 tenientes de 5.” nivel, 3 capitanes
+de 7.* nivel y 10 marsopas)
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: neutral (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +1
+Este ser tiene la parte superior del cuerpo, brazos y cabeza de un humano
+de rasgos hermosos. Sin embargo, en vez de piernas, tiene la cola cubierta
+de escamas de un gran pez.
+Los sirénidos son gente juguetona que vive bajo el mar, Aunque desconfían de los habitantes de la superficie, no suelen mostrarse hostiles: prefieren tomar el sol en las rocas antes que combatir.
+Tanto las hembras como los varones se engalanan con conchas,
+corales y otros adornos del fondo marino.
+A menudo, los aventureros que se encuentran con sirénidos acaban

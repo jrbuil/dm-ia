@@ -1,0 +1,111 @@
+. DINOS
+Animal Enorme
+Iniciativa: +4
+Velocidad: 40' con barda de placas y mallas (8 «
+velocidad táctica terrestre 60'
+CA: 35 (natural +20, barda de placas y mallas +7
+toque 8, desprevenido 35
+Ataque base/Presa: +27/+51
+Ataque: mordisco +41 c/c (3d6+16)
+Ataque completo: mordisco +41 c/c (3d6+16) y
+Frente/Alcance: 15/10'
+Ataques especiales: agarrón mejorado, engull
+Cualidades especiales: olfato, visión en la per
+Tiros de salvación: Fort +29, Ref +22, Vol +15
+Características: Fue 42, Des 11, Con 29, Int 2, :
+Habilidades: Avistar +20, Escuchar +11, Saltar
+Dotes: Arrollar mejorado, Ataque múltiple, Ataq
+mejorado (garra), Ataque natural mejorado (m
+poderoso, Competencia con armadura (ligera),
+con armadura (mediana), Competencia con art
+Correr, Hendedura, Iniciativa mejorada,
+Reflejos rápidos, Voluntad de hierro
+Entorno: llanuras cálidas
+Organización:
+solitario o batallón
+(4) (domesticados)
+Valor de desafío: 16
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 37-48 DG (Enorme)
+Ajuste de nivel: —
+Esta gigantesca bestia reptiliana bípeda posee unas
+poderosas mandíbulas con unos dientes enormes. A
+largo de su espalda y su cola llena de púas tiene gri
+placas óseas. Una barda de placas y malla de acero
+bre a la criatura, protegiéndola aún más; sobre la e
+de la criatura se puede apreciar una silla de montar
+Los dinosaurios titanes de combate son enormes |
+depredadoras criadas meticulosamente como híb:
+dos de otros dinosaurios. Esto no ocurre normalmente; solamente se obtienen los poderosos
+titanes de combate mediante elaboradas
+técnicas de cría. Los reinos que poseen a los dinos:
+rios en sus ejércitos guardan celosamente los métod:
+creación, considerándolos un secreto de estado. Cox
+los más peligrosos carnívoros y la protección de los
+resistentes, un titán de combate es terrorífico de cos
+Los titanes de combate son entrenados desde
+para luchar portando un jinete y llevando bardas.
+los jinetes más hábiles y de mayor confianza sor
+guiar a los titanes de combate a la batalla. Los ej
+reemplazar a los jinetes que mueren en batalla
+señales al nuevo jinete, lo cual es crucial, ya que
+combate casi siempre sobreviven a sus jinetes.
+Los titanes de combate adultos miden unos 32'
+a la cola y se alzan hasta 12 de altura hasta sus h
+más de 12 toneladas.
+AURÍO, COMBATE
+)MBATE
+) Los titanes de combate están bajo el control de su jinete en
+batalla; el jinete da a la montura órdenes como a cualquier otra
+montura entrenada para la guerra. Los guerreros montados sobre
+titanes de combate prefieren arrollar filas de tropas regulares en
+asillas); su camino mientras buscan máquinas de asedio enemigas u otros
+poderosos monstruos de batalla. Un jinete debe realizar una
+tamaño -2), prueba de Montar para atacar mientras monta sobre un titán de
+combate, y normalmente necesita un arma de alcance para atacar
+a sus enemigos. sl
+Agarrón mejorado (Ex): para utilizar esta aptitud, un titán de
+12 garras +39 combate debe impactar con su mordisco a un oponente de, como
+máximo, una categoría de tamaño menor. A continuación puede
+intentar comenzar una presa como acción gratuita sin provocar
+ir ataques de oportunidad. Si gana la prueba de presa, establece
+umbra un agarre y puede intentar engullir al enemigo en el siguiente
+asalto.
+Sab 13, Car 16 Engullir (Ex): un titán de combate puede intentar engullir a
++23 un oponente apresado, siempre que sea como mínimo dos categoue natural rías de tamaño menor que el titán, mediante una prueba de presa.
+ordisco), Ataque La criatura engullida sufre 2d8+12 puntos de daño contundente
+Competencia cada asalto y 12 puntos de daño por ácido debido al estómago del
+nadura (pesada), dinosaurio. Las criaturas engullidas también deben realizar un
+TS de Fortaleza CD 37 cada asalto o quedarán mareadas hasta su
+próxima acción (la CD de la salvación se basa en la Constitución).
+Mientras está en el estómago, el oponente se sigue considerando apresado debido a los poderosos músculos digestivos del titán de combate.
+Una criatura engullida puede abrirse
+camino cortando con un arma ligera perforante o cortante hasta infligir 30 puntos de daño
+al estómago (CA 18). Una vez que la criatura ha
+salido, la acción muscular cierra el agujero;
+cualquier otra criatura engullida debe
+abrirse camino por sus propios medios.
+El estómago de un titán de combate
+Enorme puede contener 1 criatura
+Mediana, 2 Pequeñas, 8 Menudas, 32
+Diminutas o 128 Minúsculas.
+CÓMO ENTRENAR A
+UN TITAN DE COMBATE
+Las técnicas para entrenar a uno de estos
+poderosos dinosaurios son guardadas tan
+celosamente como lo son sus métodos de
+bestias
+RCEl — crianza. Entrenar a un titán de combate
+u- Titán de combate joven requiere unos seis meses de trabajo y una prueba de
+s de su Trato con animales CD 28; un titán de combate no puede
+1la ferocidad de ser domesticado si alcanza la madurez sin haber sido entrenado.
+herbívoros más Los titanes de combate son estériles por naturaleza y cada espétemplar. cimen es producto de un cruce directo con otro dinosaurio. Como
+su nacimiento resultado, un titán de combate joven que aparece en el mercado libre
+Nadie excepto obtiene cualquier precio que pueda pagar ese mercado, con frecuen-
+1 elegidos para cia más de 100.000 po. Cualquier venta de este tipo, por descontado
+ércitos pueden que atraerá la atención del reino del cual fue robada la criatura.
+enseñando las Un titán de combate no puede ser escogido como compañero
+: los titanes de animal, ni puede ser convocado mediante el conjuro convocar
+aliado natural.
+lesde el hocico Capacidad de carga: una carga ligera para un titán de comombros. Pesan bate es hasta 11.093 1b.; una carga media, 11.094-22.186 Ib. y una

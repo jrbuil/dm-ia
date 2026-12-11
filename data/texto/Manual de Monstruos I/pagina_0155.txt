@@ -1,0 +1,97 @@
+Hidra de ocho cabezas
+Bestia mágica Enorme
+Iniciativa: +1
+Velocidad: 20' (4 casillas), Nd 20'
+toque 9, desprevenido 17
+Ataque base/Presa:  +8/+20
+Ataque: 8 mordiscos +11 c/c (1d10+4)
+Ataque completo: 8 mordiscos +11 c/c (1d10+4)
+Espacio/Alcance: 15/10
+Ataques especiales:  —
+Cualidades especiales: curación rápida 18, olfato, visión en la
+oscuridad hasta a 60, visión en la
+penumbra
+Salvaciones: Fort +11, Ref +7, Vol +4
+Características: Fue 19, Des 12, Con 20,
+Habilidades: Avistar +8, Escuchar +7, Nadar +12
+Dotes: Dureza, Reflejos de combate”, Soltura con
+un arma (mordisco), Voluntad de hierro
+Entorno: marjales templados
+(criohidra: marjales fríos)
+(pirohidra: marjales cálidos)
+Organización: solitaria
+Valor de desafío: 7 (normal); 9 (criohidra o pirohidra)
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Alineamiento: neutral (normalmente)
+Ayance: —
+Ajuste de nivel: o
+Hidra de once cabezas
+Bestia mágica Enorme
+Iniciativa: +1
+Velocidad: 20' (4 casillas), Nd 20'
+CA: 21 (-2 tamaño, +1 Des, +12 natural), toque
+Ataque base/Presa: +11 / /+25
+Ataque completo: 11 mordiscos +16 c/c (1d10+6)
+Espacio/Alcance: 15/10
+Ataques especiales: o
+Cualidades especiales: curación rápida 21, olfato, visión en la os
+visión en la penumbra
+Salvaciones: Fort +12, Ref +8, Vol +5
+Características: Fue 23, Des 12, Con 20, Int 2, Sab 10, Car
+Habilidades: Avistar +9, Escuchar +9, Nadar +14
+Dotes: Dureza, Lucha a ciegas, Reflejos de combate
+un arma (mordisco), Voluntad de hierro
+Entorno: marjales templados
+(criohidra: marjales fríos)
+(pirohidra: marjales cálidos)
+Organización: solitaria
+Valor de desafío: 10 (normal); 12 (criohidra o pirohidra)
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Alineamiento: neutral (normalmente)
+Avance: —
+Ajuste de nivel: —
+un cuello cercenado de una criohidra (debido a que la criohidra p
+inmunidad al frío), pero 5 puntos de daño por fuego sí que lo harán
+PIROHIDRA
+Bestia mágica Enorme (fuego)
+Estas hidras rojizas pueden exhalar un chorro de fuego de 10' de alt
+de ancho y 20' de largo. Todas las cabezas exhalan 1 vez cada 1d4 asal
+Hidra de nueve cabezas Hidra de diez cabezas
+Bestia mágica Enorme Bestia mágica Enorme
+toque 9, desprevenido 18 toque 9, desprevenido 19
+curación rápida 19, olfato, visión en la curación rápida 20, olfato, visión enla.
+oscuridad hasta a 60), visión en la oscuridad hasta a 60, visión en la a
+penumbra penumbra 4
+Ayistar +8, Escuchar +8, Nadar +13 Ayistar +9, Escuchar +8, Nadar +13
+Dureza, Lucha a ciegas, Reflejos de Dureza, Lucha a ciegas, Reflejos de
+combate”, Soltura con un arma combate”, Soltura con un arma
+(mordisco), Voluntad de hierro (mordisco), Voluntad de hierro
+marjales templados marjales templados
+(criohidra: marjales fríos) (criohidra: marjales fríos)
+(pirohidra: marjales cálidos) (pirohidra: marjales cálidos)
+solitaria solitaria
+8 (normal); 10 (criohidra o pirohidra) 9 (normal); 11 (criohidra o pirohidra)
+monedas 1/10; bienes 50%; objetos 50% monedas 1/10; bienes 50%; objetos 50%
+neutral (normalmente) neutral (normalmente) |
+Hidra de doce cabezas
+Bestia mágica Enorme
+> 9, desprevenido 20 22 (-2 tamaño, +1 Des, +13 natural), toque 9, desprevenido 21
+uridad hasta 60, curación rápida 22, olfato, visión en la oscuridad hasta 60,
+visión en la penumbra ]
+Avistar +10, Escuchar +9, Nadar +14 1
+2 Soltura con Ataque natural mejorado (mordisco), Dureza, Lucha a ciegas, Reflejos.
+de combate*, Soltura con un arma (mordisco), Voluntad de hierro
+marjales plada
+(criohidra: marjales fríos)
+(pirohidra: marjales cálidos)
+solitaria
+11 (normal); 13 (criohidra o pirohidra)
+monedas 1/10; bienes 50%; objetos 50%
+neutral (normalmente)
+osee cada chorro inflige 3d6 puntos de daño por fuego por cabeza. Una 1
+ción de Reflejos con éxito reduce el daño a la mitad. La CD de la salvación:
+es 10 + 1/2 del número original de cabezas de la hidra + el modificador de
+Constitución de la hidra.
+Los ataques de fuego no pueden evitar que crezcan nuevas cabezas de
+, 10 un cuello cercenado de una pirohidra (debido a que la pirohidra posee
+tos y inmunidad al fuego), pero 5 puntos de daño por frío sí que lo harán.

@@ -1,0 +1,89 @@
+Humanoide Mediano (gnoll)
+Dado de golpe: 2d8+4 (13 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 18 (Destreza +1, natural +2, cuero tachonado +2, escudo
+pesado de acero +2), toque 11, desprevenido 17
+Ataque base/Presa: +1/+4
+Ataque completo: barra flind +5 c/c (2d4+3/19-20) L
+Frente/Alcance: 5/5'
+Ataques especiales: —
+Cualidades especiales: visión en la oscuridad 60'
+Tiros de salvación: Fort +5, Ref +1, Vol +0
+Características: Fue 17, Des 12, Con 15, Int 10, Sab 11, Car 10
+Habilidades: Avistar +5, Escuchar +5
+Dotes: Soltura con un arma (barra flind)
+Entorno: llanuras templadas
+Organización: solitario, pareja, grupo de caza (1 más 1-4 gnolls
+combatientes más 1 sargento de 3." nivel por cada 20 adultos
+y 1 líder de 4-6 nivel (25% gnoll) y 5-8 hienas), o tribu (2-
+20 más 20-200 gnolls más 50% de no combatientes más 1
+sargento de 3." nivel (75% gnoll) por cada 20 adultos, 1 o 2
+lugartenientes de 4% o 5 nivel (50% gnoll) y 1 líder de 6%a 8?
+nivel (25% gnoll) y 7-12 hienas)
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: +2
+Este humanoide es ligeramente más grande que un humano y un
+poco más ancho y robusto. Su cabeza de hiena esta cubierta de
+un pelo corto, sucio, marrón y rojizo.
+Estos poderosos y despiadados parientes de los gnoll suelen
+encontrarse en las bandas gnoll como líderes o cazadores de élite.
+Aunque los gnoll los admiran y respetan, los flind no sienten
+mucho aprecio por sus parientes menores.
+Un flind se parece mucho a un gnoll, aunque es un poco
+más bajo y más robusto. Mide unos 7” de altura y pesa alrede- ?
+dor de 300 a 350 1b. La frente de un flind no está tan inclinada
+hacia atrás y sus orejas son más redondas que las de un gnoll
+ordinario.
+Los flind hablan gnoll y común.
+COMBATE (
+Los despiadados flind son unos estrategas astutos y prefieren — '
+utilizar la sorpresa y el mayor número de efectivos para obtener
+ventaja el terreno, Cuando están al mando de grupos de caza
+gnoll, no les importa sacrificar a sus parientes para obtener
+beneficio personal.
+Barra flind: una barra flind se parece a un par de barras de
+hierro unidas por cadenas, similar a un mangual. Esta arma
+exótica de una mano cuesta 30 po, inflige 2d4 puntos de daño
+contundente, tiene un rango de amenaza de 19-20, inflige doble
+daño con un impacto crítico y pesa 2 lb. Los flind consideran la
+barra flind como un arma marcial en lugar de un arma exótica.
+El usuario de una barra flind gana un bonificador +2 a las tiradas
+de ataque enfrentadas realizadas para desarmar a un enemigo
+(incluyendo la tirada para evitar ser desarmado si el intento falla).
+Si un usuario competente en su uso amenaza con un impacto
+crítico, puede realizar un intento gratuito de desarmar contra ese
+oponente antes de confirmar el crítico (este intento de desarmar
+no provoca ataques de oportunidad).
+Habilidades: un flind tiene un bonificador racial +2 a las
+pruebas basadas en el Carisma realizadas para influir a los
+gnoll.
+OS FLIND COMO PERSONAJES
+Los líderes flind normalmente son exploradores o guardias
+negros. Los clérigos flind habitualmente adoran a Erythnul, la
+deidad de la matanza.
+Los personajes flind poseen los siguientes rasgos raciales.
+— Fuerza +6, Destreza +2, Constitución +4,
+— Tamaño Mediano.
+— La velocidad táctica terrestre de un flind son 30".
+— Visión en la oscuridad 60".
+— DG raciales: un flind comienza con dos niveles de humanoide, lo que le proporcionan 2d8 DG, un ataque base de +1 y una
+salvación base de Fort +3, Ref +0 y Vol +0.
+— Habilidades raciales: los niveles de humanoide de un
+flind le proporcionan unos puntos de habilidades iguales a 5
+x(2 +modificador de Int, mínimo 1). Sus habilidades cláseas son
+Avistar y Escuchar. Los flind ganan un bonificador racial +2 en
+las pruebas de Carisma realizadas para influir a gnoll.
+— Dotes raciales: los niveles de humanoide que un flind le
+proporcionan una dote.
+— Familiaridad con las armas: un flind considera la barra
+flind como un arma marcial en lugar de un arma exótica.
+— Bonificador de armadura natural +2.
+— Idiomas automáticos: común, gnoll. Idiomas adicionales:
+dracónico, élfico, trasgo, orco.
+— Clase predilecta: explorador.
+— Ajuste de nivel +2.
+Plind

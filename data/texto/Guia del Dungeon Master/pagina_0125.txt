@@ -1,0 +1,81 @@
+Puntuaciones de característica incrementadas: 4;, Sab 14; 8, Car
+Ejemplo de PNJ paladín de nivel 5:: humano Pal 5; VD 5; humanoide
+Mediano; DG 5d10+5; pg 37; Inic-1; Vel 20; CA-19,toque 9, desprevenido 194.
+Atq base +5; Prs.+7; Atq.+9 cuerpo a cuerpo (1d8+2/19-20, espada larga de;
+gran calidad) o +5.a distancia (1d8+2/%3, arco largo compuesto de gran cali-1
+| dad [bonificador de Fue +2)); Atq completo +9 cuerpo a cuerpo (1d8+2/19-20,.,
+¡espada larga de gran calidad) o +5.a distancia (1d8+2/X3, arco largo com-4
+¿puesto de gran calidad [bonificador de Fue +2)); AE castigar al mal 2/día, ex-1
+pulsar muertos vivientes 5/día; CE aura de valor, compartir conjuros con la |
+| montura, detectar el mal, gracia divina, imposición de manos, montura caballo
+de guerra pesado, salud divina, vínculo de empatía con la montura; AL LB;TS
+Habilidades y dotes: Concentración +9, Sanar +10, Montar +7; Ataque al
+galope, Combatir desde una montura, Soltura con un arma (espada larga).
+Castigar al mal (Sh): dos veces al día, este paladín puede intentar casti-
+¿garal mal con un ataque normal en cuerpo a cuerpo, añadiendo +2 a lati-L
+¡rada de ataque y.causando 5 puntos adicionales de daño. Si se castiga.a4.
+Luna criarura que no es malvada el ataque no surte efecto, pero se consume +
+ese uso para ese día.
+Expulsar muertos vivientes (Sb): como un clérigo de 2 nivel.
+Aura de valor (Sh): este paladín es inmune al miedo, tanto mágico como
+TabLa 4-21: PN] PALADÍN
+Cuerpo
+Nivel Pg CA a cuerpo A distancia F/R/V
+de otro tipo. Los aliados que se encuentren a menos de 10' de él obtienen,
+un bonificador de moral de +4 en los TS contra los efectos de miedo.]
+Compartir conjuros (Ex): este paladín puede hacer que cualquier conju-(
+ro que lance sobre. sí mismo afecte también a su montura, si en ese.mo-
+|mento se encuentra a menos de. 5. El paladín también es capaz de lanzar
+1sobre su montura un conjuro que tenga “tú” como objetivo.
+1 Detectar el mal (St): este paladín. es capaz de detectar el mala voluntad, como el conjuro. A _ ==
+Gracia divina (Sb): este paladín aplica su bonificador de Carisma atodos,
+¡sus TS (el modificador ya está calculado en las cifras que se han dado.con,
+l anterioridad). a |
+Imposición de manos (Sb): este paladín puede curar heridas tocándolas,
+como acción estándar. Cada día puede sanar 10 puntos de golpe. El pala:
+dín puede curarse a sí mismo y puede dividir la sanación entre varios ob-+
+jetivos,.no.es necesario que la utilice toda de una vez. Además,.el paladín;
+puede utilizar algunos o todos estos puntos para catisar daño a una cría-.
+¿tura muerta viviente como ataque de toque. nn —
+1 Montuna caballo de guerra pesado: durante un máximo de 10 horas al día,
+jeste paladín puede invocar el servicio de un caballo de guerra pesado .es-,-
+¿pecial. Sus aptitudes y características se resumen a continuación.
+Caballo de guerra pesado: bestia mágica Grande; DG 6d8+12;pg39;.
+Inic +1; Vel 50;,CA 18, toque 10, desprevenido 17; Arq base +3; Prs+11;,
+Atq +6 cuerpo.a cuerpo (1d6+4, pezuña); Atq completo +6/+6.cuerpo a!
+_Pts. habilidad/  Conjuros
+Dotes por día Equipo
+8/11 — armadura laminada, escudo pesado de acero,
+cuerpo a cuerpo dgc, a distancia normal, 350 po í
+10/1 — armadura de placas y mallas, escudo pesado de |
+7 acero, cuerpo a cuerpo dec; a distancia dec, 650 po”!
+12/2- DES armadura de placas y mallas dec, escudo
+pesado de acero, cuerpo a cuerpo dgc, a
+distancia dgc, 1.100 po
+14/2 1 armadura completa, escudo pesado de acero dec,
+cuerpo a cuerpo dec, a distancia dec, 1.000 po
+18/3 2 armadura completa, escudo pesado de acero
+dec, cuerpo a cuerpo +1, a distancia dec, 2.900 po
+20/3 2 armadura completa +1, escudo pesado de acero
+dec, cuerpo a cuerpo +1, a distancia der, 1.900 po
+22/3 211 comoen 7* nivel excepto escudo pesado de
+24/4 2/1 armadura completa +1, escudo pesado de acero
++1, anillo de protección +1, cuerpo a cuerpo +1, a
+distancia dgc, 3.700 po
+28/4 2/2 como en 9. nivel, excepto cuerpo a cuerpo +2 y |
+30/5 2/2/1 armadura completa +2, escudo pesado de acero
++1, anillo +1; cuerpo a cuerpo +2, a distancia——1
+dec, capa de-carima-+2, 6.500 po
+32/5 2/2 armadura completa +2, escudo pesado de acero
++2, anillo +1, cuerpo a cuerpo +2, a distancia +1,
+34/5 3/1 como en 132 nivel, excepto cuerpo a cuerpo +3
+36/6 3/2/1/1 armadura completa +3, escudo pesado de acero
++3, anillo +1, cuerpo a cuerpo +3, a distancia +1,
+-38/6 3/3/11 armadura completa +3, escudo pesado de acero
+-———=33 amuleto de armadura natural +1; anillo +2,
+-————cuerpo a cuerpo +3, a distancia +1, capa2;> Í
+40/6 38/N como en 162 nivel, excepto armadura
+completa +4, cuerpo a cuerpo +4 y 25.500 po
+42/7 _— 4/3/2/1 armadura completa +4, escudo pesado de acero |.
+ol ca +4, amuleto +1, anillo +2, cuerpo a cuerpo +5, a_ |.
+44/7 4/4/3/2 como en 182 nivel, excepto a distancia +2,

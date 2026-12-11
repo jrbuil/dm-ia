@@ -1,0 +1,83 @@
+ThpLa 4-12: PNJ BÁRBARO
+¡Nivel pg CA Cuerpo a cuerpo Adistancia — F/R/V Pts.
+¡brosa, esquiva asombrosa mejorada, furia 3/día, reducción del daño 2/-,
+¡sentido de las trampas +3, visión en la oscuridad 60, AL.CCM; TS Fort +9,
+¡Habilidades y dotes: Escuchar +7, Saltar +10, Supervivencia +8, Trepar
++11; Ataque poderoso, Crítico mejorado (gran hacha), Esquiva, Soltura
+conan o ic AAA
+Esquiva asombrosa mejorada (Ex): no se puede fanquear al bárbaro, salvo
+enel caso de un pícaro que tenga, como mínimo, cuatro niveles más que él.
+Furia (Ex): +4 a Fue, +4 a Con, +2 en las salvaciones de Voluntad, -2.en
+la CA durante un máximo de 7 asaltos.
+Sentido de las trampas (Ex): el bárbaro posee un sentido intuitivo que le alerta
+de la amenaza de trampas, otorgándole un bonificador de +3 en las salvaciones
+de Reflejos y otro de +3 de esquiva. en la CA contra los ataques de trampas.
+Esquiva asombrosa (Ex): el bárbaro. es capaz de reaccionar ante el peligro
+antes de lo que sus sentidos le permitirían hacerlo normalmente. Mantiene su bonificador de Des en la CA incluso cuando está desprevenido.
++ Pertenencias: coraza +2, amuleto de armadura natural +1, gran hacha +1, arco largo. compuesto +1 (bonificador de Fue +4), 20 flechas, 5 flechas argenta-
+¡das, 2 pociones de curar heridas moderadas, material de escalada, daga.
+PNJBARDO
+Puntuaciones de característica iniciales: Fue 10, Des 13, Con 12,
+Puntuaciones de característica incrementadas: 4:, Car 16; 8;, Car
+Ejemplo de PNJ bardo de 15: nivel: Brd 15 humano; VD 15; humanoide
+¿¡Mediano; DG 15d6+15; pg 70; Inic +5; Vel 30, CA 19, toque 14, desprevenido
+Den a distancia (1d8/19-20, ballesta ligera de gran calidad) Atq completo
+|(1d8/19-20, ballesta ligera de gran calidad); AE CEcanción de libertad 15/día,
+¡conocimiento de bardo 17, contraoda 15/día, fascinar 15/día, infundir valor
+15/día, inspirar gran aptitud 15/día, inspirar grandeza 15/día, sugerencia; AL.
+habilidad/Dotes Equipo
+16/1 escamas dgc, cuerpo a cuerpo dgc, a distancia normal, 200 po
+20/1 coraza dgc, cuerpo a cuerpo dgc, a distancia normal, 1.200 po
+24/2 como en 2? nivel, excepto 1.700 po
+28/2 como en 22 nivel, excepto 2.500 po
+32/2 coraza +1, cuerpo a cuerpo dgc, a distancia normal, 2.500 po
+36/3 como en 5. nivel, excepto 3.800 po
+40/3 coraza +1, cuerpo a cuerpo +1, a distancia normal, 3.500 po
+44/3 coraza +1, amuleto de armadura natural +1, cuerpo a cuerpo +1,
+a distancia normal, 3.500 po
+48/4 coraza +2, amuleto +1, cuerpo a cuerpo +1, a distancia normal,
+52/4 coraza +2, amuleto +1, cuerpo a cuerpo +1,.a distancia +1,1.000 po.
+56/4 coraza +3, amuleto +1, cuerpo a cuerpo +1, a distancia +1, 1.000 po
+60/5 coraza +3, amuleto +2, cuerpo a.cuerpo +1, a distancia +1, 1.000 po
+64/5 como en 122 nivel, excepto 9.000 po
+68/5 coraza +3, amuleto +2, anillo de protección +2, cuerpo a cuerpo +2.
+72/6 coraza +3, amuleto +2, anillo +2, cuerpo a cuerpo +3, a distancia +1,
+76/6 coraza +3, amuleto +2, anillo +2, cuerpo a cuerpo +4, a distancia +2,
+80/6 coraza +4, amuleto +3, anillo +2, cuerpo a cuerpo +4, a distancia +2,
+guanteletes de fuerza de ogro +2, 3.000 po
+-84/7 coraza +5, amuleto +3, anillo +3, cuerpo a cuerpo +4, a distancia +3,
+guanteletes +2, 17.000 po
+88/7 coraza +5, amuleto +3, anillo +3, cuerpo a cuerpo +4, a distancia +3,
+cinturón de fuerza de gigante +6, guantes de destreza +2, 16.000 po
+Habilidades y dotes. Averiguar intenciones +17, Conocimiento de con- |
+juros +23, Descifrar escritura +20, Diplomacia +30, Engañar +23, Equili- |
+brio +3, Interpretar +26, Intimidar +7, Piruetas +19, Reunir información
++23, Saltar +2, Usar objeto mágico +5; Esquiva, Iniciativa mejorada, Movilidad, Soltura con un arma (espada larga), Soltura con una habilidad
+! (Conocimiento de conjuros), Soltura con una habilidad (Diplomacia),
+i Soltura con una habilidad (Interpretar).
+Contraoda (Sb): este bardo es capaz. de contrarrestar los efectos mágicos
+J que dependan del sonido, realizando una prueba de Interpretar cada asal-
+¿to que dura la contraoda. Todas las criaturas que estén a menos de 30' del
+bardo, y. que se vean afectadas por un ataque mágico sónico o basado en el
+habla, pueden utilizar el resultado de la prueba de Interpretar del bardo
+en lugar de suTS, según prefieran. La contraoda dura 10 asaltos.
+Fascinar (St): este bardo puede hacer que hasta cinco criaturas situadas a
+menos de 90' y capaces de verle y oírle se queden fascinadas con él (se sienten en silencio, penalizador de—4 en las pruebas de habilidad que se realicen
+por reacción, como las de Avistar y Escuchar). El resultado de la prueba de
+Interpretar del bardo marca la CD de la salvación de Voluntad de la víctima.
+Cualquier peligro obvio rompe el efecto, La fascinación dura 15 asaltos.
+Infundir gran aptitud (Sb): un aliado situado a menos de 30”, que pueda
+ver y oír al bardo, recibe un bonificador de competencia de +2 en las
+pruebas de habilidad de una habilidad determinada, durante tanto tiempo. como pueda escuchar la música. Inspirar gran aptitud dura 15 asaltos.
+Infundir valor (Sb): los aliados que puedan escuchar al bardo (incluido
+él mismo) reciben un bonificador de moral de +3 en las salvaciones contra efectos de hechizo y miedo, y también en las tiradas de ataque y de da- |
+ño de las armas. El efecto se prolonga 5 asaltos, después de que el aliado :
+haya dejado de escuchar al bardo.
+Inspirar grandeza (Sh): después de escucharal bardo cantar durante un sale
+¿to completo, hasta tres criaturas a menos de 30' (incluido el propio bardo, si:
+así lo desea) ganarán +2 DG (d10 que aportan puntos de golpe temporales)...
+¿un bonificador de competencia de +2 en los ataques y un bonificador de |
+¡competencia de +1 en las salvaciones de Fortaleza, El efecto se prolonga has-
+¡ta S asaltos, después de que la criatura haya dejado de escuchar al bardo.
+4 | Canción de libertad (St): cantando durante 1 minuto sin interrupción, el
+bardo es capaz de crear un efecto de romper encantamiento, similar al del

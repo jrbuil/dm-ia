@@ -1,0 +1,88 @@
+TasLa 6-8: MIEMBRO DE MAYOR NIVEL SEGÚN EL TAMAÑO DE LA COMUNIDAD
+Clase secundaria
+Hasta ciudad pequeña Ciudad grande
+Divide el resultado de la tabla 6-6 01-75: divide el resultado d
+ola 6-7 entre 2 ola 6-7 entre 2
+76-100: utiliza el resultado
+Clase terciaria
+Hasta ciudad pequeña Ciudad grande
+Divide el resultado de la tabla 6-6 01-75: como en secundaria
+ola 6-7 entre4
+76-100: igual que en secun
+Otra clase*
+Hasta ciudad pequeña Ciudad grande
+Nivel 1 Como en terciaria, pero di
+*Existe una posibilidad de un 59% de que un único miembro de una.
+la clase principal.
+TABLA 6-9: MODIFICADORES DE COMUNIDAD
+Tamaño de Modificador de
+la comunidad la comunidad
+Aldehuela 3%
+Villorrio a.
+Pueblo a
+Villa pequeña +0
+Villa grande Ea
+Ciudad pequeña +6
+Ciudad grande +9
+Metrópolis +12
+*Una aldehuela o un villorrio tienen una posibilidad de un 5% de
+sumar +10 al modificador del nivel de un explorador o un druida.
+Total de personajes de cada clase
+Utiliza el siguiente método para determinar llos niveles de todos
+los personajes de una clase determinada en una organización.
+Si el de mayor nivel de una clase concreta indicada es de
+ional
+42 nivel o superior, supón que hay un personaje adi
+de esa clase de la mitad de ese nivel. Si este proceso resulta
+en un personaje de 4? nivel o superior, supón que hay dos
+personajes de la mitad del nivel de ése. Continúa así hasta
+crear la cantidad de personajes de niveles 2? y 3. No crees
+los de 1% de esta manera.
+Después de calcular la cantidad de personajes de 22 y 3.
+nivel de cada clase, divide el número de miembros restante
+OPCIÓN: CREAR UN BLOQUE DE ESTADISTICAS
+PARA ORGANIZACIONES
+Una vez que has diseñado tu organización, puedes utilizar este ejemplo
+para crear un bloque de estadísticas para el grupo. Este paso no es
+necesario, pero te ayuda a resumir la organización para consultarla de
+manera rápida.
+Nombre (tamaño): AL [abreviación de alineamiento); límite de recursos XX po; afiliados XX [mezcla racial: aislada, mixta o integrada]
+[(raza XX%; raza XX%, raza XX%, etc.)].
+Metrópolis
+la tabla 6-6 01-50: divide el resultado de la tabla 6-6
+ola 6-7 entre2
+de la tabla 6-6 51-100: utiliza el resultado de la tabla 6-6
+Metrópolis
+, pero divide entre 2. 01-50: como en secundaria, pero divide entre 2
+daria 51-100: igual que en secundaria
+Metrópolis
+de entre 2 Como en terciaria, pero divide entre 2
+-lase varia se calcule como si fuera el personaje de mayor nivel de
+para que se ajuste a la demografía de la organización. Por
+ejemplo, si un 37% de una son pícaros, entonces el 37% restante de asociados son pícaros de 1." nivel. Repite el proceso
+para cada clase incluida en ésta.
+También puedes acabar de redondear cualquier organización con algunos personajes de clases no representadas en
+la mezcla típica de la organización. Por ejemplo, incluso situ
+gremio de ladrones no tiene magos listados, aun así puedes
+añadir uno como miembro. No te olvides de incluir personajes
+multiclase o de clases de prestigio según sea apropiado.
+Tus números finales de miembros (especialmente los personajes de 1:" nivel de las clases de PJs) podrían no ajustarse
+bien al esperado para esa clase en la comunidad, según lo
+indicado en el Capítulo 5 de la Guía del Dungeon Master. No te
+preocupes demasiado por ello. Es posible que el método para
+determinar la cantidad de personajes con niveles de clase de
+PJs en ese libro sea demasiado conservador para tu campaña,
+especialmente si tienes muchas ciudades y metrópolis (las
+cuales es probable que tengan organizaciones grandes y
+poderosas). Si necesitas una razón para esta discrepancia,
+piensa en la posibilidad de que la organización haya atraído a
+un gran número de miembros procedentes de pueblos y villas
+El número después de cada raza es un porcentaje de la afiliación al
+completo, no el número exacto de individuos de esa raza.
+Figura(s) de autoridad: (nombre, género, raza, clase y nivel de cada una]
+Personajes importantes: [nombre, género, raza, clase y nivel (título
+o posición) de cada una].
+Otros: [mezcla de clases: exclusiva, mixta o integrada); [clase y
+nivel (200), clase y nivel (XX), etc.]. Los números de esta anot
+son el número exacto de personajes pertenecientes a cada clase.
+Notas: pon aquí cualquier nota especial sobre la organización.

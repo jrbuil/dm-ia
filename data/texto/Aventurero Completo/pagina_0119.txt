@@ -1,0 +1,94 @@
+Polvo de oído fino: este seco polvo blanco afina el oído
+de una criatura cuando se aplica a la oreja. La sustancia es tan
+sólo efectiva durante un breve tiempo, por lo que la utilizan
+con más frecuencia aquellos que intentan evitar a guardias o
+centinelas que no aquellos con el cometido de guardar un área
+durante un tiempo más prolongado. El polvo proporciona un
+bonificadoralquímico de +1 alas pruebas de Escuchar durante
+1 minuto.
+Una dosis de polvo de oído fino es suficiente para afectar
+al oído de una criatura de cualquier tamaño, pero ésta debe
+tener orejas para ganar cualquiera de los beneficios de este
+producto. La aplicación de esta sustancia es una acción
+estándar que provoca ataques de oportunidad.
+Soplo de la naturaleza: esta sustancia es un líquido turbio
+y de olor acre. Cuando se bebe, produce cambios sutiles en
+el olor del que lo consume. Los animales responden bien a
+un personaje que lo haya bebido, encontrándolo menos amenazador y siéndoles más fácil confiar en él. Beber un vial de
+soplo de la naturaleza proporciona un bonificador alquímico
+de +1 a las pruebas de Trato con animales y empatía salvaje
+durante las siguientes 12 horas.
+Ungiiento del halcón: este gel espeso y ácido agudiza
+temporalmente la visión de aquel que lo utiliza. No obstante,
+tuna vez sus efectos beneficiosos terminan, el producto quema
+yescuece los ojos durante varios minutos. Tras extender el gel
+por los ojos, un personaje obtiene un bonificador de +1 a las
+pruebas de Avistar y Buscar durante 2 minutos. Una vez transcurrido este tiempo, sufre un penalizador de—2 a estas mismas
+pruebas durante 10 minutos, aunque los personajes pueden
+reducir ala mitad la duración restante del penalizador si pasan
+un asalto limpiándose los ojos con agua limpia. La aplicación
+del ungitento del halcón o limpiarse los ojos son acciones de
+asalto completo que provocan ataques de oportunidad.
+Vela de concentración: este cirio grande y verde se consume rápidamente, en tan sólo 1 hora, a pesar de su tamaño.
+Mientras arde, una vela de concentración llena el aire con
+un olor fresco y puro. Este objeto es una gran ayuda para
+aquellos inmersos en actividad mental ardua. Los personajes
+LA 42: OBJETOS ALQUÍMICOS.
+Sustancia El beneficio se aplica a...
+Aceite de ojo lejano. Avistar
+Aferrador Trepar
+Aroma de gato n/a
+Bálsamo del sanador Sanar
+Crema de camuflaje Esconderse
+Escurridizador Escapi:
+Grasa lubrificacerraduras Abrir cerraduras
+Pella fulgurante n/a
+Plesuave Moverse sigilosamente
+Polvo de oído fino Escuchar
+Soplo de la naturaleza Empatía salvaje, Trato con animales
+Ungúento del halcón Avistar, Buscar
+Vela de concentración — Buscar, Descifrar escritura, 1
+Falsificar, Tasación
+que se hallen a 20' o menos de una de éstas obtienen un
+bonificador de circunstancia de +1 a las pruebas de Buscar,
+Descifrar escritura, Falsificar y Tasación. Cuando realicen
+una prueba de una habilidad que necesite más de una acción
+para completarse (como Descifrar escritura), los personajes
+ganan el bonificador proporcionado por este objeto sólo si
+permanecen durante la ejecución completa de la prueba a
+menos de 20' de la vela de concentración.
+CÁPSULAS ALQUÍMICAS
+La vida de un aventurero exige estar constantemente preparado y una respuesta eficiente a las amenazas. En el calor del
+combate o en mitad del peligro súbito de un derrumbe, un
+aventurero raramente tiene tiempo para aplicar un objeto
+alquímico. Estas sustancias sólo son útiles en los casos en
+los que sabe con antelación de la tarea que le aguarda o es
+lo suficiente afortunado como para avistar a sus enemigos
+antes de que éstos sean conscientes de su presencia, pero
+estas situaciones son a menudo excepciones más que la
+regla. En respuesta a la necesidad del uso rápido de un objeto
+alquímico, aventureros y alquimistas emprendedores han
+trabajado durante largo tiempo para perfeccionar sustancias
+que son más fáciles de aplicar en plena batalla, lo que permite
+a aquellos que las utilizan obtener el beneficio de un objeto
+sin perder el tiempo que de otra manera podrían emplear en
+atacar al adversario o lanzar un conjuro defensivo.
+La respuesta alquímica a la necesidad del aventurero es un
+sencillo dispositivo que permite al portador contener una
+pequeña cantidad de una sustancia alquímica en su boca. Así,
+puede romper rápidamente una cápsula (bien como una acción
+estándar, bien como una rápida; consulta Dispositivos de administración: continuación), lo que le permite seguir luchado
+mientras bebe la sustancia alquímica altamente concentrada.
+Las cápsulas alquímicas solamente tienen efecto sobre criaturas vivas con una anatomía reconocible. Los constructos,
+elementales, cienos, muertos vivientes y Otras criaturas que
+no cumplan con este requisito no reciben ningún beneficio
+de su uso.
+Precio Peso Duración CD de Artesanía (alquimia)
+25po — 1minuto
+50po —  1Ominutos 20
+1Opo —  1minuto 20
+S0po 1Ib1hora 20
+50po —  Tasalto+1asalto 25
+S0po 1lb 1 hora 20
+50po —  2minutos/10 minutos 25
+00po 1lb1hora 25

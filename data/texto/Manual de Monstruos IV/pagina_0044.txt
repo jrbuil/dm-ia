@@ -1,0 +1,107 @@
+-———_ COLMENA DEMONIACA
+Avistadas por vez primera en las Capas infinitas del Abismo,
+ahora las colmenas demoníacas son una visión común por todos
+los planos Inferiores. Con sus agresivos y sanguinarios miembros, estas colmenas son una amenaza para todas las criaturas
+con las que se topen y arrasan cualquier región que habiten.
+Si se permite que continúen sus depredaciones sin ponerles
+freno, las colmenas demoníacas podrían extenderse por todos
+los Planos.
+ENJAMBRE DE DEMONCILLOS
+Cientos de desagradables criaturas negras, parecidas a larvas flotantes, surcan el aire con sus diminutas alas rojizas, creando un canturreo
+hipnótico.
+ENJAMBRE DE DEMONCILLOS VD 2
+Ajeno Menudo (extraplanario, maligno, plaga) siempre NM
+Inic +7; Sentidos visión en la oscuridad 60'; Avistar +7,
+Escuchar +7
+Idiomas —
+Aura zumbido demoníaco (60')
+CA 15, toque 15, desprevenido 12 (+2 tamaño, +3 Des)
+Inmune inmunidades de plaga, sonido
+Resiste mitad de daño de perforantes y cortantes
+Vel 20' (4 casillas), VI 40" (buena)
+C/C enjambre (1d6 más distracción)
+Espacio 10'; Alcance 0'
+Atq base +3; Prs -]
+Opciones de ataque golpe alineado (maligno)
+Características Fue 1, Des 16, Con 14, Int 1, Sab 9, Car 1
+CE mente colectiva, rasgos de plaga
+Dotes Alerta, Iniciativa mejorada
+Habilidades Avistar +7, Esconderse +17, Escuchar +7
+Avance —
+Zumbido demoníaco (Ex): las criaturas a 60” o menos de
+un enjambre de demoncillos sufren un penalizador -2 a
+sus tiradas de ataque, pruebas de habilidad, pruebas de
+característica y TS. Se trata de un efecto sónico y enajenador.
+Los sirvientes y reinas de la colmena demoníaca, así como
+otros enjambres de demoncillos, son inmunes a este efecto.
+Distracción (Ex): Fortaleza CD 13, mareado 1 asalto. La CD del TS
+se basa en constitución.
+Mente colectiva (Ex): todos los miembros de la colmena
+demoníaca a 2 millas de la reina están en comunicación
+constante. Si uno es consciente de un peligro concreto, todos
+lo serán. Si en un encuentro hay algún miembro de la colmena
+que no esté desprevenido, ninguno de los demás lo estará.
+Ningún miembro de la colmena demoníaca se considerará
+flanqueado en un encuentro, a menos que todos los demás lo
+estén también.
+Aunque individualmente son mucho menos peligrosos que las
+ratas, los demoncillos se reúnen en ingentes enjambres voladores,
+cuyo zumbido crea un arrullo hipnótico.
+Estrategias y tácticas
+Los enjambres de demoncillos siguen la estela de los sirvientes y
+la reina de su colmena. Cuando alguno de ellos parece nervioso
+o entra en combate, los enjambres de demoncillos hacen lo
+mismo. No emplean tácticas sofisticadas, sino que simplemente
+se abalanzan contra las criaturas que estén luchando con la reina
+o los sirvientes. Un enjambre de demoncillos no atacará a otros
+demoncillos.
+REINA DE LA COLMENA
+DEMONIACA
+Hinchada por la grasa y un millar de retoños nonatos en su interior,
+esta negra criatura vermiforme tiene una boca repleta de colmillos y
+flanqueada por pinzas de mal aspecto. Unas alas demasiado frágiles
+como para soportar su peso cuelgan laxas de su lomo, mientras que
+unos brazos de obsceno aspecto humano le sirven para arrastrarse
+lentamente por el suelo.
+REINA DE LA COLMENA DEMONÍACA VD 6
+Ajeno Grande (extraplanario, maligno) siempre NM
+Inic -1; Sentidos visión en la oscuridad 60”; Avistar +14,
+Escuchar +14
+Idiomas —
+CA 15, toque 8, desprevenido 15 (-1 tamaño, -1 Des, +7 natural)
+Inmune sonido
+Vel 20' (4 casillas)
+Espacio 10'; Alcance 5'
+Atq base +8; Prs +15
+Opciones de ataque golpe alineado
+Acciones especiales alarido maternal
+Características Fue 17, Des 9, Con 27, Int 2, Sab 16, Car 2
+CE mente colectiva
+Dotes Dureza (2), Dureza mejorada
+Habilidades Avistar +14, Escuchar +14, Supervivencia +14,
+Trepar +14
+Avance 9-11 DG (Grande); 12-24 DG (Enorme)
+Alarido maternal (Ex): la primera vez cada asalto que un
+enjambre de demoncillos resulte destruido o dispersado,
+la reina de la colmena emitirá un terrible alarido como
+acción inmediata. Si todos sus enjambres de demoncillos
+resultan muertos, la reina podrá chillar una vez por asalto
+como acción gratuita. Este efecto causa 3d6 puntos de
+daño sónico a todas las criaturas en un radio de 60'. Las
+víctimas potenciales de este alarido pueden realizar un TS de
+Fortaleza (CD 22) para reducir el daño a la mitad. La CD del
+TS se basa en Constitución.
+Mente colectiva (Ex): como los enjambres de demoncillos.
+La reina de una colmena demoníaca es su corazón y existe
+únicamente para perpetuar la caótica destrucción que causa.
+Los sirvientes de la colmena la atienden y protegen, aunque
+ella no se preocupe mucho por ellos. En lugar de ello, toda su
+atención es para los demoncillos, de los cuales puede crecer
+otra reina.
+Estrategias y tácticas
+La reina siempre permanece en el centro de la colmena,
+apenas capaz de moverse. Depende de sus sirvientes para que
+la defiendan y de sus preciados enjambres de demoncillos. Si
+los enjambres mueren, la reina empezará a chillar. Si la reina
+resulta herida o muerta, los sirvientes entrarán en un estado de
+violenta agitación.

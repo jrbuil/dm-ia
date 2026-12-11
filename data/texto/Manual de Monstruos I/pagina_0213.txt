@@ -1,0 +1,116 @@
+LOS OSGOS COMO PERSONAJES
+La mayoría de los líderes osgos son guerreros o guerreros/pícaros. Los clérigos adoran a Hruggek (arma predilecta: maza de armas) y pueden elegir
+dos de los siguientes dominios: Caos, Guerra, Mal y Superchería.
+Los personajes osgos poseen los rasgos raciales siguientes.
+— +4 Fuerza, +2 Destreza, +2 Constitución, 2 Carisma.
+— Tamaño Mediano.
+— La velocidad táctica terrestre de un osgo es de 30.
+— Visión en la oscuridad hasta 60".
+— Dados de golpe raciales: un osgo
+comienza con 3 niveles de humanoide, lo
+que le proporciona 3d8 DG, un ataque
+base de +2, y unos bonificadores a los
+tiros de salvación base de Fort +1, Ref
+— Habilidades raciales: los
+niveles de humanoide de un osgo
+le proporcionan una cantidad de
+puntos de habilidad igual a 6 x
+(2 + modificador de Int). Sus
+habilidades de clase (o cláseas)
+son: Avistar, Buscar, Esconderse,
+Escuchar, Moverse sigilosamente y Trepar. $
+— Dotes raciales: los niveles
+de humanoide de un osgo le proporcionan 2 dotes. d
+— Bonificador de armadura 4
+natural de +3.
+— Bonificador racial de +4 a las
+pruebas de Moverse sigilosamente.
+— Idiomas automáticos: común,
+trasgo. Idiomas adicionales: dracónico, élfico, gigante, gnoll y orco.
+— Clase predilecta: pícaro.
+— Ajuste de nivel: +1.
+Bestia mágica Grande
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 15 (-1 tamaño, +1 Des, +5 natural), toque 10, desprevenido 14
+Ataque base/Presa: +5/+14
+Ataque completo: 2 garras +9 c/c (1d6+5) y mordisco +4 c/c
+Espacio/Alcance: 10/5'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: olfato
+Salvaciones: Fort +9, Ref +5, Vol +2
+Características: Fue 21, Des 12, Con 21, Int 5, Sab 12, Car 10
+Habilidades: Ayistar +8, Escuchar +8
+Dotes: Alerta, Rastrear
+Entorno: bosques templados
+Organización: solitario, pareja o manada (5-8)
+Valor de desafío: 4
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 6-8 DG (Grande); 9-15 DG ( Enorme)
+Ajuste de nivel: -
+Esta criatura posee un grueso abrigo desgreñado de pelaje y plumas. Su cuerpo.
+parecido al de un oso, pero tiene cabeza de ave con unos grandes ojos redondos y u
+pico ganchudo.
+Los osos lechuza son depredadores extraordinariamente crueles, con,
+reputación de feroces, agresivos y totalmente malhumorados. Tienden a:
+atacar a casi todo lo que mueve, aunque no haya provocación.
+Los eruditos han debatido durante mucho tiempo los orígenes exactos del
+esta criatura. La teoría más común es que un mago demente creó el primer
+espécimen cruzando un búho gigante con un oso. Su piel cambia del marrón
+oscuro al marrón amarillento; su pico es de color marfil apagado. Un macho
+adulto puede medir 8' de alto y pesar 1.5001b. Los aventureros que han sobrevivido a un encuentro con esta criatura hablan a menudo de la locura bestial
+que han vishumbrado en sus ojos inyectados en sangre.
+Los osos lechuza habitan en zonas salvajes, haciendo sus gunda]
+en el interior de bosques enmarañados o cavernas subterráneas
+poco profundas. Pueden estar activos tanto
+de día como de noche, dependiendo de
+los hábitos de las presas disponibles.
+Los adultos viven en parejas y cazan
+en manadas, dejando a los pequeños
+en la guarida. Ésta suele tener 1d6
+jóvenes, pudiendo pagarse hasta,
+3.000 po por cada uno en muchas
+zonas civilizadas. Aunque no pueden
+ser domesticados, sí que pueden colo-,
+carse en zonas estratégicamente impor
+tantes como guardianes errantes. Un
+entrenador profesional cobra 2.000 po
+por criar o domar a un oso lechuza
+(CD 23 para uno joven y CD 30 para,
+uno adulto).
+COMBATE
+Los osos lechuza atacan a su presa!
+cualquier criatura mayor que un/
+ratón, nada más verla, luchando siempre
+a muerte. Arañan con las garras y el pico,
+intentando agarrar a su presa y hacerla pedazos.
+arar Agarrón mejorado (Ex): para usar esta aptitud, el oso lechuza
+a debe tener éxito con su ataque de garra. Entonces puede intentar efectuar
+una presa como acción gratuita sin provocar un ataque de oportunidad.
+AA OU
+Aberración Grande
+Dados de golpe: 6d8+9 (36 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas)
+CA: 17 (1 tamaño, +8 natural), toque 9, desprevenido 17
+Ataque base/Presa: +4/+8
+Ataque: tentáculo +4 (1d6)
+Ataque completo: 2 tentáculos +4 (1d6) y mordisco:2 c/c (1d4)
+Espacio/Alcance: 10'/10' (15' con tentáculo)
+Ataques especiales: agarrón mejorado, constreñir 1d6, enfermedad
+Cualidades especiales: olfato, visión en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +2, Vol +6
+Características: Fue 11, Des 10, Con 13, Int 5, Sab 12, Car 6
+Habilidades: Avistar +6, Esconderse —1*, Escuchar +6
+Dotes: Alerta, Dureza, Soltura con un arma (tentáculo)
+Entorno: subterráneo
+Organización: solitario, pareja o agrupamiento (3-4) |
+Valor de desafío: 4 |
+Tesoro: estándar
+Alineamiento: neutral (siempre) )
+Avance: 7-8 DG (Grande); 9-15 DG (Enorme) +
+Ajuste de nivel: — Ñ
+n Esta criatura tiene una apariencia ovoide, hinchada y con una piel dura como la
+roca. De la parte superior de su repugnante cuerpo surge una protuberancia en 4
+forma de enredadera de unos 2' de largo en la que se encuentran sus dos ojos. En

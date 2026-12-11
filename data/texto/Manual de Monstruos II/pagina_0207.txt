@@ -1,0 +1,98 @@
+tos enapenadiores, el veneno, la parálisis, el aturdimiento, la enferme
+, dad, los efectos mortales, los efectos nigromanrticos y todo etecto que
+2| requiera de una salvación de Fortaleza, salvo si tambien actua en obal jetos. No está sujeto a golpes criticos, daño atenuado, daño de carac
+o teristica, consunción de caracteristica, consunción de energía, O
+de muerte por da no masivo. No se puede hacer revivir o resucitar a un
+a caballero de la muerte. Tiene visión en la oscuridad (60' de distancia)
+4 Salvaciones: idénticas a las del personaje
+Características: un caballero de la muerte gana +44 en Fuerza y
+a 42)en Sabiduría y Carisma. Al ser un muerto viviente, no tiene
+5 puntuación de Constitución.
+h Habilidades: idénticas a las del personaje.
+b Dotes: idénticas a las del personaje.
+A Terreno/Clima: terrestre y subterraneo/cuaquiera
+E Organización: solitario O comitiva (ver seguidores muertos
+5 vivientes, arriba),
+a Valor de desafío: idéntico al del personaje +3
+d Tesoro: doble estándar
+y Alineamiento: idéntico al del personaje (siempre maligno).
+: Avance: el caballero de la muerte sigue avanzando en nivel co-
+1 mo por su clase original.
+. PERSONAJES CABALLEROS DE LA MUERTE
+El nivel de personaje efectivo (NEP) de un caballero de la muerte es
+A igual al nivel de clase de la criatura ¡e por lo tanto un gue Mrero ca
+/ ballero de la muerte de 77 nivel guardia negro de 37 nivel, tiene un
+3 NEP de 15, lo que equivale a un personaje de 15; nivel,
+| Un personaje con la aptitud de lanzar esponta netamente conjuros
+$ de cumr, que se convierte en un caballero de la muerte, pierde dicha
+E aptitud pero gana la de lanzar espontáneamente conjuros de infligir.
+ijemplo de caballero de la muerte
+y He aqui un ejemplo de caballero de la muerte que une un guea rrero humano y un guardia negro como personaje
+Guerrero de 7/ nivel/Guardia negro de 3." nivel
+, Muerto viviente Mediano
+í Iniciativa: +5
+Ñ Velocidad: 20' (armadura completa)
+, CA:26 (+1 Des, +8 armadura completa, +2 mejora, +5 natural ),
+3 toque 11, desprevenido 25
+S Ataques: toque +15 c/c, 0 +3 espadón +19/+14 c/c, o ballesta
+z pesada +11 a distancia
+: Daño: toque 148 más 1 punto de Con, +3 espadones 2d6+12/19-
+| Ataques especiales: explosión abisal, daño de Constitución,
+p Aura de miedo 15, castigaral bien 1/día, comandar muertos
+: vivientes 3/dia
+] Cualidades especiales: aura de desesperación, bendición
+; oscura, delectarel bien, RD 15/+1, inmunidades, empleo de
+venenos, KC 20, convocar montura, seguidores INLIETTos
+vivientes, Tasgos de muerto viviente
+Salvaciones: Fort +8, Ref +4, Vol +5
+Características: Fue21, Des 13, Con-, nt 10, Sab 14, Car 10
+Habilidades: Diploma
+Intimidar +4, Montar
+la-+5, Esconderse +1, Escuchar +3,
+(caballo) +6, Saber (religión) +2, Salta
++3, Trato con animales +3, Trepar 43
+Dotes: Ataque poderoso, Desarmar, Especialización en
+armas(espadón), Esquiva, Gran hendedura, Hendedura,
+Iniciativa mejorada, Movilidad, Soltura con un arma (espadón
+Terreno/Clima: terrestre o subterráneo/c ualquier á
+Organización: solitario o comitiva
+Valor de desafío: 13
+Tesoro: doble estándar
+Alineamiento: neutral maligno (MOTTA mente;
+Avance: según clase de personaje
+Explosión abisal (Sb): salvación de Keflejos CD 15
+Aura de Miedo (Sb): salvación de Voluntad CD 15.
+Castigar al bien (Sb): 1/día, 43 para un tiro de daño contra un
+buen oponente
+Inmunidades; 15 caballeros de lá muerte son (mmunes y l
+expulsión, el frío, la electricidad y polimorfismo,
+Rasgos de muerto viviente: un caballero de la muerte es inmune a los efectos enajenadores, el veneno, el sueño, la parálisis, el atur
+¡gromandarmento, la enterm edad, los efectos mortales, los
+acos y a todo efecto que requiera de una se 101 de for taleza salvo
+si también actúa en objetos. No está sujeto a golpes criticos, daño ate
+nuado, daño de caracteristica, consunción de caracteristica, consun
+ción de energia, o muerte por daño masivo. No se puede hacer revi
+viro resucitar a un caballero de la muerte. Tiene visión en la
+oscuridad (60' de distancia),
+Conjuros preparados: 1: fatalidad, infligir heridas leves: 2
+fuerza de toro, Salvación CD 12+ nivel del conjuro
+Posesiones: armaduras completas +2, espadones +3
+Daño de constitución (Sb): salvación de Voluntad CD 15,
+o — CAPTURADO
+Un capturado es una criatura viviente que se halla bajo el control
+de un diablillo. El diablillo tiene acceso a los recuerdos de su hospedador y se inspira en las experiencias del mismo. El capturado
+come, habla y vive siempre bajo el control de su amo diablillo,
+Los capi urados hab 240 comun y toda dl uel idioma que ha b e la
+erntarura base
+CREAR UN CAPTURADO
+Un “capturado” es una plantilla que puede ser unida a un gigante, hu
+manoide, humanoide monstruoso, animal, bestia o sabandija (lo que
+se llamará “criatura base” en adelante) que posee el mismo tamaño, o
+algo inferior, al del diablillo dominante, El tipo de la criatura cambia
+al constructo. Tanto las estadísticas como l;
+putudes especia les del
+diablillo y de la criatura base se ven modificadas como se indica.
+Dados de golpe: un capturado conserva, por separado, los puntos de golpe totales de cada una de sus partes.
+Iniciativa: idéntica a la el diablillo.
+elocidad: idéntica a la de la criatura base
+Velocidad: id la de |

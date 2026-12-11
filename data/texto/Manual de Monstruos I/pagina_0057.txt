@@ -1,0 +1,126 @@
+Ataque base/Presa: +14/+29
+Ataque: mordisco +20 c/c (2d8+7)
+Ataque completo: mordisco +20 c/c (2d8+7) y 2 garras +17 c/c (1d8+3)
+Espacio/Alcance: 15/15
+Ataques especiales: aptitudes sortílegas, castigar, convocar tanaríri
+Cualidades especiales: inmunidad a la electricidad y al veneno, RD
+10/buena, RC 22, resistencia al ácido 10, al frío 10 y al fuego 10,
+telepatía hasta 100', visión verdadera, visión en la oscuridad hasta 60'
+Salvaciones: Fort +17, Ref +10, Vol +15
+Características: Fue 25, Des 13, Con 27, Int 22, Sab 22, Car 20
+Habilidades: Averiguar intenciones +23, Avistar +31, Buscar +23, Concentración
++25, Conocimiento de conjuros +-25 (+27 a descifrar pergaminos), Diplomacia
++26, Disfrazarse +5 (+7 a actuar), Engañar +22, Esconderse +10, Escuchar +31,
+Intimidar +22, Moverse sigilosamente +18, Saber (arcano) +23, Supervivencia
++6 (+8 a seguir rastros), Usar objeto mágico +22 (+24 para pergaminos)
+Dotes: Ataque múltiple, Ataque poderoso, Embestida mejorada,
+Hendedura, Soltura con un arma (mordisco)
+Entorno: las capas infinitas del Abismo
+Organización: solitario o comitiva (1 nálfeshni, 1 hezrou y 2-5 vroc)
+Valor de desafío: 14
+Tesoro: monedas estándar; bienes doble; objeto estándar
+Alineamiento: caótico maligno (Siempre)
+Avance: 15-20 DG (Enorme) 21-42 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura parece una mezcla grotesca entre un simio y un jabalí corpulento.
+Permanece erecta sobre sus patas traseras, midiendo más de tres veces la altura
+de un hombre y posee un par de alas emplumadas que parecen ridículamente
+pequeñas comparadas con el resto de su cuerpo.
+Estos demonios enormes aguardan la llegada de las almas condenadas al
+Abismo, donde luego se encargan de juzgarlas. Por descontado, los nálfeshni
+disfrutan con la posibilidad de empezar a impartir el castigo a los condenados.
+Un nálfeshni puede volar a pesar de sus pequeñas alas. Estas criaturas
+miden más de 20' de alto y pesan 8.000 lb.
+Combate
+Mientras están cumpliendo con sus deberes en el inframundo, los nálfeshni
+desdeñan el combate, considerándolo algo que está por debajo de su condición,
+pero si se les presenta la oportunidad suelen dejarse llevar por el ansia de sangre
+y combaten de todos modos. Prefieren dejar indefensos a sus oponentes con su
+aptitud de castigar y descuartizarlos mientras no pueden contraatacar.
+Las armas naturales de un nálfeshni, así como cualquier arma que
+esgrima, se consideran como de alineamiento caótico y maligno para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: aura. sacrílega (CD 23), debilidad
+mental (CD 20), disipar magia mayor, llamar al relámpago (CD 18), ralentizar
+(CD 18), y teleporiar mayor (solamente a sí misma y hasta 50 lb. de objetos).
+Estas aptitudes son como los conjuros lanzados por un lanzador de 122
+nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Castigar (Sb): tres veces al día, un nálfeshni puede crear un halo de luz
+sacrílega. Cuando desencadena esta aptitud, unos haces de luz iridiscente
+empiezan a brillar en torno a. su cuerpo. Un asalto más tarde, explotan,
+cubriendo un radio de 60". Las criaturas afectadas deberán tener éxito en
+una salvación de Voluntad (CD 22) o quedarán atontadas durante 1d10
+asaltos, al presenciar a su alrededor visiones de sus mayores temores. La
+criatura recibe sus bonificadores completos de Destreza y escudo a la CA,
+pero no puede llevara cabo acciones. Los demás demonios son inmunes a
+este efecto. La CD de la salvación utiliza el bonificador de Carisma.
+Convocar tanaríti (St): dos veces al día, un nálfeshni puede intentar
+convocar a 1d4 vroc, 1d4 hezrou o 1 glabrezu con un 50% de posibilidades
+de éxito, o bien a. otro nálfeshni con 20% de posibilidades. Esta aptitud es
+equivalente a un conjuro de 5" nivel.
+Visión verdadera (Sh): los nálfeshni utilizan de forma continua su
+visión verdadera, como el conjuro lanzado por un lanzador de 142 nivel.
+Habilidades: estos demonios poseen un bonificador racial de +8 a sus
+pruebas de Avistar y Escuchar.
+QUÁSIT
+Ajeno Menudo (caótico, extraplanario, maligno)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +7
+Velocidad: 20' (4 casillas), VL50' (perfecta)
+CA: 18 (+2 tamaño, +3 Des, +3 natural), toque 15, desprevenido 15
+Ataque base/Presa: +3/-6
+Ataque: garra +8 c/c (1d3-1 más veneno)
+Ataque completo: 2 garras +8 c/c (1d3-1 más veneno) y mordisco +3
+Espacio/Alcance: 2 1/2/0'
+Ataques especiales: aptitudes sortílegas, veneno
+Cualidades especiales: curación rápida 2, forma alternativa,
+inmunidad al veneno, reducción al daño 5/buena o hierro frío,
+resistencia al fuego 10, visión en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +6, Vol +4
+Características: Fue 8, Des 17, Con 10, Int 10, Sab 12, Car 10
+Habilidades: Avistar +6, Buscar +9, Conoc. de conjuros +6, Diplomacia +2,
+Disfrazarse +0 (+2 a actuar), Engañar +6, Esconderse +17, Escuchar +7,
+Intimidar +2, Moverse sigilosamente +9, Saber (uno cualquiera) +6
+Dotes: Iniciativa mejorada, Sutileza con las armas
+Entorno: las capas infinitas del Abismo
+Organización: solitario
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: caótico maligno (Siempre)
+Avance: 4-6 DG (Menudo)
+Ajuste de nivel: — (Familiar mejorado)
+Una criatura menuda de forma humanoide con cuemos puntiagudos y-alas de,
+murciélago flota cerca. Sus pies y manos son largos y delgados, y están provistos de,
+largas falanges terminadas en garras. Su piel verdosa está cubierta de pústulas. —.
+Los quásit son demonios insidiosos del Abismo. A menudo sirven de espías y
+consejeros a lanzadores de conjuros de alineamiento caótico maligno.
+En su forma natural, miden cerca de 1 1/2 de estatura y pesan en torno
+alas 8 lb.
+Los quásit hablan común y abisal.
+Combate
+Aunque los quásit están tan sedientos de poder y ansían la victoria como
+los demás demonios, en el fondo son unos cobardes. Habitualmente
+atacan tendiendo emboscadas, utilizando su forma alternativa e invisibili
+dad para llegar hasta el enemigo y escabullirse a continuación. Cuando se
+retiran, emplean su aptitud de causar miedo para impedir que les persigan.
+Las armas naturales de un quásit, así como cualquier arma que esgrima,
+se consideran como de alineamiento caótico y maligno para los efectos de
+sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: detectar el bien, detectar magía e invi
+sibilidad (sólo a sí mismo); 1 al día: causar miedo (como el conjuro, exceptuando que su área es un radio de 30' en torno al quásit, CD de la salvación
+11). Estas aptitudes son como los conjuros lanzados por un lanzador de 6*
+nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Una vez a la semana, el quásit puede crear un efecto de comunión conel
+que hacer seis preguntas (por lo demás, esto será como el conjuro lanzado
+por un lanzador de 12' nivel).
+Forma alternativa (Sb): los quásit pueden adoptar otras formas a volun:
+tad como acción estándar. Esta aptitud funciona como el conjuro de poli;
+morfar lanzado sobre sí mismo por un lanzador de 122 nivel, exceptuando)
+que el quásit no recupera puntos de golpe por cambiar de forma y que cada!
+quásit en concreto sólo puede adoptar una o dos, de tamaño Grande como!
+máximo. Las formas más comunes incluyen: ciempiés monstruoso, lobo,
+murciélago y sapo. Un quásit en su forma alternativa pierde su ataque de
+veneno.
+Veneno (Ex): herida, salvación Fortaleza (CD 13); daño inicial 1d4
+Destreza; daño secundario 2d4 Destreza. La CD de la salvación utiliza el
+bonificador de Constitución e incluye un bonificador racial de +2.

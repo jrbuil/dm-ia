@@ -1,0 +1,97 @@
+cuerda, comandar plantas, controlar plantas o enmarañar con la
+opción de escapismo rápido es una acción estándar, mientras
+que escabullirse de una presa o sujeción con esta opción es
+una de movimiento. Deslizarse a través de espacios reducidos
+requiere la mitad del tiempo necesario habitualmente (a
+discreción del DM, al menos 5 asaltos).
+¡ESCONDERSE (DES)
+Puedes mezclarte entre la muchedumbre, deslizarte entre
+zonas con cobertura u ocultación para permanecer escondido,
+acercarte sigilosamente a un adversario, o seguir de cerca a
+un objetivo.
+Mezclarse con la multitud: puedes utilizar Esconderse
+para mezclarte con la multitud, pero esto únicamente te oculta
+de alguien que esté inspeccionando la zona para encontrarte.
+Permaneces visible para todos los que te rodean, y, si se da el
+caso de que son hostiles, es posible que te señalen.
+Moverse entre coberturas: si ya estás escondido (gracias
+acobertura u ocultación) y tienes al menos 5 rangos en Esconderse, puedes realizar una prueba de esta habilidad (con un
+penalizador) para intentar moverte a través de una zona que
+no te ofrece cobertura u ocultación sin revelar tu presencia.
+Por cada 5 rangos que poseas en Esconderse, puedes moverte
+hasta 5' entre un escondite y otro. Por cada 5' de espacio
+abierto que debas cruzar de esta manera, sufres un penalizador
+de -5 a tu prueba. Si te mueves a una velocidad superior a la
+mitad de tu velocidad, también sufres el penalizador habitual
+por moverte deprisa en las pruebas de Esconderse (10 por
+moverte más deprisa de la velocidad normal o 5 si lo haces
+entre la mitad de ésta y la norma).
+También puedes utilizar esta opción para acercarte sigilosamente a alguien desde un escondrijo. Por cada 5” de espacio
+abierto que haya entre tu objetivo y tú, sufres un penalizador
+de-Sa tu prueba de Esconderse. Si ésta tiene éxito, tu objetivo
+no percibe tu presencia hasta que atacas o realizas alguna
+otra acción que llame la atención. En lo que respecta a tus
+acciones, se considera que el objetivo está desprevenido.
+Por ejemplo, Lidda la pícara de 2.* nivel podría intentar
+atravesar corriendo una entrada de $ de anchura sin revelar su
+presencia a los orcos que hay en el interior. Incluso aunque la
+entrada no proporciona cobertura u ocultación, puede realizar
+una prueba de Esconderse de la forma habitual, enfrentada a
+las de Avistar de los orcos. Lidda sufre un penalizador de -5
+a su prueba a causa de la distancia implicada. Si se moviera
+a una velocidad superior a la mitad de la suya, sufriría uno
+adicional de -5 o -10, dependiendo de lo deprisa que se
+moviera (ver anteriormente).
+Seguir de cerca a alguien: puedes seguira alguien sin que
+te vea. Si permaneces a al menos 60' de tu presa, debes tener
+éxito en una prueba de Esconderse (enfrentada a la de Avistar
+de ésta) una vez cada 10 minutos. A una distancia inferior a
+60) esta prueba se realiza cada asalto. Acciones extraordinarias
+por tu parte (como lanzar conjuros o atacar) podrían frustrar
+este intento incluso si no fallas una prueba.
+Para seguir de cerca a alguien todavía son necesarias cober
+tura u ocultación, como cuando se intenta una prueba normal
+de Esconderse. Una calle medianamente abarrotada propor
+ciona la cobertura y ocultación suficientes para conseguirlo
+Entro caso, puedes ir moviéndote entre zonas con cobertura
+u ocultación, tal y como se ha descrito anteriormente en
+Moverse entre coberturas (ver anteriormente).
+Incluso si fallas una prueba de Esconderse mientras sigues
+de cerca a alguien o te avistan mientras te estás moviendo4
+través de una distancia demasiado grande entre escondrijos,
+puedes realizar una prueba de Engañar enfrentada a la de
+Averiguar intenciones de tu presa para así parecer inofensivo,
+El éxito significa que te ve pero que no se da cuenta de que
+le estás siguiendo; el fallo le alerta de que lo estás haciendo,
+Dependiendo de lo recelosa que esté, puede aplicarse un
+modificador a su prueba de Averiguar intenciones, la
+siguiente tabla proporciona los modificadores a Averiguar
+intenciones para situaciones concretas.
+AVERIGUAR INTENCIONES
+Tu presa... Modif. ala CD
+Está segura de que nadie la sigue 3
+No tiene razones para sospechar que alguien la sigue +0
+Le preocupa que alguien la siga +10
+Le preocupa que alguien la siga y sabe que eres
+un enemigo +20
+FALSIFICAR (INT)
+Los documentos oficiales pueden proporcionarte un medio
+excelente para ofrecer pruebas de que eres quién dices sery
+reforzar tus afirmaciones. Con los documentos apropiadimente falsificados (creados de la forma habitual con Falsificar
+y enfrentados a la prueba de esta misma habilidad del quelos
+mire, o a una prueba de Inteligencia para los que no tengan
+rangos en ésta) puedes obtener bonificadores especiales par.
+ciertas habilidades debido a la sinergia.
+A discreción del DM, puedes falsificar documentos par
+conceder un bonificador de circunstancia de +2 a una prueba
+concreta de Diplomacia, Engañar o Intimidar. Estas credenci
+les falsas se convierten, a todos los efectos, en la herramienta
+perfecta para el trabajo y proporcionan un bonificador
+semejante al que las herramientas de gran calidad conceden
+aotras habilidades. A diferencia de otros bonificadores, éstos
+solamente se aplican cuando presentas los documentos yh
+criatura con la que estás interactuando no detecta la falsf
+cación. Si muestras unos falsificados y descubren que son
+falsos, la prueba que estabas realizando para utilizarlos fall
+de manera automática. El DM también puede decidir que tales
+situaciones tengan otras repercusiones.

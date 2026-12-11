@@ -1,0 +1,96 @@
+Muerto viviente: un muerto viviente es una criatura, viva en su día,
+que después de morir ha sido reanimada mediante fuerzas espirituales
+o sobrenaturales. Los muertos vivientes tienen aptitudes de combate
+pobres, puntos de golpe regulares, y TS pobres, pero poseen inmunidades
+a muchas formas de ataque. Si quieres crear a una criatura muerta viviente
+con aptitudes de combate formidables, necesitarás asignarle una Fuerza o
+Destreza alta, o proporcionarle ataques o defensas especiales.
+Si está muerto, pero todavía se mueve, es un muerto viviente (aunque
+podría tratarse de un constructo de partes animadas mediante un proceso
+arcano). Si la criatura posee aptitudes de consunción de energía o de característica, será más probablemente un muerto viviente que un constructo.
+Planta: este tipo incluye las criaturas vegetales. Ten en cuenta que las
+plantas normales, las que crecen en los jardines y en el campo, carecen de
+puntuaciones de Sabiduría y de Carisma y por ello no son criaturas. Las
+criaturas vegetales tienen aptitudes de combate y puntos de golpe regulares, y TS pobres, pero poseen inmunidad a muchas formas de ataque.
+Sabandija: este tipo incluye a insectos, arácnidos, artrópodos, gusanos
+e invertebrados similares. Las sabandijas tienen aptitudes de combate y
+puntos de golpe regulares, y TS pobres, pero a menudo son descerebradas
+y en consecuencia son inmunes a los efectos enajenadores (compulsiones,
+fantasmagorías, hechizos, pautas y efectos de moral).
+Utiliza este tipo para insectos gigantes y demás invertebrados descerebrados. Si tu criatura tiene una puntuación de Inteligencia y has considerado el tipo 'sabandija, probablemente será en su lugar una bestia mágica o
+una aberración.
+VALOR DE DESAFÍO OBJETIVO
+Antes de que sigas más adelante con el diseño de tu monstruo, deberías
+tomar una decisión sobre lo duro y resistente que será el monstruo que
+estás intentando crear escogiendo un VD como objetivo. El VD mide el
+nivel de los personajes a los que el monstruo se podrá enfrentar de una
+forma más adecuada. Cuando asignes los DG, CA, bonificadores de ataque,
+ataques especiales, CD de salvaciones y demás aptitudes, deberías tener en
+cuenta tu VD objetivo.
+Por ejemplo, si quieres crear a un monstruo que se enfrente a un grupo
+de personajes de 2” nivel, probablemente no querrás crear un monstruo
+con una CA de 25. Un guerrero de 2? nivel fuerte y capaz podría tener
+un bonificador de ataque de +6 o similar, lo que significa que el mejor
+personaje del grupo solamente golpearía a tu monstruo con un 19 o 20
+naturales. Los clérigos, pícaros, y demás personajes del grupo únicamente
+lo harían con un 20 natural.
+Si estás interesado en crear tus propios monstruos para una partida o campaña en concreto, tienes una ventaja: conoces exactamente a qué personajes
+se enfrentarán. Puedes examinar las hojas de personaje de tus jugadores y
+comprobar los bonificadores de ataque, CA, y TS de los personajes con los
+que esperas que luchen. Si no quieres hacer tus monstruos a la medida de un
+grupo de personajes en concreto, puedes utilizar las tablas de PNJs del capítulo 4 de la Guía del Dungeon Master para ver cómo se enfrentan a los ataques y
+defensas de tu monstruo personajes de un nivel igual a tu VD objetivo.
+Mientras avances a lo largo de los pasos de creación de tu monstruo,
+utiliza tu VD objetivo para guiarte en tus decisiones sobre qué valor asignar, El diseño final de tu monstruo puede o no corresponder con el VD
+objetivo, pero con ello es mucho menos probable que crees un monstruo
+que nunca falle o no pueda ser derrotado.
+TabLa 5—1: TAMAÑO DE CRIATURA, PUNTUACIONES DE CARACTERÍSTICA, Y
+Tamaño VD mínimo Fue Des Con n
+CÓMO CREAR
+Todos los demás elementos de la receta del monstruo te sirven para traducir
+tu concepto en palabras y números de forma que puedas utilizarlo en el juego.
+Los pasos que figuran a continuación no están presentados en el mismo orden
+de una ficha de monstruo, porque algunas cosas que aparecen más tarde en la
+ficha (por ejemplo, las puntuaciones de característica del monstruo) afectan a
+decisiones que tendrás que tomar sobre cuestiones que les preceden.
+TIPO DE CRIATURA
+El tipo de criatura define a qué se parece y qué puede hacer, de una manera
+muy parecida a cómo una clase de personaje define las habilidades del personaje. El tipo de una criatura determina el tamaño de sus DG y cómo le
+afecta la magia; por ejemplo, el conjuro de inmovilizar animal solamente
+afecta a criaturas del tipo animal.
+El tipo, junto con el tamaño, nos ayuda a determinar los valores de
+las puntuaciones de característica y daño del monstruo. Piensa en tu
+concepto de monstruo, y escoge el tipo que mejor corresponde a ese concepto. Tienes una descripción completa de los rasgos y cualidades de cada
+tipo de monstruo en el Capítulo 7: glosario”.
+TAMAÑO
+El tamaño de una criatura afecta a sus aptitudes de combate de maneras
+diversas. Por lo general, cuanto más grande es una criatura, se convierte en !
+un enemigo más desagradable. Cuando asignes un tamaño a tu monstruo,
+ten presente tu concepto de monstruo. ¿Realmente necesita la criatura
+ser tan fuerte y resistente? ¿Tiene un apetito voraz? Si es así, debería ser
+grande. ¿Se trata de una criatura ágil, furtiva y que es fácil pasar por alto?
+En ese caso, debería ser más pequeña. |
+Es importante que tengas en cuenta que lo que determina el tamaño de una.
+criatura es su volumen total, no que sea bastante más o menos densa que un
+animal normal, por lo que su peso es un mal parámetro para su tamaño. Por.
+ejemplo, el fantasma de un humano no pesa nada pero su tamaño es Mediano,
+El tamaño de una criatura debería influir en sus puntuaciones de
+característica y cantidad de DG. La tabla 5-1 muestra las puntuaciones de
+característica, DG y daño por armas naturales recomendados para monstruos de diferentes tamaños. Se trata de cifras orientativas, no de requisitos
+que se hayan de cumplir a rajatabla. Muchas de las criaturas de este libro
+no siguen las indicaciones de la tabla.
+A continuación te explicamos los encabezados de las columnas de la
+tabla 54,
+VD mínimo: esta columna indica el VD objetivo mínimo que deberías
+asignar a una criatura de este tamaño. Esto refleja la influencia del tamaño
+en las recomendaciones para cantidad de DG, Fuerza, y potencial de infligir daño, Por ejemplo, si estás creando una criatura Gargantuesca, deberías
+pensar en un VD final de 6 o mayor.
+Fue, Des, Con: estas cantidades son los valores típicos para una criatura del
+tamaño indicado. El tipo de la criatura influye hacia qué extremo del ámbito
+se decantará el monstruo; por ejemplo, ya que a menudo los gigantes por su
+tamaño se encuentran en la parte superior de la escala de Fuerza, la puntuzción de Fuerza de un gigante Grande debería estar más cerca de 27 que de 18.
+A continuación te proporcionamos algunas indicaciones para algunos
+tipos de criatura.
+DAÑO
+DG DG Golpetazo Garrao  Cornadao
+1rínimos máximos  otentáculo  Mordisco aguijón coletazo

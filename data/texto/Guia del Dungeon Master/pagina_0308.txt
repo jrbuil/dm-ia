@@ -1,0 +1,12 @@
+; Areas de conjuro E
+(0 centro del área
+conc
+| situación del lanzador
+conos de 5”
+Al conos de-1o”
+conos de 20*
+radio de 40”
+cono de 120"
+conos de 30*
+conos de 60”
+radio de 80”

@@ -1,0 +1,121 @@
+tribales se llaman a sí mismos “jarls”. Los grupos de gigantes de la escarcha
+dependen de la caza y el saqueo, aunque a veces llevan a cabo alianzas
+comerciales o defensivas con otros gigantes vecinos.
+A estas criaturas les gusta hacer prisioneros. Por cada diez gigantes
+adultos que haya en una tribu existirá un 20% de posibilidades de que en la
+guarida haya 1d2 cautivos.
+Personajes gigantes de la escarcha
+Muchos grupos de gigantes de la escarcha incluyen clérigos con acceso a
+dos cualesquiera de los siguientes dominios: Caos, Destrucción, Guerra y
+Mal (la mayoría eligen Destrucción o Guerra, y algunos escogen ambos).
+Jarl de los gigantes de la escarcha
+A menudo, un líder de los gigantes de la escarcha es un bárbaro, clérigo,
+guerrero o hechicero, pero algunos de los más malignos y despiadados
+de estos gigantes llegan a ser guardias negros. Ambiciosos y prepotentes,
+rápidamente llegan a gobernar sus tribus, y entonces conducen a los suyos
+más y más hacia la crueldad y la perversidad.
+El jarl de los gigantes de la escarcha que te describimos aquí posee todas
+las aptitudes y cualidades de un gigante de la escarcha típico, así como
+otras aptitudes (consulta el bloque de estadísticas) por ser guardia negro. A
+continuación te detallamos algunas de estas aptitudes.
+Aura de desesperación (Sb): este jarl irradia un aura maligna que
+hace que los enemigos que se encuentren a 10' de él sufran un penalizador
+—2 a todos los TS.
+Aura de maldad (Ex): este jarl irradia una fuerte aura maligna (consulta el conjuro detectar el mal) como un clérigo de 82 nivel de una deidad
+maligna.
+Bendición oscura (Sb): este jarl aplica su modificador de Carisma
+como bonificador a todos los TS.
+Castigar al bien (Sb): dos veces al día, este jarl puede intentar castigar
+al bien con un ataque normal de combate cuerpo a cuerpo. Añade su
+modificador de Carisma +4 a su tirada de ataque e inflige 8 puntos de
+daño adicionales (1 por nivel de guardia negro) si el ataque acierta. 4
+Si de forma accidental castiga a una criatura que no es buena, el
+castigo no tiene efecto pero se considera utilizado por ese día.
+Comandar muertos vivientes (Sb): este jarl puede comandar
+y reprender muertos vivientes como un clérigo de 6 nivel.
+Detectar el bien (St): a voluntad este jarl puede utilizar
+detectar el bien como una aptitud sortílega, duplicand
+el efecto del conjuro de detectar el bien.
+Empleo de venenos: los guardias negros están
+entrenados en el empleo de venenos y nunca
+corren el riesgo de envenenarse accidentalmente cuando aplican veneno a un arma.
+Conjuros de guandia negro $
+preparados habituales (3, 1;
+CD de salvación 11 + nivel de
+conjuro): 1: arma mágica, causar
+miedo, fatalidad; 22: fuerza de toro,
+Posesiones: gran hacha +2 congeladora, armadura completa +2,
+capa de Carisma +2, anillo menor
+de resistir energía (fuego), 2 dosis
+de veneno de raíz de sanguinaria
+(los beneficios de estos objetos están
+incluidos en el bloque de estadísticas),
+GIGANTE DE LA
+TORMENTA
+Gigante Enorme
+Iniciativa: +2
+Velocidad: 35 (7 casillas), Nd
+30' (6 casillas) con coraza;
+velocidad base terrestre 50,
+Nd base 40' Gigante del fuego Gigante de
+desprevenido 25
+Ataque base/Presa: +14/+36
+arco largo compuesto +14 a distancia (3d6+14/x3)
+golpetazos +26 c/c (1d6+14) o arco largo compuesto +14/+9/+4 a
+distancia (3d6+14/x3)
+Espacio/Alcance: 15/15 ¿
+Ataques especiales: aptitudes sortilegas J
+Cualidades especiales; atrapar rocas, inmunidad a la electricidad,
+libertad de movimiento, respiración acuática, visión en la penumbra o
+Salvaciones: Fort +17, Ref +8, Vol +13
+Características: Fue 39, Des 14, Con 23, Int 16, Sab 20, Car 15 /
+Habilidades: Artesanía (una cualquiera) +13, Averiguar intenciones
++15, Avistar +25, Concentración +26, Diplomacia +4, Escuchar +15, "
+Interpretar (cantar) +12, Intimidar +12, Nadar +18*, Saltar +24, Trepar-+20
+Dotes: Ataque poderoso, Embestida mejorada, Golpe demoledor,
+Hendedura, Reflejos de combate, Romper arma mejorado, Voluntad ..
+de hierro
+Entorno: montañas cálidas ; $
+Organización: solitario o familia (2-4 más un 35% de no combatientes
+más 1 hechicero o clérigo de 7.2 - 102 nivel más 1-2 rocs, 2-5 grifos o
+2-8 leones marinos)
+Valor de desafío: 13
+Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: caótico bueno (a menudo)
+Avance: según clase de personaje
+Ajuste de nivel: —
+Este gigante tiene la apariencia de un humano bien formado
+de proporciones enormes. Tiene la piel de color verde claro, pelo
+de color verde oscuro y relucientes ojos color esmeralda,
+Los gigantes de la tormenta son amables y solitarios. Suelen
+tolerar a los demás, pero pueden resultar muy peligroso
+cuando se enfadan.
+Muy raramente, los gigantes de la tormenta tienen
+la piel violeta. Éstos tienen el pelo de color
+violeta intenso o negro azulado y ojos de
+tono gris plateado o purpúreos. Los adultos
+tienen unos 21' de estatura y pesan en torno
+a 12.000 lb. Los gigantes de la tormenta +
+pueden vivir hasta los 600 años.
+Estos gigantes suelen vestir una
+túnica, corta y suelta, atada a la altura
+de la cintura, sandalias o los pies descalzos y una diadema. También llevan
+algunas joyas sencillas, pero de
+buena manufactura, siendo las más
+comunes las ajorcas (preferidas por
+los que van descalzos), los anillos +
+o diademas metálicas o ceños. Su
+vida es reflejo de su tranquilidad y
+meditación, pues pasan el tiempo
+reflexionando acerca del mundo,.
+componiendo e interpretando.
+música y cultivando su tierra 0)
+recolectando alimento. |
+Los gigantes de la tormenta!
+suelen llevar bolsas sujetas al cinto, +
+en lugar de ir con sacos al hombro...
+Éstas contienen un instrumento.
+pos sencillo (normalmente
+una flauta de pan o un arpa)y E
+2d4 objetos mundanos. Aparte
+la tormenta Gigantedelaescarcha de las joyas que llevan, prefieren

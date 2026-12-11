@@ -1,0 +1,117 @@
+Espacio/Alcance: 5'/5'
+Ataques especiales: consunción de energía, crear engendro
+Cualidades especiales: rasgos de muerto viviente, visión
+en la oscuridad hasta 60'
+Salvaciones: Fort +1, Ref +2, Vol +5
+Características: Fue 12, Des 12, Con -, Int 11,
+Habilidades: Avistar +7, Esconderse +8,
+Escuchar +7, Moverse sigilosamente
+Dotes: Alerta, Lucha a ciegas
+Entorno: cualquiera
+Organización: solitario, banda (2-
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: legal
+maligno (siempre)
+Ayance: 5-8 DG
+(Mediano)
+Ajuste de nivel: —
+Esta criatura tiene la apariencia de un cadáver humano.
+Sus ojos salvajes y desesperados brillan con malevolencia.
+Su carne curtida y reseca
+está pegada a los huesos y los
+dientes le han crecido hasta
+convertirse en afiladas e
+irregulares agujas.
+Aunque la palabra tumulario denota una relación con
+un tipo concreto de sepultura antigua, el túmulo, con los años,
+se ha ido asociando a estos oscuros muertos vivientes independientemente de que puedan hallarse en otras partes.
+Los tumularios son criaturas muertas vivientes que poseen una
+apariencia de vida mediante la violencia y el odio en estado puro. E 1
+aspecto de un tumulario es un turbador y retorcido reflejo de
+que fue en vida.
+Estas criaturas acechan en los túmulos, catacumbas y demás
+lugares impregnados con el aura de la muerte, donde alimentan
+su odio. Ansían destruir toda la vida, llenando los cementerios *
+con sus víctimas y el mundo con su horrible progenie.
+Un tumulario tiene aproximadamente la misma estatura y
+peso que un humano.
+Los tumularios hablan común.
+COMBATE
+El tumulario ataca golpeando con los puños.
+Consunción de energía (Sb): las criaturas
+vivas alcanzadas por el ataque de golpetazo del
+tumulario obtienen 1 nivel negativo. La salvación
+de Fortaleza para eliminar cada nivel negativo tiene
+CD 14. La CD de la salvación utiliza el bonificador de
+Carisma. Por cada uno de esos niveles negativos, el tumulario obtiene 5 puntos de golpe temporales.
+Crear engendro (Sb): todo humanoide muerto por un
+tumulario se convierte en uno de ellos al cabo de 1d4 asaltos,
+El engendro se encontrará bajo las órdenes del tumulario que
+lo creó, y permanecerá esclavizado hasta ser destruido. No
+conservará ninguna de las aptitudes que tuviera en vida.
+Habilidades: los tumularios obtienen un bonificador racial de +8 a
+las pruebas de Moverse sigilosamente.
+Esta poderosa criatura equina tiene una piel de un blanco res.
+plandeciente y ojos grandes y briosos. Su cabello blanco, largo.
+y sedoso cae en forma de crines y guedejas. Un único cuero 3
+de color marfil, de unos 2' de longitud, sale del centro de su pl
+frente, y sus pezuñas están hendidas.
+Estas feroces y nobles bestias evitan el contactocón: 4
+todas las criaturas excepto con las silvanas, como, 4
+dríadas, pixis y seres parecidos, mostrándose a ells. y)
+sólo para defender sus hogares del bosque. y e
+Los ojos de los unicornios son de color al A
+marino intenso, violeta, marrón o dorado ardiente.
+Los machos tienen una barba blanca, mientras que:
+las hembras son más delgadas. Un único cuerno
+de color marfil, de 2 ó 3 pies de longitud, sale del S
+centro de su frente. Las pezuñas de este animal están. (
+hendidas. .:
+Los unicornios se emparejan de por vid, 1
+construyendo sus hogares en pequeños:
+valles o claros abiertos en los bosques que,
+protegen. Los viajeros buenos y neutrales: pl
+pueden pasar libremente por el bosque de
+un unicornio (e incluso cazar en él), pero las ¿1
+criaturas malignas correrán un gran riesgo. A
+Asimismo, el unicornio atacará a todo str PA
+al que descubra matando por deporte ens, a
+territorio o haciendo daño al bosque de form p:
+malintencionada. J La
+A veces, un unicornio solitario permite; pa
+ser domesticado y montado por doncellas 4
+élficas o humanas, buenas y de corazón pun, t-
+Tratado con amabilidad, tal unicornio será el fidl '
+corcel de la doncella y su protector para toda la vida, e
+acompañándola incluso más allá del bosque.
+El cuerno de unicornio es famoso por sus propiedades curativas.A cl
+veces, los seres malignos y sin escrúpulos cazan algún unicornio par ul
+su cuerno (que puede venderse por 2.000 po) para utilizarlo en varis
+pociones u objetos curativos. La mayoría de criaturas buenas rechazan pi
+traficar con tales cosas.
+Un adulto típico llega a los 8' de longitud, los 5' de alto hasta lacra La:
+y y alas 1.200 lb. de peso.
+p Los unicornios hablan silyano y común. i q
+4 COMBATE se
+Y; y Normalmente, los unicornios atacan cuando tienen que ta
+defenderse a sí mismos o a sus bosques. Pueden cargar +
+empalando a sus enemigos con sus cuernos como si fuera de
+lanzas o golpear con sus pezuñas. El cuerno es un arm E
+mágica +3, aunque su poder desaparece si se arranca. an
+Aptitudes sortílegas: el unicornio puede detectar el mala La
+voluntad como acción gratuita, 1 vez al día, puede utiliza es
+teleportar mayor para desplazarse a cualquier sitio que est! Ce
+dentro de su hogar. Sin embargo, no puede teleportas
+más allá de los límites del bosque ni volve! :
+desde fuera.
+El unicornio puede utilizar cm un
+heridas leves 3 veces al día y curar heridas cic
+moderadas 1 vez al día (como si fueranló 4
+conjuros lanzados por un lanzador des" 48
+nivel) tocando a la criatura herida con =
+su cuerno. Una vez al día, puede A 1
+Car 2 neutralizar veneno (CD 21, como el conjun
+dd lanzado por un lanzador de 82 nivel), mil ¡pro
+con un toque de su cuerno. La CD de la salvación div
+corio utiliza el bonificador de Carisma.

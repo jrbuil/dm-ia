@@ -1,0 +1,93 @@
+12, desprevenida 16; Atq base +4; Pre +5; Atq o Atg compl +6 c/c
+compuesto+1); AE conjuros; CE beneficios del compañero animal,
+compañero animal (águila), empatía salvaje +4 (+0 bestias mágicas) formassalvaje 3/día, formasalvaje perfeccionada (humanoide,
+gigante; Grande), habla del cambiante, pisadasin rastro, rasgos de
+elfo, resistir la atracción de la naturaleza, visión en la penumbra,
+zancada forestal; AL CN; TS Fort +8, Ref +6; Vol +8 (+10 contra
+encantamientos); Fue 12, Des 15, Con 12, Int 10, Sab 18, Car 8.
+Habilidades y dotes: Avistar +18, Buscar +2, Escuchar +18,
+Saber (Naturaleza) +12, Supervivencia +16; Aguante, Alerta,
+Conjuros naturales.
+Idiomas: común, elfo; druídico.
+Compañero animal (Ex): Galatea tiene un águila macho
+llamado Metrius como compañero animal. Las aptitudes y
+características de Metrius se resumen más adelante.
+Beneficios del compañero animal: Galatea y Metrius
+comparten las cualidades especiales de vínculo y compartir
+conjuros.
+Compartir conjuros (Ex): Galatea puede hacer que cualquier
+conjuro que lance sobre sí misma afecte también a su compañero animal si éste está a 5' 0 menos en el momento de hacerlo.
+Además, puede lanzar un conjuro con un objetivo de “tú” sobre
+su águila.
+Vínculo (Ex): Galatea puede controlar a Metrius como una
+acción gratuita. Además, gana un bonificador de +4 de circunstancia a todas las pruebas de empatía salvaje y Trato con
+animales realizadas con relación a su águila.
+Forma salvaje (Sb): Galatea puede transformarse en un
+animal, humanoide o gigante de tamaño Pequeño, Mediano
+o Grande, y regresar después a su forma original, como con un
+conjuro de poliformarse. Esta aptitud tiene una duración de 5
+horas o hasta que revierta a su forma élfica.
+Forma salvaje perfeccionada (Sb): Galatea puede asumir
+formas humanoides o gigantes cuando utiliza su forma salvaje.
+También puede adoptar la forma de criaturas Grandes.
+Habla del cambiante (Ex): Galatea puede hablar con
+normalidad sin importar la forma que adopte y también
+puede comunicarse con las criaturas del tipo en el que se haya
+transformado.
+Pisada sin rastro (Ex): Galatea no deja huella cuando
+se mueve por entornos naturales, por lo que no puede ser
+rastreada.
+Rasgos de elfo: los elfos poseen inmunidad a los conjuros
+y efectos mágicos de dormir. Cuando uno de ellos pase a 5'o
+menos de una puerta secreta u oculta, tendrá derecho a una
+prueba de Buscar para advertir su presencia como si la estuviera
+buscando activamente.
+Resistir la atracción de la naturaleza (Ex): Galatea
+obtiene un bonificador de +4 en los TS contra las aptitudes
+sortílegas de las fatas.
+Zancada forestal (Ex): Galatea puede atravesar terren:
+natural con arbustos espinosos, brezos, cubierto por maleza]
+similar a velocidad normal y sin sufrir daño o verse perjud:
+cada de otro modo. No obstante, los terrenos que hayan sid:
+manipulados mágicamente para obstaculizar el movimiento
+sí que le afectarán.
+Conjuros de druida preparados (5? nivel de lanzador) t
+conocer la dirección, curar heridas menores, detectar magis
+resistencia, virtud; 1%: colmillo mágico, curar heridas ligeras
+enmarañar (CD 15), soportar los elementos; 22: gracia felina
+piel robliza, resistencia de oso; 3:: colmillo mágico mayor, cura
+heridas moderadas.
+Posesiones: armadura de pieles +1, rodela +1, arco largo compuesi
++1 (bonificador por Fue +1) con 20 flechas, cimitarra +1, pres
+de sabiduría +2, vestidura de los druidas.
+Metrius, compañero águila: VD -; animal Pequeño; DG
+desprevenido 14; Atq base +2; Pre 2; Atq +6 c/c (1d4, garra)
+Atq.compl +6 c/c(1d4, 2 garras);CE evasión, trucos adicionalk
+(2), visión en la penumbra; AL N; TS Fort +4, Re£+6; Vol
+Habilidades y dotes: Avistar +16, Escuchar +2; Ataque el
+vuelo, Sutileza con las armas.
+Trucos: ataca, busca, vigila.
+Evasión (Ex): de verse sometido a un ataque que normi!
+mente permite un TS de Reflejos para medio daño, Metris
+no sufre ninguno si realiza la salvación con éxito.
+—MAGO DAGACONJURO (Mol
+En un solitario monasterio en el corazón de un antigu:
+bosque, un grupo variopinto de druidas y lanzadores d
+conjuros arcanos se entrenan juntos. Los seguidores de est
+monasterio trabajan para perfeccionar un estilo de lucha;
+conjuración único que se basa en el manejo en todo moment
+de un par de dagas. Algunos de estos estudiantes, conocido
+como magos dagaconjuro, combinan el estilo de comba:
+con magia arcana.
+Los magos dagaconjuro ven los rápidos movimientos d
+sus mortíferas dagas como una parte concomitante as
+lanzamiento de conjuros. Estas figuras a veces solitarias su:
+primero lanzadores de conjuros y luego combatientes. 4
+igual que sus colegas los cambiantes dagaconjuro, buscan):
+verdad y la justicia, si bien definen tales conceptos en el cal
+del momento. No entienden la moralidad como un absolu:
+y su sentido de lo que está bien y es justo guía sus ideales.
+Los magos dagaconjuro están estrechamente relacionado
+con los cambiantes dagaconjuro, la otra mitad de la org
+nización conocida como los Guardianes dagaconjuro (te
+pág. 170), Ambas protegen el trabajo de las buenas gentes

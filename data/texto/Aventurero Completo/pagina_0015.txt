@@ -1,0 +1,89 @@
+un buen complemento para su pequeño tamaño. Muchos
+gnomos, debido a su atracción hacia la magia de ilusión,
+disfrutan de la versatilidad que les ofrece, y a menudo suelen
+utlizarsu combinación de sigilo y lanzamiento de conjuros
+para desarrollar un formidable repertorio de bromas. Los
+"medianos, por otro lado, suelen sacar partido de la selección de
+"habilidades y las aptitudes de sigilo de la clase, considerando
+“susconjuros como una manera de potenciar sus capacidades
+lara sortear trampas y monstruos peligrosos.
+Nilosenanos ni los semiorcos son robaconjuros demasiado
+“buenos, ya que la mayoría de los miembros de esas razas pre-
+“fieren la fuerza física a la habilidad o
+elsubrerfugio. Los enanos que se
+convierten en robaconjuros,
+“no obstante, suelen acentuar e D
+su capacidad para descubrir ds
+“y desarmar trampas hasta <=
+gar incluso a excluir otras
+Otras clases: los robaconjuros trabajan
+“bien con miembros de casi cualquier
+-otraclase. Susconjuros y habilidades
+ls ayudan a desempeñar distintos
+les en un grupo de aventureros.
+Comonosonadecuados para actuar como
+- combatientes de primera línea, disfrutan
+"trabajando conlos guerreros y bárbaros más
+queconotras clases.
+Papeleneljuego: losrobaconjuros pueden
+desempeñar diversos papeles dentro de un
+¡deaventureros, dependiendo de las habilidades
+aptitudes de los demás miembros. A veces pueden
+“trabajarcomo el experto en magia arcana del grupo, y, con
+elección de habilidades adecuada, como el batidor principal
+enéstey su maestro en sigilo. Debido a que sus aptitudes se solapanconlas delos lanzadores de conjuros arcanos y los pícaros,
+un robaconjuros podría tener dificultades para encontrar
+un hueco en un grupo que ya incluya a un personaje dá
+cada uno de estos tipos. En tal caso, normalmente se
+sentra en utilizar sus conjuros para aumentar sus aptitudes
+delase y capacidad de combate, y termina haciendo pareja con
+pícaro en la mayoría de cometidos. Ambos pueden explorar
+icualquier lugar con escasas posibilidades de ser detectados,
+ys pl para flanquear a un oponente y realizar ataques
+les convierte en un dúo mortífero en combate.
+INFORMACIÓN SOBRE REGLAS
+JUEGO
+Losrobaconjuros tienen las siguientes estadísticas.
+“Características: el Carisma determina qué conjuros
+' puede lanzar un robaconjuros y la dificultad para resistirlos.
+La Destreza le ayuda evitar golpes en combate a pesar de su
+armadura ligera. Aquellos que prefieren el combate cuerpo a
+cuerpo se benefician teniendo una puntuación alta en Fuerza
+o Constitución.
+Alineamiento: cualquiera, aunque muchos robaconjuros
+tienden a ser neutrales.
+Dado de golpe: d6.
+Dinero inicial: 4d4 x10 po.
+Habilidades de clase
+Las habilidades de clase del robaconjuros (y
+la característica clave de cada una) son Abrir
+cerraduras (Des), Artesanía (Ind), Avistar (Sab), Buscar (Int), Concentración
+(Con), Conocimiento de conjuros
+(In0), Descifrar escritura (In0),
+Engañar (Car) Escapismo (Des),
+Esconderse (Des), Escuchar (Sab),
+Hablar un idioma (n/a), Inutilizar
+mecanismo (Int), Moverse sigilosamente (Des), Nadar (Fue),
+Piruetas (Des), Reunir información (Car), Saber (arcano)
+(Ino) Saber (local) (Int), Saltar
+(Fue), Tasación (Int) y Usar
+objeto mágico (Car).
+Puntos de habilidad
+en 1: nivel: (6 + modif. de
+Int) x4.
+Puntos de habilidades en cada nivel
+adicional: 6 +
+modif. de
+Int.
+Un robaconjuros
+Rasgos de clase
+Los siguientes son los rasgos de clase del
+robaconjuros.
+Competencia con armas y armaduras: los robaconjuros son competentes con todas las armas simples y con las
+armaduras ligeras, pero no con escudos. Debido a que los
+componentes somáticos requeridos para sus conjuros son
+simples, puede lanzar los de su clase mientras lleva armadura
+ligera sin incurrir en el fallo del conjuro arcano habitual.
+Sin embargo, uno que lleve armadura mediana o pesada, o
+que utilice un escudo sí que lo sufre (ver pág. 122 del Manual
+del jugador) si el conjuro en cuestión tiene un componente

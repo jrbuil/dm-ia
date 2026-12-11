@@ -1,0 +1,90 @@
+Sapo terrible
+Animal Mediano
+Dados de golpe: 1d8+8 (26 pg)
+Iniciativa: +2
+Velocidad: 30
+desprevenido 13
+Ataques: mordisco +6 c/c y lengúetazo
+es distancia
+Dano: mordisco 1d4 mas veneno,
+lengúetazo
+Frente/Alcance: EAS IS
+Ataques especiales: — veneno
+Cualidades espec.: visión en la penumbra
+Salvaciones: Fort +6, Ref +6, Vol +6
+Caracteristicas: Fue 10, Des 14, Con 15,
+Habilidades: Avistar +11, Esconderse +12,
+Escuchar +7, Saltar +11
+Dotes: Sutileza con un arma
+(mordisco) (A)
+Terreno/Clíma: terrestre, acuatico
+o subterráneo/templado
+Organización: solitario o plaga (10-100)
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: $6 DG (Mediano),
+7-10 DG (Grande)
+HALCÓN TERRIBLE
+Este pájaro de presa es Capaz de llevarse cerdos, ovejas, € i
+algún caballo pequeño. El halcón terrible prefiere lugare
+tos y remotos para anidar.
+El halcón terrible típico mide unos 5' de largo y tiene
+envergadura de alas de unos 11'. La parte superior de su
+tiene una protuberancia ósea, y varias plumas largas le cu
+con gracia de la cola y la parte inferior del cuerpo.
+Habilidades: *un halcón terrible recibe un bonificado
+de +8 a las pruebas de Avistar con luz diurna
+SERPIENTE TERRIBLE
+La serpiente terrible combina la fuerza y potencia de la constrictor con el mordisco venenoso de la víbora.
+La serpiente terrible parece una
+enorme víbora con escamas de co
+lor verde apagado o marrón y lar
+gos colmillos. En la cabeza, justo detrás
+de los ojos, tiene dos protuberancias
+Oseas que parecen Cuernos
+Combate
+Constrenir (Ex) con
+una prueba de presa
+Halcón terrible Serpiente terrible
+Animal Mediano Animal Enorme
+desprevenido 13 toque 13, desprevenido 13
+2 garras +9 c/c y mordisco +4 c/c mordisco +10 c/c
+garra 1d4+1, mordisco 1dé mordisco 2d6+10, más veneno
+constreñir 1dé6+10, agarrón mejorado,
+veneno
+visión en la penumbra visión en la penumbra, olfato E
+Avistar +8*, Escuchar +8, Moverse Awistar +9, Equilibrio +14,
+sigilosamente +8 Esconderse +15, Escuchar +9, Hrepar +7
+Sutileza con un arma (garra) ( A),
+Sutileza con un arma (mordisco) (A)
+bosque, colina, llanura terrestre, acuático C
+o monta ña/cualquiera osubterráneo/ templad vo cálido
+solitário o pareja solitario
+ninguno ninguno
+neutral (siempre) neutral (siempre)
+9-12 DG (Grande) 13-16 DG (Gargantuesco)
+con éxito, la serpiente terrible puede cons
+moluso Y trenira un oponente que tenga apresa
+sal / do, infligiéndole 1d8+10 puntos de da:
+i de
+una le
+pico ,
+gan p
+ño contundente
+Veneno (Ex): una serpiente te- A
+rrible inocula su veneno (salvación
+de Fortaleza CD 16) con cada
+ataque de mordisco que
+r racial tenga éxito. El daño inicial y secundario es el mismo (1dé6 puntos de daño de
+Constitución).
+Agarrón mejorado
+” (Ex): si tna serpiente terri:
+ble logra alcanzar con un ataque de mordisco a otra criatura
+que sea al menos una categoría  C
+PY" de tamaño menor que ella, infligirá daño normal e intentará iniciar
+una presa como acción gratuita, sin pro
+vocar con ello un ataque de oportunidad
+(bonificador a la presa +20). Si lo inmoviliza,
+también puede constreñir en el
+mismo asalto, Después, la serpiente terrible tiene la op-

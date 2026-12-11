@@ -1,0 +1,105 @@
+== NECROSIS CARNEX
+La criatura que hay ante vosotros es una horrenda amalgama de carne
+descompuesta cosida a extremidades deformes. Camina sobre cuatro
+de sus desmañados miembros, mientras que varias bandas de hierro
+negro parecen ser las responsables de mantener unido el pastiche de
+su pútrido tejido.
+NECROSIS CARNEX VD 3
+Muerto viviente Mediano siempre NM
+Inic +3; Sentidos visión en la oscuridad 60'; Avistar +5,
+Escuchar +4
+Idiomas comprende las órdenes de su creador
+Aura maligna (30”)
+CA 21, toque 17, desprevenido 18; Movilidad (+3 Des, +4 desvío,
++4 natural)
+Inmune inmunidades de muerto viviente
+Debilidades vulnerabilidad al bien
+Vel 40” (3 casillas)
+Espacio 5'; Alcance 5'
+Atq base +2; Prs +3
+Opciones de ataque toque necrótico
+Acciones especiales estallido sacrílego
+Características Fue 12, Des 17, Con—, Int 3, Sab 12, Car 7
+CE rasgos de muerto viviente
+Dotes Gran fortaleza, Movilidad*, Sutileza con las armas
+Habilidades Avistar +4, Escuchar +5, Saltar +5
+Avance 5-7 DG (Mediano); 8-14 DG (Grande)
+Aura maligna (Sb): las criaturas vivas sufren un penalizador -2 a
+sus tiradas de ataque y TS, cuando estén en un radio de 30' de
+un necrosis carnex.
+Vulnerabilidad al bien (Ex): los necrosis carnex sufren la mitad
+más de daño (+50%) de lo normal de las armas y conjuros de
+alineamiento bueno.
+Toque necrótico (Sb): si un necrosis carnex golpea a una criatura
+viva con su ataque de toque, causará un daño igual a 1d6 +
+1 por cada 2 DG del necrosis carnex. Los muertos vivientes
+serán curados por la misma cantidad de daño, pudiendo
+obtener pg temporales por encima de su máximo habitual
+(que duran 10 minutos).
+Estallido sacrílego (Ex): cuando son destruidos, los necrosis
+carnex explotan en una expansión de 30” de radio, que causa
+daño igual a 1d6 + 1 por cada 2 DG del necrosis carnex a
+todas las criaturas vivas en el área. Los muertos vivientes
+serán curados por la misma cantidad de daño, pudiendo
+obtener pg temporales por encima de su máximo habitual
+como se describen en la anterior aptitud.
+Un necrosis carnex es una macabra colección de carne muerta,
+unida para formar una máquina de matar. Es algo así como un
+gólem de carne muerto viviente, pero retiene un destello de
+inteligencia y puede acatar órdenes sencillas. Los necrosis carnex
+actúan en los ejércitos de muertos vivientes como tropas de combate y médicos de campaña.
+ESTRATEGIAS Y TÁCTICAS
+Los necrosis carnex emplean tácticas sencillas pero efectivas.
+Estos seres, a menudo acompañados por otros muertos vivientes, saben que son mucho más efectivos cuando usan su toque
+corrupto para curar a sus aliados. Para facilitar esta maniobra,
+suelen quedarse detrás de la primera fila de sus compañeros
+muertos vivientes, debilitando a la vez a sus rivales con su aura
+maligna. Estas criaturas adoran matar a los vivos y emplearán su
+toque necrótico sobre cualquier enemigo inconsciente, pero vivo,
+con el que tengan la oportunidad de hacerlo.
+ENCUENTROS DE EJEMPLO
+Los necrosis carnex suelen hallarse en compañía de otros muertos vivientes. Los más poderosos e inteligentes los tienen como
+mascotas o compañeros personales, sabedores de que las energías
+necróticas de su toque pueden remendar su carne muerta.
+Guardias de la puerta (NE 5): un par de osgos zombis vigilan
+la entrada a un templo subterráneo secreto, acompañados de un
+necrosis carnex. Cuando empiece el combate, los zombis avanzarán y el necrosis se quedara detrás para curarlos mientras estorba
+a sus rivales con su aura.
+Incursores muertos vivientes (NE 6): un engendro vampírico lidera a dos sauriones zombis y un necrosis carnex en una
+incursión. Las criaturas se ocultan durante el día en un templo
+consagrado a Nerull, emergiendo por la noche para acechar a
+sus presas entre los callejones desiertos de una gran ciudad. Los
+sacerdotes del templo negarán cualquier conexión con los muertos vivientes.
+Señor del cementerio (NE 7): en una madriguera oculta tras
+un antiguo cementerio, un tumulario tiene a su mando a cuatro
+necrófagos y un necrosis carnex. El tumulario es un estratega
+estricto, que ordena a los necrófagos que adopten posiciones
+de flanqueo o lo ayuden en sus ataques (con acciones de prestar
+ayuda). Empleará al necrosis carnex para curarse a sí mismo o a
+sus lacayos necrófagos.
+ECOLOGÍA
+Los necrosis carnex son seres ajenos a la Naturaleza. Su existencia
+es simple y sombría, como meros muertos vivientes creados para
+servir a otros. Su limitada inteligencia significa que pueden responder ante algunas situaciones a nivel instintivo, aunque serán
+capaces de retener algunas instrucciones sencillas y aprender
+la mejor forma de ayudar a sus aliados. Pueden incluso realizar
+CONOCIMIENTO SOBRE LOS NECROSIS CARNEX
+Los personajes con rangos en Saber (religión) pueden aprender
+más cosas sobre los necrosis carnex. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (religión)
+CD Resultado
+13 Este es un necrosis carnex, una creación muerta
+viviente que libera oleadas de energía letal al ser
+destruido. Este resultado revela todos sus rasgos de
+muerto viviente.
+13 Estas criaturas emiten una aura debilitadora en un
+radio de 30', y su mero toque basta para causar
+heridas.
+23 Los necrosis carnex son particularmente vulnerables al
+daño de las armas y conjuros de alineamiento bueno.
+28 Un necrosis carnex se crea a partir de varios cadáveres,
+unidos mediante bandas de hierro frío. Actúa en apoyo
+de los ejércitos de muertos vivientes, aunque su
+comportamiento es básicamente instintivo.

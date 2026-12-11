@@ -1,0 +1,88 @@
+TABLA 7—l: GENERACIÓN ALEATORIA DE OBJETOS MÁGICOS
+Menor Intermedio Mayor Objeto ___.__
+OBJETOS MÁGICOS ALEATORIOS
+Los aventureros han matado al malvado liche y ahora campan a sus anchas por la antigua tumba. ¿Qué maravillas contiene? Bien, el DM ya ha
+¡utilizado la tabla 3—S: tesoro (página 52), algunos de cuyos resultados le
+[llevan a utilizar la tabla 7-1: generación aleatoria de objetos mágicos, un |
+[poco más abajo (una buena razón para preparar siempre los montones |
+Íde tesoro por anticipado). El capítulo 3 también contiene referencias a |
+tesoros como objetos mágicos menores, intermedios y mayores. Los te- |
+soros mágicos menores son ligeramente valiosos, los tesoros mágicos intermedios son los más normales (con un valor unas 10 ó 12 veces mayor
+que uno menor) y los tesoros mayores representan los grandes botines
+(con un valor aproximado, de media, de cuatro veces el de un tesoro intermedio).
+Sigue este procedimiento para generar un objeto mágico que forme
+¡parte de un tesoro: LEA
+1, Cuando la tabla 3-5 indique un tesoro mágico menor, intermedio o
+| mayor, utiliza la tabla 7-1: generación aleatoria de objetos mágicos, para
+¡determinar qué tipo específico de objeto mágico es. (como un rollo de
+| pergamino, varita o arma). Opcionalmente, puedes tirar un d%; con un
+¡resultado de 01-05, consulta la tabla 7-31: objetos malditos específicos,
+Len vez de tirar en E tablas habituales.
+2. Consulta la tabla que se corresponda con el tipo de objeto indicado
+en el paso 1, Estas tablas producen un objeto apropiado para cada tipo (rollo de pergamino, varita, objeto maravilloso y demás) y nivel (menor, intermedio o mayor). as
+3. Una vez que el objeto haya sido determinado, tira un d% para ver sil
+tiene cualidades especiales: |
+Varita o bastón: si el objeto es una varita o un bastón, un resultado de 01 i
+30 indica que algo (un diseño, inscripción, etc.) da una pista de su función, y de 31-100 indica que no tiene ninguna cualidad especial.
+Armaduras, escudos, anillos, cetros u.objetos maravillosos: si el objeto es uno
+de estos, un resultado de 01 indica que el objeto es inteligente, un resultado de 02-31 indica que algo (un diseño, inscripción, etc.) da una pista de
+su función, y de 32-100 indica que no tiene ninguna cualidad especial.
+Armas de ataque a distancia: si el objeto.es un arma de ataque a distancia,
+lun resultado de 01-05 indica que el objeto es inteligente, un resultado de
+106-25 indica que algo (un diseño, inscripción, etc.) da una pista de su fun-
+| ción, y. de 26-100 indica que no tiene ninguna cualidad especial.
+Armas de cuerpo a cuerpo: si el objeto es un:arma de cuerpo a cuerpo, un
+resultado de 01-20. indica que el objeto irradia luz, un resultado de 21-25
+indica que el objeto es inteligente, 26-35 indica que el objeto irradia luz y
+es inteligente, 36-50 indica que algo (un diseño, inscripción, etc.) da una
+pista de su función, y de 51-100 indica que no tiene ninguna cualidad especial. DELLE
+4. Si el objeto tiene cargas o usos, tira RATA para determinar
+cuántas cargas o usos tiene (tal como se describió en 'Cargas, dosis y usos
+¿múltiples”, en la página 214),
+¡ — Algunas yeces querrás escoger un objeto .en vez de generarlo aleato-
+| riamente. En este caso, simplemente recorre las listas hasta que encuen-
+Lrres uno que te guste, Fíjate que en ninguna parte de las tablas aleatorias
+laparece ningún tipo de artefacto (menor o mayor), Esto es deliberado: de-
+¿bes colocar los artefactos de forma intencionada en los sitios apropiados
+dentro de tu campaña. ]
+Las armaduras mágicas son un tipo de objeto encantado común, pero|
+también vital, En general, protegen al portador de una manera mejo
+una armadura que no posea ningún encantamiento. Los bonificadores de,
+qee armadura mágica son bonificadores de mejora, nunca son superiores
+| TABLA 7-2: ARMADURA Y ESCUDOS
+¡Menor Intermedio Mayor Objeto Precio base .
++ Escudo/armadura +7 49.000 po
+1 Las armáduras y escudos no pueden tener realmente bonificadores. tan.
+3 altos. Utiliza estas líneas para determinar el precio cuando se les añadan
+, aptitudes especiales. Ejemplo: una armadura +5 que también tenga la.
+aptitud especial fortificante leve (modificador +1) es tratada. como mi Y
+armadura +6 a.efectos del precio y por ello es valorada en 36,000 po.
+2 Tira en la tabla 7-7; armaduras específicas. a
+3 Tira en la tabla 7-8: escudos específicos. jasa!
+4 Tira en la tabla 7-5: aptitudes especiales de las armaduras o en la tabla
+7-6: aptitudes especiales de los escudos. E
+TABLA 7—3: TIPOS DE ARMADURA ALEATORIOS
+d% Armadura _ Coste de la armadura!
+01 Acolchada +155 po
+¿03-17 Cuero tachonado +175 po
+19:34 — Camisote de mallas +250 po
+PAS Cota de escamas +200 po
+44 Cota de mallas +300 po
+A Coraza +350 po
+58 Laminada +350 po
+59 RA Cota de bandas. +400 po
+60 Placas y mallas +750 po
+1 Añádelo al precio de mercado por el bonificador de mejora de la tabla 7-—2: |
+armadura y escudos, para determinar el precio total de mercado.
+Todas las armaduras mágicas son de gran calidad (con un penalizador de
+armadura 1 más bajo de lo normal)...
+TABLA 7-4: TIPOS DE ESCUDO ALEATORIOS
+d% Escudo Coste del escudo! |
+01-10 Broquel o rodela +165 po |
+1-15. Escudo ligero de madera en
+16-20 Escudo ligero de acero
+31-95 Escudo pesado de acero +170 po
+11 Añádelo al precio de mercado por el bonificador de mejora de la tabla 7-2: |.
+/ armadura y escudos, para determinar el precio total de mercado.
+¿Todos.los escudos mágicos son de gran calidad (con un penalizador de
+armadura ] más.bajo de lo normal)..

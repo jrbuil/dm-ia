@@ -1,0 +1,115 @@
+Características Fue 17, Des 19, Con 12, Int 2, Sab 15, Car 8
+Dotes Soltura con un arma (mordisco), Sutileza con las armas
+Habilidades Avistar +2, Equilibrio +14, Esconderse +14, Escuchar
+Avance 4-9 DG (Mediano)
+Estallido venenoso (Ex): un saltador de la progenie verde puede
+lanzar un estallido de gas venenoso, como acción estándar,
+una vez al día. Cualquier criatura a 5' quedará afectada. Este
+infame veneno se absorbe por la piel y quema como ácido.
+Cada vez que un saltador sufra daño a causa de un ataque,
+podrá activar esta aptitud como acción inmediata. Aún así
+no podrá hacer uso de ella más de una vez al día.
+Contacto; Fortaleza CD 12; daño inicial y secundario 2d6
+por ácido. La CD del TS se basa en Constitución.
+Habilidades: un saltador de la progenie verde posee un +10
+racial a sus pruebas de Equilibrio, Esconderse y Saltar.
+Además, dispone de un +8 racial a sus pruebas de Trepar
+y siempre puede elegir 10 en ellas, incluso aunque esté
+apresurado o amenazado.
+Los saltadores de la progenie verde, depredadores y territoriales,
+cazan a los incautos en las zonas salvajes y sirven a los engendros de Tiamat más pequeños. Los furtivos de la progenie verde
+(consulta la página 158) emplean a los saltadores como monturas,
+bestias de carga y guardianes.
+Estrategias y tácticas
+El saltador de la progenie verde emplea su movilidad arborícola
+para acercarse a sus presas sin ser detectado. Aunque tiene pocas
+CONOCIMIENTO SOBRE LOS SALTADORES
+DE LA PROGENIE VERDE
+Los personajes con rangos en Saber (arcano) pueden aprender más cosas
+sobre los saltadores de la progenie verde. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores. Quienes reconozcan el linaje de estas criaturas también podrán
+hacer uso de una prueba de Saber (religión) para aprender más.
+Saber (arcano)
+CD Resultado
+12  Estacriatura es un saltador de la progenie verde, una
+bestia mágica relacionada con los dragones verdes y
+que vive en la bóveda forestal. Este resultado revela
+todos sus rasgos de bestia mágica.
+17 Los saltadores de la progenie verde son inmunes al
+ácido y pueden liberar un estallido de veneno ácido al
+ser heridos. Son criaturas depravadas y interesadas.
+22  Lossaltadores de la progenie verde son muy
+territoriales y determinan la supremacía sobre otros de
+su especie mediante arriesgadas carreras por las copas
+de los árboles.
+27  Alossaltadores de la progenie verde les desagrada
+alejarse de sus árboles y rara vez cruzan terreno
+abierto o se meten en el agua.
+32 Los saltadores de la progenie verde se aparean cada
+tres años. Un saltador criado en cautividad puede
+servir a una criatura Pequeña como montura
+arborícola, pero seguirá teniendo muy mal genio.
+Saber (religión)
+CD Resultado
+12  Lossaltadores de la progenie verde forman parte de la
+progenie de Tiamat.
+17 Los saltadores de la progenie verde pueden ser
+hallados entre otros adoradores de Tiamat.
+probabilidades de realizar la aproximación final en silencio, el
+saltador puede permanecer oculto entre el follaje y emplear
+rutas intransitables por el suelo. Una vez se haya acercado lo
+suficiente, el saltador se abalanzará sobre su objetivo o lo atacará
+desde una rama cercana. Tratará de evitar salir herido, pero no
+se alejará mucho de su presa para poder emplear su estallido
+venenoso si sufre algún golpe. Es posible que incluso se arriesgue a sufrir un ataque de oportunidad para embestir a un rival
+que esté subido a un árbol, con la esperanza de que el veneno y
+la caída acaben con él.
+Encuentros de ejemplo
+Los saltadores de la progenie verde suelen encontrarse solos o
+en la compañía de furtivos de la progenie verde.
+Pareja (NE 4): los saltadores forman parejas en algunas estaciones del año, ya sea para aparearse o realizar demostraciones
+de fuerza. Una interrupción puede provocar su ataque.
+NE 4: una pareja de saltadores en pleno cortejo llevan a cabo
+una serie de bailes rituales y llamadas roncas, haciendo que
+muchos de los animales locales se escondan. Los personajes
+que investiguen el ruido se encontrarán en poco tiempo frente
+a dos saltadores furiosos.
+Grupo de emboscada (NE 4-7): los centinelas furtivos de
+la progenie verde suelen montar sobre saltadores cuando se
+mueven por el bosque, para aumentar su radio de acción y tener
+más movilidad a la hora de tender emboscadas.
+NE 6: dos furtivos y sus monturas saltadores de la progenie
+verde preparan una emboscada, junto a una senda forestal que
+pasa cerca de un estanque. Los furtivos acechan en la charca
+mientras los saltadores se agazapan en los árboles cercanos.
+Cuando se acerquen viajeros, los saltadores rugirán mientras
+se lanzan al ataque. Tras un instante, los furtivos se alzarán del
+agua para sorprender y flanquear a sus objetivos.
+Ecología
+Los saltadores de la progenie verde son carnívoros territoriales,
+que habitan en las junglas y bosques como cazadores solitarios. Pasan la mayor parte de sus vidas en lo alto de los árboles,
+tocando el suelo sólo cuando se lanzan sobre sus presas desde
+arriba. Se alimentan básicamente de criaturas pequeñas a las
+que puedan sorprender o atrapar, como pájaros o mamíferos
+arborícolas. También cazan criaturas mayores que viven en el
+suelo, pero rara vez atacarán a nada más grande que ellos. Los
+saltadores tienen mucho cuidado de evitar resultar heridos al
+atacar a una presa, a pesar de su aptitud para soltar un estallido
+venenoso. Estas criaturas han aprendido que el ácido liberado
+de esta forma puede echar a perder su comida, por lo que lo
+emplean sólo como último recurso.
+Un solo saltador puede reclamar una porción muy amplia de
+bosque como terreno de caza, marcando los árboles con arañazos
+y segregaciones líquidas. La mayoría de los encuentros entre dos
+de estas criaturas termina en estrepitosas luchas por la supremacía, que adoptan la forma de frenéticas carreras por la copa de los
+árboles. Los contendientes trepan con rapidez por los troncos,
+siempre pegados el uno al otro, tratando de ser el primero en
+realizar un salto peliagudo o un balanceo acrobático por una
+rama estrecha. El primero saltador que caiga de un árbol o no
+se atreva a seguir a su rival perderá el enfrentamiento y tendrá
+que retirarse.
+Los contendientes ponen a prueba su confianza frente a las
+bravatas del rival, intentando superar al otro en acrobacias e
+inteligencia. Un saltador veterano seguramente dejará que su
+rival tome la delantera e intente realizar algún movimiento

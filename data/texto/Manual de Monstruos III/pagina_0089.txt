@@ -1,0 +1,86 @@
+Gigante de la arena
+Gigante Grande (tierra, fuego)
+Iniciativa: +5
+Velocidad: 40' (8 casillas), Ec 10'
+28 (tamaño -1, Destreza +5, natural +11
+armadura de cuero tachonado de gran
+calidad +3), toque 14, desprevenido 23
+Ataque base/Presa: +11/+23
+o explosionador de arena (ver texto)
+o explosionador de arena (ver texto)
+Frente/Alcance: 10/10
+Ataques especiales: aptitudes sortílegas, explosionador de a
+Cualidades especiales: destello de calor, inmunidad al fuego,
+visión en la penumbra, vulnerabilidad a
+Tiros de salvación: Fort +14, Ref +12, Vol +10
+Características: Fue 27, Des 21, Con 21,
+Habilidades: Avistar +12, Esconderse +1% Escuchar +
+Saber (naturaleza) +11, Supervivencia +1
+(+14 en entornos naturales en la superfic
+Dotes: Ataque poderoso, Crítico mejorado (cim
+Hendedura, Reflejos rápidos, Soltura co,
+un arma (cimitarra), Voluntad de hierro
+Entorno: desiertos cálidos
+Organización: solitario, grupo (2-5), banda (6-9 mas 35%
+de no combatientes), asentamiento
+(10-40 más un monarca y 3-4 guerreros
+Valor de desafío: 10
+Tesoro: estándar
+Alineamiento: normalmente legal neutral
+Avance: según clase de personaje
+Ajuste de nivel: +4
+ataque base de +11 y unos bonificadores de salvación de Fort +11,
+— Habilidades raciales: los niveles de gigante de un gigante de
+la arena le otorgan unos puntos de habilidad igual a 18 x(2 +modi- l
+ficador de Int, mínimo 1). Sus habilidades cláseas son Avistar, E
+Escuchar, Esconderse, Saber (naturaleza), y Supervivencia. Un
+gigante de la arena gana un bonificador racial +8 a las pruebas de
+Esconderse y Supervivencia en el desierto.
+— Dotes raciales: los niveles de gigante de un gigante de la
+arena le conceden seis dotes.
+— Familiaridad con las armas: los gigantes de la arena consideran los explosionadores de arena (ver Combate, arriba) como
+armas marciales en lugar de armas exóticas. L
+— Bonificador de armadura natural +11.
+— Ataques especiales (ver arriba): aptitudes sortílegas, explosionador de arena.
+— Cualidades especiales (ver arriba): destello de calor, inmunidad al fuego, vulnerabilidad al frío.
+— Idiomas automáticos: común y gigante. Idiomas adicionales: dracónico, élfico, trasgo, orco.
+Gigante de la arena campeón, Gue 5“ nivel
+Gigante Grande (tierra, fuego)
+; 28 (tamaño —1, Destreza +4, natural +11, camisote de mallas
+de gran calidad +4), toque 13, desprevenido 24
+cimitarra +27 c/c (1d8+13/15-20); o explosionador de
+arena (ver texto)
+o explosionador de arena (ver texto) s
+rena aptitudes sortílegas, explosionador de arena
+destello de calor, inmunidad al fuego,
+l frío visión en la penumbra, vulnerabilidad al frío
+12, Avistar +12, Esconderse -1*, Escuchar +10,
+ze Saber (naturaleza) +11, Supervivencia +10*
+ie) (+12 en entornos naturales en la superficie), Trepar +29,
+itarra), Alerta, Ataque elástico, Ataque poderoso, Crítico mejorado
+1 (cimitarra), Especialización con un arma (cimitarra),
+Esquiva, Hendedura, Movilidad, Reflejos rápidos,
+Romper arma mejorado, Soltura con un arma (cimitarra),
+Voluntad de hierro
+desiertos cálidos
+| solitario, grupo (2-5), asentamiento (3-4 más 10-40
+gigantes de la arena más un monarca)
+estándar
+normalmente legal neutral
+según clase de personaje
+— Clase predilecta: guerrero.
+— Ajuste de nivel +4.
+OS GIGANTES DE LA ARENA
+N EBERRON
+Los gigantes de la arena habitan el vasto desierto del continente
+de Xen'drik. Aunque los clanes de los gigantes de la arena normalmente llevan una vida nómada, unos pocos clanes mantiehen asentamientos permanentes excavados en grandes columnas
+ciclópeas de roca esculpida por la arena del desierto, que parecen
+brotar del desértico paisaje.
+OS GIGANTES DE LA ARENA EN FAERÚN
+Los gigantes de la arena habitaron antiguamente todo el sur de
+Faerún, desde el oeste en el desierto de Calim, hasta el este en
+Raurin y en las llanuras de Polvo púrpura. El asentamiento más
+grande de gigantes de la arena se puede encontrar en Raurin,
+cerca del Cinturón del gigante. Los gigantes de la arena deben
+defenderse periódicamente contra las incursiones de los gigantes
+sobrenaturales y sus esclavizados secuaces trasgoides.

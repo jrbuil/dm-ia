@@ -1,0 +1,60 @@
+DRAGONES DE PLATA POR EDADES
+Edad Tamaño DG (pg) Fue Des Con Int Sab Car
+antes de atacar. Cuando se enfurecen, utilizan invertir gravedad para lanzara
+sus indefensos enemigos hacia los cielos, donde pueden utilizar su ataque ade
+de engarro. Contra oponentes voladores, el dragón de plata se oculta en las pec
+nubes (creándolas con controlar el clima si el día está despejado) y a conti- cor
+huación, salta para efectuar su ataque cuando tiene mayor ventaja. tua
+Arma de aliento (Sb): el dragón de plata posee dos tipos de arma de yq
+aliento: un cono de frío y un cono de gas paralizante. Las criaturas situadas cri
+dentro de este último deben tener éxito en una salvación de Fortaleza o esc
+quedarán paralizadas durante 1d6 asaltos, más 1 asalto adicional por cate- y
+goría de edad del dragón. los
+Caminar por las nubes (Sb): un dragón de plata puede moverse sobre día:
+las mubes o la bruma como si se tratara de tierra firme. Esta aptitud fun- ]
+ciona de forma continua, pero puede ser negada o reanudada a voluntad. -
+Dragón de plata
+Ataque base/ Salv,  Salv.  Salv. Arma Presencia
+Presa Ataque Fort Ref Vol aliento(CD)  pavorosa
+Forma alternativa (Sb): tres veces al día, un dragón de plata puede
+ptar cualquier forma animal o humanoide de tamaño Mediano o más
+ueño a voluntad como acción estándar. Esta aptitud funciona como el
+¡juro de polimorfar lanzado sobre sí mismo a su nivel de lanzador, excepndo que el dragón no recupera puntos de golpe por cambiar de forma
+ue solamente puede adoptar la forma de un animal o humanoide, La
+tura puede permanecer en su forma animal o humanoide hasta que
+ja adoptar una nuevo o volver a su forma natural.
+yptitudes sortílegas: 3 al día: nube brumosa (adulto o más viejo), controlar
+lentos (viejo o más anciano); 2 al día: caída de pluma (juvenil o más viejo); 1 al
+controlar el clima (venerable o más viejo) e invertir gravedad (gran sierpe).
+labilidades: Disfrazarse, Engañar y Saltar se consideran habilidades
+de clase para los dragones de plata. ]
+DS P Dragón de plata
+joven adulto: VD 13; dragón
+28, toque 9, sorprendido 28; Ataq base
++19; Presa +29; Átq +24 cuerpo a cuerpo
+(2d6+6, mordisco); Atq completo +24 cuerpo
+a cuerpo (2d6+6, mordisco), +19 cuerpo a
+cuerpo (1d8+3, 2 garras), +19 cuerpo a cuerpo
+tazo); Espacio/Alcance 10/5' (10' con mordisco);
+AE aptitudes sortílegas, arma de aliento, conjuros,
+presencia pavorosa; CE caminar por las nubes,
+forma alternativa, inmunidad a ácido, dormir, frio
+y parálisis, RD 5/mágica, RC 20, visión en la oscuridad hasta 120', visión en la penumbra; AL LB; TS
+Habilidades y dotes: Averiguar intenciones +24,
+Avistar +24, Buscar +24, Concentración +18,
+Conocimiento de conjuros +26, Diplomacia
++18, Disfrazarse +23, Engañar +16, Equilibrio
++7, Esconderse -4, Escuchar +24, Intimidar
++8, Piruetas +9, Saber (arcano) +14, Saber
+(naturaleza) +14, Saltar +29, Sanar +15;
+N Acrobático, Armadura natural mejorada,
+YA Ataque en vuelo, Conjurar en combate,
+d Dureza, Persuasivo, Viraje brusco,
+Arma de aliento (Sb): cono de 40,
+daño 10d8 por frío, Reflejos CD 23 para mitad de daño; o cono de
+arálisis 1d6+6 asaltos, Voluntad CD 23 niega.
+aminar por las nubes (Sb): puede moverse sobre las nubes o la
+ra Como si se tratara de tierra firme. Esta aptitud funciona de forma
+nua, pero puede ser negada o reanudada a voluntad,
+ma alternativa (Sb): tres veces al día, un dragón de plata puede
+tar cualquier forma animal o humanoide de tamaño Mediano o más

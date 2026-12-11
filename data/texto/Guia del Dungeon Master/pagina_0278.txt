@@ -1,0 +1,110 @@
+Vender objetos malditos
+Supón que has colado un amuleto de localización ineludible en un tesoro, y
+los personajes lo han pillado, pero creen que es.un amuleto contra detección
+y localización.
+Ahora, los personajes han vuelto a la ciudad y reparten el tesoro. Deci-,
+den vender el amuleto, esperando conseguir la mitad del cuantioso.pre-4
+¡cio de mercado de 35.000.po. ¿Qué haces? +
+| Otra posibilidad es que los personajes sepan que el objeto está maldito |
+¡y quieran venderlo como si fuera la versión normal mucho más cara.l
+¿¿Qué pasa entonces? ¿
+Primero, recuerda que el posible comprador del objeto tiene una posibi- !
+'Jidad de saber que el objeto. está maldito. Una buena regla general es que le
+_des al comprador el mismo 1% de posibilidades por nivel que tiene cualquier lanzador con el conjuro de identificar. En algunos casos, el comprador
+puede tener acceso a analizar esencia mágica, que siempre identifica un objeto maldito por lo que es. Un comprador puede estar encantado de pagar pa-
+¿a que alguien le lance el conjuro, o podría exigir a los personajes que paga-
+¿ran dicho conjuro, antes de seguir con el trato. j
+_Los personajes deberían ser conscientes (aunque no tienes por qué de- 4
+lánelo) de que tratar de timar a alguien para que compre un objeto maldito y
+es un acto maligno...
+Deberían también tener en cuenta el hecho de que alguien que les
+compre un objeto que resulte estar maldito normalmente querrá que le
+indemnicen, sea devolviéndole todo el dinero o mediante una venganza
+sangrienta y mortal.
+KE ABRAS
+¡El neblinoso pasado esconde muchos secretos. Grandes magos y podero-
+¡sos clérigos, por-no mencionar a las propias deidades, usaron conjuros y
+¡crearon objetos que están más allá de la capacidad del saber actual. Estos
+¡objetos sobreviven como artefactos, pero el misterio de su creación hace
+¡tiempo que se perdió. .
+| Los artefactos son muy poderosos. Más que equipo mágico, hablamos
+de un tipo de reliquias legendarias sobre las que pueden estar basadas campañas enteras. Cada uno puede ser el centro de una serie completa de aventuras; una misión para recuperarlo, una lucha contraun adversario que lo ,
+tenga, una misión para conseguir su destrucción y así sucesivamente...
+No se ha incluido ninguna tabla para que puedas generar artefactos |
+aleatoriamente, ya que estos objetos sólo deberían introducirse en una,
+campaña mediante una elección deliberada por tu parte, 4
+ARTEFACTOS MENORES.
+Los artefactos menores.no son necesariamente objetos únicos. Mas bien
+son objetos mágicos que ya no pueden fabricarse, al menos por medios
+mortales comunes.
+Descripción de artefactos menores
+LA continuación se describe una selección de los artefactos menores más
+¡famosos (que no tienen por qué ser los más numerosos).
+Baraja de múltiples cosas; una baraja de múltiples cosas (tanto beneticiosas como perjudiciales) suele encontrarse dentro de una bolsa de cuero
+o una caja. Cada baraja contiene un número de cartas o placas hechas de
+marfil o papiro, cada una de las cuales está grabada con glifos, personajes y
+sellos. Tan pronto. como una de estas cartas es extraída del mazo, su magia
+es comunicada a la persona que la extrajo, para bien o para mal.
+El personaje con una baraja de múltiples cosas. que desee extraer una carta debe anunciar cuántas cartas sacará antes de empezar, Las cartas deben
+ser extraídas con una diferencia de 1 hora entre una y otra; y un persona-
+¿je no puede extraer un número de cartas diferente a las que ha anuncia-
+¿do, Si el personaje.no desea extraer el número previamente designado de
+portas (o si, de alguna manera, se evita. quelo haga), las cartas saltan de la
+¡baraja por su propia voluntad. Excepción: si se saca el Bufón, el poseedor de
+¿la baraja puede elegir extraer dos cartas adicionales.
+Cada vez. que una carta es sacada de la baraja, es reemplazada (haciendo posible. que pueda volver a ser sacada de nuevo) a menos que se ex.
+traiga el Bufón o el Loco, en cuyo caso se descarta. Una baraja de múltiples,
+cosas contiene 22 cartas. Para simular las cartas mágicas, podrías usar car-,
+tas de tarot, tal como se indica en la segunda columna de la tabla que :
+acompaña a la descripción. Si no tienes a mano una baraja de tarot, susti- |
+túyela por cartas de una baraja de juego (NAC: inglesa) ordinaria, tal como.
+¡seindica en la tercera columna. Los efectos de cada carta, resumidos en la
+¡tabla, se describen del todo a continuación de la misma.
+Balanza: al igual que en “en la balanza has sido pesado y falto has sido
+hallado”, el personaje debe cambiar a un alineamiento radicalmente diferente. Si el personaje falla en comportarse de acuerdo a su nuevo alinea-,
+miento, obtiene un nivel negativo.
+Bufón: esta carta siempre se descarta al ser sacada, al contrario que to-,
+das las demás excepto el Loco. La extracción adicional es opcional.
+Caballero: el guerrero aparece de no se sabe dónde y sirve lealmente
+hasta la muerte. Es de la misma raza (o tipo) y. sexo. que el personaje (ver,
+capítulo 4 de este libro para las características típicas de un PNJ guerrero.
+de 4* nivel).
+Calavera: aparece un incorpóreo aterrador. Trata a esta criatura como
+Lun muerto viviente que no se puede ahuyentar. El personaje debe luchar
+¡en solitario (si otros le ayudan, aparecen otros incorpóreos aterradores pa-,
+Ira ellos). Si el personaje es destruido, lo será para siempre y no puede ser
+revivido, aunque se use un deseo o milagro,
+Cometa: el personaje tiene que derrotar cara.a cara al próximo monstruo o monstruos hostiles que se encuentre o pierde el beneficio. En caso
+de tener éxito, el personaje avanza al punto medio.del siguiente nivel de
+experiencia.
+Estrella: estos 2 puntos son añadidos a cualquier característica que escoja el personaje. No pueden ser divididos entre dos características.
+¡— Euríale: la imagen.en forma de medusa de esta.carta provoca una mal:
+dición que sólo puede ser quitada mediante la carta de los Hados o porun.,
+ser divino. El penalizador—1 a todos los TS es permanente, |
+Garras: cuando se saca esta carta, todos los objetos mágicos que posea 0,
+lleve encima el personaje se yan irrevocable e instantáneamente.
+Gema: esta carta significa riqueza. Las joyas son todas de oro y están
+adornadas con gemas, valiendo cada pieza 2.000 po. Las gemas valen
+1.000 po cada una.
+Los Hados: esta carta permite al personaje evitar incluso un suceso instantáneo si así lo desea, ya que el entramado de la realidad es destejido y
+vuelto a tejer. Ten en cuenta que esto no hacé que algo suceda. Sólo puede impedir que algo no suceda o invertir un suceso del pasado. La inversión sólo será real para el personaje que saca la carta; los otros miembros
+del grupo puede que tengan que hacer frente a la situación.
+Idiota; esta carta provoca la pérdida inmediata de 1d4+1 puntos de Inteligencia, La extracción adicional es opcional,
+Llamas; odio feroz, celos y envidia son algunos de los posibles motivos para la enemistad. La antipatía del ajeno no termina hasta que una de
+las partes. ha sido destruida. Determina al ajeno de forma aleatoria y supón que ataca al personaje (o arruina su vida de alguna manera) en los
+1d20 días siguientes.
+Llave; el arma mágica concedida debe ser una que pueda utilizar el personaje; utiliza las tablas de armas empezando por la tabla 7-10: determinación del tipo. de arma, hasta que encuentres un objeto útil. Aparece de
+repente, de no se sabe dónde, directamente en la mano del personaje.
+Loco: el pago de PX y la nueva extracción son obligatorias. Esta carta
+siempre se descarta cuando es extraída, al contrario que todas las demás
+menos el Bufón.
+Luna: a veces se representa con una gema de piedra lunar que muestra
+un cierto número de destellos interiores igual al número de deseos, .otras ,
+veces por una luna cuya fase indica el número de deseos (llena = cuatro;
+tres cuartos = tres; media = dos; cuarto = 1). Estos deseos son.del mismo.ti- ,
+po que los otorgados. por el conjuro de 9; nivel de mago y deben ser usa-
+¿dos en el mismo número de minutos que deseos concedidos, !
+Mazmorra; significa cautiverio, ya sea mediante el conjuro de cautiverio o.,
+por la intervención de algún ser poderoso, a opción del DM. En cualquier ca- ;
+so, el personaje se ye privado de todo su equipo y conjuros, El que estos objeltos sean o no recuperables depende también del DM. No saques más cartas.
+Pícaro: cuando se extrae esta carta, uno de los PNJs amigo del personaje (preferiblemente un allegado) se convierte para siempre en un ser alie-

@@ -1,0 +1,124 @@
+Ataque base/Presa: +13/+27
+Ataque: mordisco +18 c/c (2d8+9)
+Ataque completo: mordisco +18 c/c (2d8+9)
+Espacio/Alcance: 15'/10'
+Ataques especiales: agarrón mejorado, engullir
+Cualidades especiales: olfato agudo
+Salvaciones: Fort +14, Ref +13, Vol +12
+Características: Fue 23, Des 15, Con 17, Int 1, Sab 12, Car 10
+Habilidades: Avistar +11, Escuchar +12, Nd +14
+Dotes: Ataque natural mejorado (mordisco), Dureza (4), Soltura con un
+arma (mordisco)
+Entorno: acuático frío
+Organización: solitario o banco (2-5)
+Valor de desafío: 9
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 19-32 DG (Enorme); 33-54 DG (Gargantuesco)
+Ajuste de nivel: —
+Este enorme monstruo marino posee un cuerpo ahusado con una aleta triangular sobre el lomo, una boca llena de dientes situada debajo de su largo hocico, y
+una cola simétrica con forma de media luna.
+El tiburón terrible ataca a todo aquello que le parezca comestible, incluyendo a criaturas mayores que él.
+Este monstruoso pez puede crecer hasta alcanzar una longitud de 25' y
+un peso de más de 20.000 lb.
+Combate
+Los tiburones terribles muerden con sus poderosas mandíbulas, tragándose enteras a las criaturas más pequeñas de un bocado.
+Agarrón mejorado (Ex): para usar esta aptitud, el tiburón terrible debe
+acertar con su ataque de mordisco. Entonces puede intentar efectuar una
+presa como acción gratuita sin provocar un ataque de oportunidad. Si tiene
+éxito en la prueba de presa resultante, conseguirá inmovilizar a su oponente
+con la boca y podrá intentar engullir a su oponente en el asalto siguiente.
+Engullir (Ex): el tiburón terrible puede intentar engullira un oponente, de
+hasta un tamaño menor que él, al que haya agarrado con una prueba con éxito
+de Presa. Una vez esté en el interior del monstruo, el oponente sufrirá 2d6+6
+puntos de daño por aplastamiento y 1d8+4 puntos de daño por ácido cada
+asalto, infligidos porlos jugos gástricos del tiburón. La criatura engullida puede
+abrirse camino hasta el exterior utilizando un arma ligera cortante o perforante
+para infligir 25 puntos de daño al tracto digestivo del tiburón (CA 13). Una vez
+la criatura se encuentre en el exterior, la acción muscular cierra el agujero; por
+lo tanto, cualquier otro oponente engullido deberá volver a cortar para salir.
+En el estómago de un tiburón terrible Enorme pueden llegar a caber 2
+oponentes Grandes, 8 Medianos o Pequeños, 32 Menudos, 128 Diminutos
+o 512 Minúsculos o más pequeños.
+Olfato agudo (Ex): un tiburón terrible puede advertir la presencia de
+una criatura mediante su olfato en un radio de 180, y detectar la sangre
+que pueda haber en el agua hasta una distancia de 1 milla.
+Habilidades: un tiburón terrible posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si
+está distraído o en peligro, Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en una línea recta.
+TIGRE TERRIBLE
+Animal Grande
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 17 (4 tamaño, +2 Des, +6 natural), toque 11, desprevenido 15
+Ataque base/Presa: +12/+24
+Ataque completo: 2 garras +20 c/c (2d4+8) y mordisco +14 c/c (2d6+4)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento Un in
+2d4-+4 conip
+Cualidades especiales: olfato, visión en la penumbra ellas
+Salvaciones: Fort +13, Ref +12, Vol +11 | afilad
+Características: Fue 27, Des 15, Con 17, Int 2, Sab 12, Car 10 medi
+Habilidades: Avistar +7, Esconderse +7*, Escuchar +6, Moverse piedra
+sigilosamente +11, Nadar +10, Saltar +14 escud
+Dotes: Alerta, Ataque natural mejorado (garra), Ataque natural mejorado ¿cubre
+(mordisco), Correr, Sigiloso, Soltura con un arma (mordisco) cuetp
+Entorno: bosques cálidos ajos.
+encin
+Organización: solitario o pareja
+Valor de desafío: 8 bulas
+Tesoro: ninguno
+Alineamiento: neutral (siempre) El as
+Ajuste de nivel: — la car
+Este felino monstruoso e inmenso es casi tan alto en la cruz como un humano. seis ]
+Su largo cuerpo está cubierto de rayas pronunciadas y sus zarpas son grandes nose
+como broqueles. más |
+enve
+Los tigres terribles cazan casi cualquier cosa que se mueva. Acecharán api
+pacientemente a una comida en potencia, atacando en el momento en
+que la criatura baje la guardia. Un E
+El tigre terrible crece hasta alcanzar los 12' de longitud y puede llegar a túnel
+pesar hasta 6.000 lb. de ve
+super
+Combate altoy
+El tigre terrible ataca corriendo tras su presa, saltando sobre ella y atacando. túnel
+con garras y dientes a la vez que desgarra con las patas traseras. ñ Lc
+jere:
+Abalanzarse (Ex): si un tigre terrible carga contra un enemigo, puede '
+efectuar un ataque completo, incluyendo dos ataques de desgarramiento, gun
+Agarrón mejorado (Ex): para utilizar esta aptitud, el tigre terrible túne
+debe acertar con su ataque de mordisco. Entonces puede intentar efectuar desp
+una presa como acción gratuita sin provocar un ataque de oportunidad. CON
+Si tiene éxito en la prueba de presa resultante, inmoviliza a su oponente y
+puede efectuar un ataque de desgarramiento. Non
+Desgarramiento (Ex): bonificador de ataque +18 c/c, daño 2d4+4. SUBS
+Habilidades: los tigres terribles poseen un bonificador racial de +4 a E
+las pruebas de Esconderse y Moverse sigilosamente. “En zonas de hierba es
+alta o maleza densa, el bonificador a Esconderse aumenta a +8. Li
+noc
+ener
+Bestia Grande A
+Dados de golpe: 3d10+12 (28 pg) ON
+Iniciativa: +0 aca
+Velocidad: 30', Ec 20' desp
+CA: 18 (-1 tamaño, +9 natural), toque 9, desprevenido 18 ene
+Ataque base/Presa: +3/+12 E
+Ataque: mordisco +7 c/c (2d6+7 más 1d4 ácido) hora
+Ataque completo: mordisco +7 c/c (2d6+7 más 1d4 ácido) Esto:
+Espacio/Alcance: 10'/5' este
+Ataques especiales: agarrón mejorado, escupir ácido salv:
+Cualidades especiales: sentido de la vibración hasta 60', visión en la =
+oscuridad hasta 60 visión en la penumbra a
+Salvaciones: Fort +6, Ref +3, Vol +2 redt
+Características: Fue 21, Des 10, Con 17, Int 1, Sab 13, Car 6 teni
+Habilidades: Avistar +3, Escuchar +6, Trepar +8
+Dotes: Alerta, Dureza
+Entorno: llanuras cálidas -
+Organización: solitario o agrupamiento (2-4) Ajel
+Valor de desafío: 3 Dac
+Tesoro: ninguno Inic
+Alineamiento: neutral (siempre) Vel
+Avance: 4 DG (Grande); 5-9 DG (Enorme) pe
+Ajuste de nivel: —

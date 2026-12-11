@@ -1,0 +1,105 @@
+Esqueleto de combati
+Muerto viviente Medi
+Dados de golpe: 1d12 (6 pg)
+Iniciativa: +45
+Velocidad: 30' (6 casillas)
+de acero), toque 11, desp
+Ataque base/Presa: +0/+1
+Ataque: cimitarra +1 c/c (1d6+1)
+Ataque completo: cimitarra +1 c/c (1d6+1/
+Espacio/Alcance: 5/5
+Cualidades especiales: inmunidad al frío, rasgo:
+viviente, RD 5/contund:
+la oscuridad hasta 60'
+Salvaciones: Fort +0, Ref +1, Vol +1
+Características: Fue 13, Des 13, Con=,
+Dotes: Iniciativa mejorada
+Entorno: llanuras templadas
+Organización: cualquiera
+Valor de desafío: 1/3
+Tesoro: ninguno
+Alineamiento: neutral maligno (siempr
+Avance: -
+Ajuste de nivel: —
+óseo o esqueleto (a la que llamaremos “criatura base” a partir de ahora).
+Tipo y tamaño: el tipo de la criatura
+cambia a muerto viviente. Conserva
+cualquier subtipo excepto los subtipos de
+alineamiento (tales como bueno) y los que
+indiquen especie (tales como “reptiliano' o
+trasgoide'). No obtiene el subtipo agrandado.
+Utiliza todas las estadísticas y aptitudes especiales
+de la criatura base excepto las que señalamos aquí.
+Dados de golpe: pierde cualquier DG obtenido p
+niveles de clase (hasta un mínimo de 1) y aumenta los
+a d12. Si la criatura posee más de 20 DG, no puede se:
+esqueleto mediante un conjuro de reanimar a los muer
+Velocidad: los esqueletos alados no pueden utili
+volar. Si la criatura base vuela de manera mágica, lo n
+el esqueleto.
+CA: el bonificador de armadura natural cambia
+según un número basado en el tamaño del 43
+esqueleto:
+Menudo o más pequeño +0
+Pequeño +1
+Mediano o Grande +2
+Enorme +3
+Gargantuesco +6
+Colosal +10
+Ataques: un esqueleto conserva todas sus armas
+ataques con armas manufacturadas, y las compete
+armas de la criatura base, excepto los ataques que
+no pueden funcionar sin carne (tales como los ataques de tentáculo de un azotamentes). Una
+criatura con manos obtiene un
+ataque con garra por mano; el
+esqueleto puede golpear con
+cada uno de sus ataques é
+ente humano Esqueleto de lobo Esqueleto de oso lechuza
+ano Muerto viviente Mediano Muerto viviente Grande
+2 escudo pesado 15(+3 Des, +2 natural), toque 13, 13 (1 tamaño, +2 Des, +2 natural), toque
+revenido 14 desprevenido 12 11, desprevenido 11
+> de muerto inmunidad al frio, rasgos de muerto inmunidad al frío, rasgos de muerto
+2nte, visión en viviente, RD 5/contundente, visión en viviente, RD 5/contundente, visión en.
+la oscuridad hasta 60' la oscuridad hasta 60' !
+Iniciativa mejorada Iniciativa mejorada
+bosques templados bosques templados
+cualquiera cualquiera
+ninguno ninguno
+o) neutral maligno (siempre) neutral maligno (siempre)
+3 DG (Mediano; 4-6 DG (Grande) 6-8 DG (Grande); 9-15 HD (Enorme)
+de garra con su bonificador de ataque completo. El bonificador de ataquil
+base de un esqueleto es 1/2 de sus DG. J
+Daño: las armas naturales y manufacturadas infligen daño nom.
+mente. Un ataque de garra inflige daño dependiendo de
+y, tamaño del esqueleto (si la criatura base ya tenía ataques d
+20, garras con sus manos, utiliza solamente el ataque de gan
+RDA del esqueleto si éste es mejor).
+Diminuto o Minúsculo 1
+Menudo 102
+ar Pequeño 1d3
+DG restantes Mediano 1d4
+-convertid en Grande 1d6
+tos. O Enorme 1d8
+zar sus alas para AN Gargantuesco 2d6
+rismo hará _4 Colosal 2d8
+Ataques especiales: un esqueleto
+no conserva ninguno de los ataqus
+7 especiales de la criatura base,
+Y Cualidades especiales: 11
+y) esqueleto pierde la mayoría de ls
+y cualidades especiales de la criatn
+base. Conserva cualquier cualidad eps
+Esqueleto cial extraordinaria que mejore sus ataque
+cuerpo a cuerpo o a distancia. Un esquelet
+obtiene las cualidades especiales siguientes
+Inmunidad al frío (Ex): los esquelesy'
+no resultan afectados por el frío,
+RD 5/contundente: los esquelet
+naturales,
+'ncias con
+carecen de carne u órgano
+internos. 3
+Salvaciones: la!
+salvaciones hue
+son Fort +1/3 DE;
+Ref +1/3 DGW

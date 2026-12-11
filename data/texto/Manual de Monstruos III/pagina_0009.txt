@@ -1,0 +1,98 @@
+Monstruos de la A
+Este libro contiene cientos de criaturas para util
+partida de Dunceons 87 Dracons?. Consulta el
+de este libro) para las definiciones de los rasgo
+capacidades de los monstruos. En la mayoría
+descripción de cada monstruo describe a un típ
+su tipo, que es la versión más habitual que se p:
+los personajes durante las aventuras. Sin emb:
+las descripciones de los monstruos incluyen rep
+duros (“campeones”) de su tipo. No todas las «
+monstruos incluyen campeones, aunque las reg
+Ajeno Mediano (extraplanario)
+Iniciativa: +9
+Velocidad: 50' (10 casillas), Tr 20'
+CA: 30 (natural +10, Destreza +5, desvío +5), tc
+venido 25
+Ataque base/Presa: +12/+19
+distancia (1d4+7 más veneno)
+Ataque completo: 2 garras +20 c/c (1d6+7/19garganta +17 a distancia (1d4+7 más veneno)
+Frente/Alcance: 5/5
+Ataques especiales: ataque furtivo +2d6, da
+garganta, veneno
+Cualidades especiales: camuflaje, evasión, gracia ultraterrena, olfato,
+presa escurridiza, rasgos de
+ajeno, rastreador veloz, RD
+10/magia, visión en la oscuridad 120'
+Salvaciones: Fort +19,
+Características: Fue
+Habilidades: Averiguar intenciones
+Buscar +16, Esconderse +20, Escuchar
++20, Moverse sigilosamente +20, Saltar
++30, Supervivencia +18,
+Trepar +30
+Dotes: Alerta, Ataque natural mejorado (garra)
+Crítico mejorado (garra)*, Iniciativa mejor
+Rastrear*, Soltura con un arma (garra), Volu
+de hierro
+Entorno: plano Astral
+Organización: solitario o grupo de caza (2-6)
+Valor de desafío: 12
+Tesoro: estándar
+Alineamiento: siempre legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: +6
+l Z en el Capítulo 4 del Manual de monstruos permiten al DM crear
+ala una versión avanzada de cualquier monstruo. Un DM debería
+izaren cualquier sentirse libre para ajustar las estadísticas de un monstruo como
+glosario (al final desee y jugar un monstruo contra su tipo y sorprender a los
+s comunes y las personajes jugadores.
+de los casos, la Monstruos en Eberron y Faerún: las descripciones de
+ico individuo de algunos monstruos incluyen una breve sección describiendo el
+1eden encontrar nicho ecológico del monstruo en el Escenario de campaña de
+irgo, algunas de EBErRON O en el Escenario de campaña de ReINOS OLVIDADOS (o
+resentantes más en ambos). Si tu campaña no está ubicada ni en Eberron ni en los
+lescripciones de Reinos olvidados, utiliza con libertad al monstruo de la manera
+las que aparecen que desees.
+A ACECHADOR ASTRAL
+Esta criatura parece un humanoide musculoso con una gruesa
+piel negra y verdosa. Su rostro demoníaco se asemeja a un cráneo
+humano con una mandíbula prominente. Sus manos terminan
+en unas garras afiladas, largas y perversas.
+que 20, despre- Losacechadores astrales deambulan por el multiverso buscando
+la presa definitiva. Viven por y para la emoción de la caza y valoran su valía personal y su estatus en su comunidad por el número
+a garganta +17a y el poder de las criaturas que han cazado con éxito.
+Estos hábiles cazadores prefieren acechar a presas inteligentes,
+20) o dardo ala y el placer que obtienen cazando a esas criaturas por deporte les
+convierte en seres malignos para cualquier raza. No obstante, los
+acechadores astrales se adhieren a unos pocos principios a los que
+llaman las Reglas de la caza: una vez que su presa
+ha eludido conscientemente a un acechador
+astral, este nunca volverá a cazar a la criatura; si es contratado para cazar a una
+criatura, el acechador no cazará
+a quien le contrató durante al
+menos un año y ningún acechador astral cazará nunca a otro
+acechador astral.
+Los acechadores astrales
+encuentran que su presa
+ofrece un desafío deportivo mejor si sabe que está
+siendo cazada, por lo que
+suelen advertir a su presa
+de alguna manera antes
+de comenzar la caza.
+Un acechador astral
+ordinario mide unos 6' de
+alto y pesa 275 lb.
+Los acechadores astrales hablan
+común e infernal.
+COMBATE
+ada, | AT Los acechadores astrales consideran
+rtad a todas las demás criaturas como presas potenciales.
+Aunque siempre están buscando probarse a sí mismos contra presas
+cada vez más fuertes, los acechadores astrales no son tontos ni temerarios, y rara vez se meten en un combate sin preparar primero el
+terreno de caza o estudiar a su enemigo. Prefieren las emboscadas
+ideadas para debilitar a sus presas antes de acabar con ellas.
+Veneno (Ex): herida; Fortaleza CD 22; daño inicial parálisis
+1d4 asaltos; daño secundario ninguno. La CD de la salvación se
+basa en la Constitución.
+rdo a la

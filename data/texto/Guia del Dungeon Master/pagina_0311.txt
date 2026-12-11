@@ -1,0 +1,11 @@
+Espacio
+y alcance
+Colosal
+Espacio: 6 casillas [30]
+Alcance: 4 casillas [20"]
+Con arma de alcance: 8 casillas [407]
+E ll
+Colosal [alto]
+Espacio: 6 casillas [307
+Alcance: 6 casillas [307]
+Con arma de alcance: 12 casillas

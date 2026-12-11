@@ -1,0 +1,75 @@
+Ataque base/Presa: +13/+37
+Espacio/Alcance: 20/15
+Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+'Salvaciones: Fort +18, Ref +13, Vol +9
+Características: Fue 34, Des 15, Con 24, Int 2, Sab 13, Car 11 fi
+Habilidades: Avistar +14, Esconderse -3, Escuchar +10 5 e
+Dotes: Alerta, Ataque en vuelo, Ataque múltiple, Ataque y
+poderoso, Engarro, Viraje brusco, Voluntad de hierro
+2 Entorno: montañas cálidas
+Organización: solitario o pareja
+Valor de desafío: 9
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+¿Avance: 19-32 DG (Gargantuesca); 33-54 DG
+(Colosal)
+¡Ajuste de nivel: —
+2 Esta criatura es un pájaro enorme, fácil- SÓ
+mente del tamaño de un edificio. IES
+Demasiado grande para con-
+2 siderarlo real, el roc es una
+enorme ave de presa, que habita
+.en regiones montañosas cálidas y es conocida por llevarse
+¡animales grandes: ganado, caballos e incluso elefantes.
+El plumaje del roc puede ser tanto marrón oscuro como dorado desde Car:
+“la cabeza a la cola. En casos muy raros, se han visto rocs rojos, negros o Hab
+¿blancos, considerados a menudo malos presagios. Estas enormes criaturas mE
+¿miden 30' de largo desde el pico a las plumas de la cola, con una enverga- Dot:
+¿dura de alas de 80”. Un roc pesa aproximadamente 8.000 lb. Ent
+2 Estas criaturas construyen sus grandes nidos con árboles, ramas, leña y Org
+cosas así. Prefieren habitar en lo alto de las montañas, lejos de otros rocs, Valc
+para evitar que el suministro de comida se agote; los rocs cazan dentro de Tesc
+un radio de, aproximadamente, diez 10 millas en torno a sus nidos. Alir
+Ava
+El roc ataca desde el aire, abalanzándose hacia tierra para coger a su presa
+entre sus poderosas garras y llevársela consigo para comer él o alimentar Esta
+sus crías. Un roc solitario que esté cazando normalmente atacará a toda gran
+criatura Mediana o mayor que parezca comestible. Una pareja de rocs ata- rojo.
+cará unida, luchando a muerte para defender sus nidos o sus crías.
+Habilidades: un roc posee un bonif. racial de +4 a las pruebas de Avistar:
+——— SABUESO YEZ
+¡Ajeno Mediano (Extraplanario, Maligno)
+¿Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +6
+Velocidad: 40' (8 casillas), Vl 70' (buena)
+desprevenido 18
+Ataque base/Presa: +3/+6
+Ataque: mordisco +6 c/c (1d8+4)
+Ataque completo:
+mordisco +6 c/c
+Espacio/Alcance:
+Í SL
+¿Ataques
+. especiales: derribar, ladrido
+¡Cualidades especiales: olfato,
+reducción del daño 10/plateada,
+visión en la oscuridad hasta 60', vuelo
+Salvaciones: Fort +5, Ref +5, Vol +5
+Roc
+acterísticas: Fue 17, Des 15, Con 15, Int 6, Sab 14, Car 10
+ilidades: Avistar +11, Buscar +7, Escuchar +11, Supervivencia
+11 (+13 a seguir rastros)”
+es: Iniciativa mejorada, Rastrear
+orno: los yermos grises del Hades
+anización: solitario, pareja o jauría (6-11)
+x de desafío: 3
+Jo: ninguno
+'eamiento: neutral maligno (siempre)
+1ce: 4-6 DG (Mediano); 7-9 DG (Grande)
+te de nivel: +3 (allegado)
+criatura tiene la apariencia de algo similar a un galgo demasiado
+de, con un pelaje de color negro mate. Sus ojos brillan con un tono
+cereza.
+Sabueso
+yez

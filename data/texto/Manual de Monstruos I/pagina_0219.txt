@@ -1,0 +1,120 @@
+Habilidades: una plaga de langostas posee un bonificador racial de +4
+a las pruebas de Avistar y Escuchar.
+PLAGA DE MURCIELAGOS
+Animal Diminuto (plaga)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +2
+Velocidad: 5' (1 casilla), VÍ 40' (buena)
+CA: 16 (+4 tamaño, +2 Des), toque 14, desprevenida 12
+Ataque base/Presa: +2/—
+Ataque: enjambre (1d6)
+Ataque completo: enjambre (1d6)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción, herir
+Cualidades especiales: mitad de daño de armas cortantes y
+perforantes, rasgos de plaga, sentido ciego 20', visión en la penumbra
+Salvaciones: Fort +3, Ref +7, Vol +3
+Características: Fue 3, Des 15, Con 10, Int 2, Sab 14, Car 4
+Habilidades: Avistar +11, Escuchar +11
+Dotes: Alerta, Reflejos rápidos
+Entorno: desiertos templados
+Organización: solitaria, escuadrilla (2-4 plagas) o colonia (11-20 plagas)
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: ninguno
+Ajuste de nivel: —
+Una masa runruneante de sombras rápidas y voladoras pasa velozmente en un
+barrido que se amás ccerca. Cientos de chillidos agudos llenan el aire.
+Una plaga de murciélagos es una masa de pequeños y feroces murciélagos
+camívoros sedientos de la sangre de cualquier críatura lo bastante desafortunada como para cruzarse en su camino,
+Esta plaga es nocturna y nunca se la puede encontrar en la superficie a
+plena luz del día.
+Combate
+Una plaga de murciélagos intenta rodear y atacar a cualquier presa de sangre
+caliente a la que encuentre. Su ataque de enjambre inflige 1d6 puntos de daño
+a cualquier criatura cuyo espacio ocupe la plaga a final de su movimiento.
+Distracción (Ex): cualquier criatura viva que empiece su turno con
+una plaga en su casilla deberá tener éxito en una salvación de Fortaleza
+(CD 11) o quedará mareada durante 1 asalto. La CD de la salvación utiliza
+el bonificador de Constitución.
+Herir (Ex): cualquier criatura viva dañada por una plaga de murciélagos
+continúa sangrando, perdiendo 1 punto de golpe por asalto después de eso. Ser
+alcanzado por varias ataques no provoca una pérdida acumulativa de sangre.
+El desangramiento puede ser detenido por una prueba de Sanar (CD 10) o la
+aplicación de cualquier conjuro de curar o cualquier otra curación mágica.
+Sentido ciego (Ex): una plaga de murciélagos percibe y localiza criaturas a 20”. Los oponentes todavía pueden tener ocultación total contra la
+plaga de murciélagos, pero su ataque de enjambre ignora la ocultación.
+Habilidades: una plaga de murciélagos recibe un bonificador racial de
++4 a las pruebas de Avistar y Escuchar, Estos bonificadores se pierden si se
+le niega el sentido ciego.
+PLAGA DE RATAS
+Animal Menudo (plaga)
+Dados de golpe: 4d8 (13 pg)
+Iniciativa: +2
+Velocidad: 15' (3 casillas), trepar Tr 15'
+CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenida 12
+Ataque base/Presa: +3/—
+Ataque: enjambre (1d6 más enfermedad)
+Ataque completo: enjambre (1d6 más enfermedad)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción, enfermedad A
+Cualidades especiales: mitad de daño de armas cortantes y |
+perforantes, olfato, rasgos de plaga, visión en la penumbra e
+Salvaciones: Fort +4, Ref +6, Vol +2 y
+Características: Fue 2, Des 15, Con 10, Int 2, Sab 2, Car 2
+Habilidades: Avistar +7, Equilibrio +10, Esconderse +14, Escuchar +6,
+Nadar +10, Trepar +10
+Dotes: Alerta, Sutileza con las armas
+Entorno: cualquiera /
+Organización: solitaria, manada (2-4 plagas) o infestación (7-12 plagas),
+Valor de desafío: 2 |
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: ninguno al
+Ajuste de nivel: — /
+Una horda chillona que no para de retorcerse de ratas feroces emerge acercán:
+dose, los dientes brillando en sus bocas babeantes. hi
+Una plaga de ratas es una masa de ratas hambrientas y pululantes, por:
+doras de enfermedades. Una plaga está compuesta de seres individuales.
+muy parecidos a la rata que te describimos en la página 280, pero en tales
+grandes cantidades, las ratas pueden ser cazadoras implacables cr
+matar a un humano con cientos de mordiscos. !
+Una plaga de ratas puede ser encontrada algunas veces en las alcantar+
+llas y cimientos de las ciudades humanas. 3
+Combate
+Una plaga de ratas intenta rodear y atacar a cualquier presa de san
+caliente a la que encuentre. Su ataque de enjambre inflige 1d6 punto
+de daño a cualquier criatura cuyo espacio ocupe la plaga a final de
+movimiento.
+Distracción (Ex): cualquier criatura viva que empiece su turno con,
+una plaga en su casilla deberá tener éxito en una salvación de Fortaleza.
+(CD 12) o quedará mareada durante 1 asalto. La CD de la salvación utiliza
+el bonificador de Constitución.
+Enfermedad (Ex): fiebre de la mugre: ataque de enjambre, salvación
+Fortaleza (CD 12), periodo de incubación 1d3 días; daño: 1d3 Destreza
+y 1d3 Constitución. La CD de la salvación utiliza el bonificador de
+Carisma.
+Habilidades: una plaga de ratas posee un bonificador racial de 44
+las pruebas de Avistar y Esconderse y un bonificador de +8 a las pruebas
+de Equilibrio, Nadar y Trepar y siempre puede elegir 10 en las de Trepar.
+incluso si está apresurada o amenazada,
+Utiliza su modificador de Destreza en vez del de Fuerza para las pruebas de Nadar y Trepar.
+Una plaga de ratas posee un bonificador racial de +8 a cualquier prueba
+de Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraída 0en
+peligro. Puede utilizar la acción de correr mientras esté nadando, siempre.
+que lo haga en línea recta. Í
+o PIANODEUDO
+“Planodeudo” es una palabra general para describir a aquellos cuya estirpe
+se remonta a un ajeno, normalmente un infernal o celestial, |
+Los efectos de tener como antepasado a una criatura sobrenal
+duran muchas generaciones. Aunque no han sido alterados de fo;
+tan dramática como un semicelestial o un semiinfernal, los planode:
+siguen conservando algunas cualidades especiales.
+Las dos variedades de planodeudos que te describimos aquí son
+comunes. Los aasimar son humanos que tienen algún rastro des
+celestial corriendo por sus venas, y los tiflin cuentan con algún infe
+en su árbol genealógico.
+No existe ningún aasimar ni tiflin “típico”. Carecen de sociedadeso
+culturas propias, mezclándose en su lugar con otras ya existentes. Mucho:
+de ellos poseen clases de personaje.

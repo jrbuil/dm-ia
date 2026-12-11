@@ -1,0 +1,108 @@
+tropas de choque u ordenándoles que fuercen a sus enemigos a
+agruparse convenientemente para su pasada inicial.
+ENCUENTROS DE EJEMPLO
+Las cuchillas en el viento cazan en manadas, lideradas a veces
+por guadañas o demonios al servicio de Erythnul. A veces también se las envía al plano Material para vigilar los templos de su
+dios, donde podrán ser encontradas en compañía de sacerdotes
+mortales, osgos, trolls u otras criaturas impías. La escuadrilla de
+cuchillas en el viento será el encuentro más común.
+Las guadañas en el viento rara vez cazan solas; saben que son
+más peligrosas en gran número y más vulnerables en solitario.
+Una guadaña siempre tratará de contar con una escolta de al
+menos dos cuchillas. Las guadañas en el viento suelen hallarse
+en compañía de otras criaturas que sirvan a Erythnul, y con ellas,
+las guadañas pueden acceder al plano Material.
+Pareja de cuchillas en el viento (NE 2): Fuuar y Thuafin son
+batidoras enviadas al plano Material para servir a un poderoso
+chamán osgo devoto de Erythnul. Las criaturas no tienen mucho
+respeto por sus salvajes anfitriones, por lo que pasan la mayor parte
+del tiempo lejos del campamento osgo. Lo más probable es que
+se topen con los aventureros durante una de sus escapadas para
+investigar la zona, o cuando el grupo haya acudido a la región para
+investigar las correrías de la tribu osga.
+Escuadrilla de cuchillas en el viento (NE 4): Surrussh,
+Fllist, Hwool y Luluru llevan a cabo una cacería de prisioneros
+para sus señoras guadañas en el viento. Están más interesadas en
+las criaturas que se muevan rápido, para aumentar la diversión de
+sus amas.
+Escolta (NE >4): a veces las cuchillas en el viento actúan como
+guardaespaldas de otros sirvientes del dios de la matanza.
+NE 4: Thurush y Lishae, dos cuchillas en el viento traídas al
+plano Material por los sacerdotes de Erythnul, actúan como escoltas de un quásit llamado Kamatherdin. El quásit lleva mensajes
+importantes de un templo a otro. Con una mayor velocidad y la
+capacidad de hacerse invisible, el quásit está más que dispuesto a
+dejar atrás a sus escoltas para que contengan a los atacantes mientras él escapa.
+Guadaña en el viento individual (NE 4): Hurrall es un osado
+joven macho guadaña en el viento, que ha salido de caza por su
+cuenta para demostrar su valor al resto de la escuadrilla. Ahora,
+separado de sus congéneres durante varios días y cada vez más
+preocupado por la posibilidad de caer ante un depredador más
+poderoso, Hurrall está ansioso por atacar y matar a lo primero
+que vea.
+Incursión (NE >8): las guadañas en el viento suelen unirse
+con otras brutales criaturas caóticas, sobre todo aquellas que las
+dejen llevar a cabo sus ataques aéreos a su aire.
+NE 8: un grupo de dos guadañas en el viento y dos trolls tiene
+su base en una capilla a Erythnul, oculta con cuidado entre las
+alcantarillas de una gran ciudad. Los incursores, consagrados en
+exclusiva a las matanzas, sembrarán el caos en varias haciendas
+locales antes de que los aventureros se enteren de su presencia.
+Matanza (NE 210): felices por acompañar a aquellos devotos
+del dios de la matanza, las guadañas en el viento son una fuerza
+de ataque rápido.
+NE 10: cuatro guadañas en el viento y dos trolls, lideradas por
+un clérigo osgo de Erythnul de nivel 5, caen por sorpresa sobre
+un pueblo, dejando devastación tras de sí. El pueblo en ruinas se
+convierte en un foco de enfermedades, y las comunidades cercanas sienten una gran preocupación por el ataque.
+ECOLOGÍA
+Los filos en el viento consideran la totalidad del Pandemónium
+como su dominio personal y persiguen agresivamente a los
+intrusos; cualquier cosa, desde los Desterrados (humanoides,
+trasgoides y gigantes que han quedado atrapados en el Pandemónium durante eones) a slaad o infernales que traten de forjar su
+propio territorio en el Pandemónium.
+Entorno: los túneles y cuevas donde moran los filos en el
+viento son lugares sombríos y oscuros, a través de los cuales soplan
+sin pausa los vientos del Pandemónium. Aquí y allí, no obstante,
+los vientos desgastan la roca lo bastante como para crear callejones
+sin salida, donde los filos en el viento crean sus moradas.
+Características físicas típicas: las cuchillas en el viento
+varían en altura desde los 3' a los 3' 10”, con un peso que oscila
+entre las 38 y 52 lbs. Aunque ambos sexos poseen las protuberancias córneas típicas de su raza, los machos tienen cuatro mientras
+que las hembras sólo poseen dos.
+Las guadañas en el viento varían en altura desde los 10' a los
+12” con un peso comprendido entre las 550 y 800 lbs. Sus colas
+añaden otros 10' o 12 más a su largo total. Ambos sexos poseen
+las protuberancias córneas típicas de su raza, que recorren todo el
+largo de sus cráneos. Cuantos más cuernos tenga, más vieja será
+la guadaña.
+Alineamiento: los filos en el viento siempre son caóticos
+malignos, ya que su vocación es la tortura cruel y la matanza desenfrenada.
+SOCIEDAD
+Los filos en el viento creen que fueron creados como primera
+manifestación de la voluntad de Erythnul, y que fueron los primeros en acatar sus brutales caprichos. Esta creencia alimenta su
+filosofía de que el Pandemónium es suyo por derecho, siempre que
+puedan expulsar a todos losinvasores. Cuando son transportados
+alos reinos mortales por los conjuros de los siervos de Erythnul
+CONOCIMIENTO SOBRE LOS FILOS EN EL VIENTO
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los filos en el viento. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (los Planos)
+CD Resultado
+1 Los filos en el viento son nativos de las Profundidades
+azotadas por el viento del Pandemónium. Este
+resultado revela todos sus rasgos de ajeno.
+16 Las cuchillas en el viento son los filos en el viento más
+débiles. Las guadañas en el viento son mucho más
+grandes y poderosas. Todos los filos en el viento
+fueron creados por Erythnul, dios de la matanza, y
+suelen acompañar a otros siervos de su infame patrón.
+21 Las cuchillas en el viento cazan en grupos, empleando
+sus ataques en vuelo para confundir y abrumar a sus
+rivales. Las guadañas en el viento fustigan con las
+puntas de sus alas durante tales ataques, tratando de
+dispersar las agrupaciones de enemigos.
+26 Las guadañas en el viento rara vez van a algún sitio
+solas; casi siempre van acompañadas por al menos
+dos cuchillas en el viento.

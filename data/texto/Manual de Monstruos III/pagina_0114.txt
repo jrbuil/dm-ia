@@ -1,0 +1,93 @@
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Un guardián vegetal tricerátopo mide 25'de largo y pesa
+Combate
+Un guardián vegetal tricerátopo tiene los siguientes ataques
+especiales.
+Pisotear (Ex): Reflejos CD 31 mitad. La CD de la salvación se
+basa en la Fuerza.
+CONSTRUCCIÓN
+Crear un guardián vegetal comienza esculpiendo un arbusto
+con la forma de un jabalí, león o tricerátopo. Moldear la planta
+requiere seis semanas y una prueba de Artesanía (jardinería),
+Artesanía (escultura) o Profesión (jardinero) con una CD 20.
+Después de que el arbusto ha sido tallado adecuadamente,
+el creador debe realizar un tratamiento con tintes y aceites
+exótocos que cuestan 1/25 del precio base de guardián (20.800
+po para un guardián vegetal Mediano, 62.400 po para un guardián vegetal Grande o 119.600 po para un guardián vegetal
+Enorme). Una vez que el arbusto esta adecuadamente tratado,
+el ritual de animación puede comenzar. Todo el ritual de animación debe ser realizado en el exterior, ya que el arbusto sigue
+dependiendo del sol, la lluvia y el suelo hasta el último día del
+procedimiento.
+NL 132; Fabricar constructo, deseo limitado, dotar de consciencia,
+geas/empeño, el creador debe ser un lanzador de 132 nivel; Precio
+GUARDIANES VEGETALES
+ALTERNATIVOS
+Crear un guardián vegetal que imite a un animal diferente (de
+tamaño Mediano, Grande o Enorme) es posible. Comienza con
+las estadísticas normales de la criatura base y realiza los siguientes cambios.
+Tamaño y tipo: el tipo de la criatura cambia a planta. Vuelve
+a calcular el ataque base, las salvaciones y los puntos de habilidad
+basados en los DG de guardián vegetal (ver a continuación). El
+tamaño no cambia.
+Clase de armadura: un guardián vegetal tiene una bonificación a su armadura natural basada en su tamaño: Minúsculo
+o menor +0, Pequeño +2, Mediano +4, Grande +6, Enorme +9,
+Gargantuesco o mayor +12.
+Dados de golpe: los guardianes vegetales tienen DG de
+acuerdo a su tamaño. Los guardianes vegetales Medianos tienen
+5 DG, los guardianes vegetales Grandes tienen 10 DG y los guardianes vegetales Enormes tienen 20 DG.
+Velocidad: la velocidad en tierra es la misma de la criatura
+base. Un guardián vegetal no gana ninguna velocidad de excavar,
+trepar, volar o nadar de la criatura en la cual se basa.
+Ataques especiales: un guardián vegetal gana el siguiente
+ataque especial,
+Compasivo (Ex): un guardián vegetal puede infligir daño atenuado con cualquiera de sus ataques sin recibir la penalización
+habitual de —4 al ataque. La criatura elige cuando inflige daño
+letal o atenuado dependiendo de las órdenes que le haya dado su
+creador. Las órdenes de capturar o reducir o los enemigos hacen
+que guardián vegetal use ataques atenuados; cualquier otra orden
+de ataque hace que la criatura cause daño letal.
+Cualidades especiales: un guardián vegetal gana las siguientes cualidades especiales.
+Reducción al daño (Ex): un guardián vegetal tiene RD 10/cortante.
+Quedarse quieto (Ex): un guardián vegetal puede quedarse tan
+quieto que parece un arbusto normal esculpido. Un observador
+debe realizar con éxito una prueba de Avistar CD 30 para darse
+cuenta de que guardián vegetal es en realidad una criatura animada.
+Sentido de la vibración (Ex): un guardián vegetal tiene sentido de
+la vibración hasta 90.
+Vulnerabilidad al fuego: los guardianes vegetales son vulnerables al po.
+Características: un guardián vegetal tiene un conjunto de
+puntuaciones de características específico para su tamaño, tal y
+como se proporcionan a continuación.
+Habilidades: un guardián vegetal tiene un bonificador racial
++8 en las pruebas de Moverse sigilosamente.
+Entorno: cualquiera
+Organización: solitario o jardín (2-8)
+Valor de desafío: igual que la criatura base +1 o según tamaño
+(Mediano 3, Grande 7, Enorme 12), el que sea mayor.
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+LOS GUARDIANES VEGETALES
+EN EBERRON
+Los nobles khorvairios ricos, así como miembros de las
+familias con las marcas del dragón, están orgullosos de utilizar guardianes vegetales para proteger sus mansiones. Los
+guardianes vegetales jabalí son populares entre los nobles de
+Aundair, Thrane y Breland. Los nobles de Karrnath y Cyre
+prefieren los guardianes vegetales león (NAC: en el caso de los de
+Cyre, “prefieren” es un decir; más bien, “preferían”). Los guardianes
+vegetales Enormes, como el tricerátopo, adornan los jardines
+impecablemente esculpidos de algunas familias nobles con la
+marca del dragón.
+LOS GUARDIANES VEGETALES
+EN FAERUN
+Los guardianes vegetales se encuentran habitualmente en lugares donde se reúnen círculos de druidas, incluyendo parques de
+ciudades y en otros lugares donde la civilización y la naturaleza
+convergen. También protegen templos y capillas de Khauntea,
+Mielikki, Silvanus y otras deidades similares. Los druidas
+elfos acuáticos han aprendido cómo crear guardianes vegetales
+subacuáticos con lechos de algas, mientras que los guardianes
+vegetales de la Infraoscuridad son creados con matas de musgo
+viviente.

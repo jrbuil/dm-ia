@@ -1,0 +1,113 @@
+meras columnas para simular el contenido de una baraja completa
+utilices cartas de una baraja [NAC; inglesa] ordinaria o cartas del
+Carta de juego Carta del tarot. Criatura
+As de corazones IV. El Emperador Dragón rojo
+Rey de corazones (K) Caballero de espadas. Humano guerrer:
+| cuatro guardias
+| Reina de corazones (Q) Reina de bastos Humana Maga
+| Valet de corazones ()) Rey de bastos Humano Druida
+¿Diez de corazones VII. El Carro Gigante de las nu
+¡ Nueve de corazones Sota de bastos Ettin
+¿Ocho de corazones As de copas Osgo
+¿Dos de corazones Cinco de bastos Trasgo
+Carta de juego Carta del tarot Criatura
+As de diamantes 111, La Emperatriz Contemplador
+¿Rey de diamantes (K) Dos de copas Elfo mago y apre
+¡Reina de diamantes (Q) Reina de espadas Semielfa explora:
+¡Valet de diamantes ()) XIV. La Templanza Arpía
+¡Diez de diamantes Siete de bastos Semiorco bárbar
+Nueve de diamantes Cuatro de oros Ogro hechicero
+Ocho de diamantes As de oros Gnoll
+Dos de diamantes Seis de oros Kóbold
+Carta de juego Carta del tarot Criatura
+As de picas II. La Sacerdotisa Liche
+| Rey de picas (K) Tres de bastos Tres. humanos cl
+¡Reina de picas (Q) Cuatro de copas Medusa
+¡Valet de picas ()) Caballero de oros Enano paladín
+| Diez de picas Siete de espadas Gigante de la es
+| Nueve de picas Tres de espadas Troll
+¿Ocho de picas As de espadas Gran trasgo
+¿Dos de picas Cinco de copas _Jrasgo
+Carta de juego Carta del tarot Criatura
+As de tréboles VIII. Fuerza Gólem de hierro
+Rey de tréboles (K) Sota de oros Tres. medianos É
+Reina de tréboles (Q) Diez de copas Pixies
+Valet de tréboles ()) Nueve de oros Semielfa bardo
+Diez de tréboles Nueve de bastos Gigante de las c
+Nueve de tréboles Rey de espadas Ogro
+Ocho de tréboles As de bastos Orco
+Dos de tréboles Cinco de copas Kóbold
+Carta de juego Carta del tarot Criatura
+Comodín Dos de oros Una ilusión del
+dueño de
+la baraja
+| Comodín Dos de bastos. . Una ilusión del
+dueño de la
+baraja (sexo
+cambiado)
+Una baraja generada aleatoriamente suele estar completa (1:
+100 en d%) aunque puede encontrarse (01-10 en un d%) con ]
+cartas perdidas. Si le faltan cartas, reduce el precio la cantidad «
+rresponda.
+Ilusión débil. NL 6. Fabricar objeto maravilloso, imagen may
+Bola de cristal: ésta es la forma más común de un objeto de
+¡escudriñamiento, una esfera de cristal de unas 6” de diámetro.
+¡Un personaje puede usar el objeto para.mirar a casi cualquier
+distancia o. a. otros planos, como con el conjuro escudriñamiento (Vol CD 16 niega).
+Ciertas bolas de cristal tienen poderes adicionales que é
+pueden ser usados a través de ellas sobre objetivos visibles.
+según Tipo de bola de cristal. Precio de mercado |
+tarot). Bola de cristal 42.000 po |
+Bola de cristal con.ver lo invisible 50,000 po |
+Bola de cristal con detectar pensamientos (Vol CD 13 niega) 51.000 po 1
+Bola de cristal con telepatía* ____._ 70.000 po
+oy —+  -4Bola de cristal con visión verdadera 80.000 po
+| 1* El observador es capaz de enviar y recibir mensajes mentales silenciosos
+j | con la persona que aparezca en la bola de cristal, Una vez al día el
+| personaje también puede intentar implantar una sugestión (como el 4
+bes ¿  _/ conjuro, Vol CD 14 niega)... A
+Adivinación moderada, NL 10. Fabricar objeto maravilloso, escudriñamiento (más los conjuros adicionales que se pongan. en el objeto). Peso 7 lb,
+Bolsa de contención: parece ser un saco de tela común de unos 2X4';
+de tamaño. La bolsa de contención se abre a un espacio adimensional: suin-1
+terior es más grande que sus dimensiones exteriores. Sin tener en cuenta
+ndiza 1 lo que se ponga dentro de la bolsa, su peso es una cantidad fija, Este peso,
+dora | Lylos límites en peso y volumen de los contenidos del saco dependen del ,
+_—+ tipo de bolsa, tal como se muestra en la tabla siguiente. pi
+- o -—Límite en )
+Peso dela  Límiteenpeso volumen Preciode ,
+Bolsa bolsa _del contenido. delcontenido mercado |
+Si la bolsa se sobrecarga, o si objetos puntiagudos la perforan (dente)
+carcha dentro o desde fuera), se rompe, queda inservible y todo lo que contiene |
+se pierde. Si a una bolsa de contención se le da la vuelta, su contenido se es-,
+parce sin sufrir daño, pero la bolsa debe ser colocada en su forma normal;
+antes que pueda ser utilizada otra vez. Si una criatura viva es colocada en;
+su interior, puede sobrevivir hasta 10 minutos y después se asfixiará. La |
+recuperación de un objeto en particular de dentro de una bolsa de contención es una acción equivalente a moverse (a menos que contenga más
+caros de lo que una normal pudiera contener, en cuyo caso recuperar un objeto específico es una acción de asalto completo).
+E Si una bolsa de contención es.colocada dentro de un agujero portátil (página
+olinas |. 246), se produce una grieta espacial queabre una conexión con el plano Astral:
+¿la bolsa y el agujero son absorbidos en el vacío y se pierden para siempre. Siun
+agujero portátil se coloca dentro de una bolsa de contención, se abre un umbral al
+plano Astral: el agujero, la bolsa y cualquier criatura a menos de un radio de 10' son absorbidas por él, destruyendo el
+agujero portátil y la bolsa de contención en el proceso.
+Conjuración moderada. NL 9. Fabricar objeto maravilloso, cofre secreto de Leomund.
+Bolsa de trucos: este pequeño saco parece vacío y
+muy normal. Sin embargo, cualquiera que busque
+dentro de la bolsa notará la presencia de una bola
+pequeña y velluda. Sila bola es extraída y luego lan- :
+zada a una distancia de hasta 20', se convierte en un
+animal. El animal sirve al personaje que lo extrajo
+l_ del saco durante 10 minutos (o hasta que lo maten o
+se le ordene que vuelva a la bolsa), en cuyo momento desaparece. Puede seguir cualquiera de las ordenes ,
+de mando descritas en la habilidad de Trato con los ani-:
+males (ver el Manual del jugador). Cada uno delos tres tipos ;
+de bolsa de trucos produce un conjunto distinto de ani- |
+males. Utiliza las siguientes tablas para determinar,
+_qué animales son extraídos de cada bolsa.
+_ El caballo de guerra ligero aparece con todos 4
+sus arreos y acepta al personaje que lo sacó de la]
+bolsa como jinete. ss |
+Los animales extraídos son siempre aleatorios y
+sólo puede existir uno a la vez. Es posible sacar
+hasta diez animales de la bolsa cada semana.
+Bolado —

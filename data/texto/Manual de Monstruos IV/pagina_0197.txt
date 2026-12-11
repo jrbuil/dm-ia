@@ -1,0 +1,109 @@
+favor podría ser atacar a un grupo de aventureros menos experimentados, que hayan estado tocándoles la moral a los miembros
+del templo.
+Ecología
+La mayoría de arcanóvoros tiene su morada permanente junto a
+los zern. Estas criaturas se venden a una gran variedad de entes
+planarios, pero su mayor utilidad es para coartar las acciones
+de los lanzadores de conjuros mortales enfrentados a sus amos.
+También es posible, aunque harto inusual, que un arcanóvoro
+comprado por un diablo o demonio acompañe a su señor a otros
+planos de existencia.
+Los arcanóvoros zern se alimentan de las energías mágicas
+debilitadas de los efectos que disipan, o aquellos suprimidos por
+sus Campos antimagia.
+Entorno: la existencia de los arcanóvoros queda en manos
+de las criaturas que los hayan comprado a sus creadores zern.
+La mayoría encuentra un hueco en guaridas subterráneas, pero
+algunos habitan en asentamientos al aire libre, sobre todo templos
+dedicados al Ojo elemental arcano (consulta la página 22).
+Características físicas típicas: un arcanóvoro zern mide
+entre 3' y 4 de alto y suele pesar entre 80 y 100 lbs. Los arcanóvoros
+no pueden hablar, pero comprenden el común y pueden seguir
+las instrucciones de sus dueños.
+Las garras de un arcanóvoro se parecen a las de un ave de presa,
+pero poseen unas largas zarpas oponibles que le permiten agarrar
+objetos y manipularlos.
+Alineamiento: los arcanóvoros zern siempre son legales malignos y sirven con lealtad a sus amos, por muy crueles o irracionales
+que sean. Al igual que otras criaturas malignas, tienen cierta vena
+sádica y aprovechan cualquier oportunidad para causar dolor o
+miedo entre aquellos seres a los que consideren inferiores.
+Sociedad
+Los arcanóvoros zern son criaturas sociales, que prefieren la compañía de sus dueños o creadores a la vida en solitario.
+Debido a su utilidad contra los efectos mágicos poderosos, los
+arcanóvoros suelen ser bien tratados y cuidados por sus amos.
+Los demás lacayos, incluso algunos más poderosos que los propios arcanóvoros, tienen órdenes estrictas acerca del cuidado y
+preservación de estas creaciones,
+CONOCIMIENTO SOBRE LOS ARCANÓVOROS
+ZERN
+Los personajes con rangos en Saber (dungeons) pueden aprender
+más cosas sobre los arcanóvoros zern. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (dungeons)
+CD Resultado
+17 Los arcanóvoros zern son aberraciones despreciables.
+Este resultado revela todos sus rasgos de aberración.
+22 Los arcanóvoros zern fueron creados por los zern, una
+raza maligna especializada en la transmutación de la
+carne. Los zern suelen vender a los arcanóvoros a otras
+razas.
+27 Los arcanóvoros zern se alimentan de la magia y
+poseen potentes aptitudes para disipar y suprimir los
+efectos mágicos. La energía de estos efectos disipados
+les sirve de alimento.
+Tesoro típico
+Los arcanóvoros zern rara vez poseen nada propio, aunque un
+dueño acaudalado podría equiparlos con algún objeto mágico
+protector.
+Arcanóvoros zern avanzados
+Por cada 2 DG obtenidos, el Nivel de lanzador de las aptitudes sortílegas del arcanóvoro aumentará en 1 punto. Un arcanóvoro zern
+cuyo NL llegue a 11 o superior podrá hacer uso de disipar magia
+mayor, en lugar de disipar magia, como aptitud sortílega.
+ESCLAVO DE LOS FILOS ZERN
+Esta criatura es un cruce aberrante entre un humanoide y una gran
+babosa. La parte inferior de su cuerpo se arrastra por el suelo, mientras
+que su torso humanoide posee dos brazos que terminan en largos filos
+de hueso y cartílago.
+ESCLAVO DE LOS FILOS ZERN VD 4
+Humanoide monstruoso Grande siempre NM
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +3,
+Escuchar +3
+Idiomas zern
+CA 15, toque 10, desprevenido 14 (-1 tamaño, +1 Des, +5 natural)
+pg 47 (5 DG); curación rápida 2
+inmune aturdimiento, parálisis, veneno
+Fort +6, Ref +5, Vol +3; defensas adaptables
+Vel 40' (3 casillas)
+C/C 2 filos óseos +9 cada uno (2d6+4)
+A distancia red +6 toque (enmarañar, Mdj, página 121)
+Espacio 10; Alcance 10'
+Atq base +5; Prs +13
+Características Fue 18, Des 12, Con 21, Int 6, Sab 9, Car 7
+Dotes Soltura con un arma (filo óseo), Soltura con un arma (red)
+Habilidades Avistar +3, Escuchar +3, Saltar +8
+Avance por clase de personaje; Clase predilecta guerrero; ver
+texto
+Posesiones red
+Defensas adaptables (Ex): la resistente fisiología de un esclavo
+de los filos zern le permite ignorar los efectos que pongan
+a prueba su resistencia o anulen sus funciones corporales.
+Los esclavos de los filos son inmunes a todos los conjuros
+y efectos que requieran un TS de Fortaleza, a menos que
+también afecte a objetos o sea inofensivo. Un esclavo de los
+filos puede elegir voluntariamente que uno de estos conjuros
+o efectos le afecten de forma normal.
+Al igual que los arcanóvoros, los esclavos de los filos son productos
+de la infame ingeniería genética zern. Actúan como guerreros,
+centinelas y guardaespaldas. Su gran fuerza, aguante y habilidad
+en combate los hacen enemigos temibles, mientras que su poco
+intelecto y débiles personalidades los convierten en carne de
+cañón perfecta. Un esclavo de los filos obedece a sus amos zern
+con fanatismo suicida.
+Estrategias y tácticas
+Un esclavo de los filos zern lucha para proteger a sus amos y obedece todas sus órdenes. Lo normal es que el esclavo emplee su
+mismo cuerpo para escudar a su señor. Mientras el zern destroza
+a sus enemigos con su energía corrupta, el esclavo de los filos
+repele a los atacantes y le ofrece cobertura.
+Los esclavos de los filos recurren a tácticas bastante sencillas
+sino hay ningún zern para guiarlos. Cargarán contra el rival más
+cercano y lucharán hasta que haya muerto. Después elegirán a

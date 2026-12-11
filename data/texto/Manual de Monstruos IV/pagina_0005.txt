@@ -1,0 +1,100 @@
+Introducción
+Bienvenido al Manual de monstruos IV. Este libro contiene
+nuevas criaturas para su uso en las aventuras de DUNGEONS éz
+Dracons?. Las fichas de los monstruos suelen estar ordenadas
+alfabéticamente, aunque algunos que tengan una gran similitud
+estarán agrupados juntos. Además de la tabla de contenidos al
+principio de este libro, las criaturas también se resumen ordenadas por tipo y subtipo en la página 221 y por VD y NE en la
+página 204.
+Esta introducción explica cómo interpretar las fichas de cada
+criatura. A menudo hace referencia a términos del glosario, que
+puedes encontrar en las páginas 205 a 220. Consulta dichas
+páginas para ver las definiciones de aquellos términos con los
+que no estés familiarizado.
+Cada descripción de un monstruo está organizada bajo el mismo
+formato genérico, tal y como se describe a continuación. Para
+obtener una información completa acerca de las características
+de cada monstruo, consulta el glosario de este libro, el Manual
+del jugador (Mdj) o la Guía del Dungeon Master (GDM).
+Queremos que este libro sea tan útil a los DMs como sea
+posible, por lo que hemos adoptado nuestro nuevo sistema de
+bloque de estadísticas. Este nuevo formato se divide en cuatro
+secciones principales, separadas por líneas horizontales. Cada
+sección cumple un propósito determinado; deberás consultar
+cada una de ellas en momentos distintos de cada encuentro.
+IDENTIFICACIÓN Y ENCUENTRO
+La sección superior identifica a la criatura y ofrece información
+necesaria al inicio de un encuentro.
+Nombre: esta palabra o frase identifica a la criatura. A veces
+se da un número junto al nombre, para señalar cuántas criaturas
+iguales componen el encuentro.
+VD: este número es el Valor de desafío de una criatura de este
+tipo.
+Raza, clase y nivel: esta información sólo se incluye en el
+caso de personajes con niveles de clase.
+Alineamiento: la abreviatura de una o dos letras que aparece
+aquí indica el alineamiento de la criatura.
+Tamaño y tipo: la categoría de tamaño de la criatura, así como
+su tipo (y subtipo o subtipos, si ha lugar), se indican aquí.
+Inic: este valor es el modificador de la criatura a sus pruebas
+de Iniciativa.
+Sentidos: el apartado de Sentidos indica si la criatura posee
+visión en la oscuridad, visión en la penumbra, olfato o cualquier
+otra aptitud sensorial especial. Esta información va seguida por
+LUGARES DE AVENTURA ADAPTABLES
+Una de las nuevas características del Manual de monstruos IV es una
+serie de mapas a toda página, que no están asociados con ninguna
+criatura en concreto. En lugar de ello, representan algunos de los lugares arquetípicos para una buena aventura: una gran tumba (página
+113), una guarida típica en las zonas salvajes (página 88), un cubil
+subterráneo (página 102) y un campamento minero en las profundidades (página 122). Cada uno de estos mapas se puede utilizar “tal
+cual viene”; todo lo que tú, como DM, necesitas hacer es poblarlos
+los modificadores de la criatura a Avistar y Escuchar (incluso
+aunque no posea rangos en dichas habilidades).
+Aura: este apartado detalla las aptitudes especiales que entren
+en efecto cada vez que cualquier otro ser se acerque a cierta distancia, como el aura de miedo de un diablo.
+Idiomas: este apartado ofrece los idiomas que la criatura
+puede hablar o comprender, así como cualquier aptitud especial relacionada con la comunicación (como telepatía o don de
+lenguas) que posea.
+INFORMACIÓN DEFENSIVA
+Esta sección ofrece la información que necesitas cuando los
+personajes ataquen a la criatura.
+CA: indica la Clase de armadura de la criatura contra la
+mayoría de ataques normales, seguida de la CA contra ataques
+de toque y la CA cuando está desprevenida. Si la criatura posee
+dotes u otras aptitudes que modifiquen su CA bajo circunstancias concretas (como la dote Movilidad), se indicarán aquí y en
+el apartado de Dotes.
+pg; este apartado ofrece el total de puntos de golpe normal de
+la criatura (normalmente, la suma de las tiradas medias de sus
+Dados de golpe), seguido de los DG de la criatura entre paréntesis. Si la criatura posee curación rápida, regeneración, reducción
+de daño (RD), o alguna otra aptitud que afecte a la cantidad de
+daño que sufra o al ritmo en que recupere sus pg, también se
+indicará aquí.
+Inmune: cualquier inmunidad de la criatura se consignará
+en este apartado. Se incluyen las inmunidades a tipos concretos
+de energía o situaciones específicas (como inmunidad al veneno
+o efectos de sueño).
+Resistencia y RC: si la criatura disfruta de resistencia frente
+a algunos tipos de ataque, esa información aparecerá aquí. Los
+modificadores a los TS en circunstancias especiales, si la criatura
+los posee, también aparecerán en este apartado. La Resistencia a
+conjuros (RC) de la criatura, si la tiene, se indicará en la misma
+línea, tras todas las demás resistencias.
+Fort, Ref, Vol: este apartado ofrece los modificadores a los
+TS de la criatura.
+Debilidades: en esta línea se indica cualquier debilidad o
+vulnerabilidad que posea la criatura, como sensibilidad a la luz
+o vulnerabilidad frente a un tipo concreto de energía.
+INFORMACIÓN OFENSIVA
+Acude a esta sección cuando sea el turno de actuar en combate
+de la criatura. Todas sus opciones de combate se detallarán en
+esta sección, incluso aunque su naturaleza no sea estrictamente
+ofensiva.
+Velocidad: este apartado empieza con la velocidad terrestre
+base de la criatura, en pies y casillas sobre el tablero de batalla.
+con monstruos y tesoros acorde con las circunstancias. Cualquiera de
+ellos se puede modificar, por supuesto, para ajustarlo a las necesidades concretas de la historia que se desarrolle en tu campaña.
+Las simas Huecas, una guarida subterránea de ejemplo que aparece descrita en las páginas 200 y 201, se diferencia de los demás
+mapas a página completa, ya que incluye extensos textos descriptivos
+de cada lugar clave. Podrá servir como lugar de aventura por derecho
+propio, o de ejemplo sobre cómo expandir las demás ubicaciones
+arquetípicas, añadiendo ciertas informaciones detalladas.

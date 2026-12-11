@@ -1,0 +1,95 @@
+Habilidades: Avistar +6, Esconderse +3*, Escuchar +6, Trepar +10
+Dotes: Alerta, Rastrear 4
+Entorno: subterráneo
+Organización: solitario o agrupamiento (2-4)
+Valor de desafío: 3
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Alineamiento: neutral (normalmente)
+Ayance: 3-4 DG (Mediano); 5-6 DG (Grande)
+Ajuste de nivel: -
+Este monstruo con aspecto de gusano tiene un cuerpo tan largo como alto es un
+humano, con cuatro tentáculos un poco más largos que antebrazos humanos.
+Los tentáculos, situados en su cabeza alrededor de sus mandíbulas son segmentados, al igual que el propio cuerpo.
+El gric es un sigiloso depredador subterráneo, que infesta los dungeons,
+cuevas y demás lugares sombríos de las profundidades, esperando pacientemente a que su presa se aproxime.
+Un gric adulto mide unos 8' de largo desde la punta de sus tentáculos
+al final de su cuerpo y pesa cerca de 200 lb. La coloración de su cuerpo es
+uniformemente oscura, con un bajo vientre pálido.
+El gric construye su guarida en cualquier lugar protegido en el que
+pueda acomodar su cuerpo, como agujeros, madrigueras, salientes y grietas. No colecciona tesoros, pero es probable que en su guarida se encuentren las posesiones que no devora de sus víctimas. Cuando la comida escasea, el gric sale al exterior y caza al aire libre, utilizando tácticas similares a
+las que emplea bajo tierra. Sin embargo, esta criatura no se siente cómoda
+a cielo abierto y vuelve al mundo subterráneo tan rápido como puede.
+COMBATE
+El gric ataca cuando está hambriento o se siente amenazado. Caza escondiéndose cerca de zonas muy transitadas, utilizando su coloración natural para
+mezclarse con las sombras adecuadas. Cuando su presa (prácticamente, todo
+lo que se mueva) se acerca demasiado, arremete con sus tentáculos. El cuerpo
+correoso del gric parece repeler los golpes de todo tipo. Sus mandíbulas son
+relativamente pequeñas y débiles en comparación con la masa de su cuerpo,
+por lo que, en lugar de consumir su pieza inmediatamente, lo normal es que
+la arrastre a su guarida para comérsela cuando pueda.
+Las armas naturales de un gric se consideran como armas mágicas para
+los efectos de sobreponerse a la RD.
+Muchos gric no luchan en grupo:
+cada uno ataca a la víctima
+más cercana y
+abandona
+el combate tan pronto como consigue una presa muerta o inconsciente a
+con la que alejarse. ]
+Habilidades: un gric posee un bonificador racial de +8 a las pruebasde;
+Trepar y siempre puede elegir 10 en tales pruebas, incluso si está apre
+rado o amenazado.
+*Su coloración les concede un bonificador racial de +4 a las pruebas de
+Esconderse cuando se encuentran en zonas rocosas naturales.
+Bestia mágica Grande .
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Vl 80' (regular)
+CA: 17 (41 tamaño, +2 Des, +6 natural), toque 11, desprevenido 15
+Ataque base/Presa: +7/+15
+Ataque: mordisco +11 c/c (2d6+4)
+Ataque completo: mordisco +11 c/c (2d6+4) y 2 garras +8 c/c (1d4+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, desgarramiento 1d6+2
+Cualidades especiales: olfato, visión en la oscuridad hasta 60, visión
+en la penumbra
+Salvaciones: Fort +8, Ref +7, Vol +5
+Características: Fue 18, Des 15, Con 16, Int 5, Sab 13, Car 8
+Habilidades: Ayistar +10, Escuchar +6, Saltar +8
+Dotes: Ataque múltiple, Soltura con un arma (mordisco), Voluntad ed
+hierro Í
+Entorno: colinas templadas — |
+Organización: solitario, pareja o manada sedentaria (6-10) 1
+Valor de desafío: 4
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 8-20 DG (Grande); 11-21 DG (Enorme)
+Ajuste de nivel: +3 (allegado) |
+El cuerpo de esta bestia se parece al de un león musculoso. Su cabeza y patas
+delanteras son las de una gran águila, y posee un par de grandes alas dorados.
+Los grifos son criaturas fuertes y majestuosas, que combinan las caracterís
+ticas de los leones y las águilas. Se alimentan de toda clase de bestias
+pero prefieren la carne de caballo por encima de las demás.
+Un grifo adulto puede medir hasta 8' desde el pico a la cola. Ni y
+los machos ni las hembras tienen melena. Un par de anchas alas
+doradas, con una envergadura de alas de 25' o más, emergen de h ]
+espalda de la criatura. Un grifo pesa unas 500 lb, J
+El grifo construye su hogar en lugares altos, lanzándose en picado con (
+agudo grito, como el de un águila, para atacar a sus presas.
+Aunque es tanto agresivo como territorial, también
+es lo bastante inteligente como para evitar
+a enemigos claramente poderosos. lA
+Sin embargo, casi siempre atacan alos 3
+caballos; todo el que intenta proteger a estos ).
+animales de un grifo hambriento suele terminar conver 4
+tido en su cena. 4
+Un grifo no puede hablar, pero comprende el común.
+COMBATE
+El grifo prefiere abalanzarse sobre su víctima, ya sea descen:,
+diendo en picado para atacar o saltando desde loalto. | I
+Abalanzarse (Ex): si el grifo se lanza en picado a
+o carga sobre un enemigo podrá efectuar un atag e
+— completo, incluyendo dos ataques de desgarz- P
+A miento. [
+Desgarramiento (Ex): bonificador del on
+ataque +6 c/c, daño 1d6+2. Pp
+Habilidades: un grifo posee un bonificador racial de +44 O
+las pruebas de Avistar y Saltar.

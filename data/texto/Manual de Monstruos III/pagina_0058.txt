@@ -1,0 +1,76 @@
+DINOSAUR
+Animal Mediano
+Dado de golpe: 4d8+8 (54 pg)
+Iniciativa: +4
+Velocidad: 50' (10 casillas)
+CA: 20 (natural +6, Destreza +4), toque 14, desprevenido 1
+Ataque base/Presa: +3/+6
+Ataque: garra +6 c/c (1d6+3 y veneno)
+Ataque completo: 2 garras +6 c/c (1d6+3 y veneno) y mo1
+Frente/Alcance: 5/5'
+Ataques especiales: desgarro 1d6+2, salto arrollador, ven
+Cualidades especiales: olfato, visión en la penumbra
+Tiros de salvación: Fort +6, Ref +8, Vol +3
+Características: Fue 17, Des 19, Con 15, Int 2, Sab 14, Car
+Habilidades: Esconderse +12*, Saltar +24
+Dotes: Ataque natural mejorado (garra), Rastrear
+Entorno: bosques templados
+Organización: solitario o manada (3-10)
+Valor de desafío: 2
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 5-8 DG (Mediano); 10-18 DG (Grande)
+Ajuste de nivel: —
+Unas delgadas púas de aspecto horroroso se erizan por la es
+de la criatura, por su cola y por sus fuertes miembros ar
+res, brillando debido a algún líquido claro. Aunque perm
+erguido, estás seguro de que este asesino verde moteado es |
+de correr a cuatro patas si quisiera. Su largo hocico rept
+muestra una corta mandíbula que aloja unos dientes enor
+afilados, y sus cuatro miembros poseen garras como garf
+6” de longitud.
+El desgarracarne, un primo del velocirraptor, es un depre
+astuto que acecha en zonas de sotobosque denso
+y mucha vegetación. Normalmente cazan en
+manadas, abatiendo presas desprevenidas
+que se encuentran de paso. Prefieren atacar a objetivos solitarios, pero si están lo
+suficientemente
+Desgarr
+hambrientos o sobrepasan a un pequeño grupo, los desgarra-
+NE carne también atacan.
+Cuando la comida escasea, los desgarracarne se vuelven más
+audaces en sus cacerías. Encuentran un tramo de camino aislado
+utilizado por alguna caravana ocasional e intentan atacar mulas
+de carga rezagadas o incluso carretas con poca vigilancia. Aque-
+6 llos que se han encontrado con manadas de desgarracarne y han
+sobrevivido juran que las criaturas preparaban emboscadas y
+coordinaban sus ataques.
+disco Se sabe que algunas tribus salvajes de habitantes del bosque
+han domesticado a desgarracarnes para utilizarlos como guardianes. Su habilidad natural para camuflarse con su entorno, comeno binado con su innato sentido táctico, les hace ser especialmente
+mortales con vigilantes. También abundan rumores de algunos
+desgarracarnes utilizados como monturas, aunque las púas de la
+EL espalda de la criatura requerirán una silla especialmente construida para montar cómodamente.
+Un desgarracarne medio mide 7' de altura y pesa unas 300 lb.
+COMBATE
+Los desgarracarnes prefieren comenzar los combates con su salto
+arrollador. Un desgarracarne intenta aterrizar sobre su objetivo,
+derribándolo al suelo para poder desgarrarlo lo más rápido posible. Si el objetivo no puede ser matado con un solo ataque de salto
+arrollador, el desgarracarne probablemente huirá y dejará que su
+veneno debilitante tenga una oportunidad de hacer su trabajo,
+palda regresando más tarde cuando la presa se encuentre debilitada.
+terio- Un desgarracarne no puede realizar su ataque de cola el mismo
+anece asalto que ataca con su mordisco.
+de uz Salto arrollador (Ex): cuando un desgarracarne carga, salta
+ES y muy alto por encima de su presa, intentando derribarla al suelo.
+loralis Esta aptitud funciona igual que el ataque especial de abalanzarse.
+Sin embargo, el increíble salto del desgarracarne hace que esta
+sea una aptitud especialmente mortal.
+dador Cuando un desgarracarne
+carga contra un enemigo, puede realizar
+un ataque completo,
+incluyendo un
+ataque de desgarro.
+Si un desgarracarne impacta
+con éxito y causa
+acarne
+Escupidor traicionero

@@ -1,0 +1,84 @@
+Cuando parezca apropiado, puedes hacer que algunos efectos dañinos
+conlleven daño no letal. Por ejemplo, una variante del Capítulo 8
+(pág.302) dice que puedes convertir en daño no letal el primer 1d6 de
+daño de una caída. Si lo deseas, puedes hacer esto mismo en otros casos, dependiendo de las circunstancias. Si un aldeano tira una piedra.
+contra un caballero, también puede considerarse daño no letal. Algu-¿
+¿nos tipos de daño nunca deberían ser no letales: las heridas de perfo-1
+¿ración y la mayoría de ataques por energía, como el fuego.
+EFECTO DEL TAMAÑO DEUN ARMA |
+¡Cuando las armas cambian de tamaño, cambian otros muchos factores |
+¿al mismo tiempo. El Manual del jugador discute los efectos del tamaño
+,según el peso y el coste. De acuerdo con el apartado 'Cualidades de las
+armas' de ese libro, los costes proporcionados son para las versiones
+Pequeñas e Intermedias de las armas. Las versiones Grandes cuestan el
+doble. La misma sección dice que se divida por la mitad ese peso para
+¿las versiones Pequeñas, y. se doble para las Grandes.
+¿ —Para calcular el daño que inflige un arma mayor o menor de lo nor-|
+¿mal, determina primero cuántas categorías de tamaño la separan del
+¡Mediano. Una espada larga (normalmente Mediana, usada común-1
+mente por seres Medianos) en manos de un gigante de las nubes!
+Enorme aumenta dos categorías de tamaño. Por cada cambio de categoría, consulta las tablas siguientes, buscando el daño original del arma en la columna izquierda y siguiendo esa línea hasta encontrar el
+daño nuevo.
+TABLA 2-2: DAÑO AUMENTADO DEL ARMA POR TAMAÑO
+LDaño arma. Número de categorías de tamaño aumentadas
+¡Mediana Uno Dos. Tres. Cuatro
+VARIANTE: MUERTE INSTANTANEA
+Cuando tus jugadores o tú obtenéis un 20 natural en una tirada de ataque, se
+tira el crítico para ver si se consigue una tirada crítica. Si esta tirada crítica es
+también un 20 se considera un preludio a una muerte instantánea. Ahora se
+hace una tercera tirada, una tirada de muerte instantánea. Si esta tirada
+consigue acertar sobre el objetivo (igual que con una tirada normal de crítico
+tras una amenaza), éste muere instantáneamente. Las criaturas inmunes a
+los golpes críticos también lo son a la muerte instantánea.
+La muerte instantánea sólo es aplicable a los 20 naturales, sin tener en
+consideración el rango de amenaza de un combatiente o un arma (de no ser
+así, las armas, dotes y poderes mágicos que mejoran los rangos de amenaza
+resultarían mucho más poderosos de lo que debieran).
+La variante de muerte instantánea hace que el juego sea más letal, y que
+el combate dependa más de la suerte. En cualquier competición, la suerte
+aumenta las posibilidades de los mediocres. Puesto que los P]s ya vencen en
+la mayoría de las contiendas, una regla que introduzca factores de azar en el
+combate perjudicará a los PJs más que a sus enemigos.
+VARIANTE: GOLPES CRÍTICOS MAS MODERADOS
+En lugar de hacer los golpes críticos tan letales, puedes moderarlos. Hazlo
+reduciendo el rango de amenaza de cada arma en un intervalo. Las armas con
+un rango de amenaza de 20 y multiplicador x2 de daño no hacen críticos.
+TABLA 2-3: DAÑO DISMINUIDO DEL ARMA POR TAMAÑO
+Daño arma. Número de categorías de tamaño disminuidas
+Mediana Uno Dos Tres Cuatro
+z LS = A
+Un arma sólo puede disminuir cuatro veces su tamaño. Las armas que!
+-+infligen menos de 1 punto de daño no tienen efecto. Una vez que un
+Larma inflige sólo 1 punto de daño, cos de ser un arma si se encoge más
+a SU 3
+ARMAS DEFLAGRADORAS —___
+Un arma deflagradora es un arma a distancia que se rompe al impactar]
+salpicando o dispersando su.contenido sobre su. objetivo y las criaturas
+u objetos cercanos. La mayoría de las armas deflagradoras consisten en,
+líquidos, como ácido y agua bendita, en viales. rompibles como pue-|
+den ser frascos de cristal. Los ataques con. estas armas son ataques de,
+toque a distancia. El ataque con las armas deflagradoras se cubre en e
+¿Capítulo 8 del Manual del jugador.
+CONJUROS DE ÁREA mae
+Estos conjuros.no se centran en una sola criatura sino en un volumen
+de espacio y, por tanto, deben encajar en el tablero para que puedas de
+terminar quién está afectado y quién no. Da por seguro que tend
+que usar decisiones ad hoc cuando apliques sobre el tablero las áreas de
+los conjuros. Utiliza las ayudas visuales de las páginas 305.2 310 y losi-,
+guiente como guía general.
+Explosiones y emanaciones: para usar un conjuro.sobre el tablero, el lanzador tiene que designar en él una intersección de líneas que
+haga de centro del efecto. Desde esa intersección, resulta sencillo me-
+. dir un radio usando la escala que el tablero ofrece. Si tuvieses que di-
+¿bujar un círculo sobre el tablero,.con la intersección designada como
+Rango de Rango de amenaza Mult. de Mult. de daño
+amenaza normal más moderado daño normal más moderado
+Esta variante disminuye el valor de las dotes o los poderes mágicos que mejoran los rangos de amenaza, hace ligeramente más bajo el valor de la inmunidad de un monstruo a los golpes críticos, y reduce el azar en los combates.
+VARIANTE: FALLOS CRÍTICOS (PIFIAS)
+Si quieres contemplar la posibilidad de que en combate un personaje pifie
+con su arma, haz lo siguiente: cuando un jugador obtenga un 1 en su tirada
+de ataque, dile que haga una prueba de Destreza (CD 10). Si falla, su personaje comete una pifia. Tienes que decidir qué quiere decir pifiarla, pero por
+regla general, el personaje perderá un turno de actividad intentando recuperar el equilibrio, recoger un arma caída, aclarar su cabeza, reponerse o lo
+que sea.
+Las pifias no son apropiadas para todas las partidas. Pueden añadir diversión e interés al combate, pero también pueden no ser muy agradables. Sin
+duda, aumentan el papel del azar en el combate. Usa esta variante sólo
+después de haberlo pensado bien.

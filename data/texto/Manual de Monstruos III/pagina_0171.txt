@@ -1,0 +1,100 @@
+Esta criatura grande similar a una babosa mide casi 9' de largo
+desde su mandíbula llena de dientes hasta la punta de su brillante cola. Su cuerpo es verde pálido, el color de la cresta de las
+olas, y está cubierto con grandes y gruesos cilios ondulantes que
+parecen moverse por voluntad propia. Dos antenas brotan de lo
+alto de su cabeza achatada, escudriñando el aire.
+Los seryulin viven cerca de las zonas costeras, cazando peces
+y pequeños mamíferos acuáticos de los cuales se alimentan.
+Utilizan sus antenas y cilios sensitivos parecidos a los de las
+babosas, para encontrar a sus presas, lo que les convierte en unos
+cazadores letales.
+Muchas razas acuáticas traban amistad o esclavizan alos seryulin y los utilizan como monturas acuáticas y terrestres. La ventaja
+que se obtiene con la sorpresa de cabalgar un seryulin saliendo del agua y
+combatiendo en tierra suele ser
+significativa, ya que muchos enemigos subestiman la velocidad
+terrestre de un seryulin hasta que
+ven a la criatura en acción.
+Un seryulin salvaje pasa la
+mayor parte de su tiempo
+cazando. Es omnívoro y caza
+sobre todo focas, peces
+grandes (incluyendo
+tiburones) y su presa
+favorita: los sajuaguín.
+Un seryulin típico
+mide entre 8 y 10'de
+largo y pesa entre 900 y
+1.200 lb. Los seryulin
+no hablan, pero pueden
+entender acuano.
+COMBATE
+Los seryulin utilizan su
+velocidad para obtener una
+gran ventaja en combate. Conscientes de que la mayoría de sus oponentes
+les van a subestimar, los seryulin atraen
+a sus presas fingiendo que luchan por mantenerse a flote en aguas poco profundas. Una vez Seryuli,
+enzarzados en combate, los seryulin suelen activar su
+rociada pegajosa antes de moverse para utilizar su golpetazo.
+Los jinetes de seryulin toman ventaja de la toxina dolorosa
+secretada por los cilios del seryulin para acabar con sus enemigos. Una vez que una víctima ha sido golpeada por los cilios, el
+jinete se retira con su montura durante 1 asalto o dos (si es posible dentro del agua) y deja que la toxina haga su efecto.
+Toxina dolorosa (Ex): cualquier criatura viva impactada
+por el ataque de golpetazo de un seryulin queda expuesta a una
+sustancia secregada por los cilios que se encuentran en la parte
+superior de su cuerpo. El contacto con esta sustancia provoca a
+la victima un dolor atroz y esta sufre 1d6 puntos de daño adicionales en el asalto posterior al que es golpeada. La RD no se aplica
+contra este efecto. Las criaturas que sean inmunes a venenos son
+inmunes a la toxina dolorosa del seryulin.
+Rociada pegajosa (Ex): una vez al día, un seryulin puede
+utilizar una acción estándar para expeler una explosión de
+una sustancia pegajosa y viscosa en un radio de 20'. Cualquier
+criatura dentro de la zona queda enmarañada y debe realizar
+un TS de Reflejos CD 17 o quedará pegada al suelo, incapaz de
+moverse. Una criatura voladora no quedará pegada al suelo,
+pero debe tener éxito en el TS o será incapaz de volar y caerá al
+suelo. Los seryulin, así como sus jinetes, no son afectados por
+la rociada pegajosa. La CD de la salvación se basa en la Constitución.
+Una criatura pegada al suelo puede liberarse realizando una
+prueba de Fuerza CD 20 o infligiendo 15 puntos de daño a la
+sustancia pegajosa con un arma cortante. Una criatura intentando escapar o una criatura ayudando no necesitan realizar
+una tirada de ataque; impactar a la sustancia es automático, la
+víctima debe tirar el daño para ver cuánta sustancia quita. Una
+vez libre, la criatura puede moverse (incluyendo volar) a la mitad
+de su velocidad. Un personaje capaz de lanzar conjuros que esté
+pegado por la sustancia debe realizar una prueba de Concentración CD 15 para lanzar un conjuro. La sustancia se vuelve
+quebradiza y frágil después de
+2d4 asaltos, quebrán-
+2. dose y perdiendo su
+efectividad. Una aplicación de disolvente universal
+destruye suficiente sustancia
+para liberar inmediatamente a
+una criatura.
+No puede ser derribado (Ex):
+la forma del cuerpo de un seryulin
+hace que a un enemigo le sea imposible derribar a la criatura. Cualquier intento de derribo contra el
+seryulin falla automáticamente,
+como si el oponente hubiera
+fallado la prueba enfrentada
+de Fuerza.
+Resbaladizo (Ex): una
+sustancia resbaladiza,
+que se disuelve rápidamente, es segregada por
+el cuerpo del seryulin y
+hace a la criatura (y a su
+jinete) inmune a cualquier efecto que impida el
+: movimiento, como la parálisis, ralentizar, bolsa de maraña o la propia rociada
+pegajosa del seryulin, de manera similar al efecto del conjuro
+libertad de movimiento.
+Sin embargo, al contrario que este conjuro, un seryulin no
+tiene éxito automáticamente en cualquier prueba de presa realizada para resistir una presa o un intento de derribo, aunque
+gana un bonificador +4 a las pruebas de presa para escapar de
+una presa, así como un bonificador racial +8 a las pruebas de
+Escapismo.
+Habilidades: un seryulin tiene un bonificador racial +8
+a cualquier prueba de Nadar para evitar un peligro o realizar
+una acción especial. Siempre puede elegir 10 en una prueba
+de Nadar, incluso si esta distraído o en peligro. Puede utilizar
+una acción de correr mientras nada, siempre y cuando nadie en
+línea recta.
+Un seryulin tiene un bonificador racial +8 a las pruebas de
+Escapismo debido a su cuerpo resbaladizo (ver texto anterior).

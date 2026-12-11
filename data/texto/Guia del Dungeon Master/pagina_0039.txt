@@ -1,0 +1,50 @@
+TABLA 2-6: RECOMPENSA EN PUNTOS DE EXPERIENCIA (UN SOLO !
+Nivel del Va
+personaje vD1 vD2 VD 3 vD4 VD5
+Nivel del Ve
+personaje vpn VD 12 vD 13 VD 14 vD15
+1-3 ek dk de de sd
+Para monstruos con un VD por encima de 20, dobla la recompensa para un VD dos
+21 equivale al doble de una de VD 19, VD 22 es.el doble de la que se obtiene a V
+Los números en negrita indican la cantidad de PX que debería proporcionar un enc!
+* Esta tabla no. contempla los PX.de monstruos cuyo VD, de forma individual, es oc
+muchas criaturas débiles es difícil de calcular. Consulta Conceder PX ad hoc”, pág.
+soc La lista de PX no contempla los recompensas por encuentros de ocho.o más pun
+involucrado en desafíos que sobrepasan con mucho su nivel, es que pasa algo re
+preferible a que tenga que hacer los cálculos fuera de la tabla, Consulta 'Concede
+Algunas criaturas (un centauro explorador, por ejemplo) tienen “niveles” de monstruo además de sus niveles de clase. En este caso, suma el VD
+base de la criatura a su nivel de clase total para obtener su VD general. Por
+ejemplo, un centauro tiene un VD de 1, por lo que un centauro que también sea un explorador de niyel 7 tiene un VD de 8.
+Puesto que las clases de PNJ (Capítulo 5: campañas) son más débiles que las
+de PJs, los niveles en una clase de PNJ contribuyen menos al VD de una críatura que los niveles en una clase PJ. Para un PNJ con una clase de PNJ, determina su VD como si tuviera una clase de PJ] con un nivel menos, Para una criatura con nivel de monstruo además de nivel de clase de PNJ, suma los niveles
+¡de PNJ=1al VD base de la criatura (pero siempre se suma como mínimo +1).
+Por ejemplo, cuando sumamos los niveles de clase a algunos personajes de
+muestra, los VD resultantes quedarían tal y. como se ven en el cuadro siguiente, Recuerda que combatiente es una clase de PN] y guerrero una de PJ.
+1AONSTRUO)
+lor de desafío
+lor de desafío
+za Nek ek Ak Fr
+do de Ade dk **
+de *k HR «xx Ke
+de dk *k xk e
+a Ak HR me xk
+“niveles inferior al VD correspondiente, Así, una recompensa para un VD de
+D 20, VD 23 es el doble de la obtenida a VD 21, etc.
+¡entro normal a un grupo del mismo.nivel.
+ho puntos más bajo que el nivel del grupo, puesto que un encuentro con
+1tos en el VD por encima del nivel del grupo. Si el grupo empieza a verse
+ro y el DM debería reconsiderar cuidadosamente las recompensas, lo que es
+r PX ad hoc', pág. 39.
+Niveles de clas—————
+Criatura 1 2 10
+Enano combatiente VD 1/2 vD1 VD 9
+Enano guerrero vD1 vD2 vD.10
+Orco combatiente vD1/2 vD1 VD 9
+Orco guerrero vD1 vD2 vD.10
+Drow combatiente vD1 vD2 vD 10
+Drow guerrero VD 2 VD 3 NDA.
+Ogro combatiente! VD 3 VD 3 VD 11
+Ogro guerrero! VD 3 VD 4 -—ND12
+' El ogro sin niveles de clase tiene un VD de 2, Los ogros con niveles de
+clase conservan. sus 4 DG originales, bonificadores al ataque y otros
+aspectos de su nivel de monstruo.

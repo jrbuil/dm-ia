@@ -1,0 +1,98 @@
+Esta criatura enorme parecida un cangrejo, tiene cuatro grandes
+pinzas y seis patas segmentadas. Su brillante caparazón azul está
+cubierto con extrañas runas brillantes y hay una escotilla circular
+visible bajo su vientre.
+El cangrejo de asedio es un crustáceo titánico
+que ha sido convertido en una máquina
+de guerra viviente anfibia por medio de la
+magia y de la cirugía experta. Los clérigos
+y magos kuo-toa cooperaron para crear los
+primeros hace siglos, aunque existen informes
+acerca de partidas de guerra sajuaguín
+y locathah que utilizan cangrejos de
+asedio para realizar incursiones en
+asentamientos de la superficie.
+Los cangrejos de asedio han
+mutado a partir de cangrejos normales en un proceso que dura
+décadas. Cada criatura está vinculada mágicamente a un ceño de
+coral, cuyo portador tiene absoluto
+control sobre el cangrejo de asedio
+y puede darle órdenes verbales directas. El cangrejo obedece estas órdenes lo
+mejor que puede, pero al contrario que un constructo,
+no se le pueden dar instrucciones condicionales o A
+programarlo. La criatura sólo puede seguir órdenes — "%
+directas y normalmente se le ordena que simplemente
+permanezca quieto si su controlador necesita abandonar
+las proximidades inmediatas del cangrejo.
+Un cangrejo de asedio tiene casi 20' de diámetro, se
+alza 15' de altura y pesa más de 30 toneladas. Un cangrejo de asedio no habla, pero puede entender órdenes
+simples en cualquier idioma, siempre que estás le sean dadas por
+el portador de su ceño de coral.
+COMBATE
+Como su nombre implica, los cangrejos de asedio se utilizan para
+atacar ciudades costeras o subacuáticas. Cuando está en el campo
+de batalla, el controlador de un cangrejo de asedio lo dirige directamente hacia las filas de criaturas más pequeñas, utilizándolo para
+destruir las máquinas de guerra y las fortificaciones enemigas. Las
+pinzas de un cangrejo de asedio destrozan fácilmente cualquier
+tipo de mampostería; una vez caen los muros de la ciudad, el cangrejo descarga en el interior del asentamiento cualquier tropa que
+transporte. Después de lograr su misión principal, el cangrejo obedece la siguiente orden de su controlador; normalmente destruir
+cualquier tropa defensiva que esté a la vista.
+Constreñir(Ex): un cangrejo de asedio inflige automáticamente
+daño con sus garras cuando realiza con éxito una prueba de presa.
+Agarrón mejorado (Ex): por utilizar esta aptitud, un cangrejo de asedio debe impactar con un ataque de garra a un oponente que tenga como mínimo tres categorías de tamaño menos
+que él. A continuación puede intentar comenzar una presa como
+acción gratuita sin provocar ataques de oportunidad. Si gana la
+prueba de presa, establece un agarre y puede constreñir en los
+asaltos siguientes (un cangrejo de asedio puede apresar a enemigos de tamaño mayor que el indicado anteriormente, pero no sin
+provocar ataques de oportunidad).
+Pisotear (Ex): Reflejos CD 30 mitad. La CD de la salvación se
+basa en la Fuerza.
+Cangrejo d
+Caparazón de fuerza (Sb): las runas grabadas en el caparazón
+de un cangrejo de asedio proyectan un campo de fuerza constantemente alrededor de la criatura. Mientras su caparazón de fuerza
+está activado, un cangrejo de asedio gana un bonificador de desvío +10 a su CA, un bonificador detesistencia +8 a todas sus salvaciones e inmunidad a los
+conjuros y efectos de proyectil mágico. Todas las
+criaturas que vayan dentro del compartimento
+del cangrejo obtienen los mismos beneficios frente a todos los ataques que se originen fuera del cangrejo. Los ataques físicos
+de criaturas incorpóreas no pueden
+traspasar el caparazón de, fuerza, ni
+tampoco pueden este tipo de criaturas incorpóreas entrar o salir de la
+cámara interior. Los ataques de garra
+del cangrejo de asedio se consideran
+. efectos de fuerza y pueden golpear
+1. con normalidad a criaturas incor-
+: — póreas mientras el caparazón de
+fuerza permanezca activado.
+El caparazón de fuerza es esencialmente un objeto mágico fabricado con
+- PR e caparazón de una criatura viva. Un
+NA 2 efecto de disipar magia dirigido contra un
+0, cangrejo de asedio puede anular su caparazón
+eS de fuerza durante 1d4 asaltos. La disyunción de Mordenkainen o cualquier otro efecto que destruya objetos
+mágicos puede disipar permanentemente un caparazón.
+NL 177, Fabricar objeto maravilloso, escudo, muro de
+fuerza, protección contra conjuros. Precio 200.000 po; Coste
+Compartimento protegido (Ex): la mayoría de los tejidos interiores de un cangrejo de asedio han sido quitados quirúrgicamente y reemplazados con un compartimento sellado para llevar
+carga o pasajeros. Se accede al compartimento mediante una escotilla situada en el vientre de la criatura, que es hermética y estanca.
+Las criaturas respiradoras de agua que utilicen un cangrejo de asedio
+pueden inundar el compartimento con agua de mar, mientras que
+las criaturas que respiren aire mantienen la cámara llena de oxígeno.
+El espacio para pasajeros mide 10' por 10' por 10; puede albergar a 1
+criatura Grande o 4 criaturas Medianas o Pequeñas.
+Las criaturas que viajen en la cámara interna de un cangrejo de
+asedio tienen cobertura y ocultación frente a los oponentes que
+se encuentren en el exterior del cangrejo cuando la escotilla está
+abierta. En cambio, cuando está cerrada tienen cobertura y ocultamiento total. La escotilla tiene 10' de diámetro y los ocupantes del
+compartimento pueden realizar ataques a distancia desde el interior
+del cangrejo cuando está abierta. Abrir o cerrar la escotilla es una
+acción estándar para una criatura que se encuentre adyacente.
+La muerte de un cangrejo de asedio no compromete la cobertura
+o la ocultación de los pasajeros que lleve su interior. Sin embargo,
+ya que la muerte del cangrejo implica normalmente que se colapsa
+sobre su estómago, es difícil para los ocupantes salir a través de
+la escotilla. Las criaturas atrapadas en el interior de la carcasa del
+cangrejo deben abrirse camino a través del duro caparazón para
+escapar; el caparazón tiene una dureza 15 y abrirse camino a través
+suyo requiere infligirle 30 puntos de daño con armas cortantes.
+Habilidades: un cangrejo de asedio tiene un bonificador racial
++8 a cualquier prueba de Nadar para realizar cualquier acción especial o evitar un peligro. Siempre puede elegir 10 en una prueba de
+e asedio

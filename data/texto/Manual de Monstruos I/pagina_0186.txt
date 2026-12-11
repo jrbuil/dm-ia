@@ -1,0 +1,120 @@
+Dotes: Alerta, Iniciativa mejorada, Reflejos de combate
+Organización: solitario, turba (3-6) o bandada (7-12)
+Valor de desafío: 5
+Alineamiento: caótico neutral (normalmente)
+Avance: 7-9 DG (Grande); 10-18 DG (Enorme)
+juste de nivel: —
+capa larga y negra cuelga de la pared de la caverna. De repente, la capa
+descuelga de la pared y aprovecha una corriente de aire para moverse a
+través de la caverna. Entonces se despliega, convirtiéndose en unas alas
+negras y en una cola huesuda con forma de látigo que
+se desenrolla estirándose detrás. La criatura vuela hacia
+delante, revelando unas fauces llenas de dientes y
+Unos penetrantes ojos rojos que destacan de entre
+profundidad de las sombras del cuerpo
+recido al de una mantarraya.
+mantos son extrañas criaturas que
+“acechan en los lugares más oscuros,
+lejos de la superficie. Matan a los
+intrusos sin remordimiento y sin
+detenerse, excepto para planear
+unentretenimiento cruel.
+Cuando descansan o peranecen a la espera, estas
+laturas son casi imposiles de distinguir de capas
+egras corrientes (las garras
+arfileñas del manto se
+0 mucho a broches o
+hebillas de hueso). Solamente
+Mindo se despliega se descubre
+"la horrible naturaleza de la criatura.
+Los mantos persiguen sus propios objetivos misteriosos. Aunque,
+ciertamente, son inteligentes, el funcionamiento de sus mentes es
+tan extraño que muy pocos seres humanos han llegado a establecer un
+contacto significativo con ellos (si es que alguno ha llegado a hacerlo).
+Un manto tiene una envergadura de alas de unos 8' y pesa cerca de 100 1b.
+Los mantos hablan infracomún.
+COMBATE
+Por regla general, un manto permanece inmóvil, observando y escuchando a sus presas. Si se enfrenta a un único oponente, utiliza su ataque
+de envolver. Contra varios enemigos, los azota con su cola, además de utilizarsus aptitudes de gemido y cambiar las sombras para reducir su número,
+_engullendo a continuación a algún superviviente, Cuando hay presentes
+¡varios mantos, suelen separarse, dejando a uno o dos detrás para utilizar las
+¡aptitudes especiales mientras el resto ataca cuerpo a cuerpo.
+| Cambiar las sombras (Sb): los mantos pueden manipular las sombras.
+Esta aptitud solamente es eficaz en áreas oscuras y tiene tres efectos posibles:
+Obscurecer la visión: el manto gana ocultación (20% posibilidades de
+fallo) durante 1d4 asaltos.
+Imágenes danzantes: reproduce el conjuro imagen múltiple como si lo
+lanzara un lanzador de conjuros de 6 nivel.
+Imagen silenciosa: este efecto reproduce el conjuro imagen silenciosa (CD
+15) como si lo lanzara un lanzador de 62 nivel. La CD de la salvación utiliza
+el bonificador de Carisma.
+-. Envolver (Ex): un manto puede intentar envolver con su cuerpo a una
+¿criatura Mediana o inferior como acción estándar. El monstruo debe intentar
+una presa, que no proyocará ataque de oportunidad. Si tiene éxito en la prueba
+le presa resultante inmovilizará a su oponente y morderá a la víctima engullida
+con un bonificador de +4 a la tirada de ataque, Mientras tanto, el manto podrá
+¡seguir utilizando su cola en forma de látigo para acertar a otros objetivos.
+Los ataques que golpeen a un manto que esté envolviendo a alguien
+infligirán la mitad del daño al monstruo y la mitad a la víctima atrapada.
+Gemido (Ex): un manto puede emitir un peligroso gemido subsónico
+como una acción estándar. Al cambiar la frecuencia, puede causar uno de
+cuatro efectos posibles. Los mantos son inmunes a estos ataques sónicos
+enajenadores. Si no se indica lo contrario, toda criatura que tenga éxito en
+su salvación contra un efecto quedará inmunizada durante 24 horas contra
+ese efecto de gemido, emitido por ese mismo manto. Las CD de todas las
+salvaciones para los efectos de gemido utilizan el bonificador de Carisma.
+Estupor. una única criatura, situada en un radio de 30' del manto, deberá
+tener éxito en una salvación de Fortaleza (CD 15) o quedará afectada durante
+5 asaltos como si le hubieran lanzado un conjuro de inmovilizar persona. Aun
+después de una salvación con éxito, la criatura deberá
+repetir la salvación si el manto yuelye
+a utilizar este efecto,
+Miedo: todo el que se encuentre en una expansión de 30'
+¿ON deberá tener éxito en una
+salvación de Voluntad (CD
+15) o huirá presa despavorido durante 2 asaltos.
+Náusea: todo el que se
+encuentre en un cono de 30'
+deberá tener éxito en una
+salvación de Fortaleza (de
+15)0 quedará abrumado por
+la náusea y la debilidad. Los
+personajes afectados caerán
+al suelo y quedarán mareados
+durante 1d4+1 asaltos.
+Turbación: todo el que se
+encuentre en una expansión de
+60” sufrirá automáticamente un
+penalizador-2 a las tiradas de ataque
+y daño. Aquellos que se vean obligados
+a escuchar el gemido durante más de 6
+AN asaltos consecutivos deberán tener éxito en
+una salvación de Voluntad (CD 15) o entrarán
+en trance, incapaces de atacar o defenderse hasta
+que pare el gemido.
+Manto s M A NTOSCI IRO
+Bestia mágica Pequeña
+Dados de golpe: 1d10+1 (6 pg)
+Iniciativa: +4
+Velocidad: 20' (4 casillas), VI 30' (mala)
+CA: 17 (+1 tamaño, +6 natural), toque 11, desprevenido 17
+Ataque base/Presa: +1/+0
+Ataque: golpetazo +5 c/c (1d4+4)
+Ataque completo: golpetazo +5 c/c (1d4+4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: agarrón mejorado, constreñir 1d+4, oscuridad
+Cualidades especiales: vista ciega hasta 90'
+Salvaciones: Fort +3, Ref +2, Vol +0
+Características: Fue 16, Des 10, Con 13, Int 2, Sab 10, Car 10
+Habilidades: Avistar +5*, Esconderse +10, Escuchar +5*
+Dotes: Iniciativa mejorada
+Entorno: subterráneo
+Organización: solitario, pareja, nidada (3-9) o plaga (6-15)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 2-3 DG (Pequeño)
+Ajuste de nivel: —
+La estalactita encima de ti parece partirse en pedazos, revelando ser en realidad una
+criatura que parece un calamar o un pulpo, con un caparazón pétreo que cubre su
+cuerpo y una fuerte membrana que se extiende entre los tentáculos que despliega.

@@ -1,0 +1,105 @@
+Tipo especial de cuenta Aptitud de la cuenta especial
+Cuenta de bendición El portador puede lanzar bendición.
+Cuenta de curación El portador puede lanzar quitar ceguera/sordera
+o.quitar enfermedad.
+Cuenta de karma El portador puede lanzar sus conjuros a un nivel
+de lanzador 4 veces mayor. El efecto dura 10
+Í minutos.
+¡Cuenta de castigo El portador puede lanzar castigo divino, martillo.
+del caos, ira del orden o azote sacrílego (Vol CD.
+¡Cuenta de convocación Llama a una fedeiosa criatura del alineamiento
+apropiado de los planos Exteriores (un ángel, un
+demonio, etc.) para ayudar al portador durante
+un día (si el portador usa de forma frívola la
+cuenta de convocación para convocar al emisario
+de un dios, la deidad como mínimo se llevará los
+objetos del personaje y lanzará un geas sobre él
+b como castigo).
+¡Cuenta de caminar El portador puede lanzar caminar con el viento,
+¡con el viento
+Un hilo menor de cuentas de plegaria posee una cuenta de bendición y una
+cuenta de curación. Un hilo de cuentas de plegaria tiene una cuenta de curación,
+una cuenta de karma y una cuenta de castigo. Un hilo mayor de cuentas de plegaria lleva una cuenta de curación, una cuenta de karma, una cuenta de convocación y una cuenta de caminar con el viento.
+| Cada cuenta especial puede ser usada una vez al día, excepto la cuenta
+[de convocación, que sólo funciona una vez y pierde toda su magia. Las cuen-
+Ltas de bendición, castigo y caminar con el viento funcionan como objetos de-
+¡sencadenantes de conjuros; las cuentas de karma yde convocación pueden
+¡seractivadas por cualquier personaje capaz de lanzar conjuros divinos. El
+¡dueño no necesita sostener o llevar el hilo de cuentas de plegaria en ningún
+¿Jugar específico, con tal de que lo lleve en cualquier lugar de su persona.
+El poder de una cuenta especial se pierde si se arranca del hilo. Reduce el precio de un hilo de cuentas de plegaria que haya perdido una o más
+cuentas de la siguiente manera: cuenta de bendición (600 po), cuenta de curación (9.000 po), cuenta de karma (20,000 po), cuenta.de castigo (16.800 po),
+cuenta de convocación (20.000 po), cuenta de caminar con el viento (46.800 po).
+Muchas escuelas, débil, moderado y fuerte. NL 1 (bendición), 5 (cura
+ción), 7 (castigo), 9 (karma), 11 (caminar con el viento), 17 (convocación)..Eabricar objeto maravilloso y uno de los siguientes conjuros por cuenta, como corresponda: bendición (bendición); quitar ceguera, quitar enfermedad o
+curar heridas graves (curación); poder de la justicia (karma); umbral (convocación); castigo divino, martillo del. caos, ira del orden o azote sacrílego (castigo); caminar con el viento (caminar con el viento). Precio 9.600 po (menor), 25.800
+Incensario de control de elementales de aire: este recipiente dora-
+¿do de 6” de ancho y revestido de agujeros de 1” de alto se parece a ciertos
+¡braserillos que podemos encontrar en algunos lugares de culto. Si se lle-
+¿na con incienso, se enciende y se pronuncian las palabras de convocación
+ladecuadas sobre él, aparece un elemental de aire Grande. Las palabras para la convocación requieren un asalto completo para poder ser terminadas. En todos los sentidos, el incensario funciona como el conjuro convocar monstruo VI, Silo que se quema es incienso de meditación, el elemental
+es anciano en vez de Grande (como si se hubiera lanzado un convocar
+monstruo LX). Sólo un elemental puede ser llamado a la vez. Un nuevo elemental requiere una nueva dosis de incienso, que. no puede encenderse
+hasta que haya desaparecido el primer elemental (sea disipado, exorcizado o lo maten). Consulta el Manual de monstruos para obtener detalles so-
+¿bre los elementales de aire.
+_ Conjuración fuerte. NL 17. Fabricar objeto maravilloso, convocar mons-
+Ltruo VI, convocar monstruo IX. Precio 100.000 po. Peso 1 lb.
+1 Incienso de meditación: este pequeña barrita rectangular de incienso de aroma dulce es visualmente indistinguible de un incienso no má-
+¡gico hasta que se enciende, Cuando se quema, la fragancia especial y el
+humo de aspecto perlino de este incienso especial son reconocibles por
+cualquiera que haga una prueba de Conocimiento de conjuros (CD 15).
+Cuando un lanzador de conjuros divinos enciende una barrita de in-,
+cienso de meditación y pasa 8 horas rezando y meditando en sus cercanías, |
+el incienso le permite preparar todos sus conjuros como si éstos estuvie- |
+ran afectados por la dote de Maximizar conjuro. Sin embargo, todos los;
+¿conjuros que sean preparados de esta manera son tratados como si fueran
+¡ de su nivel, no de tres niveles más (como pasaría si aplicáramos de forma
+¿normal esta dote metamágica),
+Cada barrita de incienso quema durante 8 horas y los efectos perma-
+L necen durante 24 horas, ]
+Encantamiento moderado, NL 7. Fabricar objeto maravilloso, Maxi-,
+| mizar conjuro, bendecir, Precio 4.900 po. Peso 1 lb. |
+Lente de detección: este prisma circular permite a su usuario detectar detalles microscópicos, otorgándole un bonificador de +5.a sus pruebas de Buscar. También ayuda a seguir rastros, añadiendo un bonificador |
++5 alas pruebas de Supervivencia cuando se rastrea, La lente es de unas. 6”:
+de diámetro y está colocada en una montura con mango,
+Adivinación moderada. NL 9. Fabricar objeto maravilloso, visión verda-
+¡ dera. Precio 3.500 po, Peso 1 lb.
+| Libro bendito de Boccob: este tomo de aspecto recio es siempre de pe-,
+¿queño formato, ya que nunca mide más de 12” de alto por 8 de ancho por 1
+de grosor. Este tipo de libros son impermeables y están construidos para
+que duren, con protecciones de hierro adornadas en plata y. con cerrojo...
+Un mago puede llenar las 1.000 páginas del libro bendito de Boccob con
+conjuros sin pagar las 100 po. po de coste de material por página, Este libro nunca se encuentra con conjuros inscritos en un tesoro generado aleatoriamente.
+Transmutación moderada. NL 7. Fabricar objeto maravilloso, página se- |
+Linterna de revelación: esta linterna funciona como una linterna |
+sorda normal. Mientras está encendida también revela todas las criaturas.
+y objetos invisibles que estén a menos de 25' de ella, de igual manera que ;
+lo hace el conjuro purgar invisibilidad.
+Evocación débil. NL 5. Fabricar objeto maravilloso, purgar invisi bilidad.
+Precio 30.000 po. Peso 2 lb.
+Lira de construcción: si se tocan los acordes apropiados, una sola utilización de esta lira niega cualquier ataque hecho contra todas las construcciones inanimadas (paredes, techo, suelo y otras por el estilo) en un
+radio de 300. Esto incluye los efectos de un cuerno detonante, un conjuro
+de desintegrar o un ataque con ariete o alguna arma de asedio similar. La lira puede ser utilizada de esta forma una vez al día y la protección dura 30
+minutos.
+La lira también es útil para construir, Una vez por semana sus cuerdas
+pueden ser tañidas para que emitan unos acordes que construyan mágicamente edificios, minas, túneles, zanjas o lo que sea. El efecto producido
+sólo con tocar 30 minutos es equivalente a la labor de 100 personas trabajando durante 3 días. Cada hora después de la primera, un personaje que
+toque la lira debe hacer una prueba de Interpretar (instrumentos de viento) (CD 18). Si falla, debe parar y no puede tocarla otra vez con el mismo
+propósito hasta que haya pasado una semana.
+Transmutación débil. NL 6, Fabricar objeto maravilloso, elaborar. Pre-
+Lustre de plata: esta sustancia puede aplicarse sobre un arma como
+una acción estándar, Dará al arma las propiedades de la plata alquímica
+(ver pág. 284) durante 1 hora, sustituyendo las propiedades de cualquier
+otro material especial que pudiera tener. Por ejemplo, una espada larga
+adamantina sagrada +1 se convierte en una espada larga de plata sagrada +1
+mientras dure el efecto. Un vial puede cubrir una sola arma cuerpo. a.
+cuerpo 0.20 unidades de munición.
+Transmutación débil. NL 5. Fabricar objeto maravilloso, Precio 250 po...
+Mano de la gloria; esta mano humana momificada cuelga del cuello!
+¡mediante un cordel de cuero (ocupando el lugar de un collar mágico). Si,
+un anillo mágico es situado en uno de los dedos de la mano, el portador.
+se beneficia del anillo de igual manera que si lo lleyara él y no se contabi-
+¡liza para su límite de dos anillos. La mano sólo puede llevar un anillo a la
+Vez,
+Incluso sin anillo, la mano otorga a su portador el uso de luz del día y
+ver lo invisible, una yez al día cada uno.

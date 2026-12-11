@@ -1,0 +1,119 @@
+Avance: 3 DG (Mediano); 4-6 (Grande)
+Ajuste de nivel: —
+Los lobos cazan en manadas y tienen fama de perseverantes y astutos.
+Combate
+Una de sus tácticas favoritas consiste en enviar a algunos miembros contra
+el frente del enemigo mientras el resto de la manada da un rodeo y ataca
+por los flancos o por la retaguardia.
+Derribar (Ex): cuando el lobo acierta con su ataque de mordisco puede
+intentar derribar a su oponente como acción gratuita (modificador de +2 a
+la prueba) sin realizar ataque de toque ni proyocar ataque de oportunidad.
+Si falla, el oponente no podrá reaccionar intentando derribar al animal.
+Habilidades: *los lobos poseen un bonificador racial de +4 a las pruebas de Supervivencia cuando siguen un rastro mediante el olfato.
+MANDRIL
+Animal Mediano
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas), Tr 30'
+CA: 13 (+2 Des, +1 natural), toque 12, desprevenido 11
+Ataque base/presa: +0/+2
+Ataque: mordisco +2 c/c (1d6+3)
+Ataque completo: mordisco +2 c/c (1d6+3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +3, Ref +4, Vol +1
+Características: Fue 15, Des 14, Con 12, Int 2, Sab 12, Car 4
+Habilidades: Avistar +5, Escuchar +5, Trepar +10
+Dotes: Alerta
+Entorno: llanuras cálidas
+Organización: solitario o tropel (10-40)
+Valor de desafío: 1/2
+Avance: 2-3 DG (Mediano)
+Ajuste de nivel: —
+Los mandriles son primates poderosos y agresivos, adaptados a la vida en el
+suelo. Prefieren los espacios abiertos, pero trepan a los árboles en busca de
+lugares seguros en los que descansar durante la noche. Un mandril típico
+tiene el tamaño de un perro grande. Los machos pueden medir de 2 a 4 y
+pesar hasta 90 lb.
+Combate
+Habitualmente, los mandriles atacan en grupo.
+Habilidades: los mandriles poseen un bonificador racial de +8 a las
+pruebas de Trepar y siempre pueden elegir 10 en tales pruebas, incluso si
+están apresurados o amenazados.
+MANTARRAYA
+Animal Grande (acuático)
+Dados de golpe: 4d8 (18 pg)
+Iniciativa: +0
+Velocidad: Nd 30' (6 casillas)
+CA: 12 (1 tamaño, +3 natural), toque 9, desprevenida 12
+Ataque base/presa: +3/+9
+Ataque: acometida —1 c/c* (1d6+1*)
+Ataque completo: acometida 1 c/c* (1d6+1*)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +4, Ref +4, Vol +2
+Características: Fue 15, Des 11, Con 10, Int 1, Sab 12, Car 2
+Habilidades: Avistar +6, Escuchar +7, Nadar +10
+Dotes: Aguante, Alerta
+Entorno: acuático cálido
+Organización: solitaria o banco (2-5) /
+Valor de desafío: 1 |
+Avance: 5-6 DG (Mediana) ]
+Ajuste de nivel: — ]
+Estos peces, también llamados peces manta, no son agresivos y, por regla
+general, evitan el contacto con otras criaturas. Filtran plancton y pequeños
+organismo parecidos del agua a través de sus fauces abiertas, que carecen
+de dientes.
+Combate
+“Si se ve amenazada, una mantarraya utilizará su tamaño y su peso para acometer a sus oponentes. Trataremos este ataque como un ataque secundario.
+Habilidades: una mantarraya posee un bonif. racial de +8 a cualquier;
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro.
+Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraída o
+en peligro. Puede utilizar la acción de correr mientras esté nadando, siempre
+que lo haga en línea recta.
+MARSOPA
+Animal Mediano
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: +3
+Velocidad: Nd 80' (16 casillas)
+CA: 15 (+3 Des, +2 natural), toque 13, desprevenido 12 '
+Ataque base/presa: +1/+1 |
+Ataque: topetazo +4 c/c (2d4) /
+Ataque completo: topetazo +4 c/c (2d4) |
+Espacio/Alcance: 5'/5' ]
+Ataques especiales: — ]
+Cualidades especiales: contener la respiración, visión en la penumbra,
+vista ciega a 120' |
+Salvaciones: Fort +4, Ref +6, Vol +1 |
+Características: Fue 11, Des 17, Con 13, Int 2, Sab 12, Car 6 |
+Habilidades: Avistar +7*, Escuchar +8*, Nadar +8
+Dotes: Sutileza con las armas
+Entorno: acuático templado
+Organización: solitaria, pareja o banco (3-20)
+Valor de desafío: 1/2
+Avance: 3-4 DG (Mediana); 5-6 DG (Grande)
+Ajuste de nivel: —
+Las marsopas son mamíferos acuáticos que tienden a serjuguetones, amis- o
+tosos y amables. Una marsopa típica mide entre 4 y 6' de largo y pesa entre
+110 y 160 lb. Las estadísticas que te presentamos aquí pueden describir a
+cualquier cetáceo pequeño de tamaño similar (NAC: como los delfines).
+Combate
+Contener la respiración (Ex): una marsopa puede contener su
+respiración durante una cantidad de asaltos igual a 6 x su puntuación de
+Constitución antes de que corra riesgo de ahogarse.
+Vista ciega (Ex): las marsopas pueden “ver” emitiendo sonidos de alta frecuencia, que son inaudibles para la mayoría de las demás criaturas, lo que les
+permite localizar objetos y criaturas hasta a 120. Un conjuro de silencio niega
+esta aptitud y obligará a la marsopa a depender solamente de su visión, que,
+aproximadamente, es tan buena como la de los humanos.
+Habilidades: una marsopa posee un bonif. racial de +8 a cualquier,
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro, |
+Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraída o
+en peligro. Puede utilizar la acción de correr mientras esté nadando, siempre
+que lo haga en línea recta. ]
+“Una marsopa posee un bonificador racial de +4 a las pruebas de Avistar..
+y Escuchar. Estos bonificadores se pierden si se niega su Vista ciega.
+MONO
+Animal Menudo
+Dados de golpe: 1d8 (4 pg)

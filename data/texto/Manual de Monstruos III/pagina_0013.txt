@@ -1,0 +1,96 @@
+Araña arpón
+Aberración Grande
+Iniciativa: ++
+Velocidad: 40' (8 casillas), Tr 20'
+CA: 16 (natural +3, Destreza +4, tamaño 1),
+toque 13, desprevenido 12
+Ataque base/Presa: +3/+10
+Ataque: mordisco +5 c/c (1d8+3 más veneno)
+o 2 colmillos +6 a distancia (1d4+1 más a:
+Ataque completo: 2 golpetazos +20 c/c (2d6+7)
+Frente/Alcance: 10/5
+Ataques especiales: arponear, veneno
+Cualidades especiales: evasión, moverse por telarañas, púas, visi
+la oscuridad 120'
+Tiros de salvación: Fort +5, Ref +5, Vol +5
+Características: Fue 17, Des 19, Con 18,
+Habilidades: Avistar +7, Equilibrio +8, Esconderse +7,
+Piruetas +11, Saltar +26, Trepar +16
+Dotes: Derribo mejorado*, Dureza mejorada,
+Reflejos de combate
+Entorno: subterráneo
+Organización: solitario, pareja o nido (2-5 más 1-2 trácni
+y 2-4 arañas monstruosas Medianas)
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento: normalmente caótico maligno
+Avance: 6-8 DG (Grande); 9-15 DG (Enorme)
+Ajuste de nivel: —
+Moverse por telarañas (Ex): aunque no pueden crear redes
+por sí mismas, las arañas arpón pueden trepar por redes con facilidad utilizando su velocidad de trepar. Son inmunes a los efectos
+del conjuro telaraña.
+Habilidades: una araña arpón posee un bonificador racial +8
+a las pruebas de Trepar y Saltar y siempre puede elegir 10 en una
+prueba de Trepar, incluso si está apresurada o amenazada.
+Dotes: una araña arpón obtiene como dote adicional Derribo
+mejorado, incluso sino cumple los prerrequisitos.
+LA ARAÑA ARPÓN TERRORÍFICA
+Una araña arpón terrorífica mide unos 18' de largo y pesa 7.200 lb.
+La araña arpón terrorífica descrita a continuación ajusta las características de la criatura base progresando sus DG y añadiendo los
+incrementos en la puntuación de característica basados en sus DG.
+Combate
+Una araña arpón terrorífica espera pacientemente para emboscar
+a su presa.
+Arponear (Ex): como un ataque distancia, una araña arpón
+terrorífica puede disparar uno o dos de sus colmillos hasta 20' de
+distancia (sin incrementos de alcance). La araña puede disparar a
+dos objetivos diferentes si lo desea. Un impacto con éxito inflige
+1d6+1 puntos de daño conforme el arpón se engancha en la carne L
+del objetivo e inmediatamente exuda un pegamento denso. La araña
+puede recoger el arpón como una acción gratuita; considera esto un
+ataque de derribo (bonificador +19) contra cualquier criatura pegada
+al colmillo. Un falloindica que el arpón desgarra carne y queda libre
+(e inflige otros 1d6+1 puntos de daño a la víctima). Esta aptitud por
+lo demás es igual a la aptitud de arponear del araña arpón.
+Araña arpón terrorífica
+Aberración Grande
+19 (natural +8, Destreza +3, tamaño —2),
+toque 11, desprevenido 16
+mordisco +11 c/c (2d6+7 más veneno)
+ponear) o 2 colmillos +7 a distancia (1d6+3 más arponean)..
+arponear, veneno $ z
+ón en evasión, moverse por telarañas, púas, visiónen +
+la oscuridad 120'
+Avistar +10, Equilibrio +11, Esconderse +8,
+Piruetas +14, Saltar +21, Trepar +22 p
+Derribo mejorado?, Dureza mejorada, Reflejos de
+combate, Soltura con una aptitud (veneno)
+subterráneo
+los solitario, pareja o nido (3-12)
+estándar
+normalmente caótico maligno
+Veneno (Ex): herida, Fortaleza CD 20, daño inicial 1d6 Des, daño
+secundario 2d6 Des. La CD de la salvación se basa en la Constitución.
+Púas (Ex): cualquier criatura que golpee auna araña arpón con su
+cuerpo o con un arma esgrimida, debe realizar un TS de Reflejos CD
+17 o sufrirá 1d8 puntos de daño perforante por las púas de la araña
+(las criaturas que tengan armas de alcance, como una lanza larga,
+no están sujetas a este daño). Las púas también infligen 1d8 puntos
+de daño adicional en una prueba de presa con éxito (igual que las
+armaduras armadas). La CD de la salvación se basa en la Destreza.
+Como una acción de asalto completo, una araña arpón puede
+coger a criaturas de tamaño Grande o menores con sus patas y
+empalarlas contra sus púas, infligiéndolas 3d6 puntos de daño perforante. La araña puede llevar 2 criaturas Grandes, 8 Medianas, 32
+Pequeñas o 128 Menudas o menores empaladas de esta manera.
+AS ARAÑAS ARPÓN EN EBERRON
+Los daelkyr experimentaron con arañas monstruosas para crear
+la araña arpón. Las arañas arpón habitan Khyber y los especimenes más grandes (arañas arpón monstruosas) con frecuencia protegen cavernas o pasajes que conducen a las fortalezas daelkyr.
+Las arañas arpón también se han infiltrado en las ruinas de varias
+fortalezas antiguas dhakaani por todo Khorvaire.
+AS ARAÑAS ARPÓN EN FAERÚN
+Las arañas arpón amenazan a los habitantes y los exploradores de la
+Infraoscuridad. Aunque normalmente son depredadores solitarios,
+con frecuencia se las ha encontrado en grandes números dentro de
+la región norlóbrega conocida como el Laberinto, especialmente
+cerca de la gran metrópolis de los enanos grises de Grackstugh y en
+las cercanías del puesto comercial de Mantol-Derith.

@@ -1,0 +1,89 @@
+si ésos no tienen componentes somáticos, materiales o de
+foco.
+Tambor: un tambor típico consiste en piel, pergamino o
+algún material similar tensado sobre la abertura de un cilindro de madera hueco o una caldera. A esta abertura cubierta
+sela denomina membrana. El sonido se produce golpeando la
+membrana con baquetas, mazas o incluso las manos. Algunos
+tambores tienen sólo una membrana, otros dos o más. Existen
+variantes tanto grandes (como el timbal) como pequeñas
+(como los bongos o el tamboril de dos pieles).
+Los tambores son populares entre prácticamente todas las
+razas y culturas debido a su capacidad para despertar emociones, crear un ritmo de base para la danza y proporcionar
+un contrapunto para una melodía producida por algún otro
+instrumento. Los enanos, orcos y otras razas que prefieren
+la vida subterránea disfrutan de la fuerza resonante de los
+ambores. A las razas más pequeñas, como los trasgos y los
+medianos, les gustan los bongos por la facilidad con la que
+pueden transportarse. Entre las raras excepciones de criaturas
+que no aprecian estos instrumentos se incluyen a los celestiales, quienes consideran el ritmo de los tambores primitivo,
+y los elfos, que los encuentran vagamente perturbadores y
+molestos (un prejuicio reforzado, quizás, por el entusiasmo
+con el que muchos de sus enemigos los emplean).
+Música de bardo: cuando un bardo utiliza un tambor para
+infundir valor, el bonificador de moral a las tiradas de daño
+por arma aumenta en 1, pero el que se aplica a los TS contra
+hechizo y miedo se reduce en 1.
+E OBJETOS MÁGICOS
+Los objetos mágicos descritos en este apartado amplían las
+opciones disponibles para aventureros de todo tipo. Van
+desde objetos y dispositivos apropiados principalmente para
+personajes determinados (como los bardos) hasta los que
+tienen una utilidad más amplia.
+DESCRIPCIONES DE LAS APTITUDES
+ESPECIALES DE LAS ARMADURAS Y
+OS ESCUDOS MÁGICOS
+Las siguientes aptitudes especiales están diseñadas para
+permitir a los portadores necesitados de movilidad, en
+particular pícaros y batidores, sacarle todo el partido a sus
+capacidades.
+Concentrado: un escudo concentrado te ayuda a anticipar
+los movimientos de tus enemigos en combate, a calar fintas y
+movimientos similares y te proporciona beneficios mejorados
+cuando te enfrentas a una sola criatura.
+Un escudo concentrado confiere un bonificador de circunstancia de +10 a tus pruebas de Averiguar intenciones que se
+enfrenten a las de Engañar realizadas para fintar. Además,
+siempre que te amenace una sola criatura, el bonificador de
+escudo a la CA que te proporciona uno de éstos mejora en 1.
+Esta aptitud especial puede aplicarse únicamente a escudos,
+no a armaduras.
+Abjuración moderada. NL 11. Fabricar armas y armaduras
+mágicas, escudo. Precio: bonificador +1.
+Piel de bestia: creadas por primera vez por poderosos druidas, las armaduras con esta aptitud especial son especialmente
+útiles para personajes de esta clase. Siempre que utilices el
+rasgo de clase de forma salvaje llevando una armadura con la
+propiedad de piel de bestia, puedes emplear un uso adicional
+de esta aptitud para hacer que ésta se transforme contigo.
+Cuando se utiliza de esta manera, la armadura de piel de
+bestia se convierte en una adaptada a tu nueva forma en vez
+de simplemente fundirse con tu cuerpo. Continúa proporcionando su bonificador de armadura, aplicando el penalizador
+de armadura apropiado, reduciendo tu índice de movimiento
+y por lo demás funcionando como una armadura adaptada a
+la nueva forma. Su peso aumenta o disminuye para ajustarse
+a tu nuevo tamaño (y forma, si adoptas una cuadrúpeda) y
+porlo tanto podría afectar a tu carga transportable de manera
+distinta a la que lo hace en tu forma natural.
+Si en tu forma natural eres competente con el tipo de
+armadura a la cual se le ha aplicado la cualidad de piel de
+bestia, también lo eres con ella cuando estás transformado,
+independientemente de la forma que adoptes.
+Esta aptitud especial puede aplicarse únicamente a armaduras, no a escudos.
+Transmutación fuerte. NL 13. Fabricar armas y armaduras
+mágicas, madera férrea. Precio: bonificador +2.
+DESCRIPCIONES DE LAS APTITUDES
+ESPECIALES DE LAS ARMAS MÁGICAS
+Las siguientes aptitudes especiales de armas son especialmente útiles para aventureros Pequeños y pícaros de todos
+los tamaños.
+Dimensionable:
+un personaje que esgrima un arma
+dimensionable puede cambiar la categoría de tamaño de ésta
+a cualquier otra como una acción estándar. Los lanzadores
+de conjuros que se poliforman con frecuencia aprecian las
+armas con esta aptitud especial.
+Transmutación moderada. NL 9. Fabricar armas y armaduras mágicas, agrandar persona, reducir persona. Precio:
+bonificador +1.
+Precisión mortal: un arma de precisión mortal inflige
+2d6 puntos de daño adicional cuando el que la esgrime lleva
+acabo con éxito un ataque furtivo. Esta aptitud no otorga al
+que la maneja la capacidad de realizar ataques furtivos si no
+la tiene.
+Transmutación moderada. NL 12. Fabricar armas y armaduras mágicas, afiladura. Precio: bonificador +2.

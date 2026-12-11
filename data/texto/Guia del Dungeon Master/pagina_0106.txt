@@ -1,0 +1,112 @@
+2. Divide el nivel del allegado. porel nivel del PI con el ii
+cionado (el personaje que le atrajo). A
+3. Multiplica el resultado por los PX totales ¡otorgados alos PJs y añade
+la cifra en puntos de experiencia al total del allegado.
+Por ejemplo, un allegado de 4* nivel, que esté asociado con un PJ de 6; |
+l obtiene 2/3 de lo a.el personaje. 7]
+nivel, obtiene que gana el pi j -+
+Cuando un allegado consigue suficientes PX para alcanzar un nivelm menos +
+el nivel de personaje del PJ.con el que está asociado, aquél no obtiene el
+nuevo nivel (sus PX totales pasan a ser 1 menos que la cantidad necesaria para
+¡alcanzar el nivel siguiente). Esta regla tiene especial interés cuando el PJ pier |
+deuno o más niveles, ya que el avance en niveles de un allegado podría queeado durante algún tiempo, hasta que el PJ recuperara su nivel (o ni-
+_¡veles) perdido y consiguiera suficientes PX adicionales para poder optar a un
+allegado de nivel superior (consulta la dote Liderazgo en la página siguiente).
+Tesoro: aunque los PJs pueden llegar a un acuerdo distinto, lo habitual
+es que los allegados se queden con la mitad de una parte de cualquier te-
+¡soro conseguido por el grupo,.A veces, un allegado no persigue una re-
+¡muneración, sino tan sólo la oportunidad de servir junto a los PJs. Estos
+'gados únicamente precisan lo justo para vivir, pero no son lo habi
+La forma más sencilla de calcular la mitad de una parte es contar al]
+allegado como si recibiese una parte completa, pero entregarle sólo la mi- |
+tad, y luego dividir lo que sobra entre el grupo. Por ejemplo, si un grupo
+de cuatro PJs y un allegado gana 1.000 po, divide las piezas entre 2 (lo cual
+supone 200 por cabeza), pero otorga al allegado sólo 100 y divide lo que
+queda entre los cuatro PJs (25 para cada uno).
+Seguidores
+s. seguidores son similares a los allegados, pero por zegla general son
+PNJs de bajo nivel. No suelen ser de ayuda en el combate, porque gene-
+¡ralmente están 5.0 más niveles por debajo del personaje al que siguen. No.
+jpbsrante, un jugador ingenioso puede utilizarlos como exploradores, es-
+[pías, mensajeros, recaderos, o vigilantes,
+Los seguidores no ganan experiencia y, por sanro, no suben de nivel,
+pe cuando un personaje con la dote Liderazgo (consultar la página 106)
+lobriene un nuevo nivel, el jugador consulta la tabla que hay en la descripción de la dote para saber si ha conseguido más seguidores, algunos .
+de los. cuales pueden ser de un nivel superior.a los que ya tiene (aunque .
+la tabla no se consulta para ver sí los allegados ganan niveles, porque éstos obtienen experiencia por sí solos)...
+Los seguidores no exigen una porción del tesoro, sino que para comer
+y equiparse dependen del PJ al que siguen. E de
+Cómo reemplazar a los allegados y seguidores
+Siun lider pierde un allegado o unos seguidores, normalmente puede reemplazarlos de acuerdo con su puntuación actual de Liderazgo. Cuesta
+tiempo (1d4 meses) reclutar a los sustitos. Si el líder es el responsable de
+la muerte de los seguidores, tarda más tiempo en sustituirlos, hasta un
+¡año. Ten en cuenta que el líder también se ganará una reputación de fracasado, lo que disminuirá su puntuación de Liderazgo.
+Empleados
+Cuando los PJs necesitan. contratar a alguien para que haga un trabajo
+(fabricar objetos, hablar con sabios, cuidar de los caballos o ayudar a construir un castillo) los PNJs a los que han de dirigirse son los empleados.
+Los personajes pueden usar empleados para llevar antorchas, cargar con
+sutesoro y luchar por ellos. Los empleados se diferencian de los allegados
+en que no tienen intereses depositados.en lo que esté sucediendo, Simplemente hacen su trabajo. La
+A diferencia de los allegados, Jos empleados 1 no toman decisiones. Ha-
+¿cen lo que se les manda (al menos en teoría), Por lo tanto, aunque vayan de
+aventuras con los PJs, no ganan experiencia y.no afectan a ningún cálculo
+ionado con el nivel del grupo. Al igual que los allegados, los emplea- .
+eben ser tratados con equidad o se marcharán, e incluso pueden vole. contra los que fueron sus patronos. Algunos empleados pueden exi:
+¡girprimas de peligrosidad (puede que hasta el doble de lo normal) si se les |
+pone en situaciones particularmente arriesgadas. Además de pedir primas |.
+de peligrosidad, los empleados expuestos a grandes peligros pueden ser;
+considerados como malintencionados (consulta Influenciar a los PNJS',..
+en el Manual del jugador), pero cabe la posibilidad de que los personajes |
+puedan influir para mantener una actitud más favorable y, tal vez, incluso |
+convencerlos para que no pidan dichas primas.
+|. Tener empleados resulta útil, en especial para tareas específicas, Si Jos |
+-¿PJs destruyen una guarida de hombres-rata, pero se ven obligados a dejar
+jtesoro tras de sí, pueden contratar mozos de cuerda para que bajen con
+[ellos a la guarida a ayudarles a transportar los bienes. Uno o dos caballerizos para que vigilen las monturas de los PJs mientras éstos bajan a unas |
+¡ruinas subterráneas pueden resultar útiles. Combatientes mercenarios ;
+[pueden proporcionar una fuerza adicional vital para la capacidad del gru- )
+po a la hora de enfrentarse al enemigo.
+Los PJs de nivel intermedio y alto deben ser conscientes ¿de que, llevándose con ellos de ayenturas a un plebeyo de nivel 1 para que lleve ;
+equipo o luche como mercenario es muy probable que le pongan en un |
+grave peligro. Los empleados de los que se espera que luchen es mejor
+¿utilizarlos para que se enfrenten a enemigos de su nivel (guerreros trasgos, por ejemplo, o una tropa de esqueletos del clérigo maligno),
+y-—La tabla 4-1: precios de los servicios de los empleados permite hacer- ,
+|se una idea de los salarios diarios que esperan o exigen los empleados de
+diversos tipos. Los precios de la tabla son para servicios de larga duración, ,
+contratar a alguien tan sólo uno o dos días puede constar dos o tres veces.
+la cantidad indicada. En
+Además, los precios no incluyen materiales, herramientas. 0.armas que
+el empleado pueda precisar para llevar a cabo su trabajo...
+TABLA 4—]; PRECIOS DE LOS SERVICIOS DE. LOS EMI PLEADOS
+¡Empleado se Por día Contratado. Por día;
+Albañil /artesano* 3 pp  Herrero* 4pp
+Alquimista* _ po Mercenario de a caballo 4 pp;
+Arquitecto/ingeniero 5 pp Mercenario de a pie 2Pp
+Artista/intérprete — —4pp Mercenario, líder 6pp
+Ayuda de cámara/lacayo 2 pp Mozo de cuerda pp
+Bracero lTpp Procurador l po
+Caballerizo/mozo de cuadra 15 pc  Retratista 6 pp
+Cocinero Tpp Sabio 2.po.o más
+Conductor/arriero 3 pp Tenedor de libros 4 pp
+Doncella 1 pp
+*Si se paga para crear un objeto específico, utiliza en su lugar los precios de
+objeto y el tiempo de trabajo,
+Algunos empleados que los personajes pueden tomar a su servicio (de la
+tabla 4-1) se describen a continuación:
+Albañil/artesano: el albañil es alguien que se dedica a la construcción, pero esta categoría también cubre a carpinteros, curtidores de pieles, camiseros, cerveceros, toneleros, cordobaneros (zapateros), encuadernadores, bataneros, sombrereros, fabricantes de arcos, flecheros,
+zapateros remendones, pañeros, ensambladores, carpinteros portaventaneros, fabricantes de pergaminos, encaladores, candeleros (fabricantes de
+cirios), tintoreros, peleteros, jaboneros, joyeros, hojalateros, vinateros, tejedores, talladores de gemas, ruederos, carreteros, merceros, calceteros y
+demás personas que desarrollan una labor artesana.
+Alquimista: alguien que trabaja con productos químicos. Quedan incluidos también los boticarios (los que trabajan con drogas y medicinas).
+Arqguitecto/ingeniero: planificador instruido y de gran pericia, esencial para grandes proyectos de construcción. Los carpinteros de ribera
+también estarían en esta categoría.
+Artista/intérprete: juglar, actor, cantante, bailarín o poeta. . z
+Ayuda de cámara/lacayo: sirviente requerido para realizar las suba]
+yersas tareas...
+| Bracero: cualquiera que realice tareas que no requieren una. habilidad]
+específica o sólo requieren una cualificación relativa, Incluye peones, se-1
+¿pultureros, caldereros, forjadores, labriegos, canteros y muchos otros. |
+¿—Caballerizo/mozo de cuadra: alguien que cuida animales. Se inclu-
+| yen pastores, esquiladores y porqueros.
+| Cocinero: alguien que puede preparar comidas, en muchos casos
+abundantes,

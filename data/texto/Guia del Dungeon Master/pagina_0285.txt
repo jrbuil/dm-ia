@@ -1,0 +1,99 @@
+TABLA 7-32: RESUMEN DE LOS COSTES DE CREACIÓN DE OBJETOS
+Objeto mágico Dote Coste del objeto Material?
+Armadura Fabricar armas y Armadura de gran calidad Coste x50
+armaduras mágicas (normalmer
+Escudo Fabricar armas y Escudo de gran calidad x50
+armaduras mágicas (normalmer
+Arma Fabricar armas y Armadura de gran calidad x50
+armaduras mágicas (normalmer
+Anillo Forjar anillo = Coste x50
+Bastón Fabricar bastón Bastón de gran x50
+| calidad (300 po)
+Cetro Fabricar cetro 1 x50
+(normalmer
+Poción Elaborar poción = Coste
+(normalmer
+Rollo de Inscribir rollo — Coste
+pergamino de pergamino (normalmer
+Varita Fabricar varita = x50
+Objeto maravilloso Fabricar objeto 3 x50
+maravilloso (normalme:
+1 Los cetros que pueden usarse como armas, como el cetro mangual, deben incluir el
+2 Este coste sólo es para los conjuros activados por el objeto que tengan componente:
+prerrequisito no hace que haya que pagar automáticamente el coste. Por ejemplo, las
+|_ gafas en realidad no activan un uso del conjuro.
+3 Al comprar un bastón, hay que pagar 5 x el valor de PX en piezas de oro
+4 Un personaje que cree un objeto paga 1/25 del precio base en puntos de experiencia
+5 Algunos objetos tienen un valor adicional, como el azadón de los titanes. El valor adic
+de gran calidad del azadón.
+El hierro frío tiene 30 puntos de golpe por cada pulgada de grosor y
+una dureza de 10,
+Maderaoscura: esta madera mágica rara es tan dura como la madera normal, pero más ligera. Cualquier objeto hecho de maderaoscura, en todoo en;
+parte (como un arco, una flecha, o una lanza) se considera de gran calidad y pe-1
+sa sólo la mitad que un objeto de madera de ese tipo. Los objetos que no están |
+primordialmente hechos de madera o sólo están parcialmente hechos de ma-;
+dera (como un hacha de batalla o una maza), o no se pueden hacer de maderaoscura o no consiguen ningún beneficio especial por estar hechos de esta
+sustancia. Los penalizadores de armadura de estos escudos sereducen en 2. Para determinar el precio de los objetos en maderaoscura, utiliza el peso original
+pero añade 10 po por lb, al precio de una versión de gran calidad del objeto.
+La maderaoscura tiene 5 de dureza y 10 puntos de golpe por pulgada
+de grosor.
+Mithril: el mithril es un metal plateado muy raro y brillante, más lige-
+¿ro que el hierro pero igual de duro. Cuando.se trabaja como el acero, se convierte en un maravilloso material con el que se pueden crear armaduras y a
+veces también se puede utilizar para otros objetos. La mayoría de las armaduras de mithril son una categoría más ligeras que las normales con respecto al movimiento y otras limitaciones (por ejemplo, si un bárbaro puede utilizar su aptitud de movimiento rápido mientras lleva armadura o no).
+Las armaduras pesadas son tratadas como intermedias y las armaduras intermedias como ligeras, pero éstas últimas siguen siendo ligeras. Las probabilidades de fallo de conjuro de las armaduras y escudos hechos de mithril decrecen en un 10%, el bonificador máximo de Destreza se incrementa
+en 2 y el penalizador de armadura se. reduce en 3 (hasta un mínimo de 0).
+Un objeto hecho de mitbril pesa la mitad que el mismo objeto hecho
+| de otro metal. En el caso de las. armas, este peso más ligero no.cambia la
+| categoría de tamaño del arma o la facilidad con la que puede empuñarse
+(sea ligera, a una mano o a dos manos). Los.objetos que no están primordialmente hechos de metal no se ven demasiado afectados por estar hechos parcialmente de mithril (una espada larga puede ser un arma de,
+mithril; mientras que una guadaña, no). j
+MÁGICOS
+Coste de suministros
+px? = mágicos Precio base*
+x 50 (normalmente nada) 1/2 del valor de Valor de la
+te nada)  x5po la tabla 7-2 tabla 7-2
+x50 (normalmente nada) 1/2 del valor de Valor de la
+te nada) x5po la tabla 7-2 tabla 7-2
+x50 (normalmente nada) 1/2 del valor de Valor de la
+te nada)  x5po la tabla 7-9 tabla 7-9 |
+x50x5 po Especial, Especial, !
+ver.tabla 7-33 ver tabla 7-33 1
+usadas para activar el conjuro) 4
+x 50 Especial, Especial...
+te nada) (normalmente nada) ver tabla 7-33 ver tabla 7-33 |
+Coste (normalmente nada) 1/2 del valor de Valor de la |
+ite nada) la tabla 7-2 tabla 7-2 .
+Coste (normalmente nada) 1/2 del valor de Valor de la
+tte nada) latabla 7-2. tabla 7-2
+del conjuro X nivel del conjuro x
+del lanzador nivel del
+del conjuro lanzador
+x 50 (normalmente nada) Especial, Especial,
+tte nada) x5po ver tabla 7-33 ver tabla 7-33
+oste del arma de gran calidad.
+; materiales o de PX. Tener un conjuro con un.componente costoso como
+gafas de visión minuciosa usan visión verdadera.como prerrequisito, pero las
+ional procede del coste del objeto. como, por ejemplo, el del martillo de guerra
+Las armas o armaduras fabricadas en mithril también son siempre objetos de gran calidad; el coste de la gran calidad está incluido.en los precios proporcionados a continuación. |
+El mithril tiene 30 puntos de golpe por cada pulgada degn grosor, y : y dureza 15.
+Tipo de objeto de mithril - Modificador al precio base
+Armadura ligera +7.000 po
+Armadura intermedia be - +4.000 po
+Armadura pesada +9.000 po
+Otros objetos +500 po/lb
+Piel de dragón: los fabricantes de armaduras pueden trabajar con la
+piel de los dragones para producir armaduras o escudos de gran calidad.
+Un dragón produce piel suficiente para crear una sola armadura de piel de
+gran calidad para una criatura con una categoría de tamaño menor que la
+del dragón, Al seleccionar sólo escamas concretas y fragmentos de piel, un
+herrero puede construir una cota de bandas de gran calidad para una críatura 2 tamaños menor, una armadura de placas y mallas de gran calidad para una criatura 3 tamaños menor, o.una coraza o armadura completa de
+gran calidad para una criatura 4 tamaños menor. En cada caso, existe suficiente piel para producir un escudo grande o pequeño de gran calidad además de la armadura, suponiendo que el dragón sea Grande o mayor...
+Como la armadura de piel de dragón no está hecha de metal, los drui-:
+das pueden llevarla sin penalizadores. po
+La armadura de piel de dragón cuesta el doble de lo ques costaría una]
+¡armadura de gran calidad del mismo tipo, pero nose necesita más tiem-,
+po del normal para construirla.
+La piel de dragón tiene 10 puntos de golpe por pulgada de grosor y du-|
+Plata alquímica: un proceso complejo de matalurgia y alquimia pue-
+| de unir plata a un arma hecha de acero para que traspase la reducción del
+daño de criaturas como los licántropos,

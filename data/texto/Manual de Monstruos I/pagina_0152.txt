@@ -1,0 +1,112 @@
+bastante pequeñas como para ser transportadas, desapareciendo a menudo
+.entre los árboles antes de que los compañeros de la víctima puedan tomar
+represalias, Contra enemigos mayores, el guiralón intenta desgarrar a mordiscos a un único oponente tan rápidamente como sea posible.
+Rasgadura (Ex): cuando un guiralón acierta con dos o más ataques de
+.garra, se pega al cuerpo de su oponente y le desgarra la carne. Este ataque
+¡infige, automáticamente, 2d4+12 puntos de daño adicionales.
+bilidades: un guiralón posee un bonificador racial de +8 a las pruede Trepar y siempre puede elegir 10 en tales pruebas, incluso si está
+esurado o amenazado.
+Bestia mágica Enorme (frío)
+Iniciativa: +4
+Velocidad: 30' (6 casillas), Ec 10'
+CA: 18 (2 tamaño, +10 natural), toque 8, desprevenido 18
+aque base/Presa: +14/+30
+que: mordisco +21 c/c (2d8+12 más 1d8 frío)
+Ataque completo: mordisco +21 c/c (2d8+12 más 1d8 frío)
+Espacio/Alcance: 15'/10'
+Ataques especiales: arma de aliento, frío, gorjeo
+Cualidades especiales: inmunidad al frío, muerte agónica, visión
+en la oscuridad hasta 60”, visión en la penumbra, vulnerabilidad SN
+al fuego
+¡Salyaciones: Fort +14, Ref +9, Vol +6
+cterísticas: Fue 26, Des 10, Con 20, Int 2, Sab 11, Car 5
+bilidades: Avistar +5, Esconderse +3*, Escuchar +5
+¡Dotes: Alerta, Ataque natural mejorado (mordisco),
+Iniciativa mejorada, Soltura con un arma (mordisco),
+Voluntad de hierro
+torno: llanuras frías
+¡Organización: solitario
+“Valor de desafío: 12 4 Gusano de
+Tesoro: ninguno laa escarcha
+Alineamiento: neutral X
+(normalmente)
+Avance: 15-21 DG
+(Gargantuesco) á
+Ajuste de nivel: — (
+Esta larga criatura blanca y azul 4 ,
+posee enormes mandíbulas y j
+un extraño nódulo encima de ,
+su cabeza con el que genera un /
+sonido de gorjeo,
+¿El gusano de la escarcha, terror |
+¡de las tierras heladas, pasa la
+mayor parte de su vida excavando
+através del hielo, la nieve e incluso
+lr tierra congelada. Sólo emerge a la
+superficie para atacar a sus presas. Su
+dieta consiste en yaks, osos polares,
+morsas, focas, alces y mamuts. ;
+Los sabios no se ponen de acuerdo es
+en si este horrible monstruo está relacionado con el gusano púrpura o con el remor-
+¿haz Puede que la respuesta sea que con ninguna
+e las dos. Es cierto que los gusanos de la escarcha odian a Y
+os remorhaz y los atacan en cuanto los ven, teniendo lugar una E
+colosal batalla que bien podría arrasar la zona del encuentro. Con fre-
+¿cuencia, los remorhaz salen victoriosas de tales batallas.
+Un gusano de la escarcha no puede excavar a través de la roca, pero
+puede atravesar el hielo y la tierra helada. Cuando se mueve a través de
+estos materiales duros deja detrás de él un túnel utilizable de unos 5' de
+diámetro.
+Estos gusanos ponen huevos que un observador inexperto confundiría
+con simples formaciones de hielo ovaladas. Los recién salidos del cascarón
+deben valerse inmediatamente por sí mismos, alcanzando la madurez al cabo
+de unos tres a cinco años. A veces, las tribus de los yermos helados pueden
+domar a los gusanos jóvenes para que les ayuden a proteger la comunidad e
+incluso ser cabalgados, utilizando sillas de montar mágicas, resistentes al frío.
+Un gusano de la escarcha mide unos 40' de largo, 5' de diámetro y pesa
+COMBATE
+Los gusanos de la escarcha acechan bajo la nieve, esperando a que se acerque una presa. Dan comienzo a su ataque con un gorjeo y, a continuación,
+muerden a la víctima indefensa.
+Arma de aliento (Sb): cono de 30' de largo, 1 vez cada hora, daño 15d6
+por frío, CD de Reflejos 22 para mitad de daño. Los oponentes inmovilizados por el gorjeo del gusano no tendrán derecho a ningún TS. La CD de la
+salvación utiliza el bonificador de Constitución.
+Frío (Ex): el cuerpo de un gusano de la escarcha genera un frío intenso,
+infligiendo a los oponentes 1d8 puntos de daño cada vez que la criarura
+tiene éxito en un ataque de mordisco. Las criaturas desarmadas o dotadas
+de armas naturales que ataquen a un gusano de la escarcha, sufrirán ese
+__ mismo daño por frío cada vez que logren alcanzarlo,
+2 Gorjeo (Sb): el gusano de la escarcha puede emitir un sonido que
+obliga a su presa a mantenerse quieta. Esta compulsión sónica y
+A enajenadora afecta a toda criatura (distinta de un gusano de la
+1 escarcha) situada en un radio de 100', Las víctimas deben tener
+éxito en una salvación de Voluntad (CD 17) o se quedarán
+/ aturdidas mientras el gusano continúe gorjeando e incluso 1d4
+asaltos después, incluso si son atacadas. No obstante, cuando
+una víctima sea atacada o sacudida violentamente (una
+acción de asalto completo), tendrá derecho a otro TS, Una
+vez resistido o roto el efecto, la criatura no podrá volver a ser
+afectada durante 24 horas por el gorjeo de ese mismo gusano
+de la escarcha. El nivel de lanzador de este efecto es 14 nivel.
+La CD de la salvación utiliza el bonificador de Carisma.
+Y Agonía mortal (Ex): cuando muere, el gusano de la
+escarcha se convierte en hielo y estalla en una explosión
+que inflige 12d6 puntos de daño por frío y 8dé puntos
+de daño perforante a todo lo que se encuentre en
+un radio de 100. (CD de Reflejos 22 para
+mitad de daño). La CD de la salvación
+utiliza el bonificador de Constitución.
+Habilidades: “debido a su color
+y a su afinidad por enterrarse en la
+nieve, esta criatura recibe un bonificador racial de +10 a las
+pruebas de Esconderse
+en su entorno natural.
+GUSANO
+Bestia mágica Gargantuesca
+Dados de golpe: 16d10+112
+Iniciativa: -2
+2 desprevenido 19
+í Ataque base/Presa: +16/+40
+Ataque completo: mordisco +25 c/c (2d8+12) y aguijón +20 c/c
+(2d6+6 más veneno)
+Espacio/Alcance: 20/15
+Ataques especiales: agarrón mejorado, engullir, veneno

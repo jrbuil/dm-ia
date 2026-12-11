@@ -1,0 +1,110 @@
+migo, con la esperanza de dejarlo fuera de combate,.o.puede atacar a
+¡un enemigo mientras anima al gusano a morder (e intentar engullir) a
+otro mientras aguijonea a un tercero con.su. cola venenosa. El combate
+puede convertirse en un juego táctico por sí mismo, lleno de buenas y
+malas decisiones. as , +
+Tienes que hacer jugar a cada PNJ apropiadamente. Un guerre
+lavezado en el combate con una buena dosis de Inteligencia no ya a per-
+Ímitir que su oponente reciba ataques de oportunidad, pero un trasgo
+En de entendederas no va a tenerlo en cuenta. Una araña de fase con
+¿Inteligencia 7 podría imaginarse que cambiar de fase para aparecer de-].
+prás del mago al que está combatiendo sería la mejor acción posible (ya |
+|que el mago la alcanzó con un proyectil mágico en el último asalto),
+¿pero un ankheg (Inteligencia 1).no sabría distinguir qué personaje representa la mayor amenaza.
+Tomar decisiones para acciones no contempladas
+¡Aunque las acciones de combate definidas en el Manual del jugador son
+¡muchas y están bastante explicadas, no pueden cubrir todas las posibles acciones que un personaje pueda querer hacer. Tu misión es
+¡dificar las reglas para poder manejar semejantes situaciones. Como |
+norma general, usa las reglas como guía y pide que se hagan pruebas de |
+características, de habilidades y (rara vez) TS cuando sea apropiado.
+Estos son algunos ejemplos de decisiones ad hoc sobre las reglas.
++ Aparecen refuerzos para ayudar a los osgos contra los que luchan
+los aventureros. Tordek oye a los recién llegados que intentan abrir
+| la puerta para entrar. Corre hacia la puerta e intenta mantenerla cep rrada mientras los demás acaban con enemigos de la sala. Si fuese
+|..una puerta normal, pedirías una prueba enfrentada de Fuerza entre |
+p Tordek y los osgos que empujan. Pero.como la puerta ya está cerra-
+|. da decides que primero los osgos deberán abrirla y luego (si lo con-
+|. siguen) realizar la prueba enfrentada contra Tordek,.._..
+|» Un monje quiere saltar, agarrarse a la enorme lámpara que cuelga
+— del techo, balancearse y caer sobre un enemigo. Dictaminas que su-
+[ perando una prueba de Destreza (CD.13).el monje agarra el cande-
+| Labro y.se balancea. El jugador pregunta si su personaje puede usar
+su habilidad de Piruetas y se lo permites, Decides que ese balanceo .
+funcionará más o menos como una carga, y otorgas.un+2.a su tea”.
+tral ataque de balanceo. a AA
+* Unhechicero prepara un conjuro ofensivo de manera que lol
+tan pronto como ve los ojos de un contemplador disparar sus rayos
+(pensando que ésta es la mejor forma de saber si el rayo antimagia/
+del contemplador se halla realmente activo). Esto, no obstante, sig- |
+nifica que los rayos deben ser disparados antes de que el conjuro
+VARIANTE: GOLPES Y FALLOS AUTOMATICOS
+El Manual del jugador dice que una tirada de ataque en la que el resultado sea
+un 1 natural (un 1 en el dado) es un fallo siempre. Un 20 natural (un 20 en
+el dado) es siempre un acierto.
+Esta regla quiere decir que el más insignificante kóbold puede alcanzar al
+personaje más diestro, con mejor armadura y protección mágica si logra un 20.
+También implica que, independienternente del apoyo mágico, experiencia y
+entrenamiento de un guerrero, éste fallará ante un enemigo el 5% de las veces.
+Un modo diferente de verlo es tratar el 1 como si fuese un -10, Alguien con
+un bonificador al ataque de +6 obtendría un —4 como resultado, con lo que
+no da a nada. Alguien con un +23 de bonificador golpearía una CA de 13 o
+inferior. En el otro extremo, un 20 natural se considera una tirada de 30,
+Incluso alguien con una penalización de -2 al ataque golpearía una CA de 28
+con semejante tirada.
+VARIANTE: TIRADA DE DEFENSA
+Un mayor grado del aleatoriedad puede, en ocasiones, eliminar el previsible
+desenlace de que un personaje de alto nivel siempre da en el blanco, o que
+uno de bajo nunca tiene la más mínima oportunidad. Una buena forma de
+Introducir este grado de aleatoriedad es permitir a los personajes hacer tirasea lanzado (el conjuro no puede ir antes que los rayos en este caso)...
+El hechicero necesita saber si le da tiempo a lanzar el conjuro antes
+de ser alcanzado, Tú determinas que si el mago consigue superar al |
+contemplador.en una tirada, podrá descargar el conjuro, El hechi-!
+cero hace una prueba de Sabiduría, y el contemplador, una de Des-
+L. treza. an
+Acciones de combate fuera del combate
+Como regla general, las acciones de combate sólo deberían llevarse a,
+¿cabo en combate; es decir, sólo cuando lleves el cómputo de los asaltos
+ly los jugadores actúen por orden de iniciativa, Sin embargo, encontrarás excepciones obyias; por ejemplo, un clérigo no necesita iniciativa a
+la hora de lanzar un curar heridas leves sobre un amigo después del combate. Eluso.de conjuros y habilidades se produce amenudo fuera del,
+combate, y está bien así. Los ataques, las acciones preparadas, las cargas |
+y otras acciones han sido concebidas para simular el combate y. su uso
++85 más adecuado dentro de la estructura del asalto. A
+— Observa la siguiente situación: fuera del combate, Lidda decide ac-;
+Tónss una misteriosa palanca que ha descubierto en una sala a la que,
+acaba de acceder. Mialee, quien está de pie a su lado, piensa que el po-
+¡co meditado plan de Lidda no es bueno. Mialee intenta detener a Lid- y
+da. La mejor manera de resolver esto es usando las reglas de combate.
+como sigue: Lidda y Mialee tiran iniciativas. Si Lidda gana, acciona la |
+palanca. Si gana Mialee, agarra a Lidda, pasando a ataque cuerpo a cuerpo (como si se tratara de una presa). Si Mialee tiene éxito, Lidda deberá decir si se resiste o no (puesto que Mialee es una buena amiga, suje-.
+tarle el brazo debería ser suficiente para hacerla parar). Si Lidda sigue!
+Len sus trece, usa las reglas de apresar para determinar si Mialee. puede/
+¿detener o no a Lidda, Le )
+Tomar decisiones para acciones preparadas. )
+La acción preparada de antemano es particularmente indefinida en su,
+final, y requiere que exijas que los jugadores que la utilizan sean tan.es-!
+pecíficos como sea posible a la hora de explicar lo que van a hacer, Si el :
+personaje prepara una acción para que un conjuro se active cuando un
+enemigo caiga sobre él, deberá especificar cuidadosamente el conjuro
+(e incluso estaría justificado que le hicieras especificar un enemigo en
+concreto, uno del que el personaje fuera conciente en ese momento o
+que pudiese provenir de una determinada dirección),
+Si un personaje especifica que prepara una acción y cuando llega el
+momento decide no realizarla, la regla general es que el personaje puede guardar su acción preparada. Dado que el combate es a menudo rápido y confuso, estás en tu. derecho de ponérselo más difícil a alguien
+das de defensa (u obligarles). Cada vez que un personaje es atacado, mejor
+que usar su invariable CA, tira 1420 y suma todos sus modificadores de CA.
+Cada ataque se convierte en una tirada enfrentada, y el atacante y el defensor
+comparan sus tiradas modificadas. Una forma de verlo es que sin la tirada de
+defensa, los personajes “eligen 10” en cada asalto y, por tanto, están usando
+una base de 10 como CA.
+La tirada de defensa puede expresarse así:
+Por ejemplo, un paladín ataca a un guerrero maligno. El paladín obtiene un
+13 y suma su bonificador de ataque obteniendo un total de 23. El guerrero
+efectúa su tirada de defensa y obtiene un 9. Suma sus bonificadores de
+defensa (todo aquello que modifica la CA incluyendo la armadura) que totalizan +11. El total del guerrero es 20, menos que 23, por lo que el paladín
+acierta,
+Ésta es una variante muy útil, sobre todo en niveles altos, donde los
+guerreros siempre tienen éxito en su primer ataque, mientras que los demás
+lo tienen pocas veces. Por desgracia, el juego puede ralentizarse, al doblar en
+la práctica el número de tiradas a realizar. Puede llegarse a un acuerdo y hacer
+una tirada de defensa que sirva para todo el asalto, siendo usada para todos
+los ataques sufridos durante ese mismo asalto,

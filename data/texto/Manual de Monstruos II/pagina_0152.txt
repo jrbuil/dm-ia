@@ -1,0 +1,96 @@
+ca a lc $ elementos, restablecimiento HIEnor, soportar los elementos. Nivel de lanzador 6. salvación CD 12 nivel del conjuro.
+SOCIEDAD MICÓNIDA
+Un círculo de micónidos contiene el mismoó numero de indivi
+duos de 1,2,3 4 y 5 DG. Cada día se divide rígidamente en 8 ho:
+fas de descanso, 5 horas de trabajo (cuidando de granjas de hongos) y 8 horas de fundirse en un estado trascendental,
+alucinarorio y grupal. Esa unión sólo puede ser rota por esporas
+de alerta micónidas.
+Los micónidos plantan hongos para su consumo. Una tribu nor
+malmente mantene Varias g¿ruas de hongos, que los trabajadores
+cuidan con un celo casi religioso, Estas criaturas saben todo lo que
+wy que saber sobre los hongos, incluyendo las condiciones ópti
+nas para el crecimiento de cada tipo de cultivo, asi como las expecativas del tamaño de un cultivo que se puede producir en una zo-
+12 determinada. Los micónidos también saben cómo fabricar
+objetos a partir de hongos. La mayoría de ellos, sin embargo, solo
+es sirve a ellos.
+Las tribus micónidas cuentan con varios circulos que viven
+muy próximos. Los circulos en una tribu normalmente se ordenan, de forma que las esporas de alerta de los circulos vecinos
+puedan llegar, al menos, aun miembro de otro círculo de la tribu
+Un micónido que se encuenta fuera de su circulo lo hace,
+porque está realizando una misión para sus superiores. Dichas
+misiones normalmente consisten en vigilar la llegada de intru-
+505, 0 €1 buscar escombros para fertilizar los campos de hongos. Si un micónido que vaga se encuentra con un cadáver hu
+manoide que pueda servir para la reanimación, se lo lleva a su
+círculo,
+El soberano es el único micónido de 6 DG en una tribu. Esta
+criatura organiza los circulos, vigila a la tribu, la protege de las inuencias externas, reanima a los guardias y elabora las pociones.
+Al morir, el líder superviviente más adulto del círculo de la tribu,
+se convierte en el nuevo soberan o.
+————MISTERIO ELEMENTAL
+$ misterios son Crpucos seres de energia elemental que poseen
+grandes poderes en el arte de la adivinación. Son oráculos, adivinos y
+videntes del conocimiento pasado, presente y futuro. Cada misterio está compuesto por uno de los cuatro elementos (agua, aire, fuego y tierra) y posee conocimientos especiales sobre los aspectos particulares
+del destino con los que su elemento está asociado (ver más adelante).
+Estas criaturas habitan en lugares remotos o escondidos del plano Marerial, algo que dificulta el viaje para aquellos que buscan su consejo,
+La parte superior del cuerpo de un misterio parece siempre la de
+una hermosa humanoide. La parte inferior puede ser humanoide, o
+una columna serpentina. El misterio se alza desde un estanque del
+elemento apropiado, que nunca puede abandonar,
+Un misterio puede adivinar intormación que podria cambiarel pro
+pio curso de la historia. Puede tomar el pulso del destino, y sabe exactamente adónde pueden llevar los posibles cursos de acción. Como la
+mayor parte de los videntes, un misterio elemental nunca hace una
+profecia clara y concreta. Parte del mensaje puede parecer e laro, pero
+siempre hay otra parte confusa, o simplemente, dificil de descifrarpor
+que el oyente no tiene información suficiente para entender lo que
+quiere decir el misterio. Aunque estos mensajes puden ser malinter
+pretados, las advertencias y consejos del misterio nunca son falsos, No
+obstante, estos consejos rara vez son gratuitos, de modo que los supll
+cantes harán bien en presentar ofrendas o en estar preparados pati
+emprender una búsqueda de vital importancia para la criatura,
+Un misterio puede comunicarse con cualquier criatura que hable
+una lengua,
+COMBATE
+Los misterios elementales no combaten si pueden evitarlo. Sist
+ven obligados a ello, comenzaran Por Convocar a OLros elemer 1 alos
+que los defiendan. Si otros elementales (no importa de qué tipo)es
+tán presentes, el misterio tratará de controlarlos y volverlos cont
+sus enemigos. Mientras tanto, el elemental permanecerá en el cen:
+tro de su estanque, usando magia de adivinación para prever pos
+bles resultados de la batalla y actuando en consecuencia
+Si se ve forzado a entrar en combate cuerpo a cuerpo, el misterio
+usará su alcance para arremeter contra los enemigos cercanos. Siseye
+seriamente amenazado, el misterio se retirará a su plano de origen
+Orden elemental (Sb): un misterio puede interitar tomar el con:
+trol de cualquier elemental que esté a menos de 100, independien:
+temente del tipo de elemental que sea. El elemental deberá tenes
+éxito en una salvación de Voluntad (CD 23) o sucumbir al contr!
+del misterio. Un elemental que tenga éxito en la salvación será in: |
+mune a la orden elemental de ese misterio durante 24 horas. No hay
+límite al número de elementales que puede controlar un misterio
+Una vez bajo el control del misterio, el elemental le servira hast
+que uno de los dos muera, el misterio lo libere, o hasta que termine
+la duración de su convocación. Obedecerá al misterio explicit
+mente, incluso si se le ordena atacar al ser que lo convocó en un
+principio. El misterio no necesita concentrarse par mantener el
+control sobre un elemental
+Estanque elemental (Sb): cada misterio habita en un gran
+que (de al menos 20 de diámetro y 40' de profundidad) lleno de la for
+ma mas pura de su elemento, El estanque estará siempre fijado a uns
+superficie plana (ya sea suelo, pared o techo; ver descripciones
+duales para posibles orientaciones), de manera que su profundidad
+forme un hueco en esa superficie. La superficie debe tener grosorsu:
+ficiente para albergar el estanque. Un estanque elemental también
+puede existir corno una zona separada dentro de un volumen mayor
+del mismo elemento; por ejemplo, el estanque de un misterio ele
+mental de agua podría estar situado en el fondo de un océano o lago
+La base del estanque contiene un portal al plano natal del misterio
+[tes veces al día, el misterio puede convocar 2d4 elementales Enorme:
+1d2 elementales mayores o 1 elemental anciano a través de este portal
+Toda criatura no elemental que entre en el estanque sin el permiso del
+misterio deberá tener éxito en una salvación de Fortaleza (CD 20) cad
+asalto o será irrevocablemente transformado en la materia elemental
+del estanque. Las criaturas que el misterio permita acceder al estanque
+no estarán sujetas a esta transformación. No obstante, estas criaturas de
+berá n de todas formas tenersu propia protección frente a la materia eli
+mental, así como los medios para respirar y moverse en ese entomo%
+no fuera asi, sufrirán los efectos indicados en cada entrada individul

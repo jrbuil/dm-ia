@@ -1,0 +1,106 @@
+Cada uno contiene la esencia y personalidad de un dragón venerable de
+una variedad diferente (uno por cada uno de los 10 diferentes dragones cromáticos y metálicos). El portador de un orbe puede dominar dragones de esa
+variedad en particular en un radio de 500' (como dominar monstruo), viéndose el dragón forzado a hacer una salvación de Voluntad (CD 25) para re- ,
+sistirse (la RC no tiene poder contra este efecto), Cada orbe de los Dragones |
+otorga al portador la CA y las salyaciones base del dragón que se encuentra |
+¿en su interior (consulta el Manual de monstruos para conseguir más detalles |
+¡sobre las variedades de dragones). Estos valores reemplazan cualquier valor]
+¿que el personaje pudiera tener, sin importar si son peores o mejores y.no..
+¡pueden ser modificados por ningún medio que no sea el apartar al perso-
+¿naje del orbe, Además, un personaje que posea un orbe de los Dragones es in-
+¿une al arma de aliento (pero sólo al arma de aliento) de la variedad de dragón asociada al orbe. Así, el poseedor de un orbe de Dragón rojo es inmune al
+aliento del dragón rojo, pero no a cualquier otro tipo de fuego. Finalmente,
+un personaje que posea un orbe puede utilizar el arma de aliento del dragón
+¿del orbe tres veces al día (consulta el Manual de monstruos).
+¿Todos los orbes de los Dmgones pueden usarse para comunicarse verbal y vij
+¡sualmente con los poseedores de otros orbes. El dueño de un orbe sabe si hay |
+¡dragones a menos de 10 millas en cualquier momento. En el caso de los dragones de la variedad particular del orbe, el alcance es de 100 millas. Si está a |
+menos de una milla de un dragón de la variedad del orbe, el portador puede
+saber la localización exacta y la edad de la criatura. El portador de uno de estos Orbes se gana la enemistad eterna de todos los dragones por aprovecharse
+de la esclavitud de uno de los de su raza, aunque más tarde pierda el objeto.
+Cada Orbe tiene también un poder individual que puede serinvocado
+¡tuna vez por asalto a NL 10?.
+|» Orbe de Dragón negro: volar (Vol CD 17 niega).
+¡+ Orbe de Dragón azul: acelerar (Fort CD 17 niega),
++ Orbe de Dragón de oropel: teleportar (Vol CD 19 niega).
+¡+ Orbe de Dragón de bronce: escudriñamiento (Vol CD 18 niega).
+¿+ Orbe de Dragón de cobre: sugestión (Vol CD 17 niega).
+¿+ Orbe de Dragón dorado: especial. El dueño de un orbe dorado puede invocar cualquier poder poseído por uno de los otros orbes, incluyendo
+mes na DR,
+TRAS EL TELÓN: VALORES EN PIEZAS DE ORO
+DE LOS OBJETOS MÁGICOS
+Muchos factores se han de considerar al determinar el precio de los objetos
+mágicos que inventes. La manera más fácil de llegar a un precio es comparar
+el objeto nuevo con un objeto de este capítulo ya valorado y usar su precio
+como guía. Si no es así, usa las directrices resumidas en la tabla 7-33: cómo
+estimar el valor en piezas de oro de los objetos mágicos.
+Aptitudes similares repetidas: para aquellos objetos que tengan aptitudes
+similares repetidas y que no ocupen un espacio sobre el cuerpo del personaje
+(consulta *Objetos mágicos en el cuerpo', en la pág. 214), usa la fórmula
+siguiente: calcula el precio basándote en la aptitud más cara, luego añade un
+75% del valor de la siguiente aptitud más cara más el 50% del valor de las
+aptitudes restantes (la gran cantidad de poderes sortílegos de un bastón de
+poder representa un buen ejemplo de aptitudes similares repetidas).
+Múltiples aptitudes diferentes: las aptitudes que representen bonificadores al
+ataque o a las salvaciones y las sortílegas no se pueden considerar similares
+entre sí, y sus valores simplemente han de añadirse unos a otros para determinar el coste. Para los objetos que ocupan un espacio sobre el cuerpo del personaje (como un anillo o un collar), cada poder adicional no sólo no descuenta,
+sino que representa un incremento del precio de un 50%. Un cinturón de Fuerza
++4 y Destreza +4 tiene más valor que un cinturón de Fuerza más unos guantes de
+Destreza, dado que sólo ocupa un espacio sobre el cuerpo del personaje.
+Conjuro de nivel 0: cuando multipliques niveles de conjuros para determinar el valor, los conjuros de nivel O se considerarán de medio nivel.
+Otros factores: una vez que tengas la cifra final de coste, reduce ese
+número si se cumple alguna de las siguientes condiciones:
+El objeto requiere una habilidad para ser usado: algunos objetos necesitan
+una habilidad específica (como Interpretar para un instrumento musical)
+para hacerlos funcionar. Este factor debería reducir el coste un 10%.
+las aptitudes de d dominar y el arma de aliento, pero no la CA, las salva-|
+ciones o la inmunidad al arma de aliento, pero sólo puede usar uno de |
+estos poderes una vez al día. Además, puede dominar a cualquier otro |,
+poseedor de un orbe a menos de una milla (Vol CD 23 niega).
+¿*. Orbe de Dragón verde: mano espectral.
+|*. Orbe de Dragón rojo: muro de fuego.
+¿*. Orbe de Dragón argénteo: curar heridas críticas (Vol CD 18 mitad).
++ Orbe de Dragón blanco: protección contra la energía (frío) (Fort CD 17 niega).
+cede Invierten tiempo, dinero y energía personal (en la forma de PX)
+en la creación de un objeto. Para obtener los detalles sobre la creación de L
+los diferentes tipos de objetos mágicos, lee la sección apropiada en las pá- :
+ginas siguientes, así como la información sobre las diferentes dotes de
+creación de objetos en el Capítulo 5: dotes, del Manual del jugador. —
+| Ten en cuenta que todos los objetos tienen prerrequisitos en sus des- ,
+¿Cripciones. Estos prerrequisitos deben cumplirse para que pueda crearse,
+el objeto. La mayor parte de las veces tomarán la forma de ciertos conjuros que deben ser conocidos por el creador del objeto (aunque se permi- ,
+te el acceso a través de otro objeto mágico o de otro lanzador de conjuros).
+Aunque los costes de creación son tratados en detalle en otra parte, observa que normalmente los dos factores principales son el nivel de lanzador del
+creador y el nivel del conjuro o conjuros que se pongan en el objeto, Un creador puede crear un objeto a un nivel de lanzador inferior al suyo, pero nunca
+inferior al nivel mínimo necesario para lanzar el conjuro requerido, Por ejem-/
+¿plo, un mago de nivel 15 podría fabricar una varita de bolas de fuego a 10% nivel |
+de lanzador o incluso a uno tan bajo como 5: (el nivel de lanzador mínimo pa |
+ra una bola de fuego, un conjuro de nivel 3), pero no más bajo. Si lo hace así, la.
+bola de fuego será tratada en todos los sentidos como si el lanzador fuera del ni-.
+vel más bajo especificado (para el daño, alcance y así sucesivamente). Utilizando dotes metamágicas, un lanzador puede poner conjuros en objetos aun |
+nivel mayor del normal. Por ejemplo, un lanzador podría intensificar el nivel
+Objetos que requieren una clase o alineamiento específico para funcionar: más restrictivo aún que requerir una habilidad, este tipo de requisito reduciría el precio un 30%.
+Los precios citados en la descripción de los objetos mágicos de este libro
+(el valor en piezas de oro que hay después del nivel de lanzador del objeto)
+son valores de mercado, que suelen ser el doble de lo que le cuesta al creador hacer el objeto.
+Dado que clases diferentes obtienen los mismos conjuros a niveles distintos,
+los precios para dos personajes por la fabricación del mismo objeto podrían diferir.
+Tomemos inmovilizar persona, por ejemplo. Un clérigo lo lanza corno un conjuro
+de nivel 2, por lo que una varita de inmovilizar persona clerical le cuesta 2 (conjuro
+de nivel 2) x 3 (lanzador de nivel 3) x 750 po, dividido por dos: 2.250 po. Sin
+embargo, un mago lanza inmovilizar persona como conjuro de nivel 3, por lo que
+su varita le cuesta 3 (conjuro de nivel 3) x 5 (lanzador de nivel 5)x 750 po, dividido
+por dos: 5.625 po. Un hechicero también lanza inmovilizar persona como conjuro
+de nivel 3, pero no lo obtiene hasta ser de 6.0 nivel, por lo que su varita le cuesta 3
+(conjuro de nivel 3) x 6 (lanzador de nivel 6) x 750 po, dividido por dos: 6.750 po. |
+Sin embargo una varita sólo cuesta el doble del precio de fabricación del más eficaz
+de los lanzadores de conjuros, por lo que el precio de mercado de una varita de
+inmovilizar persona es de 4.500 po, no importa quien la haga.
+Observarás, sin embargo, que no todos los objetos presentados cumplen fielmente con las fórmulas. Hay varias razones para ello. La primera y más importante:
+estas fórmulas no reflejan de forma precisa las diferencias entre un anillo de resistencia al fuego y unas botas de velocidad (dos objetos muy distintos). Cada uno de
+los objetos mágicos aquí citados fue examinado y modificado en función de su
+valor real. Las fórmulas son sólo un punto de partida. Al poner precio a un rollo de
+pergamino se supone que, cuando es posible, lo creó un mago o un clérigo. Las
+pociones y varitas siguen las fórmulas exactamente; los bastones, con bastante
+precisión; y otros objetos requieren algún tipo de revisión por parte del DM. Utiliza
+el sentido común al asignar precios y usa los objetos listados como ejemplo.

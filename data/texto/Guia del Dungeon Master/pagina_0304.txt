@@ -1,0 +1,114 @@
+OSCURIDAD =
+Los aventureros están explorando el pasadizo de una caverna cuando un
+conjuro susurrado desde las sombras extingue el conjuro luz del día de Jozan, sumiendo el lugar en la más absoluta oscuridad. El sutil tintineo de
+' las cotas de malla y el sonido de las espadas al desenvainarse anuncian un
+ataque drow.
+Muchos personajes y monstruos pueden ver perfectamente sin luz al.
+| guna gracias a la visión en la oscuridad, pero los personajes que no dis-
+¡frutan de ella (o que tienen visión en la penumbra, que están en la misma.
+¿situación) pueden quedarse completamente ciegos si las luces se apagan,
+¿Las antorchas y farolillos pueden apagarse a causa de repentinas corrien-
+¡tes sobrenaturales de viento, las fuentes mágicas de iluminación pueden
+.disiparse o contrarrestarse, y las trampas mágicas pueden originar áreas
+de oscuridad impenetrable.
+Muchas veces, algunos personajes y monstruos pueden ser capaces de
+ver, mientras que otros están cegados. Con respecto a los siguientes pun-
+¿tos, un ser cegado es uno que, sencillamente, no puede ver en la oscuri-
+¿dad que le rodea.
+¡ —Las criaturas cegadas por la oscuridad pierden sus aptitudes para.cau-
+¡sar daño adicional gracias a la precisión (por ejemplo, un ataque furtivo o
+el enemigo predilecto de un explorador).
+Las criaturas cegadas se mueven torpemente y emplean 2 casillas de
+movimiento por cada una movida (el doble del coste habitual). Además,
+no pueden correr ni cargar.
+Todos los oponentes cuentan con una ocultación total frente a una
+criatura cegada, lo cual hace que tenga un 50% de posibilidades de fallar
+j en combate. Para atacar la casilla correcta, una criatura cegada tiene que
+¡descubrir primero dónde está situado su enemigo, perossi lanza un ataque
+¡sin saber la situación de éste, el ataque se dirigirá contra una casilla al azar
+¿dentro de su alcance. En el caso de los ataques a distancia o los conjuros
+¡empleados contra un oponente cuya localización se desconoce, haz una
+¡tirada para determinar hacia qué casilla adyacente está orientada la cria-
+¿tura cegada y su ataque se dirigirá contra el objetivo más próximo que ha-
+| ya en esa dirección. —
+Una criatura cegada pierde su ajuste por Destreza.a la CA y también
+sufre un penalizador de —2 en ésta.
+Un ser cegado sufre un penalizador de —4 en las pruebas de Buscar y
+en casi todas las pruebas de habilidad basadas en Fuerza y Destreza, incluyendo todas las que cuenten con penalizadores por armadura. Una.
+criatura cegada por la oscuridad falla automáticamente cualquier prueba.
+de habilidad que dependa de la vista.
+Las criaturas cegadas por la oscuridad no pueden emplear ataques de
+mirada y, a su vez, son inmunes a ellos,
+j Un ser cegado por la oscuridad puede realizar una prueba de Escuchar cada asalto como acción gratuita, para detectar a sus enemigos (la CD es
+igual a la prueba de Moverse sigilosamente de los oponentes). Si logra su-
+¿perarla, un personaje cegado puede escuchar a una criatura que no sea ca-
+| paz de ver “por ahí, en algún lugar”. Es casi imposible discernir con exac-
+¡titud la localización de una criatura que no puede verse. Una prueba de
+| Escuchar que supere la CD en 20, revelará la casilla en la que se encuentra el oponente que no se puede ver (pero éste seguirá disfrutando de una
+| ocultación total frente a la criatura cegada).
+0 Un ser cegado puede buscar a tientas a su alrededor para descubrir
+criaturas que no ve. Un personaje puede llevar a cabo un ataque de toque
+con sus manos o un arma en dos casillas adyacentes, empleando una acción estándar. Si un objetivo que no puede ser visto se encuentra en la casilla designada, hay un 50% de posibilidades de que el ataque de toque falle. Si tiene éxito, el personaje que estaba buscando a tientas no causa
+¿daño, pero habrá dado con la localización actual de la criatura que no se
+¿ve (si ésta se desplaza, su localización volverá a ser desconocida).
+| Si una criatura cegada recibe un golpe de un enemigo que no se ve,
+/ | tendrá clara la localización de su atacante (hasta que éste se mueva, claro
+L está). La única excepción es cuando la criatura que no puede verse tiene
+un alcance superior a S' (en cuyo caso, el personaje cegado conocerá la zona en que se encuentra su oponente, pero no habrá dado con su localización exacta) o realiza un ataque a distancia (en cuyo caso, el personaje cegado sabrá la dirección general en que se encuentra el enemigo, pero no,
+la zona). |
+Un ser con la aptitud de olfato descubre automáticamente la posición |
+de las criaturas que no pueda ver y que estén a menos de $' de él,
+PELIGROS DE LAS AGUAS
+¡Históricamente, las aguas han sido una de las más importantes vías de
+transporte y comunicación entre los países. Por otro lado, los viajeros a pie
+| van a encontrarse con que los lagos, ríos y torrentes bloquean a menudo el ,
+¿recorrido por las tierras agrestes. Y lo que es más, las corrientes subterrá- ,
+'neas, cisternas, alcantarillas y fosos son parte del entorno de un dungeon.
+El agua presenta a los aventureros cinco problemas principales. Primero, actúa como obstáculo que bloquea sus movimientos. Segundo, los
+personajes en el agua se enfrentan al peligro de ahogarse y de perder el ,
+equipo. Tercero, un personaje atrapado por corrientes rápidas puede ser |
+apartado del grupo y acabar malherido o muerto a causa de rápidos y cas-
+¿cadas. Cuarto, las aguas realmente profundas causan daño debido a la
+| ¿enorme presión que ejercen. Finalmente, las aguas muy frías pueden cau-
+L ¿sar hipotermia en el personaje. ¿
+Las habilidades más frecuentes a la hora de tratar con las aguas son Nadar y Oficio (marinero). Por desgracia, no todos los personajes que entran
+en contacto con el agua disponen de ellas. ;
+Cualquier personaje puede yadear aguas tranquilas que no le cubran la
+cabeza: no hace falta hacer pruebas (de aquí la importancia de los vados).
+Igualmente, nadar en aguas tranquilas sólo requiere una prueba de Nadar
+de CD 10, Los nadadores entrenados pueden elegir 10, pero recuerda que
+la armadura o las cargas muy pesadas aumentan mucho la dificultad a la:
+¡hora de nadar (consulta la descripción de la habilidad de Nadar en el Ma-;
+nual del jugador). |
+Por el contrario, las aguas rápidas son mucho más peligrosas. Sise con-,
+sigue superar una prueba de Nadar o de Fuerza de CD 15, se sufren 1d3 ,
+puntos de daño no letal por asalto (1dé puntos de daño letal si se pasa so- 1
+bre rocas y cascadas). Si se falla la prueba, el personaje debe realizar otra,
+durante ese mismo asalto para evitar hundirse.
+Las aguas muy profundas no sólo son negras, sin luz alguna, y. presentan una gran amenaza a la navegación, sino que además causan 1d6
+puntos de daño por la presión del agua por cada 100' que el personaje se
+halle bajo la superficie. Un TS contra Fortaleza (CD 15, +1 por cada prueba realizada) significa que el personaje sumergido no recibe daño en ese
+minuto.
+Las aguas muy frías causan 1d6 puntos de daño no letal a causa de la hipotermia, por cada minuto que se esté expuesto.
+Ahogarse
+Cualquier personaje puede aguantar la respiración bajo el agua un número de asaltos equivalente a dos veces su puntuación de Constitución. Tras
+este período, el personaje debe superar una prueba de Constitución de
+CD 10 cada asalto y así seguir aguantando la respiración. Cada asalto la
+CD aumenta en 1.
+Cuando el personaje finalmente falla, comienza a ahogarse. Durante el
+primer asalto queda inconsciente (0 pg). En el siguiente asalto baja a 1
+pg (está moribundo). En el tercer asalto, se ahoga.
+Es posible ahogarse en otras sustancias distintas del agua, como arena,
+arenas movedizas, arena de reloj y silos llenos de grano.
+PELIGROS DEL CALOR
+El tórrido sol del desierto es un enemigo tan mortífero como una tribu ;
+hostil de orcos. La exposición prolongada a temperaturas muy altas pue- |
+de debilitar rápidamente a un personaje, y la insolación puede resultar y
+mortal, 4
+El calor causa daño no letal que sólo puede ser recuperado si el perso-.
+naje consigue “enfriarse” (llegando a una sombra, sobreviviendo hasta la |
+¿noche, zambulléndose en el agua, lanzando sobre sí soportar los elementos, ;
+¿etc.). Si queda inconsciente a consecuencia de la acumulación de daño no
+letal, el personaje comienza a sufrir daño letal a ese mismo ritmo.
+Un personaje en condiciones de mucho calor (por encima de los 90” F
+[32* C]) debe superar una salvación de Fortaleza cada hora (CD 15, +1 por

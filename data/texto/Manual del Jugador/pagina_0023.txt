@@ -1,0 +1,86 @@
+tor aleatorio (el resultado que se obtenga eo tn 20), 40 pmeno corres
+pondiente a Lis aptitudes innatas del personaje (el modificador de carne
+teristica) y an bonificador que represente 94 experiencia y entrengrmiénto, Pues bien, este último fictor dependerá, directa o indirectamente, de
+la clase vel nivel del personide, En la tabla 3-1: sulvación base y Hire ba-!
+s valores correspondientes al mo-,
+se (yera continuación), encontrar:
+dificador quese aplica y las salvaciones base y al atraque base 4
+Salvación base: los. dos númezos que aparecen enesta columna dela
+tabla 3-1 se aplican a dos TS. El personaje utltará el primer bonificador
+bueno) o.el segundo (malo dependiendo de suclase y del TS que esté io
+rentado, Por ejemplo, los guerreros obtienen el bonificador menor en |
+Uos.tiros de Reflejos y Voluntad y el mayor en dos.de Fortaleza, mientras
+que los picaros utilizan el menor pará Fortaleza y Voluntad y el mayor pam Reflejos. Los monjes s0n ijgtaal de buenos en los tres tipos de 15 Con
+salta la descripción de las: clases para averiguar qué bonificador se aplica
+a cada categoria desalvación. Cuando un personaje posee más de una cla.
+¿se consulta Personajes multiclase en la pág. 59, les salvaciones bas
+¡mespondiéntes a sus distintas clases se consideran acumulativas, |
+| Ataque base: en las tiradas de ntaque, aplica el bonificador de la. co-,
+uma apropiada de la tabla 9-4 de acuerdo con la clase a Li que perre- |
+nescai el personaje. El que un personaje utilice el peimer ataque base |
+(bueno), el segundo (regalen, o el tercero malo) depende de su clase: Los
+bitbaros, guerreros, exploradores y paladines tienen un buen ataque ba
+se, pot lo que urillzan la primera columna de ataque base; los clérigos.
+druidas, monjes y picaros tenen Un attque base regular, por ló que utili
+zan la ségunda columna: y los hechiceros y magos tienen un ataque base
+malo, por lo que emplean do tercera columoa Los oúmerosseparados por
+barras hacen referencia a ataques adicionales ados que se aplican bonif-
+|cadores teducidos 12/47/42" significa que se realizan tres toques por
+salto, aplicándose un ataque base de +L2:al primero, de 47 al segundo y
+de +2 0l tercero. Normalmente, cualquier modificador ali ciradas de ato:
+¡quese aplica a todos estos ataques del modo nortnal, pero estos bonificadores no conceden más atuques adicionales. Porejemplo, cuando Lidda,
+la picaremediara, estien el 22 nivel, tenen amque base de +1.4d urili:
+sarn armacarrojadiza, añade su bonificador de Destreza (+31, su bonth:
+cador de tamaño +1) su bonificador racial (+4), obteniendo un toral de
++6, Aunque un ataque base de «6 le permitiría realizar un ituque adicio
+nal con +4, no puede obtener ese beneficio pasando de +2a+6 pormedio;
+de sus bonificadores de característica, raclales, de tamaño, de armáo de |
+cuilquier otro tipa 5101 personaje posee más de una clase (consulta Per-4
+soñajes tiulticlase!, en la pág. 59) los valores de los ataques luse corres
+pondientes a sus distintas clases se consideran acumulativos,
+TABLA 3=l: SALVACIÓN BASE Y ATAQUE BASE
+Nivel Salvación Salvación Ateque Ataque Ataque
+de base base bask base base
+dese [buena] (mala] (bueno) [regular] [malo]
+EN ma ae +6pH +
+BENEFICIOS DEPENDIENTE:
+Además de bonificadores de ataque y de salvación, los personajes obrie-]
+¿Lhen otros beneficios al subie de nivel, que se resemen en lo tubla 3-2: 6x-
+| periencia y beneficios dependientés del nivel
+PX: esta columna de la tabla 3-2 muestra el total de puntos de experiencia necesarios parlcanzar un nivel de persnaje concreto esto es, el
+total de lu sura de todos los niveles de las clases que tenga el personaje Cal.
+¡nivel que tenga un personaje en uno clase se le denomina nivel de.clese.
+| Para cualquier personaje (incluyendo uno multiclese), los FX determinan |
+el nivel de persortaje total, no los niveles individuales de cada clase. ——,
+Rango máximo en habilidades eláseas: <l número méximo de tan:
+pos que un personaje puede tener en una habilidad clósea equivale a sunt,
+vel de personaje +3, Dichas habilidades son los que normalmente, se 250-4
+cm con una clase concreta (por ejemplo, Conocimiento de conjuros es
+Luna habilidad de la clase de mago!). y pueden consultarie en este mistmoci-
+[pirulo junto a la descripción de cala clase [para obtener más información,
+¿sobre las habilidades, consulta la tabla 42 habilidades, en la pág. 6314
+Rango máximo en habilidades transcláseas: en el caso de las habilidodes transcliseas (las que noestán asociadas con la clase de in personajes el ran]
+go mádmo equivale a Lo rmitad del que pueda alcanzarse con las cliseas Doc,
+ejemplo, un mago de 15 nivel podritener 2 rangos en Moverse siplesmerar |
+(habilidad que normalmente se asocia con los pícaros y que esti en su lista de |
+habilidades cláseas), pero no podría pesar de allí. Estos 2 2angos-en ma hahit-|
+dad transclóses le costarianaal migo 4 puntos de habilidad, los mismos queten,
+día que emplear para conseguir d ratpos en Conocimiento de conjuros. Las
+mitades derango” (12 indicadasen la abla 3210 mejoran. dc rutas de la
+«bilidad. Simplemente sepiesentan una obrención parcial del siguiente rango,
+de habilidad e indican queel personaje seestó entrenando para mejor enla.
+Dotes todos los personajes ganan uno dote en el 4" nivel y ota misil
+alcansar cado nivel divisible por tres (37,6), 9) 127, 157 y 18%, Estas dotes
+se afiaden a cualquier dore adicional derivada de lis descripciones de ele
+ses (Incluidas «u este mismo capitulo) y a la dote adicional que obtienen |
+todos hos humanos, Para obreneramás información sobre las dotes, consul,
+tel Capítulo 5 dotes.
+Incremento de caracteristicas: al alcanzar cada nivel maluplo de cuatro
+482,100, 16y 20%, un personaje sumará 1 puntoa la cometeristica cpot el
+jugador decida. Por ejemplo, un hechicevo con un Carisma inicial de 16 podrinsubirst puntuación a 170 alcanzar ela nivel Al llegaral 8, podria vob
+jeta subirse el Carisma (pasando de Cari? a 18) 000050 logar mejorar en 1
+puntostra cazacteriscica diferente, Estos incrementos 46h permanentes
+TABLA 3-2 EXPERIENCIA Y BENEFICIOS DEPENDIENTES DEL NIVEL
+Rangos.máx, Rangos máx,
+Nivel de habilidad habilidad Increm, de
+personaje PX clásea transcldsea Dotes — caract.

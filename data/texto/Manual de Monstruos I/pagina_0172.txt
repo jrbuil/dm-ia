@@ -1,0 +1,103 @@
+¿Ésta criatura tiene el cuerpo de una marsopa o.una pequeña ballena, con
+una cabeza leonina y patas delanteras terminadas en garras. Una crin de pelo
+ssedoso va desde lo alto de su cabeza a lo largo de todo su lomo hasta el final de
+su cola en forma de media luna.
+-Elleón marino es un temible depredador marino (NdC: ojo, esta criatura se
+¿llamaba “sea lion” en la 3.0 y se ha cambiado a “sea cat” en la 3.5 por motivos poco
+rs, Comentado con WotC, nos autorizaron a mantener la traducción original de
+“león marino”).
+Los leones marinos habitan en aguas costeras poco profundas, construdo sus guaridas en cuevas submarinas o en restos de barcos. Cazan peces,
+iferos acuáticos, pájaros marinos y todo lo que puedan atrapar y matar.
+El león marino es agresivamente territorial, y ataca a toda criatura que
+entre en su dominio, sin importar qué tamaño tenga. Su principal enemigo
+esel tiburón, al que persigue con ahínco. A veces, se agrupa temporalmente
+en manadas sedentarias como las de los grandes felinos para tratar con intru-
+¡sos particularmente peligrosos o resistentes. La estructura de una manada
+¡sedentaria normal se parece mucho a la de los leones terrestres.
+Un león marino típico mide 12 de largo y pesa 800 lb.
+COMBATE
+El león marino ataca nada más ver a su víctima, ya sea para conseguir
+comida o para defender su territorio, y utiliza tanto ambas garras como
+los dientes para agarrar y rasgar a su presa. Estas criaturas hacen gala de
+un valor tremendo, siempre luchando hasta la muerte, incluso contra ene-
+_migos varias veces mayores que ellas. Las parejas y manadas sedentarias
+de leones marinos atacan de forma coordinada, intentando agotar a su
+E hasta que uno de ellos pueden acabar con él.
+Contener la respiración (Ex): un león marino puede contener su
+respiración durante una cantidad de asaltos igual a 6 x su puntuación de
+¡Constitución ante de que corra el riesgo de ahogarse.
+Hombre¿jabalí, forma humana Hombr
+Humanoide Mediano Human
+(cambiaformas, humano) (cambia
+Iniciativa: +0 +0
+Velocidad: 20' en cota de escamas (4 casillas); 40 (8 cs
+velocidad base 30
+escudo pesado), toque 10, desprevenido 18  despreve
+Ataque base/Presa: +3/+4 +3/+6
+Ataque: gran hacha +4 c/c (1d8+1/x3) 0 cornada
+jabalina +3 a distancia (1d6+1)
+Ataque completo: gran hacha +4 c/c (1d8+1/x3) o cornada
+jabalina +3 a distancia (1d6+1)
+Espacio/Alcance: s/5 s/5
+Ataques especiales:  — maldició
+¡Cualidades especiales: empatía con los jabalíes, forma alternativa, empatía
+olfato, visión en la penumbra forma al,
+/ visión en
+Salvaciones: Fort +6, Ref +3, Vol +3 Fort +9,
+Características: Fue 13, Des 11, Con 12, Fue 17, I
+Habilidades: Avistar +4, Escuchar +5, Intimidar +3, Avistar 4
+Trato con animales +3 Trato co
+Dotes: Alerta*, Ataque poderoso, Dureza, (igual qu
+Embestida mejorada, Voluntad de hierro*
+Entorno: bosques templados bosques
+Organización: solitario, pareja, cepa (3-4) o comitiva (igual qu
+(2-4 más 1-4 jabalíes)
+Valor de desafío: 4 4
+Tesoro: estándar estándar
+Alineamiento: neutral (siempre) neutral (
+Avance: según clase de personaje según cl:
+Ajuste de nivel: +3 +3
+Rasgadura (Ex): cuando un león marino acierta con ambos ataques de
+garra, se pega al cuerpo de su oponente y le rasga la carne, infligiendo de
+forma automática 2d6+ 6 puntos de daño adicionales.
+Habilidades: un león marino posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si
+está distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en una línea recta.
+Los licántropos son humanoides o gigantes que pueden transformarse en animales. En su forma natural, un licántropo se parece a sus semejantes, aunque
+los licántropos nacidos o los que llevan mucho tiempo infectados tienden a
+poseer o adquirir rasgos que recuerdan a su forma animal, como un pelo grueso
+e hirsuto, tener dientes puntiagudos o dedos largos y fuertes, En forma animal,
+los licántropos parecerán versiones poderosas de los animales normales; sin
+embargo, al ser examinados de cerca, sus ojos mostrarán un débil destello de
+inteligencia antinatural y, a menudo, brillarán con luz rojiza en la oscuridad.
+Los licántropos malignos suelen ocultarse entre la gente normal,
+saliendo de noche en forma animal, especialmente durante la luna llena, y
+sembrando a su paso el terror y el derramamiento de sangre. Los licántropos
+buenos tienden a ser individuos solitarios, que no se sienten cómodos entre
+grandes cantidades de gente. Con frecuencia viven a solas en las tierras salvajes, lejos de pueblos y ciudades.
+La licantropía puede extenderse como una enfermedad, Algunas veces
+un licántropo comienza a vivir como un humanoide o gigante normal
+que con posterioridad contrae la licantropía después de ser herido por un
+licántropo. A estas criaturas se las conoce como licántropos infectados. A los
+otros licántropos, que nacieron siendo así, se les conoce como licántropos
+nacidos.
+e-jabalí, forma de jabalí Hombre-jabalí, forma híbrida
+oide Mediano Humanoide Mediano
+formas, humano) (cambiaformas, humano)
+sillas) 30' (6 casillas)
+rural), toque 10, 18 (+8 natural), toque 10,
+nido 18 desprevenido 18
+1 de la licantropía maldición de la licantropía
+con los jabalíes, ferocidad, empatía con los jabalíes, ferocidad, forma
+ernativa, olfato, RD 10/plateada, — alternativa, olfato, RD 10/plateada, visión
+la penumbra en la penumbra
+4, Escuchar +5, Intimidar +3, Avistar +4, Escuchar +5, Intimidar +3,
+1 animales +3 Trato con animales +3
+e en forma humana) (igual que en forma humana)
+templados bosques templados
+e en forma humana) (igual que en forma humana)
+estándar
+siempre) neutral (siempre)
+se de personaje según clase de personaje

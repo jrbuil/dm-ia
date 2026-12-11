@@ -1,0 +1,88 @@
+Oportunismo (Ex): una vez por asalto, un ejecutor de
+la canción nocturna de 6? nivel o superior puede realizar
+un ataque de oportunidad contra un oponente al que otro
+personaje acaba de infligir daño cuerpo a cuerpo. Consulta
+el rasgo de clase pícaro, pág. 58 del Manual del jugador.
+Evasión mejorada (Ex): de verse sometido a un ataque que
+normalmente permite un TS de Reflejos para medio daño,
+un ejecutor de la canción nocturna de 8" nivel o superior no
+sufre ninguno si realiza la salvación con éxito, y tan sólo la
+mitad si lo falla.
+EJEMPLO DE EJECUTOR
+DE LA CANCIÓN NOCTURNA
+Karsta Puñolargo: semiorca Mnj 7/Ecn 3; VD 10; humanoide Mediano (orco); DG 10d8+20; pg 68; Inic+6; Vel 50; CA
+18, toque 15, desprevenida 16; Atq base +8; Pre +12; Atq +13
+impacto ki (magia), ataque furtivo +1d6; CE bonificador a la
+CA, caída ralentizada 30) entrenamiento de agilidad, evasión,
+habilidades en equipo, mente en calma, plenitud corporal 14
+pg/día, pureza corporal, rasgos de semiorco, trabajo en equipo,
+visión en la oscuridad 60” AL LN; TS Fort +9, Ref +11; Vol
+Habilidades y dotes: Avistar +14, Esconderse +15, Moverse
+sigilosamente +15, Saltar +12; Derribo mejorado”, Desviar
+flechas”, Esquiva, Iniciativa mejorada, Movilidad, Puñetazo
+aturdidor”, Soltura con un arma (impacto sin arma).
+Idiomas: común, orco.
+Ataque furtivo (Ex): Karsta inflige 1d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+no son vulnerables a éste. Karsta puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Caída ralentizada (Ex): Karsta puede valerse de un muro
+próximo para ralentizar su caída. Sufre daño como si ésta
+tuviera 30' menos de los que tiene en realidad.
+Entrenamiento de agilidad (Ex): el penalizador de
+armadura que Karsta sufre por armadura ligera se reduce en
+2 (hasta un mínimo de 0)
+Evasión (Ex): de verse sometida a un ataque que normalmente permite un TS de Reflejos para medio daño, Karsta
+no sufre ninguno si realiza la salvación con éxito.
+Habilidades en equipo (Ex): todos los aliados que se
+encuentren a 30' o menos de Karsta ganan un bonificador
+de capacidad de +2 a las pruebas de Avistar, Equilibrio,
+Escapismo, Esconderse, Escuchar, Moverse sigilosamentey
+Trepar. Para obtenerlo, los aliados deben poder verla.
+Mente en calma (Ex): Karsta obtiene un bonificador de
++2 alos TS contra conjuros y efectos de la escuela de encantamiento.
+Pureza corporal (Ex): Karsta es inmune a todas ls
+enfermedades normales. Las mágicas y las sobrenaturales
+sin embargo, continúan afectándola.
+Rasgos de semiorco: para todos los efectos relacionados
+con la raza, se considera que un semiorco es un orco.
+Trabajo en equipo (Ex): Karsta obtiene un bonificador
+de circunstancia de +20 a las pruebas de Escuchar y Avistar
+para oír y ver a sus aliados.
+Posesiones: amuleto de armadura natural +1, brazales de armadura +3, anillo de protección +1, capa de resistencia +1, elixir de
+furtividad, elixir de esconderse, elixir de visión, 2 pociones de curar
+heridas moderadas.
+EJEMPLAR (Ev)
+Un ejemplar es alguien que cree que la mayoría de individuos
+y criaturas poseen una fuente de talento y capacidad por
+explotar y que el multiverso sería un lugar mejor si todos
+ellos intentaran alcanzar su potencial. A su juicio, la mejor
+manera de alentar este comportamiento en otros es ejemplificándolo él mismo. Por ello, concentra su energía en mejorar
+las habilidades que posee hasta que es capaz de ejecutarlas
+con fluidez, gracia y maña. Cree que incluso la acción más
+simple (como trepar a un árbol o fabricar una silla) puede ser
+llevada a cabo con tanta habilidad y talento que impresione
+y estimule un deseo de mejorarse a uno mismo. Cualquiera
+que sea el campo en el que un ejemplar concreto destaque, ya
+sea caminar por la cuerda floja, descifrar idiomas olvidados
+o recordar los nombres de cada señor infernal del Abismo,
+lo realiza con pasión y regocijo.
+Los bardos son los personajes con más inclinación a convertirse en ejemplares, aunque magos, pícaros, exploradores
+y druidas a veces también escogen esta senda. En todas estas
+clases hay un buen número de gente que cree que sus actos
+pueden ser considerados arte y que, como la mayoría de los
+artistas, desea inspirar a otros con sus aptitudes. Muy de
+cuando en cuando, clérigos, paladines y monjes también escogen esta clase de prestigio, si bien su dedicación a fomentar
+una filosofía o un poder superior a veces entra en conflicto con
+la creencia del ejemplar de que la mejor manera de inspirar
+a otros es Simplemente ser un buen modelo a imitar.
+Los PN]s ejemplares son a menudo personajes excéntricos
+que viajan por el multiverso, deteniéndose en los lugares que
+despiertan su interés. Algunos pueden ser nobles o miem:
+bros de familias adineradas de mercaderes que utilizan su
+reputación para abrirse puertas en las cortes de individuos

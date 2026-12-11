@@ -1,0 +1,118 @@
+carácter permanente), crear comida y agua, crear vino (como crear agua, pero
+obteniendo vino), imagen persistente (CD 17) y muro de viento. Una vez al día,
+eldjinni puede adoptar forma gaseosa (como el conjuro) durante 1 hora como
+“máximo. Estas aptitudes son como los conjuros lanzados por un lanzador de
+'20*nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Maestría del aire (Ex): las criaturas capaces de moverse por el aire
+'sufren un penalizador -1 a sus tiradas de ataque y daño contra un djinni.
+orbellino (Sb): el djinni puede transformarse en un torbellino una
+'vez cada 10 minutos, y permanecer en esa forma hasta 7 asaltos. En esta
+forma, el djinni puede moverse a su velocidad voladora por el aire o por
+tencima de una superficie.
+|El torbellino mide 5' de ancho en la base
+:y30' en la cúspide y hasta 50' de altura. La
+criatura controla la altura exact:
+que deberá ser de 10' como,
+mí ni mo.
+El movimiento del djinni
+¡mientras esté en forma de
+torbellino no provoca ataques
+1d e oportunidad, incluso si el
+'djinni entra en el espacio que
+ocupa otra criatura. Una criatura puede
+verse atrapada por el torbellino si lo toca o *
+entra en él, o si el djinnise mueve al espa-
+¿cio que ocupa la criatura o lo atraviesa.
+Las criaturas cuyo
+año sea
+más categorías
+atrapadas por el torbeino y ser arrastradas por éste.
+criatura afectada debe tener a
+éxito en una salvación de Refle= h
+(CD 20) cuando entre en
+“contacto con el torbellino
+o sufriráadó puntos de A
+daño. Además, deberá”
+tener éxito en una E
+segunda salvación
+de Reflejos (CD
+20) o será arrastrada y
+quedará atrapada en
+los fuertes vientos,
+sufriendo de forma
+automática 1d8
+puntos de daño cada
+alto. Las criaturas
+afectadas podrán realizar
+na salvación de Reflejos
+CD 20) por asalto para escapar del
+torbellino; seguirán sufriendo el
+«daño ese asalto, pero lograrán escapar
+si tienen éxito en la salvación. La CD de
+la salvación utiliza. el bonificador de Fuerza e
+incluye un ajuste racial de +3. .
+Las criaturas atrapadas en el torbellino no 7
+podrán moverse, excepto para ir allá donde el djinni et
+pls lleve o para escapar del torbellino, Por lo demás, las criaas atrapadas en el torbellino podrán actuar normalmente, pero deberán
+lefectuar una prueba de Concentración (CD 15 + nivel de conjuro) para
+anzar un conjuro. Las criaturas atrapadas en el torbellino sufren un
+penalizador —4 a la Destreza y un penalizador 2 a las tiradas de ataque.
+djinni solamente puede tener atrapadas dentro del torbellino tantas
+criaturas a la yez como puedan caber en el volumen del torbellino.
+El djinni puede expulsar cuando desee a las criaturas que transporte,
+depositándolas allá donde se encuentre el torbellino.
+Si la base del torbellino toca el fondo, creará una nube arremolinada de
+escombros. La nube estará centrada en el elemental y tendrá un diámetro
+igual a la mitad de la altura del torbellino. Este efecto oscurecerá toda visión
+más allá de 5, incluyendo la visión en la oscuridad. Las criaturas situadas a 5' de
+distancia dispondrán de ocultación, y las que se encuentren más allá poseerán
+ocultación total. Para poder lanzar un conjuro, los atrapados en la nube deberán tener éxito en una prueba de Concentración (CD 15 + nivel de conjuro).
+Un djinni en forma de torbellino no puede efectuar ataques de golpetazo, y no amenaza el área a su alrededor.
+Nobles de los djinn
+y Algunos djinn (un 1% del total) son
+“nobles”, y pueden conceder tres deseos a
+cualquier criatura que logre capturarlos (y no sea otro genio). Estos nobles
+no llevan a cabo ningún otro servicio
+y, al conceder el tercer deseo, quedan
+libres de la servidumbre. Los nobles
+de los djinn son tan fuertes
+como los ifrit (consulta
+a continuación) y
+poseen 10 DG.
+TERITI
+Ajeno
+Grande
+(extraplanario, fuego)
+Dados de golpe:
+Iniciativa: +7
+Velocidad: 20' (4 casillas),
+Ifriti  VL40 (perfecta)
+Des, +6 natural), toque 12,
+desprevenido 15
+Ataque base/
+Ataque: golpetazo
+más 1dó fuego)
+Ataque
+completo: 2
+golpetazos +15
+fuego)
+1% Espacio/
+Í Alcance:
+Ataques
+y especiales:
+p HA aptitudes
+sortilegas, calor,
+cambiar de tamaño
+Cualidades especiales:
+desplazamiento de plano,
+inmunidad al fuego, telepatía hasta
+100, visión en la oscuridad hasta 60', vulnerabilidad al frío
+Salvaciones: Fort +9, Ref +10, Vol +9
+Características: Fue 23, Des 17, Con 14, Int 12, Sab 15, Car 15
+Habilidades: Artesanía (una cualquiera) +14, Averiguar intenciones
++15, Avistar +15, Concentración +15, Conocimiento de conjuros +14,
+Diplomacia +6, Disfrazarse +2 (+4 a actuar), Engañar +15, Escuchar
++15, Intimidar +17, Moverse sigilosamente +16
+Dotes: Apresurar aptitud sortílega (rayo abrasador), Conjurar en
+combate, Esquiva, Iniciativa mejorada”, Reflejos de combate
+Entorno: plano Elemental del fuego

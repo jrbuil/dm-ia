@@ -1,0 +1,111 @@
+COMBATE
+Los alip son incapaces de causar daño físico, aunque no parecen saberlo, y
+siguen golpeando a sus enemigos aunque no les inflijan heridas,
+Balbuceo (Sb): el alip murmura y gimorea constantemente, creando un
+efecto hipnótico. Toda criatura cuerda que se encuentre a 60' o menos del
+alip debe tener éxito en una salvación de Voluntad (CD 16) o será afectada
+durante 2d4 asaltos como si le hubieran lanzado un conjuro de hipnotismo,
+Se trata de una compulsión sónica y enajenadora, Los oponentes que logren
+salvarse no podrán volver a ser afectados durante un día por el balbuceo de
+ese mismo alip. La CD de la salvación utiliza el bonificador de Carisma.
+Consunción de Sabiduría (Sb): un alip inflige 1d4 puntos de consunción de Sabiduría cada vez que golpea con su ataque de toque incorporal. Por cada uno de esos ataques que tenga éxito, obtendrá 5 puntos de
+golpe temporales.
+Locura (Sb): todo el que dirija un control mental, una detección mental
+o capacidad telepática contra el alip, entrará directamente en contacto con
+su mente torturada y sufrirá un daño de 1d4 puntos de Sabiduría.
+Los ángeles son una raza de los celestiales, seres que viven en los planos Exteriores de alineamiento bueno. Los celestiales están completamente envueltos
+en bondad: cada fibra de sus cuerpos y almas está bañada en ella. Son los enemigos naturales de demonios y diablos (las criaturas de los planos Infernales).
+Los ángeles pueden ser de cualquier alineamiento bueno. Los ángeles
+legales buenos proceden del plano de Celestia, los neutrales buenos del
+plano del Elíseo o de las Tierras salvajes de las bestias, y los caóticos buenos
+del plano de Arbórea. Independientemente de su alineamiento, los ángeles
+nunca mienten, engañan o roban. Se comportan de una forma impecablemente honrada en todos sus asuntos y a menudo demuestran ser los más
+diplomáticos y dignos de confianza de todos los celestiales,
+Todos los ángeles son bendecidos con presencias agradables, aunque su
+apariencia real varia enormemente.
+Estas criaturas hablan celestial, infernal y dracónico, aunque pueden
+hablar con casi cualquier criatura gracias a su don de lenguas.
+COMBATE
+Aunque son buenos y honorables, los ángeles no dudan en respaldar
+sus argumentos con sus armas y demás poderes cuando es necesario.
+Pese a que no se deleitan en el combate, no vacilan en presentar batalla
+al enemigo. En combate, la mayoría de los ángeles utilizan al máximo su
+movilidad y su capacidad de atacar a distancia.
+Rasgos de ángel: un ángel posee los siguientes rasgos (salvo que se
+diga lo contrario en la ficha de una criatura).
+— Aura protectora (Sb): esta aptitud proporciona un bonificador de
+desvío +4 a la CA y un bonificador de resistencia +4 a los TS a cualquiera
+que esté hasta 20' del ángel, contra los ataques realizados o efectos creados
+por criaturas malignas. Por lo demás, esto actúa como un círculo mágico
+contra el mal y un globo menor de invulnerabilidad, ambos de 20' de radio lanzados por un lanzador de conjuros de nivel equivalente a los DG del ángel.
+El aura puede ser disipada, pero el ángel podrá volver a crearla durante
+su siguiente turno como acción gratuita (los beneficios defensivos del
+círculo no están incluidos en el bloque de estadísticas del ángel).
+—Bonificador racial +4 a las salvaciones contra venenos.
+—Don de lenguas (Sb): todos los ángeles pueden hablar con cualquier criatura que tenga un idioma como si usaran el conjuro don de lenguas (nivel de
+lanzador equivalente a los DG del ángel). Esta aptitud siempre está activa.
+— Inmunidad al ácido, frío y petrificación,
+—Resistencia a la electricidad 10 y al fuego 10.
+—Visión en la oscuridad hasta 60' y visión en la penumbra,
+ÁNGEL, DEVA ASTRAL
+Ajeno Mediano (ángel, bueno, extraplanario)
+Iniciativa: +8
+Velocidad: 50' (10 casillas), VÍ 100' (buena)
+CA: 29 (+4 Des, +15 natural), toque 14, desprevenido 25
+Ataque base/Presa: +12/+18 |
+Ataque: maza pesada +3 disruptora +21 c/c (1d8+12 más aturdimiento) o |
+Ataque completo: maza pesada +3 disruptora +21 /+16/+11 c/c (1d8+12
+más aturdimiento) o golpetazo +18 c/c (1d8+9)
+Espacio/Alcance: 5/5
+Ataques especiales: aturdimiento, aptitudes sortílegas
+Cualidades especiales: aura protectora, don de lenguas, esquiva
+asombrosa, inmunidad al ácido, frío y petrificación, RD 10/maligno, ..
+RC 30, resistencia a la electricidad 10 y al fuego 10, visión en la
+oscuridad 60, visión en la penumbra.
+Salvaciones: Fort +14 (+18 contra veneno), Ref +12, Vol +12
+Características: Fue 22, Des 18, Con 18, Int 18, Sab 18, Car 20
+Habilidades: Averiguar intenciones +1 9, Avistar +23, Concentración
++19, Diplomacia +22, Escapismo +19, Esconderse +19, Escuchar +23,
+Intimidar +20, Moverse sigilosamente +19, Saber o Artesanía (tres
+cualesquiera) +19, Uso de cuerdas +4 (+6 con ataduras)
+Dotes: Alerta, Gran fortaleza, Hendedura, Iniciativa mejorada
+Entorno: cualquier plano de alineamiento bueno
+Organización: solitario, pareja o avanzadilla (3-5) ñ
+Valor de desafío: 14
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: bueno (siempre; cualquiera)
+Avance: 13-18 DG (Mediana); 19-36 DG (Grande)
+Ajuste de nivel: +8
+Una bella criatura de apariencia humana, muy alta, con largas alas emplumadas y un cuerpo sumamente ágil y flexible, que brilla con un poder interior que
+hace que sea dificil mirar directamente a la criatura.
+Las devas astrales vigilan a las criaturas inferiores de alineamiento bueno y.
+las ayudan en todo lo que pueden. Concretamente, tutelan a quienes viajan
+por los planos y a las criaturas poderosas que luchan por causas justas.
+Una deva astral mide cerca de 7 1/2' de alto y pesa unas 250 lb. 1]
+Combate y
+Las devas astrales no temen enzarzarse en combate Cuerpo a cuerpo, y 7
+disfrutan enormemente aplastando a sus enemigos malignos con sus y
+poderosas mazas pesadas disruptoras +3. y
+Las armas naturales de una deva astral, así como cualquier arma que /
+pueda blandir, se consideran como de alineamiento bueno en lo referente
+asobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: aura sagrada (CD 23), auxilio divino, |
+castigo divino (CD 19), desplazamiento de plano (CD22), detectar el mal, disceynir mentiras (CD 19), disipar el mal (CD 20), disipar magia, invisibilidad (sólo
+a sí mismo), llama continua, palabra sagrada (CD 22), polimorfarse, quitar el
+miedo (CD 16), quitar enfermedad (CD 18) y quitar maldición (CD 18); 7/día: .
+curar heridas leves (CD 16) y ver lo invisible; 1/día: barrera de cuchillas (CD 21)
+y sanar (CD 21). El nivel efectivo de lanzador es de 120 nivel. La CD de la
+salvación utiliza el bonificador de Carisma.
+Aturdimiento (Sb): si una deva astral golpea a un enemigo con su Cc
+maza dos veces en el mismo asalto, la criatura deberá tener éxito en una
+salvación de Fortaleza (CD 15) o quedará aturdida durante 1d6 asaltos. La
+CD de la salvación utiliza el bonificador de Fuerza.
+Esquiva asombrosa (Ex): una deva astral conserva su bonificador de Destreza a la CA cuando está desprevenida, y no puede ser flanqueada excepto por
+un pícaro de al menos 162 nivel. Puede flanquear a personajes con la dote de
+Esquiva asombrosa como si fuera un pícaro de 122 nivel.
+ÁNGEL, PLANOTÁREO |
+Ajeno Grande (ángel, bueno, extraplanario)
+Iniciativa: +8
+Velocidad: 30' (6 casillas), Vl 90' (buena)
+CA: 32 (41 tamaño, +4 Des, +19 natural), toque 13, desprevenido 28
+Ataque base/Presa; +14/+25

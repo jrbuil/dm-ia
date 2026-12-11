@@ -1,0 +1,86 @@
+2-27: CONJUROS CONOCIDOS POR EL VIGILANTE
+-Conjuros conocidos—
+Siempre y cuando el vigilante tenga suficiente Carisma para
+btener un conjuro adicional de este nivel.
+EMPLO DE VIGILANTE
+y Bigums “el Acechador nocturno”: mediano Per
+[Gue 2/Vgt 5; VD 10; humanoide Pequeño; DG 3d6+3 más
+isgadacorta +1) 0+12a distancia (1d4/53, hachaarrojadiza de gran
+¿12 distancia (1d4/x3, hacha arrojadiza de gran calidad); AE
+igaral culpable 1/día, ataque furtivo +2d6; CE detectarel mal,
+sión, buscarrápido, conocimiento de las calles +2, encontrar
+rampas, esconderse rápido, hablar con los muertos 1/día, sentido
+delastrampas +1; AL LN; TS Fort+7, Ref+10; Vol +7 (+9 contra
+Habilidades y dotes: Averiguar intenciones +9, Avistar
+1, Buscar +5, Diplomacia +6, Disfrazarse +4, Engañar +9,
+"Equilibrio +6, Esconderse +16, Escuchar +6, Intimidar +14,
+mtilizar mecanismo +3, Moverse sigilosamente +10, Piruetas
+) Reunir información +14, Saber (local) +11, Saltar +14,
+epar +6; Alerta, Disparo a bocajarro, Iniciativa mejorada,
+Persuasivo, Sigiloso, Sutileza con las armas?.
+Idiomas: común, mediano; orco.
+Ataque furtivo (Ex): Beasley inflige 2d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza.
+Estedaño adicional se aplica a losataquesa distancia si el objetivo
+“se encuentra a 30' o menos. Las criaturas con ocultación, las
+¿eno tengan una anatomía reconocible y aquellas inmunes al
+añoadicional de los impactos críticos no son vulnerables a éste.
+1easley puede elegir causar daño no letal con su ataque furtivo,
+jerosólo con un arma diseñada para este propósito, como una
+'cachiporra.
+Buscarrápido (Ex): Beasley puede buscar en una zona de
+'5:5' o en un volumen de mercancías de 5' de lado como una
+“acción de movimiento, en vez de una de asalto completo.
+Castigar al culpable (Sb): una vez al día, Beasley puede
+infligir castigo a alguien al que haya visto personalmente
+cometiendo un delito en su ciudad. Suma 2a su tirada de ataque
+“cuerpo a cuerpo e inflige 5 puntos de daño adicional.
+Detectar el mal (St): Beasley puede utilizar detectar el
+mal a voluntad. Consulta el conjuro, pág. 230 del Manual del
+jugador.
+Encontrar trampas (Ex): Beasley puede encontrar,
+desarmar o desactivar trampas con una CD de 20 o superior.
+Puede utilizar la habilidad de Buscar para localizar trampas
+mágicas y la de Inutilizar mecanismo para desactivarlas
+(CD de 25 + el nivel del conjuro utilizado para crearlas). Si
+zar mecanismo supera en 10 o más la
+su resultado en Inutil
+CD de la trampa, descubre cómo desactivarla sin tener que
+dispararla o desarmarla.
+Esconderse rápido (Ex): Beasley puede utilizar Engañar
+para crear una distracción que le permite esconderse como
+una acción de movimiento, en vez de una estándar. Además,
+obtiene un bonificador de +4 a las pruebas de Engañar realizadas a este efecto.
+Evasión (Ex): de verse sometido a un ataque que normalmente permite un TS de Reflejos para medio daño, Beasley
+no sufte ninguno si realiza la salvación con éxito.
+Hablar con los muertos (St): Beasley puede utilizar hablar
+con los muertos una vez al día como un lanzador de 5*nivel.
+Conjuros de vigilante conocidos (4/3, 5 nivel de lanzador): 1%
+caída de pluma, causar miedo (CD 13), movimiento aceleradot,
+ventriloquia (CD 13); 2:: contorno borroso, invisibilidad, volar
+rápidot.
+“Nuevo conjuro descrito en el Capítulo 5.
+Posesiones: armadura de cuero tachonado +1, rodela +1, espada
+corta +1, hacha arrojadiza de gran calidad, cuerda de escalada,
+sombrero de disfraz, capa élfica, ojos de águila, botas de zancadas y
+brincos, 2 pociones de curar heridas ligeras, 2 bolsas de maraña,
+2 ahumaredas, 2 piedras de trueno, 43 ppt.
+VIRTUOSO (VeD)
+El rugir de la multitud, la aclamación de los espectadores tras
+una actuación realmente magnífica, las lluvias de regalos por
+parte de admiradoras atractivas... ¿Quién querría cambiar todo
+eso por dormir en el bosque o fisgonear en viejos dungeons
+.malolientes? El virtuoso deja a otros lo de arrastrarse por
+oscuros pasillos y medir el ingenio contra trampas mortales.
+Su lugar está en el escenario, rodeado de admiradores que le
+veneran. Afortunadamente para él, cada lugar al que acude se
+convierte en un escenario y, siempre que haya alguien a su
+alrededor a quien impresionar, es el centro de atención.
+El virtuoso típico es sociable, carismático y gregario.
+Adora estar rodeado de gente y gana amigos rápidamente con
+su encantadora forma de ser. Puede que algunos le llamen
+ególatra temperamental, sin embargo, todo el mundo se
+siente un poco mejor en su presencia. Muchos de ellos son
+músicos; otros, bailarines o actores consumados. Algunos
+eligen especializarse en formas de entretenimiento poco

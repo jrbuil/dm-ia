@@ -1,0 +1,109 @@
+vientes. Añade un bonificador de +4 a las pruebas de expulsión y al daño de expulsión del hierofante. Con esta aptitud,
+el personaje sólo podrá afectar a muertos vivientes, incluso si el hierofante es capaz de expulsar otro tipo de seres, como mediante el poder concedido de un dominio.
+Marchitar infiel (Sb): un hierofante puede usar conju-
+¿ros de energía negativa al máximo de su efecto so-
+¡bre criaturas que tengan un alineamiento distinto
+Lal suyo (consulta la tabla que viene a continua-
+¿ción para saber qué alineamientos son.
+opuestos a cada uno). Todo conjuro cuya descripción implique infligir o canalizar energía
+negativa (sortilegios de infligir, infligir heridas leves en grupo, dañar) lanzado sobre criaturas de alineamiento opuesto, actuará como si estuviera bajo los efectos de la dote Maximizar conjuro (sin
+emplear un espacio de conjuro de nivel más eleva-
+¿do). Los muertos vivientes afectados por esta aptitud
+¡se recuperarán de la cantidad maximizada de daño.
+Alineamiento Alineamiento
+del hierofante opuesto
+Legal bueno Caótico maligno
+Neutral bueno Neutral maligno
+Caótico bueno Legal maligno
+Legal neutral Caótico neutral
+Neutral Legal bueno, caótico
+| bueno, legal maligno,
+caótico maligno*
+¡¿Caótico neutral Legal neutral
+¡Legal maligno Caótico bueno
+Neutral maligno Neutral bueno
+¿Caótico maligno Legal bueno
+| Un hierofante neutral escoge uno de estos
+alineamientos para que sea el opuesto al suyo, a
+efectos de usar esta aptitud especial.
+Poder de conjuro: esta aptitud incrementa el nivel efectivo de un hierofante en 1, a efectos de calcular las variables de los conjuros que dependen del nivel (como el
+daño o el alcance) y para las pruebas de nivel de lanzador. Esta aptitud puede ser seleccionada varias
+veces, y los modificadores de nivel efectivo de
+lanzador se apilan.
+Poder de la naturaleza:
+esta aptitud, disponible
+solamente para los hierofantes con niveles de
+¡ druida, permite al personaje transferir temporalmente
+uno o más de sus poderes especiales de druida a una criatura voluntaria. La
+transferencia durará entre 24 horas y una semana (según se elija en el mo- Rasg
+mento de llevarla a cabo) y, mientras surta efecto, el hierofante no podrá usar Est
+el poder transferido. Podrá transferir cualquiera de sus aptitudes especiales (
+de druida, excepto el lanzamiento de conjuros y el compañero animal. qui:
+La aptitud de forma salvaje puede ser transferida en parte o en su tota- (
+lidad. Por ejemplo, el personaje podría transferir al receptor la capacidad esti
+de adoptar forma salvaje una vez al día y conservar los demás usos para sí con
+mismo. Si el hierofante puede adoptar la forma de animales Menudos o con
+Enormes, el receptor también podrá. bie:
+Igual que con el conjuro imbuir aptitud para los conjuros, el hierofante se- cía
+¡rá responsable ante su deidad de cualquier propósito para el que el recep- nin
+tor use las aptitudes transferidas. de «
+¿Cre:
+MAESTRO DEL SABER en]
+Los maestros del saber son lanzadores de conjuros que se centran en el co- zad
+nocimiento, y valoran el saber y los secretos por encima del oro. Descubren con
+etos que después emplean para mejorar mental, física y espiritualmente...
+personajes que no poseen, como mínimo, un nivel de mago, hechicero, |
+-Jérigo o druida ganan pocos beneficios al convertirse en maestros del |
+saber, Los paladines, exploradores y bardos po-!
+drían ganar algo de provecho, pero so-
+__pesándolo bien, sería muy pequeño.
+| En ocasiones, los maestros del saber se
+reúnen en cábalas apartadas del resto de
+la sociedad, pero es más fácil que formen,
+> parte de órdenes relacionadas. con una uni: ,
+“versidad, una biblioteca o alguna otra fuente de |
+información. Es probable que ganen dinero extraco- .
+mo sabios y tratantes de información, con el
+fin de financiar sus propias investigaciones ,
+con los beneficios. Un maestro del saber
+pueden llegar a alcanzar el estatus de sabio
+en una comunidad, o incluso el de líder, y
+emplear sus conocimientos para ayudar a los ,
+demás.
+Dado de golpe: d4.
+Maestra del saber
+Prerrequisitos 4
+Para convertirse en maestro del saber, un personaje ha de cumplir las siguientes características:
+Habilidades: Saber (dos cualesquiera) 10 rangos en cada uno. a
+z Dotes: tres dotes metamágicaso o de creación de obje-|
+Atos cualesquiera, más Soltura con una habilidad (Saber...
+[cualquier habilidad de saber individual). /
+_ Conjuros: aptitud para lanzar siete adivinacio-.
+_nes diferentes, una de las cuales debe ser de 3." ni:
+vel o mayor. Luca
+- Habilidades de clase
+Las habilidades de clase de un maestro del saber
+(y la característica clave de cada una) son: Artesanía (alquimia) (Int), Concentración (Con),
+Conocimiento de conjuros (Int), Descifrar escritura (Int), Hablar un idioma (ninguna), Interpretar (Car), Oficio (Sab), Reunir información (Car), Saber (todas las habilidades
+_—— adquiridas individualmente) (Int), Sa-
+_ nar (Sab), Tasación (Int),
+2 Trato con animales (Car) y
+Usar objeto mágico (Car).
+Consulta el capítulo 4 del Ma-
+PER nual del jugador para las descripes 00 l _ciones de las habilidades.
+Puntos de habilidad en cada nivel: 4 +
+modificador de Int,
+os de clase
+s son los rasgos de la clase de prestigio maestro del saber.
+Competencia con armas y armaduras: los maestros del saber no adren competencias con armas ni armaduras.
+lonjuros diarios/conjuros conocidos: un maestro del saber sigue
+idiando la magia tanto como su campo de investigación así que, cuando |
+sigue un nuevo nivel de maestro del saber, el personaje obtiene nuevos |
+juros diarios (y conocidos, si es el caso) de la misma forma que si hu- ,
+“a ganado un nivel en la clase de lanzador de conjuros a la cual pertene- +
+antes de convertirse en maestro del saber. No obstante, no adquirirá |
+gún otro beneficio que obtendría esa clase (no mejora sus posibilidades |
+»xpulsar o reprender muertos vivientes, ni más dotes metamágicas o de |
+ción de objetos, etc.). Básicamente, esto significa que se suma su nivel
+a clase de prestigio al nivel o niveles que posea en alguna otra clase lanora de conjuros, a fin de determinar los conjuros diarios, los conjuros
+ocidos y el nivel de lanzador,

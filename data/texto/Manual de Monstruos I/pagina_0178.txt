@@ -1,0 +1,98 @@
+Los licántropos jabalíes terribles en forma de gigante se parecen mucho a C
+gigantes de las colinas normales, aunque ligeramente más robustos, con
+un pelo más áspero, más duro y rígido.
+El licántropo jabalí terrible que te presentamos aquí está basado en un
+' gigante de las colinas y licántropo natural con las puntuaciones de característica normales de un gigante de las colinas.
+slicántropos jabalíes terribles se enfurecen con rapidez. Por regla |
+general, comienzan un combate en forma de gigante, luego cambian
+Ea forma híbrida para aprovechar la ventaja de su fuerza inmensa en
+_esaforma.
+Les gusta utilizar sus dotes de Embestida mejorada y Romper arma
+mejorado para apartar a empujones a sus enemigos y destrozar sus armas
+y escudos.
+Ferocidad (Ex): los licántropos jabalíes terribles son combatientes tan
+tenaces que continuarán luchando sin sufrir penalizaciones aun cuando |
+stén incapacitados o moribundos.
+Empatía con los jabalíes (Ex): esta criatura puede comunicarse con
+los jabalíes y jabalíes terribles y posee un bonificador racial de +4 a las
+pruebas basadas en Carisma contra jabalíes y jabalíes terribles.
+Forma alternativa (Sb): un licántropo jabalí terrible puede asumir la
+forma de un jabalí terrible o la de un híbrido bípedo.
+Maldición de la licantropía (Sb): cualquier humanoide o gigante
+¡alcanzado por un ataque de cornada de un licántropo jabalí terrible en
+¡forma animal o híbrida deberá tener éxito en una salvación de Fortaleza
+CD15) o contraerá la licantropía.
+E Gigante de las colinas-jabalí terrible, Gigante
+| forma de gigante forma de
+Gigante Grande (cambiaformas) Gigante |
+Iniciativa: A 1
+Velocidad: 30' con armadura de pieles (6 casillas); 40' (8 cas
+( velocidad base 40'
++3 armadura de pieles), toque 8, toque 8, d
+desprevenido 22
+Ataque: gran clava +21 c/c (2d8+10) o golpetazo +20 cornada +
+Ataque completo: gran clava +21/+16 c/c (2d8+10) 0 cornada +
+a distancia (2d6+7)
+Espacio/Alcance: 10/10 10/5
+Ataques especiales: — lanzarrocas maldició
+¡Cualidades especiales: — atrapar rocas, empatía con los jabalíes, empatía c
+ferocidad, forma alternativa, olfato, visión  alternativ
+: en la penumbra en la pen:
+Salvaciones: Fort +17, Ref +8, Vol +12 Fort +20,
+Características: Fue 25, Des 8, Con 19, Fue 41, D
+Habilidades: Avistar +12, Escuchar +10, Saltar +10, Avistar +
+Trepar +10 Trepar +1
+Dotes: Aguante, Alerta”, Ataque poderoso, (igual que
+Embestida mejorada, Hendedura, Romper
+arma mejorado, Soltura con un arma (gran
+clava), Voluntad de hierro*
+Entorno: colinas templadas colinas te
+Organización: solitario, pareja, cepa (3-4) o comitiva (24 (igual que
+más 14 jabalíes terribles)
+Valor de desafío: 11 11
+Tesoro: estándar estándar
+Alineamiento: neutral (siempre) neutral (
+Avance: según clase de personaje según cla:
+Ajuste de nivel: +7 +7
+'ÓMO CREAR UN LICÁNTROPO
+“Licántropo” es una plantilla que puede añadirse a cualquier criatura
+humanoide, a la que llamaremos “criatura base” a partir de ahora. La
+plantilla de licántropo puede ser heredada (para los licántropos nacidos)
+o adquirida (para los licántropos infectados). Convertirse en un licántropo
+es bastante parecido a convertirse en multiclase como un animal y adquirir los DG apropiados.
+Tipo y tamaño: el tipo de la criatura base no cambia, pero la criatura
+adquiere el subtipo “cambiaformas”. El licántropo adoptará las peculiaridades de alguna especie de animal carnívoro u omnívoro del tipo animal, al
+que llamaremos “animal base” a partir de ahora. Éste puede ser cualquier
+depredador, carroñero u omnívoro cuyo tamaño sea 1 categoría mayor o
+menor que el de la criatura base (por ejemplo, entre Pequeño y Grande para
+una criatura base de tamaño Mediano). Los licántropos también pueden
+adoptar una forma híbrida que combina los rasgos de la criatura base y el
+animal base. La forma híbrida de un licántropo tiene un tamaño igual al del
+animal base o la criatura base, el que sea más grande de los dos.
+Un licántropo utiliza tanto las estadísticas y aptitudes especiales de la criatura base y el animal base además de las que describimos a continuación.
+DG y puntos de golpe: igual a los de la criatura base más los del animal
+base. Para calcular los puntos de golpe totales, aplica los modificadores de
+Constitución de acuerdo a la puntuación que tenga el licántropo en cada
+forma. Por ejemplo, un plebeyo humano que fuera hombre-lobo con una
+puntuación de Constitución de 11 como humano y una Constitución de
+15 como lobo tendría 1d4 más 2d8+4 puntos de golpe.
+Velocidad: la misma de la criatura base o del animal base, dependiendo
+de la forma que esté utilizando el licántropo. Los híbridos utilizan la de la
+criatura base.
+de las colinas-jabalí terrible, Gigante de las colinasjabalí terrible,
+jabalí terrible forma híbrida
+Grande (cambiaformas) Gigante Grande (cambiaformas)
+llas) 40' (8 casillas)
+esprevenido 16 toque 8, desprevenido 19
+n de la licantropía maldición de la licantropía
+on los jabalíes, ferocidad, forma empatía con los jabalíes, ferocidad, forma
+a, olfato, RD 10/plateada, visión — alternativa, olfato, RD 10/plateada, visión
+imbra en la penumbra
+12, Escuchar +10, Saltar +22, Avistar +12, Escuchar +10, Saltar +22,
+8 Trepar +18
+-en forma de gigante) (igual que en forma de gigante)
+-mpladas colinas templadas
+en forma de gigante) (igual que en forma de gigante)
+estándar
+iempre) neutral (siempre)
+se de personaje según clase de personaje

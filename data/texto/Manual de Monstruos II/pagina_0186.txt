@@ -1,0 +1,91 @@
+hombros. De sus escamas sale constantemente humo y sus ojos, de un
+amarillo intenso, parecen arder. Las escamas del monstruo cambian de
+color, hasta dar el aspecto de lava líquida flotante, y apestan a azufre.
+Las sierpes fuegoinfernales se atrincheran en la política regional,
+gracias a su saber, riqueza y aptitudes persuasivas, para hacer prosperar sus espantosos planes. La sierpe tipica no limita sus acciones a un
+solo reino, normalmente tiene una identidad diferente en cada reino
+que visita. Le cuesta lo indecible ocultar su forma dracónica, asi que
+normalmente adopta la forma de un tiflin carismático cuando trata
+con humanoides, siendo capaz de asesinar a cualquiera que descubra
+suidentidad real. Las sierpes fuegoinfernales se retiran a sus guaridas
+secretas, cuando no están tramando algo de forma activa.
+Una sierpe fuegoinfernal habla dracónico, infernal y Comun,
+asi como los idiomas de todas las razas humanoides próximas.
+COMBATE
+Sin miedo alguno, y casi imparables en la batalla, las sierpes fuegoinfernales son expertas en táctica. Se suspenden en el aire, lanzando conju-
+TOS enajenadors y abrasadores ataques de aliento conta sus enemigos
+Arma de aliento (Sb): una sierpe fuegoinfernal puede arrojar
+un cono de $0' de fuego infernal, que supone 14d10 puntos de daño.
+Toda criatura atrapada en esta zona puede intentar una salvación de
+Reflejos (CD29) para llevarse la mitad del daño. La mitad del daño
+de este ataque proviene del poder infernal y, por lo tanto, no está su-
+Jeto auna posible reducción por la magia protectora elemental.
+Una vez que la sierpe expira, debe esperar 1d4 asaltos antes de
+poder utilizar de nuevo su aria de aliento,
+Aplastar (Ex): una sierpe fuegoinfernal que vuela, puede aterrizar sobre los oponentes que sean 3 0 más categorias menores que ella
+como acción estándar, utilizando todo su cuerpo para aplastarles. Un
+ataque de aplastamiento afecta a tantas criaturas como quepan deba
+jo de su cuerpo. Toda criatura de la zona afectada debe tener éxito f
+con una salvación de Reflejos (CD29) o resultará sujeto, llevándose automáticamente 2d8+13 puntos de daño contun- SS
+dente. Posteriormente si la sierpe decide prose- Y
+guir con la sujeción, se considera un ataque E 7,
+normal de presa (bonificador de presa y GAS TZ
++40). Mientras está sujeto, el oponente se e
+lleva daño por aplastamiento en cada asalto.
+Presencia espantosa (Ex): cuando una sierpe fuegoinfernal embiste, ataca o sobrevuela una zona, inspira un profundo terror a todas las criaturas que se encuentran SR
+en un radio de 240' y que tienen menos DG o niveles que ella, 3
+lodo oponente potencialmente afectado, debe intentar una salvación
+de Voluntad (CD 30), Si fracasa, una eriatura con 4 DG o menos, resul
+ta despavorida, durante 4dé asaltos. Una salvación con éxito, deja a ese
+oponente inmune ala presencia espantosa de esa sierpe fuegoinfernal,
+durante 24 horas. Los d ragones no se ven afectados por la presencia es
+pantosa de una sierpe fuegoinfernal.
+Aptitudes sortilegas: a voluntad-—aura sacrilega, blasfemia, desacralizar, desorientar, disipación mayor, exigencia, hechizar persona, inmovilizar persona, invisibilidad mejorada, máxima, muro de fuego, pi
+rolécnica, profanar, recado, sugestión teleportar sin error, tormenta de
+fuego, visión verdadera (versión divina). Nivel de lanzador 20; salvación CD 19 +nivel del conjuro.
+Forma infernal (Sb): cuando quiere, una sierpe fuegoinfernal pue
+de producir un efecto como el de un conjuro de carmbrar de forma, conh
+excepción de que sólo puede adquirir la forma de un demonio o tillin.
+Subtipo de fuego (Ex): una sierpe fuegoinfernal es inmune al
+daño por fuego, pero se lleva doble daño por frio, a menos que se le
+permita un tiro para sufrir la mitad del daño. En ese caso, si tiene
+éxito, se lleva la mitad del daño y si fracasa, daño doble.
+Inmunidades: una sierpe fuegoinfernal es inmune al sueño ya
+los efectos de la parálisis
+Aura infernal (Sb): cualquier criatura que esté a $' de una sierpe
+fuegoinfernal, se lleva automáticamente 54 puntos de daño por
+fuego, por asalto, Puede suprimir esta aura como acción gramita
+Sentidos agudos (Ex): una sierpe fuegoinfernal, ve cuatro veces
+mejor que un humano, en condiciones de penumbra y con luz nor
+mal, dos veces mejor. También posee visión en la oscuridad con un
+alcance de 120.
+Convocar baatezu (St): una vez al día, una sierpe fuegoinfernal
+puede convocar a un solo barbazu, cornugón o gelugón, con un
+100% de posibilidades de éxito. Esta aptitud funciona como un con:
+juro de convocar monstruo del nivel correspondiente, Pasada 1 hora el
+demonio regresa automáticamente al lugar de donde vino. Un bar
+tezu que acaba de serconvocado, no puede utilizar su propia aptitud
+de convocar durante 1 hora.
+Engarro: una criatura que es lanzada por una sierpe
+Af y fuegoinfernal, tras haber sido engarrada, recorre 100 y se
+em lleva todé puntos de daño. Si la sierpe fuegoinfernal
+A está volando, la criatura se lleva este daño o el +
+; a / Ajeno Pequeño (aire)
+Iniciativa: +1
+Velocidad: 30, Vl 90' (buena)
+desprevenido 11
+Ataques: impacto sin arma +3 c/c
+Daño: impacto sin arma 1d2 -1 atenuado
+Frente/Alcance: 5 x 5'/5
+, Ataques especiales: conjuros
+A Cualidades especiales: Invisibilidad mejorada,
+l rasgos de ajeno, conjuros, RC 14, muocar elemental
+YY Salvaciones: Fort +2, Ref ++, Vol +6
+, Características: Fue 5, Des 13, Con 8,
+Za Habilidades: Emparía animal +9,
+Concentración +5, Escapismo
++7, Esconderse +11, Moverse
+sigilosamente +7
+Dotes: Potenciar conjuro
+Terreno/Clima: montañas templadas y cálidas
+Organización: solitaria

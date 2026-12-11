@@ -1,0 +1,94 @@
+Ejemplo de PNJ hechicero de nivel 15: kóbold Hch 15; VD.15;humanoide Pequeño (reptiliano); DG 15d4+3; pg.42; Inic +6; Vel 30; CA 19,
+toque 15, desprevenido 17; Atq base +7; Prs +3; Atq.+9.cuerpo a cuerpo
+(1d4+1/x3, media lanza +1).0.+11 a distancia (1d6/19-20, ballesta ligera de
+gran calidad); Atq completo +9/+4 cuerpo a cuerpo (1d44+1/X3, media lan=,
+20 +1) 0 +11 a distancia (1d6/19-20, ballesta ligera de gran calidad); AE - +
+¡CE compartir conjuros, escudriñar sobre el familiar, familiar serpiente vi)
+¡bora Menuda, sensibilidad a la luz, vinculo de empatía; AL CM; TS Fort
+¿Habilidades y dotes: Artesanía (fabricación de trampas) +1, Avistar +3, Bus- |
+car +1, Concentración +9, Conocimiento de conjuros +8, Engañar +9, Es- |
+|conderse +6, Escuchar +3, Oficio (minero) +3; Alerta, Conjurar en combate,
+-¿Conjuros penetrantes, Dureza, Esquiva, Fabricar varita, Iniciativa mejorada.
+Compartir conjuros (Sb): este hechicero puede hacer que cualquier conjuro que lance sobre sí mismo afecte también a su familiar, si en ese momento se encuentra a menos de 5'.. El amo también es capaz de lanzar so-
+¡bre su familiar un conjuro que tenga “tú” como objetivo.
+Escudriñar sobre el familiar (St): este hechicero puede escudriñar sobre su
+familiar una vez al día, como si hubiese lanzado el conjuro scudrinamiena|
+| Familiar serpiente víbora Menuda: al amo de esta criatura obtiene un bo-1
+nificador de +3 en las pruebas de Engañar. Si se encuentran a menos de 5”!
+de distancia, también gana Alerta. El familiar utiliza las mejores salvaciones base de entre las suyas propias y las de su amo. Las aptitudes y características de la criatura se resumen a continuación.
+Familiar serpiente víbora Menuda: VD -; bestia mágica Menuda;
+¿venida 22; Atq base +0; Prs -11; Atq +5.cuerpo a cuerpo (veneno, mor-
+¡-— disco); Arg. completo +5 cuerpo a cuerpo (veneno, mordisco); Espa-
+| cio/Alcance 2 1/2'/0; AE veneno; CE evasión mejorada, hablar con el
+/ amo, hablar con otros reptiles, olfato, resistencia a conjuros 20, trans-
+| mitir conjuros de toque; AL CM; TS Fort +2, Ref +5, Vol. +1; Fue 4, Des
+¡- Habilidades y dotes: Avistar +6, Equilibrio +11, 1, Esconderse. +15, Escu-
+' char +6, Nadar +5, Trepar +11; Sutileza con un arma.
+—YenenoLEx): herida, Fortaleza CD 11, 1d6 Con daño inicial ysecundario.
+Evasión mejorada (Ex): cuando se ve afectada por un ataque que normalmente permite un TS de Reflejos para sufrir la mitad de daño, esta.
+criatura no sufre daño alguno si supera la salvación, y la mitad si la falla.
+Olfato (Ex): puede percibir enemigos que se acercan, descubricad:+_
+versarios ocultos mediante el olfato, y rastrear gracias a este sentido. |.
+Sensibilidad a la luz (Ex):.los kóbolds son sensibles a la luz y sufren un
+penalizador de circunstancia de -1 en las tiradas de ataque al encontrarse |
+bajo una luz solar intensa o dentro del área de un conjuro de luz del día.
+Vínculo. de empatía (Sb): este hechicero puede comunicarse telepáticamente con su familiar, si se encuentra a menos de 1 milla de distancia. El amo
+comparte la misma conexión que tenga el familiar con un objeto o lugar.
+Conjuros.de hechicero conocidos (6/8/8/7/7/7/7/4;.salvación CD 16 + nivel del conjuro): O: Atontar, detectar magia, leer magia, luces danzantes, mano
+|del mago, rayo de escarcha, resistencia, sonido fantasma, toque de fatiga; 1: arma-
+¿dun de mago, causar miedo, dormir, niebla de obscurecimiento, proyectil mágico;
+¿2 contorno borroso, esfera flamígera, flecha ácida de Melf, invisibilidad, mano espectral; 3:: disipar magia, inmovilizar persona, rayo relampagueante, toque vampirico; 4:: alarido, globo menor de.invulnerabilidad, piel pétrea, tormenta de hielo;
+5; cono de frío, inmovilizar monstruo, nube aniquiladora, teleportar; 6: bruma
+ácida, desintegrar, disipar magia mayor 7: excursión etérea, rociada prismática.
+Pertenencias: amuleto de armadura natural +1, brazaletes de armadura +3,
+anillo de protección +2, media lanza +1, ballesta ligera de gran calidad, 10 virotes, capa de carisma +4, poción de acelerar, poción. de contorno horroso,.2 rollos
+de pergamino de dominar persona, varita de proyectil mágico (lanzador de 92
+¿nivel, maximizado), daga... o
++ Puntuaciones de característica iniciales: Fue 10, Des 14, Con 13,
+Puntuaciones de característica incrementadas: 4, Int 16; 8,
+Ejemplo de PNJmago de nivel 5. drow Mag 5; VD 6; humanoide Me-,
+a distancia (1d4/19-20, ballesta de mano de gran calidad); Atq completo +2:
+¿cuerpo a cuerpo (1d6/18-20,.estoque).o +6 a distancia (1d4/19-20, ballesta
+| de mano de gran calidad); AE-; CE rasgos de drow; AL NM; TS Fort +2, Ref
+Habilidades y dotes: Artesanía (alquimia) +9, Avistar +3, Buscar +6, Concentración +8, Conocimiento de conjuros +14, Escuchar +3, Saber (arca-,
+¿no) +12, Saber (dungeons).+12, Saber (historia) +9; Conjurar en combate, ;
+| Dureza, Elaborar poción, Inscribir rollo de pergamino. ]
+Rasgos drow: inmunidad a los conjuros y efectos de dormir mágico; bonificador racial de +2 en las salvaciones contra conjuros o efectos de encantamiento; visión en la oscuridad 120' se le permite una prueba de Buscar;
+cuando pasa a menos de 5' de una puerta oculta o.secreta,.como si la estu-|
+viese buscando a propósito; resistencia a conjuros 16; bonificador racial de
+++2 en las salvaciones de Voluntad contra conjuros o aptitudes sortílegas; ap-
+¿titudes sortílegas (1/día: fuego feérico, luces danzantes, oscuridad, como conjujros.de un lanzador de 5. nivel); ceguera ante la luz (la exposición brusca a,
+¿una luz brillante lo ciega durante 1 asalto, penalizador de circunstancia de -
+1 en las tiradas de ataque, salvaciones y pruebas que se ejecuten bajo una luz ;
+intensa); bonificador racial de +2 en las pruebas de Avistar, Buscar y Escu-,
+char (contabilizado en las puntuaciones anteriormente dadas). |
+Conjuros de mago preparados (4/4/3/2; salvación CD 14 + nivel del conjuro): O: atontar, detectar magia, rayo de escarcha, sonido fantasma; 1.; arma
+mágica, armadura de mago, proyectil mágico (2);.2;: contorno borroso, flecha ácida de Melf, partículas rutilantes; 31: acelerar, bola de fuego.
+Libro de conjuros: 0: atontar, detectar magia, detectar veneno, leer magia, lla-| /
+¿ marada, rayo de escarcha, sonido fantasma; 1:: rociada de color, arma mágica, .!
+armadura de mago, identificar, proyectil mágico; 2: apertura, contorno borroso, ..
+flecha ácida de Melf, partículas rutilantes, resistencia de oso, resistir energía; 3%)
+acelerar, disipar magia, bola de fuego, círculo mágico contra el bien, )
+Pertenencias: brazaletes de armadura +1, estoque, ballesta de mano de:
+gran calidad, 10 virotes, capa de resistencia +1, poción de acelerar, poción de
+contorno borroso, poción de curar heridas graves, poción de curar heridas moderadas, 2 rollos de pergamino de bola de fuego, rollo de pergamino de confusión, rollo de pergamino de telaraña, daga.
+Ejemplo de PNJ mago de nivel 10:: drow Mag 10; VD 11; humanoide Mediano (elfo); DG 10d4+3; pg 29; Inic +3; Vel 30; CA 17, toque 14, desprevenido
+14; Arq base +5; Prs +5; Atq +6.cuerpo a cuerpo (1d6+1/18-20, estoque de gran calidad) o.+9 a distancia (1d4/19-20, ballesta de mano de gran calidad); Atq completo +6.cuerpo a cuerpo (1d6+1/18-20, estoque de gran calidad) o+9a distancia
+(1d4/19-20, ballesta de mano de gran calidad); AE-; CE rasgos de drow; AL NM;
+Habilidades y. dotes: Artesanía (alquimia) +14, Avistar +3, Buscar +6,
+Concentración +13, Conocimiento de conjuros +19, Escuchar +3, Saber
+(arcano) +17, Saber (dungeons) +17, Saber (historia) +14; Conjurar en
+combate, Conjuros penetrantes, Dureza, Elaborar poción, Fabricar objeto
+maravilloso, Gran fortaleza, Inscribir rollo de pergamino.
+Rasgos drow: inmunidad a los conjuros y.efectos de dormir mágico; bonificador racial de +2 en las salvaciones contra conjuros o efectos de encantamiento; visión en la oscuridad 120' se le permite una prueba de Buscar
+cuando pasa a menos de 5' de una puerta oculta o secreta, como si la estuviese buscando a propósito; resistencia a conjuros 26; bonificador racial de
++2 en las salvaciones de Voluntad contra conjuros o aptitudes sortíilegas; aptitudes sortílegas (1/día: fuego feérico, luces danzantes, oscuridad, como conju- ,
+ros de un lanzador de 107 nivel); ceguera ante la luz (la exposición brusca a,
+una luz brillante lo ciega durante 1 asalto, penalizador de circunstancia;
+de-—1 en las tiradas de ataque, salvaciones y pruebas que se ejecuten bajo!
+¿una luz intensa); bonificador racial de +2 en las pruebas de Avistar, Buscar]
+y Escuchar (contabilizado en las puntuaciones anteriormente dadas)./.
+Conjuros de mago preparados (4/5/5/4/4/2; salvación CD 14 + nivel del con-1
+¿juro): 0: atontar, deteciar magia, rayo de escarcha, sonido fantasma; 1: escudo, impacto
+¿ verdadero, proyectil mágico (3); 2:: contorno borroso, esfera flamigera, flecha ácida de
+¿Melf, partículas rutilantes, telaraña; 3:: acelerar, bola de fuego, disipar magia, rayo relampagueante; 4: alarido, enervación, tormenta de hielo (2); 5:: cono de frío, teleportar.

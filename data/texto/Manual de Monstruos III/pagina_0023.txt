@@ -1,0 +1,89 @@
+graves efectos en las criaturas que se mueven a través de su zona
+de amenaza. Un brezal de batalla puede realizar hasta cuatro ataques de oportunidad cada asalto; al contrario que la dote Reflejos
+de combate, esta aptitud no permite al brezal de batalla realizar
+ataques de oportunidad mientras esta flanqueado. Además, la
+CD de las pruebas de Piruetas para moverse a través del área de C
+amenaza de un brezal de batalla o de la casilla que ocupa se incrementa en 10. Las criaturas de tres o más categorías de tamaño
+menores que un brezal de batalla no se pueden mover libremente
+a través del área que ocupa un brezal de batalla.
+Habilidades: *a pesar de su tamaño, un brezal de batalla se
+confunde bien con su entorno, y obtiene un bonificador racial
++8 a las pruebas de Esconderse en entornos naturales que no sean
+bajo tierra.
+EMPALADOR DE BATALLA L
+(BREZAL DE BATALLA MENOR) E
+Planta Enorme
+Iniciativa: -2
+Velocidad: 30' (6 casillas)
+CA: 19 (natural +12, Destreza —2, tamaño 1), toque 7, desprevenido 19
+Ataque base/Presa: +9/+19
+Ataque completo: 2 golpetazos +14 c/c (1d8+6/19-20)
+Frente/Alcance: 10/5'
+Ataques especiales: agarrón mejorado, descarga de espinas, L
+empalar, pisotear 1d8+9 E
+Cualidades especiales: campo de espinas, rasgos de planta,
+RE 10 (electricidad, fuego), visión en la penumbra, visión en
+la oscuridad 60'
+Salvaciones: Fort +14, Ref +2, Vol +4
+Características: Fue 23, Des 6, Con 22, Int 5, Sab 10, Car 7
+Habilidades: Esconderse +9*
+Dotes: Ataque natural mejorado (golpetazo), Ataque poderoso, Crítico mejorado (golpetazo), Embestida mejorada,
+Hendedura
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 7
+Tesoro: no
+Alineamiento: notmalmente neutral
+Avance: —
+Ajuste de nivel: —
+Brezal de
+Más pequeños que los poderosos brezales de batalla que
+vagan por las tierras salvajes,
+los empaladores de batalla son de
+alguna manera obedientes y a menudo
+se les encuentra al servicio de otras criaturas. Los
+manipuladores habilidosos pueden influir lo
+suficiente a estas criaturas como para mantenerlas dóciles la mayor parte del tiempo,
+e incluso enviarlas a combatir cuando sea
+necesario. Muchos piensan que los empaladores de batalla eran en realidad los
+brezales de batalla originales y que
+los brezales más grandes y poderosos
+son de hecho empaladores de batalla que se han vuelto salvajes.
+Esta creencia se basa en la idea de que estos son, de alguna manera,
+versiones menores de sus parientes salvajes. Un brezal de batalla
+menor tiene unos 8' de largo y pesa entre 1 y 2 toneladas.
+ombate
+Los brezales de batalla menores encaran el combate igual que sus
+contrapartidas mayores.
+Pisotear (Ex): Reflejos CD 22 mitad. La CD de la salvación
+está basada en la Fuerza.
+Descarga de espinas (Ex): las espinas de un brezal de-rbatalla
+menor causan 5dé puntos de daño perforante a todas las criaturas
+dentro del área (Reflejos CD 22 mitad). La CD de la Salvación está
+basada en la Fuerza.
+OS BREZALES DE BATALLA
+N EBERRON
+Durante la Última guerra, los defensores druídicos de los confnes de Eldeen utilizaron brezales de batalla para desanimar a los
+humanoides de entrar en su territorio. Sin embargo, su plan les
+salió mal debido a que druidas militantes de las vecinas Aundair
+y Droaam utilizaron la magia para hacerse con el control de
+varias docenas de brezales de batalla de Eldeen, colocándolos
+en los respectivos ejércitos de sus naciones. Aunque escasos
+en número, los brezales de batalla continúan sirviendo como
+maquinas de asedio vivientes en la zona oeste de Khorvaire.
+OS BREZALES DE BATALLA
+N FAERUN
+Aunque los círculos druídicos de Aguas profundas y otras ciudades
+prefieren tener guardianes vegetales (consulta la página 111) protegiendo sus santuarios, se puede encontrar brezales de batalla vagando
+o protegiendo bosques por todo Faerún. El desmantelado Círculo del
+valle de la Sombra creó los primeros brezales de batalla, pero se sabe
+que los empaladores de batalla (brezales de batalla menores) sirven
+das, defendiendo
+el bosque de
+Noyvern
+contra los
+incursores
+gnoll, osgos
+y grandes
+trasgos.
+atalla

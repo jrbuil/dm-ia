@@ -1,0 +1,89 @@
+Beneficio: puedes ignorar cualquier penalizador a las
+pruebas que se aplique por escalada acelerada (ver pág, 84 del
+Manual del jugador), ascenso rápido o escalar en combate (ver
+Normal: sin esta dote, sufres un penalizador de -5 a las
+pruebas de Trepar cuando intentas escalar a la mitad de
+tu velocidad como una acción de movimiento, o uno de
+-20 cuanto lo intentas a tu velocidad como una acción de
+movimiento o para conservar tu bonificador de Des a la CA
+mientras lo haces.
+Esquiva épica [épica]
+Eres capaz de evitar ataques con agilidad excepcional.
+Prerrequisitos: Des 25, Esquiva, Piruetas 30 rangos, rodar
+a la defensiva, evasión mejorada.
+Beneficio: una vez por asalto, cuando te alcance un ataque
+de un oponente que has designado como el objetivo de tu dote
+de Esquiva, automáticamente evitas todo el daño de éste.
+Golpe súbito mejorado [épica]
+Tu capacidad para golpear a enemigos desprevenidos
+mejora.
+Prerrequisito: impacto súbito +8d6.
+Beneficio: suma 1d6 al daño de tu impacto súbito.
+Especial: puedes adquirir esta dote varias veces. Sus efectos
+se apilan.
+Hostigar mejorado [épica]
+Tu movilidad en combate mejora.
+Prerrequisito: hostigar +4d6/+4 CA
+Beneficio: si el bonificador a la CA concedido cuanto
+utilizas tu aptitud de hostigar esigual o superioral número de
+dados de daño adicional conferido por esta misma habilidad,
+tu daño adicional por ataques de hostigar aumenta en 1d6.
+Siel bonificadora la CA conferido por tuaptitud de hostigar
+es inferior al número de dados de daño adicional conferido
+por esta misma habilidad, en vez de ello, este bonificador
+aumenta en 1 cuando hostigas.
+Especial: puedes adquirir esta dote varias veces. Sus efectos
+se apilan.
+Inspiración de grupo [épica]
+Tus poderes de bardo pueden inspirar a más aliados de lo
+habitual.
+Prerrequisitos: Interpretar 30 rangos, música de bardo.
+Beneficio: el número de aliados a los que puedes afectar
+con tu infundir heroicidad, inspirar gran aptitud o inspirar
+grandeza se dobla. Cuando inspiras gran aptitud a varios,
+puedes elegir infundir diferentes habilidades a distintos
+aliados.
+Políglota [épica]
+Puedes hablar, leer y escribir todos los idiomas.
+Prerrequisito: Int 25, Hablar un idioma (cinco idiomas)
+Beneficio: puedes hablar todos los lenguajes. Si sabes leer
+y escribir, también sabes leer y escribir todos los idiomas
+(excepto la escritura mágica).
+Rastreador legendario [épica]
+Puedes rastrear a una presa de un lado a otro o a través del
+agua o incluso a través del aire.
+Prerrequisito: Sab 25, Saber (Naturaleza) 30 rangos,
+Supervivencia 30 rangos, Rastrear.
+Beneficio: puedes rastrear criaturas por el agua, bajo el
+agua o por el aire mediante las alteraciones mínimas que
+hacen y los vestigios de su paso. Este beneficio añade las
+superficies de agua, bajo el agua y aire a la lista de superficies
+en la dote de Rastrear en el Manual del jugador.
+Superficie co
+Agua 60
+Bajo el agua 80
+Aire 120
+Reputación épica [épica]
+Tu reputación te proporciona grandes bonificadores a las
+interacciones con otros.
+Beneficio: obtienes un bonificador de +4 a las pruebas
+de Diplomacia, Engañar, Interpretar, Intimidar y Reunir
+información.
+Itador legendario [épi
+Puedes cubrir grandes distancias con sólo una breve carrera
+inicial.
+Prerrequisito: Saltar 24 rangos.
+Beneficio: sólo necesitas moverte 5” en línea recta para
+saltar tomando carrerilla.
+Soltura épica con una habilidad [épica]
+Elige una habilidad, como Moverse sigilosamente. Tienes un
+don legendario con ella.
+Prerrequisito: 20 rangos en la habilidad escogida.
+Beneficio: obtienes un bonificador de +10 a todas las
+pruebas con la habilidad elegida.
+Especial: puedes adquirir esta dote varias veces, pero sus
+efectos no se apilan. Cada vez que la adquieres, se aplica a una
+habilidad distinta.
+Especial: esta dote cuenta como Soltura con una habilidad a
+efectos de cumplir con los requisitos para otras dotes, clases
+de prestigio y similares

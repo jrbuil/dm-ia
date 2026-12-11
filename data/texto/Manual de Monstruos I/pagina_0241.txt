@@ -1,0 +1,116 @@
+siendo víctimas de bromas y travesuras. La diversión de estas gentes
+puede resultar cruel, aunque no suelen ser malvados. No obstante, si
+los habitantes de la superficie les hicieran daño, estas criaturas podrían
+ser enemigos formidables.
+Un sirénido mide cerca de 8' de largo desde la
+parte superior de su cabeza a la punta de su
+cola, y pesa aproximadamente 400 lb. Sirén
+Los sirénidos hablan común y
+acuano.
+La mayoría de sirénidos que
+se encuentran lejos de su
+hogar son combatientes; la
+información del bloque de
+estadísticas corresponde a
+uno de 1." nivel,
+COMBATE
+Los sirénidos prefieren
+su ballesta pesada, de
+concha y coral, que
+dispara virotes hechos
+a partir de las espinas
+del pez globo, con
+un incremento de
+distancia de 30' bajo
+el agua. A menudo,
+disparan varias descargas contra sus
+enemigos antes de
+acercarse, momento
+en que recurren a los
+tridentes.
+Anfibio (Ex): los
+sirénidos pueden respirar tanto aire como agua,
+aunque raras veces viajan
+más allá de algunos pies
+fuera de la orilla del mar.
+Habilidades: un sirénido
+posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre puede elegir 10 en una
+prueba de Nadar, incluso si está distraído o en
+peligro. Puede utilizar la acción de correr mientras
+esté nadando, siempre que lo haga en línea recta.
+El combatiente sirénido que te presentamos aquí posee las puntuaciones de característica siguientes, antes de los ajustes raciales: Fue 13,
+LA SOCIEDAD DE LOS SIRÉNIDOS
+Estas criaturas viven en comunidades semipermanentes situadas cerca
+de las zonas de pesca y caza elegidas. A menudo se les encuentra en
+compañía de marsopas. Los habitantes de la superficie que se topan
+cara a cara con gente de esta raza suelen encontrarse con expediciones
+de caza o de rastreo.
+Los sirénidos adoran a la deidad Eadro, que los creó tanto a ellos
+como a los locathah.
+PERSONAJES SIRÉNIDOS
+La clase predilecta de los sirénidos es la de bardo, y la mayoría de sus
+líderes siguen ese camino. Los lanzadores de conjuros que no son
+bardos suelen ser adeptos.
+Los clérigos adoran a Eadro y pueden elegir dos de entre los
+siguientes dominios: Agua, Animal y Protección.
+En los planos caóticos hierven la energía aleatoria y los fragmentos de.
+materia, y los slaad se abren paso entre la cacofonía de luz y color,
+Los slaad son criaturas del caos a las que se ha comparado con sapos
+humanoides, pero tal descripción se olvida de su agilidad y terrible
+ida maestría en combate,
+Los slaad hablan su propio idioma. Los slaad verdes
+y grises también hablan común, y los de la muerte no.
+sólo eso, sino que también se comunican telepática-.
+mente.
+COMBATE
+Generalmente, los slaad atacan con su mordisco y,
+sus garras. Disfrutan del combate cuerpo a cuerpo,
+pero son lo bastante sensatos como para sacar provecho a su aptitud de convocación y demás aptitwdes sortílegas. Las armas naturales de un slaad, así.
+como cualquier arma que esgrima, se consideran.
+como de alineamiento caótico para los efectos de
+sobreponerse a la reducción del daño. !
+Todos los slaad poseen resistencia al ácido 5, ala.
+electricidad 5, al frío 5 y al fuego $ y son inmunesal
+daño sónico.
+Convocar slaad (St): los slaad pueden convocar
+a otros slaad de forma parecida a la del conjuro.
+convocar monstruo, pero sus posibilidades de:
+éxito están limitadas. Lanza un d%: con un fallo,.
+ningún slaad responderá a la convocación.
+Al cabo de 1 hora, las criaturas convocadas.
+regresarán automáticamente al lugar del!
+que hayan venido. Un slaad que acabe.
+de ser convocado no pueden emplear
+su propia aptitud de convocación hasta
+haber transcurrido 1 hora.
+La mayoría de los slaad no emplean
+a la ligera su aptitud de convocación,
+pues temen a sus semejantes y desconfían de ellos. Por lo general, sólo la
+emplean cuando necesitan salvar la vida.
+PERSONAJES SLAAD
+Los slaad rara vez se concentran lo suficiente
+como para seguir una clase de personaje. A
+veces, los grises se convierten en hechiceros, y
+los slaad de la muerte más poderosos se comportan
+y entrenan como pícaros para poder acceder a la clase de
+asesino.
+SLAAD ROJO
+Ajeno Grande (caótico, extraplanario)
+Dados de golpe: 7d8+21 (52 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas)
+CA: 19 (-1 tamaño, +2 Des, +8 natural), toque 11, desprevenido 17
+Ataque base/Presa: +7/+16
+Ataque: mordisco +11 c/c (2d8+5) 1
+Ataque completo: mordisco +11 c/c (2d8+5) y 2 garras +9 c/c
+(1d4+2 más implantación)
+Espacio/Alcance: 10'/10'
+Ataques especiales: abalanzarse, convocar slaad, croar aturdidor,
+implantación
+Cualidades especiales: curación rápida 5, inmunidad a los ataques
+sónicos, resistencia al ácido 5, a la electricidad 5, al frío 5 y al fuego
+S, visión en la oscuridad hasta 60' [
+Salvaciones: Fort +8, Ref +7, Vol +3
+Características: Fue 21, Des 15, Con 17, Int 6, Sab 6, Car 8

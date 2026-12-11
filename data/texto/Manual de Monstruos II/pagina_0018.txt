@@ -1,0 +1,112 @@
+DOTES DE LAS CRIATURAS
+Algunas de las criaturas de este libro poseen dotes que no aparecen en el Manual
+del jugador, A continuación se describen estas “dotes para criaturas”,
+APRESURAR APTITUD SORTILEGA [General]
+La criatura puede usar una aptitud sortilega de forma instantánea
+Beneficio: usar ina aptitud sortilega apresurada es una acción gratuita que no
+provoca ataques de oportunidac sede efectuar otra acción (incluyen
+do el uso de atra aptitud sortile
+resurada. Sólo es posible usar una aptitud sortílega
+23) en el mismo asalto en el que usa una aptitud
+apresurada por
+sortilega a
+asalto, Las aptitudes sortilegas que duplican conjuros con un tiempo de lanza
+miento superior a un asalto completo no pueden ser apresuradas,
+Cada una de las aptitudes sortilegas de una criatura sólo puede ser apresu
+rada una vez al día. Esta dote no permite exceder el límite normal de uso de nin
+guna aptitud. Por consiguiente, si un demonio apresura su aptitud oscuridad, no
+puede volver a usar oscuridad apresurada ese mismo día, aunque podría volver
+a utilizar oscuridad normalmente (porque puede hacerlo a voluntad), y también
+podría apresurar otra de sus aptitudes sortilegas, como por ejemplo profanar
+Carencia: sin esta dote, el uso de una aptitud sortilega requiere una acción es
+tándar y provoca un ataque de oportunidad (a menos que se indique lo contrario)
+Especial esta dote puede elegirse más de una vez. Por cada vez que la posea, la
+ura podrá aplicarla a una de sus aptitudes sortilegas uma vez adicional por día
+ATAQUE EN VUELO [General]
+La criatura puede atacar mientras vuela,
+Prerrequisito: velocidad de vuelo
+Beneficio: cuando vuela, la criatura puede realizar una acción de rmovirnien
+to (incluyendo un ataque en picado) y otra acción parcial en cualquier punto
+del movimiento. La criatura no puede efectuar una segunda acción de movimiento en in asalto en el que esté realizando un at «en vuelo
+Carencia: sin esta dote, la acción parcial de la criatura tendría que ser efecuada antes o después del movimiento,
+ATAQUE MULTIPLE [General]
+a criatura es experta en utiliz
+ar todas sus armas5 naturales alada Vez,
+rerreguisito: tres 6 más armas naturales.
+Beneficio: cada uno de los ataques secundarios que la criatura realice con
+sus armas naturales sufre sólo un penalizador de -2.
+Carencia: sin esta dote, los ataques secundarios naturales de la criatura suren un penalizador de —5
+COMBATE CON MÚLTIPLES ARMAS [General]
+5 puede luchar con ur
+Jna criatura con tres o más mano arma en cada una. La
+criatura puede efectuar un atague adicional por asalto por cada arma adicional.
+Prerrequisito: tres o más manos
+Beneficio: los penalizadores por luchar con varias armas se ven reducidos en 2
+Carencia: una criatura que carezca de esta dote sufriia un penalizador de -6 en
+los ataques que realice con la mano hábil y un —10 en los ataques que realice con las
+. 124 del Manual del ;
+Especial: para las criaturas con más de dos brazos, esta dote sustituye a la
+manos torpes (ver 'Ataque con dos armas', en la pá
+ador)
+de Cormbate con dos armas
+ENGARRO [General]
+La criatura puede hacer presa mas fácilmente con sus É ras o mordisco.
+Prerrequisito: garras o mordisco corno ataque con arma natural.
+Beneficio: una cratura que posea esta dote y alcance a un oponente con un
+ataque de garra o mordisco [ > intentar iniciar una presa como acción gratul
+ta, sin provocar con ello un ataque de oportunidad. Si inrr za con una garra
+auna criatura cuatro o más categorías de tamaño menor que ella, la estrujará, in
+náticarn
+Migiendo autor e daño de garra cada asalto. Si la criatura inmoviliza
+con su mordisco a un oponente tres o más categorías de tamaño menor que ella,
+á automáticamente daño por mordisco cada asalto, Si adernás no se mue
+we ni realiza ninguna otra acción de combate, infligirá doble daño de mordisco
+La víctima del engarro no tiene derecho a tiro de salvación contra el arma de
+aliento de la criatura (sí la tiene).
+La criatura puede dejar caer a la victima del engarro como acción gratuita, 0
+usar una acción estándar para arrojarla a un lado. La distancia desplazada y el de
+ño sufrido por un enemigo que es arrojado de esta forma aparecen indicados en
+la descripción dela criatura. Si el enemigo es arrojado en pleno vuelo, sufrirá el deño indicado o el daño de la caída, lo que sea mayor
+Carencia: sin esta dote, la criatura debe efectuar sus intentos de presa de
+la forma indicada en el capítulo 8 del Manual del jugador
+FLOTAR [General]
+La criatura puede detener su movimiento hacia delante mientras vuela, independientemente de su maniobrabilidad.
+Prerrequisito: velocidad de vuelo.
+Beneficio; mientras vuela, la criatura puede atacar con todas sus armas maturales, excepto con las alas. Algunas criaturas pueden ser capaces de efectuar ataques adicionales mientras flotan, si asf lo indica 5u descripción. Si la criatura posee un arma de aliento, puede usarla en lugar de sus ataques físicos. Si la criatura
+flota cerca del suelo en una zona llena de escombros sueltos, la corriente gene
+rada por sus alas creará una nube serniesférica con el radio que indique la descripción de la criatura. Los vientos generados «le este modo podrán apagar antorchas, pequeñas fogatas de campamento, linternas desprotegidas, y otras
+llamas pequeñas y descubiertas de naturaleza no mágica. La nube oscurecerá la
+visión, y las criaturas que se encuentren dentro de ella quedarán cegadas mientras se encuentren en el interior, y un turno más cuando salgan de ella. Toda criatura que esté dentro de la nube deberá tener éxito en una prueba de
+Concentración (CD 10 + 1/2 DG de la criatura) para poder lanzar un hechizo,
+Carencia: una criatura sin esta dote no puede detener su movimiento hacia
+adelante sin caer. Una criatura de maniobrabilidad regular, mala o torpe sólo
+puede frenar su vuelo hasta la mitad de su velocidad de vuelo normal (wer
+'Movimiento aéreo táctico*, en el capitulo 3 de la Guía del Dunczon MasTER)
+MULTIDEXTRISMO [General]
+Lá criatura es experta combatiendo con todas sus manos a la vez.
+Prerrequisito: Des 15, tres o más brazos,
+Beneficio: la criatura ignóra todos los peralizadores por usar las manos torpes.
+Carencia; sin esta dote, toda criatura que use una mano torpe sufrirá un pe:
+nalizador de 4 en sus tiradas de ataque y pruebas de caracteristica y habilidad.
+Una criatura sólo tiene una mano hábil, y el resto se consideran todas torpes; por
+ejemplo, una criatura con cuatro brazos tendría una mano hábil y tres torpes,
+Especial: para las criaturas con más de dos brazos, esta dote sustituye a la
+de Ambidextrisemo
+SOLTURA CON UN ATAQUE ESPECIAL [General]
+Uno de los ataques especiales de la criatura es más potente de lo normal
+Beneficio: la CD de todos los tiros de salvación contra el ataque especial
+elegido se incrementa en 2.
+Especial; esta dote puede escogerse varias veces. 5us efectos no se acumulan;
+en su lugar, cada vez que se escoge, debe aplicarse a un ataque especial diferente.
+VIRAJE BRUSCO [General]
+La criatura puede cambiar de dirección bruscamente en pleno vuelo
+Prerrequisito: velocidad de vuelo.
+Beneficio: esta dote permite a una criatura voladora hacer un giro de hasta
+130” una vez por asalto, independienternente de su maniobrabilidad, además
+de cualquier otro giro que le estuviera normalmente permitido. Una criatura
+no puede ganar altura-en el mismo asalto en el que efectúa un viraje brusco,
+pero si puede lanzarse en pi ado.
+Carencia; una criatura que carezca de esta dote y tenga una maniobrabilidad
+regular, mala o torpe est
+aéreo táctico", en el capítulo 3 de la Guía del Duncron Master)
+limitada a giros de 45 6 90 grados (Ver 'Movirmiento

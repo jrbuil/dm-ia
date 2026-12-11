@@ -1,0 +1,109 @@
+TABLA 8—1: TIPOS DE APTITUDES ESPECIALES
+Extraordinarias Sobrenaturales Sortílegas
+Disipar No Sí Sí
+Resistencia a conjuros No No Sí
+Campo antimagia No Sí Sí
+Ataque de oportunidad No No Sí
+Disipar: ¿es capaz disipar magia, y conjuros similares, de disipar los efectos
+en este tipo de aptitud?
+[Resistencia a conjuros: ¿la RC es capaz de proteger a una criatura contra este |
+tipo de aptitud?
+¡Campo antimagia: ¿son capaces campo antimagia y conjuros similares de
+suprimir esta aptitud?
+Ataque de oportunidad: ¿usar la aptitud provoca AdO del mismo modo que
+ocurre cuando se lanza un conjuro?
++ Los conjuros cuya área de efecto comprenda tanto una zona de antimagia como otra normal, y que no tengan el centro dentro de la zona
+de antimagia, funcionarán en la zona normal. Si el conjuro se lanza |
+desde la zona de antimagia, no tiene efecto alguno. /
+|» A algunos artefactos no les afecta la antimagia. Consulta la descrip- ,
+ción específica de cada artefacto en el Capítulo 8: objetos mágicos.
+« Los gólem y otros seres creados mágicamente, como los elementales,
+los ajenos o los muertos vivientes corporales, siguen existiendo en las
+zonas antimagia (aunque sus conjuros, aptitudes sobrenaturales y sortílegas quedan suprimidos). Sin embargo, en caso de que estas criaturas hayan sido convocadas o conjuradas, consulta el siguiente párrafo.
+le Tas criaturas convocadas o conjuradas de cualquier tipo y los muertos vivientes incorporales desaparecen si entran en lazona de un efecto antimagia. Cuando se desvanece el efecto, vuelven a aparecer en el mismo lugar.
++ Losobjetos mágicos con efectos permanentes, como una bolsa de contención, no funcionan en un zona de antimagia, pero sus efectos no se
+cancelan (así que no se puede alcanzar el contenido de la bolsa, pero lo
+¿que hay no se derrama, ni desaparece para siempre).
++ Dos zonas antimagia situadas en el mismo lugar no se cancelan entre
+sí ni apilan sus efectos.
++ Muro de fuerza, muro prismático y esfera prismática no se ven afectados
+por la antimagia. Romper encantamiento, disipar magia y disipar magia
+mayor no disipan la antimagia. La disyunción de Mordenkanien tiene una,
+probabilidad de 1% por nivel de lanzador de destruir un campo antima- |
+gia. Si el campo sobrevive al conjuro, ninguno de los objetos que se ha-.
+llasen en su interior sufren la disyunción.
+ARMA DE ALIENTO
+Aunque el de fuego del dragón es el ejemplo clásico, una arma de aliento
+también puede ser un gas venenoso, un rayo o un chorro de ácido. La
+criatura lanza algo por su boca (en lugar de utilizar un conjuro). La mayoría de criaturas con arma de aliento tienen un límite en su utilización, ya
+¿sea un número determinado por día, ya sea un período de espera entre ca-
+| da uso, Este tipo de criaturas suele ser lo bastante inteligente como para
+| reservar este arma hasta necesitarla de verdad,
++ Utilizar un arma de aliento es una acción estándar.
++ Nose necesita hacer una tirada de ataque. El aliento llena el área correspondiente,
++ Un personaje atrapado en esa zona debe hacer el TS correspondiente
+y, si no lo supera, sufrirá todos los efectos del ataque. En la mayoría de
+casos, un personaje que supere la salvación aún sufre la mitad del daño, o algún efecto reducido,
++ Ano ser que se especifique lo contrario, las armas de aliento son aptitudes sobrenaturales.
++ Estas criaturas son inmunes a sus propias armas de aliento.
++ Las criaturas que no son capaces de respirar también pueden usar armas de aliento (el nombre puede llamar a engaño).
+ATAQUES DE MIRADA
+La medusa examina su entorno, lanzando peligrosas miradas por doquier
+y fijando sus ojos en víctimas específicas. Lidda cierra los ojos e intenta dirigir sus lechas de oídas. Jozan aparta la mirada, pero trata de percibir a la
+criatura con visión periférica para saber hacia dónde dirigir su conjuro luz,
+abrasadora. Tordek tienta la suerte y mira a los ojos del monstruo mientras |
+blande el hacha. Ignora la magia de la medusa y no le afecta. Sin embargo,
+Jozan cruza su mirada accidentalmente con la de la medusa y no es lo bas-;
+¿tante fuerte para resistir. Su cuerpo.se endurece y se convierte en piedra.
+| Aunque la mirada de la medusa es bien conocida por todos, los ataques
+¿con la mirada también pueden hechizar, imponer una maldición o incluso matar. Los ataques con la mirada que no provienen de un conjuro son
+sobrenaturales. ¿
+Todo personaje al alcance de un ataque de mirada debe realizar, cada asal-,
+to, un TS (que puede ser de Fortaleza o de Voluntad) al principio de su turno. |
+Se pueden desviar los ojos de la cara de la criatura y. mirar a su cuerpo
+o seguir su sombra o su reflejo. En cada asalto, se tiene un 50% de probabilidad de no tener que realizar la salvación. La criatura que hace el ataque ,
+de mirada gana ocultación con respecto a su oponente,
+Se pueden cerrar los ojos, volverse de espaldas a la criatura o ponerse
+¿una venda en los ojos. En estos casos, no se corre el peligro de tener que
+lhacerTS. La criatura que realiza el ataque de mirada gana ocultación total
+¿con respecto a su oponente. H
+Una criatura con ataque de mirada puede intentar conscientemente
+utilizar su mirada como acción de ataque, Lo único que tiene que hacer es ,
+elegir un objetivo al alcance de su ataque, y éste deberá hacer un TS. Si el,
+adversario ha elegido defenderse de la criatura como se ha descrito anteriormente, tiene una posibilidad de evitar el TS (un 50% si aparta la mirada y un 100% si sus ojos están cerrados). Es posible que un oponente tenga que hacer dos TS contra la mirada en un mismo asalto, uno antes de su
+propia acción y otro en la acción de la criatura. |
+Es posible mirar a la imagen de la criatura (a través de un espejo o co-,
+mo parte de una ilusión) sin sufrir un ataque de mirada. j
+Toda criatura es inmune a su propio ataque de mirada. ]
+Si la visibilidad no es buena (hay poca luz, niebla, o similar) y eso re-,
+dunda en ocultación, existe un porcentaje igual a la posibilidad de fallo |
+para el grado de ocultación bajo el que se encuentra el cuerpo que hace,
+que, en un asalto determinado, no sea necesario realizar la salvación. Este
+porcentaje no es acumulativo con las otras posibilidades de evitar la mirada, sino que se tira por separado.
+Las criaturas invisibles no pueden realizar ataques con la mirada.
+Los personajes que utilicen visión en la oscuridad en plena oscuridad
+sufren los efectos habituales de un ataque de mirada.
+A menos que se especifique otra cosa, una criatura que posea ataque de
+mirada puede controlarlo y “apagarlo” cuando lo desee.
+ATAQUES MORTALES.
+Lidda, que se ha adelantado a su grupo para explorar, cruza su mirada con
+la de la criatura que descubre entre las sombras. Se trata de una de esos
+horrendos muertos vivientes conocidos como bodak. De repente siente
+un gran vértigo, mientras la chispa de su esencia vital se ve atacada por el
+poder sobrenatural del bodak.
+Los ojos abisales del bodak pueden matar con una mirada. El temido
+conjuro palabra de poder mortal puede matar sin permitir siquiera un TS,
+Una sola flecha asesina puede tumbara un dragón. Incluso un guerrero con
+100 puntos de golpe puede morir de un solo ataque mortal. En la mayoría
+de casos, un ataque mortal permite a la yíctima una salvación de Fortaleza
+para evitar el efecto, pero si se falla, el personaje muere al instante.
++ Revivira los muertos no funciona sobre alguien que ha perecido por un
+ataque mortal.
++ Los ataques mortales matan al instante. No es posible estabilizar a la,
+víctima ni mantenerla con vida.
++ En caso de ser relevante, un personaje muerto, independientemente
+de la causa, tiene —10 puntos de golpe.
++ El conjuro custodia contra la muerte protege al personaje de estos ataques.
+CARACTERÍSTICA (PÉRDIDA DE PUNTUACIÓN)
+Una sombra, un muerto viviente, toca a Tordek y su hacha empieza a parecerle muchísimo más pesada. Una avispa gigante pica a Mialee, y sus gráciles movimientos pasan a ser rígidos y torpes. Un incorpóreo toca a Lidda, y
+comienza a sentir que su mente se nubla y el cansancio se apodera de ella.

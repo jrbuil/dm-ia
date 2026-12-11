@@ -1,0 +1,115 @@
+Las arañas de las tumbas son criaturas aracnoides imbuidas de
+energía negativa. Su veneno neutraliza la magia curativa que afecte
+ala criatura envenenada.
+Las arañas de las tumbas ponen sus huevos en los cadáveres de
+humanoides, que vuelven a la vida como momias de telaraña, una
+burla zombificada de lo que fueron en vida. Cuando los huevos eclosionan, cientos de diminutas arañas de las tumbas se retuercen dentro
+del cadáver. Si se liberan, formarán una nidada de arañas que engullirá
+a sus rivales. Así pues, los tres ciclos básicos en la vida de las arañas
+de las tumbas son la momia de telaraña, la nidada y la madurez.
+ARAÑA DE LAS TUMBAS
+Costras de quitina caen como caspa del cuerpo de esta larguirucha
+araña moteada en gris, del tamaño de un caballo.
+ARAÑA DE LAS TUMBAS VD 6
+Bestia mágica Grande siempre NM
+Inic +5; Sentidos sentido de la vibración 60', visión en la oscuridad
+60', visión en la penumbra; Avistar +11, Escuchar +11
+Idiomas —
+CA 19, toque 14, desprevenido 14 (-1 tamaño, +5 Des, +5 natural)
+C/C mordisco +12 (2d6+7 más veneno)
+A distancia telaraña +12 toque a distancia (enmarañar, Md),
+página 121)
+Espacio 10'; Alcance 5”
+Atq base +8; Prs +17
+Opciones de ataque veneno (CD 18, 1d4 pg/1d4 pg)
+Características Fue 21, Des 20, Con 19, Int 3, Sab 16, Car 18
+CE esencia sepulcral
+Dotes Alerta, Ataque natural mejorado (Mordisco), Voluntad de hierro
+Habilidades Avistar +11, Esconderse +5*, Escuchar +11, Moverse
+sigilosamente +8*, Saltar +15, Trepar +13
+*Obtienen un +8 racial adicional a sus pruebas de Esconderse y
+Moverse sigilosamente cuando estén en sus telarañas.
+Avance 9-12 DG (Grande); 13-24 DG (Enorme)
+Veneno (Ex): las criaturas afectadas por el veneno de una araña
+de las tumbas pasarán a ser curadas por la energía negativa
+y dañadas por la positiva, como si se hubiesen convertido en
+muertos vivientes, Este efecto dura 1 minuto tras fallar el TS.
+Telaraña (Ex): una araña de las tumbas puede lanzar una telaraña
+hasta tres veces al día. Esta acción es similar a un ataque
+con una red, pero tiene un alcance máximo de 60', con
+un incremento de distancia de 10', y será efectivo contra
+objetivos de hasta tamaño Mediano. La telaraña aprisionará a
+su objetivo en el sitio, impidiéndole cualquier movimiento.
+Una criatura enmarañada puede escapar mediante una prueba
+de Escapismo contra CD 19 o rasgar la tela con una prueba de
+Fuerza contra CD 19. Las CD de las pruebas se basan en Fuerza.
+La telaraña tiene 12 pg, dureza 0 y sufre doble daño por fuego.
+Una araña de las tumbas puede crear zonas de seda pegajosa
+de hasta 20' de lado. La araña suele emplear estas telas para
+atrapar criaturas voladoras, pero también son efectivas contra
+criaturas terrestres. Las criaturas que se acerquen deberán
+superar una prueba de Avistar contra CD 20 para detectar una
+de estas telarañas; si no lo logran, toparán con ella y quedarán
+enmarañadas como si hubiesen sufrido un ataque a distancia
+con éxito de la araña. Cada sección de 5' de tela tiene 12 pg y
+reducción de daño 5/-.
+Una araña de las tumbas puede moverse por su propia
+telaraña a su velocidad de trepar, y podrá conocer con
+exactitud la ubicación de cualquier criatura que esté en
+contacto con las hebras de su tela.
+Esencia sepulcral (Ex): la energía negativa cura a las arañas de
+las tumbas, mientras que la energía positiva les causa daño,
+como si fuesen muertos vivientes.
+Habilidades: las arañas de las tumbas disfrutan de un bonificador
++4 racial a sus pruebas de Avistar, Esconderse y Escuchar, un
+bonificador +8 racial a sus pruebas de Trepar y un bonificador
++10 racial a sus pruebas de Saltar. Una araña de las tumbas
+siempre puede elegir 10 en sus pruebas de Trepar, incluso
+aunque esté apresurada o amenazada.
+Las arañas de las tumbas tienen una fuerte conexión con la energía
+negativa, lo cual las hace significativamente más peligrosas que
+sus parientes corrientes.
+MOMIA DE TELARAÑA
+Una criatura de forma humanoide, totalmente envuelta en telas de
+araña, se tambalea en vuestra dirección. Su piel se rasga en algunos
+puntos, como si hubiese decenas de pequeñas criaturas en su interior
+pugnando por salir.
+MOMIA DE TELARAÑA (PLEBEYO HUMANO) VD 4
+Muerto viviente Mediano siempre NM
+Inic +1; Sentidos sentido de la vibración 60', visión en la
+oscuridad 60”; Avistar +1, Escuchar +1
+Idiomas —
+CA 20, toque 11, desprevenido 19 (+1 Des, +9 natural)
+Inmune inmunidades de muerto viviente, telarañas
+Debilidades vulnerabilidad al fuego
+Espacio 5'; Alcance 5'
+Atq base +2; Prs +9
+Opciones de ataque enfurecida
+Características Fue 25, Des 13, Con -, Int -, Sab 12, Car 7
+CE adhesiva, anfitriona de nidada, rasgos de muerto viviente
+Dotes Dureza”, Gran Fortaleza!
+Habilidades Avistar +1, Escuchar +1, Trepar +15
+Avance —
+Inmunidad a las telarañas (Ex): el movimiento de una momia
+de telaraña no se ve alterado por las telarañas, incluidas las
+creadas por el conjuro del mismo nombre.
+Enfurecida (Ex): si la araña de las tumbas que ha creado a la
+momia muere, ésta quedará sumida en la furia y obtendrá
+un bonificador +2 a sus tiradas de ataque y daño durante los
+siguientes 10 minutos.
+Adhesiva (Ex): las momias de telaraña son increíblemente
+pegajosas. Cualquier arma que las golpee se quedará adherida
+a menos que su portador supere un TS de Reflejos contra CD
+19. Las criaturas que empleen ataques naturales quedarán
+apresadas automáticamente si fallan la salvación. Liberar un
+arma o extremidad de las redes de estas momias requiere
+una prueba de Fuerza contra CD 19. Las CD de las pruebas y
+salvaciones se basan en Fuerza.
+Anfitriona de nidada (Ex): las arañas de las tumbas emplean a las
+momias de telaraña como anfitrionas para sus crías. Cuando
+una momia de telaraña Pequeña o mayor resulte destruida,
+una nidada de arañas de las tumbas quedará libre y podrá
+actuar en el siguiente asalto.
+Habilidades: las momias de telaraña disfrutan de un bonificador
++8 a sus pruebas de Trepar y siempre pueden elegir 10 en
+ellas, incluso aunque estén apresuradas o amenazadas.

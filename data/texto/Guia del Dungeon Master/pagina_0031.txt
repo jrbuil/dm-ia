@@ -1,0 +1,112 @@
+estrechos y bajos, duplica los penalizadores). Puede moverse a través
+de un espacio con el techo a 1/4 de su altura, pero debe hacerlo tumbado y arrastrándose. Se aplican los penalizadores y restricciones normales por estar tumbado,
+Estar en sitios reducidos
+Una criatura puede encontrarse sobre una cúspide rocosa, luchar enci-.
+¿ma de un carro, o sacar provecho de la cobertura que proporciona un
+¡agujero en el suelo. En tales casos, el espacio de la criatura disminuye.
+para adaptarse al espacio disponible de suelo, pero sus ataques no se ven.
+afectados debido a que la parte superior de su cuerpo no se encuentra
+¡restringida. Puede usar armas y el alcance natural sin penalizadores.
+PRUEBAS DE HABILIDAD
+¿Todo el juego se puede reducir a que los personajes intentan cumplir
+¡diversos objetivos, el DM determina lo difíciles de cumplir que son, y.
+¡los dados determinan si tienen éxito o no, Mientras que el combate y.el..
+¡lanzamiento de conjuros tienen sus propias reglas para determinar el
+grado de dificultad de las acciones, con las pruebas de habilidad y de característica se resuelve prácticamente todo lo demás.
+MODIFICAR LA TIRADA O LA CD
+Las circunstancias pueden modificar la tirada de dados de un personaje, y la CD necesaria para tener éxito,
+¡+ Las circunstancias que mejoran la actuación, como tener las herramientas adecuadas para el trabajo, obtener ayuda de otro personaje,
++ odisponer de información privilegiada, otorgan un bonificador a la
+tirada de dados. a
+¿+ Las circunstancias que obstaculizan la actuación, tales como verse
+forzado a usar herramientas improvisadas o información contradic-
+¿— toria, imponen una penalización a la tirada. de dado,
++ Las circunstancias que hacen las tareas más fáciles, como una audiencia amigable o condiciones ambientales favorables, hacen la
+CD más baja. o
++ Las circunstancias que hacen las tareas más difíciles, tales. como
+una audiencia hostil o realizar un trabajo que deba ser irreprocha-.
+ble en todo, hacen la CD más elevada,
+EL MEJOR AMIGO DEL DM
+Una circunstancia favorable otorga un bonificador +2 a una prueba de habilidad (o un -2 a la CD); y una desfavorable, un penalizador —2 (o un +2 a la
+CD). Toma buena nota de esta regla porque puede ser la única que necesites.
+Mialee corre por un pasillo, huyendo de un contemplador. Un poco más
+adelante, al doblar la esquina, aguardan.dos ogros. ¿Oye Mialee a los dos
+ogros mientras se preparan para la emboscada? El DM pide una prueba de
+¿Escuchar y establece que su huida del contemplador hace menos probable
+| que vaya con cuidado: —2 a la prueba. Perouno de los ogros está poniendo
+sa punto una trampa de rastrillo y la manivela del torno hace mucho ruido:
+¡-2ala.CD. Mialee sabe, por haberlo oído de. otro aventurero, que a los ogros
+de este dungeon les gusta preparar emboscadas a los aventureros: +2 a la
+prueba, Sus oídos siguen pitando a.causa del alarido que lanzó contra el contemplador: —2 a la prueba. Hay mucho ruido en el dungeon a causa del rugido del dragón que habita en el nivel inferior: +2 a la CD.
+Puedes añadir modificadores indefinidamente (y hacerlo no es bueno puesto que ralentiza el juego), pero la cuestión es. que más que el bonificador total a la prueba de Escuchar del PJ, los únicos números que el
+DM y el jugador necesitan recordar al calcular todos los modificadores
+¿de la situación son +2 y —2, Hay múltiples condiciones quese. suman para otorgar un modificador final a la prueba y un resultado final a la CD.
+¿Más allá de la regla: modificar esta regla.es perfectamente acepta-
+¿ble por tu parte, Para circunstancias extremamente favorables o con-
+¡trarias, puedes usar modificadores mayores de +/—2. Por ejemplo, puedes decidir que algo es prácticamente imposible y modificar su CD a
+20. Modifica estas cifras.como mejor te parezca, usando modificadores |
+PERFILAR LAS TAREAS
+Una tarea es cualquier cosa que requiera una tirada de dados. Trepar ala]
+mitad de tu velocidad es una tarea, asícomo lo es hacer un cántaro, a pe
+sar del hecho de que uno dura segundos y el otro horas (incluso días
++ Una tarea única puede ser cualquiera de las siguientes:
+¿+ Mover una distancia prefijada (se cubre en la descripción de la has
++ bilidad correspondiente)
++ Crearunobjeto
+»  Influenciar a una persona,.c criatura o grupo (el DM decide si lo
+4 PNJs actúan como individuos o como grupo). all
+1+ Interactuar con un objeto (abrir una puerta, romper una tabla, ata
+una cuerda, liberarse de unos grilletes, forzar una cerradura)
++ Evaluar y obtener una información
++ Buscaro rastrear una zona (como se indica en la descripción de
+habilidad y.dote correspondiente) EAS E
++  Percibirun sonido o imagen (el DM decide si los PNJs actúan como.
+¿— individuos o como grupo)
+Las diferentes habilidades tratan los conceptos de tarea de diferen
+Mosgandes De hecho,.la misma habilidad puede realizar tareas de di-
+¿versas maneras, dependiendo de lo que esté haciendo el personaje. Por
+ejemplo, Sanar permite a quien cura estabilizar a un personaje o con-.
+tribuir a proporcionar el valor de curación de una noche de descanso,
+todo un grupo, Las dos son tareas únicas que requieren sólo una tirada.
+En ocasiones, .no.obstante, una tarea requiere más de una tirada. El.
+DM debe decidir, por ejemplo, si el personaje que intenta usar Averi-:
+guar intenciones con un grupo de ogros debe considerarlos como si se;
+tratara de un grupo (una sola prueba) o como individuos (una prueba
+ipara cada ogro)... PA
+Si dos grupos diferentes se acercan desde lejos a yn personaje, éste
+deberá hacer dos pruebas. de Avistar para verlos si el DM ha decidido,
+que, en realidad, son dos grupos distintos. Si un personaje busca e
+una pared con la habilidad de Buscar, puede encontrar varios objeto
+relevantes, pero cada objeto necesita una prueba por separado, En tal!
+caso, el DM debe hacer la segunda tirada (y la tercera, etc.) en secreto.
+Pedir al jugador que realice tres pruebas es darle información suple-.
+mentaria que no debe tener.
+A continuación, unos ejemplos de labores a largo plazo (y.de cuántas tareas se componen).
+Personaje de guardia: el resto del grupo duerme mientras Mialee
+hace guardia. El DM pide que haga una prueba de Escuchar pasada me-
+¿dia hora de la guardia, y. la supera. Oye unos ruidos en unos matorrales
+cercanos (un trasgo que trata de sorprender al grupo). Mialee decide
+investigar, y. el DM pide una prueba enfrentada a la de Esconderse del
+trasgo. Mialee no descubre nada (el trasgo se oculta con éxito), así que
+regresa donde estaba haciendo la guardia. Más tarde, el DM pide otra
+prueba de Escuchar (pues el trasgo trata de moverse de nuevo) y yuelve a superarla. Esta vez pilla al trasgo y el resto del grupo se despierta
+para enfrentarse al enemigo. Después vuelven a dormir y ella prosigue
+su guardia. El DM pide otra prueba de Escuchar aunque sabe que no
+hay nada que escuchar esta vez,
+La tarea de estar de guardia ha hecho que esta vez hayan sido tres las.
+pruebas de Escuchar, esencialmente porque la guardia fue dividida en
+tres partes: al principio, tras realizar la prueba para el trasgo la segunda
+vez y después de haber dado cuenta del mismo.
+_Cabalgar: Soveliss cabalga sobre su caballo por terreno pedregoso,
+sin hacer prueba alguna por esta tarea tan simple. Después lo hace ba-.
+jar por un empinado barranco; y el DM pide una prueba de Montar
+(CD 10) para hacerlo, En-el fondo del barranco un oso lechuza está 2)
+punto de abalanzarse sobre un centauro herido. El explorador espol:
+su caballo hacia la.refriega, sin hacer prueba alguna por ello. Una vez
+¡en batalla, el oso lechuza alcanza al explorador con un poderoso:
+zo. El DM pide una prueba de Montar para decidir si permanece sobr
+¿el caballo y otra para yer si evita que la montura huya despavorida. El
+¡explorador supera las dos pruebas y decide saltar de la silla para luchar!
+¡contra la bestia, lo. cual precisa de una prueba de Montar de CD 20. El
+¿DM pide otra prueba. Soveliss la pasa de nuevo, lo que significa que
+desmonta sin caer y se abalanza sobre el oso lechuza.

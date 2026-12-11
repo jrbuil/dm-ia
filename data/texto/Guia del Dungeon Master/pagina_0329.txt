@@ -1,0 +1,2 @@
+Tablero de combate
+1 casilla = 5

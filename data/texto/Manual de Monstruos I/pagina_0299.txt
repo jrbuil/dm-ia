@@ -1,0 +1,118 @@
+correcto, siempre que el monstruo posea ataques o cualidades especiales
+que lo conviertan en un desafío adecuado a su VD,
+PUNTUACIONES DE CARACTERÍSTICA
+En esta línea se presentan las puntuaciones de característica de la criatura
+siguiendo este orden: Fue, Des, Con, Int, Sab, Car.
+Cómo asignar características: las características físicas (Fuerza,
+Destreza, y Constitución) dependen en su mayor parte del tipo y tamaño
+de la criatura, como se muestra en la tabla 5-1. Por lo general, cuanto más
+grande es una criatura, mayores son sus puntuaciones de Fuerza y Constitución y más baja es la de su Destreza, aunque abundan las excepciones.
+El resto de características (Inteligencia, Sabiduría, y Carisma) raramente están relacionadas con el tamaño, Necesitarás asignar valores a esas
+características que se correspondan con tu concepto.
+Inteligencia: refleja lo bien que la criatura aprende y razona. En la mayoría
+de los casos, afecta a cuántas habilidades y dotes tiene. Una criatura necesita una puntuación de Inteligencia de al menos 3 para hablar un idioma;
+cualquiera más baja hace que la criatura no sea más lista que un animal
+típico. Una puntuación de Inteligencia entre 4 y 7 representa una capacidad
+limitada de razonar y algo de astucia. Una puntuación de Inteligencia de 8 o
+9 se acerca al ámbito humano típico. Una puntuación de Inteligencia de 10
+u 11 cubre lo normal en un humano. Una puntuación de 12 a 19 refleja una
+Inteligencia de por encima de la media hasta llegar al nivel de genio. Una
+puntuación de 20 o mayor representa un intelecto sobrehumano.
+Sabiduría: refleja el nivel de percepción y fuerza de voluntad de la
+criatura. Una criatura puede tener una puntuación de Inteligencia muy
+baja y a pesar de eso ser muy sabia. Una puntuación de Sabiduría de 3 o
+menor indica que es una criatura apenas inteligente, Una puntuación de
+4a 6 representa una Sabiduría equivalente al de un humano extraordinariamente irreflexivo o carente de percepción. Una puntuación de 16 a 18
+refleja unos sentidos agudos y una perspicacia extraordinaria. Una puntuación de 20 o mayor indica una capacidad de percepción sobrehumana.
+Carisma: refleja la personalidad de la criatura y su capacidad de
+influenciar en otras criaturas para bien o para mal (a menudo una criatura
+especialmente espeluznante tiene una puntuación alta de Carisma). Una
+criatura puede tener una puntuación de Inteligencia muy baja y a pesar de
+eso ser muy carismática. Una puntuación de Carisma de 3 o menor indica
+que es una criatura apenas sensitiva. Una puntuación de 4 a 6 representa
+un Carisma equivalente al de un humano increíblemente malhumorado,
+tosco y antisocial. Una puntuación de 16 a 18 refleja una desacostumbrada
+fuerza de personalidad y una presencia intensa. Una puntuación de 20 0
+mayor representa un Carisma sobrehumano.
+Ausencia de características: algunas criaturas carecen de una o más
+puntuaciones de característica. En la mayoría de los casos, una ausencia de
+característica es una ventaja para la criatura. Ten en cuanta que todas las
+criaturas deben tener a la vez una puntuación de Sabiduría y de Carisma.
+Cualquier cosa que carezca de Sabiduría o de Carisma es un objeto, no una
+criatura (aunque pueda estar vivo, como un árbol o una esponja).
+INICIATIVA
+Esta línea proporciona los modificadores de la criatura a las tiradas de iniciativa. Normalmente el bonificador procede del modificador de Destreza
+de la criatura y la dote de Iniciativa mejorada (si la criatura la tiene).
+VELOCIDAD
+Este apartado da la velocidad táctica de la criatura en superficie terrestre en
+pies por acción de movimiento. Todas las velocidades deben ser divisibles
+por 5”. Las criaturas más grandes y los cuadrúpedos suelen ser más rápidos,
+y los depredadores y las criaturas famosas por su velocidad pueden llegar
+a tener una velocidad de hasta 60 a 80. Compara las velocidades de otros
+monstruos parecidos a tu concepto de monstruo para escoger un valor
+adecuado. Consulta la tabla 5-2 para algunas indicaciones y sugerencias.
+Si la criatura dispone de otras modalidades de movimiento, enumera
+todas las aplicables tras la velocidad táctica terrestre en orden alfabético.
+Si la criatura lleva puesta una armadura que reduce su velocidad, sería útil
+que hicieras constar su velocidad de movimiento reducida en una nota
+entre paréntesis a continuación de la velocidad táctica terrestre.
+CLASE DE ARMADURA
+Todas las criaturas empiezan con una CA base de 10, que se ve modificada.
+por el tamaño, Destreza, armadura (incluyendo la armadura natural), y
+escudo de la criatura. Algunas criaturas, como los monstruos inmateriales,
+también pueden tener un modificador de desvío a su CA.
+Ten en cuenta la anatomía y dureza general de la criatura cuando escojas una CÁ para tu monstruo. La tabla que figura a continuación te muestra
+algunos valores típicos de armaduras naturales.
+CA de toque: para calcular la CA de tu monstruo contra ataques de toque,
+suma solamente su modificador de tamaño, modificador de Destreza, y
+bonificador de desvío (si existe alguno) a su CA base de 10. |
+CA desprevenido: para calcular la CA de tu monstruo cuando es pillado
+desprevenido, incluye todos los elementos normales excepto el bonificador de destreza de la criatura.
+No olvides incluir el modificador de tamaño de la criatura en el cálculo
+final de la CA. Si la criatura lleva armadura, su bonificador de armadura
+natural se apila con el bonificador que proporcione su armadura. Por ejemplo, un centauro es una criatura Grande con una puntuación de Destreza
+de 14 (bonificador +2 a la CA) y una armadura natural +2. Si el centauro
+lleva un escudo pesado y un camisote de mallas, su CA será 19 (—1 tamaño,
++2 Des, +2 natural, +2 escudo pesado, +4 camisote de mallas).
+CA y VD objetivo: una CA demasiado elevada puede hacer que tu,
+monstruo sea imbatible para el VD que pretendes alcanzar. Demasiado
+baja, y tu monstruo no será un desafío en absoluto. Un buen principio a
+seguir es hacer que los componentes de la CA de una criatura sumen una
+CA total igual a 13 + VD objetivo. Por ejemplo, si deseas que tu monstruo
+tenga un VD alrededor de 8, deberías pensar en CA 21. Naturalmente,
+puedes escoger hacer que el monstruo tenga la piel algo más blanda si
+tiene otras defensas (por ejemplo, RD), o podrías elegir hacer que tu,
+monstruo sea un blanco desacostumbradamente resistente para su VD,
+proporcionándole armadura “adicional”.
+TABLA 5—2: VELOCIDADES TÍPICAS
+Tipo Lento Normal Rápido Ejemplo de criatura
+Bípedo Menudo o Pequeño 15' 20 30 Mediano (20')
+Bípedo Mediano 20 30' 40 Humano (30)
+Bípedo Grande o Enorme  30' 40' 50 Ogro (40)
+Cuadrúpedo Menudo 15 20 30' Gato (30)
+Cuadrúpedo Pequeño 30 40' 50 Perro (40')
+Cuadrúpedo Mediano 30 40' 50 Lobo (50)
+Cuadrúpedo Grande 30' 50' 60' Unicornio (60')
+o Enorme
+Volador Menudo o Pequeño  40' 50 60' Cuervo (40)
+Volador Mediano 40' 60' 90 Gárgola (60)
+Volador Grande o Enorme  60' 80' 120' Grifo (80)
+Nadador 40 60' 80'  Naga acuática (50)
+TABLA 5—3: VALORES DE ARMADURA NATURAL TÍPICOS
+Tipo Bonificador Ejemplo de criatura
+Piel normal +0 Humano
+Piel gruesa o pieles +la+3 Babuino (+1)
+Oso negro (+2)
+Tiburón (+3)
+Cuero duro +4a+7 Cocodrilo (+4)
+Oso polar (+5)
+Jabalí (+6)
+Rinoceronte (+7)
+Escamas +5 a +10 0 más Dragón (varía)
+Exoesqueleto +2 a+11 0 más Abeja gigante (+2)
+Remorhaz (+11)
+Concha o caparazón +10a+120 más Tojanida juvenil (+10)
+Terrarón (+12)
+Cuero muy duro +8 a +15 0 más Otyugh (+8)
+Kraken (+14)
+Rávido (+15)

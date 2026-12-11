@@ -1,0 +1,120 @@
+COMBATE
+Tanto el incorpóreo como el incorpóreo aterrador c
+siguientes.
+Aura antinatural (Sb): tanto los animales salv:
+cos pueden sentir la presencia antinatural de un inc
+tancia de 30”. No se acercarán voluntariamente a mi
+huirán despavoridos si se les obliga a hacerlo; mie
+dentro de ese alcance, seguirán huyendo despavori
+Impotencia ante la luz del sol (Ex): los in
+quedan totalmente impotentes cuando se ven
+expuestos a la luz solar natural (no simplemente Y
+un conjuro de luz del día), y huyen de ella.
+INCORPÓREO
+El combate cerrado contra un incorpóreo resulta p
+groso, debido a su mortífero toque.
+Consunción de Constitución (Sb): las criaturas vivas alcanzadas por el ataque de toque del
+incorpóreo deben tener éxito en una salvación de
+Fortaleza (CD 14) o sufrirán la consunción de 1d6
+Constitución. La CD de la salvación utiliza el bonif
+de Carisma. Por cada uno de esos ataques que teng
+éxito, el incorpóreo adquirirá 5 puntos de golpe
+temporales.
+Crear engendro (Sb): todo humanoide muerto /
+por un incorpóreo se convierte a su vez en otro
+incorpóreo al cabo de 1d4 asaltos. Su cuerpo 4
+permanecerá intacto e inanimado, pero su espíritu será arrancado de su cuerpo y transformado. El
+engendro se encontrará bajo las órdenes del incorpóreo que lo haya creado y permanecerá esclavizade
+engendro no conservará ninguna de las aptitudes qu
+Incorpóreo
+Muerto viviente Medi:
+Dados de golpe: 5d12 (32 pg)
+Iniciativa: +7
+Velocidad: VI 60' (buena) (12 casilla
+Ataque base/Presa: +2 /—
+Ataque: toque incorporal +5 c/c (
+de Constitución)
+Ataque completo: toque incorporal +5 c/c (
+de Constitución)
+Espacio /Alcance: 5/5
+Ataques especiales: consunción de Constitu
+Cualidades especiales: aura antinatural, impoter
+incorporal, rasgos de mu:
+expulsión +2, visión en le
+Salvaciones: Fort +1, Ref +4, Vol +6
+Características: Fue —, Des 16, Con -,
+Habilidades: Averiguar intenciones +8
+Diplomacia +6, Esconder
+Intimidar +10, Supervive:
+Dotes: Alerta”, Iniciativa mejora
+Reflejos de combate
+Entorno: cualquiera
+Organización: solitario, banda (2-5) o ma
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: legal maligno (siempre)
+Avance: 6-10 DG (Mediano)
+Ajuste de nivel: —
+INCORPÓREO ATERRADOR
+omparten las aptitudes Los incorpóreos más antiguos y más malévolos acechan en las profu
+dades de templos olvidados y otros lugares abandonados. Pueden senti | |
+jes como los domésti- aproximación de criaturas vivas y sienten la necesidad de alimentarse de
+orpóreo hasta una dis- ellas. A
+pesar de su tamaño, el incorpóreo aterrador posee.
+una rapidez sobrenatural, y saca partido de:
+su dote de Ataque elástico y su alcance:
+natural para golpear con precisión mortifera.
+y fundirse de nuevo con las sombras, o
+N_ las paredes. .
+Consunción de Constitución Sol
+criaturas vivas alcanzadas por el ataque
+toque de un incorpóreo aterrador deben
+tener éxito en una salvación de Fo
+(CD 25) o sufrirán la consunción di
+puntos de Constitución. La CD de lasal.
+vación utiliza el bonificador de Carisma.
+Por cada uno de esos ataques que tenga.
+éxito, el incorpóreo adquirirá 5 puntos de
+golpe temporales. )
+Crear engendro (Sb): todo humanoide
+muerto por un incorpóreo aterrador se convierte
+pda a su vez en otro incorpóreo al cabo de 1d4 asaltos Su!
+cuerpo permanecerá intacto e inanimado, pero su espt
+ritu será arrancado de su cuerpo y transformado. El engendrose:
+encontrará bajo las órdenes del incorpóreo aterrador que lo haya.
+creado y permanecerá esclavizado hasta su muerte, Un engendro n
+conservará ninguna de las aptitudes que tuviera en vida.
+Sentir vida (Sb): un incorpóreo aterrador percibe y |
+a criaturas vivas hasta ahasta 60", como si poseyera la apti
+2nos de esa distancia, y
+ntras continúen
+dos.
+corpóreos
+Incorpóreo
+puntos de
+icador
+hasta su muerte. Un vVista ciega. También percibe la intensidad de sus fuerzas vitales defo
+¡e tuviera en vida. automática, como si hubiera lanzado un conjuro de reloj de la muerte, |
+Incorpóreo aterrador l
+ano (incorporal) Muerto viviente Grande (incorporal)
+Ss) Vl 60' (buena) (12 casillas) E
+que 15, desprevenido 12 25 (1 tamaño, +9 Des, +7 desvío), toque 25, ,
+desprevenido 16 a
+1d4 más 1d6 de consunción toque incorporal +16 c/c (2dé6 más 1d8 de consunción de
+Constitución) E
+1d4 más 1d6 de consunción toque incorporal +16 c/c (2d6 más 1d8 de consunción de
+Constitución) ;
+ión, crear engendro consunción de Constitución, crear engendro J re
+1cia ante la luz del sol, rasgos de aura antinatural, impotencia ante la luz del sol, rasgosde :
+orto viviente, resistencia a la incorporal, rasgos de muerto viviente, sentir vida hasta
+oscuridad hasta 60' 60', visión en la oscuridad hasta 60' A
+, Avistar +12, Buscar +10, Averiguar intenciones +23, Avistar +25, Buscar +22, Diploma o
+se +11, Escuchar +12, +9, Esconderse +24, Escuchar +25, Intimidar +26, Saber dal
+ncia +2 (+4 a seguir rastros) (religión) +22, Supervivencia +4 (+6 a seguir rastros) alí
+da*, Lucha a ciegas, Alerta?, Ataque natural mejorado (toque incorpora) Ataque e
+elástico, Esquiva, Iniciativa mejorada*, Lucha a ciegas, ls
+Movilidad, Reflejos de combate |
+cualquiera l 1
+nada (6-11) solitario
+ninguno —Y E
+legal maligno (siempre) E

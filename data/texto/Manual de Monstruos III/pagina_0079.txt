@@ -1,0 +1,107 @@
+CRISÁLIDA
+El aspecto más llamativo de un foelarca no tiene nada que ver
+con su vida, más bien con su muerte. Cuando un foelarca muere,
+explota con una gigantesca llamarada. Estas llamaradas dejan
+un pequeño huevo de cristal negro. El huevo irradia levemente
+magia de transmutación, pero por lo demás no tiene propiedades
+mágicas. El huevo negro tiene dureza 5, 20 puntos de golpe e
+inmunidad al fuego.
+Si el huevo no es dañado, en 24 horas eclosiona a una nueva
+criatura: un foera, un pájaro maravilloso que se parece mucho
+al fénix de la leyenda. Aunque el foera retiene muchas de las
+aptitudes del foelarca, este maravilloso pájaro de plumas rojas y
+doradas no tiene memoria alguna sobre la vida del foelarca. De
+hecho es una nueva criatura.
+FOERA
+Bestia mágica Mediana (fuego)
+Iniciativa: +3
+Velocidad: 20' (4 casillas), Vl 60'(regular)
+CA: 16 (natural +3, Destreza +3), toque 13,
+desprevenido 13
+Ataque base/Presa: +3/+4
+Ataque: mordisco +4 c/c (1d6+1 más 1d6 fuego)
+Ataque completo: mordisco +4 c/c (1d6+1 más 1d6 fuego) y
+garras +2 c/c (1d4 más 1d6 fuego)
+Frente/Alcance: 5/5'
+Ataques especiales: arma de aliento, calor, incendiar
+Cualidades especiales: fuego curativo, inmunidad al
+fuego, renacer de las cenizas, visión en la oscuridad 60,
+vulnerabilidad al frío
+Tiros de salvación: Fort +4, Ref +6, Vol +2
+Características: Fue 12, Des 17, Con 13, Int 2, Sab 12,
+Car 15
+Habilidades: Avistar +6, Escuchar +6
+Dotes: Alerta*, Ataque múltiple, Ataque en vuelo
+VARIANTES DE FOELARCA Y FOERA
+El vazalkión y el vazalka (descritos a continuación) son variantes basadas en el frío del foelarca y el foera, respectivamente. Otras variantes
+elementales también pueden existir.
+VAZALKIÓN Y VAZALKA
+Los vazalkión son criaturas que habitan en lugares fríos, y similares
+en apariencia a los foelarcas, excepto que tienen un plumaje de color
+blanco plateado y una piel azul pálido, además de un aura gélida.
+Cuando un vazalkión muere, se convierte en una pila de hielo medio
+derretido y deja tras de sí un huevo negro cristalino, que es frío al tacto
+(dureza 5, 20 puntos de golpe, inmunidad al frío). Después de 24
+horas, un huevo de vazalkión que no esté dañado, eclosiona y surge
+un vazalka, una variante basada en el frío de un foera.
+En el escenario de cgimpaña de EBERRON, los vazalkión y los vazalkas suelen establecér su guarida cerca de portales a Risia, el plano
+de hielo.
+Vazalkión: un vazalkión posee estadísticas y aptitudes similares a
+las de un foelarca, excepto las que se nombran a continuación:
+Subtipo de frío: un vazalkión tiene el subtipo de frío en lugar del subtipo de fuego.
+Daño: un vazalkión inflige 1d6 puntos de daño por frío (en lugar de
+daño por fuego) cuando impacta con un arma.
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 3
+Tesoro: no
+Alineamiento: siempre neutral a
+Avance: 4-9 DG (Mediano)
+Ajuste de nivel: — E
+Este brillante pájaro emplumado tiene plumas de color rojo y oro.
+En contraste con su belleza, su fuerte pico retorcido y sus garras
+parecen capaces de desgarrar la piel de los huesos. Una larga
+cola de plumas ondula tras la criatura mientras vuela, dejando
+un destello de calor a su paso. s ,
+Una vez que ha eclosionado, un foera suele encontrar un lugar
+remoto en un bosque donde anidar. Se alimenta de pequeños
+mamíferos y tiende a evitar a las criaturas más grandes. Sin
+embargo, son muy territoriales e intentan ahuyentar a los intrusos de su territorio en el bosque. Si se ve obligado, un foera celoso
+no duda en incendiar su hogar boscoso para evitar dejarlo de las
+manos de los intrusos.
+Estas criaturas no arriesgan sus vidas voluntariamente.
+Parece que no tienen conocimiento de su poder de renacer de
+las cenizas.
+Un foera mide unos 7 de largo desde su pico hasta la punta de
+su larga cola. Pesa alrededor de 250 1b.
+COMBATE
+Un foera en combate utiliza su dote de Ataque en vuelo
+profusamente, confiando en el desgaste de varios ataques
+de fuego para debilitar sus enemigos con la esperanza de
+expulsarlos.
+Arma de aliento (Sb): línea de fuego de 30', 3/día, daño 5d4
+fuego, Reflejos CD 12 mitad. La CD de la salvación se basa en la
+Constitución.
+ASS TS ERES TANGERINE
+Muerte agónica (Sb): cuando muere, un vazalkión inflige daño por
+frío en lugar de daño por fuego cuando explota.
+Enfriar (Ex): igual que la aptitud de calentar de un foelarca, excepto
+que inflige daño por frío.
+Frío curativo (Sb): igual que la aptitud de fuego curativo de un
+foelarca, excepto que sólo se aplica los ataques de frío.
+Vazalka: el vazalka no posee la aptitud de incendiar del foera. Las
+estadísticas y aptitudes de un vazalka son iguales a las de un foera,
+excepto las que se nombran a continuación:
+Subtipo de frío: un vazalka tiene el subtipo de frío en lugar del subtipo de fuego.
+Daño: un vazalka inflige 1d6 puntos de daño por frío (en lugar de
+daño por fuego) cuando impacta con un ataque de garra o pico.
+Arma de aliento (Sb): línea de frío de 30', 3/día, daño 5d4 frío, Reflejos CD 12 mitad. La CD de la salvación se basa en la Constitución.
+Enfriar (Ex): igual que la aptitud de calentar de un foera, excepto
+que inflige daño por frío.
+Frío curativo (Sb): igual que la aptitud de fuego curativo de un foera,
+excepto que sólo se aplica los ataques de frío.
+Golpe escalofriante (Ex): una criatura golpeada por el mordisco o la
+garra de un vazalka debe realizar un TS de Fortaleza CD 12 o quedará
+estremecido durante 1d4 asaltos. La CD de la salvación se basa en la
+Constitución.
+PARAS ESE TESTI ATT STARR RRE ITCR

@@ -1,0 +1,108 @@
+SSVAKLOR
+Dragón Mediano
+Iniciativa: +1
+Velocidad: 40' (8 casillas), Nd 40'
+CA: 21 (Destreza +1, natural +11), toque 11, desprevenido 21
+Ataque base/Presa: +15/+19
+Ataque: mordisco +14 c/c (2d6+9/19-20 más veneno)*
+Ataque completo: mordisco +14 c/c (2d6+9/19-20 más
+Frente/Alcance: 5/5'
+Ataques especiales: arma de aliento, aptitudes sortílegas,
+veneno
+Cualidades especiales: inmunidad a los efectos de sueño
+mágico, veneno y parálisis, olfato, RC 18, RD 10/magia,
+sentido ciego 60, visión en la oscuridad 60', visión en la
+penumbra
+Tiros de salvación: Fort +16, Ref +10, Vol +8
+Características: Fue 19, Des 12, Con 24, Int 9, Sab 8, Car 12
+Habilidades: Averiguar intenciones +17, Avistar +17,
+Diplomacia +5, Disfrazarse +1 (actuar +3), Engañar
++19, Escuchar +17, Intimidar +3, Nadar +12, Saltar +8,
+Supervivencia +17
+Dotes: Arma natural mejorada (garra), Arma natural mejorada
+(mordisco), Ataque poderoso, Crítico mejorado (mordisco),
+Hendedura, Reflejos de combate
+Entorno: pantanos templados
+Organización: solitario, pareja o nidada (3-5)
+Valor de desafío: 10
+Tesoro: doble estándar
+Alineamiento: siempre caótico maligno
+(Enorme)
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso.
+Esta criatura es un dragón alargado, similar a una serpiente.
+Sus escamas tienen un estampado de color verde brillante con
+rombos negros. De los colmillos que sobresalen de su gran mandíbula gotea un fluido viscoso.
+Igual que los yuan-ti son descendientes de los humanos cuya
+sangre fue mezclada con la de las serpientes, los ssvaklor se
+originaron de un cruce entre los dragones y los yuan-ti. Los
+ssvaklor y los yuan-ti tienen mucho en común y a menudo trabajan juntos.
+Aunque los ssvaklor no tienen tanta astucia e inteligencia
+natural como los yuan-ti, les gusta participar en los complejos
+planes creados por estos humanoides monstruosos.
+Los ssvaklor pueden alzarse sobre sus patas traseras pero prefieren maniobrar a cuatro patas. Una criatura atípica mide 8' del
+hocico a la cola y pesa 120 lb.
+Los ssvaklor hablan común, dracónico y yuan-ti.
+COMBATE
+La ventaja de un ssvaklor en combate se encuentra en sus ataques
+cuerpo a cuerpo. Debilitará a un grupo de enemigos con su arma
+de aliento y a continuación se lanzará cuerpo a cuerpo mientras
+espera recobrar el uso de su arma de aliento.
+Un ssvaklor prefiere luchar solo o en compañía de criaturas
+que sean inmunes a su arma de aliento venenosa. Apenas tiene
+paciencia para tomar en consideración el bienestar de sus aliados que sean vulnerables a su aliento, por lo que los aliados de
+un ssvaklor a menudo se encuentran dentro del área afectada
+cuando el Ssvaklor utiliza su arma de aliento.
+Un ssvaklor normalmente ataca utilizando su dote de aia
+poderoso, recibiendo una penalización de -5 al ataque y ganando
+un bonificador +5 al daño. e
+Arma de aliento (Sb): cono 30' de gas venenoso, una vez cada
+1d4 asaltos, daño 1d4 Con, Fortaleza CD 24 mitad. La CD de la
+salvación se basa en la Constitución.
+Veneno (Ex): herida, Fortaleza CD 24, daño inicial parálisis,
+daño secundario 1d4 Con. La CD de la salvación se basa en la
+Constitución.
+Aptitudes sortílegas: 1/día: causar miedo (CD 12), enmarañar
+(CD 12), trance animal (CD 13), oscuridad (CD 13). Nivel de lanza-
+Habilidades: un ssvaklor tiene un bonificador racial +8 en
+cualquier prueba de Nadar para realizar cualquier acción especial
+o evitar un peligro. Siempre puede elegir 10 en una prueba de
+Nadar, incluso si esta distraído o amenazado. Puede utilizar la
+acción de correr mientras nada, siempre y cuando nade en línea
+recta,
+SSVAKLOR MAYOR
+Dragón Grande
+Iniciativa: +6
+Velocidad: 50' (10 casillas), Nd 50'
+CA: 31 (Destreza +2, natural +20, tamaño 1), toque 11,
+desprevenido 29
+Ataque base/Presa: +30/+42
+Ataque: mordisco +32 c/c (3d6+13/19-20 más veneno)*
+Ataque completo: mordisco +32 c/c (3d6+13/19-20 más
+Frente/Alcance: 10/10'
+Ataques especiales: arma de aliento, aptitudes sortílegas,
+escupir, veneno
+Cualidades especiales: inmunidad a los efectos
+de sueño mágico, veneno y parálisis, olfato, RC 28, RD 15/
+magia, sentido ciego 60 visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +26, Ref +19, Vol +17
+Características: Fue 27, Des 14, Con 28, Int 9, Sab 10,
+Car 12
+Habilidades: Averiguar intenciones +33, Avistar +33,
+Diplomacia +5, Disfrazarse +1 (actuar +3), Engañar
++34, Escuchar +33, Intimidar +3, Nadar +16, Saltar +16,
+Supervivencia +33
+Dotes: Arma natural mejorada (garra), Arma natural
+mejorada (mordisco), Ataque poderoso, Crítico mejorado
+(garra), Crítico mejorado (mordisco), Gran hendedura,
+Hendedura, Luchar a ciegas, Rastrear, Reflejos de
+combate
+Entorno: pantanos templados
+Organización: solitario, pareja o nidada (3-5)
+Valor de desafío: 20
+Tesoro: doble estándar
+Alineamiento: siempre caótico maligno
+Avance: 31-45 DG (Enorme)
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso.

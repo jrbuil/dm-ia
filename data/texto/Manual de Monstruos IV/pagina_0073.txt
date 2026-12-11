@@ -1,0 +1,104 @@
+: ENGENDRO
+Esta monstruosidad deforme parece haber sido despellejada y quemada
+viva, y sus miembros convertidos en una parodia mutilada. Carece de
+ojos y aúlla con un deseo irrefrenable de sangre.
+ENGENDRO ATORMENTADO VD 3
+Ajeno Mediano (caótico, extraplanario, maligno) siempre CM
+Inic +0; Sentidos ciego, vista ciega 120' Escuchar +10
+Idiomas comprende el abisal
+CA 14, toque 10, desprevenido 14 (+2 armadura, +2 natural)
+Inmune ataques de mirada, efectos visuales, ilusiones
+Vel 20' (4 casillas)
+C/C lanza corta de hueso +8 (1d6+4 más dolor) y garra doble +3
+C/C garra doble +8 (2d4+6)
+A distancia lanza corta de hueso +4 (1d6+4 más dolor)
+Espacio 5'; Alcance 5”
+Atq base +4; Prs +8
+Opciones de ataque dolor, golpe alineado (caótico, maligno)
+Características Fue 19, Des 10, Con 22, Int 6, Sab 11, Car 12
+Dotes Dureza, Soltura con una habilidad (Escuchar)
+Habilidades Esconderse +7, Escuchar +10, Intimidar +8, Moverse
+sigilosamente +7, Saltar +5, Trepar +11
+Avance 5-8 DG (Mediano)
+Posesiones armadura remendada (cuenta como cuero), lanza
+corta de hueso
+Dolor (Sb): una criatura viva herida por la lanza corta de hueso
+de un engendro atormentado sufrirá 2d6 puntos de daño
+adicional, y quedará indispuesta por el dolor durante 1 asalto.
+Un TS de Fortaleza contra CD 18 con éxito reduce el daño
+a la mitad y niega la indisposición. La CD del TS se basa en
+Constitución.
+Los engendros atormentados existen porque la maldad de los
+demonios no conoce límites. Estas criaturas, restos de almas
+buenas capturadas y atormentadas en el Abismo, sólo viven para
+causar dolor. El miedo y el tormento los han convertido en lo
+que son, y los engendros sólo quieren que todos los seres vivos
+compartan su angustia.
+ESTRATEGIAS Y TÁCTICAS
+Los engendros atormentados cargan al combate sin importarles
+cualquier peligro para su seguridad. No emplearán ninguna
+estrategia más allá de atacar a la criatura viva más cercana. Los
+engendros atormentados suelen ignorar a los muertos vivientes
+y constructos, a menos que los ataquen primero, e incluso entonces preferirán volverse contra otros rivales que puedan sentir
+dolor. Las únicas excepciones son su propia raza y los demonios.
+Los engendros atormentados temen por naturaleza a los demonios u otras criaturas infernales, y las rehúyen de inmediato en
+combate.
+Los engendros atormentados empuñan siniestras lanzas cortas
+creadas con sus propios huesos rotos. Rara vez arrojarán estos preciados tesoros, prefiriendo usarlos en cuerpo a cuerpo, aunque si
+no tienen más alternativa podrían lanzarlas contra un enemigo
+al que estén seguros de matar.
+ENCUENTRO DE EJEMPLO
+Los engendros atormentados no parlamentan ni piden o dan
+cuartel. Sólo existen para hacer que el resto de seres vivos sientan
+su dolor, meta que persiguen de forma implacable. Los infernales
+los emplean como carne de cañón, empujándolos al combate por
+delante de ellos. Quienes emplean de esta forma a los engendros
+atormentados suelen contar con cuatro o más de ellos, tras haber
+vaciado sus cámaras de tortura abisales de víctimas. Aveces algún
+mortal puede hacerse con el control de un engendro atormentado,
+mediante el uso de conjuros de convocación o como “regalo” de
+un infernal.
+Manada (NE 10): un vroc llamado Azrath descubrió un umbral
+abierto al plano Material, mientras transportaba a cuatro engendros atormentados al servicio de una márilith. El umbral se cerró
+a sus espaldas y ahora Azrath recorre la campiña en busca del
+ser que abrió el portal, para controlar su poder. Azrath sigue a su
+manada de engendros atormentados desde el aire, viendo como
+atacan y aniquilan a cualquier criatura mayor que un conejo. A
+veces el vroc guía a estas criaturas hacia algún objetivo que no
+puedan ver. Cuando los enemigos son dignos de su atención,
+el vroc deja que los engendros los ataquen durante unos asaltos
+antes de lanzar imagen múltiple y heroísmo sobre sí mismo. Después
+Azrath usará su chillido aturdidor contra los enemigos aéreos,
+antes de aterrizar para atacar con sus esporas y armas de cuerpo
+a cuerpo.
+ECOLOGÍA
+Los engendros atormentados no contribuyen en nada a la ecología
+local, salvo para destruirla. Aunque no comen, matan y mutilan
+a placer. Lo normal es que ignoren a las criaturas Menudas o
+menores en favor de presas mayores, pero si no hay nada más que
+atacar, llegarán incluso a aplastar a los insectos. Los engendros
+atormentados nunca se atacarán entre sío a otros demonios, y no
+les interesan los seres que no puedan sentir dolor, como muertos
+vivientes o constructos. Si se los deja vagar sin control por una
+región, sus correrías podrían conllevar una pérdida irreparable
+de depredadores y herbívoros.
+CONOCIMIENTO SOBRE LOS ENGENDROS
+ATORMENTADOS
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los engendros atormentados. Cuando un personaje realice una prueba con éxito descubrirá estos datos, incluyendo
+los de las CD inferiores.
+Saber (los Planos)
+CD Resultado
+13 Esta criatura es un engendro atormentado, un
+demonio menor. Este resultado revela todos sus
+rasgos de ajeno.
+18 Losengendros atormentados son los restos de almas
+buenas torturadas más allá de la cordura humana. Sólo
+existen para causar sufrimiento a los demás. Sus
+lanzas cortas de hueso pueden causar un dolor
+nauseabundo a los vivos.
+23  Unengendro atormentado suele ignorar a los objetivos
+no vivos y a las criaturas Menudas o más pequeñas. A
+pesar de carecer de ojos, puede detectar a víctimas a
+120' de distancia; es imposible ocultarse de un
+engendro atormentado a esa distancia.

@@ -1,0 +1,93 @@
+5e decide por la opción de ataque wen consecuencia, sólo realiza
+un ataque), la criatura utilizará su bonificador de ataque principal.
+A menos que se indig 1e lo contrario, un arma natural supone Luna
+amenaza de entico con un resultado natural de 20 en la tirada de ataque.
+Armas manufacturadas: las cristuras que usen espadas, arcos,
+lanzas y demás seguirán las mismas reglas que los personajes. Enoca
+siones, Uña eñaátura combinaráa un afaqué con arma manufacturada
+contunoo masatagl
+$ con sus armas naturales, Todos los ataques cc
+armas naturales usados de esta manera se considerarán ataques se
+cundarios, independientemente de si eran principales o secundarios
+en la secuencia de ataque con armas naturales de la criatura.
+DAÑO
+Esta línea indica el daño infligido por cada uno de los araques de
+la criatura,
+Armas naturales: el daño del ataque principal de una criatura incluye su modificador de Fuerza completo (una vez y media
+su bonificador de Fuerza, siempre que efecrúe un solo ataque, O
+su bonificador de Fuerza, si tiene varias armas naturales o varios
+ataques con la misma arma natural). A los ataques secundarios
+sólo se les añade la mitad del bonificador de Fuerza de la criatu
+ra, Si algún araque causa un efecto especial aparte del daño (veneno, enfermedad, consunción de energía, parálisis, etc.), tam
+bién se indica aquí. Salvo que se indique lo contrario, las
+criaturas infligen doble daño cuando asestan un golpe crítico,
+Las armas naturales están clasificadas por tipos, como el resto de
+las armas (ver Cualidades de las armas, en el capítulo 7 del Manual
+del jugador). Los tipos más comunes se resumen a continuación
+Aguijón: la criatura clava su aguijón, infligiendo daño perfo
+rante. Los aguijones suelen estar envenenad
+Cornada: la criatura clava sus antenas, cuernos u otros apéndi
+ces similares, infligiendo daño perforante.
+Garra o desgarramiento: la criatura rasga con un apéndice afilado, infligiendo daño perforante y cortante.
+Golpetazo o coletazo: la criatura golpea a sus oponentes con un
+apéndice, infligiendo daño contundente,
+Mordisco: la criatura ataca con la boca, infligiendo daño pertorante, cortante y contundente,
+Armas manufacturadas: las criaturas que usen espadas, arcos,
+lanzas y demás seguirán las mismas reglas que los personajes. Indepe ndientemente de cuántas manos (u otros apéndices capaces
+de blandir un arma posea la criatura, sólo una de ellas es hábil, el
+resto cuentan como manos torpes. El bonificador de un ataque
+con arma cuerpo a cuerpo depende de la mano o manos que empuñen el arma, como se indica en la siguiente tabla. El multiplica
+dor indicado se aplica al bonificador de Fuerza de la criatura (si lo
+tiene), y el resultado se añade al daño obtenido en la tirada.
+Arma sostenida con
+Tipo de Mano Mano Mano hábil Dos manos
+arma hábil torpe y mano torpe torpes
+Ningún arma normal puede empuñarse con más de dos manos.
+Una versión de un arma hecha a medida sí podría empuñarse
+con más de dos manos; en ese caso, el bonificador de daño adicional se aplicaria a cada mano torpe adicional,
+El penalizador de Fuerza se aplica al daño del arma normal.
+mente (1Xsu valor), no importa cuántas o qué manos se usen paraempuñarla, Este penalizador no se acumula cuando se usa una
+mano adicional para sostener el arma.
+Si un monstruo posee las dores de Combate con múltiples armas o Multidextrismo, todas sus manos se consideran hábiles a
+efectos de bonificadores de daño.
+FRENTE/ALCANCE
+Esta línea describe cuánto espacio necesita la criatura para combatireficazmente, y lo cerca que debe estar de un oponente para amenazarlo. Esta información se presenta en el formato "Xx Y/Z"
+Los números situados antes de la barra indican el espacio de combare de la criatura (primero anchura y luego longitud). El número
+después de la barra es el alcance natural de la criarura.
+Si la criatura dispone de un alcance excepcional debido a algún ar
+ma, tentáculo, o similar, el alcance ampliado y su origen estarán indicados entre DArentesis. Un arma natural que proporcione un alcance
+excepcional (como la cola de la raya nube, o el tentáculo desgarrador
+de la cria lunar) puede usarse contra enemigos adyacentes a la criarura.
+El epígrafe Frente/Alcance de una criatura depende de su tama
+ño y anatomía, como se resume en la siguiente tabla:
+FRENTE/ALCANCE SEGÚN TAMAÑO DE LA CRIATURA
+Alcance
+Tamaño Ejemplo Frente” natural
+Minúsculo Mosca común 1/2 por 1/2 O
+Dirminuto Sapo V por Y 10
+Menudo Málvalock 21/2 por2 1/2 0
+Pequerio hitcachitl 5' por 5' Ñ
+Mediano Humano 5! por 5" E
+Crande (alta)'* Guardián rúnico S' por5' o
+Grande (larga) Tumborg 5' por 10' E
+Enorme (alta)? Bestia lunar 10 por 10 s
+Enorme (larga)j Serpiente de bronce  10'por20' o
+Araña sombría 15' por 15' o
+Cargantuesco (alta)**  Juntacadáveres 20' por 20' 20
+Gargantuesco (larga)  Sierpe demoníaca 10' por 40' 0
+Megalodón 20' por 40' 10
+Colosal [alta]? Gigante de la montaña 40' por 40' 25
+Colosal (larga) y Leviatán 50' por 200' 15
+“Anchura por longitud.
+“Las craturas altas son las que son más altas que largas o anchas. Las
+largas son las que son tan o más largas, o tan o más anchas, que altas.
+fLas criaturas grandes y largas pueden ser de distintas formas. Un
+juntacadáveres Gargantuesco ocupa un área de 20' cuadrados, pero una
+sierpe demon/aca Gargantuesca ocupa un área de 40' de largo por 10' de
+ancho (si la sierpe demonlaca se enroscara en forma de círculo, ocupara
+un área de 20' cuadrados)
+APTITUDES ESPECIALES
+Muchas criaturas poseen aptitudes insólitas, que pueden incluir formase speciales de ataque, resistencia o vulnerabilidad a ciertos tipos de
+daño y sentidos agudos, entre oras cosas. En el epígrafe de un mons
+truo, esas aptitudes figuran divididas entre Ataques especiales y Cualidades especiales, Esta segunda categoría incluye defensas, vulnerabili
+dades y orras aptitudes especiales que no sean modalidades de ataque

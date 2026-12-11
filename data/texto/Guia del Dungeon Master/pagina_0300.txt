@@ -1,0 +1,92 @@
+TABLA 8—3: VENENOS
+Veneno Transmisión Daño inic
+Líquido cerebral de carroñero reptante Contacto CD 13 Parálisis
+Vomicalia Contacto CD 13 0
+Pasta de raíz de viraguia Contacto CD 16 1 Des
+Raíz de terinav Contacto CD 16 1d6 Des
+Residuo de hoja de cativera Contacto CD 16 2d12 pg
+Extracto de loto negro Contacto CD 20 3d6 Con
+Bilis de dragón Contacto CD 26 3d6 Fue
+Veneno de ciempiés Pequeño Herida CD 11 1d2 Des
+Veneno de víbora negra Herida CD 11 1d6 Con
+¿Raíz de sanguinaria Herida CD 12 0
+_ Aceite de sangreverde Herida CD 13 1 Con
+Veneno drow Herida CD 13 Inconscie
+Hiñito azul Herida CD 14 1 Con
+Veneno de araña de tamaño Mediano Herida CD 14 1d4 Fue
+Esencia de sombra Herida CD 17 1 Fue*
+Veneno de draco Herida CD 17 2d6 Con
+Veneno de avispa gigante Herida CD 18 1d6 Des
+Veneno de escorpión Grande Herida CD 18 1d6 Fue
+Hoja mortal Herida CD 20 1d6 Con
+Veneno de gusano púrpura Herida CD 24 1d6 Fue
+Seta listada Ingestión CD 11 ] Sab
+Arsénico Ingestión CD 13 1Con
+Musgo del yo Ingestión CD 14 1d4 Int
+¿Aceite de gárrala Ingestión CD 15 0
+¿Polvo de liche Ingestión CD 17 2d6 Fue
+¡Pólvoras de asaltante oscuro Ingestión CD 18 2d6 Con
+¡Polvo de ungol Inhalación CD 15 1 Car
+| Bruma de la demencia Inhalación CD 15 1d4 Sab
+¡Efluvios somarreros Inhalación CD 18 1 Con*
+* Consunción permanente, no daño temporal.
+Riesgos de usar venenos
+"Un personaje tiene un 5% de probabilidad de sufrir él mismo los efectos
+del veneno cada vez que lo unta sobre unarma o lo prepara de alguna otra
+manera. Además, un personaje que saque un. 1 en un ataque con un arma .
+envenenada debe superar un TS de Reflejos de CD 15 o envenenarse con,
+su arma a sí mismo sin querer. : 4
+Inmunidad al veneno
+Los dracos, las medusas y otras criaturas con ataques con veneno sarncal]
+son inmunes a su propio veneno. Las criaturas no vivientes (constructos
+y muertos vivientes) y las criaturas sin metabolismo (como los elementales) son siempre inmunes al veneno. Los cienos, las plantas y algunos tipos de ajenos (como los tanarri) también son inmunesal veneno, aunque
+se podría crear un veneno especialmente a fin de causarles daño.
+VISIÓN EN LA OSCURIDAD
+'Lavisión en la oscuridad es la aptitud extraordinaria de ver en la oscuridad sin
+¿ningún tipo de luz, hasta una distancia especificada que depende de la criatura. La visión en la oscuridad es sólo en blanco y negro (no se pueden distinguir
+colores). No permite a los personajes ver nada que no sean capaces de ver de
+otra manera; los objetos invisibles siguen siendo invisibles, y las ilusiones siguen siendo visibles con la forma que parecen tener. Así mismo, la criatura
+con visión en la oscuridad puede sufrir ataques de mirada normalmente.
+La presencia de luz no entorpece la visión en la oscuridad. Siun personaje tiene visión en la oscuridad con un.alcance de 60' y está en una zona
+iluminada en un radio de 20, el personaje puede ver normalmente en la
+¿zona iluminada y 40' más allá gracias a la visión en la oscuridad.
+VISIÓN EN LA PENUMBRA —
+Los personajes con visión en la penumbra tienen unos ojos tan sensibles
+ala Juzque pueden ver el doble de lo normal en una zona que no esté muy
+¡iluminada. Así, si un grupo de aventureros pasa por una zona oscura COn
+una antorcha que les ilumina en un radio de unos 20', un elfo con visión |
+en la penumbra podrá ver hasta un radio de 40' desde donde esté la antor-,
+Precio
+Daño secundario
+ncia Inconsciencia durante 2d4 horas 75. po
+Inconsciencia 120po ,
+Inconsciencia 90 po
+cha. La visión en la penumbra permite ver los colores. Un lanzador de
+conjuros con visión en la penumbra puede leer un rollo de pergamino
+aunque la única fuente de luz sea la llama de una minúscula vela a su lado.
+Los personajes con visión en la penumbra pueden ver tan bien como
+si fuera de día en una noche de luna llena.
+ISTA CIEGA Y SENTIDO CIEGO
+Algunas criaturas poseen vista ciega, la aptitud extraordinaria de usar un
+sentido no visual (o una combinación de éstos) para actuar con normalidad
+sin ver. Estos sentidos pueden ser la sensibilidad a las vibraciones, un olfato
+u oído muy desarrollados o la ubicación por eco. Esta aptitud hace que la invisibilidad y la ocultación (incluso la oscuridad mágica) no afecten a la criatura (aunque sigue sin poder ver criaturas etéreas). Esta habilidad funciona
+dentro de un alcance que se especifica en la descripción de cada criatura.
++ La vista ciega no permite a una criatura distinguir el color o los contrastes visuales. Con vista ciega, una criatura no puede leer.
++ La vista ciega hace que una criatura no pueda ser víctima de ataques de
+mirada (aunque la visión en la oscuridad no los evita).
++ Los ataques cegadores no penalizan a la criaturas que emplean vista ciega.
++ Losataques ensordecedores desbaratan la vista ciega si ésta se basa en el
+sentido del oído (como hace la ubicación por eco de un murciélago).
++ La vista ciega funciona bajo el agua, pero no en el vacío,
++ La vista ciega niega los efectos de desplazamiento y contorno borroso.
+Sentido ciego: otros seres poseen sentido ciego, una habilidad inferior que
+permite ala criatura percibir cosas que no ve, pero sin la precisión de lavistaciega. Por regla general, la criatura con sentido ciego no tiene que realizar pruebas ,
+de Avistar o Escuchar para captar y localizar seres dentro del alcance de suapti-.
+¿tud, siempre y cuando tenga línea de efecto hasta ellos, Cualquier oponente ,
+que la criatura sea incapaz de ver. contará con una ocultación total (50%.de po-.
+sibilidades de fallar) frente a la criatura con sentido ciego, y ésta seguirá su-,
+friendo las posibilidades habituales de fallar cuando ataque a enemigos con
+ocultación. La visibilidad continúa afectando al movimiento de una criatura
+consentido ciego. Aun ser con esta aptitud se le sigue negando su bonificador
+de Destreza en la CA contra los ataques de criaturas que no pueda ver.

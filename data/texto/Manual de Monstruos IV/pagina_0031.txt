@@ -1,0 +1,105 @@
+AVISPA AULLADORA
+Las avispas aulladoras son criaturas extrañas creadas por el poderoso mago Otiluke, quien deseaba crear un híbrido entre insecto
+y mamífero para vigilar su torre frente a una cábala de slaad que
+querían matarlo. Los primeros experimentos dieron como resultado a las avispas aulladoras. Otiluke pretendía destruir a las
+criaturas, ya que atacaban a los visitantes tanto como a sus enemigos. Por desgracia, los slaad atacaron poco después de completar
+los primeros experimentos. En la confusión del combate, algunas
+avispas aulladoras huyeron del lugar. Ellas y su descendencia han
+extendido sus nidos por todo el mundo.
+Flotando en el aire, con sus alas zumbando con un runrún constante,
+parece haber un avispón de gran tamaño con la cabeza parecida a la
+de un babuino. Cuando os ve, emite un chillido de furia.
+AVISPA AULLADORA VD 1
+Aberración Pequeña normalmente CM
+Inic +1; Sentidos Visión en la oscuridad 60”; Avistar +4,
+Escuchar +3
+Idiomas —
+CA 14, toque 12, desprevenido 13 (+1 Des, +1 tamaño, +2 natural)
+Vel 10' (2 casillas), VI 60” (buena)
+€/C aguijón +3 (1d3+1 más veneno)
+Espacio 5'; Alcance 5'
+Atq base +1; Prs -2
+Opciones de ataque veneno (CD 13, 1d6 Des/1d6 Des)
+Características Fue 12, Des 13, Con 15, Int 3, Sab 13, Car 6
+CE emisión de feromonas
+Dotes Ataque múltiple
+Habilidades Avistar +4, Escuchar +3
+Avance 3-7 DG (Mediana); 8 DG (Grande)
+CONOCIMIENTO SOBRE LAS AVISPAS
+AULLADORAS
+Los personajes con rangos en Saber (arcano) o Saber (dungeons)
+pueden aprender más cosas sobre las avispas aulladoras. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores.
+Saber (dungeons)
+CD Resultado
+1 Esta criatura es una avispa aulladora, una sádica aberración
+que atacará a cualquier cosa que se aproxime a menos de
+10 millas de su nido. Este resultado revela todos los rasgos
+de aberración.
+15 Una avispa aulladora volará de vuelta al nido, en busca de
+refuerzos, cuando sea atacada. Su reina es mucho mayor que
+las demás, y rara vez abandona el nido, si es que lo hace.
+16 El aguijón de una avispa aulladora puede paralizar a su
+víctima.
+21 Cuando resultan heridas, las avispas aulladoras rocían a
+su atacante con una sustancia que incita a las demás a
+atacarlo. El agua puede eliminar esta sustancia.
+Saber (arcano)
+CD Resultado
+15 El mago Otiluke creó las avispas aulladoras. Nunca fue su
+intención dejarlas sueltas en la Naturaleza.
+Emisión de feromonas (Ex): si un ataque en cuerpo a cuerpo
+reduce a una avispa aulladora a O pg o menos, o si la avispa
+sufre un golpe crítico en cuerpo a cuerpo, podrá tratar de
+rociar a su rival con feromonas (toque c/c +3). La avispa
+empleará esta aptitud como acción inmediata, justo antes de
+resolver el efecto del daño.
+Las feromonas atraerán a otras avispas aulladoras hacia el
+objetivo, a la vez que las somete a una furia descontrolada.
+Todas las avispas aulladoras en un radio de 60' de una
+criatura rociada con estas feromonas, ganarán un bonificador
++1 a sus tiradas de ataque y +2 a sus tiradas de daño contra
+ella. Las avispas aulladoras detectarán a una criatura rociada
+de esta forma como si poseyesen el rasgo de sentido ciego.
+El efecto de las feromonas dura 10 minutos, aunque una
+criatura rociada podrá librarse de la sustancia sumergiéndose
+en agua.
+El ejemplo descrito arriba es el de una obrera típica. Construye
+nidos, vuela en busca de comida y defiende la colonia y a su
+reina.
+AVISPA AULLADORA REINA
+En el centro de la colmena hay una criatura del tamaño de un
+oso, cuya forma abotargada combina rasgos de babuino y de
+avispa.
+AVISPA AULLADORA REINA VD 5
+Aberración Grande normalmente CM
+Inic +0; Sentidos Visión en la oscuridad 60”; Avistar +10,
+Escuchar +9
+Idiomas —
+CA 18, toque 9, desprevenido 18 (-1 tamaño, +9 natural)
+Vel 20' (4 casillas)
+€/C aguijón +9 (1d8+4 más veneno)
+Espacio 10'; Alcance 5'
+Atq base +6; Prs +14
+Opciones de ataque veneno (CD 13, 1d3 Des/1d3 Des)
+Características Fue 18, Des 11, Con 18, Int 6, Sab 15, Car 8
+CE emisión de feromonas
+Dotes Alerta, Ataque múltiple, Dureza
+Habilidades Avistar +10, Escuchar +9
+Avance —
+Emisión de feromonas (Ex): igual que la avispa aulladora, excepto
+porque es un toque c/c a +9.
+La reina de la colonia, igual que la de un nido de avispas
+corrientes, es la responsable de poner los huevos. Las avispas
+aulladoras machos se arremolinan a su alrededor en todo
+momento.
+ESTRATEGIAS Y TÁCTICAS
+Individualmente, una avispa aulladora atacará al objetivo más
+cercano a ella. En grupo, no obstante, estas avispas cambiarán su
+táctica en cuanto una de ellas lance sus feromonas. En ese caso,
+todas atacarán a la criatura rociada.
+Las avispas aulladoras heridas siempre vuelven al nido, donde
+reunirán a otras avispas para eliminar de una vez a la amenaza.
+Así pues, es imperativo derrotar a todas las avispas presentes, o
+estar muy lejos cuando lleguen los refuerzos.

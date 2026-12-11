@@ -1,0 +1,99 @@
+Esta criatura tiene la parte inferior de su cuerpo como la de un gusano,
+la cabeza de una serpiente con ojos lechosos y dos largos brazos que
+terminan en gigantescas garras óseas. Cuando se alza para atacaros,
+su cuerpo se yergue a la altura aproximada de un humano.
+NAGATHA VD 4
+Humanoide monstruoso Mediano siempre CM
+Inic -1; Sentidos ciego, vista ciega 60'; Escuchar +15
+Idiomas abisal, común
+CA 17, toque 9, desprevenida 17 (-1 Des, +8 natural)
+Inmune ataques de mirada, efectos visuales, ¡ilusiones
+veneno)
+Espacio 5'; Alcance 5'
+Atq base +8; Prs +10
+Opciones de ataque veneno (CD 17, 2d4 Sab/2d4 Sab)
+Características Fue 14, Des 8, Con 16, Int 6, Sab 13, Car 9
+CE velocidad de víbora
+Dotes Ataque natural mejorado (garras), Gran fortaleza, Soltura
+con una habilidad (Escuchar)
+Habilidades Escuchar +15
+Avance 9-15 DG (Mediano); ver texto
+Velocidad de víbora (Ex): cuando una nagatha realice dos
+acciones de movimiento para mover al doble de su velocidad
+terrestre, o una acción de asalto completo para correr,
+obtendrá un bonificador de 40' a su velocidad. Esto le permite
+mover 100' mediante dos acciones de movimiento, o hasta
+200' en carrera.
+Las nagathas son criaturas vermiformes, creadas por nagas espirituales malignas a partir de los cuerpos de humanoides normales.
+Disfrutan destripando a sus víctimas y obtienen un sádico placer
+del dolor y el sufrimiento de las criaturas vivas. Esta crueldad es la
+expresión más obvia y retorcida del dolor que ellas mismas sufrieron, durante su espantosa transformación a su forma actual.
+ESTRATEGIAS Y TÁCTICAS
+Las nagathas son ciegas, por lo que dependen de su fino oído para
+detectar a las criaturas que estén fuera del radio de 60' de su vista
+ciega. Son lo bastante inteligentes como para rehuir los ataques
+de distancia realizados desde más allá de dicha distancia. Si las
+nagathas escuchan a sus enemigos acercándose desde lejos, se
+enterrarán justo bajo la superficie de la tierra y atacarán desde
+su escondite. De forma similar, se enterrarán para protegerse
+frente a atacantes a los que no puedan escuchar o sentir con su
+vista ciega.
+Las nagathas que vigilen una entrada a algún lugar suelen enterrarse bajo el mismo dintel de entrada, a la espera de cualquier
+intruso descuidado. Las nagathas que patrullen un territorio lo
+harán de forma dispersa, combinando sus vistas ciegas para obtener mayor eficacia o protegerse unas a otras. Cuando acompañan a
+su ama naga, las nagathas guardianas se trabarán con los enemigos
+en cuerpo a cuerpo, para mantenerlos alejados de la naga y que
+ésta pueda emplear sus conjuros.
+ENCUENTROS DE EJEMPLO
+Cada grupo de nagathas es leal a la naga espiritual que las creó,
+y suelen hallarse en compañía de su ama a menos que estén llevando a cabo alguna misión concreta. Lo normal es que patrullen
+los dominios de su creadora para mantenerlos libres de intrusos.
+Las nagas espirituales también pueden lanzar a sus nagathas como
+carne de cañón contra un enemigo superior.
+Guardianes (NE 6): un par de nagathas patrulla los límites
+pantanosos de la guarida de una naga espiritual, en busca de víctimas.
+Limpiadoras (NE 8): cuatro nagathas reptan porlos restos de
+un cementerio abandonado, protegiendo el sanctasanctórum de
+su maestra.
+Pasión de naga(NE 11): en el corazón de un templo en ruinas,
+una naga espiritual se dedica a sus planes mientras seis nagathas
+montan guardia.
+ECOLOGÍA
+Las nagathas son el producto de un proceso realizado por las
+nagas espirituales, que corrompe el cuerpo de los humanoides
+Medianos capturados y los convierte en repulsivas criaturas
+vermiformes con garras afiladas. Los humanoides que asaltan
+sin éxito la guarida de una naga espiritual suelen ser las víctimas más comunes. Aquellos que queden inconscientes en
+combate tienen muchas posibilidades de ser recogidos para tal
+propósito.
+Aquellos que sobreviven a la traumática transformación dejarán de parecerse por completo a lo que eran antes. Sus piernas
+se fundirán en una especie de cola reptiliana, que emplea gran
+parte de la masa muscular del abdomen y piernas del sujeto.
+Los huesos de los brazos se recolocan y solidifican para crear
+gigantescas zarpas terminadas en garras óseas. La cabeza se estira
+hasta adoptar la apariencia de un reptil, y pierden la visión en sus
+ojos. Las sustancias destiladas de serpientes comunes forman la
+base a partir de la cual se crea el veneno de las nagathas.
+La alteración final, y puede que la más agresiva, sea la llevada a
+cabo en la mente del sujeto. Las nagas espirituales abotargan las
+facultades mentales del paciente para destruir cualquier potencial para el lanzamiento de conjuros y borrar cualquier recuerdo
+de su existencia pasada, pero dejan a propósito una especie de
+eco emocional muy doloroso, que recuerda continuamente a las
+nagathas que se les ha arrebatado algo muy preciado.
+CONOCIMIENTO SOBRE LAS NAGATHAS
+Los personajes con rangos en Saber (dungeons) o Saber (Naturaleza) pueden aprender más cosas sobre las nagathas. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores.
+Saber (dungeons) o Saber (Naturaleza)
+Resultado
+14 Esta criatura es una nagatha, un horrendo humanoide
+monstruoso deformado hasta parecerse a un gusano.
+Este resultado revela todos sus rasgos de humanoide
+monstruoso.
+19 La mordedura de una nagatha es venenosa, y puede
+embotar el ingenio de cualquier criatura.
+24 Una nagatha es ciega más allá de 60' y suele emboscar
+a sus presas enterrándose bajo tierra.
+29 Todas las nagathas eran antaño humanoides, pero
+fueron transformadas por las malignas nagas
+espirituales y ya no pueden recordar sus vidas pasadas.

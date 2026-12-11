@@ -1,0 +1,105 @@
+MASACRADOR PÉTRE
+Constructo Grande (tierra)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 29 (tamaño 1, natural +20), toque 9, desprevenido 29
+Ataque base/Presa: +11/+24
+Ataque completo: 4 hojas de adamantita +2 +21 c/c (2d8+8/
+Frente/Alcance: 10/10'
+Ataques especiales: crítico aumentado, movilidad mejora
+Cualidades especiales: lucha en los túneles, rasgos de
+constructo, RC 20, RD 10/adamantita, RE 10 (ácido, frío,
+electricidad y fuego), visión en la oscuridad 60' visión en
+penumbra
+Tiros de salvación: Fort +5, Ref +5, Vol +5
+Características: Fue 29, Des 11, Con —, Int—, Sab 11, Car 1
+Habilidades: -
+Dotes: Ataque de torbellino?
+Entorno: subterráneo
+Organización: solitario o grupo (2-4)
+Valor de desafío: 12
+Tesoro: no
+Alineamiento: siempre
+neutral g
+DG (Enorme) g
+Ajuste de nivel: — p
+Seis patas cortas y fuertes sos- Y
+tienen el grueso cuerpo pétreo con
+forma de insecto de este autómata. Es más ancho y más bajo
+que un caballo. El cuerpo de la
+criatura está dotado de cuatro brazos con hojas »
+serradas que giran a una velocidad de vértigo. Gi ;
+Los masacradores pétreos extirpadores fueron /4asac
+construidos originalmente por los enanos para
+que defendieran sus fortalezas, actualmente otras razas st
+rráneas han comenzado a construir sus propias versiones de
+constructo mortal. Construido para la guerra, el masaci
+pétreo extirpador tiene unos poderosos brazos con hojas afi!
+capaces de desgarrar a hordas de enemigos.
+Las hojas de un masacrador pétreo extirpador son d
+tamaño comparable al de un espadón Grande.
+Los masacradores pétreos extirpadores no pueden hab
+emitir sonido vocal alguno, ni tienen ningún olor carac
+tico.
+COMBATE
+Un masacrador pétreo extirpador encara el combate cc
+precisión brutal y despiadada que muestran la mayoría d
+constructos. Cuando se enfrenta con un gran número de en
+gos, un extirpador utiliza su movilidad mejorada para move
+través de grandes concentraciones enemigas para alcanzar
+acabar con ellos.
+Al carecer de ataques a distancia, un masacrador pétreo «
+pador está a merced de grupos con gran movilidad que po
+ataques a distancia poderosos. Por esta razón, los enanos y otras
+JR razas que utilizan masacradores pétreos extirpadores normalmente los refuerzan con poderosos arqueros o lanzadores de conjuros capaces de acabar con enemigos que luchen desde lejos.
+Crítico aumentado (Ex): las hojas de adamantita de un
+extirpador están endurecidas y afiladas mágicamente. Su rango
+de amenaza de impacto crítico es 18-20, infligiendo daño triple
+si consigue un golpe crítico. Las hojas no están sujetas a efectos
+como afiladura que aumenten aún más su rango de amenaza de
+18- crítico.
+Movilidad mejorada (Ex): un masacrador pétreo extirpador
+puede moverse hasta 15' en un asalto y aún puede realizar un
+da ataque completo. Ñ
+Lucha en los túneles (Ex): un masacrador pétreo extirpador
+tiene una capacidad limitada de rehacer su forma para entrar
+la en áreas estrechas. No sufre un penalizador al ataque o a la CA
+cuando se desliza a través de un espacio estrecho. Consulta la Guía del Dungeon Master para
+tener más información acerca de atravesar sitios
+estrechos.
+CONSTRUCCIÓN
+El cuerpo de un masacrador
+pétreo extirpador está cincelado
+a partir de un único bloque de
+dura piedra, de igual forma que el
+cuerpo de un gólem de piedra.
+El inmenso pesa al menos
+3.000 lb. La piedra debe ser
+de calidad excepcional y
+costar 7.500 po. Ensamblar el
+cuerpo requiere una prueba de
+Artesanía (escultura) CD 20 o
+una prueba de Artesanía (Ímampostería) CD 20. Para crear un
+extirpador también se requieren cuatro espadones adamantinos
++2. Estas espadas se incrustan para
+siempre durante la construcción del
+'ador pétreo, extirpador extirpador y son destruidas si el constructo
+también resulta destruido.
+1bte- NL 162, Fabricar constructo, geas/empeño, acelerar, piel pétrea, el
+este lanzador debe ser de al menos 16 nivel; Precio 127.500 po; Coste
+ada 1 OS CONSTRUCTOS MASACRADORES
+. un PÉTREOS EN EBERRON
+Los masacradores pétreos extirpadores y los masacradores pétreos
+lar o inmensos protegen las ciudades, fortalezas y necrópolis de los
+erís- baluartes de Mror. La casa Kundarak también los utiliza como
+guardianes de sus grandes bancos. El gigantesco masacrador pétreo
+inmenso que protege el interior del banco Kundarak de Sharn es
+una de las atracciones turísticas más populares de la ciudad.
+mn la
+elos LOS CONSTRUCTOS MASACRADORES
+emi PETREOS EN FAERUN
+rse a Los masacradores pétreos extirpadores y los masacradores
+las y pétreos inmensos protegen los reinos de los enanos dorados. Los
+enanos grises (duergar) construyen sus propios masacradores
+xtir- pétreos extirpadores y a veces incluso cabalgan sobre ellos en
+sean las batallas.

@@ -1,0 +1,118 @@
+Habilidades: Avistar +2, Equilibrio +3, Escuchar +3
+Dotes: Aguante
+Entorno: desiertos templados
+Organización: solitario
+Valor de desafío: 1/6
+Avance: —
+¡Ajuste de nivel: —
+¿Estas criaturas de largas orejas, parecidas a los caballos, son fuertes y de pie firme.
+¿Las estadísticas que aquí presentamos también podrían describir a los asnos,
+Carga transportable: para un burro, la carga ligera llega hasta las 50 lb, la
+¿media va de 51 a 100; y la pesada, de 101 a 150. El burro puede arrastrar 750 lb.
+Habilidades: los burros poseen un bonif. racial de +2 a las pruebas de
+Equilibrio.
+CABALLO
+¿Los caballos están extensamente domesticados como monturas o bestias de carga.
+Combate
+¡Normalmente un caballo que no esté entrenado para la guerra no utilizará sus
+pezuñas O Cascos para atacar. Trataremos su ataque de pezuñas como un ataque
+secundario y sumaremos solamente la mitad del bonificador de Fuerza del caballoal daño (estos ataques secundarios están señalados con un asterisco en los apartados de Ataque y Ataque completo en las fichas del caballo ligero y del pesado).
+Caballo de querra ligero
+¡Animal Grande
+¡Dados de golpe: 3d8+9 (22 pg)
+Iniciativa: +1
+Velocidad: 60' (12 casillas)
+¡CA: 14 (1 tamaño, +1 Des, +4 natural), toque 10, desprevenido 13
+¡Ataque base/presa: +2/+9
+Ataque: pezuña +4. c/c (1d4+3)
+¡Ataque completo: 2 pezuñas +4 c/c (1d4+3) y mordisco -1 c/c (1d3+1)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref +4, Vol +2
+Características: Fue 16, Des 13, Con 17, Int 2, Sab 13, Car 6
+Habilidades: Avistar +4, Escuchar +4
+Dotes: Aguante, Correr
+Entorno: llanuras templadas
+Organización: domesticado
+Valor de desafío: 1
+Avance: —
+Ajuste de nivel: —
+Estos animales son similares a los caballos ligeros pero están criados y entrena-
+¡dos para ser fuertes y agresivos. No suelen estar preparados para la guerra hasta
+¿los tres años. Un caballo de guerra ligero puede combatir cuando lleva jinete,
+pero éste no podrá atacar si no tiene éxito en una prueba de Montar(CD 10).
+Carga transportable: para estos caballos, la carga ligera llega hasta las 230 Ib,
+la mediana va de 231 a 460; y la pesada, de 461 a 690. Pueden arrastrar 3.450 Ib.
+Caballo de guerra pesado
+Animal Grande
+Dados de golpe: 4d8+12 (30 pg)
+Iniciativa: +1
+Velocidad: 50' (10 casillas)
+CA: 14 (1 tamaño, +1 Des, +4 natural), toque 10, desprevenido 13
+¡Ataque base/presa: +3/+11
+¡Ataque: pezuña +6 c/c (1d6+4)
+¡Ataque completo: 2 pezuñas +6 c/c (1d6+4) y mordisco +1 c/c (1d4+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +7, Ref +5, Vol +2
+Características; Fue 18, Des 13, Con 17, Int 2, Sab 13, Car 6
+Habilidades: Avistar +4, Escuchar +5
+Dotes: Aguante, Correr
+Entorno: llanuras templadas
+Organización: domesticado
+Valor de desafío: 2
+Avance: —
+Ajuste de nivel: —
+Estos animales son parecidos a los caballos pesados, pero están criados
+y entrenados para ser fuertes y agresivos. Un caballo de guerra pesado
+puede combatir cuando lleva jinete, pero este último no podrá atacar a la
+vez si no tiene éxito en una prueba de Montar (CD 10),
+Carga transportable: para estos caballos, la carga ligera llega hasta las 300 lb;
+la mediana va de 301 a 600; y la pesada, de 601 a 900. Pueden arrastrar 4.500 ]b.
+Caballo ligero
+Animal Grande
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +1
+Velocidad: 60' (12 casillas)
+CA: 13 (1 tamaño, +1 Des, +3 natural), toque 10, desprevenido 12
+Ataque base/presa: +2/+8
+Ataque completo: 2 pezuñas -2 c/c* (1d4+1*)
+Espacio/Alcance: 10'/5'
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +4, Vol +2
+Características: Fue 14, Des 13, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +4, Escuchar +4
+Dotes: Aguante, Correr
+Entorno: llanuras templadas
+Organización: domesticado o rebaño (6-30)
+Valor de desafío: 1
+Avance: —
+Ajuste de nivel: —
+Las estadísticas que te presentamos aquí describen a las variedades más pequeñas de caballos de trabajo, como los caballos de granja y los árabes, así como a
+los caballos salvajes. Estos animales suelen estar listos para el trabajo a la edad de
+dos años. Un caballo ligero no puede combatir cuando lleva jinete.
+Carga transportable: para un caballo ligero, la carga ligera llega hasta las
+150 lb; la mediana va de 151 a 300; y la pesada, de 301 a 450. Puede arrastrar
+Caballo pesado
+Animal Grande
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +1
+Velocidad: 50' (10 casillas)
+CA: 13 (1 tamaño, +1 Des, +3 natural), toque 10, desprevenido 12
+Ataque base/presa: +2/+9
+Ataque completo: 2 pezuñas —1 c/c* (1d6+1*)
+Espacio/Alcance: 10/5'
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +4, Vol +2
+Características: Fue 16, Des 13, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +4, Escuchar +4
+Dotes: Aguante, Correr
+Entorno: llanuras templadas
+Organización: domesticado
+Valor de desafío: 1
+Avance: —
+Ajuste de nivel: —

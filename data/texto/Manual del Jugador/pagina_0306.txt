@@ -1,0 +1,108 @@
+[os Guías generales
+¡ losario
+¿Estos apéndices incluyen las reglas fracciones, para apii-
+| 'cirvarios multiplicadores a una misma tirada (como aquellas situaciones
+en los que debas duplicar algo que haya sido duplicado previtmente) y
+un glosario de términos de juego.
+En general, siempre que calcules una fracción tendrás que redondearki a la.
+baja, aunque ésta ús lo evita de un entero o una fracción mayor. Por ejetrplo sitienes exito en tu tiro de salvación contra una bola de furgo de 17 pun-
+105 de daño, esta sólo te infligir lo mitad, es decir, 8 puntos de daño
+Escrpoot ciertas tiradas, como la de daño y puntos de golpe, tienen
+un cado minimo de 1 +
+! A veces, un regla especial te permite multiplicar un mimetio o una tia
+dede dado Multiplica el número de forma normal, siempre y cuundo es
+| tés aplicando un solo muldplicador: Sin embergo cuando tengas que
+i aplicar dos y más multiplicadores a un valor abstracto (como.a un iodificador o e uno tirada de dado), debes combinados en uno solo: en este
+ceso cada múltiplo adicional añadirá 1 punto menos de su valoral primer
+múltiplo Porlo tano un doble (2) y otro doble (2) aplicados al mismo
+número den como fesultado un triple (60. porque 24 1 =3)
+' Porejemplo, Tordek, un enaño guerrero de alto nivel, inflige 1d834
+| puntos de daño con su martillo de guerra Esta arma infligo el triple de
+diño con un golpe critico, que en minos de Tordek seria 348418. Un
+i inúertállo de guerra armpadizo de los ertanos tng: el doble de daño cusndo se
+¡ Juriza (2d8+12'5i lo hiciera Tordel, 51 nuestro eruno asefta un jrolpe eritlcoal lanzar esto objeto mágico, el jugador lanzara el cuádruple de daño
+Orra manera de calcular esto es cómventr las multiplicaciones en su
+¡ "Am l golpe critico de Tordel incremente sudaño en 248+12, vel do
+ble del arma arrojadias enana lo inerementa en 1d6++ adicional,
+por lo queambos juntos aumentan su daño en 348+18, proporcionando.
+le un toca de 4d8+24 puntos de daño.
+Ciundo se aplican multiplicadores a valores delmundo real (como pe-
+4 so distinta). se aplican las reglas matemáticas normales, en lugar de esbh Una crisrura que ves doblados tamuñó porlorn-
+| to st peso por 6) y después sea gonverrida:en piedra cual ameno pel:
+peso aprocimadamente al triple! pesará aproximadamente 24 veces lo
+nocmal no 10 veces, De un nodo similar, una erleruta clepa que inten
+desenvolverse en un terreno dificil contará cada casfllaccomo 4 (doblar
+duel coste dos veces, para ut multiplicador total de 4), en lugar de'3 elf
+sillas (sumando un 1004 dos veces!.
+F acción: actividad llevada a cabo por un persoraje: Las acciónes se ditiden en Lssiguientes categorías segun el tiempo requendo para llevar:
+/ lisa cábo (de mayorú penor tienpo requerido: stciones de asalto com
+I _ plem acciones estandar, acciones de movimiento y acciones gratuitas.
+“acción de asalto completo: las acciones de este Hipo consumen todos
+los esfuerzos del personaje durante un asalto. El único movimiento que se
+' permite juntó uno scción de málto completo esel pasó de $, que puede
+Í durse ames, durante o después de ls acción. Algunas acciones de asalto
+completo no permiten alquiera ese movimiento (según se especifique en
+sus descripciones). Al usar tna acción de asalto complero para ejecutar un
+¿conjuro cuyosiempo de lancamiento ses 1 aho, el sonilegio no estará
+terminado Mesa antes de dar comienzo el siguiente turno del lanzador
+» acción de movimiento: acción equivalente a que un persoraje se
+mueva su velocidad normal. Las acciones de movimiento incluyen levantarse desde el quelo, desenvalnar o eovainar us arma, abeté una puer:
+ta, cargar una ballenta ligera y mover tu velocidad normal. En un asalto
+sonmal, un personaje puede vealizar una soción de movimiento y una acción estándar, o puede levar a cábo una segunda soción de movimiento
+en hgar de su acción estándar. acción estándar el tipo de acción más básico. Lal dcciones estindarmás 407.
+habirtales son realizar un ataque cuerpo a.cuerpo o a distancia, lanzar un
+'confero y utilizar un objeto mágico. En un asalto normal, un personaje pue-
+«de realizar una acción estándar y uma acción de movimiento, pero no puede
+reallair una segunda veción estitdaceo hogar de su acción de movimiento.
+*, acción gratuita: lar acciones gratuitos consumen ana cantidad de
+tiempo insignificante, y una o más e RT futiito qua
+ciones de otro tipo,
+activación pot cun chos cito utiliza como uno corriente desu nismo Ti ssjemplo, un peramaje ac-
+A nos anteojos al ponérselos o una capa al vesirla. Los personajes no reriguario lo que
+hace un objeto activado pot uso por el mero hecho de pgnérielo o utilizar
+lo 1/no ser que el uso en mí conceda surmmniticamente el beneficio mágion.
+adyacenite: una éasllla que comparas un bordeo tina esquina con otra
+casilla determinada Cada casilla es adyacénte a otras ocho casillas del t3blero de combare,
+agarrar el primer ataque exigido para poder iniciar una presa. Para
+aportara npponente, el personaje debe tener éxito won ataque de to-
+* que cuerpora Cuerpo.
+alcance natural: la distancia desde la cual uña criatura puede realizar
+« unataque cuerpo a cuetpo, La criatura amenaza todas los casillas que es
+: tin a un máximo de esta distancia desde su expacio,
+aliado: una criatura atvistosa respoctoa eL En la mayoría de los casos,
+ksreferencias a “oliados” te inclopen tambien a ti
+alineamiento; ino de los nueve descriptores de moralidad para las
+criaturas inteligentes: legal bueno (LB), neutral bueno (NB), caótico
+¿bueno (CB), legal neutral (EN), neutral (N), caótico neutral (CN). legal
+—mlligno (LM), peurral maligoo (NM) y caótico no (CM)
+¿e Erpemia: portado de golpe polpe grítico:
+] Amenaza, amenaza, tango de: todo tesltado naruraldá os jradas de ataque
+que supone una amenara (posibilidad de criticol'En lrmmayonía de las ar
+.: cito demini desa ego de fdo de
+luso de 18-20. Sis embargo, una nrada de graque que po implique haber
+a al oponente tampoco supondal una amenara de critico, esté 0
+noel resultado dentro del rango de amenara
+ameratada, casilla: una cavlla deraro det alcance de un oponer Nor
++ malmentelos personajes amenazan todas sus casillas adyacentes, aunque las
+aras a distancia puedén alterar este alcanos. Algunas ucclones provocan
+J ay “iques de ogormunidad cuando se realizan deso de una cul amenazada
+. amérnadas ser copar de atacur en cuérpoa cuerpo sin moverte de (espacio.
+E sedal Nomalmmente tna crtacura amena todas caslasque estilo de
+Pe natural, incluso ourue ño seasu turno de netuar Para las criaruaras
+0 Pequeñas eso inclúye normalmente todas las carillas adyacentes a
+sn espa. Ls catas más pando amenazan más als mima ue ls
+* ás pequeñas es posible que tán sólo amenacen su perla calla ,
+An animal: un tipo de crianura que incluye a todos los animales natura
+z terribles, arimades gigantes y algunas otras craturas vente
+$ (conualra el Manual de monstrmos) Los animales empre thébien
+- ama puntuación de Inteligencia de 1:52.
+apilar con efecto acumulativo. En la mayoría de las cago
+os modificadores de tina misma prueba o tirada se apilan sí vienen de
+fuentes diferentes y tienen descriptores distintos lo no tienen descriptor),
+pero no lo hacen cuando tienen los mismos desertprores o provienen de
+a mismá fuente (comio el mismo conjuro lanzado dos veces sucesiva
+mente). Cuando los modificadores de una tirada concreta no pueden apilarse, sólo se aplica el mejor bonificador o el peor penalizador Sin embargo, y 8 menos que se especifique lo comratio, los bonificadores de
+creansuncia y de esquiva podrán apilarse unos 000 otros Dependiendo
+imán nte o harán que el otro resulte irrelevante.
+, en una lucha o algún otro tipo de forcejeo. con uno
+Pad

@@ -1,0 +1,114 @@
+Capítulo 3: sabandija
+Este capítulo proporciona las estadísticas y la información básica de dis
+sos tipos de sabandijas monstruosas. Estas criaturas actúan por insti
+empujadas por necesidades básicas, como la comida y la reproducción.
+Excepto donde digamos lo contrario, las sabandijas solamente ata:
+cuando están hambrientas o se sienten amenazadas.
+Rasgos de las sabandijas: una sabandija posee los rasgos siguien
+(salvo que se indique lo contrario en la ficha de una criatura).
+— Descerebrada: no tiene puntuación de Inteligencia y posee int
+nidad a todos los efectos enajenadores (compulsiones, fantasmagor
+hechizos, pautas y efectos de moral),
+— Visión en la oscuridad hasta a 60".
+— Alineamiento: neutral siempre. Las sabandijas no se rigen por
+sentido humano de la moralidad.
+— Tesoro: habitualmente las sabandijas no poseen tesoro. Para aque
+que lo tienen, éste consiste en posesiones que pertenecían anteriorme
+auna criatura a la que mató el monstruo.
+ABEJA GIGANTE
+Sabandija Mediana
+Dados de golpe: 3d8 (13pg)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), VÍ 80' (buena)
+CA: 14 (+2 Des, +2 natural), toque 12, desprevenida 12
+Ataque base/presa: +2/+2
+Ataque: aguijón +2 c/c (1d4 más veneno)
+Ataque completo: aguijón +2 c/c (1d4 más veneno)
+Espacio/Alcance: 5'/5'
+Ataques especiales: veneno.
+Cualidades especiales: visión en la oscuridad hasta a 60, rasgos de sabanc
+Salvaciones: Fort +3, Ref +3, Vol +2
+Características: Fue 11, Des 14, Con 11, Int—, Sab 12, Car 9
+Habilidades: Avistar +5, Supervivencia +1*
+Dotes: —
+Entorno: llanuras templadas
+Organización: solitaria, enjambre (2-5), o colmena (11-20)
+Valor de desafío: 1
+Tesoro: monedas no; bienes 25% (sólo miel), objetos no.
+Avance: 4-6 DG (Mediano); 7-9 DG (Grande)
+Ajuste de nivel: —
+Araña monstruosa Menuda
+Sabandija Menuda
+Dados de golpe: 1/2 d8 (2 pg)
+Iniciativa: +3
+Velocidad: 20' (4 casillas), Tr 10
+desprevenida 12
+Ataque base/presa:  +0/-12
+Ataque: mordisco +5 c/c (1d3-4 más veneno)
+Ataque completo: mordisco +5 c/c (1d3-4 más veneno)
+Espacio/Alcance: 21/2/0
+Ataques especiales: veneno, telaraña
+Cualidades especiales: visión en la oscuridad hasta a 60', rasgos
+de sabandija, sentido de la vibración a 60'
+Salvaciones: Fort +2, Ref +3, Vol +0
+Características: Fue 3, Des 17, Con 10,
+Habilidades: Ayistar +4*, Esconderse +15*, Saltar —4*,
+Trepar +11
+Dotes: Sutileza con las armas?
+Entorno: bosques templados
+Organización: colonia (8-16)
+Valor de desafío: 1/4
+Tesoro: ninguno ninguno
+Avance: —
+Ajuste de nivel: -—
+Aunque mucho mayores (pues alcanzan una longitud de 5”), las abejas.
+S gigantes se comportan, por regla general, igual que sus primas pequeñas.
+/er- Habitualmente, no suelen ser agresivas, a no ser que se estén defendién-!
+1to, dose a sí mismas o a su colmena. |
+Veneno (Ex): herida, CD de Fortaleza 11, daño inicial y secundario 1d4
+an Con. La CD de la salvación utiliza el bonificador de Constitución.
+Cuando una abeja pica con éxito a otra criatura, se separa de su aguijón,
+tes quedando éste dentro de la víctima y tras ello muere.
+Habilidades: las abejas gigantes posen un bonificador racial +4 a las
+qu- pruebas de Avistar. “También poseen un bonificador racial +4 a las pruebas,
+Ías, de Supervivencia para orientarse ellas mismas. | |
+ARANA MONSTRUOSA
+un Todas las arañas monstruosas son depredadores agresivos que utilizan su,
+veneno para noquear o matar a su presa. |
+llas Estas criaturas se dividen en dos tipos generales: cazadoras y tejedoras.
+nte Las primeras vagabundean buscando sus presas, mientras que, por regla
+general, las tejedoras intentan atrapar a sus víctimas. Las arañas cazadoras
+pueden tejer telarañas para utilizarlas como guarida, pero no pueden,
+usarlas como armas del modo que hacen las arañas tejedoras. Una araña
+cazadora posee una velocidad táctica terrestre 10' más rápida de las que
+poseen los ejemplos que figuran en los bloques de estadísticas.
+Veneno (Ex); las arañas monstruosas poseen un mordisco venenoso. Los
+detalles varían de acuerdo con el tamaño de la araña, tal y como os mostramos
+en la tabla siguiente. La CD de la salvación utiliza el bonificador de Constitución. La cantidad indicada es tanto daño principal como secundario.
+Tamaño CD Fort Daño Tamaño CD Fort Daño J
+Menudo 10 1d2 Fue Enorme 16 1d8 Fue
+Pequeño 10 1d3 Fue  Gargantuesco 20 2d6 Fue
+ija. Mediano 12 1d4 Fue  Colosal 28  2d8 Fue
+Grande 13 1d6 Fue
+Telaraña (Ex): ambos tipos esperan a menudo en sus telas o en los
+árboles; a continuación, bajan en silencio por sus hilos de seda y saltan
+sobre su víctima cuando pasa por debajo. Una sola hebra es lo bastante
+fuerte para soportar a la araña y a una criatura del mismo tamaño,
+Las tejedoras pueden lanzar telaraña ocho veces al día. Ésta es similar
+a un ataque con red, pero tiene un alcance máximo de 50' (con un incremento de distancia de 10') y es efectiva contra objetivos que tengan, como
+máximo, una categoría de tamaño menos que la araña.
+Araña monstruosa Pequeña Araña monstruosa Mediana
+Sabandija Pequeña Sabandija Mediana
+desprevenida 11 desprevenida 11
+mordisco +4 c/c (1d4-2 más veneno) mordisco +4 c/c (1dé más veneno)
+mordisco +4 c/c (1d4-2 más veneno) mordisco +4 c/c (1d6 más veneno)
+veneno, telaraña veneno, telaraña
+visión en la oscuridad hasta a 60 rasgos visión en la oscuridad hasta a 60) rasgos
+de sabandija, sentido de la vibración a 60 de sabandija, sentido de la vibración 2:60.
+Avistar +4*, Esconderse +11*, Saltar -2*,  Avistar +4*, Esconderse +7*, Saltar +0*,
+Trepar +11 Trepar +11 |
+Sutileza con las armas* Sutileza con las armas?
+bosques templados bosques templados
+colonia (2-5) o plaga (6-11) solitaria o colonia (2-5)
+monedas 1/10; bienes-50%; objetos 50%
+— 3 DG (Mediana)

@@ -1,0 +1,119 @@
+KOLYARUT
+Constructo Mediano (extraplanario, legal)
+Iniciativa: +1
+Velocidad: 20' con cota de bandas (4 casillas); velocidad base 30'
+CA: 27 (+1 Des, 10 natural, +6 cota de bandas), toque 11, desprevenido 26
+Ataque base/Presa: +9/+11
+Ataque: toque vampírico +11 toque c/c (5d6) o rayo de enervación +10
+toque a distancia (como el conjuro) o espada larga +2 +13 c/c (1d8+5/
+Ataque completo: toque vampírico +11/+6 toque c/c (5d6) o rayo de
+enervación +10 toque a distancia (como el conjuro) o espada larga +2
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, rayo de enervación, toque
+vampírico
+Cualidades especiales: curación rápida 5, rasgos de constructo, RD
+10/caótica, RC 22, visión en la oscuridad hasta 60', visión en la
+penumbra
+Salvaciones: Fort +6, Ref +7, Vol +7
+Características: Fue 14, Des 13, Con -, Int 10, Sab 17, Car 6
+Habilidades: Averiguar intenciones +12, Avistar +11, Buscar +5,
+Diplomacia +5, Disfrazarse +12, Escuchar +11, Reunir información
++12, Supervivencia +3 (+5 a seguir rastros)
+Dotes: Alerta, Apresurar aptitud sortílega (sugestión), Conjurar en
+combate, Gran fortaleza, Reflejos rápidos
+Entorno: el nirvana de los mecanismos de Mechanus
+Organización: solitario
+Valor de desafío: 12
+Tesoro: ninguno
+Alineamiento: legal neutral (siempre)
+Ayance: 14-22 DG (Mediano); 23-39 DG (Grande)
+Ajuste de nivel: —
+Esta criatura tienen el aspecto de un humanoide de piel rojiza construido a base de
+partes mecánicas. Está vestido con una armadura dorada decorada y una amplia
+toga dorada. Esgrime una espada resplandeciente y lleva cota de bandas.
+Los kolyarut representan la fuerza máxima de las cláusulas de un contrato, ellos
+asignan el justo castigo a aquellos que rompen contratos o juramentos. En un
+principio se les envía desde Mechanus para cobrar venganza de grandes traiciones, pero una vez en el plano Material perseguirán y encontrarán a cualquiera:
+desde comerciantes sin escrúpulos a desertores del ejército. Todo aquel que
+reniegue de un trato puede sufrir la ira de un kolyarut, aunque por regla general
+la criatura ignora los contratos irrelevantes y los juramentos hechos a la ligera.
+Antes de empezar una misión contra alguien que haya roto un trato, un
+kolyarut averiguará tanto como pueda sobre el contrato o juramento como le sea
+posible. No está interesado en aquellos que rompen acuerdos de forma accidental o contra su voluntad, solamente aquellos que rompen de manera voluntaria
+contratos violan el principio para cuya defensa han sido creados los kolyarut. Si
+se ha roto un contrato escrito, generalmente el kolyarut llevará una copia con él
+Los kolyarut son los más habladores de los inevitables, haciendo intentos
+creíbles de sutilezas sociales tales como saludar de forma adecuada antes de
+entrar en materia. Pueden utilizar disfrazarse para parecer casi cualquier tipo de
+humanoide, algo útil si necesitan actuar de incógnito para atrapar a su presa.
+Combate
+Como todos los inevitables, un kolyarut es lo suficientemente paciente como
+para estudiar a un objetivo antes de atacar. Antes de entrar en batalla tiene una
+buenaidea de las aptitudes y defensas de quien ha roto el trato. Cuando lucha,
+intenta acabar el conflicto tan rápidamente como sea posible, minimizando
+el exceso de violencia y derramamiento de sangre. Sin embargo, no dejará
+que la preocupación por los inocentes retrase o ponga en peligro su misión.
+Ia táctica favorita de un kolyarut es utilizar invisibilidad o disfrazarse para acercarse furtivamente, y entonces eliminara su presa con su aptitud de toque vampírico antes de que pueda reaccionar. Un kolyarut no tendrá remordimiento
+alguno en utilizar su aptitud de toque vampírico sobre aliados para incrementar
+su propio poder, si hacerlo ayudará a completar su misión. Las armas naturales,
+de un kolyarut, así como cualquier arma que pueda esgrimir, se consideran!
+como de alineamiento legal en lo referente a sobreponerse a la RD. E
+Aptitudes sortílegas: a voluntad: discernir mentiras (CD 17), disfrazarse,
+inmovilizar persona (CD 16), invisibilidad, localizar criatura, miedo (CD 17), sugestión:
+(CD 16); 1 al día: inmovilizar monstruo (CD 17), mara de la justicia; 1 a la semana:
+geas/búsqueda. Estas aptitudes son como los conjuros lanzados por un lanzador
+de 13." nivel. La CD de la salvación utiliza el bonificador de Carisma.
+Rayo de enervación (Sb): un kolyarut puede disparar un rayo negio
+de enervación a objetivos hasta 200'. El efecto es idéntico al del conjuro
+enervación, lanzado por un lanzador de 13** nivel.
+Toque vampítico (Sb): con un ataque de toque cuerpo a Cuerpo, un:
+kolyarut puede drenar la fuerza vital de su enemigo, como el conjuro toque
+vampírico, lanzado por un lanzador de 13. nivel. Y
+MARUT
+Constructo Grande (extraplanario, legal)
+Iniciativa: +1
+Velocidad: 30' con armadura completa (6 casillas); velocidad base 40'
+CA: 34 (1 tamaño, +1 Des, +16 natural, +8 armadura completa), toque
+10, desprevenido 33 y
+Ataque base/Presa: +11/+27 |
+Ataque: golpetazo +22 c/c (2d6+12 más 3d6 sónico o 3d6 electricidad)
+Ataque completo: 2 golpetazos +22 c/c (2d6+12 más 3d6 sónico o 3d6
+electricidad) 4
+Espacio/Alcance: 10'/10' :
+Ataques especiales: aptitudes sortílegas, puños del trueno y el rim
+Cualidades especiales: curación rápida 10, rasgos de constructo, RD 154
+caótica, RC 25, visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +7, Ref +6, Vol +8
+Características: Fue 35, Des 13, Con —, Int 12, Sab 17, Car 18 —
+Habilidades: Averiguar intenciones +12, Avistar +16, Buscar +10, 4
+Concentración +13, Diplomacia +6, Escuchar +16, Saber (religión)
++10, Supervivencia +3 (+5 a seguir rastros)
+Dotes: Ataque poderoso, Conjurar en combate, Embestida mejorada,
+Golpe demoledor, Gran fortaleza, Soltura con una aptitud (puños)
+Entorno: el nirvana de los mecanismos de Mechanus
+Organización: solitario
+Valor de desafío: 15
+Tesoro: ninguno
+Alineamiento: legal neutral (siempre)
+Avance: 16-28 DG (Grande); 29-45 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura, revestida con una armadura dorada sobre un cuerpo de color
+ónice, tiene apariencia humanoide pero es mucho más grande que un humano
+y parece estar hecha de partes mecánicas. No lleva armas u otro equipo.
+Los marut representan la inevitabilidad de la muerte, y se enfrentana:
+aquellos que intentan escapar a su cita con la fría fosa.
+Todo aquel que utilice métodos no naturales para prolongar su vid
+(tales como un liche) podría ser el objetivo de un marut. Aquellos que
+tomen medidas extraordinarias para engañar a la muerte de algun
+manera (como sacrificar a cientos para que mantenerse ellos mismosa
+salvo de una plaga) también podrían ser considerados transgresores, Los
+que utilicen la magia para revertir la muerte (como por ejemplo, con con:
+juros de revivir a los muertos) no son dignos de la atención de un maruta.
+menos que hagan eso de forma repetitiva o a gran escala.
+Cuando un marut ha identificado a un objetivo, camina de fo
+segura e implacable hacia su enemigo, sin descansar jamás. a
+Combate
+Una vez ha encontrado a su objetivo, un marut le proporciona la muerte queha:
+estado intentando evitar. En vez de eso, aquellos que han profanado la muere
+mediante la necromancia pueden recibir un geas o una marca de la justicia pan
+imponer el respeto adecuado. Habitualmente utilizan muro de fuerza parablo

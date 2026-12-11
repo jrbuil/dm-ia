@@ -1,0 +1,98 @@
+Este humanoide bajo, de constitución robusta, y blindado con
+gruesas capas dermales, parece tan paciente como una piedra.
+Su postura le da un aspecto de estabilidad.
++ Los armand son criaturas nómadas que vagan por el
+desierto en busca de nuevas experiencias. Operan
+como una unidad democrática donde todos los
+armand adultos tienen voz y voto en el concilio.
+No creen en la propiedad individual y comparten todas las posesiones y recursos entre
+los otros armand. Su filosofía desdeña
+la riqueza debido a su naturaleza transitoria. Consideran las experiencias
+de infinito valor, y aquellos armand
+que han viajado y han ido de aventuras,
+a su regreso son considerados “sabios”,
+cuyo consejo tiene mayor peso. Por
+ello, muchos armand jóvenes adultos
+abandonan a sus familias para ver
+mundo.
+Un armand típico mide de 3 1/2
+a 4' de alto y pesa aproximadamente
+unas 150 lb.
+Los armand hablan común y su
+propio idioma, el armándico.
+COMBATE
+Un armand prefiere evitar el
+combate. Disfruta viviendo
+y atesorando nuevas experiencias. Un armand rara
+vez comienza un conflicto,
+porque el combate a menudo
+causa un final prematuro y priva
+al armand o a su enemigo de los placeres de la vida. Sin embargo, desde luego que luchará si es atacado.
+Posición defensiva (Ex): cuando lo necesita, un armand
+puede convertirse en un inquebrantable bastión defensivo.
+Como una acción equivalente a movimiento, un armand puede
+adoptar una posición defensiva, ganando una precisión fenomenal y durabilidad, pero no se puede mover mientras está en esta L
+postura. La criatura obtiene un modificador +2 al ataque, un
+bonificador de resistencia +2 en todos los TS y un bonificador de
+esquiva +4 a la CA hasta que se mueva.
+Los siguientes cambios permanecen en efecto mientras dure
+la posición defensiva: CA 22, toque 18, desprevenido 15; atq base
++5; presa +1; atq garra +12 c/c (1d4); atq completo 2 garras +12 c/c
+Estabilidad (Ex): los armand son excepcionalmente estables.
+Ganan un bonificador +4 a las pruebas para resistir ser embestidos
+o derribados cuando se encuentran de pie en el suelo o cavando
+(pero no cuando trepan, vuelan, cabalgan o de cualquier otra
+forma que no se encuentren firmemente asentados de pie sobre
+el suelo). L
+Habilidades: los armand poseen un bonificador racial +4 a
+las pruebas de Supervivencia.
+Arman:
+ARMAND GUARDIÁN
+Los líderes armand surgen de aquellos que han viajado ampliamente y han experimentado mucho. Es el deber de un armand
+guardián regresar a la tribu y compartir su sabiduría con el
+grupo.
+El armand guardián presentado aquí tiene las siguientes puntuaciones de característica antes de los incrementos por ajustes
+Combate
+Un armand guardián lucha ferozmente para
+defenderse a si mismo o a cualquier otro armand.
+Posición defensiva (Ex): las estadísticas para
+un armand guardián en posición defensiva
+están ajustadas para tener en cuenta sus puntuaciones de característica de élite y sus niveles
+de monje.
+Los siguientes cambios permanecen en
+efecto hasta que el guardián se mueva:
+CA 28, toque 22, desprevenido 20; Atq
+base/Presa +8/+10; Atq desarmado
++15 cuerpo a cuerpo (1d6+2); Atq
+completo desarmado +16/+11 c/c
++13 (+15 contra encantamiento).
+Evasión (Ex): si un armand guardián
+es expuesto a cualquier efecto que permita normalmente un TS de Reflejos para recibir la mitad de daño,
+no recibe daño alguno con un
+TS que tenga éxito.
+Caída ralentizada (Ex): un
+armand guardián que tenga un
+muro al alcance de su brazo puede
+utilizarlo para ralentizar su descenso
+mientras cae. El armand guardián recibe daño como si
+la caída fuese 20' menor de lo que es en realidad.
+Mente en calma (Ex): bonificador +2 en los TS contra conjuros y efectos de la escuela de encantamiento.
+Posesiones: brazales de armadura +2, poción de curar heridas moderadas (2), poción de trepar cual arácnido.
+A SOCIEDAD DE LOS ARMAND
+Una tribu armand consiste normalmente en varios pequeños
+grupos familiares estrechamente unidos que se unen para compartir recursos. Cuando se enfrentan a un enemigo mortal común,
+muchas tribus convergirán en un lugar defendible para “resistir”.
+Las tribus buscan liderazgo en los guardianes, y una sola tribu
+puede tener varios guardianes dirigiéndola. Los armand raramente
+construyen asentamientos permanentes. Habitan en grandes
+tiendas comunales o se aprovechan de refugios ya hechos, como
+cuevas.
+Los armand veneran a Fharlanghn, Obad-hai o Pelor (u otras
+deidades cuyos dominios incluyan viajar, la naturaleza y el sol).
+OS ARMAND COMO PERSONAJES
+Los personajes armand poseen los siguientes rasgos raciales.
+—- +6 Destreza, +6 Constitución.
+— Tamaño Pequeño, +1 CA, +1 al ataque, bonificador +4 a las
+pruebas de Esconderse, penalización de -4 a las pruebas de
+presa, los límites de carga y levantamiento son 3/4 de los de
+un personaje Mediano.

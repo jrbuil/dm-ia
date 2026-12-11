@@ -1,0 +1,85 @@
+ducción de daño correspondiente. Inflige 2dé puntos. de daño adicionales contra todo lo que sea de alineamiento maligno. El arma otorga un nivel negativo a cualquier criatura maligna que la empuñe, que persiste durante todo el tiempo que se sujete el arma y desaparece cuando deja de
+blandirse. El nivel negativo nunca implica una pérdida real de nivel, pe-+
+ro no puede ser evitado de ninguna manera (conjuros de restablecimiento |
+'incluidos) mientras se sujete el arma. Los arcos, ballestas y hondas que es-¿
+[sén encantados de esta manera transmiten el poder sagrado a su muni-,
+| Eyocación moderada [buena]. NL.Z. Fabricar armas y armaduras
+| mágicas, castigo divino, el creador debe ser bueno. Precio: bonificador!
+Tronante: un arma tronante.crea un aullido cacofónico parecido al
+del trueno cuando consigue un golpe crítico. La energía sónica no daña a
+quien sujeta el arma. Las. armas tronantes infligen 1d8 puntos de daño
+sónico adicionales con un golpe crítico con éxito. Si el multiplicador de
+¿crítico del arma es X3, añade, en vez de lo anterior, +2d8 puntos de daño
+isónico adicional y, si el multiplicador es x4, añade +3d8 puntos de dañol.
+[sónico adicional. Los.arcos, ballestas y hondas encantados de esta mane-/.
+Ira transmiten la energía sónica a su munición. Quienes sufran un golpe
+crítico realizado por un arma tronante deben hacer con éxito un TS de;
+Fortaleza (CD 14) o quedarán sordos para siempre.
+Nigromancia débil. NL 5. Fabricar armas y armaduras mágicas, ceguera/sordera. Precio: bonificador +2.
+Veloz: cuando lleva a cabo una acción de ataque completo, el portador
+de un arma veloz puede realizar un ataque adicional con ella. El ataque
+¿usa el bonificador de ataque completo del portador, más los modificado-
+L res apropiados para la ocasión (este beneficio no. es acumulativo con efecltos similares, como el conjuro acelerar).
+| Transmutación moderada. NL 7. Fabricar armas y. armaduras mágicas,
+Lacelerar. Precio: bonificador +4. A
+Vorpalina: este potente y temido encantamiento permite al arma cer-
+| cenar las cabezas de aquellos a los que impacta. Con.una tirada natural de
+120 (y a continuación una tirada con éxito para confirmar el golpe crítico),
+l el arma separa la cabeza del oponente (si la tiene,.claro) de su.cuerpo. Algunas criaturas, como muchas de las aberraciones y. todos.los cienos, no
+tienen cabeza. Otras, como los gólem y las criaturas muertas vivientes ;
+que no sean vampiros, no se ven afectadas por la pérdida de la cabeza. Las.
+mayoría de las otras criaturas, sin embargo, mueren cuando se lescortala!
+cabeza. El DM igual tiene que hacer juicios de valor sobre los efectos del.
+esta espada. Un arma vorpalina debe ser cortante. Si esta propiedad sale;
+de forma aleatoria para un arma inadecuada, vuelve a tirar.
+Nigromancia y transmutación fuerte, NL 18. Fabricar armas y armaduras mágicas, afiladura, círculo de muerte. Precio: bonificador +5.
+Armas específicas O .
+Las siguientes armas específicas suelen estar construidas exactamente
+¿con las cualidades descritas aquí. . pre
+| Arcojuramentado: de manufactura élfica, este arco largo compuesto +2
+¿de color blanco (bonificador Fue +2) susurra: “Derrota rápida para mis
+l enemigos” en élfico cuando.es empuñado y tensado. Una vez al día, si el
+arquero jura en voz alta matar a su objetivo (como acción gratuita), el susurro del arco se convierte en el grito: “Muerte rápida para aquellos que
+me hayan contrariado”, Contra ese enemigo jurado, el arco tiene un bonificador +5 de mejora y las flechas lanzadas por él causan 2d6 puntos de
+daño adicionales (y x4 con un golpe crítico, en vez de x3). Sin embargo,
+el arco se considera sólo un-arma de gran calidad contra todos los demás
+enemigos aparte del jurado, y el portador sufre un penalizador La las tiradas de ataque con cualquier otro arma queno sea.el arco juramentado. Es-
+¿1os bonificadores y penalizadores duran siete días o.hasta que el enemigo
+¡jurado sea destruido por el portador del arco juramentado, o.Jo.mate con él,
+lo que suceda primero, .....—— ell A
+1 El arco juramentado sólo puede tener un enemigo jurado.a la vez. Una
+| vez que el portador jura que vaa matar a un objetivo, no puede realizar un |
+| nuevo juramento hasta que haya matado a ese objetivo o hayan pasado,
+siete días. Incluso si el portador mata al enemigo jurado en el mismo día.
+en el que hace el juramento, no podrá activar el poder especial del arcoju-+
+TABLA 7-16; ARMAS ESPECÍFICAS TE
+Menor Intermedia Mayor  Armaespecífica Precio de mercado |
+01-15 = - Flecha adormecedora 132 po /
+16-25 =p Virote aullante 267. po
+4 26-45 = = Daga de plata de gran calidad 322 po
+L. 46-65 — _— Espada larga de hierro 330 po
+4 Frío de gran calidad
+ES 63-66 08:09 Tridente de comandar peces 18.650 po
+= = 58-62 Cimitarra de los bosques 47.315 po
+== O E YA) Hierro de escarcha A 54,475. po)
+e Es 30-84 Martillo arrojadizo 60.312 po.
+de los enanos 4
+¿ramentado otra vez hasta que hayan transcurrido 24 horas desde el momento en el que lo pronunció...—..——
+Evocación fuerte. NL 15..Fabricar armas y armaduras mágicas, el crea-
+Bebedora de vidas: esta gran hacha +1 es la favorita de los muertos vivientes y constructos, que no sufren sus desventajas. Otorga 2 niveles negativos asu objetivo cuando causa daño, como si su objetivo hubiera sido
+impactado por una criatura muerta viviente. Un día después de haber sido impactado, el sujeto debe superar unTS de Fortaleza (CD 16) por cada
+nivel negativo o perderá un nivel de personaje.
+Cada vezque una bebedora de vidasinflige daño a un enemigo, también |
+otorga un nivel negativo.a su portador, El nivel negativo ganado por el
+portador dura una hora...
+Nigromancia fuerte. NL 13. Fabricar armas y armaduras mágicas, ener-
+Cimitarra de los bosques: esta cimitarra +3, si se utiliza al aire libre.
+en una zona de clima templado, otorga a su portador el uso de la dote |
+Hendedura e inflige 1d6 puntos de daño adicionales. A
+Evocación moderada. NL 11. Fabricar armas y armaduras mágicas, poder;
+divino.o el lanzador. debe ser un druida de nivel 7 0 más. Precio 47.315 po.4
+Daga adamantina: esta daga no mágica está hecha de adamanti |
+¡serun arma de gran calidad, tiene un bonificador +1 de mejora a las tira-1
+| Sin aura (noes mágica). Precio 3.002 po.
+aga del asesino; esta fea y curvada daga +2 añade un bonificador +1 a
+'a CD de un TS de Fortaleza debido al ataque mortal de un asesino.

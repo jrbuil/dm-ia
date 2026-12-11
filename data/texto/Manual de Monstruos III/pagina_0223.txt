@@ -1,0 +1,104 @@
+— No resultan afectados por los golpes críticos, el daño no letal
+y las consunciones de característica o energía. Son inmunes al daño
+de característica de sus puntuaciones físicas (Fuerza, Destreza y
+Constitución), así como a los efectos de la fatiga y el agotamiento.
+— Si no tienen puntuación de Inteligencia no pueden recuperarse del daño por sí mismos, aunque pueden ser curados. La energía
+negativa (como la de un conjuro de infligir) puede curar las criaturas
+muertas vivientes. La cualidad especial de Curación rápida funciona
+sin tener en cuenta la puntuación de Inteligencia de la criatura.
+— Inmunidad a cualquier efecto que requiera una salvación de Fortaleza (a no ser que el efecto funcione los objetos o que sea inofensivo).
+— Utilizan su modificador de Carisma para las pruebas de Concentración.
+—-No corren peligro de muerte como consecuencia del daño masivo
+(consulta el Manual del jugador), pero resultan destruidos de manerainmediata en cuanto sus puntos de golpe quedan reducidos a O o menos.
+— Competencia con sus armas naturales, con todas las armas
+sencillas, así como con cualquier arma que se mencione su ficha.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o pesada) que se describe que lleve, así como todos los tipos más
+ligeros. Los muertos vivientes que no se indique que lleven armadura no son competentes con ninguna de ellas. Si son competentes
+con cualquier tipo de armadura también lo son con escudos.
+— Los muertos vivientes no comen, ni duermen ni respiran.
+Tipo planta: este tipo incluye las criaturas vegetales. Ten cuenta
+que las plantas normales, como las que crecen en los jardines y en
+el campo, carecen de puntuaciones de Sabiduría y de Carisma (consulta al respecto Ausencia de características, anteriormente) y por
+ello no son criaturas, sin objetos, aunque estén vivas.
+— Aspectos: una criatura vegetal posee los aspectos siguientes.
+— DG ds.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— Tiro de salvación bueno: Fortaleza.
+— Puntos de habilidad iguales a (2 + modificador de int, mínimo
+1) por DG con el cuádruple de puntos de habilidad para el primer
+DG, si la criatura vegetal tiene puntuación de Inteligencia. Sin
+embargo, la mayoría de las criaturas vegetales son descerebradas y
+no obtienen ni puntos de habilidades ni dotes.
+Rasgos: una criatura vegetal posee los rasgos siguientes (salvo que
+se indique lo contrario en la ficha de una criatura).
+— Visión en la penumbra.
+— Inmunidad a todos los efectos enajenadores (compulsiones,
+fantasmagorías, hechizos, pautas y efectos de moral).
+— Inmunidad al veneno, los efectos de dormir, la parálisis, el
+polimorfismo y el aturdimiento.
+— No se ven afectadas por los golpes críticos.
+— Competencia solamente con sus armas naturales.
+— No poseen competencia con ninguna armadura.
+— Las criaturas vegetales comen y respiran, pero no duermen.
+Tipo sabandija: este tipo incluye a insectos, arácnidos, artrópodos, gusanos e invertebrados similares.
+Aspectos: una sabandija posee los aspectos siguientes.
+— DG ds.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— Tiro de salvación bueno: Fortaleza.
+—-Puntos de habilidad iguales a (2 +modif. de Int, mínimo 1) por DG
+con el cuádruple puntos de habilidad para el primer DG, si la sabandija
+tiene puntuación de Inteligencia. Sin embargo, la mayoría de las sabandijas son descerebradas y no obtienen ni puntos de habilidades ni dotes.
+Rasgos: una sabandija posee los rasgos siguientes (salvo que se
+indique lo contrario en la ficha de una criatura).
+— Descerebrada: no tiene puntuación de Inteligencia y posee
+inmunidad a todos los efectos enajenadores (compulsiones, fantasmagorías, hechizos, pautas y efectos de moral).
+— Visión en la oscuridad 60".
+— Competencia solamente con sus armas naturales.
+— No poseen competencia con ninguna armadura.
+— Las sabandijas comen, duermen y respiran.
+Veneno (Ex): los ataques de veneno infligen un daño inicial,
+como el daño temporal de característica (consulta Pérdida, de
+puntuación de característica, anteriormente) o algún otro efecto
+a los oponentes que fallen una salvación de Fortaleza. Salvo que se
+indique lo contrario, será necesario realizar una nueva salvación al
+cabo de 1 minuto (sin importar el resultado de la primera salvación)
+para evitar el daño secundario. Los detalles al respecto figurarán en
+el texto descriptivo de la criatura.
+Una criatura con ataque de veneno es inmune a su propio veneno
+y al de otras de su especie.
+La CD de salvación de Fortaleza contra venenos esigual a 10+ 1/2
+DG de la criatura envenenadora + el modificador de Constitución de
+la criatura envenenadora (la CD exacta figurará en el texto descriptivo de la criatura).
+Una salvación con éxito evitará (negará) el daño.
+Visión en la oscuridad (Ex): una criatura con esta aptitud especial
+puede ver en la oscuridad, hasta la distancia que viene dada en la descripción de la criatura. La visión en la oscuridad es en blanco y negro, pero
+por lo demás es igual que la visión normal, y una criatura con visión en
+la oscuridad puede funcionar perfectamente sin ningún tipo de luz.
+Visión en la penumbra (Ex): una criatura con visión en la
+penumbra puede ver el doble de lejos que un humano a la luz de las
+estrellas, de la luna, de una antorcha y demás situaciones parecidas en
+las que haya una iluminación escasa. Cuando se encuentra en tales cir- |
+cunstancias, conserva la capacidad de distinguir colores y detalles.
+Vista ciega (Ex): esta aptitud es parecida al sentido ciego, pero
+mucho más perspicaz. Mediante la utilización de sentidos no visuales, como la sensibilidad a las vibraciones, un olfato agudo, un oído
+fino o la ubicación por eco, la criatura con vista ciega puede manio- '
+brar y atacar igual de bien que una criatura evidente. La invisibilidad
+y la oscuridad, así como la mayoría de las ocultaciones, resultan
+y relevantes para ella, aunque la criatura debe tener una línea de
+influencia hasta la criatura u objeto para ser capaz de discernirlos. El
+alcance del aptitud se especificará en las descripción. Por lo general,
+la criatura no necesitará realizar pruebas de Avistar ni Escuchar para
+advertir la presencia de criaturas dentro del alcance de su vista ciega.
+Salvo que se diga lo contrario, la vista ciega actúa de forma continua
+y la criatura no necesita hacer nada para utilizarla. Sin embargo, algunas formas de vista ciega deben ser activadas mediante una acción
+gratuita. Cuando éste sea el caso, figurará anotado en la descripción
+del monstruo. Si una criatura debe activar su aptitud de vista ciega,
+obtiene los beneficios de esta aptitud solamente durante su turno.
+Viviente: cualquier criatura con una puntuación de Constitución
+es una criatura viviente. Los constructos y los muertos vivientes no
+son criaturas vivientes.
+Vulnerabilidad a la energía: algunas criaturas son vulnerables
+a cierto tipo de efectos de energía (típicamente o bien fuego o bien
+frío). Una criatura semejante sufre la mitad más (+ 50%) del daño
+normal de ese efecto, independientemente de si se permite un TS, o
+de si la salvación tiene éxito o falla.

@@ -1,0 +1,105 @@
+deros cuando los emboscadores puedan andar cerca. Pueden llegar
+a recorrer largas distancias para evitar a estos voraces cazadores.
+Características físicas típicas: los emboscadores de la progenie azul tienen cuerpos recios y corpulentos. Un espécimen
+típico tiene 3' de altura hasta la grupa y su cuerpo alcanza casi 4'
+de largo y casi otro tanto de grosor. Con sus potentes músculos y
+gruesas escamas, puede llegar a pesar unas 350 lbs.
+Las hembras se pueden distinguir de los machos por sus cabezas
+algo más estrechas y sus cuernos más largos. Los emboscadores
+jóvenes tienen escamas de color azul claro, que van oscureciendo a
+medida que envejecen. Las escamas de los más ancianos muestran
+un reborde casi negro.
+Alineamiento: a causa de su mentalidad simple y su lealtad
+absoluta a los dragones azules, los emboscadores de la progenie
+azul siempre son legales malignos.
+Tesoro típico
+Los emboscadores de la progenie azul rara vez poseen algún tesoro,
+pero sí comparten el instinto acaparador de los dragones. Si su
+presa llevase algún tipo de riqueza, los emboscadores enterrarían
+sus restos cerca de una fuente de agua en sus rutas migratorias,
+para poder admirarla cada vez que regresasen. Sólo existe un 20%
+de probabilidades de que tengan monedas, bienes u objetos.
+Los emboscadores de la progenie azul en Eberron
+La mayoría de emboscadores vive en el desierto del Filo de Valenar. Los estudiosos remontan su linaje a un dragón azul llamado
+Blaphinex, que murió a manos de otros dragones como castigo
+por lo que consideraban un interés antinatural en las bestias
+nativas de los desiertos.
+Los emboscadores de la progenie azul en Faerún
+Los emboscadores pueden ser encontrados allá donde vivan dragones azules, pero la mayoría mora en Únzher, sede del poder de
+Tiamat. Varias manadas sirven a Hurzhógul, un varón gran trasgo
+adorador del Dragón cromático, que reclama el título de “Garra
+de Tiamat”. Ha logrado hacerse con el dominio de varias tribus
+de trasgos y grandes trasgos, creando un pequeño ejército en la
+llanura de las Cenizas negras, y espera reunir más fuerzas para
+librarse de la influencia mulhorandina y gobernar la nación. Los
+mulhorandinos aún no son conscientes de este hecho.
+MATADIOSES DE LA PROGENIE AZUL
+Una enorme criatura con escamas aparece ante vosotros, empuñando
+una gran espada y empleando un cráneo de dragón como escudo. Su
+cabeza se parece a la de un dragón azul, y cuando chasquea sus dientes
+y golpea el escudo con su arma, chispas de electricidad saltan de sus
+mandíbulas y filo.
+MATADIOSES DE LA PROGENIE AZUL VD 10
+Humanoide monstruoso Enorme (sangre dracónica) normalmente LM
+Inic -2; Sentidos visión en la oscuridad 60”; Avistar +3, Escuchar +2
+Idiomas dracónico
+CA 23, toque 6, desprevenido 23 (-2 tamaño, -2 Des, +2 escudo,
++15 natural)
+Inmune electricidad, parálisis, sueño
+Vel 30' (6 casillas)
+electricidad) y mordisco +15 (2d6+5 más 2d6 electricidad)
+Espacio 15'; Alcance 15'
+Opciones de ataque Ataque poderoso, Embestida mejorada,
+Golpe demoledor, matador de ajenos, matador de dragones
+Características Fue 30, Des 6, Con 25, Int 8, Sab 11, Car 10
+Dotes Ataque poderoso, Crítico mejorado (espada bastarda),
+Embestida mejorada, Golpe demoledor, Soltura con un arma
+(espada bastarda)
+Habilidades Avistar +3, Escuchar +2, Saltar +15, Trepar +15
+Avance por clase de personaje; Clase predilecta guerrero; ver
+texto
+Posesiones espada bastarda +2, escudo pesado de cráneo de
+dragón
+Matador de ajenos (Sb): un matadioses de la progenie azul causa
+2d6 puntos de daño adicional cuando impacta a un ajeno.
+Matador de dragones (Sb): un matadioses de la progenie azul
+causa 2d6 puntos de daño adicional cuando impacta a un
+dragón o criatura de sangre dracónica.
+Los matadioses de la progenie azul viven por un único propósito:
+aniquilar a los enemigos de Tiamat. Se recrean en el combate y se
+enorgullecen de su pericia marcial. Los matadioses vigilan las guaridas de los dragones azules y salen a cazar dragones buenos.
+Estrategias y tácticas
+Los matadioses de la progenie azul poseen poca habilidad con las
+armas a distancia, y sus ataques en cuerpo a cuerpo son devastadores gracias a la energía eléctrica que liberan, por lo que tratarán
+de trabarse en combate cerrado lo antes posible. Los matadioses atacarán en primer lugar a aquellos que puedan identificar
+claramente como enemigos de Tiamat. Esta categoría incluye a
+CONOCIMIENTO SOBRE LOS MATADIOSES
+DE LA PROGENIE AZUL
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los matadioses de la progenie azul. Cuando un
+personaje realice una prueba con éxito descubrirá estos datos, incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (Naturaleza)
+CD Resultado
+20 Esta criatura es un matadioses de la progenie azul, un
+humanoide monstruoso muy raro de ver y relacionado
+con los dragones azules. Este resultado revela todos
+sus rasgos de humanoide monstruoso.
+25 Los matadioses de la progenie azul son inmunes a la
+electricidad, la parálisis y los efectos de sueño. Sus
+golpes liberan una carga eléctrica muy peligrosa.
+30 Los matadioses de la progenie azul odian a los
+dragones y ajenos buenos. Sus ataques contra estas
+criaturas son particularmente potentes.
+35 Los matadioses de la progenie azul sólo son
+engendrados por dragonas azules por algún giro del
+destino.
+Saber (religión)
+CD Resultado
+20 Los matadioses de la progenie azul forman parte de la
+progenie de Tiamat.
+25 Los matadioses de la progenie azul adoran a Tiamat y
+actúan como tropas pesadas de sus ejércitos.
+30 Los matadioses de la progenie azul nacen de dragonas
+azules bendecidas por Tiamat.

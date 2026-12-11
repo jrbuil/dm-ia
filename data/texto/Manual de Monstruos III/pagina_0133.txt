@@ -1,0 +1,111 @@
+Muerto viviente Mediano
+Iniciativa: -1
+Velocidad: 30' (6 casillas)
+CA: 18 (natural +9, Destreza 1), toque 9, despr
+Ataque base/Presa: +6/+14
+Ataque: golpetazo +9 c/c (2d6+17 más impacto
+deshidratante)*
+Ataque completo: golpetazo +9 c/c (2d6+17 n
+deshidratante)*
+Frente/Alcance: 5/5
+Ataques especiales: impacto deshidratante
+Cualidades especiales: curación rápida 10, de
+dureza sacrílega, rasgos de muerto viviente, '
+oscuridad 60'
+Tiros de salvación: Fort +4, Ref +3, Vol +8
+Características: Fue 27, Des 8, Con, Int 6, S:
+Car 16
+Habilidades: Avistar +9, Esconderse +7,
+Escuchar +9, Moverse sigilosamente +7
+Dotes: Alerta, Arma natural mejorada
+(golpetazo), Ataque poderoso, Dureza
+mejorada, Hendedura
+Entorno: subterráneo
+Organización: solitario, pareja o
+agrupamiento (5-9)
+Valor de desafío: 8
+Tesoro: estándar
+Alineamiento: frecuentemente
+caótico maligno
+Avance: según clase de personaje
+Ajuste de nivel: +6
+*Incluye los ajustes por la dote
+Ataque poderoso.
+Esta figura humanoide está
+momificada, desecada y tiene
+tanta sal incrustada que
+es imposible determinar su
+raza original. A pesar de sus
+incrustaciones minerales,
+se arrastra hacia delante,
+alargando la mano impacientemente.
+Las momias de sal son cuerpos
+preservados de antiguos humanoides que fueron enterrados accidentalme
+próximos a vetas de sal blanca y brillante. Por
+sal sola no es suficiente para convertir un cuer]
+viviente; a menudo esta criatura se ha llevad:
+gran pecado, cuyo error finalmente crea un en]
+de la Energía negativa.
+Una momia de sal suele ser encontrada p:
+trabajan en un nuevo depósito. Al principio p:
+y viejo cuerpo cubierto de sal. Si los mineros
+vando, finalmente la momia se reanima y es;
+libre casi del todo. El rugido repentino de un
+liberándose de la veta de sal que la aprisionaba e
+de oír.
+Una momia de sal mide unos 6' de alto y pesa
+DE SAL Algunas momias de sal saben común, pero la mayoría sólo
+conocen el antiguo idioma que hablaban cuando vivían, un
+idioma largo tiempo desaparecido.
+COMBATE a. +
+evenido 18 En combate cuerpo a cuerpo, una momia de sal lanza golpes
+poderosos, pero peor que eso es la sal incrustada en su cuerpo, la
+cual es sobrenaturalmente árida.
+Una momia de sal ataca normalmente utilizando su dote
+¡ás impacto de Ataque poderoso, sufriendo una penalización -5 al ataque y
+ganando un bonificador +5 al daño.
+Impacto deshidratante (Sb): cada vez que una momia de sal
+ataque a una criatura viya, ésta
+debe realizar un TS de Fórtaleza
+CD 19 o sufrirá 4d6 puntos de
+daño mientras la humedad se evapora de su cuerpo. Este impacto
+es especialmente devastador en
+las plantas y en las criaturas con el
+subtipo de agua (como los élementales de agua), los cuales sufren 4d8
+puntos de daño. Incluso con un TS
+realizado con éxito, una criatura
+se deshidrata, sufriendo la mitad
+del daño. La CD de la salvación
+se basa en el Carisma.
+Debilidad al agua: todo
+«tipo de agua inflige daño a una
+momia de sal como si fuese agua
+bendita.
+Dureza sacrílega (Ex): una momia
+de sal gana un bonificador a sus puntos
+de golpe igual a su modificador de
+Carisma x sus DG.
+LAS MOMIAS DE SAL
+EN EBERRON
+Los clérigos de la Sangre de Vol a veces
+envuelven los cuerpos de los asesinos
+vá ajusticiados, los oficiales corruptos y
+los criminales en ataúdes llenos de
+sal con la esperanza de transformar esos cuerpos en momias
+de sal. Sin embargo, la mayoría de las momias de sal se
+Momia de sal encuentran bajo tierra; son
+los restos de aventureros malignos, trasgoides
+nte demasiado y otras criaturas humanoides muertas en Khyber y devastadas
+supuesto quela  porlos depósitos de sal.
+0 en un muerto
+> a la tumba un LAS MOMIAS DE SAL
+ace con el plano EN FAERUN
+Las momias de sal acechan en algunas de las mayores cavernas
+bilidad al agua,
+visión en la
+or mineros que de sal que se encuentran bajo Faerún, sobre todo en los Reinos
+rece un simple enterrados cerca de las ruinas enanas de Tezhyamar (bajo Anaucontinúan exca- rokh), Raurin profundo (bajo el desierto de Raurin) y las Tierras
+pera hasta estar oscuras (especialmente cerca del laberinto troglodita de Traaskl
+a momia de sal Zhorog, ubicado bajo Khessenta).
+salgo espantoso
+cerca de 180 lb.

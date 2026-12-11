@@ -1,0 +1,118 @@
+MODIFICADORES A LA PRUEBA DE ENCUENTROS URBANOS
+Circunstancia Modificador
+Tamaño de la ciudad : le
+Ciudad pequeña +1
+Ciudad grande +2
+Metrópolis +3
+¡Estatus/actividad de los personajes
+J Los personajes son inusualmente anónimos ? 2
+Los personajes son inusualmente famosos ? +2
+Los personajes intentan pasar desapercibidos -2
+Los personajes están buscando acción +2
+¿Nivel del grupo de personajes
+¿LUsa este modificador si los personajes no son tan famosos en esta ciudad
+¿como lo serían otros personajes de su nivel. Tal vez son nuevos en la zona,
+¡-Q simplemente sus actividades pasan desapercibidas. Nunca apliques este |
+modificador a los personajes de menos de 6. nivel. 11
+2 Usa este modificador si los personajes son mucho más conocidos en esta |
+ciudad de lo que lo serían otros personajes de su nivel. Tal vez hayan sido
+felicitados públicamente por salvar al alcalde, o sus caras estén en carteles
+de “Se busca” por toda la ciudad.
+TABLA 3-28: ENCUENTROS URBANOS
+(d20 Encuentro d20 Encuentro
+¡ 0 Matones 13 — Duelo
+1.1 Atracadores 14 Pelea
++ 2 Acoso de la guardia 15 Robo
+13 Ladronzuelos 16 _ Prisionero fugado
+¡ 4 Espectáculo 17 Monstruo
+¿3 Objeto encontrado 18. Fuego (edificio,.barco, etc)
+¡6 Niño perdido 19 Accidente de
+7 __ Cadáver construcción
+3 Animal 20 Conjuro descontrolado
+9 Carreta fuera de control 21  Personajeimportante
+10 Encuentro en un barrio en 22 Identidad falsa 4
+concreto 23 La guardia necesita +
+11 Encuentro en un barrio en ayuda J
+concreto 24 Oferta de empleo 4
+12 Concurso 225 Admirador
+Admirador; un personaje amigo (generalmente un PNJ con niveles en
+una clase) con un VD igual a 2 menos que el nivel del grupo se acerca a los
+personajes con una petición. Puede que desee contratarles, contarles un rumor que ha oído, o simplemente acompañarles mientras exploran la ciudad.
+¿— Animal: los personajes son, por cualquier motivo, atacados por ani-
+¿males. Este desafío podría ser cualquier cosa desde monos ladrones hasta
+Lun oso escapado de un circo.
+Atracadores: unos matones se han metido en camisa de once varas al
+querer robar a los personajes. Hay como mucho un matón por PJ, y cada
+uno de ellos tiene un VD de 4ó 6 menos que el nivel del grupo.
+Cadáver: los personajes encuentran un muerto. El cadáver podría ser la
+víctima de un crimen, de un percance o de alguna extraña circunstancia.
+Carreta fuera de control; un tiro de caballos con una carreta detrás
+corre desbocado por las calles de la ciudad, Los personajes deberán evitar
+los caballos (un ataque de arrollar). Si pueden detener la carreta, el dueño
+(que corre detrás) estará agradecido, z >
+Concurso: los personajes son invitados a que participen en un con-
+¿curso de algún tipo o a que hagan de jueces. El concurso podría ser cual-
+¿quier cosa desde una carrera hasta una prueba de inteligencia, pasando
+por una competición de beber.
+¡ —Conjuro descontrolado: un lanzador de conjuros ha experimentado
+¿torpemente con un conjuro o ha tenido un percance con un rollo de pergamino, Los PJs podrían tener que enfrentarse a una criatura convocada sin |
+control, a las consecuencias de una bola de fuego en el mercado, o a un escua- |
+drón de guardias de la ciudad bajo los efectos de un conjuro de confusión.
+Duelo: los personajes presencian un duelo, ya sea uno tradicional con ]
+espadas o entre lanzadores de conjuros. Y
+Encuentro en un barrio en concreto: usa un encuentro que encaje!
+¿con el barrio de la ciudad en el que se encuentran los personajes. Por ejem-|
+plo, un PJ podría tener que enfrentarse a un reclutamiento forzoso para un
+¿barco en el barrio marítimo, o encontrarse con un joven extranjero deseoso
+¡de probar su inmunidad diplomática en el barrio de las embajadas.
+Espectáculo: los personajes presencian alguna forma inusual de en,
+-+tretenimiento público; un bardo con talento, un circo callejero, o. magi
+| deslumbrante, por ejemplo. Ps
+Fuego (edificio, barco, etc): el fuego es un peligro que amenaza atoda la ciudad. Considera el fuego en la ciudad como un incendio forestal
+por lo que respecta a su velocidad (ver pág. 87).
+Ladronzuelos: uno o más pícaros tratan de robar a los PJs, Un ladronzuelo tiene 2 niveles de pícaro menos que el nivel del grupo, y un.
+modificador de Juego de manos igual a 4 más que el nivel del grupo.
+pl - Identidad falsa: uno o más PJs son confundidos con cualquier otra |
+persona, generalmente alguien famoso o con mala fama. +
++ La guardia necesita ayuda: los personajes reciben una petición de al-
+' guien afiliado a las fuerzas de la ley.de la ciudad, que podría ser tan senci-,
+lla como que alguien precisa magia curativa o de adivinación, o tan com-;
+pleja como que quieren que se resuelva una serie de horribles asesinatos |
+que tienen confundidos a los detectives de la ciudad, |
+Matones: podrían ser matones callejeros normales, pero este tipo de
+personajes nunca se enfrentan a los que parecen más fuertes que ellos..
+Los matones podrían ser aventureros veteranos que desprecien a perso-
+-¿najes de nivel bajo, Un grupo de matones siempre supera en número
+los personajes en al menos dos (+50% es una buena regla general) y cada
+matón tiene un VD igual a 1 menos que el nivel del grupo, Por ejemplo, |
+un grupo de cuatro P]s de una media de 6: nivel podrían ser abordados
+por un grupo de seis matones, cada uno de ellos de VD 5 (aventureros
+57 nivel o combatientes de 6 nivel), dando un encuentro de NE 10, Un;
+sólo personaje de 7: nivel podría ser abordado por tres matones de VD 6!
+(aventureros de 62 nivel o combatientes de 7* nivel), que es un encuentro.
+de NE 9. Para que este encuentro tenga sentido, debe ser difícil; los matones de tres al cuarto se describen en el apartado 'Atracadores',
+Monstruo: una criatura (apropiada para el terreno que rodea a la ciudad) entra en la ciudad, y su camino se cruza con el de los personajes.
+Niño perdido: un padre o algún otro cuidador pide ayuda a los PJs. El
+¿niño puede que se haya perdido,.o tal vez sea víctima de algún destino
+más siniestro. a PES PEN
+Objeto encontrado: los personajes encuentran un objeto de valor:
+alguna joya o un mapa, por ejemplo. Pueden hacer uso de él, tratar de encontrar al dueño, o tal vez el dueño trate de encontrarles a ellos.
+Oferta de empleo: los personajes se encuentran con alguien que les
+ofrece empleo. El trabajo depende de sus circunstancias y de la naturaleza del patrón, E
+Pelea: desde la clásica pelea de taberna (en una taberna o en medio de
+la calle), hasta una batalla entre facciones, familias o clanes rivales en la
+ciudad, pasando por una lucha entre guardias de la ciudad y criminales |
+que intenten escapar, Los personajes puede que sólo sean testigos, podrían ser blanco de alguna flecha perdida, ser atrapados y usados como cobertura o como rehenes por algún bando, o tal vez ser confundidos con
+miembros de un grupo y atacados por el otro. sn
+Personaje importante: los personajes se encuentran con un impor-.
+tante PNJ] político, religioso, mercantil o militar. Los PNJs más importan- |
+tes tienen un séquito o guardia de algún tipo. PI:
+Prisionero fugado: alguien se escapa de la guardia y huye por donde,
+están los P]s, quienes pueden ayudar a capturar al prisionero.o.a que es-|
+¿cape. El prisionero normalmente tendrá un VD 1d6 inferior al nivel del
+grupo de personajes. A
+¿ Robo: unos ladrones salen violentamente de una tienda cercana...
+Icon la intención de causar tanto alboroto como puedan durante su hui- |
+(da, Cada uno de los 1d4+1 ladrones tiene un VD igual a 3 menos que el
+|nivel del grupo. El botín del robo es el doble del normal para el VD de
+los ladrones.

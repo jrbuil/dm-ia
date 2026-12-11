@@ -1,0 +1,93 @@
+LLAMAMIENTO AL más inestable de los terrenos. Obtiene
+SABER CURATIVO un bonificador introspectivo de +4.
+Adivinación las pruebas de Equilibrio. Si tienes lo
+Nivel: Clr 2, Drd 2, Exp 1 rangos suficientes en esta habilidad
+Componentes: V, S, M puedes mantener el equilibrio inclusc
+Tiempo de lanzamiento: 1 acción en una superficie impracticable que serí
+estándar de cualquier otra manera con una prueb:
+Alcance: personal de Equilibrio a CD 20.
+Objetivo: tú Sitienes 5 0 más rangos en Equilibrio
+- Duración: 1 minuto/nivel (D) puedes mantener el equilibrio sobre
+superficies verticales; el modificado:
+Sacasel máximo partido de tucapacidadde — habitual por superficies inclinadas «
+curación para hacer que tus conjuros cura- en pendiente ya no se te aplica, aunque
+tivossean más potentes. Unlanzadorcon5 otros modificadores a la CD (como por
+omástangosen Sanar puede, cuandolanza— superficie resbaladiza), sí. De mantener
+unconjuro deconjuración (curación) elimi- el equilibrio en una superficie vertical,
+naruno de los siguientes estados adversos — puedes moverte hacia arriba o hacia
+que afecten al objetivo de éste, además de abajo como si estuvieras trepando. Sin
+losefectos normales de llamamientoal saber embargo, nolo estás haciendo realmente,
+curativo: arontado, deslumbrado o fatigado. — por lo que puedes llevar a cabo ataques
+Uno con 10 o más rangos en Sanar puede de la forma habitual, conservas tu bonielegir entre los siguientes estados además — ficador de Destreza a la CA, y en general
+delos indicados anteriormente: exhausto, — sigues las reglas de Equilibrio en vez de
+indispuesto o nauseado. las de Trepar.
+Asimismo, cuando calcules el daño Sitienes 100 más rangos en Equilibrio,
+curado por tus conjuros de conjuración — puedes mantenerlo sobre superficies
+(curación), puedes sustituir tus rangos — líquidas y casi sólidas como barro o
+totales en Sanar portunivel de lanzador. — nievewotrassimilares que normalmente
+El límite habitual de nivel de lanzador nosostendrían tu peso. Por cada asalto
+para conjuros individuales se continúa — consecutivo que inicies manteniendo
+aplicando; de este modo, un clérigo de elequilibrio en una superficie concreta
+3 nivel con 6 rangos en Sanar cuando de este tipo, la CD a tu prueba de esta
+se halla bajo el efecto de llamamiento al — habilidad aumenta en 5. Como sucede
+saber curativo cura 1d8+S puntos de daño con todas las demás formas de utilizar
+con un conjuro de curar heridas ligeras. Equilibrio, te mueves a la mitad de tu
+Componente material: una hoja pequeña — velocidad a menos que decidas utilizar
+É dementa. la opción de movimiento acelerado
+(incrementando de ese modo la CD de
+LLAMAMIENTO AL las pruebas de esta habilidad en 5). Para
+SABER ESTABLE más información referente a Equilibrio,
+- Adivinación ver pág. 73 del Manual del jugador.
+| Nivel: Drd 2, Exp 2, Hcr/Mag 2 Componente material arcano: un del-
+Componentes: V, S, M/FD gado espiche de madera de 3” de largo.
+Tiempo de lanzamiento: 1 acción
+estándar MENTE DE FLECHA
+Alcance: personal Adivinación
+Objetivo: tú Nivel: Exp 1, Hcr/Mag 1
+Duración: 1 minuto/nivel (D) Componentes: V, S, M
+Tiempo de lanzamiento: 1 acción
+Intuyes la postura y el lugar exactos inmediata
+para mantenerte en pie incluso en el — Alcance: personal
+5 Objetivo: tú
+1 Duración: 1 minuto/nivel (D)
+, —— Agudizastussentidos y centras tu mente
+> enel uso de un arco. Mientras este conjuro esté en efecto y empuñes un arco
+corto, arco corto compuesto, arco largo,
+arco largo compuesto, gran arco* o gran
+arco compuesto”, amenazas todas las casillas que se encuentren a tualcance cuerpo
+a cuerpo normal (5' si eres Pequeño o
+Mediano, 10'si eres Grande) con tuarco,
+lo que te permite realizar ataques de
+oportunidad con flechas disparadas con
+éste. Además, no provocas ataques de
+oportunidad cuando dispares con una de
+estas armas mientras estás en una casilla
+amenazada de otra criatura.
+Componente material: una punta de
+flecha de sílex.
+*Consulta el Combatiente completo.
+MEZCLARSE
+CON LOS BOSQUES
+Transmutación
+Nivel: Drd 4, Exp 3
+Componentes: V, S
+Tiempo de lanzamiento: 1 acci
+estándar
+Alcance: personal
+Objetivo: tú
+Duración: 10 minutos/nivel (D)
+Cambias tu color y adaptas tus pisadas a
+un tipo de terreno específico (acuático,
+desierto, llanuras, bosque, colinas, montañas, marjalo subterráneo). Mientras estés
+en terreno de esa clase, ganas un bonificador de capacidad de +20 a las pruebas
+de Esconderse y Moverse sigilosamente.
+Conservas estos bonificadores incluso si
+dejasel terrenoindicado y regresas dentro
+de la duración del conjuro.
+MONEDA ESCUCHA
+Adivinación (escudriñamiento)
+Nivel: Brd 4
+Componentes: V, S, F
+Tiempo de lanzamiento: 1 acción
+estándar
+Alcance: toque

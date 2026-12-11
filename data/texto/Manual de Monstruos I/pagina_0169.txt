@@ -1,0 +1,88 @@
+Este pequeño lagarto es del tamaño de un perro terrier. Tiene la cabeza con
+forma de bala y luce un par de cuernos, de gran tamaño, que se curvan hacia
+atrás desde los lados a modo de orejas puntiagudas. Una estructura similar
+aparece en el extremo de la cola.
+El lagarto electrizante es una criatura reptiliana lustrosa cuyo cuerpo
+puede generar potentes descargas eléctricas.
+Un lagarto electrizante es de un color gris o azul pálido que se vuelve
+más oscuro en el lomo, y tiene marcas negro azuladas a lo largo de la
+espalda y la cola.
+Estas criaturas prefieren condiciones cálidas y húmedas, y a menudo
+acechan en pantanos, orillas a la sombra de los árboles y cuevas llenas de
+agua. Cazan peces, reptiles y animales pequeños, pero también buscan y
+comen presas más grandes de vez en cuando. Pasan la mayor parte de su
+tiempo ocultándose y esperando a que alguna presa se acerque.
+Un lagarto electrizante mide cerca de 1 de alto hasta la cruz y pesa
+aproximadamente 25 lb.
+COMBATE
+A no ser que esté muy hambriento, el lagarto electrizante prefiere no
+luchar con criaturas mayores que él, y normalmente intenta advertir a los
+intrusos emitiendo una serie de chasquidos rápidos. En realidad, el sonido
+es una descarga eléctrica de baja intensidad, y las criaturas vivas que se
+encuentren a 10' o menos podrán sentir la corriente cosquilleando por su
+piel y cuero cabelludo. Si fallara la advertencia, el lagarto levantaría sus
+cuernos y cola para administrar descargas aturdidoras.
+En combate, este lagarto confía en sus aptitudes eléctricas. Tiende a morder
+solamente después de que su descarga haya dejado inconsciente aun oponente
+ocuando ésta parezca no surtir efecto. Los lagartos solitarios huyen una vezliberada su descarga, pero cuando hay otros cerca se concentran en apoyar las descargas de sus compañeros e intentan lanzar sus descargas letales al enemigo.
+Descarga aturdidora (Sb): una vez por asalto, el lagarto electrizante
+puede lanzar una descarga eléctrica contra un único oponente que se
+encuentre a 5' o menos. Este ataque inflige 2d8 puntos de daño no letal a
+los oponentes vivos (CD de Reflejos 12 para mitad de daño). La CD de la
+salvación utiliza el bonificador de.
+Constitución.
+Lagarto Descarga letal (Sb): siempre.
+electrizante que dos o más lagartos electrizantes
+se encuentren a 20' o menos unos
+de otros, podrán colaborar en la
+creación de una descarga letal. Este
+efecto tiene un radio de 20) centrado
+en uno cualquiera de los lagartos que
+colaboren. La descarga inflige 2d8
+puntos de daño por cada lagarto que
+colabore en ella, hasta un máximo de
+12d8. Una salvación de reflejos (CD
+10 + número de lagartos que colabo-,
+ren) reduce el daño a la mitad. La CD
+de la salvación utiliza el bonificador
+de Constitución.
+Sentido de la electricidad
+(Ex): los lagartos electrizantes.
+detectan automáticamente toda
+descarga eléctrica que se produzca
+a:100' o.menos de ellos. |
+Habilidades: debido a su color,
+estas criaturas obtienen un bonificador racial de +4 a las pruebas
+de Esconderse. Los lagartos electrizantes poseen un bonificador!
+racial de +2 alas pruebas de Avistar:
+y Escuchar. ¡
+El lagarto electrizante utiliza sw:
+modificador de Destreza en vez:
+del de Fuerza para las pruebas de
+Saltar y Trepar.
+Un lagarto electrizante posee un bonificador racial de +8 a las pruebas
+de Trepar y siempre puede elegir 10 en tales pruebas, incluso si está apresurado o amenazado.
+Un lagarto electrizante posee un bonificador racial de +8.a cualquier
+prueba de Nadar para efectuar cualquier acción especial o evitar un
+peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está
+distraído o en peligro. Puede utilizar la acción de correr mientras esté
+nadando, siempre que lo haga en una línea recta.
+Esta criatura tiene el cuerpo marrón dorado de un león, las alas de un águila
+gigante y el rostro de un humano.
+Los lamasu son nobles criaturas que se preocupan del bienestar y la seguridad de todos los seres buenos.
+La mayoría de las veces estas criaturas habitan en antiguos templos abandone:
+dos y ruinas situadas en zonas remotas, donde meditan sobre la mejor manera de
+combatir Ja influencia del mal en el mundo. A veces, los aventureros los buscan
+para beneficiarse de su sabiduría y su conocimiento de los misterios ancestrales
+Los lamasu reciben con cordialidad alos seres y criaturas buenos y suelen ofrecer
+ayudaa sus visitantes, siempre y cuando estén combatiendo directamenteconta
+el mal Toleran a los seres neutrales, pero los miran con recelo. No toleran la presencia de seres malignos, a los que atacan nada más verlos.
+Su conducta es noble y estricta, aunque pueden ser bastante compasivos,
+Un lamasu típico mide unos 10' de largo y pesa 600 1b. aproximadamente
+Los lamasu hablan común, dracónico y celestial.
+COMBATE
+Los lamasu atacan con conjuros o con sus garras, afiladas como cuchillas:
+Casi siempre entran en combate cuando observan a una criatura buena
+amenazada por el mal.
+Abalanzarse (Ex): si un lamasu carga contra un enemigo, puede llevar
+a cabo un ataque completo, incluyendo dos ataques de desgarramiento.

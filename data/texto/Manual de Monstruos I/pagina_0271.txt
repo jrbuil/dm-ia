@@ -1,0 +1,118 @@
+Las estadísticas que te presentamos aquí describen a las variedades más
+grandes de caballos de trabajo, como los percherones. Estos animales
+suelen estar preparados para el trabajo duro a los tres años. Un caballo
+pesado no puede combatir cuando lleva jinete,
+Carga transportable: para un caballo pesado, la carga ligera llega hasta las 200
+Ib; la mediana va de 201 a 400; y la pesada, de 401 a 600. Puede arrastrar 3.000 lb,
+CALAMAR
+Animal Mediano (acuático)
+Dados de golpe: 3d8 (13 pg)
+Iniciativa: +3
+Velocidad: Nd 60' (12 casillas)
+CA: 16 (+3 Des, +3 natural), toque 13, desprevenido 13
+Ataque base/presa: +2/+8*
+Ataque: tentáculos +4 c/c (0)
+Ataque completo: tentáculos + 4 c/c (0) y mordisco —1 c/c (1d6+1)
+Espacio/Alcance: 5/5
+Ataques especiales: Agarrón mejorado
+Cualidades especiales: nube de tinta, propulsión, visión en la penumbra
+Salvaciones: Fort +3, Ref +6, Vol +2
+Características: Fue 14, Des 17, Con 11, Int 1, Sab 12, Car 2
+Habilidades: Avistar +7, Escuchar +7, Nadar +10
+Dotes: Aguante, Alerta
+Entorno: acuático templado
+Organización: solitario o banco (6-11)
+Valor de desafío: 1
+Ayance: 4-6 DG (Mediano); 7-11 DG (Grande)
+Ajuste de nivel: —
+Estos moluscos cefalópodos (NAT: aunque no lo parezca, son considerados
+moluscos por poseer concha interna) que nadan libremente son bastante agresivos. En algunas zonas, son más temidos que los tiburones.
+Combate
+Agarrón mejorado (Ex): para utilizar esta aptitud, el calamar debe acertar con su ataque de tentáculos a un oponente de cualquier tamaño, Entonces puede intentar efectuar una presa como acción gratuita sin provocar un
+ataque de oportunidad. Si tiene éxito en la prueba de presa resultante inmoviliza a su oponente e infligirá daño de mordisco de forma automática.
+“Un calamar posee un bonificador racial de +4 a las pruebas de Presa.
+Nube de tinta (Ex): el calamar puede expulsar una nube de tinta negra
+(de 10'x 10'x 10') una vez por minuto, como acción gratuita. La nube proporciona ocultación total, que el calamar utiliza normalmente para escapar de una lucha que esté perdiendo. Toda visión dentro de la nube queda
+obscurecida, por lo que las criaturas que se encuentren dentro sufrirán los
+efectos de la oscuridad total.
+Propulsión (Ex): el calamar puede propulsarse hacia atrás una vez por asalto
+como unaacción deasalto completo, auna velocidad de 240. Debe moverse en línea
+recta, pero hacer esto no provoca ataques de oportunidad mientras se propulsa.
+Habilidades: un calamar posee un bonif, racial de +8 a cualquier prueba
+de Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraído o en
+peligro. Puede utilizar la acción de correr mientras esté nadando, siempre
+que lo haga en línea recta.
+CALAMAR GIGANTE
+Animal Enorme (acuático)
+Iniciativa: +3
+Velocidad: Nd 80' (16 casillas)
+CA: 17 (22 tamaño, +3 Des, +6 natural), toque 11, desprevenido 14
+Ataque base/presa: +9/+29
+Ataque: tentáculo +15 c/c (1d6+8)
+Ataque completo: 10 tentáculos +15 c/c (1d6+8) y mordisco +10 c/c (2d8+4)
+Espacio/Alcance: 15'/15' (30' con tentáculo)
+Ataques especiales: agarrón mejorado, constreñir 1d6+8
+Cualidades especiales: nube de tinta, propulsión, visión en la penumbra
+Salvaciones: Fort +9, Ref +11, Vol +5
+Características: Fue 26, Des 17, Con 13, Int 1, Sab 12, Car 2 mn
+Habilidades: Avistar +11, Escuchar +10, Nadar +16 y
+Dotes: Aguante, Alerta, Dureza (2), Duro de pelar E
+Entorno: acuático templado
+Organización: solitario
+Valor de desafío: 9
+Avance: 13-18 DG (Enorme); 19-36 DG (Gargantuesco) y
+Ajuste de nivel: — +
+Estas criaturas voraces, que atacan prácticamente a cualquier cosa con
+que se encuentran, puede tener un cuerpo de más de 20' de longitud.
+Combate y
+Un oponente puede atacar los tentáculos de un calamar gigante con un intento!
+de Romper arma, como si se tratara de un arma cualquiera. Cada uno desus diez.
+tentáculos tiene 10 pg. Si un pulpo gigante está apresando a un objetivo.conel
+tentáculo que está siendo atacado en ese momento, por regla general vilizaá
+otro apéndice para efectuar un ataque de oportunidad contra el oponente que;realiza el intento de Romper arma. Cuando se corta uno de los tentáculos dew
+pulpo gigante, se infligen 5 pg de dañoa la criatura. La mayoría de las veces, un;
+pulpo gigante se retirará del combate si pierde cinco tentáculos. Los apéndices,
+cortados de la criatura volverán a crecer en 1d10+10 días. y
+Agarrón mejorado (Ex): para utilizar esta aptitud, el calamar gigante.
+debe acertar con su ataque de tentáculos a un oponente de cualquier tamaño,
+Entonces puede intentar efectuar una presa como acción gratuita sin prom
+car un ataque de oportunidad. Si tiene éxito en la prueba de presa resultante
+inmoviliza a su oponente e infligirá daño de mordisco de forma adi
+Constreñir (Ex): un calamar gigante inflige 16+8 puntos de daño con,
+una prueba con éxito de presa. —
+Nube de tinta (Ex): el calamar gigante puede expulsar una nube de tin
+negra (de 20 x 20 x 20) una vez por minuto, como acción gratuita. La nube
+proporciona ocultación total, que el calamar utiliza normalmente para escapar:
+de una lucha que esté perdiendo. Toda visión dentro de la nube queda obs
+recida por lo que las criaturas que se encuentren dentro de la nube sufriránlos.
+efectos de la oscuridad total.
+Propulsión (Ex): el calamar gigante puede propulsarse hacia atrás unavez
+por asalto como una acción de asalto completo, a una velocidad de 320. Debe
+moverse en línea recta, pero hacer esto no provoca ataques de oportunidad
+mientras se propulsa.
+Habilidades: un calamar gigante posee un bonif. racial de +8 a cualquier
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro,
+Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraído oen
+peligro. Puede utilizar la acción de correr mientras esté nadando, siempre que
+lo haga en línea recta.
+CAMELLO
+Animal Grande
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +3 /
+Velocidad: 50' (10 casillas) |
+CA: 13 (=1 tamaño, +3 Des, +1 natural) toque 12, desprevenido 10
+Ataque base/presa: +2/+10
+Ataque: mordisco +0 c/c* (1d4+2*
+Ataque completo: mordisco +0 c/c* (1d4+2*)
+Espacio/Alcance: 10'/5' |
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +6, Vol +1
+Características: Fue 18, Des 16, Con 14, Int 2, Sab 11, Car 4
+Habilidades; Avistar +5, Escuchar +5
+Dotes: Aguante, Alerta J
+Entorno: desiertos cálidos
+Organización: domesticado o rebaño (6-30) l
+Valor de desafío: 1
+Avance: -
+Ajuste de nivel: —

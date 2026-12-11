@@ -1,0 +1,58 @@
+Una criatura gigantesca de cuerpo ovoide se desprende del techo.
+mueve sobre seis largos tentáculos, en lugar de patas, y de entre
+hombros sobresale una babeante bocaza llena de dientes aserrade
+puntiagudos.
+BALHANNOTH VD 10
+Aberración Grande normalmente CN
+Inic +7; Sentidos ciego, vista arcana 120” Escuchar +6
+Aura cerradura dimensional
+Idiomas —
+CA 21, toque 12, desprevenido 18 (+3 Des, -1 tamaño, +9 natura
+Inmune ataques de mirada, ilusiones, efectos visuales
+C/C 2 golpetazos +18 cada uno (2d6+9/19-20) y mordisco +13
+Espacio 10'; Alcance 10” (15' con tentáculos)
+Opciones de ataque Ataque poderoso, agarrón mejorado,
+constreñir +1d8, impacto mágico
+Acciones especiales presa antimagía
+Características Fue 28, Des 17, Con 23, Int 3, Sab 12, Car 8
+CE camuflaje
+Dotes Ataque poderoso, Crítico mejorado (golpetazo), Iniciative
+mejorada, Reflejos rápidos, Voluntad de hierro
+Habilidades Esconderse +16, Escuchar +6, Moverse
+sigilosamente +13, Saltar +17, Trepar +17
+Avance 15-20 DG (Grande); 21-30 DG (Enorme)
+Incluso los letales drow temen
+y Vista arcana (Sb): un balhannoth puede sentir la presencia y
+posición de las auras mágicas a una distancia de 120”, además
+de saber la intensidad y escuela de cada una de ellas. Podrá
+determinar con exactitud la posición de cualquier criatura con
+58 conjuros activos sobre su persona, que lleve objetos mágicos
+o que haga uso de la magia de alguna otra forma, además de
+poder detectar cualquier cosa dentro del área de un efecto
+mágico (incluida la propia cerradura dimensional de su aura).
+Por lo demás, esta aptitud actúa igual que la de sentido ciego.
+Cerradura dimensional (Sb): igual que el conjuro del mismo
+nombre, en un radio de 20' centrado en el balhannoth. NL 10.
+Este efecto se desplaza con la criatura.
+mM Constreñir (Ex): un balhannoth causa 1d8 puntos de daño
+mediante una prueba de presa con éxito, además del daño de
+su golpetazo.
+Agarrón mejorado (Ex): para emplear esta aptitud, el balhannoth
+debe golpear a un rival, de tamaño Grande o menor, con su
+= golpetazo. Entonces podrá intentar iniciar una presa como
+acción gratuita, sin provocar ataques de oportunidad. Si
+vence la prueba de presa, inmovilizará a su víctima y podrá
+constreñirla.
+Presa antimagía (Sb): cuando un balhannoth apresa a un rival,
+todas las propiedades mágicas de los objetos de la víctima
+quedan suprimidas. Además, una criatura apresada por un
+balhannoth no podrá lanzar conjuros ni emplear aptitudes
+= sortílegas o sobrenaturales. Un balhannoth suprime
+automáticamente los poderes de cualquier objeto mágico que
+sostenga o utilice.
+Camuflaje (Ex): la piel del balhannoth cambia de color para
+fundirse con su entorno. Como resultado, esta criatura puede
+emplear la habilidad de Esconderse en cualquier tipo de
+terreno natural.
+SUS
+el poder acechante de un balbannoth

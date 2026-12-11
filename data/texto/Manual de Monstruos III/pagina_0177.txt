@@ -1,0 +1,88 @@
+Aberración Grande
+Iniciativa: +1
+Velocidad: 40' (8 casillas), Tr 20'
+CA: 19 (natural +9, Destreza +1, tamaño —1), toque 10,
+desprevenido 18
+Ataque base/Presa: +6/+15
+Ataque completo: 2 garras +10 c/c (1d8+5)
+Frente/Alcance: 10/10'
+Ataques especiales: agarrón mejorado, canción monótona,
+toque fantasmal
+Cualidades especiales: defensa punzante, detectar muertos
+vivientes, visión en la oscuridad 60', vista ciega 60'
+Tiros de salvación: Fort +5, Ref +3, Vol +6
+Características: Fue 21, Des 12, Con 16, Int 7, Sab 11, Car 16
+Habilidades: Escuchar +5, Interpretar (cantar) +9, Trepar +13
+Dotes: Ataque natural mejorado (garra), Ataque poderoso,
+Hendedura
+Entorno: subterráneo
+Organización: solitario o pareja
+Valor de desafío: 7
+Tesoro: no
+Alineamiento: normalmente neutral
+Avance: 9-16 DG (Grande); 17-24 DG (Enorme)
+Ajuste de nivel: —
+El cuerpo de este humanoide sin cabeza parece estar recubierto
+de fragmentos de cristal, los cuales rodean huecos vacíos que
+atraviesan su cuerpo de parte a parte. Camina a cuatro patas
+y el ligero sonido áspero de sus escamas cristalinas arañando el
+suelo queda enmascarado por un zumbido tranquilizador que
+proviene de su cuerpo.
+El susurrante es una criatura pacífica que destruye a los muertos
+vivientes en cuanto los ve. Se mueve a través de pasajes subterráneos, atravesando el aire que hay en ellos. Esto crea una
+canción monótona F
+susurrante, que
+suena como
+Susurrante
+suave brisa atravesando los árboles, que tiene un curioso y
+sorprendente efecto sobre los muertos vivientes. Por ello, un
+muerto viviente inteligente intentará matar a un susurrante si
+es posible.
+Un susurrante mide 7' de alto y tiene casi lo mismo de ancho.
+Un susurrante medio pesa unas 500 lb. Su exoesqueleto está
+plagado de pequeños conductos y huecos por los que la criatura
+absorbe el aire que necesita. La canción monótona de la criatura
+resuena por los corredores de los dungeons y se puede escuchar
+hasta un cuarto de milla de distancia.
+Un susurrante habla su propio idioma, que tiene una sonoridad hueca, para el cual la mayoría de las criaturas carecen de
+capacidad vocal para reproducirlo. Un susurrante vive. «varios
+siglos, apareándose muy raramente.
+COMBATE
+Un susurrante ataca a cualquiera que lleve una antorcha, porte
+una llama o contamine de forma alguna el aire que necesita
+para subsistir. También ataca a los muertos vivientes en cuanto
+los ve. Por lo demás, se ocupa de sus propios asuntos. Si es
+molestado, ataca de manera rápida y brutal, haciendo trizas
+a sus enemigos hasta que no puedan utilizar más su precioso
+aire.
+Defensa punzante (Ex): cualquier criatura que golpee a un
+susurrante con un arma esgrimida o un arma natural sufre 1d4+6
+puntos de daño perforante y cortante debido a las aristas afiladas
+del susurrante. Las armas de alcance, como la lanza larga, no
+ponen en peligro al usuario.
+Las criaturas que establezcan una presa con el susurrante
+también sufren este daño cada asalto.
+Vista ciega (Ex): un susurrante “ve” escuchando el movimiento del aire y sintiendo las zonas muertas ocupadas por objetos. Un susurrante en mitad de una nube brumosa o un conjuro o
+efecto mágico similar está ciego (la niebla normal no tiene efecto
+sobre el susurrante).
+Detectar muertos vivientes (Sb): un susurrante puede
+detectar muertos vivientes a voluntad, igual que el conjuro del
+mismo nombre.
+Canción monótona (Sb): la canción monótona del susurrante no tiene efecto sobre las criaturas vivas, pero induce a los
+muertos vivientes a un estado de sopor. Esta aptitud funciona
+igual que un intento de reprender muertos vivientes realizado por un clérigo maligno del mismo nivel que los DG del
+susurrante. Un muerto viviente, en lugar de ser reprendido o
+comandado, es puesto en un estado similar al efecto del conjuro
+inmovilizar muertos vivientes y no se puede mover. Este efecto dura
+10 asaltos.
+Toque fantasmal (Sb): un susurrante inflige daño normal a
+las criaturas incorpóreas. Su bonificador de armadura natural se
+convierte en un bonificador de desvío contra las criaturas incorpóreas.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un susurrante debe impactar con su garra. A continuación puede intentar comenzar una presa como una acción gratuita sin provocar
+ataques de oportunidad. Si gana la prueba de presa, establece un
+agarre y puede empalar a su oponente contra los filos y aristas
+de su cuerpo, infligiéndole 1d4+6 puntos de daño perforante y
+cortante cada asalto.
+Habilidades: un susurrante tiene un bonificador racial +8 a
+las pruebas de Trepar y siempre puede elegir 10 en una prueba de
+Trepar, incluso si está apresurado o amenazado.

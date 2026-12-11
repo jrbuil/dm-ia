@@ -1,0 +1,73 @@
+— Inmunidad a todos los efectos enajenadores (compulsiones,
+fantasmagorías, hechizos, pautas y efectos de moral).
+— Inmunidad al veneno, efectos de sueño, parálisis, polimorfía y aturdimiento.
+— No son vulnerables a los golpes críticos.
+— Competencia solamente con sus armas naturales.
+— Sin competencia con ninguna armadura.
+— Las criaturas vegetales comen y respiran, pero no duermen.
+Tipo sabandija: este tipo incluye a insectos, arácnidos, artrópodos, gusanos e invertebrados similares.
+Aspectos: una sabandija posee los siguientes aspectos.
+— Ataque base igual a 3/4 de sus DG totales (como un clérigo).
+— Salvaciones de Fortaleza buenas.
+— Puntos de habilidad iguales a (2 + modif. Int, mínimo 1) por
+DG, con el cuádruple de puntos para su primer DG si la criatura
+posee puntuación de Inteligencia. No obstante, la mayoría de
+estos seres carece de mente y no obtienen puntos de habilidad
+ni dotes.
+Rasgos: una sabandija posee los siguientes rasgos (a menos que
+se indique lo contrario en la descripción de la criatura).
+— Sin mente: no tiene puntuación de Inteligencia y posee
+inmunidad a los efectos enajenadores (compulsiones, fantasmagorías, hechizos, pautas y efectos de moral).
+— Visión en la oscuridad a 60".
+— Competencia solamente con sus armas naturales.
+— Sin competencia con ninguna armadura.
+— Las sabandijas comen, duermen y respiran.
+Veneno (Ex): los ataques de veneno infligen un daño inicial,
+como el daño temporal de característica (consulta el apartado
+Pérdida de puntuación de característica, más atrás), o algún otro
+efecto, a las víctimas que fallen su TS de Fortaleza. Salvo que
+se especifique lo contrario, será necesario realizar una nueva
+salvación al cabo de 1 minuto (sin importar el resultado de la
+primera) para evitar el daño secundario. Los detalles al respecto
+figurarán en el texto descriptivo de la criatura.
+Una criatura con un ataque venenoso será inmune a su propio
+veneno, así como al de otros especímenes de su raza.
+La CD del TS de Fortaleza contra venenos será igual a 10 +
+1/2 de los DG: de la criatura + el modif. de Con de la criatura (la
+CD exacta figurará en su descripción). Una salvación con éxito
+evitará (negará) el daño.
+Visión en la oscuridad (Ex): una criatura con esta aptitud
+especial puede ver en la oscuridad, hasta la distancia indicada
+en la descripción. La visión en la oscuridad es en blanco y negro,
+pero por lo demás es igual que la visión normal y la criatura
+que la posea podrá operar a pleno rendimiento sin ningún tipo
+de luz.
+Visión en la penumbra (Ex): una criatura con visión en la
+penumbra puede ver el doble de lejos que un humano a la luz
+de las estrellas, de la luna, de una antorcha y demás situaciones parecidas en las que haya iluminación escasa. Cuando se
+encuentre en tales circunstancias, conservará la capacidad de
+distinguir colores y detalles.
+Vista ciega (Ex): esta aptitud es parecida al sentido ciego, pero
+mucho más perspicaz. Mediante la utilización de sentidos
+no visuales, como la sensibilidad a las vibraciones, un olfato
+agudo, un oído fino o la ubicación por eco, la criatura con vista
+ciega puede maniobrar y atacar igual de bien que una criatura
+vidente, La invisibilidad y oscuridad, así como la mayoría de
+las ocultaciones, resultan irrelevantes para ella, aunque la criatura debe poseer línea de influencia hasta la criatura u objeto
+para poder discernirlos. El alcance de la aptitud se especifica
+en la descripción. Por lo general, la criatura no necesitará realizar pruebas de Avistar o Escuchar para advertir la presencia
+de criaturas dentro del alcance de su vista ciega. Salvo que se
+especifique lo contrario, la vista ciega está siempre activa y la
+criatura no necesitará hacer nada especial para emplearla. Sin
+embargo, algunas formas de vista ciega deben ser activadas
+mediante una acción gratuita; cuando éste sea el caso, vendrá
+indicado en la descripción del monstruo. Si una criatura debe
+activar su vista ciega, sólo obtendrá los beneficios de esta aptitud durante su turno.
+Viva (o viviente): cualquier criatura que posea una puntuación
+de Constitución se considera una criatura viva o viviente. Los
+constructos y muertos vivientes, por ejemplo, no son criaturas
+vivas.
+Vulnerabilidad a la energía: algunas criaturas son vulnerables
+aciertos tipos de energía (normalmente, fuego o frío). Una criatura con esta vulnerabilidad sufre la mitad más (+50%) del daño
+normal de dicho efecto, independientemente de si se permite
+un TS o si su salvación tiene éxito o no.

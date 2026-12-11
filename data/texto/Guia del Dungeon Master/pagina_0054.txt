@@ -1,0 +1,35 @@
+Tasia 3-5; TESORO (coNT.)
+Nivel de — Monedas —
+Para tesoros por encima del nivel 20, usa la fila de ese nivel y añade un núme
+Nivel Objetos mágicos Nivel
+COMPOSICIÓN DE UN TESORO
+Puedes usar alguno de los muchos métodos disponibles para decidir qué
+tesoros vas a incluir en tus encuentros y aventuras. Todos ellos se refieren
+ala tabla 3-5; tesoro. Las instrucciones para usar esa tabla se encuentran
+en Uso de la tabla de tesoro”, más adelante.
+Tesoros aleatorios
+Un modo fácil es decidir el tesoro aleatoriamente, usando la información relevante que hay en el Manual de monstruos para cada uno de los distintos mons-
+¡truos. Algunas criaturas tienen más tesoro del que se da como media, mientras
+que otras no llegan. Si utilizas este sistema, el tipo de criaturas que aparece en
+Jlaaventura es lo que determina la riqueza de los tesoros. En una aventura don-
+|de aparecen muchas criaturas inteligentes, hay más tesoro de lo habitual,
+¿mientras que una aventura donde hay cienos, gusanos y animales terribles el
+tesoro es pobre. Distribuye el tesoro equilibrando los tipos de criaturas o ajustando los tesoros para que se cumpla la media.
+Objetos mundanos
+d% Gemas y objetos de arte de y mágicos
+ro de objetos mayores aleatorios,
+Objetos mágicos Nivel Objetos mágicos
+Si quieres incluir una cantidad de tesoro equilibrada, tira en la tabla 3-
+5: tesoro, por cada encuentro según el NE. Si quieres hacer que los tesoros tengan sentido, elígelos aleatoriamente pero asígnalos a los encuentros siguiendo un criterio. En algunos encuentros, duplícalos o
+triplícalos (concede dos o tres tiradas de tesoro) y deja otros encuentros
+sin tesoro. De ese modo, estarás seguro de que los tesoros estarán equili- |
+brados con el número de encuentros, incluso si en algunos se ha hallado |
+mucho tesoro, y en otros, ninguno. Por ejemplo, si tu aventura tiene sie- |
+te encuentros con NE 5 cada uno, simplemente tira en la fila del nivel |
+¡cinco de la tabla 3-5: tesoro, siete veces y reparte los siete tesoros entre |
+los encuentros. !
+Un método algo más complejo es que calcules el tanto por ciento de |
+¿posibilidades que le corresponde a cada tipo de tesoro en la tabla 3-5: te-
+|soro, y tires una vez por cada línea de la tabla. Por ejemplo, en 1." nivel,
+| tienes un 15% de posibilidades de conseguir monedas de cobre, un 23%
+de conseguirlas de plata, un 43% de hacerte con monedas de oro, un 5%

@@ -1,0 +1,113 @@
+Cuando una nota incluyen la palabra “no”, quiere decir que la
+criatura no recoge la cosa en cuestión o no puede quedarse con ella.
+Si una tirada aleatoria obtuviese ese resultado, trátalo en su lugar
+como “nada”. Por ejemplo, si en la línea de “objetos” de una criatura se
+indicará “no inflamables” y en la tirada aleatoria obtuvieras un rollo de
+pergamino, en vez de eso la criatura no poseería objeto alguno (el rollo
+de pergamino habrá ardido o la criatura lo habrá abandonado).
+Cuando una nota incluye la palabra “sólo”, la criatura se desvivirá
+por reunir tesoros del tipo indicado. Si una línea de bienes indica
+“sólo gemas”, haz una tirada en la columna de bienes, pero trata como
+“gemas” todo resultado de “arte”. A veces, será necesario repetir la
+tirada hasta que aparezca el tipo de objeto adecuado. Por ejemplo, si
+la entrada de “objetos” de una criatura indica “sólo no inflamables”,
+debes realizar una tirada normal en la columna de objetos. En caso
+de obtener un objeto inflamable, debes volver a tirar en ese mismo
+tabla hasta obtener uno no inflamables. Si la tabla de la que hayas
+hecho la tirada sólo contiene objetos inflamables, retrocede un paso
+y vuelve tirar hasta llegar a una tabla que puede ofrecerte el objeto
+adecuado.
+Tipo aberración: una aberración tiene una anatomía extravagante, actitudes insólitas, y propósitos extraños, o cualquier combinación de las tres.
+Aspectos: una aberración poseen los aspectos siguientes.
+— DG ds.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— Tiro de salvación bueno: Voluntad.
+— Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1)
+por DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: una aberración posee los rasgos siguientes (salvo que se
+indique lo contrario la ficha de una criatura).
+— Competencia con sus armas naturales. Si tiene una forma
+más bien humanoide, competencia con todas las armas sencillas y
+cualquier arma que se describa que utilice.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o pesada) que se describe que lleve, así como todos los tipos más
+ligeros. Las aberraciones que no se indique que lleven armadura no
+son competentes con ninguna de ellas. Si son competentes con cualquier tipo de armadura también lo son con escudos.
+— Visión en la oscuridad hasta 60".
+— Las aberraciones comen, duermen y respiran.
+Tipo ajeno: un ajeno está compuesto al menos en parte de la
+esencia (pero no necesariamente de la materia) de algún otro plano
+que no es el plano Material. Algunas criaturas empiezan siendo de
+otro tipo y se convierten en ajenos cuando alcanzan un estado de
+existencia espiritual más elevado (o más bajo).
+Aspectos: un ajeno posee los aspectos siguientes.
+— DG ds.
+— Ataque base igual al total de sus DG (como el guerrero).
+—- Tiros de salvación buenos: Fortaleza, Reflejos y Voluntad.
+— Puntos de habilidad iguales a (8 + modificador de Int, mínimo 1)
+por DG con el cuádruple puntos de habilidad para el primer DG.
+Rasgos: un ajeno posee los rasgos siguientes (salvo que indique lo
+contrario la ficha de una criatura).
+— Visión en la oscuridad 60".
+— Al contrario que la mayoría de criaturas vivas, un ajeno no
+posee una naturaleza dual, sino que su cuerpo y alma forman una
+unidad. Cuando muere un ajeno, no se libera alma alguna. Los
+conjuros que devuelven el alma a los cuerpos, tales como revivir a
+los muertos, reencarnar y resurrección, no funcionan en un ajeno. Se
+necesita un efecto mágico diferente, tal como deseo, deseo limitado,
+milagro o resurrección verdadera, para devolverlo a la vida. Un ajeno con
+el subtipo 'nativo' (consulta este mismo glosario) puede ser revivido,
+reencarnado o resucitado de igual forma que no puede ser cualquier
+otra criatura viva.
+— Competencia con todas las armas sencillas y marciales, así
+como con cualquier arma que se mencione en su ficha.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o pesada) que se describe que lleve, así como todos los tipos
+más ligeros. Los ajenos que no se indique que lleven armadura no
+son competentes con ninguna de ellas. Si son competentes con
+cualquier tipo de armadura también lo son con escudos.
+— Los ajenos respiran, pero no necesitan comer o dormir
+(aunque pueden hacerlo si lo desean). Los ajenos nativos comen,
+duermen y respiran. .
+Tipo animal: un animal es una criatura viva, no humanoide,
+por lo general un vertebrado sin actitudes mágicas y sin capacidad
+innata para tener un idioma o una cultura.
+Aspectos: un animal posee los aspectos siguientes (salvo que se
+indique lo contrario en la ficha de una criatura).
+— DG de.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— Tiros de salvación bueno: Fortaleza y Reflejos (algunos animales tienen TS buenos diferentes).
+— Puntos de habilidad iguales a (2 + modificador de Int, mínimo 1)
+por DG con el cuádruple de puntos de habilidad para el primer DG.
+— Rasgos: un animal posee los rasgos siguientes (salvo que se
+indique lo contrario en la ficha de una criatura).
+— Puntuación de Inteligencia 1 o 2 (ninguna criatura con Inteligencia 3 o mayor puede ser un animal).
+— Visión en la penumbra.
+— Alineamiento: siempre neutral.
+— Tesoro: ninguno.
+— Competencia solamente con sus armas naturales. Un herbívoro no combatiente utiliza sus armas naturales como ataques
+secundarios. Tales ataques se realizan con un penalizador de =S a las
+tiradas de ataque de la criatura, y el animal obtiene solamente 1/2 de
+su bonificador de Fuerza como ajuste al daño.
+— Los animales comen, duermen y respiran.
+Tipo bestia mágica: una bestia mágica es parecida a un animal,
+pero puede tener una puntuación de Inteligencia superior a 2.
+Normalmente, las bestias mágicas poseen aptitudes sobrenaturales
+o extraordinarias, pero algunas veces sencillamente tienen una
+apariencia o costumbres extrañas.
+Aspectos: una bestia mágica posee los aspectos siguientes.
+— DG dio.
+— Ataque base igual al total de sus DG (como el guerrero).
+— Tiros de salvación buenos: Fortaleza y Reflejos.
+— Puntos de habilidad iguales a (2 + modif. de Int, mínimo 1) por
+DG con el cuádruple de puntos de habilidad para el primer DG.
+Rasgos: una bestia mágica posee los rasgos siguientes (salvo que se
+indique lo contrario en la ficha de una criatura).
+— Visión en la oscuridad 60' y visión en la penumbra.
+— Competencia solamente con sus propias armas naturales.
+— No poseen competencia con ninguna armadura.
+— Las bestias mágicas comen, duermen y respiran.
+Típo cieno: un cieno es una criatura amorfa o mutante, por lo
+general descerebrada.
+Aspectos: un cieno posee los aspectos siguientes.
+— DG dio.
+— Ataque base igual a 3/4 de sus DG totales (como el clérigo).
+— No posee TS buenos.

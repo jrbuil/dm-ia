@@ -1,0 +1,110 @@
+Ataque sónico (Sb): salvo que se especifique lo contrario, los
+ataques sónicos siguen las reglas correspondientes a las expansiones (consulta Dirigir un conjuro”, en el Manual del jugador).
+El alcance de la expansión se medirá desde la criatura que esté
+utilizando el ataque sónico. Cuando un ataque sónico ya haya
+sido lanzado, ensordecer a su objetivo o taparle los oídos no
+anulará su efecto. Taparse los oídos antes de tiempo sí permitirá
+a sus rivales evitar los TS contra los efectos sónicos enajenadores, pero no contra los de otro tipo (como los ataques sónicos
+capaces de infligir daño). Taponarse los oídos es una acción de
+asalto completo y requiere cera u otro material aislante que haga
+las veces de tapón.
+Ausencia de características: algunas criaturas carecen de
+puntuación en ciertas características. Esto no significa que
+tengan puntuación 0 en ellas, sino que carecen por completo
+de las mismas. El modificador de una característica ausente es
++0. A continuación te indicamos qué significa la ausencia de
+cada característica:
+Fuerza: toda criatura capaz de manipular objetos físicamente
+posee, como poco, 1 punto de Fuerza.
+Por regla general, una criatura sin puntuación en esta característica no puede ejercer fuerza, debido a que carece de cuerpo
+físico (por ejemplo, un demonio susurrante). La criatura falla
+de forma automática sus pruebas de Fuerza. Si puede atacar,
+aplicará su bonificador de Destreza a su ataque base, en lugar
+del de Fuerza.
+Destreza: toda criatura que pueda moverse tendrá, como
+mínimo, 1 punto de Destreza.
+Una criatura sin puntuación de Destreza no podrá moverse.
+Si puede llevara cabo alguna acción (como lanzar conjuros), aplicará su modificador de Inteligencia a las pruebas de iniciativa
+en lugar del de Destreza. La criatura fallará de forma automática
+todos sus TS de Reflejos y pruebas de Destreza.
+Constitución: toda criatura viva posee al menos 1 punto de
+Constitución.
+Una criatura sin puntuación de constitución carece de
+cuerpo (por ejemplo, un espectro pétreo) o de metabolismo
+(un zurcidor mecánico, para el caso). Será inmune a todo
+efecto que requiera un TS de Fortaleza, a no ser que también
+afecte a objetos o sea inofensivo. Por ejemplo, un zombi no se
+vería afectado por ningún tipo de veneno, pero sí podría serlo
+por el conjuro desintegrar. La criatura también será inmune al
+daño de característica y las consunciones de característica o
+energía; además, fallará de forma automática sus pruebas de
+Constitución.
+Inteligencia: toda criatura que pueda pensar, aprender o recordar tendrá, como mínimo, 1 punto de Inteligencia.
+Una criatura sin puntuación de Inteligencia (como una araña
+de seda sangrienta) se considera descerebrada o sin mente, un
+autómata que se dejará guiar por sus instintos básicos o por
+instrucciones programadas. Será inmune a todos los efectos
+enajenadores (compulsiones, fantasmagorías, hechizos, pautas y
+efectos de moral) y fallará de forma automática todas sus pruebas
+de Inteligencia.
+Las criaturas sin mente no obtienen dotes ni habilidades,
+aunque pueden poseer dotes adicionales o bonificadores raciales
+a sus habilidades.
+Sabiduría: toda criatura capaz de percibir su entorno de algún
+modo tendrá, como poco, 1 punto de Sabiduría.
+Cualquier cosa que carezca de Sabiduría será un objeto, no
+una criatura. Toda cosa que carezca de puntuación de Sabiduría
+también carecerá de puntuación de Carisma (y viceversa).
+Carisma: cualquier criatura capaz de distinguir entre sí misma
+y las cosas que no son ella tendrá, como mínimo, 1 punto de
+Carisma.
+Cualquier cosa que carezca de Carisma será un objeto, no
+una criatura. Toda cosa que carezca de puntuación de Carisma
+también carecerá de puntuación de Sabiduría (y viceversa).
+Cambiar de forma (Sb): una criatura con esta aptitud especial tiene la capacidad de asumir la apariencia de una criatura
+específica o tipo de criatura (por lo general, humanoide), pero
+conserva la mayoría de sus cualidades físicas propias. Una criatura no puede cambiar a una forma que sea más de una categoría
+de tamaño superior o menor que su forma original. Cambiar de
+forma produce los siguientes cambios a la criatura:
+— La criatura mantiene el tipo y subtipo de su forma original.
+Obtiene el tamaño de la nueva criatura.
+— Pierde las armas naturales, modalidades de movimiento y
+ataques y aptitudes extraordinarias de su forma original.
+— Obtiene las armas naturales, modalidades de movimiento
+y ataques y aptitudes extraordinarias de su nueva forma.
+— La criatura conserva todos los demás ataques y cualidades
+especiales de su forma original (excepto los referentes a las armas
+de aliento y ataques de mirada).
+— Conserva las puntuaciones de característica de su forma
+original.
+— La criatura conserva sus pg y TS.
+— Retiene cualquier aptitud para lanzar conjuros que tuviera
+su forma original, aunque debe ser capaz de hablar de forma
+inteligible para seguir lanzando conjuros con componentes
+verbales, y poseer manos parecidas a las de los humanoides para
+lanzar conjuros con componentes somáticos.
+— La criatura se camufla de forma efectiva como un integrante de su nueva forma o raza y obtiene un bonificador +10 a
+las pruebas de Disfrazarse si emplea esta aptitud para crear un
+disfraz.
+Clase predilecta: un monstruo que adquiera niveles en una
+clase (o más de una) tendrá una clase predilecta, igual que ocurre
+con los personajes jugadores. Además, los DG raciales de un
+monstruo también cuentan a todos los efectos como clase predilecta: si el monstruo se convirtiese en un personaje multiclase,
+ni su clase predilecta ni sus DG raciales contarían a la hora de
+determinar si sufre penalizadores a su puntos de experiencia.
+Conjuros: algunas veces una criatura puede lanzar conjuros
+arcanos o divinos de igual forma que un miembro normal
+de una clase lanzadora de conjuros (e incluso activar objetos
+mágicos según corresponda). Tales criaturas están sujetas a las
+mismas reglas de lanzamiento de conjuros que los personajes,
+con estas excepciones.
+Una criatura lanzadora de conjuros que carezca de manos o
+brazos, puede sustituir los componentes somáticos que necesite cualquier conjuro por movimientos de su cuerpo. Estas
+criaturas también pueden necesitar componentes materiales
+para sus conjuros; podrán lanzar el conjuro tocando el componente necesario (a no ser que esté en posesión de otra criatura)
+o llevándolo consigo. Algunas criaturas lanzadoras de conjuros
+utilizan la dote Abstención de materiales para evitar tener que
+preocuparse por componentes corrientes o poco costosos.
+Una criatura lanzadora de conjuros no pertenece realmente
+a ninguna clase lanzadora, a no ser que lo especifique en su descripción, por lo que tampoco poseerá ningún rasgo de dichas
+clases. Por ejemplo, una criatura que lance conjuros arcanos

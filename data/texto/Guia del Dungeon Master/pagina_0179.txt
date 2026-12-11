@@ -1,0 +1,99 @@
+Los guerreros, exploradores, paladines y bárbaros.s
+canos sólo con añadir un poco de magia a sus compe
+Los monjes, druidas, clérigos, pícaros y bardos.raram
+queros arcanos.
+Los arqueros arcanos PNJ lideran a menudo unidac
+vencionales o forman pequeñas unidades de élite int
+dad por arqueros arcanos. Estas unidades son una de
+¿nes por la que los elfos son temidos en batalla.
+Dado de golpe: ds.
+Prerrequisitos
+¡Para poder convertirse en arquero arcano, un persona
+¿reunir las siguientes características:
+Raza: elfo o semielfo.
+Ataque base: +6.
+Dotes: Disparo a bocajarro, Disparo preciso, Soltura con un arma (cual-
+¿quier arco, pero no ballestas).
+¡Lanzamiento de conjuros: aptitud pa-
+Lra lanzar conjuros arcanos de 1.” nivel.
+Habilidades de clase
+Las habilidades de clase del arquero arcano (y la característica clave de cada una) son: Arte (Int), Avistar
+(Sab), Esconderse (Des), Escuchar (Sab), Montar
+(Des), Moverse sigilosamente (Des), Supervi-
+¡yencia (Sab) y Uso de cuerdas (Des). Consulta el capítulo 4 del Manual del juga-
+|dor, para las descripciones de las
+habilidades.
+| Puntos de habilidad en cada nivel: 4'+ y
+¿modificador de Int.
+Rasgos de clase
+A continuación se describen los rasgos de la clase de
+gio arquero arcano.
+Competencias con armas y armaduras: un ar
+ro arcano es competente con todas las armas sencil!
+marciales, las armaduras ligeras e intermedias y lo:
+cudos.
+Afinar flecha (Sb): en 1* nivel, todas las flech
+no mágicas que un arquero arcano encoque y disp
+re, se transforman en mágicas, ganando un bonifi
+dor de mejora de +1. A diferencia de las armas má;
+creadas mediante el proceso habitual, no es nece
+que el arquero gaste puntos de experiencia ni piezas
+oro para realizar esta tarea. Sin embargo, las flech
+mágicas de un arquero arcano sólo le funcionan a é
+¡Por cada dos niveles que el personaje avance (más
+sallá del 1>) en esta clase de prestigio, las flechas
+¡mágicas que cree aumentarán en +1 su poten-
+Imbuir flecha (St): en 2* nivel, un arquero arcano gana la aptitud de situar un conjuro de
+área sobre una flecha. Cuando se dispara la flecha, el área del conjuro se centra en el punto
+donde ésta aterriza, incluso si normalmente
+el conjuro sólo se centrara sobre el lanzador.
+Esta aptitud permite al arquero emplear la
+distancia del arco en lugar de la del conjuro.
+¿Se necesita una acción estándar para lanzar
+jel conjuro y disparar la flecha. La flecha de-
+¡be dispararse en el mismo asalto que se lanza el conjuro, o éste se desvanecerá.
+Flecha buscadora (St);.en 4? nivel, un arquero ar
+una vez al día, una flecha contra un objetivo cuya p
+> hacen arqueros ar- que se encuentre dentro del alcance, haciendo que ésta se dirija al,
+tencias. de combate. blanco, incluso doblando esquinas. Lo único que puede truncar la tra-!
+ente llegan a ser ar- yectoria de la flecha es un obstáculo insalvable o que llegue al final de |
+su alcance. Por ejemplo, si el objetivo se encuentra en el interior de
+les de arqueros. con- ¡una cámara sin ventanas y con la puerta cerrada, la flecha no puede ensgradas en su totali- ; trar. Esta aptitud niega los modificadores por cobertura y ocultación,
+las principales razo- ¡pero, salvo eso, el ataque se tira de la forma habitual. Para emplear esta
+aptitud hace falta una acción estándar (disparar la flecha forma parte
+) de la acción). :
+Flecha de fase (St):.en-6.* nivel, un arquero arcano puede lanzar, una
+vez al día, una flecha contra un objetivo cuya presencia conozca, y,
+que se encuentre dentro del alcance, haciendo que ésta vuele en lí:
+nea recta hacia él, pasando a través de cualquier barrera o muro no
+mágicos que haya en su trayectoria (un
+BM muro de fuerza, un muro
+de fuego, o similar, detendrán la flecha). Esta aptitud niega los modificadores por cobertura, ocultación e
+incluso los de armadura, pero, salvo eso, el ataque,
+se tira de la forma habitual. Para. emplear esta aptitud
+hace falta una acción estándar (disparar la flecha forma parte de la acción). y
+y Lluvia de flechas (St): en lugar de sus ataques norma-
+A. les, una vez al día, un arquero arcano de 8; nivel pue-!
+MO de disparar una flecha a todos y.cada.uno de los obje-!
+tivos que se encuentren dentro de su alcance, hasta un.
+máximo de un objetivo por cada nivel de arquero arca- |
+no que posea. Cada ataque emplea el boni-/
+ficador principal de ataque del arquero, y
+presti- , Z0p00
+j a Arquera arcana
+que- . E
+as y j ,
+cada enemigo únicamente puede ser alcanzado por una sola flecha.
+Flecha de muerte (St):.en 10. nivel, un arquero arcano puede crear una flecha de muerte que obligue al objetivo (si es dañado por el ataque de la flecha) a supe-
+> A rar una salvación de Fortaleza contra CD 20, o caer
+muerto de inmediato, Se tarda un día en crear una
+flecha de muerte, y ésta sólo le funcionará al arquero arcano que la creó.
+La flecha de muerte no dura más de un año, y el arquero no puede poseer más de una flecha de este tipo al
+mismo tiempo.
+cas
+sario
+TABLA 6—2; EL ARQUERO ARCANO
+Ataque Salv. Salv. Salv.
+Nivel base Fort Ref Vol Especial
+cano puede lanzar,.. 1102 +10 +7 +7 +3 Flecha de muerte
+resencia CONOZCA, y.

@@ -1,0 +1,106 @@
+dera nocturna, una víctima de esta canción desesperante pierde
+1d10 puntos de golpe cada tarde hasta que muera o desaparezca
+el encantamiento. Colocar a una víctima fuera de la zona afectada por la canción de una enredadera nocturna no acaba con el
+encantamiento.
+La canción desesperante deja de afectar a un sujeto en el asalto
+posterior en el que la enredadera nocturna realice un ataque de
+golpetazo contra este. Para quitar los efectos de una canción
+desesperante antes de su ataque, se debe utilizar un deseo limitado
+o alguna magia más poderosa. Los conjuros disipar magia o disipar el mal no pueden quitar el encantamiento. Sin embargo, un
+bardo de 122 nivel utilizando el rasgo de clase canción de libertad
+puede otorgar al sujeto un segundo TS de Voluntad. La muerte de
+una enredadera nocturna siempre acaba con el encantamiento.
+El nivel de lanzador de una enredadera nocturna es igual a sus
+DG a efectos de su actitud de canción desesperante. La CD de la
+salvación se basa en el Carisma.
+Aptitudes sortílegas: 3/día: asesino fantasmal, asolar (CD 20),
+enmarañar, miedo (CD 19), oscuridad profunda. Nivel de lanzador
+Gracias sacrílega (Sb): una enredadera nocturna añade su
+modificador de Carisma como bonificador a todos sus TS y lo
+añade como bonificador de desvío a su CA.
+Explosión de viento (Sb): la aptitud de explosión de viento
+de una enredadera nocturna es parecida al conjuro ráfaga de
+viento. La criatura puede utilizar su explosión de viento como
+acción gratuita, pero sólo lo hace cuando se siente amenazada.
+Un fuerte viento con la fuerza de un vendaval (50 millas por
+hora) emana desde la enredadera en todas direcciones, hasta
+un alcance de 120”. Todos los demás efectos de la explosión de
+viento son iguales que los del conjuro ráfaga de viento. Cualquier criatura dentro del área de efecto puede evitarlo con
+un TS de Fortaleza CD 22. La CD de la salvación se basa en el
+Carisma.
+Si una enredadera nocturna es atacada con fuego, utiliza su
+explosión de viento para extinguir las llamas.
+Habilidades: *Las enredaderas nocturnas ganan un bonificador racial +16 a las pruebas de Esconderse en pantanos o donde
+crezcan otros árboles y vegetación.
+ENREDADERA NOCTURNA
+VENERABLE
+Planta Enorme
+Iniciativa: -2
+Velocidad: 10' (2 casillas)
+CA: 38 (natural +26, tamaño —2, Destreza —2, desvío +6), toque
+12, desprevenida 38
+Ataque base/Presa: +18/+43
+Ataque: golpetazo +33 c/c (4d6+17)
+Ataque completo: 6 golpetazos +33 c/c (4d6+17)
+Frente/Alcance: 15/25
+Ataques especiales: aptitudes sortílegas, canción
+desesperante, explosión de viento, maldición mortal
+Cualidades especiales: gracia sacrílega, rasgos de planta, RD
+15/cortante, visión en la penumbra, vulnerabilidad al fuego
+Tiros de salvación: Fort +32, Ref +12, Vol +19
+Características: Fue 45, Des 6, Con 34, Int 12, Sab 16, Car 23
+Habilidades: Avistar +18, Esconderse +6*, Escuchar
++17, Moverse sigilosamente +8, Saber (naturaleza) +18,
+Supervivencia +17 (+19 en la superficie)
+Dotes: Aguante, Armadura natural mejorada (3), Ataque
+poderoso, Duro de pelar, Luchar a ciegas, Romper arma
+mejorado, Voluntad de hierro
+Entorno: pantanos templados
+Organización: solitario
+Valor de desafío: 20
+Tesoro: monedas estándar, bienes no, objetos estándar
+Alineamiento: siempre neutral maligno
+Avance: 26-48 DG (Enorme)
+Ajuste de nivel: —
+Las enredaderas nocturnas viven una cantidad indefinida de
+tiempo. Algunos dicen que la edad de los especímenes más
+antiguos se puede contar en milenios. Alimentándose de la desesperación, el miedo y los cuerpos de las víctimas durante cientos
+de siglos han hecho que las enredaderas nocturnas venerables
+crezcan hasta una altura de 30” o más, convirtiéndose en un
+espectáculo horrible y desalentador para los mortales. Cada una
+pesa 4.500 lb. y hablan común, élfico y silvano.
+COMBATE
+Además de las capacidades especiales y las cualidades inherentes de los especimenes más jóvenes, una enredadera nocturna
+posee un arsenal de poderes y aptitudes sortílegas mucho más
+mortales. Esta criatura utiliza sus aptitudes sortílegas antes de
+valerse de sus poderosos ataques de golpetazo. La CD de la salvación (CD 28) para la maldición mortal, canción desesperante
+y explosión de viento de una enredadera nocturna venerable
+están ajustadas por su mayor puntuación en Carisma y sus DG
+incrementados.
+Aptitudes sortílegas: 5/día: asesino fantasmal (CD 20); 3/día:
+asolar(CD 21), círculo de muerte (CD 22), enmarañar(CD 17), locura
+(CD 23) miedo (CD 20), oscuridad profunda; 1/día: némesis inexorable (CD 25). Nivel de lanzador 20:.
+LAS ENREDADERAS NOCTURNAS
+EN EBERRON
+Los exploradores de los confines de Eldeen han oído y sentido
+la canción desesperante de las enredaderas nocturnas en sus
+bosques. Estas enredaderas nocturnas buscan las tumbas
+intactas y cubren de vegetación los túmulos de los druidas
+malignos y de los reyes bárbaros que gobernaron esta tierra en
+tiempos antiguos. Enredaderas nocturnas mucho más antiguas
+se pueden encontrar por Xerdrik, arraigando en las ciclópeas
+ruinas de las ciudades desaparecidas de los gigantes, con sus
+canciones desesperantes atrayendo a los exploradores a una
+muerte rápida.
+LAS ENREDADERAS NOCTURNAS
+EN FAERUN
+El horrible lamento de las enredaderas nocturnas se ha escuchado en las profundidades de los bosques de Cormanzhor,
+pero las enredaderas nocturnas no son amigas de los elfos o de
+cualquier criatura que habite el antiguo bosque. Habitan los
+lugares más oscuros, arraigando cerca de las tumbas de los reyes
+elfos, los templos caídos y los huesos de dragones exterminados.
+Las enredaderas nocturnas amenazan incluso a los viajeros que
+buscan las ruinas de Myt Drannor. La canción de la enredadera
+nocturna se puede escuchar tan al oeste como la marca argéntea,
+especialmente en el bosque Lejano cerca de lugares abandonados
+como la tumba de Masulk y la Perdición de Térym.

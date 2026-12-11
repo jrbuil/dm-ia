@@ -1,0 +1,77 @@
+Abolez.
+Aberración Enorme (acuática)
+Iniciativa: +1
+Velocidad: 10 (2 casillas), Nd 60'
+desprevenido 15
+Ataque base/Presa: +6/+22
+Ataque: tentáculo +12 c/c (1d6+8 más transformación)
+Ataque completo: — 4tentáculos +12 c/c (1d6+8 más transformación)
+Espacio/Alcance: 15/10
+¡Ataques especiales: esclavizar, poderes psiónicos, transf. legamosa
+| Cualidades espec: nube de mucosa, subtipo acuático, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +7, Ref +3, Vol +11
+Características: Fue 26, Des 12, Con 20,
+Habilidades: Avistar +16, Concentración +16, Escuchar +16, Nd +8,
+Saber (uno cualquiera) +7
+Dotes: Alerta, Conjurar en combate, Voluntad de hierro
+Entorno: subterráneo
+Organización: solitario, cepa (2-4) o cepa de esclavistas
+Valor de desafío: 7
+Tesoro: doble estándar
+Alineamiento: legal maligno (normalmente)
+Avance: 9-16 DG (Enorme); 17-24 DG (Gargantuesco)
+Ajuste de nivel: —
+Elemental Grande (aire, extraplanario)
+Dados de golpe: 8d8+16 (52 pg)
+Iniciativa: +8
+Velocidad: 30' (6 casillas), Vl 30' (perfecta)
+CA: 17 (1 tamaño, +4 Des, +4 natural), toque 13, desprevenido 13
+Ataque base/Presa: +6/+14
+Ataque: golpetazo +10 c/c (2d6+4)
+Ataque completo: 2 golpetazos +10 c/c (2d6+4)
+Espacio/Alcance: 10'/10'
+Ataques especiales: —
+- Cualidades especiales: invisibilidad natural, rasgos de elemental,
+rastreo mejorado, visión en la oscuridad hasta 60'
+- Salvaciones: Fort +4, Ref +10, Vol +4
+| Características: Fue 18, Des 19, Con 14, Int 14, Sab 15, Car 11
+Habilidades: Avistar +13, Buscar +13, Escuchar +13,
+Moverse sigilosamente +15, Supervivencia +2
+(+4 a seguir rastros)
+Dotes: Iniciativa mejorada, Reflejos de combate, Soltura con un arma
+(golpetazo)
+Entorno: plano Elemental del aire
+Organización: solitario
+Valor de desafío: 7
+¿ Tesoro: ninguno
+| Alineamiento: neutral (normalmente)
+Ayance; 9-12 DG (Grande); 13-24 DG (Enorme)
+| Ajuste de nivel: —
+Ajuste de nivel:
+Los acechadores invisibles son criaturas naturales del plano Elemental
+del aire, Ayeces, sirven a magos y hechiceros, quienes los convocan para
+que realicen tareas concretas.
+Abolez mago, mago de 10 nivel
+Aberración Enorme (acuática)
+18 (2 tamaño, +3 Des, +7 natural), toque 11, desprevenido 15
+tentáculo +18 c/c (1d6+9 más transformación)
+4 tentáculos +18 c/c (1d6+9 más transformación)
+conjuros, esclavizar, poderes psiónicos, transf. legamosa
+convocar familiar, nube de mucosa, subtipo acuático, visión en la oscuridad
+hasta 60'
+Averiguar intenciones +15, Avistar +17, Buscar +10, Concentración +25,
+Conocimiento de conjuros 20, Descifrar escritura +15, Diplomacia +6,
+Disfrazarse +2 (Actuación +4), Engañar +13, Escuchar +15, Intimidar +4, Nd +8,
+Saber (arcano) +15, Saber (dungeons) +25, Saber (historia) +15, Saber (los Planos)
++15, Supervivencia +3 (+5 a seguir rastros en otros planos y bajo tierra).
+Abstención de materiales, Conjurar en combate, Conjuros penetrantes, Gran
+fortaleza, Iniciativa mejorada, Inscribir rollo de pergamino, Potenciar conjuro,
+Reflejos rápidos, Soltura con una escuela de magia (encantamiento), Soltura con
+una escuela de magia (ilusión).
+subterráneo
+solitario
+doble estándar
+legal maligno (normalmente)
+según clase de personaje
+Acechador invisible

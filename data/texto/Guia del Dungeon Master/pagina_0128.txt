@@ -1,0 +1,92 @@
+Ajustes a los PNJs
+Lo que aquí se presenta muestra los ajustes de características y las habilidades de diversas criaturas. Si una criatura posee DG raciales, esta información incluye ajustes relacionados al ataque base y a los modificadores
+de habilidad.
+Además de los ajustes señalados a continuación, hay que añadir las do-
+.1es, dependiendo de los DG totales, y los ataques y cualidades especiales
+¿de la criatura básica.
+Aasimar (planodeudo): +2 Sab, +2 Car. +2 Avistar, +2 Bscuchaár
+¡+8d8 DG. +6 ataque base. +2 Fort, +2 Ref, +6 Vol. +3 armadura natural. -3
+¡rangos/habilidad, +4 Averiguar intenciones, +8 Avistar, +6 Concentra-
+«ción, +8 Engañar, +8 Esconderse, +8 Escuchar, +4 Intimidar, +8 Moverse
+sigilosamente, +8 Saber (uno cualquiera).
++1 Fort, +3 Ref, +3 Vol. +2 armadura natural. -3 rangos/habilidad, +2 En-
+¡gañar, +7 Esconderse, +4 Escuchar, +7 Moverse sigilosamente. Pequeño.
+¡Velocidad 20".
+¡+4d8 DG. +4 ataque base. +1 Fort, +4 Ref, +4 Vol. +4 armadura natural. -3
+rangos/habilidad, +4 Averiguar intenciones, +4 Avistar, +8 Disfrazarse, +9
+Engañar, +4 Escuchar.
+car, +2 Escuchar.
+Elfo, alto [común]; +2 Des, -2 Con. +2 Avistar, +2 Buscar, +2 Escuchar.
+Elfo del bosque: +2 Fue, +2 Des, -2 Con, -2 Int. +2 Avistar, +2 Buscar,
+¿+2 Escuchar.
+¡Elfo gris:-2 Fue, +2 Des,-2 Con, +2 Int. +2 Avistar, +2 Buscar,
+¡+2 Escuchar.
+¡Elfo salvaje: +2 Des, —2 Int. +2 Avistar, +2 Buscar, +2 Escuchar.
+Enano de las colinas [común]: +2 Con, -2 Car. Velocidad 20'.
+Enano de las profundidades: +2 Con, 2 Car. Velocidad 20".
+Enano de las montañas: +2 Con, -2 Car. Velocidad 20'.
+Enano, duérgar: +1 VD. +2 Con, -4 Car. +1 Avistar, +1 Escuchar,
+La Moverse sigilosamente. Velocidad 20.
+se. +3 Fort, +1 armadura natural. -3 rangos/habilidad, +3 Ayistar,.+2 Escuchar.
+Gnomo de las rocas [común]: -2 Fue, +2 Con. +2 Artesanía. Calquimia), +2 Escuchar. Pequeño. Velocidad 20",
+Gnomo del bosque: -2 Fue, +2 Con, +2 Car. +2 Artesanía (alquimia),
++4 Esconderse, +2 Escuchar. Pequeño. Velocidad 20".
+Ref, +2 Vol. Bonificador de esquiva de +4 a la CA. Pequeño. Velocidad 20".
+Gran trasgo: +2 Des, +2 Con, +4 Moverse sigilosamente.
+Hombre lagarto: +1 VD. +2 Fue, +2 Con,—2 Int. +2d8 DG. +1 ataque
+base. +3 Ref, +5 armadura natural. -3 rangos/habilidad, +5 Equilibrio, +6
+¿Nadar, +6 Saltar,
+|. Hombre-jabalí (licántropo): +1 VD. 2 Fué, +2 Con, -2 Car. +2 arma-
+¿dura natural. +2 ataque base. +3 Fort, +3 Ref, +1 Vol. +3 Avistar, +3 Escuchar.
+¡Consultar la forma de jabalí y la híbrida en el Manual de monstruos. El PNJ
+pierde el equipo en forma animal.
+Hombre-lobo (licántropo): +1 VD. +2 Fue, -2 Int, +4 Sab, -2 Car.
++2 armadura natural, +1 ataque base. +3 Fort, +3 Ref, +0 Vol. +1 Avistar,
++1 Escuchar. Rastrear, Voluntad de hierro. Consultar la forma de lobo
+o la híbrida en el Manual de monstruos. El PNJ pierde el equipo en forma animal. PP. ,
+Hombre-oso (licántropo); +5 VD. +2 es +2 Con; 2 Car. +4 ataque base. +5 Fort, +5 Ref, +2 Vol +2 armadura natural. +2 Avistar, +2 Es-
+.cuchar +4 Nadar. Voluntad de hierro. Rastrear. Consultar la forma de
+¡oso y la híbrida en el Manual de monstruos. El PNJ pierde el equipo en
+ma animal...
+imadura natural, +2 Fort, +2 Ref, +2 Vol. +1 Esconderse, +1 Moverse si-
+¡gilosamente, Alerta, Voluntad de hierro. Consultar la forma de rata y la
+híbrida en el Manual de monstruos. El PNJ pierde el equipo en forma
+Hombre-tigre (licántropo): +1 VD. +2 Fue, +2 Con, —2 Int. +2 arma-.,
+dura natural. +4 ataque base. +5 Fort, +5 Ref, +2 Vol. +3 Avistar, +3 Escu- |
+char. Alerta, Voluntad de hierro. Consultar la forma de tigre y la híbrida |
+en el Manual. de monstruos. El PNJ pierde el equipo en forma animal. |
+Humano: 1 dote adicional. +1 habilidad (rangos = nivel +3).
+Kóbold: -4 Fue, +2 Des, -—2 Con. +1 armadura natural. +2 Artesanía (fa-
+¿bricación de trampas), +2 Buscar, +2 Oficio (minero). Pequeño
+Mediano de las profundidades:-2 Fue, +2 Des. +1 Fort, +1 Ref,
++1 Vol. +1 al ataque con arma arrojadiza (si la hay). +2 Escuchar. Pequeño...
+¿Velocidad 20". )
+Mediano grandullón: -2 Fue, +2 Des. +1 Fort, +1 Ref, +1 Vol. +1 al araque con arma arrojadiza (si la hay). +2 Avistar, +2 Buscar, +2 Escuchar. Pequeño. Velocidad 20".
+Mediano piesligeros [común]: —2 Fue, +2 Des. +1 Fort, +1 Ref, +1.
+Vol. +1 al ataque con arma arrojadiza (si la hay), +2 Escuchar, +2 Moverse |
+sigilosamente, +2 Saltar, +2 Trepar. Pequeño. Velocidad 20".
+L_— _¿base.+2 Fort, +5 Ref, +5 Vol. +5 armadura natural. -3 rangos/habilidad, +7
+L ¡Avistar, +4 Buscar, +7 Escuchar, +3 Intimidar. Grande.
++3 ataque base. +4 Fort, +1 Ref, +1 Vol. +5 armadura natural. -3 rangos/habilidad, +2 Avistar, +2 Escuchar, +3 Trepar. Grande. Velocidad 40".
+DG. +3 ataque base. +4 Fort, +1 Ref, +1 Vol. +5 armadura natural. -3 rangos/habilidad, +8 Avistar, +8 Concentración, +8 Conocimiento de conjuros, +8 Escuchar. Grande. Velocidad 50".
+base. +1 Fort, +3 Ref, +1 Vol. +3 armadura natural. -3 rangos/habilidad, .
++2 Avistar, +4 Esconderse, +2 Escuchar, +6 Moverse sigilosamente, +2,
+Trepar.
+Fort. +6 armadura natural. —3 rangos / habilidad, +6 Esconderse, +3 Escu-,
+char. Ataque múltiple (consultar el Manual de monstruos).
+Alas (vuela al doble de su velocidad terrestre). Añade estos modificadores
+a los ajustes de la criatura básica.
+Semidragón: +2 VD. +8 Fue, +2 Con,.+2 Int, +2 Car. +4 armadura naj tural. Los DG de la criatura básica aumentan un grado, hasta un máximo
+de d12 (no tiene efecto en los. DG de clase). Si es Grande, tiene alas (vuela al doble de su velocidad terrestre). Añade estos modificadores a los
+ajustes de la criatura básica.
+Semielfo: +1 Avistar, +1 Buscar, +2 Diplomacia, +1 Escuchar, +2 Reunir información.
+más). +4 Fue, +4 Des, +2 Con, +4 Int, +2 Car. +1 armadura natural. Alas
+(vuela a su velocidad terrestre). Añade estos modificadores a los ajustes
+de la criatura básica.
+Semiorco: +2 Fue, -2 Int, 2 Car.
+Tiflin (planodeudo): +2 Des, +2 Int,-2 Car. +2 Engañar,
++2 Esconderse.
+Trasgo: —2 Fue, +2 Des, 2 Car. +4 Montar, +4 Moverse sigilosamente.
+Pequeño.
+TABLA 4-23: VALOR DEL EQUIPO DE UN PN]J
+Nivel del PN].. Valor del equipo Nivel del PN] Valor del equipo ..

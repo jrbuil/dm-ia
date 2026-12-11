@@ -1,0 +1,110 @@
+de daño contundente y 2d8 puntos de daño por ácido. Una criatura puede abrirse camino utilizando un arma ligera perforante
+o cortante, infligiendo 40 puntos de daño al estómago (CA 17).
+Una vez que la criatura ha salido, la acción muscular cierra el
+agujero; cualquier otra criatura engullida debe abrirse camino
+por sí misma. Sin importar cómo escape, una criatura que salga
+del estómago vuelve a encontrarse entre los múltiples brazos del
+odopi y se considera que está automáticamente apresada.
+El estómago de un odopi puede contener 1 criatura Mediana,
+4 Pequeñas, 16 Menudas, 64 Diminutas o 256 Minúsculas.
+Lanzar piedras (Ex): como una acción de asalto completo, un
+odopi puede coger piedras u otros objetos de tamaño Menudo
+que pesen menos de 201b. y lanzárselos a sus enemigos. El ataque
+tiene un incremento de alcance de 30' y un odopi puede lanzar
+una piedra hasta 5 incrementos de alcance. Cada piedra inflige
+1d6+7 puntos de daño. Un odopi puede realizar hasta cuatro
+ataques de piedra por asalto, pero no puede dirigir más de una
+piedra a un solo objetivo.
+Pisotear (Ex): Reflejos mitad CD 27. La CD de la salvación se
+basa en la Fuerza. Un odopi puede utilizar su aptitud de pisotear
+como una acción de asalto completo mientras realiza una presa
+(no se requiere prueba de apresar). Si un odopi utiliza su aptitud
+de pisotear mientras sujeta a un enemigo, el enemigo apresado
+sufre automáticamente daño por pisoteo (sin derecho a TS) al
+pasar el odopi por encima suyo.
+Visión todo alrededor (Ex): los odopi son excepcionalmente
+atentos. Un odopi tiene un bonificador racial +4 a las pruebas de
+Avistar y Buscar. Además, no pueden ser flanqueados.
+Habilidades: los odopi poseen un bonificador racial +8 a las
+pruebas de Supervivencia. Un odopi tiene un bonificador racial
++8 a las pruebas de Trepar y siempre puede elegir 10 en una
+prueba de Trepar, incluso si está apresurado o amenazado.
+ODOPI VENERABLE
+Aberración Gargantuesca (caótico, maligno,
+extraplanario)
+Iniciativa: +10
+Velocidad: 80' (16 casillas); Tr 40'
+CA: 30 (natural +18, tamaño —4, Destreza +6), toque 12,
+desprevenido 24
+Ataque base/Presa: +22/+45
+Ataque completo: garra +24 c/c (6d6+21/19-20)* o 4 piedras
+Frente/Alcance: 20/10'
+Ataques especiales: agarrón mejorado, aptitudes sortílegas,
+engullir, lanzar piedras, pisotear 3d6+16
+Cualidades especiales: curación rápida 9, olfato, RC 26, RD
+10/bien y magia, RE 10 (frío y fuego), visión en la oscuridad
+60' visión todo alrededor
+Tiros de salvación: Fort +21, Ref +18, Vol +25
+Características: Fue 33, Des 23, Con 29, Int 6, Sab 22, Car 16
+Habilidades: Avistar +21, Buscar +2, Trepar +30, Saltar +42,
+Supervivencia +14
+Dotes: Ataque de torbellino*, Ataque poderoso,
+Correr, Crítico mejorado (garra), Gran fortaleza,
+Hendedura, Gran hendedura, Rastrear, Reflejos de
+combate, Reflejos rápidos, Romper arma mejorado,
+Voluntad de hierro
+Entorno: las Profundidades tarterianas de Cárceri (Colothys)
+Organización: solitario o revoltijo (2-8)
+Valor de desafío: 18
+Tesoro: estándar
+Alineamiento: siempre caótico maligno
+Avance: 31-40 DG (Gargantuesco); 41-50 DG (Colosal) ”
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso. .
+El odopi venerable es una versión inmensa del odopi normal,
+llegando algunos a medir 48' de diámetro y a pesar 80 toneladas.
+Combate :
+Los odopi venerables utilizan tácticas similares a las empleadas
+por sus parientes menores, pero son más temerarios.
+Contra enemigos sin armadura visible, un odopi venerable
+normalmente ataca utilizando su dote de Ataque poderoso,
+sufriendo una penalización —10 al ataque y obteniendo un bonificador +10 al daño. Contra enemigos con armadura, normalmente
+sufre una penalización -5 al ataque y obtiene un bonificador +5
+al daño.
+Engullir (Ex): una criatura engullida sufre cada asalto 2d6+16
+puntos de daño contundente y 4dé puntos de daño por ácido.
+Una criatura puede abrirse camino utilizando un arma ligera
+perforante o cortante, infligiendo 50 puntos de daño al estómago
+El estómago de un odopi venerable puede contener a 1 criatura
+Grande, 4 Medianas, 16 Pequeñas, 64 Menudas o 256 Diminutas
+O menores.
+Lanzar piedras (Ex): como una acción de asalto completo, un
+odopi venerable puede coger piedras u otros objetos de tamaño
+Menudo que pesen menos de 301b. y lanzárselos a sus enemigos.
+El ataque tiene un incremento de alcance de 30' y un odopi
+venerable puede lanzar una piedra hasta una distancia de cinco
+incrementos de alcance. Cada piedra inflige 1d8+11 puntos de
+daño. Un odopi venerable puede realizar hasta cuatro ataques de
+piedra por asalto, pero no puede dirigir más de una piedra a un
+solo objetivo.
+Pisotear (Ex): Reflejos mitad CD 36. La CD de la salvación se
+basa en la Fuerza. Un odopi venerable puede utilizar su aptitud
+de pisotear como una acción de asalto completo mientras realiza
+una presa (no se requiere prueba de apresar). Si un odopi utiliza
+su aptitud de pisotear mientras sujeta a un enemigo, el enemigo
+apresado sufre automáticamente daño por pisoteo (sin derecho a
+TS) al pasar el odopi por encima suyo.
+Habilidades: los odopi venerables poseen un bonificador
+racial +8 a las pruebas de Supervivencia. Un odopi tiene un
+bonificador racial +8 a las pruebas de Trepar y siempre puede
+elegir 10 en una prueba de Trepar, incluso si está apresurado o
+amenazado.
+LOS ODOPI EN EBERRON
+En el escenario de campaña de Eserron, los odopi son nativos del
+plano de Xoriat, conocido también como el Reino de la locura.
+Los especimenes poderosos traídos al mundo por la oscura brujería acechan en las grandes cavernas de Khyber, custodiando
+algunas veces portales extraplanarios o fortalezas infernales
+amenazadoras. Los Señores del polvo a veces liberan algún que
+otro odopi sobre las llanuras azotadas de los yermos Demoníacos,
+habitualmente cuando desean ocuparse de alguna tribu bárbara
+problemática.

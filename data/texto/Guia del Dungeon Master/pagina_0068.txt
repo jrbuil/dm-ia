@@ -1,0 +1,102 @@
+Los personajes que no hayan quedado sepultados pueden prestar ayuda a
+sus amigos. En un minuto, con sólo sus manos, un personaje puede quitar rocas y escombros en una cantidad igual a cinco veces su valor de carga pesada
+transportable (consulta el Manual del jugador), La cantidad de piedra y cascotes
+que puede llegara haber en una zona de 5'X5' pesa casi una tonelada (2.000 1b.).
+Porlotanto, el aventurero medio (Fue 10 y capacidad de carga pesada de 100 lb).
+¡tardará unos 4 minutos en despejar un cubo de 5' (100 Ib< 5=500 Ib, 500 lb Xp
+¡4=2.000 1b) Un semiorco con Fuerza 20 (carga pesada: 400 Ib) puede realizarlo!
+¿mísmo en sólo un minuto de tiempo (400 lb x 5 = 2.000 1b). Si se dispone deal,
+¡guna herramienta adecuada (picos, palancas o palas) se puede hacer lo mismo |.
+¡enla mitad de tiempo. También puedes permitir que un personaje sujeto in-.
+¡rente liberarse por sí mismo: si pasa una prueba de Fuerza (CD 25), se libera.
+ILUMINACIÓN
+Algunos dungeons están bien iluminados, mientras que otros están oscuros como la boca de un lobo. La iluminación de un dungeon que crees
+¡debería depender de dos factores: los monstruos que lo habitan y tus pre-.,
+¡ferencias como DM. !
+| Obviamente, los monstruos sin ninguna forma de ver en la oscurida
+¡yarán luces consigo o tendrán iluminadas las zonas que frecuenten, En el |
+extremo totalmente opuesto, las criaturas con vista ciega y sentido de la vi- |.
+bración pueden funcionar a menudo sin luz. En general, los monstruos inteligentes mantendrán las luces apagadas si les preocupan los ataques de humanos y otras criaturas que no pueden ver en la oscuridad. Los monstruos
+menos inteligentes pueden vivir en la oscuridad simplemente porque no
+dominan el arte de la magia o no saben encender fuego.
+¡Las criaturas con visión en la oscuridad de 60' están entre ambos ex-
+¡tremos. Tienen ventaja contra criaturas sin visión en la. oscuridad si lu-
+¡chan entre tinieblas. Por otra parte, pocas criaturas inteligentes aceptarán
+¡vivir todos los días de su vida en blanco y negro cuando una simple an- |
+¡torcha o un conjuro de nivel O les permitirían ver colores. Muchas civili-
+[zaciones subterráneas dejan iluminadas las zonas “seguras”, pero apagan
+¡sus linternas si les avisan de que hay intrusos del mundo de la superficie.
+| Otroaspecto de la visión en la oscuridad a tener en cuenta es sulimitado al-
+¡cance, Las criaturas que viven en una inmensa caverna subterránea podrían
+tener antorchas para iluminar la entrada, puesto que sin ellas no podrían ni.
+verla porque está a más de 60' de distancia de la mayor parte de la caverna. Como la visión normal se extiende hasta que queda bloqueada, sus guardias pueden ver sin ser vistos, una importante ventaja táctica.
+Puede que quieras tener pocos combates en la oscuridad porque pueden ser +.
+frustrantes para tus jugadores, que han de dedicar gran parte de sutiempoaadi-/.
+vinar en qué casillas están sus enemigos. Una lucha en la oscuridad también es *
+más dificil de controlar, porque has de saber dónde está cada enemigo no visible.
+Puede que sea más sencillo para ti y.tus jugadores establecer simplemente la
+convención de que en este dungeon se han colocado antorchas en la pared cada
+40. Pero silo haces bien y de vez en cuando, una lucha en la oscuridad puede
+convertirse en un emocionante juego del gato y.el ratón, en el que los personajes con buenas puntuaciones en Escuchar tendrían posibilidades de destacar.
+Rasgos y mobiliario aleatorios
+¿La rabla 3-11: rasgos y mobiliario principales es una larga lista de las cosas que con más frecuencia se pueden encontrar en los dungeons. Úsala
+como un generador al azar cuando crees un dungeon aleatorio o cuando
+juegues uno que has. creado tú.
+Los aventureros pueden también irse encontrando con fragmentos de
+contenido de un dungeon a medida que lo. van explorando, Utiliza la tabla 3-12: rasgos y mobiliario secundarios, para generar ese contenido al
+avaro elegir lo que más te apetezca de la lista,
+TRAS EL TELON: TRAMPAS
+¿Por qué usar trampas? La trampas cambian el juego. Si los aventureros sospechan que hay trampas o se han encontrado muchas en el pasado, serán mucho
+más cautelosos en sus aventuras, especialmente en los dungeons. Aunque crear
+un poco de miedo o paranoia entre los jugadores puede ser divertido, date
+cuenta que esta situación tiende a que el juego transcurra mucho más lenta-
+Los aventureros pueden encontrar la muerte en un dungeon, asados por llama- |
+radas.o acribillados por dardos envenenados, y sin haber llegado a encontrarse :
+¿ni con un solo monstruo, Los dungeons tienden a estar llenos de barreras. o de
+¿trampas que amenazan la vida de una manera o de otra. La siguiente sección des-
+¡cribe cómo funcionan las trampas, y. ofrece algunas reglas básicas para crearlas.
+Tipos de trampas; una trampa puede ser tanto mecánica como mágica.
+Las trampas mecánicas incluyen fosos, trampas de flecha, desplomes, habi-.
+taciones que se llenan de agua, cuchillas giratorias y. cualquier otra cosa que ,
+| dependa de un mecanismo para funcionar. Una trampa mecánica puede ser ]
+construida por un PJ mediante el uso con éxito de la habilidad de Arte (fabricación de trampas) (ver Cómo diseñar trampas” pág. 74 de este volumen,
+y la descripción de la habilidad en el Manual del jugador).
+Las trampas mágicas están, por su parte, divididas en dos categorías; dis]
+positivos mágicos y conjuros. Las trampas de dispositivo mágico inician
+¿efectos de conjuro al ser activadas, tal y como hacen las varitas, cetros, ani-
+¿llos y otros objetos mágicos. Crear un arma de dispositivo mágico requiere
+¿la dore Fabricar objeto maravilloso (ver Cómo diseñar trampas, pág. 74 de.,
+_¿este volumen, y la descripción de la dote en el Manual del jugador).
+Las trampas de conjuro son simplemente conjuros que funcionan como
+trampas, como trampa de fuego o glifo custodio, Crear una trampa de conjuro .
+requiere los servicios de un personaje que pueda lanzar el conjuro o conjuros necesarios, que suele ser el personaje que crea la trampa o un PNJ lanzador de conjuros contratado para este cometido,
+TRAMPAS MECÁNICAS deeict |
+¿A menudo, los dungeons están llenos de trampas mecánicas. (sin. magia). |
+¿Éstas pueden ser ballestas escondidas que disparan cuando la víctima des- .
+pistada pisa una placa metálica que hay en el suelo y que actúa de disparador, o pasillos preparados para provocar un mortífero hundimiento, Una.
+trampa se define porsu situación, las condiciones bajo las que se activa, qué |
+dificultad hay para detectarla antes de que actúe, cuánto daño hace y silos.
+héroes que se vean atrapados en ella tendrán o no TS que ayuden a mitigar
+sus efectos. Las trampas que atacan con flechas, espadas que hacen barridos
+y otros tipos de armas, hacen tiradas de ataques normales, con un bonificador de ataque que determina el diseño de la trampa.
+Las criaturas que pasen una prueba con éxito de Buscar (CD 20) detectan
+cualquier trampa mecánica antes de que se active (una trampa simple es una de
+lazo, una que se dispara mediante un cable, o una muy grande como un foso).
+Si un personaje con. el rasgo de clase sentido de las trampas pasa una
+prueba.de Buscar (CD 21) detectará las trampas mecánicas muy bien escondidas y.las más elaboradas antes de que se activen. Las trampas más
+complejas se diferencian por sus disparadores que pueden ser: placas de
+presión, mecanismos unidos a puertas, cambios de peso, perturbaciones
+en el aire, vibraciones o cualquier otro sistema inusual,
+TRAMPAS MÁGICAS
+Se pueden usar muchos conjuros para crear trampas peligrosas. Por ejemplo, mientras que los clérigos de alto nivel pueden crear glifos custodios o símbolos para evitar que entren intrusos enuna zona concreta, los magos de nivel alto pueden crear trampas de fuego o imágenes permanentes que escondan
+ciertos peligros o confundan a los. invasores. A no ser que el conjuro o la
+descripción de un objeto diga lo contrario, puedes suponer lo siguiente.
+*__Una prueba con éxito de Buscar (CD 25 + nivel de conjuro) hecha por
+un pícaro (y sólo un pícaro) detecta una trampa mágica antes de que se
+dispare. Ningún otro personaje tiene posibilidades de detectar una .
+trampa mágica con una prueba de Buscar.
+mente, y estar buscando trampas en cada pie cuadrado de un corredor puede
+llegar a ser muy aburrido tanto para los jugadores como para el DM.
+La solución es poner trampas sólo cuando sea apropiado. La gente pone
+trampas en tumbas y criptas para protegerlas de intrusos, pero en cambio las
+trampas no serían adecuadas en un área muy frecuentada. Una criatura inteligente nunca construiría una trampa en la que ella misma pudiera caer.

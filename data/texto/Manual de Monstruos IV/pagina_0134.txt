@@ -1,0 +1,105 @@
+CONOCIMIENTO SOBRE LA PROGENIE DE TIAMAT
+Los personajes con rangos en Saber (arcano) pueden aprender más
+cosas sobre la progenie de Tiamat en general. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores. Quienes reconozcan el linaje de estas criaturas
+también podrán hacer uso de una prueba de Saber (religión) para
+aprender más.
+Las descripciones individuales de cada progenie de Tiamat incluyen
+CD de pruebas de Saber para conocer aún más detalles.
+Saber (arcano)
+CD Resultado
+10 Los descendientes de un dragón no siempre pertenecen
+al tipo dragón.
+15 Esta criatura no parece ser un semidragón, pero desde
+luego tiene una clara ascendencia de dragón
+cromático. Este resultado revela todos sus rasgos de
+sangre dracónica.
+20 Muchas criaturas extrañas, descendientes de dragones
+cromáticos, han ido apareciendo en los últimos tiempos.
+Quizá sea el inicio de nuevos movimientos por parte
+de la raza dracónica.
+Saber (religión)
+Resultado
+10 Tiamates una diosa dragón maligna.
+15 Tiamat está en guerra con Bahamut, el Rey de los
+dragones buenos, y emplea varios peones mortales,
+algunos de los cuales son creación suya.
+20 Lasprogenies de Tiamat forman la última escalada en las
+hostilidades de la Guerra de los dragones caídos, y sirven
+a su señora con total lealtad. Algunos de estos engendros
+incluso actúan bajo las órdenes de clérigos.
+La progenie de Tiamat en Faerún
+Los primeros engendros, un regalo de la reina de los dragones,
+fueron convocados por los seguidores de Tiamat en Únzher. Sus
+templos habían estado criando en secreto a su progenie, eincluso
+sacándola del país para evitar que las fuerzas de ocupación mulhorandinas la descubriesen.
+La iglesia de Tiamat ha intentado desde entonces extender
+esta progenie por todos los Viejos imperios y más allá. Muchos
+acechan en las esquinas oscuras del mundo, vagando por pantanos, junglas o cuevas mientras cazan a sus presas y esperan
+la llamada para unirse al ejército de Tiamat. Algunos se han
+aliado con el Culto del dragón, aunque las metas de ese grupo
+nunca serán más importantes para ellos que acatar la voluntad
+de Tiamat.
+Han surgido algunos rumores acerca de grandes trasgos y
+engendros de Tiamat congregándose en las colinas Rázhgont, en
+el sur del Sheír. Su aparición podría indicar que la Guerra de los
+dragones caídos está a punto de llegar a Faerún.
+Consulta las descripciones concretas de cada progenie para ver
+su situación en Faerún.
+CAVADOR DE LA PROGENIE AZUL
+Con una cabeza casi idéntica a la de un dragón azul, y equipado con
+un par de garras descomunales, esta criatura atraviesa la arena como
+si nadase en el agua. Su cola cuenta con enormes púas como si fuese
+la cabeza de una maza, con descargas eléctricas bien visibles que
+recorren su extensión.
+CAVADOR DE LA PROGENIE AZUL VD 9
+Bestia mágica Grande (sangre dracónica) siempre LM
+Inic +2; Sentidos sentido de la vibración 60”, visión en la
+oscuridad 60”, visión en la penumbra; Avistar +4, Escuchar +4
+Idiomas dracónico
+CA 25, toque 11, desprevenido 23 (-1 tamaño, +2 Des, +14 natural)
+Inmune electricidad
+cada una (2d8+3)
+Espacio 10”; Alcance 5” (10' con coletazo)
+Opciones de ataque Reflejos de combate, agarrón mejorado,
+descarga
+Acciones especiales barrido eléctrico
+Características Fue 25, Des 15, Con 19, Int 3, Sab 8, Car 11
+CE bendición de Tiamat (electricidad), escudo de electricidad
+Dotes Ataque múltiple, Crítico mejorado (coletazo), Reflejos de
+combate, Soltura con un arma (garra), Voluntad de hierro
+Habilidades Averiguar intenciones +4, Avistar +4, Escuchar +4
+Avance 13-17 DG (Grande); 18-30 DG (Enorme)
+Agarrón mejorado (Ex): para emplear esta aptitud, el cavador de
+la progenie azul debe impactar a un rival, de una categoría de
+tamaño superior a la suya o menos, con un ataque de garra.
+Entonces podrá iniciar una presa como acción gratuita sin
+provocar ataques de oportunidad.
+Descarga (Sb): un cavador de la progenie azul causa 2d6 puntos
+de daño adicional por electricidad con su ataque de coletazo.
+Además de este daño eléctrico adicional, el coletazo causará
+1d10 puntos más por electricidad con un golpe crítico con éxito.
+Barrido eléctrico (Sb): cono de 60', 3/día, acción estándar, daño
+6d6 por electricidad, Reflejos CD 20 mitad. La CD del TS se
+basa en Constitución.
+El daño del barrido eléctrico aumenta 1d6 por cada 2 DG
+adicionales de la criatura.
+Escudo de electricidad (Sb): el cuerpo de un cavador de la
+progenie azul genera una carga eléctrica prodigiosa, que se
+transmite a las criaturas cercanas. Cualquier criatura que
+golpee o toque a un cavador con su cuerpo o un arma, o
+que trate de apresarlo, sufrirá de inmediato 2d6 puntos de
+daño por electricidad (Reflejos CD 20 mitad). Una criatura
+que empuñe un arma metálica sufrirá un penalizador -2
+de circunstancia a su salvación. La CD del TS se basa en
+Constitución. Una criatura sólo puede sufrir daño de esta
+aptitud una vez por asalto.
+Bendición de Tiamat (electricidad) (Sb): todos los engendros de
+la progenie de Tiamat a 5' de un cavador de la progenie azul
+obtienen inmunidad a la electricidad.
+Los cavadores de la progenie azul, nómadas del desierto en
+manadas organizadas, son adoptados porlos dragones azules para
+vigilar sus territorios. Otros engendros de Tiamat los usan para
+excavar fortificaciones defensivas y erigir monumentos vítreos
+a su temible reina.

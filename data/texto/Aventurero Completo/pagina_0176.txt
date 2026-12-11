@@ -1,0 +1,98 @@
+asombrosa, fortaleza en combate +1, pisada sin rastro, rasgos de
+gnomo, visión en la penumbra; AL CB; TS Fort +2*, Ref +7*%;
+Habilidades y dotes: Averiguar intenciones +8, Diplomacia
++3, Escapismo +10, Esconderse +14, Escuchar +10, Reunir
+información +7, Saber (geografía) +4, Saber (naturaleza) +6,
+Supervivencia +8, Trepar +8, Uso de cuerdas +3 (+5 con ataduras); Esquiva, Movilidad”, Soltura con una habilidad (Reunir
+información).
+Idiomas: común, gnomo.
+Aptitudes sortílegas: 1/día: hablar con los animales (sólo
+mamíferos que vivan en madrigueras, duración 1 minuto),
+luces danzantes, prestidigitación, sonido fantasma (CD 14).
+Encontrar trampas (Ex): Skirna puede encontrar, desarmar
+o desactivar trampas con una CD de 20 o superior. Puede utilizar la habilidad de Buscar para localizar trampas mágicas y la
+de Inutilizar mecanismo para desactivarlas (CD de 25 + el nivel
+del conjuro utilizado para crearlas). Si su resultado en Inutilizar
+mecanismo supera en 10 o más la CD de la trampa, descubre
+cómo desactivarla sin tener que dispararla o desarmarla.
+Esquiva asombrosa (Ex): Skirna conserva su bonificador
+de Destreza a la CA incluso aunque la tomen desprevenida o
+sea atacada por un enemigo invisible (a pesar de ello, seguirá
+perdiéndolo en el caso de quedar inmovilizada).
+Hostigar (Ex): Skirna gana un bonificador de capacidad
++1 ala CA e inflige 1d6 puntos de daño adicional en todos los
+ataques que realice durante cualquier asalto en el que se mueva
+al menos 10) pero se aplica solamente a los llevados a cabo
+durante su turno. También se aplica a los ataques a distancia
+contra objetivos que se encuentren a 30'o menos. Las criaturas
+con ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de losimpactos críticos no
+son vulnerables a éste. Skirna pierde esta aptitud cuando lleva
+armadura media o pesada o una carga mediana o pesada.
+Pisada sin rastro (Ex): Skirna no deja huella cuando
+se mueve por entornos naturales, por lo que no puede ser
+rastreada.
+Rasgos de gnomo: los gnomos tienen un bonificadorracial
+de +1 a las tiradas de ataque contra kobolds y trasgoides, y otro
+de +4a la CA contra gigantes.
+*Los gnomos tienen un bonificador racial de +2 a los TS
+contra ilusiones.
+Posesiones: camisote de mallas de mithril +1, espada corta de gran
+calidad, arco corto compuesto de gran calidad (bonificador
+por Fue +1) con 20 flechas de gran calidad, 2 pociones de gracia
+felina.
+LA LIGA DE LOS TEJEDORES
+DE HISTORIAS
+Siglos atrás, algunos miembros del Colegio de la sabiduría
+concrescente se opusieron, por razones filosóficas, al enfoque
+secretista de la organización en lo relativo ala información. Su
+deseo de compartirla con personas ajenas al Colegio partióa
+éste literalmente en dos. Los miembros desafectos fundaron la
+Liga de los tejedores de historias, una escuela dedicada a lalibre
+circulación de la información. Desde entonces, los miembros de
+La Liga han afinado sus habilidades interpretativas y ampliado Y
+su actividad más allá de los estudios históricos y arcanos de los
+quelos sabios concrescentes son partidarios. Muchos tejedores
+son bardos, pero los lanzadores de conjuros arcanos esporádicos h
+también son bienvenidos, especialmente si son miembros de
+la clase de prestigio virtuoso.
+La Liga de los tejedores de historias recopila todo tipo de
+saber imaginable. No tan académicos como el Colegio del
+conocimiento concrescente, los Tejedores estudian temas
+realistas y prácticos como las tradiciones cotidianas de varias
+culturas. Los miembros pasan su tiempo reuniendo todo tipo 4
+de información. En vez de depender de informes académicos
+para difundirla, la Liga incluye su conocimiento dentro de
+relatos históricos o ficticios. Cualquier socio tiene libertad para
+especializarse silo desea, pero puede cambiar de rama cuando
+quiera.
+La Liga de los tejedores de historias se basa en la relación
+entre mentor y aprendiz. Los nuevos estudiantes aprenden
+los conocimientos de maestros y con el tiempo pasan a serlo
+ellos mismos. Los mentores en cada región se reúnen unao dos
+vecesal año y toman cualquier decisión necesaria mediante una
+votación por mayoría simple (por lo general, no surgen muchas
+cuestiones urgentes, ya que los miembros de la Liga tiendena
+noimplicarse en política). Una vez que esa parte de la reunión
+finaliza, llegan otros miembros invitados y ésta pasa a serun
+grandioso intercambio de historias. Se espera que, como norma
+de cortesía, cada socio asistente comparta (mediante un relato)
+cualquier nuevo saber descubierto desde el último encuentro. :
+Mantener secretos va contra el código de conducta de la Liga,
+si bien el único castigo por hacerlo es la falta de historias que
+explicar en la reunión regional. Raramente se expulsa a los
+tejedores secretistas o problemáticos, simplemente no se les
+invita a futuros encuentros y el resto de la escuela aprende a
+ignorarles.
+El lema de la Liga es “el corazón de la historia está en la
+narración”. Los tejedores no llevan túnica, pero muchos añaden
+borlas azules y blancas a sus ropas.
+Los Tejedores desprecian al Colegio del conocimiento
+concrescente por “querer guardar las cosas más interesantes
+del mundo bajo llave para su pequeño club privado”. Puesto
+que viajan mucho, son por regla general cordiales con los
+miembros de la Liga de la bota y el sendero. Además, les encanta
+interrogar a los aventureros sobre los peligros a los que se han
+enfrentado.
+Cómo unirse a la Liga de los tejedores de historias:
+puesto que la Liga de los tejedores de historias no es nada

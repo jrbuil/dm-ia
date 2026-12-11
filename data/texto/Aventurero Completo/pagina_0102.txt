@@ -1,0 +1,94 @@
+cial. Los personajes pueden utilizar Tasación para hacer una
+estimación rápida pero aproximada del valor de un objeto.
+Prueba: puedes tasar un objeto rápidamente, pero la CD
+es mayor. Fallar la prueba significa que no puedes estimar el
+valor del objeto.
+Objeto (ejemplos) co
+Común 15
+Mercancías (especias, alimentos, materias primas,
+etc.), objetos mundanos, ganado.
+Raro 20
+Ropa de buena calidad, metales preciosos (sin trabajar),
+gemas, obras de arte.
+Exótico 25
+Gemas inusuales (colorido extraño, inusuales
+en la región,inusualmente grandes o puras),
+componentes de conjuros, joyería, objetos
+religiosos poco conocidos.
+Único =30
+Obras maestras de arte, joyas de la realeza,
+coronas y otros adornos.
+Acción: tasar un objeto rápidamente requiere 1 asalto,
+Nuevos intentos: puedes intentar tasar un objeto de la
+forma habitual (requiere 1 minuto), pero no puedes intentarlo de nuevo rápidamente. Puedes intentar tasar un objeto
+normalmente tanto si tuviste éxito tasándolo rápidamente
+como si no.
+Especial: la dote Tasar objeto mágico te permite utilizar
+Tasación para determinar las propiedades de un objeto
+mágico; consulta la descripción de la dote en pág. 112.
+TRATO CON ANIMALES (CAR)
+Enseñar un truco a un animal: además de aquellos en
+pág, 83 del Manual del jugador, puedes enseñar a un animal
+los siguientes trucos con una prueba con éxito de Trato
+con animales (las CD se indican más adelante). Algunos
+de ellos exigen que el animal conozca de antemano uno ya
+existente.
+Acecha (CD 20): el animal sigue a un objetivo designado,
+haciendo todo lo posible para que no le detecten, hasta que
+este último está herido o descansando, y entonces ataca. Antes
+CAPACIDAD DE APRENDER TRUCOS
+La mayoría de las criaturas con una Inteligencia inferior a 3 pueden
+aprender tres trucos por cada punto de Inteligencia que posean. Los
+animales adiestrados y las monturas especiales pueden aprender más
+eligiendo la dote Truco adicional, descrita a continuación. Los DMs
+podrían introducir lugares o adiestradores especiales especializados
+en criar o entrenar animales con la dote Truco adicional y selecciones
+únicas de trucos.
+Trucos adicionales
+Una criatura con esta dote puede aprender más trucos de lo habitual.
+de poder aprender este truco, un animal debe conocer el de
+ataca (Manual del jugador, pág. 158).
+Avisa (CD 20): el animal reacciona a las nuevas criaturas
+que se acerquen, incluso sin que se le dé una orden, inde
+pendientemente de si ve, oye o detecta por el olor al recién
+llegado. El sonido exacto de advertencia dado (siseo, gruñido,
+graznido, ladrido) varía dependiendo del tipo de animal y
+del adiestramiento; este sonido se escoge en el momento del
+entrenamiento y no puede cambiarse. Si el recién llegadom:
+se detiene tras esta advertencia, el animal ataca. Como parte
+del adiestramiento, éste puede ser entrenado para ignorara
+criaturas concretas (como los aliados del adiestrador). Antes
+de poder aprender este truco, un animal debe conocer el de
+vigila (Manual del jugador pág, 158).
+Ayuda en ataque (CD 20): el animal colabora en tu ataque
+o el de otra criatura como una acción estándar. Debes
+designar tanto al receptor de la ayuda como a un enemigo
+concreto cuando ordenes al animal que lleve a cabo la tarea
+Éste utiliza la acción de prestar ayuda en combate (consulta
+la pág. 158 del Manual del jugador), intentando conceder
+un bonificador al siguiente ataque del receptor contra el
+oponente indicado. También flanquea a este último,
+puede hacerlo sin provocar ataques de oportunidad. Antes
+de poder aprender este truco, un animal debe conocerel de
+ataca (Manual del jugador, pág. 158).
+Ayuda en defensa (CD 20): el animal colabora en tu defensao
+la de otra criatura como una acción estándar. Debes designar
+tanto al receptor de la ayuda como a un enemigo concreto
+cuando ordenes al animal que lleve a cabo la tarea. Éste uti
+liza la acción de prestar ayuda en combate, con el propósito
+de conceder un bonificador a la CA del receptor contra el
+siguiente ataque realizado por el oponente indicado. Antes
+de poder aprender este truco, un animal debe conocer el de
+defiende (Manual del jugador, pág. 158).
+Ayuda en rastreo (CD 20): el animal colabora en tu intento
+de rastrear. Éste debe estar presente cuando realizas un
+prueba de Supervivencia para rastrear a otra criatura; siel
+animal tiene éxito en una prueba de Supervivencia a CD10,
+Prerrequisitos: animal o bestia mágica con Int 1 6 2, debe conocer
+al menos un truco.
+Beneficio: la criatura puede aprender tres trucos más de lo hab
+tual.
+Normal: sin esta dote, los animales y las bestias mágicas
+pueden aprender un máximo de tres trucos por punto de Inteligencia.
+Especial: esta dote puede adquirirse varias veces. Cada una deela,
+la criatura puede aprender hasta tres trucos más.

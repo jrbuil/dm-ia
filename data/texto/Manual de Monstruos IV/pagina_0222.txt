@@ -1,0 +1,116 @@
+MONSTRUOS POR TIPO
+(Y SUBTIPO)
+Aberración: arcanóvoro zern, avispa aulladora, balhannoth,
+enjambre desgarramágicos, merodeador de calamita.
+(Acuático): corruptor.
+(Agua): asesino veliaguado.
+(Aire): destructor ciclónico.
+Ajeno: antepasado enano, asesino concordante, bébilith
+tocada por Lolth, brujo arcano semiinfernal gnoll, colmena
+demoníaca, corruptor del destino, cuchilla en el viento,
+demonios, engendro atormentado, guadaña en el viento,
+justarconte, portavoz de la plaga orco, voor.
+Animal: serpiente voladora.
+(Arconte): justarconte.
+Bestia mágica: acechador de la progenie negra, araña de las
+tumbas, araña de seda sangrienta, deslizador de la progenie
+blanca, emboscador de la progenie azul, escupefuego de
+la progenie roja, excavador de la progenie azul, nidada de
+araña de las tumbas, quanlos, saltador de la progenie verde,
+esquiúrido, tajador de la progenie verde, tormentoso de la
+progenie azul.
+(Bueno): justarconte.
+(Caótico): bébilith tocada por Lolth, demonios, engendro
+atormentado.
+Cieno: cieno de sangre y fuego, corruptor.
+Constructo: corcel mecánico, cucautómata, gólem de colmillos,
+zurcidor mecánico.
+Elemental: araña del infierno, asesino veliaguado, destructor
+ciclónico, discípulo del holocausto, triskelion de roca negra.
+(Elfo): drow (todos), explorador tocado por Lolth.
+(Extraplanario): araña del infierno, asesino concordante, asesino
+veliaguado, bébilith tocada por Lolth, colmena demoníaca,
+corruptor del destino, cuchilla en el viento, demonios,
+destructor ciclónico, discípulo del holocausto, engendro
+atormentado, githyanki, guadaña en el viento, justarconte,
+esquiúrido, triskelion de roca negra, voor, zurcidor mecánico.
+Fata: príncipe verdinal, robagozos, saqueador lunar
+(Frío): cazador de la progenie blanca, deslizador de la progenie
+blanca, retoño de la progenie blanca.
+GLOSARIO
+INGLÉS-CASTELLANO
+Avatar of Elemental Evil Avatar del Mal elemental
+Balhannoth Balhannoth (s. y p.)
+Black Rock Triskelion Triskelion de roca negra
+Blackspawn Exterminator Exterminador de la progenie
+negra
+Blackspawn Raider Incursor de la progenie negra
+Blackspawn Stalker Acechador de la progenie negra
+Blighted Bloodfire Cieno de sangre y fuego mancillado
+Bloodfire Ooze Cieno de sangre y fuego
+Bloodhulk Mole sanguínea
+Bloodhulk Crusher Aplastador mole sanguínea
+Bloodhulk fighter Guerrero mole sanguínea
+Bloodhulk Giant Gigante mole sanguínea
+Bloodsilk Spider Araña de seda sangrienta
+Bluespawn Ambusher Emboscador de la progenie azul
+Bluespawn Burrower Cavador de la progenie azul
+Bluespawn Godslayer Matadioses de la progenie azul
+Bluespawn Stormlizard Tormentoso de la progenie azul
+a.  (ljlAAA
+(Fuego): araña del infierno, arcaniss de la progenie roja, cieno de
+sangre y fuego, discípulo del holocausto, escupefuego de la
+progenie roja, yuan-ti Ígnaro.
+Gigante: gigante craa'ghoran, ogros.
+Humanoide: clérigo infernal de Yeenoghu, drow (todos),
+esclavista gnoll, explorador tocado por Lolth, githyanki,
+hombres lagarto, orcos, varag.
+(Humanoide aumentado): brujo arcano semiinfernal gnoll,
+portavoz de la plaga orco.
+Humanoide monstruoso: arcaniss de la progenie roja, cazador de
+la progenie blanca, esclavo de los filos zern, exterminador de
+la progenie negra, furtivo de la progenie verde, incursor de la
+progenie negra, líder furtivo de la progenie verde, matadioses
+de la progenie azul, minotauro grancuerno, nagatha, retoño
+de la progenie blanca, yuan-ti (todos), yuan-ti ígnaro, zern.
+(Incorporal): demonio susurrante, robagozos.
+(Legal): justarconte, zurcidor mecánico.
+(Maligno): bébilith tocada por Lolth, colmena demoníaca,
+corruptor del destino, demonios, engendro atormentado,
+portavoz de la plaga orco, voor.
+Muerto viviente: bebedor vítreo, caminante de la plaga, mole
+sanguínea, momia de telaraña, necrosis carnex, robarrostros.
+(Nativo): antepasado enano, brujo arcano semiinfernal gnoll,
+portavoz de la plaga orco.
+(Plaga): enjambre desgarramágicos, nidada de arañas de las
+tumbas.
+Planta: anciano marchito, brezvex, defensor roblizo.
+(Reptiliano): hombre lagarto.
+Sabandija: araña monstruosa tocada por Lolth.
+(Sangre dracónica): progenies de Tiamat (todas).
+(Tanar'ri): demonio kastighur.
+(Tierra): gigante craa'ghoran, minotauro grancuerno, triskelion de
+roca negra.
+(Trasgoide): varag.
+(Yugoloth): corruptor del destino, voor.
+Briarvex Brezvex
+Clockroach Cucautómata (fem.)
+Clockwork Mender Zurcidor mecánico
+Clockwork Mender Swarm Enjambre de zurcidores
+mecánicos
+Clockwork pony Poni mecánico
+Clockwork Stallion Garañón mecánico
+Clockwork Steed Corcel mecánico
+Concordant Killer Asesino concordante
+Corruptor of Fate Corruptor del destino (yugoloth)
+Corrupture Corruptor
+Craa'ghoran Craa'ghoran (gigante)
+Cyclonic Ravager Destructor ciclónico
+Deathdrinker Bebemuertes (demonio)
+Defacer Robarrostros
+Demonet Swarm Enjambre de demoncillos
+Demonhive Colmena demoníaca
+Demonbhive Attendant  Sirviente de la colmena demoníaca
+Demonhive Queen Reina de la colmena demoníaca
+dragonborn draconato
+Dreadful Lasher Azotador temible (yugoloth

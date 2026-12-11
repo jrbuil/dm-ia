@@ -1,0 +1,95 @@
+Melodía abrumadora (St): un virtuoso de 9?nivel o superior
+con al menos 19 rangos en Interpretar puede dominar a un
+humanoide al que haya fascinado previamente. Esta aptitud
+funciona como un conjuro de dominar persona con un nivel de
+lanzador igual al de clase del virtuoso. El objetivo tiene derechoaunTS de Voluntad (CD 10 + el nivel de clase de virtuoso
++ el modificador de Car del virtuoso) para negar el efecto.
+Una melodía abrumadora es una aptitud de encantamiento
+(compulsión) enajenadora y dependiente del idioma.
+Melodía reveladora (Sb): un virtuoso de 10%nivel con al menos
+20 rangos en Interpretar puede utilizar su actuación para revelar
+las cosas tal y como son. Todos los aliados a 300 menos que
+puedan verla y oírla quedan afectados como por un conjuro de
+visión verdadera con un nivel de lanzador igual al de su clase.
+Este efecto termina al finalizar la actuación del virtuoso.
+Conjuros diarios/conocidos: a partir del 2? nivel, un virtuoso obtiene nuevos conjuros diarios (y conjuros conocidos, de
+seraplicable)como si también hubiese adquirido un nivelen una
+clase lanzadora de conjuros arcanos a la que perteneciera antes
+deañadir la clase de prestigio. Sin embargo, no obtiene ningún
+otro de los beneficios que hubiese conseguido un personaje de
+aquella clase. Si tiene más de una de éstas antes de convertirse
+en virtuoso, debe decidir a cuál de ellas añade el nuevo nivel
+para determinar los conjuros diarios y los conocidos.
+Música de bardo: los niveles de virtuoso se apilan con los de
+bardo para calcular los usos diarios de las aptitudes de música de
+bardo (en caso de tener) y el valor del bonificador concedido por
+infundir valor (si el virtuoso la posee). Por ejemplo, un bardo de
+102 nivel/virtuoso de 4* nivel podría utilizar música de bardo
+14 veces al día, y su aptitud de infundir valor proporcionaría
+un bonificador de moral de +3 a las tiradas apropiadas.
+Un virtuoso también obtiene la aptitud música de bardo de
+fascinax, en caso de no tenerla ya. Puede utilizar su actuación
+para hacer que una o más criaturas queden fascinadas con él.
+Consulta el rasgo de clase bardo, pág. 29 del Manual del jugador.
+EJEMPLO DE VIRTUOSO
+Maestro flautista Tevaldo Mordani: gnomo Brd 7/Vrt 3; VD
+10; humanoide Pequeño; DG 10d6+30; pg 67; Inic+2; Vel 20, CA
+17, toque 13, desprevenido 15; Atq base +6; Pre +1; Atq +10 c/c
+(1d4/18-20, estoque fantasmal +1) 0 +10a distancia (1d4/3, arco corto
+con flecha de gran calidad); Atq compl +10/+5 c/c (1d4/18-20, estoque fantasmal +1) 0 +10/+5 a distancia (1d4/3, arco corto con flecha
+degran calidad); AE aptitudes sortilegas, conjuros; CE actuación
+de virtuoso 3/día (canción persuasiva, canción preservadora),
+conocimiento de bardo +10, música de bardo 10/día (contraoda,
+fascinar, infundir valor +2, inspirar gran aptitud, sugestión), rasgos
+de gnomo, visión en la penumbra; AL CB; TS Fort +6", Ref 8%,
+Habilidades y dotes: Artesanía (alquimia) +8, Averiguar
+intenciones +4, Concentración +11, Conócimiento de conjuros +4 (+6 descifrar conjuros en rollos de pergaminos)
+Diplomacia +13, Disfrazarse +8 (+10 caracterizado), Engañar
++9, Escuchar +6, Interpretar (baile) +7, Interpretar (canto) +12,
+Interpretar (instrumentos de viento) +17 (+19 con flauta de
+gran calidad), Intimidar +10, Piruetas +10, Saber (historia)
++6, Saber (local) +6, Usar objeto mágico +9; Desenvainado
+rápido, Finta mejorada, Pericia en combate, Sutileza con las
+armas.
+Idiomas: común, gnomo; elfo.
+Actuación de virtuoso (Sb): Tevaldo puede llevara cabo
+una actuación de virtuoso tres veces al día. Para más detalles
+consulta los rasgos de clase de virtuoso.
+Canción persuasiva (Ex): usa Interpretar en vez de Diplomacia
+para influenciar las actitudes de criaturas a 30' o menos.
+Canción preservadora (Sb): los aliados moribundos pasan
+automáticamente a estar estables mientras que los que está
+ya entre —1 y —9 puntos de golpe recuperan 1 pg.
+Aptitudes sortílegas: 1/día: hablar con los animales (sólo
+mamíferos que vivan en madriguera, duración 1 minuto),
+luces danzantes, prestidigitación, sonido fantasma (CD 14).
+Música de bardo: Tevaldo puede utilizar música de bardo
+10 veces al día. Consulta el rasgo de clase del bardo, pág. 29
+del Manual del jugador.
+Contraoda (Sb): usa música o poesía para contrarrestar
+efectos mágicos que dependan del sonido.
+Fascinar (St): usa música o poesía para hacer que una o más
+criaturas queden fascinadas con él.
+Infundir valor (Sb): usa música o poesía para fortalecer asus
+aliados frente al miedo y mejorar sus aptitudes de combate,
+Inspirar gran aptitud (Sb): usa música o poesía para ayudar
+a un aliado a tener éxito en una tarea.
+Sugestión (St): usa música o poesía para lanzar una sugestión
+(como el conjuro) sobre una criatura que previamente haya
+sido fascinada.
+Rasgos de gnomo: los gnomos tienen un bonificador
+racial de +1 a las tiradas de ataque contra kobolds y trasgoides
+y otro de +4 a la CA contra gigantes.
+*Los gnomos tienen un bonificador racial de +2 a los TS
+contra ilusiones.
+Conjuro de bardo conocidos (3/4/4/3;92mivel de lanzador):0:
+convocar instrumento, detectar magia, leer magia, luces danzantes,
+nana (CD 14), sonido fantasma (CD 14); 1:: alineamiento indetectable, hechizar persona (CD 15), retirada expeditiva, terribles
+carcajadas de Tasha (CD 15); 22: imagen múltiple, inmovilizar
+persona (CD 16), invisibilidad, silencio (CD 16); 3:: acelerar,
+confusión (CD 17), esperanza alentadora.
+Posesiones: camisote de mallas de mithril, estoque fantasmal
++1, arco corto con 16 flechas de gran calidad, capa de carisma
+42, sombrero de disfraz, varita de curar heridas ligeras (25 cargas),
+rollo de pergamino de gracia felina, flauta de gran calidad,
+muda de artista, 10 po.

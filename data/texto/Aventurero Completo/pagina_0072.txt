@@ -1,0 +1,92 @@
+Manifestar nublar mente de esta manera utiliza un gasto
+de puntos de poder reducido tal y como se describe anteriormente en la aptitud nublar mente.
+EJEMPLO DE MENTE SOMBRÍA
+Mysk: humana Per 1/Psi (vidente) 6/Msb 3; VD 10; huma-
+CA 15, toque 13, desprevenida 13; Atq base +5; Pre +4; Atqo
+Atq compl +6 c/c (1d4+1/19-20, daga); AE psiónica, ataque
+furtivo +2d6; CE encontrar trampas; AL N; TS Fort +4, Ref
+Habilidades y dotes: Abrir cerraduras +14, Avistar +4, Buscar
++13, Conocimiento de psiónica +19, Engañar +3, Equilibrio
++4, Escapismo +6, Esconderse +7, Inutilizar mecanismo +16,
+Juego de manos +6, Moverse sigilosamente +7, Piruetas +12,
+Reunir información +5, Saber (local) +11, Saber (los Planos) +8,
+Saber (psiónica) +13 y Supervivencia +0 (+2 siguiendo rastros o
+en otros planos); Distracción mejoradaf, Fuerza de voluntad”,
+Iniciativa mejorada, Mente sobre cuerpo”, Poder penetrante”,
+Poderes penetrantes mayores”, Voluntad de hierro.
+*Dote descrita en el Manual de psiónica expandido.
+*Nueva dote descrita en página 106.
+Idiomas: común; dracónico, elfo, enano, orco.
+Poderes psiónicos conocidos (72 puntos de poder; 82 nivel de
+manifestador): 1. disonancia del destino, empujón mental (CD
+15), ocultar el pensamiento, precognición, toque de disipación; 22:
+capullo de ocultación, insinuación al Ello (CD 16), leer pensamientos (CD 16), leer un objeto, nublar mente (CD 16), ráfaga
+conmocionante; 35: ajuste corporal, barrera mental, explosión de
+energía, trampa mental; 4%: borrado mental (CD 18), libertad de
+movimientos psiónica, ver el aura, visión remota (CD 18).
+Ataque furtivo (Ex): Mysk inflige 2d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30” o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+no son vulnerables a éste. Mysk puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Encontrar trampas (Ex): Mysk puede encontrar, desarmar
+o desactivar trampas con una CD de 200 superior. Puede utilizar la habilidad de Buscar para localizar trampas mágicas y la
+de Inutilizar mecanismo para desactivarlas(CD de 25 +el nivel
+del conjuro utilizado para crearlas). Sisu resultado en Tnutilizar
+mecanismo supera en 10 o más la CD de la trampa, descubre
+cómo desactivarla sin tener que dispararla o desarmarla.
+Posesiones: brazales de armadura +2, anillo de protección +1,
+diadema del intelecto +2, capa de resistencia +1, 2 pociones de curar
+heridas moderadas, poción de gracia felina, daga, 100 po.
+En enano, la palabra ollan significa profesor. La educa
+considera un deber sagrado para los enanos, y con frecuencia
+se acude a aquellos a los que se estima entendidos en historia
+y leyendas de su pueblo (y poseedores de un sentido común
+superior al de la media) para que acepten el respetado papel
+de profesor en la comunidad. Mientras que otras culturas
+posiblemente consideren esto un trabajo para muchachas
+jóvenes o ancianos, los enanos ven a un ollam como protector
+de su preciada cultura. Ningún miembro de la comunidad
+1 a la ligera.
+enana se toma esa posi
+Aun ollam se le concede una posición especial dentro dela
+jerarquía del templo: Moradin le otorga conjuros que no sólole
+permiten ahondar en los secretos del Universo sino también
+sanar y cuidar de aquellos asu cargo. Aunque la mayoría de ellos
+sonclérigoso bardos, individuos pertenecientes a otras clasesson
+también bienvenidos, siempre y cuando posean el conocimiento
+necesario para enseñar de manera adecuada a los niños.
+De igual manera, los PNJs ollam con toda probabilidad
+disfrutaran de una posición cómoda en el corazón de ha
+comunidad enana, transmitiendo el saber acumulado por sus
+gentes o vagando por el mundo, compartiendo su conocimiento
+con enanos y no enanos porigual. Si cualquier cosa sucedeen
+una ciudad enana, puedes contar con que los ollam serán los
+primeros en saber algo al respecto. Están extraordinariamente
+bien relacionados con cada uno de los clanes y estratos de la
+sociedad enana.
+Adaptación: una de las funciones de la clase de prestigio
+ollam es la de proporcionar algunas aptitudes semejantes alas
+delos bardos a aquellos que no lo son, aunque sin concederles
+tantas que lleguen a eclipsar a éstos. En otras circunstancias
+es fácil imaginar ollam para otras razas y culturas.
+Dado de golpe: d8.
+PRERREQUISITOS
+Para poder convertirse en ollam, un personaje ha de reunit
+las siguientes características:
+Raza: enano.
+Alineamiento: legal bueno.
+Habilidades: Interpretar (oratoria) 5 rangos, Saber (cual
+quier otro) 10 rangos, Saber (historia) 10 rangos.
+HABILIDADES DE CLASE
+Las habilidades de clase del ollam (y lacaracterística clave de cade
+una) son Artesanía (Ing), Averiguar intenciones (Sab), Busca
+(Ing), Concentración (Con), Conoc. de conjuros (Ing), Descifta
+escritura (Ino) Diplomacia (Car), Escuchar (Sab), Hablar un
+idioma (n/a), Interpretar (Car), Reunir información (Car), Sabe
+(todos, escogidos individualmente) (Ino) y Sanar (Sab).
+Puntos de habilidad en cada nivel: 6 + modif. de Int

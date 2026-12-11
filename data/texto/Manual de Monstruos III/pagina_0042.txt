@@ -1,0 +1,104 @@
+CRIATURA DEFORMADA
+Las criaturas deformadas mágicamente han sido corrompidas
+por una magia poderosa. Hace mucho tiempo, lanzadores de conjuros poderosos introdujeron magia en los cuerpos de muchas
+criaturas, buscando hacerlas más fuertes, más resistentes y más
+dóciles. La magia utilizada durante este proceso cambió la naturaleza de las criaturas afectadas. Estos cambios fueron irreversibles y persistieron cuando las criaturas maduraron y produjeron
+su propia descendencia. El proceso fue parcialmente un éxito y
+de hecho, las criaturas crecieron más fuertes y más rápidas que
+las criaturas normales de su especie. Sin embargo, las criaturas
+finalmente fueron indomesticables y parecían más astutas y
+rápidas de pensamiento que otras de su mismo tipo. Además, las
+criaturas obtuvieron una aptitud mental extraña, reaccionando
+ante muchas situaciones de manera inusual pero astuta.
+EJEMPLO DE CRIATURA DEFORMADA
+MAGICAMENTE
+Este ejemplo utiliza un ettin como criatura base.
+Ettin deformado mágicamente
+Aberración Grande (gigante agrandado)
+Iniciativa: +4
+Velocidad: 30' con armadura de pieles (6 casillas), velocidad
+base 40'
+desprevenido 21
+Ataque base/Presa: +7/+19
+Ataque: maza de armas +14 c/c (2d6+8) o jabalina +6 a distancia
+Ataque completo: 2 mazas de armas +14/+9 c/c (2d6+8) o 2
+jabalinas +6 a distancia (1d8+8)
+Frente/Alcance: 10/10'
+Ataques especiales: —
+Cualidades especiales: absorción de conjuros, lucha con dos
+armas superior, RC 21, visión en la oscuridad 60'
+Tiros de salvación: Fort +11, Ref +3, Vol +5
+Características: Fue 27, Des 10, Con 19, Int 10, Sab 10, Car 11
+Habilidades: Avistar +13, Buscar +6, Escuchar +13
+Dotes: Alerta, Ataque poderoso, Iniciativa mejorada, Voluntad
+de hierro
+Entorno: colinas frías
+Organización: solitario, banda (2-4), comitiva (1-2 más 1-2 osos
+pardos), partida (3-5 más 1-2 osos pardos) o colonia (3-5 más
+1-2 osos pardos y 7-12 orcos o 9-16 trasgos)
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: normalmente caótico maligno
+Avance: según clase de personaje
+Ajuste de nivel: +8
+Este corpulento gigante tiene dos cabezas, cada rostro deformado
+y retorcido por alguna fuerza extraña. Sus cabezas tienen unos
+horribles rasgos porcinos, pero la extraña distorsión hace que la
+criatura sea desconcertante de contemplar. Las mandíbulas de la
+criatura, tan grandes como palas, tienen unos caninos inferiores
+sobresalientes similares a los colmillos de un jabalí. La piel de la
+criatura está cubierta con trozos de escamas y sus miembros parecen retorcidos y deformados como sus rostros. Estas deformaciones
+le confieren a la criatura un aspecto encorvado, aunque se sigue
+moviendo con una aparente agilidad y una fuerza obvia.
+Un ettin deformado mágicamente tiene el temperamento
+despiadado e imprevisible de un ettin ordinario combinado
+con el aspecto deformado común a todas las criaturas deformadas mágicamente. Sus dos cabezas hacen que la criatura sea
+excepcionalmente vigilante y este siempre alerta. Aquellos los
+suficientemente fuertes y cuidadosos como para controlar a
+una criatura de este tipo se dan cuenta de que son excelentes
+guardianes o vigías.
+Al igual que los ettin normales, un ettin deformado mágicamente nunca se baña si eso puede ayudarle, haciendo que la
+criatura quede tan sucia y mugrienta que su piel parece de grueso
+cuero gris. Un ettin deformado por la magia adulto mide unos
+11 de altura, pero suele andar tan agachado y encorvado que,
+totalmente erguido, puede medir uno o dos pies más de altura. Un
+ejemplar típico pesa 5.200 lb. o más y puede vivir hasta 125 años.
+Un ettin deformado mágicamente habla común y gigante.
+Los ettin deformados mágicamente también hablan un dialecto
+de orco y trasgo y normalmente pueden comunicar sus deseos a
+quienes hablen esos idiomas.
+COMBATE
+Los ettin deformados mágicamente son luchadores peligrosos y
+astutos. Prefieren tender una emboscada a sus víctimas en lugar
+de cargar directamente contra ellas, pero una vez que la lucha ha
+comenzado, el ettin deformado mágicamente lucha ferozmente
+hasta que todos sus enemigos están muertos. Cuando puede,
+un ettin deformado mágicamente se acerca a los lanzadores de
+conjuros, intentando obligarles a lanzar conjuros para poder
+absorber su energía mágica.
+Cuando absorbe energía mágica, normalmente la utiliza primero
+para incrementar su Constitución, luego su Fuerza y finalmente
+obtiene puntos de golpe del resto de energía mágica que absorba. Si
+esta presionado y tiene la suerte de poder absorber energía mágica,
+utilizará esta para incrementar su velocidad base y huir.
+Absorción de conjuros (Sb): siempre cuando un conjuro no
+penetre la RC del ettin deformado mágicamente, la criatura gana
+los beneficios siguientes, escogidos en el momento en el que el
+efecto del conjuro es resuelto.
+Poder: el ettin deformado mágicamente gana un bonificador de
+mejora +4 a la Fuerza durante 1 minuto.
+Agilidad: el ettin deformado mágicamente gana un bonificador
+de mejora +4 a la Destreza durante 1 minuto.
+Resistencia: el ettin deformado mágicamente gana un bonificador de mejora +4 a la Constitución durante 1 minuto.
+Vida: el ettin deformado mágicamente gana puntos de golpe
+temporales igual a 5 x el nivel del conjuro fallado.
+Velocidad: la velocidad base del ettin deformado mágicamente
+se incrementa en un número de pies igual a 5 x el nivel del conjuro fallado.
+Resistencia: el ettin deformado mágicamente gana RE 10 a un
+tipo de energía (ácido, frío, electricidad, fuego o sonido).
+Lucha con dos armas superior (Ex):un ettin deformado
+mágicamente lucha con una maza de armas o una jabalina en
+cada mano. Debido a que cada una de sus dos cabezas controla
+un arma, un ettin deformado mágicamente no recibe penalizaciones al ataque o al daño cuando lucha con dos armas.
+Habilidades: las dos cabezas de un ettin deformado mágicamente le proporcionan un bonificador racial +2 a las pruebas de
+Avistar, Buscar y Escuchar.

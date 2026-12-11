@@ -1,0 +1,97 @@
+LASOCIEDAD DE LOS KÓBOLDS
+Porregla general, los kóbolds viven en sitios oscuros: lugares subterráneos y bosques profundos. Son buenos mineros y, a menudo, viven en minas desarrolladas
+porellos. Una tribu kóbold envía partidas de guerra que patrullan en un radio de 10
+millas desde su guarida, atacandoa toda criatura inteligente que entre en su territo-
+¡rio. Suelen matar a los prisioneros para comérselos, as aveces, venden a algunos
+¡de.ellos como esclavos. Sus desagradables hábitos y la desconfianza que sienten
+¿haciala mayoría de seres les han servido para granjearse numerosos enemigos.
+Una guarida de estas criaturas tiene un niño no combatiente y un hueyo
+¡porcada diez adultos. Su deidad tutelar es Kurtulmak, que desprecia a toda
+¡criatura viva que no sea kóbold.
+PERSONAJES KÓBOLDS
+Los personajes kóbold poseen los rasgos raciales siguientes.
+— 4 Fuerza, +2 Destreza, -2 Constitución.
+—Tamaño Pequeño: obtienen un bonificador de tamaño de +1 ala CA y
+¿lastiradas de ataque, y un bonificador de tamaño de +4a las pruebas de Escon-
+¡derse, un penalizador de —4 a las pruebas de presa, y sólo pueden levantar y
+¡transportar tres cuartas partes del peso que las criaturas Medianas.
+— La velocidad táctica terrestre de un kóbold es de 30".
+— Visión en la oscuridad hasta 60".
+— Habilidades raciales: un personaje kóbold posee un bonificador racial de +2
+alas pruebas de Artesanía (fabricación de trampas), Buscar y Oficio (minero).
+— Dotes raciales: un kóbold obtiene dotes según su clase de personaje.
+— Bonificador de armadura natural de +1.
+- — Cualidades especiales (ver más arriba): sensibilidad a la luz.
+— Idiomas automáticos: dracónico. Idiomas adicionales: común, infracomún.
+— Clase predilecta: hechicero.
+— Ajuste de nivel: +0.
+ME — REN (
+¡Bestia mágica Gargantuesca (acuático)
+Iniciativa: +4
+Velocidad: Nd 20 (4 casillas)
+CA: 20 (+4 tamaño, +14 natural), toque 6, desprevenido 20
+Ataque base/Presa: +20/+44
+Ataque completo: 2 tentáculos +28 c/c (2d8+12/19-20) y 6 brazos +23
+Espacio/Alcance: 20/15 (60' con tentáculo, 30' con brazo)
+Ataques especiales: agarrón mejorado, constreñir 2d8+12 o 1d6+6
+Cualidades especiales: aptitudes sortílegas, nube de tinta, propulsión,
+visión en la oscuridad hasta 60', visión
+en la penumbra
+_Salvaciones: Fort +21, Ref +12,
+¡Características: Fue 34,
+Habilidades: Averiguar intenciones +17, Avistar +30, Buscar +30,
+Concentración +21, Diplomacia +7, Esconderse +0, Escuchar +30,
+Intimidar +16, Nadar +20, Saber (geografía) +17, Saber (naturaleza)
++16, Supervivencia +5 (+7 a seguir rastros), Usar objeto mágico +16
+Dotes: Alerta, Crítico mejorado (tentáculo), Derribo mejorado,
+Iniciativa mejorada, Lucha a ciegas, Pericia, Voluntad de hierro
+Entorno: acuático templado
+Organización: solitario
+Valor de desafío: 12
+Tesoro: triple estándar
+Alineamiento: neutral maligno (siempre)
+Avance: 21-32 DG (Gargantuesco); 33-60 DG (Colosal)
+Ajuste de nivel: -
+Esta criatura tiene la apariencia de un calamar gigantesco, con un cuerpo estilizado, dos ojos que miran fijamente y una masa de tentáculos. Su cuerpo mide
+aproximadamente 30' de largo y está protegido por capas de grueso músculo.
+Agresivos, crueles y enormemente inteligentes, los kraken gobiernan
+regiones enteras bajo el mar. Aunque estas criaturas gigantescas rara vez
+son vistas en la superficie, las leyendas hablan de barcos hundidos e islas
+que quedan sin rastro de vida a causa de estos monstruos.
+Los kraken instalan sus guaridas miles de pies por debajo de la superficie del océano. Con frecuencia, habitan en enormes complejos de cavernas que incluyen secciones llenas de aire respirable, donde encarcelan y
+crían a esclavos humanoides para que los sirvan y alimenten.
+Seis de sus tentáculos son brazos más cortos, de unos 30' de largo; los
+dos restantes miden cerca de 60' de largo y están cubiertos de peligrosas
+púas. Su boca, parecido a un pico, se encuentra donde los tentáculos se
+unen con la parte inferior de su cuerpo.
+Los kraken hablan común y acuano.
+¿OMBATE
+Los kraken golpean a sus oponentes con sus tentáculos armados con púas y,
+después, los agarran y aplastan con sus brazos o los arrastran al interior de sus
+enormes fauces. Un oponente puede efectuar intentos de Romper arma contra
+los tentáculos o brazos de un kraken como si fueran armas. Los tentáculos de
+un kraken tienen 20 puntos de golpe y sus brazos tienen 10. Si un kraken está
+apresando a un objetivo
+con el tentáculo o
+brazo que
+está siendo
+atacado en ese
+momento, por regla
+general utilizará otro apéndice para efectuar un ataque
+de oportunidad contra el oponente
+que realiza el intento de Romper arma. Cuando se
+corta uno de los tentáculos de un kraken, se le inflige una
+cantidad de daño igual a la mitad de los puntos normales totales
+de esa extremidad perdida. La mayoría de las veces, un kraken se
+retirará del combate si pierde ambos tentáculos o tres de sus brazos.
+Los apéndices cortados de la criatura volverán a crecer en 1d10+10 días.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el kraken debe
+acertar con un ataque de tentáculo o brazo a un oponente de cualquier
+tamaño. Entonces puede intentar efectuar una presa como acción gratuita
+sin provocar un ataque de oportunidad. Si tiene éxito en la prueba de presa
+resultante inmovilizará a su oponente y podrá constreñir.
+Aptitudes sortílegas: 1 al día: controlar el clima, controlar los vientos, dominar
+animal (CD 18) y resistir energía. Estas aptitudes
+son como los conjuros lanzados por un lanza- SARDINA
+dor de 9? nivel La CD de la salvación utiliza el
+bonificador de Carisma.

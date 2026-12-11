@@ -1,0 +1,105 @@
+devorarla, destruye el cuerpo de la víctima e impide todo intento de revivirla
+o resucitarla que requiera disponer de parte del cadáver. Hay un 50% de
+posibilidades de que un conjuro de deseo, milagro o resurrección verdadera pueda
+devolver la vida a una víctima devorada.
+Un can trasguero avanza en DG consumiendo los cadáveres de esta
+manera. Por cada tres cuerpos aptos que la criatura devore, obtendrá 1 DG,
+y su Fuerza, Constitución y armadura natural aumentarán en +1. Su bonificador de ataque y sus salvaciones aumentarán como es normal para un
+ajeno de sus DG, y obtendrá los puntos de habilidades, dotes, e incrementos de puntuaciones de característica que le correspondan normalmente.
+El can trasguero solamente avanza consumiendo los cadáveres de criaturas
+cuya cantidad de DG o niveles sean iguales o mayores que su propio total en ese
+instante. Un can trasguero que alcance los 9 DG.mediante la aptitud de Devorar
+se convertirá de forma inmediata al completar el acto en un can trasguero mayor.
+Pasar sin dejar rastro (Ex): un can trasguero en forma de lobo puede
+utilizar pasar sin dejar rastro (igual que el conjuro) como acción gratuita.
+Habilidades: “un can trasguero en forma de lobo obtiene un bonificador de circunstancia de +4 a las pruebas de Esconderse.
+CAN TRASGUERO MAYOR
+Un can trasguero que alcance los 9 DG mediante la aptitud de devorar se
+convertirá en un can trasguero mayor. Estos monstruos pueden cambiar de
+forma adoptando la de una criatura trasgoide de tamaño Grande (sobre los 8'
+de alto y 400 lb. de peso) o la de un lobo terrible. En su forma trasgoide, un
+can trasguero mayor no puede utilizar sus armas naturales, pero puede llevar
+armadura y utilizar armas. En forma de lobo, un can trasguero mayor pierde
+sus ataques de garra pero conserva su ataque de mordisco.
+Un can trasguero mayor puede alcanzar un máximo de 18 DG
+mediante la aptitud de devorar,
+Aptitudes sortílegas: además de las aptitudes sortílegas que poseen
+todos los canes trasgueros, uno mayor obtiene las siguientes. A voluntad:
+esfera de invisibilidad; 1/día: agrandar persona en grupo, fuerza de toro en grupo. El
+nivel de lanzador es igual a los DG del can trasguero, La CD de la salvación
+utiliza el bonificador de Carisma.
+Combate
+Algunas veces, el can trasguero
+mayor utiliza un arma mágica
+a dos manos en combate en
+lugar de sus garras, lo que le
+proporciona ataques múltiples
+(bonificador de ataque +13/+8).
+También puede realizar un
+ataque de mordisco (bonificador
+de ataque +8) cada asalto. La
+CD de la salvación contra las
+aptitudes sortílegas del can
+trasguero mayor es de 14 + el
+nivel del
+conjuro.
+Carroñero
+reptante
+_—— CARROÑERO REPTANTE
+Aberración Grande
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Tr 15
+CA: 17 (A tamaño, +2 Des, +6 natural), toque 11, desprevenido 15 ¿
+Ataque base/Presa: +2/+8 4
+Ataque: tentáculo +3 c/c (parálisis)
+Ataque completo: 8 tentáculos +3 c/c (parálisis) y mordisco -2 c/c
+Espacio/Alcance: 10'/5'
+Ataques especiales: parálisis
+Cualidades especiales: olfato, visión en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +3, Vol +5
+Características: Fue 14, Des 15, Con 14, Int 1, Sab 15, Car 6
+Habilidades: Avistar +6, Escuchar +6, Trepar +12
+Dotes: Alerta*, Rastrear, Reflejos de combate j
+Entorno: subterráneo | ¿
+Organización: solitario, pareja o agrupamiento (3-5)
+Valor de desafío: 4
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 4-6 DG (Grande); 7-9 DG (Enorme)
+Ajuste de nivel: —
+El hedor a carne putrefacta rodea a esta criatura de muchas patas con un!
+cuerpo segmentado de 10' de largo. Ocho tentáculos que no paran de retorcerse | ¿
+emergen de su cabeza, saliendo directamente de debajo de sus mandíbulas que.
+ho paran de chasquear y de sus fauces cuajadas de dientes.
+Los carroñeros reptantes son carroñeros subterráneos agresivos, muy.
+temidos por sus ataques de paralización. Exploran sus territorios subte-.
+rráneos en busca de carne muerta y putrefacta, pero no vacilan en atacar y
+matar a criaturas vivas.
+Cada uno de los tentáculos del carroñero reptante mide unos 2' de
+largo y segrega una sustancia paralizante pegajosa. Como muchos otros
+monstruos híbridos, el carroñero reptante bien podría ser el resultado de
+experimentos arcanos. Un carroñero reptante pesa unas 500 lb.
+COMBATE
+Los carroñeros reptantes utilizan sus sentidos de la vista y el olfato para
+detectar cadáveres y presas potenciales. Cuando atacan, intentan paralizar
+ala víctima arremetiendo con todos sus tentáculos, que no infligen ningún
+otro daño. A continuación, la criatura mata a la víctima paralizada con su
+mordisco y devora su carne. Los carroñeros no luchan en grupo, pero cada
+uno paraliza a tantos oponentes como puede. La poco inteligente criatura
+seguirá atacando mientras queden oponentes moviéndose.
+Parálisis (Ex): aquellos que hayan sido golpeados por el ataque tentacular de un carroñero reptante deberán tener éxito en una salvación de
+Fortaleza (CD 13) o quedarán paralizados durante 2d4 asaltos. La CD de la
+salvación utiliza el bonificador de Constitución.
+Habilidades: los carroñeros reptantes poseen un bonificador racial de
++8 a las pruebas de Trepar y siempre pueden elegir 10 en tales pruebas,
+incluso si están apresurados o amenazados.
+o  CAVADORMS
+Aberración Enorme
+Iniciativa: +5
+Velocidad: 30' (6 casillas), Ec 10'
+CA: 24 (2 tamaño, +1 Des, +15 natural), toque 9, desprevenido 23
+Ataque base/Presa: +11/+27
+Ataque: golpetazo +17 c/c (1d6+8 más 2d6 ácido)
+Ataque completo: 2 golpetazos +17 c/c (1d6+8 más 2d6 ácido)
+Espacio/Alcance: 15/10

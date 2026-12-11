@@ -1,0 +1,76 @@
+Cucautómala
+lista de órdenes sencillas. Las instrucciones programables
+incluyen aquellas que dependan de la visión u oído de la criatura, y bajo ningún concepto podrán basarse en el raciocinio
+independiente del autómata. Ninguna podrá superar las 25
+palabras de largo.
+Entorno: aunque las cucautómatas se pueden hallar en cualquier lugar, fueron construidas en primera instancia por generales
+extraplanarios que deseaban limpiar los campos de batalla arrebatados a sus eternos enemigos.
+Características físicas típicas: una cucautómata mide 4' de
+largo y 1,5 de ancho. Ocho delgaduchas patas metálicas la mantienen a 1 del suelo, además de estar equipadas con pequeños garfios
+que le permiten excavar el suelo o trepar por las paredes. Por todo
+su cuerpo se pueden ver pequeños ojos de cristal, dispuestos al
+azar. Emite un ronroneo constante, como el de un ventilador
+a toda potencia. La mayoría de cucautómatas está fabricada en
+bronce o latón, aunque se sabe de la existencia de algunos especímenes de hierro o incluso acero.
+El caparazón de una cucautómata cuenta con una pequeña
+depresión circular, rodeada y cubierta por runas de pequeño
+tamaño.
+Alineamiento: como autómatas sin mente, las cucautómatas
+siempre son neutrales.
+TESORO TÍPICO
+Las cucautómatas no llevan ni almacenan tesoro de ningún tipo.
+No obstante, el amuleto de mando de una de ellas tiene un valor
+aproximado de 2.150 po.
+PARA LOS PERSONAJES
+JUGADORES
+Una cucautómata está fabricada con planchas de
+metal que protegen los delicados engranajes y
+mecanismos de suinterior, con un valor total
+de 75 po. Construir el cuerpo requiere
+una prueba de Artesanía (trabajos en
+metal) contra CD 14.
+Se pueden crear cucautómatas con más de 1 DG,
+“E — pero cada DG adicional
+suma 2.000 po al coste de
+creación.
+Este coste también incluye los
+materiales para
+el amuleto de
+mando ligado a
+la cucautómata,
+El amuleto no
+es ningún tipo
+de llave mecánica, sino que
+forma parte de
+la criatura. No
+es posible reconstruir un amuleto
+destruido, ni obviar
+su función y programar
+a la cucautómata sin él.
+NL 4; Fabricar constructo, cuchichear mensaje, flecha ácida de Melf,
+ojo arcano; Precio 2.150 po; Coste 1.075 po + 80 PX.
+LAS CUCAUTÓMATAS EN EBERRON
+Se cree que estas criaturas fueron desarrolladas a la vez que los
+forjados, quizá para actuar como ayudantes suyos. Aún existen
+muchas en las tierras Enlutadas, y algunos forjados las tienen
+como mascotas.
+Algunos artífices pueden crearlas como homúnculos (Magic of
+Eberron [NdT: inédito en castellano)). Un homúnculo cucautómata
+requiere como ingrediente adicional una pinta de sangre de su
+creador. Posee Inteligencia 10, la dote Sutileza con las armas (lo
+que aumenta su bonificador de ataque en cuerpo a cuerpo a +4) y
+un bonificador +4 a sus pruebas de Avistar. No requiere amuleto
+de mando.
+LAS CUCAUTÓMATAS EN FAERÚN
+Las cucautómatas hicieron su primera aparición en Lantan,
+como productos de los fabricantes de maravillas de Gond.
+Pronto se extendieron las historias sobre su utilidad, por lo
+que ahora se pueden hallar por casi toda la costa de la Espada.
+Muchas son compradas por mercaderes acaudalados, pero algunas fueron transportadas sin querer hasta las tierras centrales en
+las bodegas de algunos barcos. Algunas historias cuentan que
+un grupo de exploradores liberó una horda de estas criaturas
+en las junglas de Khult, con la esperanza de que abriesen un
+camino hasta una ruina recién descubierta. El experimento
+fue un fiasco, y ahora las cucautómatas vagan por la región
+devorando viejos desechos y tesoros de valor incalculable con
+igual deleite.

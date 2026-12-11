@@ -1,0 +1,113 @@
+la situación de cualquier cosa que esté en contacto con el suelo. Las criaturas
+acuáticas que posean sentido de la vibración también podrán detectar la localización de las criaturas que se muevan por el agua. El alcance de esta aptitud
+estará especificado en el texto descriptivo de la criatura.
+Subtipo acuático: estas criaturas siempre poseen velocidad natatoria y por
+¿ello pueden moverse en el agua sin tener que hacer pruebas de Nadar. Una
+' criatura acuática puede respirar bajo el agua. No puede respirar aire salyo que
+¡posea la cualidad especial de anfibio.
+Subtipo agua: habitualmente este subtipo es utilizado por ajenos y ele-
+¿mentales con una conexión con el plano Elemental del agua. Las criaturas con
+el subtipo agua siempre poseen una velocidad natatoria y pueden moverse
+en el agua sin realizar pruebas de Nadar. Una criatura de este subtipo puede
+respirar bajo el agua y por lo general también puede respirar aire.
+Subtipo agrandado: una criatura recibe este subtipo en cualquier momento
+en que suceda alguna cosa que cambie su tamaño original. Algunas criaturas
+(aquellas con una plantilla heredada) han nacido con este subtipo, otras lo
+'obtienen cuando reciben una plantilla adquirida. El subtipo agrandado siempre
+va emparejado con el tipo original de la criatura. Por ejemplo, el cuervo familiar
+de un hechicero es una bestia mágica (animal agrandado). Por regla general,
+una criatura con el subtipo agrandado posee los rasgos de su tipo actual, pero
+los aspectos de su tipo original. Por ejemplo, el cuervo familiar de un hechicero
+posee los aspectos de un animal y los rasgos de una bestia mágica.
+Subtipo aire: habitualmente este subtipo es utilizado por ajenos y elementales con una conexión con el plano Elemental del aire. Las criaturas del
+subtipo aire siempre tienen una velocidad de vuelo y por regla general poseen
+maniobrabilidad perfecta (consulta el punto Modalidades de movimiento en
+la página 308).
+Subtipo ángel: los ángeles son una raza de celestiales, o ajenos buenos,
+originarios de los planos Exteriores de alineamiento bueno. En la cosmología
+del D8zD, esos planos son los siete montes de Celestia, los paraísos gemelos de
+Bitopía, los claros boscosos de Arbórea, los campos benditos del Elíseo, y las
+Tierras salvajes de las bestias.
+Rasgos: un ángel posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+—- Aura protectora (Sb)esta aptitud proporciona un bonificador de desvío
++4 a la CA y un bonificador de resistencia +4 a los TS a cualquiera que esté
+hasta a 20' del ángel, contra los ataques realizados o efectos creados por criaturas malignas. Por lo demás, esto actúa como un círculo mágico contra el mal con
+el doble de potencia y un globo menor de invulnerabilidad, ambos de 20 de radio
+lanzados por un hechicero de nivel equivalente a los DG del ángel. El aura
+puede ser disipada, pero el ángel podrá volver a crearla durante su siguiente
+turno como acción gratuita (los beneficios defensivos del círculo no están
+incluidos en el bloque de estadísticas del ángel).
+— Bonificador racial +4 a las salvaciones contra venenos.
+— Don de lenguas (Sb): todos los ángeles pueden hablar con cualquier
+criatura que tenga un idioma como si usaran el conjuro don de lenguas (nivel de
+lanzador equivalente a los DG del ángel). Esta aptitud siempre está activa.
+— Inmunidad al ácido, al frío y a la petrificación.
+— Resistencia a la electricidad 10 y al fuego 10.
+— Visión en la oscuridad hasta a 60 y visión en la penumbra.
+Subtipo arconte: los arcontes son una raza de celestiales, o ajenos buenos,
+originarios de los siete montes de Celestia.
+Rasgos: un arconte posee los rasgos siguientes (salyo que se indique lo contrario en la ficha de una criatura).
+— Aura amenazadora (Sh): un aura de justicia rodea a los arcontes que combaten o se enfurecen. Toda criatura hostil en un radio de 20' del arconte debe
+tener éxito en una salvación de Voluntad para resistirse a este efecto. La CD de
+la salvación varía con cada tipo de arconte, utiliza el bonificador de Carisma e
+incluye un bonificador racial de +2. Quienes fallen sufrirán un penalizador
+—2 en los ataques, la CA y los TS durante 24 horas o hasta que logren golpear
+con éxito al arconte que genere el aura. Toda criatura que resista el efecto o
+lo rompa no volverá a resultar afectada durante 24 horas por el aura de ese
+arconte,
+— Bonificador racial +4 a las salvaciones contra venenos.
+— Círculo mágico contra el mal (Sb): los arcontes siempre están rodeados
+por un efecto de círculo mágico contra el mal, idéntico al conjuro del mismo
+nombre lanzado por un hechicero de nivel equivalente a los DG del arconte
+(los beneficios defensivos del círculo no están incluidos en el bloque de estadísticas del arconte).
+— Don de lenguas (Sb): todos los arcontes pueden hablar con cualquier
+criatura que tenga un idioma como si usaran el conjuro don de lenguas lanzado
+por un lanzador de 14? nivel. Esta aptitud siempre está activa.
+— Inmunidad a la electricidad y la petrificación.
+—Teleportar(Sb): losarcontes pueden teleportarse sin error a voluntad (como
+el conjuro lanzado por un hechicero de 14 nivel), exceptuando que la criatura
+sólo puede transportarse a sí misma junto a 50 lb. de objetos como máximo.
+—- Visión en la oscuridad hasta a 60 y visión en la penumbra.
+Subtipo baatezu: muchos diablos pertenecen a la raza de ajenos malignos
+conocida como los baatezu.
+Rasgos: un baatezu posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+- Convocar (St): los baatezu poseen la aptitud de convocara otros de su raza
+(la posibilidad de éxito y tipo de los baatezu convocados figuran en la descripción de cada monstruo).
+—- Inmunidad al fuego y al veneno.
+— Resistencia al ácido 10 y al frío 10.
+—Telepatía.
+—- Ver en la oscuridad (Sb): todos los baatezu pueden ver perfectamente en
+cualquier tipo de oscuridad, incluyendo la creada por los conjuros de oscuridad
+profunda.
+Subtipo bueno: por lo general este subtipo se aplica solamente alos ajenos
+originarios de los planos Exteriores de alineamiento bueno. La mayoría de las
+criaturas que tienen este subtipo también tienen alineamientos buenos; sin
+embargo, si su alineamiento cambiase a pesar de todo mantendrían el subtipo.
+Cualquier efecto que dependa del alineamiento afectará a una criatura de este
+subtipo como si fuera de alineamiento bueno, sin que importe el alineamiento
+que tenga verdaderamente. La criatura también sufrirá los efectos conforme
+a su alineamiento verdadero. Una criatura con el subtipo 'bueno' supera la
+reducción del daño como si sus armas naturales y cualquier arma que utilice
+tuviera alineamiento bueno (consulta Reducción del daño, anteriormente).
+Subtipo cambiaformas: un cambiaformas posee la aptitud sobrenatural
+de asumir una o más formas alternativas. Gran cantidad de efectos mágicos
+permitan alguna clase de cambio de forma, y no toda criatura que puede cambiar de forma posee el subtipo cambiaformas..
+Rasgos: un cambiaformas posee los rasgos siguientes (salvo que se indique lo
+contrario en la ficha de una criatura).
+—- Competencia con sus armas naturales, con todas las armas sencillas, así
+como con cualquier arma que se mencione en su ficha.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o
+pesada) que se describe que lleve, así como todos los tipos más ligeros. Los
+cambiaformas que no se indique que lleven armadura no son competentes
+con ninguna de ellas. Si son competentes con cualquier tipo de armadura
+también lo son con escudos.
+Subtipo caótico: por regla general es un subtipo que solamente se aplica
+a los ajenos originarios de los planos Exteriores de alineamiento caótico. La
+mayoría de las criaturas que tienen este subtipo también tienen alineamientos
+caóticos; sin embargo, si su alineamiento cambiase a pesar de todo mantendrían el subtipo. Cualquier efecto que dependa del alineamiento afectará auna
+criatura de este subtipo como si fuera de alineamiento caótico, sin que importe
+el alineamiento que tenga verdaderamente. La criatura también sufrirá los
+efectos conforme a su alineamiento verdadero. Una criatura con el subtipo
+caótico supera la reducción del daño como si sus armas naturales y cualquier
+arma que utilice tuviera alineamiento caótico (consulta Reducción del daño,
+anteriormente).

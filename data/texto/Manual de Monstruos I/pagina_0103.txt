@@ -1,0 +1,109 @@
+Un elemental de agua puede suponer una grave amenaza para cualquier
+embarcación que se cruce en su camino. La criatura podrá hacer zozobrar fácilmente a las más pequeñas (5' de eslora por DG del elemental) y detener barcos
+de mayor tamaño (10 de eslora por DG). Incluso las embarcaciones grandes (20'
+de eslora por DG) pueden ser ralentizadas hasta la mitad de su velocidad.
+Vorágine (Sb): el elemental de agua puede transformarse en un remolino
+una vez cada 10 minutos, siempre y cuando esté bajo el agua, y permanecer en
+esa forma hasta 1 asalto por cada 2 DG que posea. En forma de vorágine, el elemental puede moverse a su velocidad natatoria por el agua o el fondo de ésta.
+La vorágine mide 5' de ancho en la base y, dependiendo del tamaño del
+elemental, hasta 30' en la cúspide y 10'o más de altura. La criatura controla
+la altura exacta, que deberá ser de 10' como mínimo.
+El movimiento del elemental mientras esté en forma de vorágine no provoca
+ataques de oportunidad, incluso si el elemental entra en el espacio que ocupa
+otra criatura. Una criatura puede verse atrapada por la vorágine si la toca o entra
+en ella, o si el elemental se mueve al espacio que ocupa la criatura o lo atraviesa.
+Las criaturas cuyo tamaño sea una o más categorías inferior al del elemental
+podrían sufrir daño al quedar atrapadas por la vorágine (consulta la tabla que te
+adjuntamos para obtener más detalles) y ser arrastradas por ésta. Toda criatura afectada debe tener éxito en una salvación de Reflejos cuando entre en contacto con
+la vorágine o sufrirá el daño indicado. Además, deberá tener éxito en una segunda
+salvación de Reflejos o será arrastrada y quedará atrapada en las fuertes corrientes,
+sufriendo de forma automática el daño indicado cada asalto. Las criaturas afectadas
+podrán realizar una salvación de Reflejos por asalto para escapar de la vorágine;
+seguirán sufriendo el daño ese asalto, pero lograrán escapar si tienen éxito en la
+salvación. La CD de las salvaciones contra los efectos de la vorágine varía según el
+tamaño del elemental. La CD de la salvación utiliza el bonificador de Fuerza.
+Las criaturas atrapadas en la vorágine no podrán moverse, excepto para ir
+allá donde el elemental las lleve o para escapar del remolino. Por lo demás,
+las criaturas atrapadas en el remolino podrán actuar normalmente, pero
+deberán efectuar una prueba de Concentración (CD 10 + nivel de conjuro)
+para lanzar un conjuro. Las criaturas atrapadas en el remolino sufren un
+penalizador —4 a la Destreza y un penalizador —2 a las tiradas de ataque. El
+elemental solamente puede tener atrapadas dentro de la vorágine a tantas
+criaturas a la vez como puedan caber en el volumen de la vorágine.
+El elemental puede expulsar cuando desee a las criaturas que transporte,
+depositándolas allá donde se encuentre la vorágine. Los elementales conyocados siempre expulsan a las criaturas atrapadas antes de volvera su plano natal.
+Sila base de la vorágine toca el fondo, creará una nube arremolinada de escombros. La nube estará centrada en el elemental y tendrá un diámetro igual a la mitad
+de la altura de la vorágine. Este efecto oscurecerá toda visión más allá de 5, incluyendo la visión en la oscuridad. Las criaturas situadas a 5 de distancia dispondrán
+de ocultación, y las que se encuentren más allá poseerán ocultación total. Para poder
+lanzar un conjuro, los atrapados en la nube deberán tener éxito en una prueba de
+Concentración (CD 15 + nivel de conjuro). Un elemental en forma de vorágine no
+puede efectuar ataques de golpetazo, y no amenaza el área asu alrededor
+Habilidades: un elemental de agua posee un bonif racial de +8 a cualquier
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar; incluso si está distraído o en peligro.
+Puede utilizar la acción de correr mientras esté nadando, siempre que lo haga en
+línea recta.
+TAMAÑOS DE ELEMENTALES DE AGUA
+Vorágine———
+Elemental Altura Peso CDsalv. Daño Altura
+ELEMENTAL DE AIRE
+La criatura parece ser una nube amorfa y cambiante, rodeada por corrientes de
+gire que se mueven rápidamente. Zonas más oscuras de vapor arremolinado
+crean la sugestión de un par de ojos y una boca, pero esta nube podría ser una
+imagen engañosa formada por un remolino de viento.
+Los elementales de aire se encuentran entre las criaturas más rápidas; |
+ágiles que existen. Muy pocas veces abandonan su plano natal, salvo al se
+convocados a algún otro lugar mediante un conjuro.
+Los elementales de aire hablan aurano, aunque rara vez deciden util
+zarlo. Sus voces suenan como el aullido estridente de un tornado o como
+el gemido grave de una tormenta a medianoche.
+Combate
+Su gran velocidad hace que resulten muy útiles en campos de batall:
+amplios y en los combates aéreos prolongados.
+Maestría del aire (Ex): las criaturas capaces de desplazarse por el aire
+sufren un —1 a las tiradas de ataque y daño contra estos elementales,
+Torbellino (Sb): el elemental de aire puede transformarse en un torbellino una vez cada 10 minutos, y permanecer en esa forma hasta 1 asalto por
+cada 2 DG que posea. En esta forma, el elemental de aire puede moverse asu
+velocidad voladora por el aire o por encima de una superficie.
+El torbellino mide 5' de ancho en la base y, dependiendo del tamaño de
+elemental, hasta 30' en la cúspide y hasta 50' de altura. La criatura control:
+la altura exacta, que deberá ser de 10' como mínimo. '
+El movimiento del elemental mientras esté en forma de torbellino
+no provoca ataques de oportunidad, incluso si el elemental entra en el
+espacio que ocupa otra criatura. Una criatura puede verse atrapada porel
+torbellino si lo toca o entra en él, o si el elemental se mueve al espacio que
+ocupa la criatura o lo atraviesa.
+Las criaturas cuyo tamaño sea una o más categorías inferior al del ele:
+mental podrían sufrir daño al quedar atrapadas por el torbellino (consulta la
+tabla que te adjuntamos para obtener más detalles) y ser arrastradas por éste.
+Toda criatura afectada debe tener éxito en una salvación de Reflejos cuando
+entre en contacto con el torbellino o sufrirá el daño indicado. Además,
+deberá tener éxito en una segunda salvación de Reflejos o será arrastrada
+y quedará atrapada en los fuertes vientos, sufriendo de forma automática el
+daño indicado cada asalto. Las criaturas afectadas podrán realizar una salva:
+ción de Reflejos por asalto para escapar del torbellino; seguirán sufriendo el
+daño ese asalto, pero lograrán escapar si tienen éxito en la salvación. La CD
+de las salvaciones contra los efectos del torbellino varía según el tamaño del
+elemental. La CD de la salvación utiliza el bonificador de Fuerza.
+Las criaturas atrapadas en el torbellino no podrán moverse, excepto
+para ir allá donde el elemental las lleve o para escapar del torbellino. Por lo
+demás, las criaturas atrapadas en el torbellino podrán actuar normalmente,
+pero deberán efectuar una prueba de Concentración (CD 15 + nivel de con-
+Juro) para lanzar un conjuro. Las criaturas atrapadas en el torbellino suften
+un penalizador-4 a la Destreza y un penalizador -2 a las tiradas de ataque,
+El elemental solamente puede tener atrapadas dentro del torbellino tantas
+criaturas a la vez como puedan caber en el volumen del torbellino.
+El elemental puede expulsar cuando desee a las criaturas que transporte,
+depositándolas allá donde se encuentre el torbellino. Los elementales con:
+vocados siempre expulsan a las criaturas atrapadas antes de volver a su plano
+natal.
+Si la base del torbellino toca el fondo, creará una nube arremolinada de
+escombros. La nube estará centrada en el elemental y tendrá un diámetro
+igual a la mitad de la altura del torbellino. Este efecto oscurecerá toda visión
+más allá de 5”, incluyendo la visión en la oscuridad. Las criaturas situadas a S'de
+distancia dispondrán de ocultación, y las que se encuentren más allá poseerán
+ocultación total. Para poder lanzar un conjuro, los atrapados en la nube deberán tener éxito en una prueba de Concentración (CD 15 + nivel de conjuro).
+Un elemental en forma de torbellino no puede efectuar ataques de
+golpetazo, y no amenaza el área a su alrededor.
+TAMAÑOS DE ELEMENTALES DE AIRE
+Torbellino————
+Elemental Altura Peso CDsalv. Daño Altura |

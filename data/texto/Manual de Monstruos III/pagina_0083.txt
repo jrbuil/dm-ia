@@ -1,0 +1,98 @@
+dan bonificadores de armadura (excepto la armadura natural
+Este revestimiento compuesto ocupa el mismo espacio corpor:
+que una armadura o túnica, por lo que un forjado no puede lleva
+armaduras o túnicas mágicas. Los forjados pueden ser encante
+dos de la misma forma que una armadura normal. El personaj
+deberá estar presente durante todo el tiempo necesario par
+encantarlo.
+El revestimiento compuesto también impone al forjado un.
+probabilidad del 5% de fallo arcano, similar a la penalización
+por llevar armadura ligera. Cualquier aptitud de clase que per
+mita al forjado ignorar las probabilidades de fallo arcano po:
+llevar armadura ligera también le permite ignorar esta penali
+zación.
+Fortificante leve (Ex): cuando un golpe crítico o un ataque
+furtivo impacte a un embestidor, hay un 25% de probabilida
+des de que el daño adicional sea negado y sólo cause el daño
+normal.
+El batidor forjado descrito aquí tiene las siguientes puntuaciones
+de característica antes de los ajustes raciales: Fue 12, Des 13, Con
+Los batidores forjados como personajes
+Los batidores forjados suelen progresar como exploradores o
+pícaros, utilizando su sigilo innato para el reconocimiento y la
+DOTES PARA FORJADOS
+Las siguientes dote sólo están disponibles para los personajes forjados. Para obtener dotes adicionales para forjados, consulta el Capítulo
+3: características heroicas, en el Escenario de campaña de EserroN.
+CUERPO DE ADAMANTITA
+A costa de parte de su movilidad, el cuerpo de un personaje forjado puede
+estar fabricado con una capa adicional de adamantita que le proporciona
+Una armadura protectora formidable y cierta reducción de daño.
+Prerrequisitos: forjado, sólo a nivel 1.
+Beneficio: tu bonificador de armadura se incrementa a +8 y obtienes reducción de daño 2/adamantita. Sin embargo, tu velocidad terrestre se reduce a 20' y se considera que llevas puesta una armadura
+pesada. Tendrás un bonificador máximo de Destreza de +1 a la CA,
+penalizador -5 a todas las pruebas en las que se aplique penalizador
+por armadura (Equilibrio, Escapismo, Esconderse, Juego de manos,
+Moverse sigilosamente, Nadar, Piruetas, Saltar o Trepar) y una probabilidad de fallo arcano del 35%.
+Normal: sin esta dote, tu personaje forjado tendrá bonificador de
+armadura de +2.
+Especial: a diferencia de la mayoría de dotes, ésta debe ser elegida
+a nivel 1, durante la creación del personaje. Los druidas forjados
+que elijan esta dote no podrán lanzar conjuros de druida ni emplear
+ningún rasgo de clase sobrenatural o sortílega. Los personajes
+forjados con esta dote no obtienen ningún rasgo de clase que esté
+prohibido a los personajes que lleven armadura pesada.
+CUERPO DE MITHRIL
+El cuerpo de un personaje forjado puede ser creado con una capa
+de mithril que le proporciona cierta protección sin entorpecer su
+velocidad o gracia.
+Prerrequisitos: forjado, sólo a nivel 1.
+Beneficio: tu bonificador de armadura se incrementara a +5 y se
+considera que llevas puesta una armadura ligera. Tendrás un bonifi-
+). guerra de guerrillas. Otros siguen sendas más marciales como
+1 guerreros o bárbaros, mientras que otros se convierten en lanzar dores de conjuros.
+- Los batidores forjados tienen los siguientes rasgos raciales.
+e — Fuerza —2, Destreza +2, Sabiduría -2, Carisma 2.
+2 — Tamaño Pequeño. Bonificador a la clase de armadura +1,
+bonificador +1 al ataque, bonificador +4 a las pruebas de Escon-
+1 derse, penalizador 4 a las pruebas de presa, límites de levanta-
+1 miento y carga son 3/4 que los de personajes Medianos.
+— La velocidad base terrestre de un batidor forjado es 20"
+— Cualidades especiales: fortificante leve, revestimiento ada-
+Iantino, rasgos de constructo viviente.
+— Idiomas automáticos: común. Idiomas adicionales: ninguno.
+— Clase predilecta: pícaro.
+EMBESTIDOR FORJADO
+Constructo Grande (constructo viviente)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 17 (tamaño -1, cuerpo adamantino +8), toque 9,
+desprevenido 17
+Ataque base/Presa: +3/+12
+cador máximo de Destreza de +5 a la CA, penalizador -2 a todas las
+pruebas en las que se aplique penalizador por armadura (Equilibrio,
+Escapismo, Esconderse, Juego de manos, Moverse sigilosamente,
+Nadar, Piruetas, Saltar o Trepar) y una probabilidad de fallo arcano
+Normal: sin esta dote, tu personaje forjado tendrán bonificador de
+armadura de +2.
+Especial: a diferencia de la mayoría de dotes, ésta debe ser elegida
+a nivel 1, durante la creación del personaje. Los druidas forjados
+que elijan esta dote no podrán lanzar conjuros de druida ni emplear
+ningún rasgo de clase sobrenatural o sortílega. Los personajes
+forjados con esta dote no obtienen ningún rasgo de clase que esté
+prohibido a los personajes que lleven armadura pesada.
+FLUIDEZ DEL MITHRIL
+Tus movimientos son más fluidos y suaves que los de otros forjados.
+Prerrequisito: forjado, Cuerpo de mithril.
+Beneficio: el bonificador de Destreza máximo que puede aplicar un
+forjado con la dote Cuerpo de mithril aumenta en 1 punto. Además,
+el penalizador por armadura a las pruebas de Equilibrio, Escapismo,
+Esconderse, Juego de manos, Moverse sigilosamente, Nadar, Piruetas, Saltar y Trepar se reduce en 1 punto.
+Especial: esta dote puede adquirirse varias veces. Sin embargo, los
+penalizadores por armadura a las pruebas de habilidad no pueden
+producirse nunca a menos de +0.
+FORTIEICACIÓN MEJORADA
+Mejora*tu fortificación de forjado, obteniendo inmunidad a los ataques furtivos y al daño adicional de los golpes críticos.
+Prerrequisitos: forjado, ataque base +6.
+Beneficio: obtienes inmunidad frente a los ataques furtivos y al
+daño adicional de los golpes críticos, pero pierdes la capacidad de
+ser curado por los conjuros de la subescuela de curación.

@@ -1,0 +1,106 @@
+Serpiente víbora infernal Menuda (familiar): VD > ; bestia mágica
+toque 15, desprevenido 16; Atq base +0; Prs -11; Atq +5 cuerpo a cuerpo
+(veneno, mordisco); Arq completo +5 cuerpo a cuerpo (veneno, mordisco); Espacio/Alcance 2 1/2//0; AE Castigar al bien, veneno; CE aptitudes | +
+concedidas, olfato, resistencia a conjuros 8, resistencia 5 al fuego y frío,
+¡transmitir conjuros de toque, visión en la oscuridad 60'; AL cualquiera ma-
+Habilidades y dotes: Avistar +6 (o la del amo, si es mejor), Equilibrio +11, +
+¿Escuchar +6, Esconderse +15, Nadar +5, Trepar+11; Sutileza con un arma.
+Veneno (Ex): herida, Fortaleza CD 11, daño inicial y secundario 1dé Con. |
+_Castigar al bien (Sb): una vez al día, realiza un ataque normal en cuerpo
+¡2 cuerpo para infligir daño +1 contra un enemigo bueno.
+FAMILIARES ALTERNATIVOS SEGÚN
+ELTAMAÑO DELAMO
+¡Los familiares que aparecen sugeridos en el Manual del jugador están pen-
+¡sados para amos con un tamaño entre Pequeño y Grande. Los que no se |
+¡encuentran dentro de esta clasificación pueden tener familiares más pe-1
+lsuños o más grandes, dependiendo de su propio tamaño. al
+Amos de tamaño Menudo o inferior
+Los amos de un tamaño inferior al habitual pueden contar con familiares
+proporcionalmente más pequeños, como los que se indican en la tabla
+que hay a continuación.
+¿Familiar Especial
+¡Erizo El armo gana un bonificador de armadura natural de +1
+¡Hurón El amo gana un bonificador de +2 en las salvaciones de Reflejos
+¿Lechuza El amo gana un bonificador de +2 en las pruebas de Mov. sigilos.
+¡Murciélago = AS
+¿Ratón El amo gana un bonificador de +2 en n las pruebas de Mov. sigilos.
+¿Sapo El amo gana +3 puntos de golpe. —_______
+¿Tordo Habla un idioma
+“Las estadísticas que se dan a continuación suponen que el amo es de 1.
+nivel y no tiene bonificadores adicionales raciales o de clase en las tiradas |
+de ataque o los TS. E
+Aptitudes concedidas: además de sus propias cualidades especiales, todos |
+los familiares otorgan a sus amos la dote Alerta, el beneficio de un víncu- |
+lo de empatía y la aptitud de compartir conjuros con el familiar. Consul:
+ta el Manual del jugador para más detalles. |
+Evasión mejorada (Ex): cuando se ve afectado por un ataque que normalmente permite un TS de Reflejos para reducir el daño a la mitad, un
+familiar no sufrirá daño alguno si supera la salvación y la mitad si falla.
+Brizo (familiar) VD =; bestia: mágica Distintas DG 1; pg 1/2 de los
+¿del amo; Inic +0; Vel 15'; CA 17, toque 15, desprevenido 16; Atq base +0;
+|Prs—16; Atq +5 cuerpo a cuerpo (1d3-4, mordisco); Atq completo +5 cuer-
+¡poa cuerpo (1d3-4, mordisco); Espacio/Alcance 1'/0' AE veneno; CE ap-
+!titudes concedidas, bola defensiva, evasión mejorada; AL cualquiera; TS
+Habilidades y dotes: Avistar +5, Esconderse +17, Escuchar +5; Sutileza
+con un arma,
+Veneno (Ex); cuando es una bola defensiva (consulta a continuación),
+los enemigos que toquen al erizo serán envenenados por sus púas; herida,
+Fortaleza CD 10, daño inicial y secundario 1d2 Des...
+Bola defensiva (Ex): se enrolla, convirtiéndose. en un ovillo como acción
+estándar y obteniendo un bonificador de circunstancia de +2 en las sal-
+¡vaciones y la CA, Desenrollarse es una acción gratuita.
+Hurón (familiar): VD > bestia mágica Diminuta; DG 1; pg 1/2 de los del
+¡en Inic +2; Vel 15, Tr 15; CA 17, toque 16, desprevenido 15; Atq base
+10; Prs 16; Atq +5 cuerpo a cuerpo (1d3-4, mordisco); Atq completo +5:
+¡cuerpo a cuerpo (1d3-4, mordistco); Espacio/Alcance 1'/0' AB aferrarse;
+CE aptitudes concedidas, evasión mejorada, olfato; AL cualquiera; TS!
+Habilidades y dotes: Avistar +14, Equilibrio +10, Esconderse +13, Mo-,
+verse sigilosamente +9, Trepar +11; Sutileza con un arma. J
+Aferrarse (Ex): al acertar con su ataque de mordisco, causará automáti- |
+camente daño por mordisco cada asalto (CA 15 cuando está aferrado).|
+| Lechuza (familiar): VD >; bestia mágica Diminuta; DG 1; pg 1/2 de
+¿los del amo; Inic +3; Vel 10, V130' (regular); CA 18, toque 17, desprevenido 15; Atq base +0; Prs.-15;._Atq +7 cuerpo a cuerpo (1d2-3, garras); Atq
+completo +7 cuerpo a cuerpo (1d2-3, garras); Espacio/Alcance 1/0, ABE >,
+¡CE aptitudes concedidas, evasión mejorada; AL cualquiera; TS Fort +2,
+Habilidades y dotes: Avistar +8, Escuchar +14, Moverse sigilosamente!
++20; Sutileza con un arma.
+Murciélago (familiar): VD >; bestia mágica Diminuta; DG 1; pg1/2 de |
+los del amo; Inic +2; Vel 5, VÍ 40' (buena); CA 17, toque 16, desprevenido
+115; Atq base +0; Prs-17; Atq +; Atq completo ¿Espacio/Alcance 1/0; CEap-
+¡titudes concedidas, evasión mejorada, sentido ciego 20' AL cualquiera; TS
+Habilidades y dotes: Avistar +8, Esconderse +14, Escuchar +8, Moverse
+sigilosamente +6; Alerta.
+Sentido ciego (Ex): percibe y localiza criaturas. 2 menos de 20, Suma 34!
+en las pruebas de Avistar y Escuchar (ya incluido arriba).
+Ratón (familiar): VD > bestia mágica Minúscula; DG 1; pg-1/2 de los
+del amo; Inic +0; Vel 10', Tr 10 CA 19, toque 18, desprevenido 19; Atq +0;
+Prs +21; Arq +; Atq completo =; Espacio/Alcance 1/2'/0 AE; CEaptitudes |
+concedidas, evasión mejorada, olfato; AL cualquiera; TS Fort +2, Ref +2, |
+Habilidades y dotes; Equilibrio +8, Esconderse +20, Moverse sigilosa-|
+Sapo(familiar): VD— —; bestia mágica Diminuta; DG 1; pg 1/2 de los]
+del amo; Inic +1; Vel 5'; CA 16, toque 15, desprevenido 1.5; Atq base +0; Prs
+17; Atq + Atq completo >; Espacio/Alcance 1'/0; AE >; CE aptitudes concedidas, evasión mejorada, visión en la penumbra; AL cualquiera; TS Fort
+Habilidades y dotes: Avistar +4, Esconderse +21, Escuchar +4.
+Tordo (familiar): VD -; bestia mágica Diminuta; DG 1; pg 1/2 de los
+del amo; Inic +2; Vel 10',V1 40' (regular); CA 17, toque 16, desprevenido
+15; Atq base +0; Prs —17; Atq Atq.completo -; Espacio/Alcance 1/0; AE
+—, CE aptitudes concedidas, evasión mejorada; AL cualquiera; TS Fort
+Habilidades y dotes: Avistar +8, Escuchar +8; Alerta.
+Amos de tamaño Enorme o superior
+Los amos con un tamaño superior al habitual pueden contar con familiares
+proporcionalmente más grandes, como los que se muestran a continuación.
+Familiar Especial
+Búho (Mediano) El amo gana un +2 en las ¡pruebas de Mov. sigilosamente
+Cuervo (Pequeño) Habla un idioma
+Glotón El amo gana un bonificador de +2 en las salvaciones de Ref
+Lagarto gigante El amo gana +3 puntos de golpe
+Leopardo El amo gana un +2 en las pruebas de Mov. sigilosamente
+Rata terrible El amo gana un +2 en las salvaciones de Fortaleza
+Las estadísticas que se dan a continuación suponen que el amo.es de 1: nivel y |
+no tiene bonos adicionales raciales o de clase en las tiradas de ataque.o los TS..!
+Aptitudes concedidas: además de sus propias cualidades especiales, todos |
+los familiares otorgan a sus amos la dote Alerta, el beneficio de un víncu-/
+¿lo de empatía y la aptitud de compartir conjuros con el familiar. Consul-
+¡tala página 44 del Manual del jugador para más detalles.
+Evasión mejorada (Ex): cuando se ve afectado por un ataque que normal-
+| mente permite un TS de Reflejos para reducir el daño a la mitad, un familiar
+no sufre daño alguno si supera la salvación y la mitad si falla.

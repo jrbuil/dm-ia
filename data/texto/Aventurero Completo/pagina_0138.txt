@@ -1,0 +1,91 @@
+se indica en la descripción de la dote Apresurar conjuro en
+el Manual del jugado»). Además, lanzar cualquier conjuro con
+un tiempo de lanzamiento de 1 acción rápida (como impacto
+crítico) también es una acción rápida.
+Lanzar un conjuro con un tiempo de lanzamiento de 1
+acción rápida no provoca ataques de oportunidad.
+Acción inmediata: a semejanza de una rápida, una acción
+inmediata consume una cantidad muy pequeña de tiempo,
+pero representa un gasto de esfuerzo y energía mayores que el
+de una gratuita. Sin embargo, al contrario que una rápida, una
+acción inmediata puede efectuarse en cualquier momento,
+incluso cuando no es tu turno. Lanzar caída de pluma es una
+acción inmediata (en vez de una gratuita, tal y como se indica
+en la descripción del conjuro en el Manual del jugador), ya
+que éste puede lanzarse en cualquier momento.
+Utilizar una acción inmediata en tu turno es lo mismo que
+usar una rápida, y cuenta como tu acción rápida para ese turno.
+No puedes utilizar otra acción inmediata o rápida hasta tu
+siguiente turno si has usado una de éstas fuera de tu turno (de
+hecho, utilizar una inmediata antes de tu turno equivalea usar tu
+acción rápida para el siguiente turno). Tampoco puedes utilizar
+una acción inmediata si en ese momento estás desprevenido.
+NUEVOS CONJUROS
+DE ASESINO
+CONJUROS DE ASESINO (1." NIVEL)
+Búsqueda instantánea: rápido. Realiza una prueba de
+Buscar con +2 como una acción gratuita.
+Cerrajero instantáneo: rápido. Realiza una prueba de
+Abrir cerraduras o Inutilizar mecanismo con +2 como
+una acción gratuita.
+Disparo de francotirador: rápido. No tienes límite a la
+distancia en tu siguiente ataque furtivo.
+Distraer al asaltante: rápido. Una criatura queda desprevenida durante 1 asalto.
+Finta intuitiv:
+rápido. Gana +10 a tu siguiente prueba de
+Engañar para fintar en combate.
+Impacto crítico: rápido. Durante 1 asalto obtienes +1d6 al
+daño, doblas el rango de amenaza, y ganas +4 a las tiradas
+de ataque para confirmar golpes críticos.
+CONJUROS DE ASESINO (2.2 NIVEL)
+Golpe incorporal: rápido. Tus ataques cuerpo a cuerpo golpean como si fueran ataques de toque durante 1 asalto.
+Invisibilidad rápida: rápido. Te vuelves invisible durante
+1 asalto o hasta que ataques.
+Silencio férreo: la armadura tocada no tiene penalizador de
+armadura a Esconderse y Moverse sigilosamente durante
+1 hora/nivel.
+CONJUROS DE ASESINO (3." NIVEL)
+Absorber arma: oculta un arma, ganas una prueba de Engtfar con un +4 para fintar cuando la saques.
+Arma espectral: rápido. Utiliza un arma cuasi real pare
+llevar a cabo ataques de toque.
+CONJUROS DE ASESINO 4. NIVEL)
+Forma sombría: obtienes +4 a las pruebas de Esconder,
+Moverse sigilosamente y Escapismo, y ocultación; puedes
+moverte a través de obstáculos si tienes rangos en Escapismo
+Ojo de francotirador: obtienes +10 a Avistar, visión enla
+oscuridad, alcance de 60' para los ataques furtivos y ataques
+mortales con armas a distancia.
+NUEVOS CONJUROS DE BARD(
+CONJUROS DE BARDO (1.* NIVEL)
+Cántico de concentración: obtienes +1 a las tiradas de
+ataque y a las pruebas de habilidad y de característica,
+siempre y cuando no hables o lances otros conjuros.
+Descanso reparador: los receptores se curan al doble dela
+velocidad normal.
+Distorsionar habla: el habla del receptor es un 50%
+ininteligible; el objetivo puede fallar el lanzamiento de
+conjuros.
+Exigencia del heraldo: rápido. Las criaturas de 5 DGo menos
+en un radio de 20' quedan ralentizadas durante 1 asalto.
+Impulso inspirador: rápido. Los bonificadores conferidos
+por tu aptitud de infundir valor aumentan en 1.
+Movimiento acelerado: rápido. Equilibrio, Moverse silos
+mente o Trepar a velocidad normal sin penaliz. ala prueba.
+Retirada expeditiva rápida: rápido. Tu velocidad aument
+en 30' durante 1 asalto.
+Ruido gozoso: niegas silencio en una emanación de 10'de
+radio durante tanto tiempo como te concentres.
+Toque del maestro: rápido. Ganas competencia con unarma
+o escudo tocado durante 1 min/nivel.
+CONJUROS DE BARDO (2. NIVEL)
+Arma sónica: el arma tocada inflige +1d6 de daño sónico
+con cada impacto.
+Entramado de filos: rápido. Tu ataque cuerpo a cuerpo
+atonta a tu oponente.
+Invisibilidad rápida: rápido. Te vuelves invisible durante
+1 asalto o hasta que ataques.
+Precisión táctica: los aliados ganan un bonificador adicional
+de +2 a las tiradas de ataque y +1d6 de daño adicional contra
+enemigos flanqueados.
+Rabia descerebrada: el objetivo está obligado a atacare
+físicamente durante 1 asalto/nivel.

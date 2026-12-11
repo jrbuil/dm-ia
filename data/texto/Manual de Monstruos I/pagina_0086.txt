@@ -1,0 +1,100 @@
+"APTITUDES DE LOS DRAGONES DE BRONCE POR EDAD
+- Edad Velocidad Iniciativa CA
+¿ toque 11, despr
+| desprevenido 13
+desprevenido 21
+! toque 9, despre
+toque 9, despre
+toque 8, desprer
+toque 8, despre
+toque 8, despres
+toque 8, despre
+' toque 6, despre
+Ñ toque 6, despre
+toque 6, despren
+*También puede lanzar como conjuros arcanos los sortilegios de clérigo y los pe
+¡srestas altas en su cuello y cola. El olor del mar rodea al dragón, y sus escamas
+¡poseen un tono metálico, de un marrón dorado.
+os dragones de bronce son curiosos y disfrutan transformándose en
+[pequeños animales amistosos para observar a los aventureros. Se sienten
+fascinados por el arte de la guerra, y se unen con entusiasmo a un ejército
+cuando se combate por una causa justa, y por una buena paga.
+Las escamas de una cría de dragón de bronce son de color amarillo teñido
+de verde, mostrando sólo una pizca de bronce. A medida que el dragón se
+acerca a la edad adulta, su color se va volviendo más intenso poco a poco hasta
+alcanzar un lustroso tono broncíneo, más oscuro. Los muy ancianos desarrollan un matiz negro azulado en los bordes de las escamas, Estos poderosos
+nadadores tienen patas palmeadas y escamas lisas y planas. Sus pupilas se van
+apagando a medida que envejecen; los ojos de los más ancianos parecen orbes
+de color verde brillante.
+Alos dragones de bronce les gusta vivir en las colinas costeras, cerca de aguas
+profundas, ya sean dulces o saladas. Suelen visitar las profundidades para refrescarse o buscar perlas y tesoros hundidos. Prefieren las cavernas a las que solamente
+_sepuede accedera través del agua, pero sus guaridas siempre están secas; los dragones de bronce nunca ponen huevos, duermen ni almacenan tesoros bajo el agua.
+¡Asu alrededor flota un olor a espuma de mar. Los dragones de bronce comen
+¿plantas marinas y ciertas variedades de marisco. Además, les encanta la carne de
+tiburón, y de vez en cuando pueden llegara comer alguna perla.
+Combate
+Alos dragones de bronce les disgusta matar a aquellos animales a los que
+podrían “sobornar”, quizá con comida, o expulsar mágicamente. Utilizan
+detectar pensamientos para averiguar las intenciones de las criaturas inteligentes. Al atacar, ciegan a sus oponentes con nube brumosa y, a continuación,
+cargan contra ellos o, en caso de estar volando, usan su ataque de engarro.
+¡Cuando los oponentes se encuentran sobre el agua, conjuran una tormenta
+¡o.utilizan su cola para romper el casco de su embarcación. Si el dragón se
+psiente indulgente, el barco sencillamente podría quedar en un mar en calma
+chicha, inmersos en una densa niebla o perder el mástil.
+Arma de aliento (Sb): el dragón de bronce posee dos tipos de arma de
+¡aliento: una línea de relámpago y un cono de gas de rechazo. Las criaturas
+situadas dentro del cono deben tener éxito en una salvación de Voluntad
+o no podrán hacer otra cosa que huir del dragón durante 1d6 asaltos, más
+Nivel de
+Aptitudes esp. lanzador” RC
++5 natural), — Hablar con los animales, inmunidad =— -—
+evenido 16 ala electricidad, respiración acuática
+, toque 10, Forma alternativa 11: —
+enido 23
++17 natural), Reducción del daño 5/mágica 52 20
+'enido 26
++20 natural), Crear comida y agua, nube brumosa 22 22
+enido 28
++23 natural), Reducción del daño 10/mágica 92 23
+venido 31
++26 natural), Detectar pensamientos 1PS 25
+'enido 34
++29 natural), Reducción del daño 15/mágica 138 26
+venido 37
++32 natural), Controlar las aguas 159 28
+'enido 38
++35 natural), Reducción del daño 20/mágica 1Z2 29
+venido 41
++38 natural), Controlar el clima 192 31
+renido 44
+>rtenecientes a los dominios de Agua, Animal y Ley.
+1 asalto adicional por categoría de edad del dragón. Esto es un efecto de
+encantamiento, enajenador y de compulsión.
+Forma alternativa (Sh): tres veces al día, un dragón de bronce joven o
+más viejo puede adoptar cualquier forma animal o humanoide de tamaño
+Mediano o más pequeño a voluntad como acción estándar. Esta aptitud
+funciona como el conjuro de polimorfar lanzado sobre sí mismo a su nivel
+de lanzador, exceptuando que el dragón no recupera puntos de golpe por
+cambiar de forma y que solamente puede adoptar la forma de un animal
+o humanoide. La criatura puede permanecer en su forma animal o humanoide hasta que escoja adoptar una nuevo o volver a su forma natural.
+Respiración acuática (Ex): el dragón puede respirar bajo el agua de
+forma indefinida y utilizar libremente sus conjuros, arma de aliento y
+demás aptitudes mientras está sumergido.
+Aptitudes sortílegas: a voluntad: hablar con los animales; 3 al día: crear
+comida y agua (adulto o más viejo), nube brumosa (adulto o más viejo), detectar pensamientos (viejo o más anciano), controlar las aguas (venerable o más
+viejo); Lal día: controlar el clima (gran sierpe).
+Habilidades: Disfrazarse, Nadar y Supervivencia se consideran habilidades de clase para los dragones de bronce.
+Dragón de bronce juvenil: VD 9; dragón Grande (agua); DG 15d12+45, 142 pg;
++15; Presa +23; Atq +18 cuerpo a cuerpo (2d6+4, mordisco); Atq completo +18
+cuerpo a cuerpo (2d6+4, mordisco), +17 cuerpo a cuerpo (1d8+2, 2 garras), +16
+cuerpo a cuerpo (1d6+-2, 2 alas), +16 cuerpo a cuerpo (1d8+6, coletazo) Espacio/
+Alcance 10/5' (10'con mordisco); AE aptitudes sortílegas, arma de aliento, conjuros; CE forma alternativa, inmunidad a dormir, electricidad y parálisis, respiración
+acuática, visión en la oscuridad hasta 120, visión en la penumbra; AL LB; TS Fort
+Habilidades y dotes: Averiguar intenciones +21, Avistar +21, Buscar +21,
+Concentración +20, Conocimiento de conjuros +23, Diplomacia +25, Disfrazarse +21, Engañar +9, Esconderse +5, Escuchar +21, Intimidar +11, Nadar
++8, Saber (arcano) +9, Saber (local) +9, Saber (naturaleza) +9, Supervivencia
++9, Tasación 4-9; Ataque en vuelo, Ataque múltiple, Elotar, Iniciativa mejorada,
+Soltura con un arma (garra), Viraje brusco.
+Arma de aliento (Sb): línea de 60, daño 8d6 por electricidad, Reflejos
+CD 20 para mitad de daño; o cono de 40”, rechazo 1d6+4 asaltos, Voluntad
+CD 20 niega.

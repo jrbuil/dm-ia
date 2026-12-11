@@ -1,0 +1,111 @@
+Ajeno Grande (frío)
+Iniciativa: +0
+Velocidad: 40' (8 casillas)
+CA: 17 (natural +8, tamaño -1, Destreza +0), toque 9,
+desprevenido 17
+Ataque base/Presa: +5/+12
+Ataque: cornada +7 c/c (1d8+4 o Carga poderosa 1d8+4 má
+Ataque completo: cornada +7 c/c (1d8+4)
+Frente/Alcance: 10/5
+Ataques especiales: aptitudes sortílegas, mirada gélida
+Cualidades especiales: festín de los héroes, inmunidad al fr;
+rasgos de ajeno, RD 5/magia, visión en la oscuridad 60,
+vulnerabilidad al fuego
+Tiros de salvación: Fort +7, Ref +4, Vol +6
+Características: Fue 17, Des 10, Con 16, Int 20, Sab 15, Car
+Habilidades: Artesanía (armero) +13, Artesanía
+(carpintería) +13, Artesanía (fabricación de armaduras)
++13, Averiguar intenciones +12, Avistar +12, Buscar +15
+Concentración +11, Diplomacia +14, Disfrazarse +2 (acti
++4), Engañar +10, Esconderse +4, Escuchar +10, Intimid
++12, Moverse sigilosamente +8, Supervivencia +2
+(seguidos rastros +4)
+Dotes: Carga poderosa”, Pericia en combate, Soltura con ur
+actitud (mirada gélida)
+Entorno: los Nueve infiernos de Baator
+(Cania)
+Organización: solitario, pareja o
+Valor de desafío: 5
+Tesoro: estándar
+Alineamiento: normalmente
+legal maligno
+Avance: 6-15 DG (Grande)
+Ajuste de nivel: +6
+Este venado fuerte y poderoso
+está cubierto con una gruesa piel
+blanca. Unos cuernos negros torcidos surgen de su cabeza, curvándose hacia atrás.
+Los rejkar son una raza de criaturas que se parecen a un caribú
+o a un venado, pero que pueden TSAI 2004
+dejar congelada a una víctima
+con una simple mirada. Oriundos de Baator, los rejkar ter
+originariamente su hogar en la gélida capa de Cania, pero no
+diablos. Estas criaturas odian a los baatezu y a su raza, y muc
+se han abierto camino hasta las regiones árticas de otros pl:
+para hacerse con nuevos territorios y poder. Sueñan con cor
+tir algún día esas conquistas en una base de poder desde la
+podrán conquistar toda Cania.
+Normalmente, los rejkar parecen ser los líderes de alg
+civilización ártica, prometiendo utilizar sus poderes mág
+para el beneficio de la tribu. Crean comida para los hambr
+tos, ayudan en el trabajo artesano e incluso comparten visic
+de acontecimientos futuros. Con el tiempo, el líder se vu
+dependiente del “caribú místico” para que le ayude y el re
+UR controla a toda la tribu a través de su líder. En poco tiempo, la
+tribu utiliza armas fabricadas por los rejkar para atacar a sus
+vecinos y así cada vez más mortales caen bajo el control del
+monstruo. ;
+Un rejkar mide casi 8' de largo y se alza 6' de altura hasta los
+hombros. Pesa aproximadamente 2.000 lb.
+Los rejkar hablan abisal, común, enano, gigante, trasgo e
+infernal.
+COMBATE :
+Cuando se enfrentan con enemigos más peligrosos que el típico
+miembro de una tribu, un rejkar ordena a cualquier seguidor que
+tenga bajo su control que ataque, inflamando su ansia de batalla
+o, mediante la magia. Cuando un rejkar debe luchar, utiliza su
+mirada para anular a todos los enemigos que sea posible antes de
+cargar contra el más fuerte con su poderosa cornada.
+Las armas naturales de un rejkar se consideran mágicas a efec-
+15 tos de superar la RD.
+Aptitudes sortílegas: a voluntad:
+desesperación aplastante (CD 16), elaborar,
+: rabia; 3/día: imagen mayor (CD 15); 1/
+1ar semana: augurio. Nivel de lanzador 5:.
+ar Mirada gélida (Su): los rejkar tienen
+un peligroso ataque de mirada, que
+tiene un alcance de 30. Cualquier
+criatura afectada por la mirada queda
+congelada en el sitio, completamente inmóvil dentro de una
+capa de cristales de hielo formada
+sobre su cuerpo (Fortaleza CD 16
+niega). Cada asalto después de
+ser congelada, la criatura puede
+intentar un nuevo TS para
+terminar con el efecto. Una
+criatura que tenga éxito en su
+TS es inmune a la mirada gélida
+de ese rejkar en particular durante
+24 horas.
+Las criaturas con resistencia o
+inmunidad al frío no son afectadas
+por la mirada gélida. El calor puede
+derretir los cristales de hielo; si se
+infligen 5 o más puntos de daño
+por fuego a la criatura congelada,
+el efecto acaba. Un rejkar puede activar o desactivar
+su ataque de mirada como acción gratuita durante su
+Rejkar turno. La CD de la salvación se basa en el Carisma a
+que incluye un bonificador +2 por la dote Soltura con
+an unaaptitud.
+son Festín de los héroes (St): una vez por semana, tres rejkar
+hos trabajando juntos pueden crear un festín de los héroes (nivel de lan-
+¡nos zador 112). Las criaturas normalmente utilizan esta recompensa
+ver-  comounincentivo para sus peones.
+que Habilidades: un rejkar tiene un bonificador racial +2 a las
+pruebas de Avistar, Buscar y Averiguar intenciones
+una
+cos LOS REJKAR EN EBERRON
+ien-  Enelescenario de campaña de Eserron, los rejkar provienen del
+nes plano gélido de Risia. Rebaños de rejkar habitan el Yermohelado,
+olve aunque a veces se encuentra a algún rejkar solitario en la helada
+¡kar tundra al noreste de Khorvaire.

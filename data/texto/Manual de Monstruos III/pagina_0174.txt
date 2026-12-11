@@ -1,0 +1,101 @@
+de presa, establece un agarre y causa automáticamente daño por
+garra o tentáculo a la víctima apresada. Puede hacer daño de garra
+o tentáculo automáticamente durante cada asalto posterior que
+mantenga el agarre y el sorbehuesos puede comenzar a sorber
+los huesos de su oponente si lo ha sujetado con éxito (consulta
+“Sorber huesos, a continuación). Los sorbehuesos tienen un
+bonificador racial +4 a las pruebas de presa.
+Abalanzarse (Ex): si un sorbehuesos carga, puede realizar un
+ataque completo en el mismo asalto.
+Dureza sacrílega (Ex): un sorbehuesos gana un bonificador
+a sus puntos de golpe igual a su modificador de Carisma x sus
+Sorber huesos (Sb): una vez que un sorbehuesos ha apresado a
+un oponente, puede comenzar a sorber sus huesos. Para hacerlo,
+debe realizar con éxito una prueba de presa. Si traba a su oponente, se aferra a la criatura con sus horribles colmillos. Segrega
+entonces una dolorosa toxina sobre la víctima que inflige 1d6 de
+daño a la Constitución. Cada asalto que el agarre es mantenido,
+el sorbehuesos inflige 1d6 puntos de daño a la Constitución. Las
+criaturas cuya Constitución queda reducida a 0 mueren, debido a
+que la mayoría de sus huesos se vuelven demasiado quebradizos
+como para soportar sus cuerpos y se colapsan en una masa de
+carne floja.
+Las criaturas sin huesos o sin puntuación de Constitución son
+inmunes a los efectos dañinos de la aptitud de sorber huesos.
+SORBEHUESOS MENOR
+Muerto viviente Pequeño
+Iniciativa: +4
+Velocidad: 30' (6 casillas)
+CA: 16 (natural +1, Destreza +4, tamaño +1), toque 15,
+desprevenido 12
+Ataque base/Presa: +3/+1
+Ataque: tentáculo +6 c/c (1d8+2)
+Ataque completo: 2 tentáculos +6 c/c (1d8+2)
+Frente/Alcance: 5/5 (tentáculos hasta 10”)
+Ataques especiales: abalanzarse, agarrón mejorado,
+sorber huesos
+Cualidades especiales: dureza sacrílega, olfato, rasgos de
+muerto viviente, RE $ (frío, fuego y sonido), visión en la
+oscuridad 60'
+Salvaciones: Fort +2, Ref +6, Vol +6
+Características: Fue 15, Des 18, Con —, Int 8,
+Habilidades: Avistar +9, Esconderse +15, Escuchar +9,
+Moverse sigilosamente +15
+Dotes: Ataque natural mejorado (garras), Ataque poderoso,
+Reflejos de combate
+Entorno: cualquiera
+Organización: solitario, pareja, manada (3-6) o banda (7-12)
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento: siempre caótico maligno
+Avance: 8-10 (Pequeño)
+Ajuste de nivel: —
+Los sorbehuesos menores se parecen vagamente a los trasgos de
+los que han sido creados, igual que los sorbehuesos se parecen a
+los osgos. Sin embargo, al igual que con los sorbehuesos, nadie
+confunde a un sorbehuesos menor con una nueva especie de
+trasgo. Más que cualquier trasgoide, los sorbehuesos menores
+se parecen a sus primos mayores, con la misma piel gris, los
+colmillos afilados, los tentáculos y las mismas esporas supurantes.
+Los sorbehuesos menores son el resultado de aplicar el ritual
+nigromántico de creación de sorbehuesos sobre los trasgos. Estos
+especímenes más pequeños miden entre 3 y 3 1/2' y pesan unas
+Combate
+Los sorbehuesos menores carecen de la potencia física de
+sus versiones mayores, y no sólo como resultado de su menor
+tamaño. No son tan resistentes a la energía y carecen de RD.
+Los sorbehuesos menores no son tan habilidosos en las presas
+y carecen de las defensas más potentes de sus primos mayores,
+por ello se apoyan más en las tácticas de grupo cuando pueden.
+Aunque son impulsados por un hambre voraz, los sorbehuesos
+menores son los suficientemente astutos como para rodear a
+un solo enemigo en combate, ayudándose unos a otros para
+acabar con él.
+Sorber huesos (Sb): esta aptitud funciona exactamente igual
+que la descrita anteriormente, excepto que un sorbehuesos
+menor inflige 1d4 de daño a la Constitución.
+Dureza sacrílega (Ex): un sorbehuesos menor gana un bonificador a sus puntos de golpe igual a su modificador de Carisma
+x sus DG.
+Habilidades: al igual que sus parientes (y los trasgos de los
+que han sido creados), los sorbehuesos menores tienen un bonificador racial +4 a las pruebas de Moverse sigilosamente.
+CÓMO CREAR UN SORBEHUESOS
+El ritual que convierte el cadáver de un osgo en un sorbehuesos
+requiere el conjuro crear muerto viviente lanzado por un lanzador
+de 152 mivel o mayor con 10 o más rangos en Saber (religión).
+Transformar el cadáver de un trasgo en un sorbehuesos menor
+es un proceso similar auque idéntico, ya que requiere un crear
+muerto viviente lanzado por un lanzador de 12? nivel o mayor
+con 7 o más rangos en Saber (religión). Estos rituales solamente
+suelen ser conocidos por magos y clérigos gran trasgo, aunque
+su secreto se ha extendido sin lugar a dudas entre otras razas con
+el paso de los años.
+Dureza sacrílega (Ex): un sorbehuesos gana un bonificador
+a sus puntos de golpe igual a su modificador de Carisma x sus
+Habilidades: los sorbehuesos tienen un bonificador racial +4
+a las pruebas de Moverse sigilosamente.
+LOS SORBEHUESOS EN EBERRON
+El legado de los antiguos reinos trasgoides de Khorvaire ha
+sobrevivido como una serie de ruinas desperdigadas por el
+corazón del continente. Bajo esas ruinas acechan muertos
+vivientes como los sorbehuesos. Muchos señores de la guerra
+gran trasgo y sus guardaespaldas se han convertido en sorbehuesos como resultado de rituales de enterramiento poco
+ortodoxos.

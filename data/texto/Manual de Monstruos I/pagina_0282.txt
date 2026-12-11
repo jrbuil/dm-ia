@@ -1,0 +1,97 @@
+Salvaciones: Fort +2, Ref +3, Vol +2
+Características: Fue 1, Des 12, Con 11, Int 1, Sab 14, Car 4
+Habilidades: Avistar +4, Esconderse +21, Escuchar +4
+Dotes: Alerta
+Entorno: marjales templados
+Organización: plaga (10-100)
+¡Valor de desafío: 1/10
+¡Ayance: —
+¡Ajuste de nivel: —
+¿Estos anfibios diminutos son inofensivos y beneficiosos, ya que se comen
+¡alos insectos.
+Habilidades: su coloración les concede un bonificador racial de +4 a
+las pruebas de Esconderse. S
+SERPIENTE
+¿Por regla general, las serpientes no son agresivas, y huyen si se les hace
+¡frente.
+Víbora menuda
+Animal Menudo
+Dados de golpe: 1/4d8 (1 pg)
+Iniciativa: +3
+Velocidad: 15 (3 casillas), Nd 15', Tr 15
+CA: 17 (+2 tamaño, +3 Des, +2 natural), toque 15, desprevenida
+Ataque base/presa: +0/-11
+Ataque: mordisco +5 c/c (1 más veneno)
+Ataque completo: mordisco +5 c/c (1 más veneno)
+| Espacio/Alcance: 21/2/0
+' Ataques especiales: veneno
+Cualidades especiales: olfato
+Salvaciones: Fort +2, Ref +5, Vol +1
+Características: Fue 4, Des 17, Con 11, Int 1, Sab 12; Car 2
+Habilidades: Ayistar +6, Equilibrio +11, Esconderse +15, Escuchar +6,
+Nadar +5, Trepar +11
+Dotes: Sutileza con las armas
+Entorno: marjales templados
+Organización: solitaria
+Valor de desafío: 1/3
+Avance: =—
+Ajuste de nivel: —
+Víbora mediana Víbora gr
+Animal Mediano Animal C
+Iniciativa: +3 +7
+desprevenida 13 toque 12, (
+Ataque base/presa: +1/+0 42/46
+Ataque: mordisco +4 c/c (1d4-1 más veneno) mordisco -
+Ataque completo: mordisco +4 c/c (1d4-1 más veneno) mordisco -
+Espacio/Alcance: 5/5 10/5
+Ataques especiales: veneno veneno
+Cualidades especiales: olfato olfato
+Salvaciones: Fort +3, Ref +6, Vol +1 Fort +3, Re
+Características: Fue 8, Des 17, Con 11, Fue 10, De
+Habilidades: Ayistar +5, Equilibrio +11, Esconderse +12, Ayistar +6,
+Escuchar +5, Nadar +7, Trepar +11 Escuchar -
+Dotes: Sutileza con las armas Iniciativa:
+Entorno: marjales templados marjales té
+Organización: solitaria solitaria
+Valor de desafío: 1 2
+Avance: - —
+Ajuste de nivel: — —
+Habilidades: las serpientes poseen un bonificador racial de +4 a las
+pruebas de Avistar, Esconderse y Escuchar, y un bonificador racial de +8 a
+las de Equilibrio y Trepar.
+Una serpiente siempre puede elegir 10 en las pruebas de Trepar,
+incluso si está apresurada o amenazada.
+Pueden utilizar su modificador de Fuerza o Destreza en las pruebas de
+Trepar, el que sea mejor de ambos.
+Una serpiente posee un bonificador racial de +8 a cualquier prueba de
+Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre
+puede elegir 10 en una prueba de Nadar, incluso si está distraída o en peligro. Puede utilizar la acción de correr mientras esté nadando, siempre que lo
+haga en línea recta.
+erpiente constríctor
+Animal Mediano
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +3
+Víbora pequeña
+Animal Pequeño
+14 17 (+1 tamaño, +3 Des, +3 natural), toque 14, desprevenida 14
+mordisco +4 c/c (1d2 más veneno)
+mordisco +4 c/c (1d2 más veneno)
+veneno
+olfato
+Avistar +7, Equilibrio +11, Esconderse +11, Escuchar +7, Nadar
+Sutileza con las armas
+marjales templados
+solitaria
+ande Víbora enorme
+rande Animal Enorme
+lesprevenida 12 toque 10, desprevenida 15
++4 c/c (1d4 más veneno) mordisco +6 c/c (1d6+4 más veneno)
+H. c/c (1d4 más veneno) mordisco +6 c/c (1d6+4 más veneno)
+veneno
+olfato
+Equilibrio +11, Esconderse +8, Ayistar +7, Equilibrio +10, Esconderse
+nejorada, Sutileza con las armas Correr, Iniciativa mejorada,
+Soltura con un arma (mordisco)
+'mplados marjales templados
+solitaria
+7-18 DG (Enorme)

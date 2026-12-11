@@ -1,0 +1,98 @@
+TasLa 4-10: VARITAS
+Varita Precio de mercado
+Descanso reparador 750 po
+Golpe de enredadera 750 po
+Golpe de gólem 750 po
+Golpe sepulcral 750 po
+Ojo de halcón 750 po
+Adiestrar animal 4,500 po
+Arma sónica 4.500 po
+Favor de la naturaleza 4.500 po
+Golpe incorpóreo 4.500 po
+Intuición divina 4.500 po
+Rabia descerebrada 4.500 po
+Silencio férreo 4.500 po
+Toque atormentador 4.500 po
+¡OBJETOS MARAVILLOSOS
+Los siguientes objetos fueron todos ellos creados para permitir
+a los aventureros sacar más partido de las habilidades que
+ya poseen. Si bien algunos de los descritos a continuación
+implican el uso de éstas, no es necesario que el portador tenga
+ningún rango en una específica para utilizar el objeto a menos
+que se indique lo contrario en su descripción.
+Los conjuros a los que se hace referencia en este apartado
+y que están marcados con una daga (f) son nuevos conjuros
+detallados en el Capítulo 5 de este libro.
+Abrojos saltarines: estos inusuales artículos son en
+realidad objetos animados de tamaño Diminuto. Cuando se
+les saca de su bolsa, empiezan a saltar alrededor del cuadrado
+de 5' en el que caen. Cuando alguien intenta entrar en este
+cuadrado a pie, atravesarlo o moverse por él, los abrojos saltarines intentan inmediatamente ir corriendo bajo los pies del
+intruso. Sin embargo, éstos no pueden dejar el cuadrado en
+el que aterrizan.
+El número de abrojos que atacan a una criatura mientras
+permanezca en el área afectada depende de su velocidad
+actual: cuatro si entró en el cuadrado a velocidad normal,
+dos si lo hizo a la mitad de ésta y ninguno si lo hizo a 1/4 0
+menos (1/4 de la velocidad supone que la criatura arrastra los
+pies sin levantar éstos del suelo). El escudo, la armadura y los
+bonificadores de desvío del objetivo no cuentan contra estos
+ataques. No obstante, uno que lleve zapatos u otro tipo de
+calzado obtiene un bonificador a la CA de +2. La velocidad de
+cualquier objetivo que sufra daño por un ataque de los abrojos
+se reduce a la mitad de la normal a causa de las heridas en los
+pies.
+Una vez se les suelta, los abrojos saltarines continúan moviéndose durante 11 asaltos, aunque el propietario puede ordenarles
+que regresen a la bolsa antes de que la duración expira si así
+lo desea. Sin embargo, pueden moverse (y por lo tanto atacar
+por sí mismos) únicamente durante su primer uso; a partir
+de entonces, se convierten en abrojos normales
+Abrojo saltarín: VD 1/4; constructo Diminuto; DG 1/4d10;
+Pg 1; Inic +3; Vel n/a; CA 17, toque 17, desprevenido 14; Atq
+base +0; Pre 14; Atq o Atq compl +7 c/c (1, empalar); Espacio
+Alcance 1/2'x1/2/0' CE rasgos de constructo, usa Destreza en
+vez de Fuerza en los ataques cuerpo a cuerpo; AL N; TS Fort
+Transmutación moderada. NL 11. Fabricar objeto maravilloso, animar objetos. Precio 150 po. Peso 2 1b.
+Amuleto de empatía aberrante: este extraño y retorcido
+amuleto permite a su portador utilizar Trato con animalesen
+vez de Diplomacia cuando trata con algunas aberraciones.
+Mientras lleve puesto un amuleto de empatía aberrante, un
+personaje puede realizar pruebas de Trato con animales en
+vez de Diplomacia para influenciar la actitud de aberraciones
+con Inteligencia 9 o inferior.
+Encantamiento moderado. NL 11. Fabricar objeto maravilloso, hechizar monstruo. Precio 1.400 po.
+Anteojos de visión arcana: estos anteojos confierenasu
+portador un bonificador de capacidad de +5 a las pruebas de
+Conocimientos de conjuros realizadas para descifrar rollos
+de pergamino y a las de Usar objeto mágico efectuadas para
+utilizarlos.
+Unos anteojos ocupan el mismo lugar en el cuerpo queun
+par de monóculos o unas gafas.
+Adivinación débil. NL 3. Fabricar objeto maravilloso, leer
+magia. Precio 2.500 po.
+Arpa del maestro inmortal: pináculo del diseño de
+instrumentos, esta arpa funciona como una de gran calidad
+con efectos mágicos menores en manos de alguien con 10
+más rangos en Interpretar (instrumentos de cuerda). Diciendo
+las palabras de mando correctas, uno de estos músicos puede
+utilizar levitar y círculo mágico contra el mal una vez al día cada
+uno de ellos.
+Cuando mejor desempeña su función un arpa del maestro
+inmortal, sin embargo, es en manos de un arpista con al
+menos 15 rangos en Interpretar (instrumentos de cuerda).
+Uno de éstos puede, simplemente rasgueándola, generar los
+siguientes efectos, cada uno de ellos una vez al día: convocar
+monstruo V, curar heridas críticas y desplazamiento.
+Abjuración, conjuración, ilusión y transmutación modera
+das. NL. Fabricar objeto maravilloso, círculo mágico contrael
+mal, convocar monstruo V, curar heridas críticas, desplazamiento,
+levitax, el creador debe tener 15 rangos en Interpretar (instrumentos de cuerda). Precio 51.000 po. Peso 3 1b.
+Bata de conjuración firme: el portador de esta bat
+obtiene un bonificador de capacidad de +5 a las pruebas de
+Concentración. A pesar del nombre del objeto, su bonificador
+se aplica a todas las pruebas de Concentración, no sólo 4
+aquellas realizadas para lanzar conjuros.
+Transmutación débil. NL 3. Fabricar objeto maravilloso,
+resistencia de oso. Precio 2.500 po.
+Bolsa de zarigiteya: también conocida como falso estómago,
+la bolsa de zarigileya es un pequeño saco plano y circular de

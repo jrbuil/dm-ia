@@ -1,0 +1,111 @@
+Estrategias y tácticas
+Un asesino puracasta siempre iniciará un combate con un plan
+definido y preparativos bien dispuestos. A menos que disponga
+del factor sorpresa o pueda emboscar a su objetivo, preferirá la
+discreción como la mejor muestra de valor. El asesino típico sabe
+bien que no puede medirse cara a cara con un paladín blindado,
+un bárbaro furioso o un guerrero veterano. Sólo cuando pueda
+atacar por sorpresa será capaz de derrotarlos.
+El asesino usará su habilidad de Disfrazarse para acercarse a sus
+rivales y espiarlos durante un tiempo. Una vez los haya estudiado lo
+suficiente como para emplear su ataque mortal, se ocultará, lanzará
+invisibilidad sobre su persona, envenenará su estoque y se moverá
+para cobrarse la presa del día. Si es posible, empezará todos sus preparativos mientras vigila asu presa. Con su Ataque elástico será capaz
+de herir a su objetivo y retirarse antes de que pueda reaccionar.
+El acercamiento exacto de un asesino a su presa dependerá
+del lugar en el que vaya a realizar su trabajo. Prefiere los lugares
+públicos con grandes multitudes y amplio ruido de fondo, como
+una taberna o posada. El asesino adoptará la apariencia de un viajero o aventurero, observará a su víctima mientras come o bebe
+y después acabará con ella desde el anonimato de la multitud de
+parroquianos. Esta táctica le permite emplear una gran variedad
+de disfraces y coger a sus enemigos desprevenidos.
+En las zonas salvajes, el asesino confiará en su aptitud de
+forma alternativa para acercarse a sus presas. Se esconderá entre
+la hierba, vigilará a su objetivo y lo atacará bajo la forma de una
+serpiente. Esta táctica también es útil contra la montura o aliados
+de la víctima; un mordisco bien dado puede matar a su caballo,
+dejándola varada en medio de ninguna parte y dando al asesino
+mucho tiempo para planear su siguiente jugada.
+Cuando el asesino se vea obligado a plantar cara, como cuando
+tenga que defender una guarida yuan-ti, dependerá de su Ataque
+elástico para derrotar a sus oponentes. Envenenará varias flechas
+y empleará ataques a distancia para debilitar a sus rivales, antes
+de lanzarse al ataque. Si es posible, usará su invisibilidad para salir
+a campo abierto y espiar a sus enemigos.
+EMBAUCADOR HÍBRIDO
+Esta criatura tiene la constitución de un caudillo orco, pero se mueve
+con mayor velocidad y seguridad. Os estudia con el ojo avizor de un
+maestro táctico, mientras se lame los labios como si estuviese sopesando sus posibilidades.
+EMBAUCADOR HÍBRIDO VD 6
+Varón yuan-ti híbrido Bbr 2
+Humanoide monstruoso Mediano CM
+Inic +6; Sentidos visión en la oscuridad 60”; Avistar +15, Escuchar +15
+Idiomas común, dracónico, gigante, infracomún, orco, trasgo, yuan-ti
+CA 21, toque 14, desprevenido 21; esquiva asombrosa (+2 Des, +5
+armadura, +4 natural)
+Vel 40' (3 casillas)
+€/C gran hacha de gran calidad +12/+7 (1d12+3/x3) y mordisco
+A distancia arco largo compuesto de gran calidad +12/+7
+Espacio 5'; Alcance 5'
+Atq base +9; Prs +11
+Opciones de ataque Lucha a ciegas, producir ácido (3d6 de daño
+por ácido), veneno (CD 16, 1d6 Con/1d6 Con)
+Acciones especiales furia 1/día (8 asaltos)
+Equipo de combate poción de invisibilidad
+Aptitudes sortílegas (NL 9):
+A voluntad: detectar veneno (NL 6)
+3/día: causar miedo (CD 17), enmarañar (CD 17), trance animal
+1/día: neutralizar veneno, oscuridad profunda, sugestión (CD 19)
+Características Fue 14, Des 15, Con 16, Int 20, Sab 16, Car 22
+CE camaleónico, encontrar trampas, forma alternativa,
+movimiento rápido
+Dotes Alerta”, Ataque múltiple, Iniciativa mejorada, Lucha a
+ciegas*, Soltura con un arma (mordisco), Soltura con una
+habilidad (Disfrazarse)
+Habilidades Avistar +15, Concentración +10, Diplomacia +14,
+Disfrazarse +21, Engañar +18, Esconderse +10 (+20 con
+poder camaleónico), Escuchar +15, Intimidar +8, Moverse
+sigilosamente +10, Saltar +6
+Posesiones equipo de combate más camisote de mithril +1, gran
+hacha de gran calidad, arco largo compuesto (bonif. +2 Fue)
+con 20 flechas, fetiche de plumas de quaal (pájaro)
+Producir ácido (St): un embaucador híbrido tiene la capacidad
+psiónica de segregar ácido de su cuerpo, que causa 2d6 puntos
+de daño a la siguiente criatura a la que toque, incluyendo aquella
+a la que impacte con su ataque de mordisco. Si el embaucador
+híbrido está apresando o inmovilizando a un enemigo cuando
+emplee este poder, su presa causará 5d6 puntos de daño por
+ácido. El ácido se vuelve inerte con rapidez tras abandonar el
+cuerpo de la criatura, que es inmune a los efectos de su propia
+segregación.
+Camaleónico (St): un híbrido puede cambiar psiónicamente el
+color de su piel y equipo, lo cual le concede un bonificador
++10 de circunstancia a sus pruebas de Esconderse.
+Un embaucador híbrido se infiltra disfrazado en tribus orcas,
+trasgas y ogras, asesina al cacique o ayuda a algún caudillo títere
+a auparse al poder, y luego manipula a los humanoides para sus
+propios fines. De esta forma, los yuan-ti convierten a enemigos
+potenciales en aliados muy útiles. Un súbito ataque orco, o calamidad similar, muy bien podría ser la obra de un híbrido cumpliendo
+algún insondable plan de los yuan-ti.
+El embaucador híbrido descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales y aumentos de
+característica por DG: Fue 10, Des 13, Con 14, Int 12, Sab 8, Car 15.
+Estrategias y tácticas
+Un embaucador híbrido se basa en el engaño. Su entrenamiento
+de combate y su furia salvaje lo convierten en un combatiente
+capaz, pero bajo su fachada bersérker yace una mente astuta y
+calculadora. Un embaucador sólo entrará en furia cuando suponga
+una sorpresa para su rival o sea vital para su supervivencia. El
+yuan-ti usará a la tribu que domine o influencie como un estoque, guiándola con tino contra los enemigos de su raza. Su táctica
+favorita es ir pasando de una tribu a otra, manipularlas durante un
+tiempo y luego abandonarlas cuando ya no le sean útiles.
+Las campañas de terror de un embaucador abarcan unas miras
+muy amplias y son difíciles de comprender en su totalidad. En el
+otoño puede liderara su tribu orca en varias incursiones para quemar
+el grano de un reino, cortándole el abastecimiento de comida.
+Cuando por fin los orcos sean atrapados y aniquilados, el yuan-ti
+escapará. Cuando llegue el invierno, seinfiltrará en una tribu trasga
+de las montañas. Con la llegada de la primavera, el embaucador los
+conducirá en varias incursiones contra los graneros y demás almacenes de los alrededores. Estos ataques pueden parecer inconexos
+alos observadores externos, pero su acción combinada tiene como
+resultado una presión brutal sobre el abastecimiento de alimentos de
+toda la región. Campos quemados, caravanas asaltadas y almacenes

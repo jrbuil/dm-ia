@@ -1,0 +1,89 @@
+. ZEZ!
+Bestia mágica Mediana (fuego)
+Iniciativa: +4
+* Velocidad: 40' (8 casillas)
+CA: 17 (natural +3, Destreza +4), toque 14,
+desprevenido 13
+Ataque base/Presa: +9/+13
+Ataque: mordisco +8 c/c (1d8+9)* o chorro de chispas
++13 toque a distancia (2d6 fuego)
+Ataque completo: mordisco +8 c/c (1d8+9)* o chorro de
+chispas +13 toque a distancia (2d6 fuego)
+Frente/Alcance: 5/5
+Ataques especiales: chorro de chispas, rociada inflamable
+Cualidades especiales: curación rápida 6, inmunidad al
+fuego, visión en la penumbra, visión en oscuridad 60,
+vulnerabilidad al frío
+Tiros de salvación: Fort +10, Ref +10, Vol +6
+Características: Fue 18, Des 18, Con 19, Int S, Sab 12, Car 1
+Habilidades: Avistar +7, Escuchar +7
+Dotes: Aguante*, Ataque poderoso, Correr”, Dureza mejora
+Soltura con una aptitud (rociada inflamable), Voluntad de
+hierro
+Entorno: desiertos cálidos
+Organización: solitario, pareja o manada (3-8)
+Valor de desafío: 6
+Tesoro: 50% monedas, 50% bienes, 50% objetos
+Alineamiento: normalmente caótico maligno
+Avance: 10-14 DG (Mediano); 15-21 DG (Grande)
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso.
+Esta criatura de 5' de altura permanece erguida sobre dos fue
+patas traseras, mientras que sus dos miembros delanteros,
+gados pero musculosos, muestran tres largas y curvadas go
+cada uno. La cabeza de reptil de la criatura posee una gran |
+llena de afilados dientes. Su piel roja es áspera y gránulosa,
+estrechas bandas negras por toda su espalda, sus piernas
+larga y gruesa cola.
+El zezir es un despiadado depredador del desierto a quie
+encanta la visión de una llama incontrolada. Los zezir viven:
+prender y extender fuegos, deleitándose con el crepitar y juga
+mientras arden las cosas. Se sabe que las manadas de zezir
+atacado caravanas mercantes y las han incendiado, retirán
+más allá del alcance de las represalias para disfrutar viendo c:
+toda la caravana queda reducida a escombros y humo.
+Estas criaturas se alimentan de cenizas y su aparente enc:
+chamiento con el fuego en realidad les proporciona su suste
+Sin embargo, su amor por el fuego también proviene de sur
+raleza caótica y su amor innato por la destrucción.
+Los machos y las hembras zezir participan por igual er
+cacerías y las manadas comparten la responsabilidad de cr:
+los jóvenes. Los zezir se pueden comunicar mediante secuen
+de chasquidos, gruñidos, aullidos y gañidos.
+Los zezir no son reptiles, aunque tienen algunos rasgos rep!
+nos. Están relacionados más directamente con los avianos. Un:
+típico mide entre 5 y 5 1/2 de altura y pesa alrededor de 150 lb
+COMBATE
+Los zezir son rápidos y ágiles, aunque no especialm:
+sigilosos. Una manada normalmente coloca un vigía c
+del sitio de una posible emboscada, mientras que el resto de
+las criaturas esperan alejadas varios cientos de pies. Una vez
+que una posible presa ha sido avistada, el zezir vigía regresa
+e informa del tamaño y la dirección del objetivo. La manada
+entonces corre a interceptarlo. Una vez que alcanza su objertes tivo, los zezir corren hacia sus víctimas. Los primeros zezir de
+del- la manada rocían a sus oponentes con su rociada inflamable
+rras
+pegajosa y los siguientes zezir utilizan su chorro de chispas
+964 para inflamar el aire mismo. Los zezir suelen retirarse hasta
+Sy una distancia segura para mirar el incendio, repitiendo la
+táctica si es necesario.
+Un zezir ataca normalmente utilizando su dote Ataque podenle  roso,sufriendo una penalización de -5 a su ataque y ganando un
+para  bonificador+5 al daño.
+ndo Rociada inflamable (Ex): como acción estándar, un zezir
+han puede lanzar un esputo pegajoso segregado en las glándulas
+lose de su cuello, altamente inflamable y extremadamente caliente,
+mo cada 1d4 asaltos. El esputo ocupa un cono de 30' que inflige 2d6
+puntos de daño por fuego (Reflejos CD 20 mitad). La CD de la
+pri salvación se basa en la Constitución.
+nto. Si cualquier fuego encendido (como una antorcha o una
+atu- espada flamígera) está presente dentro del área o entra dentro
+de dicha área en el asalto siguiente, toda el área se incendia
+1 las durante 3 asaltos. Este efecto inflige 1dé6 de daño por fuego
+ara cada asalto a todas las criaturas y objetivos dentro del área (sin
+cias salvación).
+Chorro de chispas (Sb): como acción estándar, un zezir
+ilia- puede disparar desde su boca un chorro de chispas a un opoezir  nente, como ataque de toque a distancia. El chorro de chispas
+tiene un alcance de 30' sin incrementos de alcance.
+LOS ZEZIR EN EBERRON
+ante En el escenario de campaña de Eserron, los zezir son nativos del
+erca plano ardiente de Fernia y tienen el subtipo “extraplanario”.

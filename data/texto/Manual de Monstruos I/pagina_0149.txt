@@ -1,0 +1,87 @@
+Guardián escudo
+Ataque completo: 2 golpetazos +16 c/c (1d8+6)
+Espacio/Alcance: 10'/10'
+Ataques especiales:
+Cualidades especiales: almacenamiento de conjuros, curación rápida 5,
+encontrar amo, escudar a otro, guardia, rasgos de constructo, visión en
+la oscuridad hasta 60'
+Salvaciones: Fort +5, Ref +5, Vol +5
+Características: Fue 22, Des 10, Con -, Int -, Sab 10, Car 1
+Entorno: cualquiera
+Organización: solitario
+Valor de desafío: 8
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 16-24 DG (Grande);25-45 DG (Enorme)
+Ajuste de nivel: —
+Esta enorme aglomeración de piedra, madera y metal tiene el tamaño de un
+ogro y se parece a un báculo gigantesco con apéndices de piedra.
+Los guardianes escudo, creados por los lanzadores de conjuros para ser
+sus guardaespaldas, son constructos que protegen a sus amos mediante
+conjuros y resistencia.
+El guardián escudo, cuando se forma, se “ajusta” o “modula” a un amuleto particular. Desde ese momento, considerará al portador de ese amuleto su amo, protegiéndolo y siguiéndolo donde quiera que vaya, a no ser
+que se le ordene específicamente que no lo haga.
+Un guardián escudo obedece las órdenes verbales de su amo lo mejor
+que puede, aunque no se le da bien ninguna otra cosa que no sea el combate y, quizás, el trabajo manual sencillo. También puede “ajustarse” para
+llevar a cabo tareas concretas en momentos específicos o cuando se dan
+ciertas condiciones. El portador del amuleto puede llamar al guardián
+escudo desde cualquier distancia, y éste acudirá siempre y cuandost
+encuentre en el mismo plano.
+Un guardián escudo mide unos 9 de altura y pesa más de 1.200. 18
+Estas criaturas no pueden hablar, pero entienden las órdenes dedassaj
+cualquier idioma. Y
+COMBATE
+El guardián escudo es muy directo en la batalla, golpeando con sus duros
+puños de piedra. Ha sido fabricado para la defensa, y no impresiona dem
+siado cuando actúa de forma ofensiva.
+Almacenamiento de conjuros (St): un guardián escudo puede almacen '
+un conjuro de 4? nivel o inferior que haya sido ejecutado sobre él poro
+criatura. El guardián “lanza” este conjuro cuando se le ordena o tienelugar
+una situación predeterminada. Una vez utilizado, puede almacenar
+conjuro (u otra vez el mismo).
+Encontrar amo (Sb): sin importar la distancia, y mientras ambos
+encuentren en el mismo plano, el guardián escudo puede encontrara
+portador del amuleto (o sólo al amuleto, si aquél se lo ha quitado desp
+de llamar al guardián).
+Escudar a otro (St): el portador del amuleto con el que está ajustado pued
+activar esta aptitud defensiva si se encuentra a 100' o menos del guardián
+escudo. Como si fuera el conjuro del mismo nombre, transfiere al guardián.
+la mitad del daño que debería sufrir el portador del amuleto (estaaptitudno'
+proporciona la CA del conjuro ni los bonificadores de salvación),
+Guardia (Ex): si se le ordena hacerlo, el guardián escudo se mueveco
+rapidez al lado del portador del amuleto para defenderlo, bloqueandolo
+golpes y creando problemas a los enemigos. Todo ataque contra el porte
+dor del amuleto sufre un penalizador de —2 cuando el guardián escudose
+encuentre adyacente a su amo.
+CONSTRUCCIÓN
+Un guardián escudo está hecho de madera, bronce, piedra y acero, El coste d
+los materiales es de 5.000 po. El amo de la criatura puede construir el
+contratar a otros para que se encarguen de ello. Crear el cuerpo requies
+prueba con éxito de Artesanía (herrería) o Artesanía (carpintería) con CD
+amuleto “ajustado” se crea al mismo tiempo, y su coste (20.000 po)se incluyen.
+el coste del guardián. Después de crear el cuerpo, la criatura debe ser animada.
+mediante un prolongado ritual mágico que necesita un laboratorio o tallerpreparado especialmente, parecido al laboratorio de un alquimista y cuyo monte.
+cuesta 500 po. Si el creador está construyendo personalmente el cuerpo deb:
+criatura, la construcción y el ritual pueden llevarse a cabo al mismo tiempo.
+Pueden crearse guardianes escudo que tengan más de 15 DG, pero
+cada DG adicional añade +5.000 po al precio de mercado y el preciose
+incrementa en +20.000 po si el tamaño de la criatura aumenta a Enorme,
+modificándose en consecuencia también el coste de creación.
+NL 152, Fabricar constructo (consulta la página 304 al respecto), des
+limitado, discernir ubicación, escudar a otro, escudo, el lanzador debe seral:
+AMULETO
+Si el amuleto con el que está ajustado resulta destruido, el guardián escudo;
+deja de funcionar hasta que se cree uno nuevo. Si el portador muriese pen
+el amuleto quedase intacto, el guardián escudo llevaría a cabo la últimi
+orden que se le hubiera dado.
+ARUDINAL
+Los guardinales son una raza de celestiales, o ajenos buenos, originar
+de los campos benditos del Elíseo. Cuando están en su hogar, se cuen
+entre las más pacíficas de las criaturas, propensos a la risa y difíciles de
+enfadar. Sin embargo, cuando se encuentran lejos del Elíseo, muestn 1
+un aspecto muy diferente, no toleran en absoluto el mal y con fre
+deambulan por el cosmos buscándolo para hacerle frente.
+Los guardinales hablan celestial, dracónico e infernal, aunque puedés:
+hablar con casi cualquier criatura gracias a su aptitud de don de lenguas.
+Rasgos de guardinal: un guardinal posee los rasgos siguientes (sal:
+que se indique lo contrario en la ficha de una criatura).

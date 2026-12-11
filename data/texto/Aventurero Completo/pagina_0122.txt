@@ -1,0 +1,99 @@
+ataques de oportunidad. Así pues, llenar un soporte para
+cápsulas de armas triple vacío requiere tres acciones de
+asalto completo.
+Uno de estos dispositivos puede llenarse con una sola
+dosis de un veneno de herida. La activación de la cápsula
+recubre el arma con éste, lo que permite al portador infligir
+impactos tóxicos con ella. Un personaje que utiliza veneno
+de esta manera se enfrenta a todos los peligros habituales
+de su uso (incluyendo la exposición accidental al activar la
+cápsula o al sacar un 1 natural en la tirada de ataque).
+Arrasafantasmas: una cápsula alquímica de arrasafantasmas baña un arma cuerpo a cuerpo o arrojadiza con un
+espeso líquido gris. Esta sustancia permite que el arma ignore
+la posibilidad de fallo que habitualmente se aplica cuando el
+portador combate contra criaturas incorporales (como si el
+arma tuviera la propiedad mágica de fantasmal). Los efectos
+de la cápsula tienen una duración de 3 asaltos.
+Chisparrápida: una cápsula alquímica de chisparrápida
+cubre un arma cuerpo a cuerpo o arrojadiza con una delgada
+capa de aceite que crepita y chispea con peligrosa energía eléctrica. Esta sustancia permite al arma infligir daño adicional
+por electricidad durante un breve tiempo sin dañar a ésta o
+a su portador. Un arma tratada con chisparrápida inflige 1d6
+puntos de daño por electricidad con cada golpe con éxito.
+Los efectos de la cápsula tienen una duración de 1 asalto,
+finalizando al inicio del siguiente turno del esgrimidor. Este
+daño por electricidad no se apila con ningún otro del mismo
+tipo que inflija el arma.
+Escarcharrápida: una cápsula alquímica de escarcharrápida recubre un arma cuerpo a cuerpo o arrojadiza con una
+delgada capa de aceite que al instante enfría la hoja a una
+temperatura peligrosamente baja. Esta sustancia permite
+al arma infligir daño adicional por frío durante un breve
+tiempo sin dañar a ésta o asu portador. Un arma tratada con
+escarcharrápida inflige 1d6 puntos de daño por frío con cada
+golpe con éxito.
+Los efectos de la cápsula tienen una duración de 1 asalto,
+finalizando al inicio del siguiente turno del esgrimidor. Este
+daño por frío no se apila con ningún otro del mismo tipo
+que inflija el arma.
+Llamarrápida: una cápsula alquímica de llamarrápida
+cubre un arma cuerpo a cuerpo o arrojadiza con una delgada
+capa de aceite que estalla en llamas inmediatamente. Esta
+sustancia permite al arma infligir daño adicional por fuego
+durante un breve tiempo sin dañar a ésta o a su portador.
+Un arma tratada con llamarrápida inflige 1d6 puntos de
+daño por fuego con cada golpe que tenga éxito. Los efectos
+de la cápsula tienen una duración de 1 asalto, finalizando
+al inicio del siguiente turno del esgrimidor. Este daño por
+fuego no se apila con ningún otro del mismo tipo que inflija
+el arma.
+Platarrápid
+unarma cuerpo a cuerpo o arrojadiza con un espeso líquido
+na cápsula alquímica de platarrápida baña
+plateado. Esta sustancia permite al arma infligir daño como
+si estuviera revestida de plata (incluyendo el penalizador de
+—4 habitual a las tiradas de daño por armas plateadas). Los
+efectos de la cápsula tienen una duración de 3 asaltos y anulan
+cualquier otro efecto especial por material del arma.
+TaBLa 4—4: CÁPSULAS ALQUÍMICAS DE ARMAS
+CD de
+da Artesanía
+Objeto Precio — Duración (Alquimia)
+Soporte para cápsulas de armas100 po n/a n/a
+Soporte para cápsulas de armas 450po n/a n/a
+triple
+Arrasafantasmas 100po  3asaltos 35
+Chisparrápida 25po  Tasalto 25
+Escarcharrápida 25po  Tasalto 25
+Llamarrápida 25po  1asalto 25
+Platarrápida sOpo  3asaltos 30
+HERRAMIENTAS Y EQUIPO
+PARA HABILIDADES
+Ciertos equipos son especialmente útiles si posees determinadas
+habilidades. En la mayoría de los casos, los objetos descritosen
+este apartado amplían y especifican las herramientas de gran
+calidad descritas en el Manual del jugador (páginas 129, 130y 131).
+A menos que se indique lo contrario, los objetos aquí descritos
+no están disponibles en sus versiones de gran calidad.
+Cono auditivo: este aparato está hecho para escuchara
+través de puertas y otras superficies sólidas. Proporciona un
+bonificador de circunstancia de +2 a las pruebas de Escuchar
+realizadas a través de una puerta o algún otro obstáculo sólido
+y relativamente delgado.
+Equipo de camuflaje: esta bolsa contiene pinturas para la
+cara, tinte, telas teñidas y otros accesorios apropiados para crear
+unaspecto camuflado. El equipo es la herramienta perfecta para
+ocultarse y proporciona un bonificador de circunstancia de +2
+a las pruebas de Esconderse. Ganar este bonificador requiere
+un 1 minuto de trabajo. Se gasta tras 10 usos.
+Herramientas de ladrón de cuchara larga: estas herramientas de ladrón especialmente modificadas están montadas
+en unos mangos largos y delgados que permiten al que los utiliza
+manipular pestillos y cerraduras, así como tantear trampas
+desde una posición de hasta 5' de distancia y situada a un lado
+del mecanismo objetivo. Un espejo de 1” de diámetro encajado
+en un largo mango proporciona una buena vista del objeto que
+está siendo manipulado. Si bien algunas trampas pueden infligir
+daño incluso a distancia, estas herramientas le hacen posible
+a un pícaro precavido evitar muchos riesgos comunes como
+agujas envenenadas, chorros de ácido y otros por el estilo.
+Utilizar estas herramientas requiere mucho más tiempoy
+es menos preciso que una estrategia directa; las herramientas

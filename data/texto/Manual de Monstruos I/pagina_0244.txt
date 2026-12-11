@@ -1,0 +1,115 @@
+cuando resulta necesario. Sin embargo, jamás combaten hasta la
+-muerte, si pueden evitarlo.
+Aptitudes sortílegas: a voluntad: detectar magia, detectar pensamientos (CD 13), estallar (CD 13), martillo del caos (CD 15), miedo (CD 15),
+protección contra la ley y ver lo invisible. 3 al día: bola de fuego (CD 14),
+disipar la ley (CD 16) y oscuridad profunda. Estas aptitudes son como los
+¡conjuros lanzados por un lanzador de 92 nivel. La CD de la salvación
+po el bonificador de Carisma.
+Cambiar forma (Sb): un slaad verde puede asumir cualquier forma
+¡humanoide de tamaño Mediano o Grande como acción estándar. En
+orma humanoide, el slaad verde pierde sus ataques de garras y morha aunque en cambio puede equiparse con armas y armadura de
+¡acuerdo a su apariencia. La criatura puede permanecer en una forma
+hasta que escoge asumir una nueva. Un cambio de forma no puede
+ser disipado, pero el slaad verde recuperará su forma natural cuando
+.muera. Un conjuro de visión verdadera revelará su forma natural.
+- Convocar slaad (St): una vez al día, un slaad verde puede intentar
+¡convocar a otro slaad verde con un 40% de posibilidades de éxito. Esta
+aptitud es equivalente a un conjuro de 5.” nivel.
+SLAAD GRIS
+Ajeno Mediano (caótico, extraplanario)
+Iniciativa: +7
+Velocidad: 30' (6 casillas)
+CA: 24 (+3 Des, +11 natural), toque 13, desprevenido 21
+¡Ataque base/Presa: +10/+14
+¡Ataque completo: 2 garras +15 c/c (2d4+4) y mordisco +12 c/c (2d8+2)
+¡Espacio/Alcance: 5'/5'
+¡Ataques especiales: aptitudes sortílegas, convocar slaad
+¡Cualidades especiales: cambiar forma, curación rápida 5,
+inmunidad a los ataques sónicos, reducción del daño 10/legal,
+resistencia al ácido 5, a la electricidad 5, al frío 5 y al fuego S,
+visión en la oscuridad hasta 60'
+Salvaciones: Fort +12, Ref +10, Vol +9
+Características: Fue 19, Des 17, Con 21, Int 14, Sab 14, Car 14
+Habilidades: Avistar +15, Buscar +15, Concentración +15,
+Conocimiento de conjuros +17, Esconderse +16, Escuchar +15,
+Moverse sigilosamente +16, Saber (arcano) +15, Saltar +17,
+Supervivencia +5 (+7 a seguir rastros), Trepar +17
+Dotes: Ataque múltiple, Dote de creación de objetos (una
+cualquiera), Iniciativa mejorada, Soltura con un arma (garra)
+Entorno: el caos cambiante del Limbo
+Organización: solitario o pareja
+Valor de desafío: 10
+Tesoro: doble estándar
+Alineamiento: caótico neutral (normalmente)
+Ayance: 11-15 DG (Mediano); 16-30 DG (Grande)
+¡Ajuste de nivel: +6
+Enjuto y de mirada rápida, este humanoide se parece a una rana bípeda.
+Su piel es de un color gris moteado, y sus dedos son largos y terminados
+en garras. Es tan alto como un humano.
+Todo slaad verde que logre sobrevivir durante más de un siglo se marchará para permanecer en soledad al menos un año. Transcurrido ese
+tiempo, regresará convertido en un slaad gris más pequeño y encorvado y dedicará la mayor parte de su tiempo y atención al estudio de
+la magia. A los slaad grises les gusta crear objetos mágicos con los que
+¡incrementar su poder personal.
+mbate
+Los slaad grises prefieren combatir a distancia utilizando sus aptitudes
+¡sortílegas, aunque tampoco le tienen miedo al cuerpo a cuerpo.
+Aptitudes sortílegas: a voluntad: círculo mágico contra la ley, detectar
+magia, estallar, identificar, invisibilidad, martillo del caos (CD 16), oscuridad
+profunda, rayo relampagueante (CD 15) y ver lo invisible; 3 al día: animar
+los objetos, disipar la ley (CD 17) y volar, 1 al día: palabra de poder aturdidor.
+Estas aptitudes son como los conjuros lanzados por un lanzador de 102
+nivel, La CD de la salvación utiliza el bonificador de Carisma.
+Cambiar forma (Sb): un slaad gris puede asumir cualquier forma humanoide como acción estándar. En forma humanoide, el slaad gris pierde sus
+ataques de garras y mordisco, aunque en cambio puede equiparse con armas
+y armadura de acuerdo a su apariencia. La criatura puede permanecer en una
+forma hasta que escoge asumir una nueva. Un cambio de forma no puede
+ser disipado, pero el slaad gris recuperará su forma natural cuando muera.
+Un conjuro de visión verdadera revelará su forma natural.
+Convocar slaad (St): 2 veces al día, un slaad gris puede intentar
+convocar a 1-2 slaad rojos o 1 slaad azul, con un 40% de posibilidades
+de éxito, o bien a 1 slaad verde con un 20% de posibilidades. Esta aptitud es equivalente a un conjuro de 5* nivel.
+SLAAD DE LA MUERTE
+Ajeno Mediano (caótico, extraplanario)
+Iniciativa: +10
+Velocidad: 30' (6 casillas)
+CA: 28 (+6 Des, +12 natural), toque 16, desprevenido 22
+Ataque base/Presa: +15/+20
+Ataque: garra +20 c/c (3d6+5 más aturdimiento)
+Ataque completo: 2 garras +20 c/c (3d6+5 más aturdimiento) y
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, aturdimiento, convocar slaad
+Cualidades especiales: cambiar forma, curación rápida 5,
+inmunidad a los ataques sónicos, reducción del daño 10/legal,
+resistencia al ácido 5, a la electricidad 5, al frío 5 y al fuego 5,
+telepatía hasta a 100', visión en la oscuridad hasta 60'
+Salvaciones: Fort +14, Ref +15, Vol +13
+Características: Fue 21, Des 23, Con 21, Int 18, Sab 18, Car 18
+Habilidades: Avistar +22, Buscar +22, Concentración +15,
+Escapismo +24, Esconderse +24, Escuchar +22, Intimidar +22,
+Moverse sigilosamente +24, Saber (dos cualesquiera) +22, Saltar
++23, Supervivencia +12 (+14 a seguir rastros), Trepar +23, Uso de
+cuerdas +6 (+8 con ataduras)
+Dotes: Ataque múltiple, Ataque poderoso, Gran hendedura,
+Hendedura, Iniciativa mejorada, Romper arma mejorado
+Entorno: el caos cambiante del Limbo
+Organización: solitario o pareja
+Valor de desafío: 13
+Tesoro: doble estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: 16-22 DG (Mediano); 23-45 DG (Grande)
+Ajuste de nivel: —
+Enjuto y de mirada rápida, este humanoide se parece a una rana bípeda.
+Su piel es de un color gris moteado, y sus dedos son largos y terminados
+en garras. Es tan alto como un humano.
+Los slaad de la muerte son slaad grises sometidos a un misterioso ritual
+que los transforma en auténticas máquinas de matar. Aunque poseen
+aptitudes sortílegas como los slaad grises, los slaad de la muerte se
+concentran más en el asesinato que en el poder mágico. Su aspecto es
+idéntico al de los slaad grises.
+Todos los slaad obedecen las órdenes de los slaad de la muerte, más
+por miedo que por otra cosa. Los slaad de la muerte representan la
+corrupción del caos puro por parte del mal, en lugar de representar
+auténticamente a esa primera fuerza.
+Combate
+Aunque la maestría que demuestra el slaad de la muerte con sus armas
+naturales es terrible, esta criatura disfruta esgrimiendo las armas mágicas que tenga a su disposición.

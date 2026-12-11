@@ -1,0 +1,105 @@
+Ajeno Mediano (extraplanario, maligno, yugoloth)
+Iniciativa: +3
+Velocidad: 30' (6 casillas)
+CA: 21 (natural +8, Destreza +3), toque 13, desprevenido 18
+Ataque base/Presa: +18/+19
+Ataque: espada larga +3 +22 c/c (1d8+4) o rayo +22 toque a
+distancia (como el conjuro)
+Ataque completo: espada larga +3 +22/+17/+12/+7 c/c (
+(1d8+4/19-20) o rayo +22 toque a distancia (como el conjuro)
+Frente/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, convocar yugoloth,
+mirada hipnótica
+Cualidades especiales: inmunidad al ácido y veneno, RC 25,
+RD 15/buena, RE 10 (frío, fuego y electricidad), telepatía 100'
+Tiros de salvación: Fort +16, Ref +14, Vol +15.
+Características: Fue 13, Des 16, Con 21, Int 16, Sab 15, Car 19
+Habilidades: Averiguar intenciones +21, Avistar +22,
+Buscar +21, Concentración +26 (+30 si lanza a la defensiva),
+Conocimiento de conjuros +26, Diplomacia +23, Engañar
++22, Escuchar +20, Intimidar +27, Moverse sigilosamente
++21, Saber (arcano) +27, Saber (los Planos) +27
+Dotes: Apresurada aptitud sortílega (rayo abrasador), Conjuro
+en combate, Disparo a bocajarro, Disparo preciso, Soltura
+con un arma (rayo), Soltura con una escuela de magia
+(encantamiento), Voluntad de hierro
+Entorno: la Eternidad desolada de Gehenna
+Organización: solitario o pareja
+Valor de desafío: 13
+Tesoro: doble estándar más espada larga +3
+Alineamiento: siempre neutral maligno
+Avance: 19-30 DG (Mediano); 31-39 DG (Grande)
+Ajuste de nivel: +5
+Esta figura delgada del piel oscura y aspecto
+alienígena es temible de contemplar.
+Su cabeza larga y sus ojos bulbosos
+le confieren a su rostro un aspecto
+impresionantemente maligno.
+Los ultroloth son los oficiales
+de élite en los ejércitos yugoloth, dirigiendo las tropas y
+obstaculizando los planes
+del enemigo. En el competitivo entorno de Gehenna,
+se las tienen continuamente
+unos con otros y continuamente conspiran para aumentar su poder.
+Los ultroloth tienen una
+reputación bien merecida
+por su crueldad. A menudo
+se quedan sobre los enemigos caídos, insultándolos
+y torturándolos en lugar de
+darles una muerte rápida.
+Muchos llevan los dedos
+cercenados de sus víctimas en
+macabros collares. Es raro que se
+Ultroloth
+involucren en persona en un combate, dejando ese trabajo para
+sus esbirros.
+Un ultroloth es un humanoide envuelto en una túnica, con
+una cabeza alargada que carece de rasgos, excepto dos grandes”
+ojos que consisten en un remolino de color. Su piel es de un color
+gris moteado. Altos y delgados, los ultroloth miden 6' de alto y
+Los ultroloth hablan abisal, dracónico e infernal.
+¿OMBATE :
+Los ultroloth prefieren trabajar detrás de las filas de los mezzoloth
+o nycaloth, utilizando sus aptitudes sortílegas para desequilibrar
+alos enemigos. Un capitán ultroloth normalmente levantamuros
+de fuego para ayudar a las tropas de primera línea. Si la batalla
+está equilibrada, utiliza símbolo de muerte para causar desórdenes
+entre las filas de los enemigos. Un ultroloth casi siempre se retira
+si el combate cuerpo a cuerpo empieza a irle mal, asumiendo que
+prácticamente ha perdido la batalla en ese punto.
+Lo ideal sería que los ultroloth no lucharan en absoluto. Utilizan invisibilidad o alterar el propio aspecto para acercarse a los enemigos y utilizar su mirada hipnótica. Una vez que sus oponentes
+están en trance, son una presa fácil para las otras aptitudes de los
+ultroloth.
+Las armas naturales de un ultroloth, así como cualquier arma
+que esgrima, se consideran armas de alineamiento malignos a
+efectos de superar la RD.
+Mirada hipnótica (Sb): igual que pauta hipnótica lanzada por
+un hechicero de 18 nivel, sin límite de DG, Voluntad CD 23
+niega. La CD de la salvación se basa en el Carisma.
+Aptitudes sortílegas: a voluntad: alterar
+el propio aspecto, escudriñar, forma gaseosas,
+invisibilidad, miedo (CD 18), muros de
+fuego, ojos fisgones, oscuridad profunda,
+profanar, rayo abrasador (+22 toque a
+distancia), rayo de debilitamiento
+(+22 toque a distancia), rayo de
+fatiga (+22 toque a distancia),
+sugestión (CD 18), ver lo invisible;
+3/día: enervación (+22 toque a
+distancia), geas/empeño (CD 21),
+ligadura (CD 23), sugestión de
+masas (CD 21); 1/día: símbolo de
+muerte (CD 22). Nivel de lanza-
+Convocar yugoloth (St):
+una vez al día, un ultroloth
+puede intentar convocar 1d4
+nycaloth, 1dé mezzoloth u
+otro ultroloth con un 35% de
+posibilidades.
+Inmunidades (Ex): los
+ultroloth son inmunes al
+veneno y al ácido.
+Telepatía (Sb): los ultroloth pueden comunicarse
+telepáticamente con cualquier
+criatura que posea un idioma y
+se encuentre a menos de 100'

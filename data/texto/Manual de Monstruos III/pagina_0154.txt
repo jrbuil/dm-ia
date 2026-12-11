@@ -1,0 +1,109 @@
+QUELICERO
+Sabandija Mediana
+Iniciativa: +4
+Velocidad: 30' (6 casillas), Tr 30"
+CA; 19 (natural +5, Destreza +4), toque 14, desprevenido 15
+Ataque base/Presa: +9/+17
+Ataque completo: 2 garras +13 c/c (1d6+2) y mordisco +8 c/c
+Frente/Alcance: 5/5
+Ataques especiales: absorción de sangre, agarrón mejorado
+Cualidades especiales: imitación, inmunidad al sonido,
+olfato, rasgos de sabandija, visión en la
+oscuridad 60'
+Salvaciones: Fort +9, Ref +8,
+Vol +5
+Características: Fue 14, Des
+Car 12
+Habilidades: Escuchar +9,
+Esconderse +12, Trepar +10
+Dotes: Sutileza con un
+arma?
+Entorno: montañas cálidas
+Organización: solitario o
+Valor de desafío: 6
+Tesoro: estándar
+Alineamiento:
+siempre neutral
+Avance: 13-16 DG
+(Grande)
+Ajuste de nivel: —
+Esta criatura parece una araña
+negra larga y delgada tan grande
+como un humano. Dos delgados
+brazos se extienden desde el
+pequeño cuerpo del insecto,
+terminando en garras de
+aspecto afilado. Un extraño par
+de gruesas antenas surge de lo alto
+de su cabeza como si fuese un tenedor
+bifurcado.
+Quelíc
+El quelícero es una criatura arácnida que reproduce
+cualquier sonido que escucha. Los quelíceros son un problema
+habitual en los pueblos y ciudades construidas en climas cálidos,
+donde las sabandijas suelen vivir en vecindarios poco salubres.
+Un quelícero puede recordar y reproducir cualquier sonido.
+No entiende el habla, pero puede reproducir muchos de los sonidos que la componen. La criatura prueba cada sonido que conoce,
+comprobando cual es mejor para atraer presas. A menudo, los
+sonidos más útiles son los gritos de la víctima anterior.
+Desde sus madrigueras ocultas, seducen a sus víctimas hasta
+su perdición reproduciendo los sonidos que oyen. Los guerreros de nobles intenciones corren hacia la guarida del quelícero
+para rescatar a un inocente, solamente para descubrir que es él
+quien necesita que lo rescaten. Una vez que alguien entra en el
+territorio de un quelícero en busca del origen de los sonidos,
+la criatura ataca, dejando el cuerpo drenado en otra parte de la
+ciudad. Las infestaciones se confunden a menudo con la obra
+de vampiros, pero el ajo y el agua bendita no funciona contra
+los quelíceros.
+El quelícero esta compuesto sobre todo por sus largas patas y
+sus brazos, midiendo 4' de alto y unos 5' de diámetro, aunque su
+cuerpo sólo tiene el tamaño de una mochila llena. No pesa más
+de sob.
+OMBATE
+Los quelíceros siempre intentan emboscar a su objetivo, saltando
+desde las sombras mientras conducen a una criatura hacia su
+guarida. Como no pueden calibrar de verdad las posibilidades
+de éxito, siempre saltan para atacar incluso aunque entre en su
+guarida un grupo grande, lo que les conduce a huir si el combate
+se pone en su contra.
+Absorción de sangre (Ex): un quelícero
+puede absorber la sangre de una
+criatura viva realizando con éxito
+una prueba de presa. Si sujeta a
+su adversario, absorbe su sangre,
+infligiendo 1d4 puntos de daño
+a la Constitución cada asalto que
+realice con éxito una prueba de
+presa.
+Agarrón mejorado (Ex):
+para utilizar esta aptitud,
+un quelícero debe impactar
+con su ataque de garra. A
+continuación puede intentar comenzar una presa como
+acción gratuita sin provocar
+ataques de oportunidad. Si gana
+la prueba de presa establece un
+agarre y puede intentar sujetar a la
+criatura en los asaltos subsiguientes.
+Un quelícero posee un bonificador
+racial +4 a las pruebas de presa y utiliza
+su modificador de Destreza en lugar de
+su modificador de Fuerza cuando realiza
+una presa.
+Imitar (Ex): un quelícero puede repetir cualquier sonido que escuche como
+una acción gratuita. Esta aptitud funciona
+de manera similar al conjuro sonido fantasma
+ero (Voluntad CD 17 incredulidad), excepto que el
+sonido siempre esta centrado en el quelícero. La táctica
+predilecta de la criatura es reproducir una voz débil o confusa,
+haciendo que la presa potencial se acerque más para escuchar
+mejor. La CD de la salvación se basa en el Carisma.
+Habilidades: los quelíceros tienen un bonificador racial +8
+a las pruebas de Esconderse y Escuchar. Un quelícero también
+posee un bonificador racial +8 a las pruebas de Trepar y siempre
+puede elegir 10 en una prueba de Trepar, incluso si esta apresurado o amenazado.
+OS QUELÍCEROS EN EBERRON
+Los quelíceros merodean por los picos Aullantes, al norte de
+Zilargo, donde se alimentan de leones de montaña, humanoides
+y otros depredadores débiles. Sus enemigos naturales incluyen a
+las quimeras, las mantícoras y los dracos.

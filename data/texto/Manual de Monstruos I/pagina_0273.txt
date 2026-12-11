@@ -1,0 +1,115 @@
+Organización: solitario o colonia (6-11)
+Valor de desafío: 2
+Avance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Estos agresivos depredadores acuáticos miden entre 11 y 12 de largo. Generalmente, permanecen sumergidos en ríos o marjales, asomando solamente los
+ojos y fosas nasales, al acecho de una presa que se ponga a su alcance.
+Combate
+Agarrón mejorado (Ex): para utilizar esta aptitud, el cocodrilo debe acertar con su ataque de mordisco a un oponente de tamaño Mediano o inferior.
+Entonces puede intentar efectuar una presa como acción gratuita sin provocar
+un ataque de oportunidad. Si tiene éxito en la prueba de presa resultante, el
+cocodrilo conseguirá inmovilizar a su oponente con la boca y lo arrastrará bajo
+el agua, intentando sujetarlo en el fondo,
+Contener la respiración (Ex): un cocodrilo puede contener su respiración durante una cantidad de asaltos igual a 4 x su puntuación de Constitución antes de que corra riesgo de ahogarse.
+Habilidades: un cocodrilo posee un bonif racial de +8 a cualquier prueba
+de Nadar para efectuar cualquier acción especial o evitar un peligro. Siempre
+puede elegir 10 en una prueba de Nadar, incluso si está distraído o en peligro.
+Puede utilizar la acción de correr mientras esté nadando, siempre que lo haga
+en línea recta.
+*Un cocodrilo obtiene un bonificador racial de +4 a las pruebas de Esconderse cuando está en el agua. Adicionalmente, puede permanecer en el agua
+asomando solamente los ojos y las fosas nasales, obteniendo un bonificador +10
+de cobertura a las pruebas de Esconderse.
+COCODRILO GIGANTE
+Animal Enorme
+Dados de golpe: 7d8+28 (59 pg)
+Iniciativa: +1
+Velocidad: 20' (4 casillas), Nd 30"
+CA: 16 (2 tamaño, +1 Des, +7 natural), toque 9, desprevenido 15
+Ataque base/presa: +5/+21
+Ataque completo: mordisco +11 c/c (2d8+12) o coletazo +11 c/c (1d12+12)
+Espacio/Alcance: 15'/10'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: contener la respiración, visión en la penumbra
+Salvaciones: Fort +9, Ref +6, Vol +3
+Características: Fue 27, Des 12, Con 19, Int 1, Sab 12, Car 2
+Habilidades: Avistar +5, Esconderse +1*, Escuchar +5, Nadar +16
+Dotes: Aguante, Alerta, Soltura con una habilidad (Esconderse)
+Entorno: marjales cálidos
+Organización: solitario o colonia (6-11)
+Valor de desafío: 4
+Avance: 8-14 DG (Enorme)
+Ajuste de nivel: —
+Estas enormes criaturas suelen vivir en agua salada y pueden medir más
+de 20' de largo. Los cocodrilos gigantes luchan y se comportan igual que
+sus primos más pequeños.
+COMADREJA
+Animal Menudo
+Dados de golpe: 1/2 d8 (2 pg)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), Tr 20'
+CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenida 12
+Ataque base/presa: +0/-12
+Ataque: mordisco +4 c/c (1d3-4)
+Ataque completo: mordisco +4 c/c (1d3-4)
+Espacio/Alcance: 2 1/2'/0'
+Ataques especiales: aferrarse
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +2, Ref +4, Vol +1
+Características: Fue 3, Des 15, Con 10, Int 2, Sab 12, Car 5 j
+Habilidades: Avistar +3, Equilibrio +10, Esconderse +11, Moverse | 4
+sigilosamente +8, Trepar +10
+_Dotes: Sutileza con las armas
+Entorno: colinas templadas
+Organización: solitaria
+Valor de desafío: 1/4
+Avance: —
+Ajuste de nivel: — y
+Estos mamíferos pequeños son depredadores agresivos, pero suelen!
+limitarse a presas más pequeñas. Las estadísticas que te presentamos aquí
+también pueden aplicarse a los hurones.
+Combate |
+Aferrarse (Ex): si una comadreja acierta con su ataque de mordisco,
+utilizará sus poderosas mandíbulas para pegarse al cuerpo de su oponente,
+¿e infligirá automáticamente daño por mordisco cada asalto que permanezca,
+_aferrada. Una comadreja aferrada pierde su bonificador de Des a la CA y
+tendrá CA 12. Una comadreja aferrada puede ser golpeada con un armao,
+apresada a su vez. Para quitarse una comadreja aferrada mediante una presa,
+el oponente debe conseguir un resultado de 'sujetar' contra la criatura,
+pruebas de Moverse sigilosamente y un bonificador racial de +8 a las de.
+Equilibrio y Trepar. Utilizan su modificador de Destreza para las pruebas.
+de Trepar. Una comadreja siempre puede elegir 10 en una prueba de|
+Trepar, incluso si está apresurada o amenazada. |
+CUERVO 15
+Animal Menudo W
+Dados de golpe: 1/4 d8 (1 pg) e
+Iniciativa: +2
+Velocidad: 10' (2 casillas), Vl 40' (regular) |M
+CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenido 12
+Ataque base/presa: 0+/-13
+Ataque: garra +4 c/c (1d2-5)
+Ataque completo: garra +4 c/c (1d2-5)
+Espacio/Alcance: 2 1/2'/0'
+Ataques especiales: -
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +2, Ref +4, Vol +2
+Características: Fue 1, Des 15, Con 10, Int 2, Sab 14, Car 6 '
+Habilidades: Avistar +5, Escuchar +3
+Dotes: Sutileza con las armas
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 1/6 P
+Avance: —
+Ajuste de nivel: —
+Estas lustrosas aves negras miden unos 2' de largo y tienen una enverga- 1
+dura de alas de unos 4. Combinan ambas garras en un único ataque.
+Las estadísticas que te presentamos aquí pueden describir a la mayoría
+de pájaros no depredadores de un tamaño parecido.
+ELEFANTE 18
+Animal Enorme A
+Iniciativa: +0 ]
+Velocidad: 40' (8 casillas) dl ! Ú
+CA: 15 (2 tamaño, +7 natural), toque 8, desprevenido 15
+Ataque base/presa: +8/+26
+Ataque: cornada +16 c/c (2d8+15)
+¡Ataque completo: golpetazo +16 c/c (2d6+10) y 2 pisotones +11 c/c
+Espacio/Alcance: 15'/10'

@@ -1,0 +1,106 @@
+20) evita; 70' de profundidad (Zd6, caída); blancos. múltiples. (todos los
+blancos en una zona de 10'<10'); estacas de pozo (Atq +10 cuerpo a cuerpo,
+1d4 estacas por blanco para 1d4+5 más veneno.cada una); veneno (veneno
+de avispa gigante, TS Fortaleza [CD 18] resiste, 1dé Des/1d6 Des); Buscar
+(CD 20); Inutilizar mecanismo (CD 20). Precio.de mercado: 11.910 po. L
+Trampa de nube incendiaria: VD 9; dispositivo mágico; disparador de proxi-¿
+midad (alarma); rearme automático; efecto de conjuro (nube incendiaria, mago |
+Ide 15* nivel, TS Reflejos[ CD 22] mitad de daño, 4d6/asalto durante 15 asaltos);
+Trampas de VD 10
+Habitación aplastante: VD 10; mecánica; disparador de localización;
+rearme automático; los muros se juntan (16d6, aplastamiento); blancos
+múltiples (todos los blancos en una habitación de 1010"); inevitable; activación retardada (2 asaltos); Buscar (CD 22); Inutilizar mecanismo (CD
+20). Precio de mercado: 29.000 po.
+Trampa de paredes aplastantes: VD 10; mecánica; disparador de loca-
+¿lización; rearme automático; no hay tirada de ataque (18d6, aplastamiento); 4
+Buscar! (CD.20); Inutilizar mecanismo (CD 25). Precio de mercado: 25.000 po./
+| Trampa de consumir energía: VD 10; dispositivo mágico; disparador visual /
+(visión verdadera); rearme automático; Atq +8 de toque a distancia; efecto de,
+conjuro (consumir energía, mago de 17: nivel, TS Fortaleza [CD 23] niega, 2d4
+niveles negativos durante 24 horas); Buscar (CD 34); Inurilizar mecanismo
+Trampa de jaula de fuerza y convocar monstruo VII: VD 10; dispositivo mágico; disparador de proximidad (alarma); rearme automático; blancos múltiples
+| (una trampa de jaula de fuerza y una trampa de convocar monstruo VII que con-
+Lvocaa un hamatula); efecto de conjuro (jaula de fuerza, mago de 13* nivel); efec-
+Ltode conjuro (convocar monstruo VII, mago de 13; nivel, hamatula): Buscar (CD
+Nota: en realidad esta trampa es una trampa. de VD 8 que crea una jaula
+[de fuerza y una segunda trampa de VD 8 que convoca.a.un hamatula en la
+misma zona, Si ambas tienen éxito, el hamatula aparece. en el interior de la
+jaula de fuerza. Estos efectos son independientes entre sí.
+Trampa de foso con estacas envenenadas: VD.10; mecánica; disparador de localización; rearme manual; desactivación por cerradura oculta
+(Buscar [CD 25], Abrir cerraduras [CD 30), TS Reflejos (CD 20) evita; 50' de ,
+profundidad (5d6, caída); blancos múltiples (el primer blanco en cada una;
+de dos casillas de 5' adyacentes); estacas. de foso (Atq +10 cuerpo a. cuerpo, /-
+1d4 estacas por blanco para 1d4+5 más veneno cada una); veneno (veneno |.
+de gusano púrpura, TS Fortaleza [CD 24] resiste, 1d6 Fue/2d6. Fue); Buscar /
+(CD 16); Inutilizar mecanismo (CD 25). Precio de mercado; 19.700 po. |
+Trampa de lamento de la banshee; VD10; dispositivo mágico; disparador de proximidad (alarma); rearmeautomático; efecto de conjuro (lamento de la banshee, mago de 17. nivel, TS Fortaleza [CD 23] niega); blancos múltiples (hasta 17 criaturas);
+Buscar (CD 34); Inutilizar mecanismo (CD 34). Coste: 76,500 po, 6.120 PX.
+CÓMO DISEÑAR TRAMPAS
+Las trampas llevan mucho tiempo formando parte del arsenal del DM, pe-
+Lro con una aplicación astuta de la habilidad Arte (fabricación de trampas)
+Jos PIs podrán diseñar trampas únicas para mejorar las defensas de sus guaridas y fortalezas. Si uno de tus jugadores quiere hacer que su personaje diseñe y construya una trampa en particular (y quieres apoyar su idea), puedes hacer que el personaje siga el proceso descrito en esta sección,
+También puedes utilizar estas reglas para diseñar las trampas que planeas poner al paso de los desprevenidos PJs,
+Trampas mecánicas: diseñar una trampa mecánica es bastante más sencillo para un DM que para un personaje. jugador, porque no tienes que preocuparte de restricciones como realizar las pruebas de Arte (fabricación de
+¡trampas) o tener la cantidad de dinero necesaria a mano. Simplemente elige
+¡Jos elementos que quieres que tenga y añade los ajustes a su VD que esos ele-
+[mentos requieren (ver tabla 3-13) para conseguir el VD final,
+)— Trampas mecánicas diseñadas por PJs: si un personaje jugador quiere di-
+|señar y construir una trampa mecánica (y.yas a apoyar suidea), el primer |
+| paso que tiene que seguir el jugador es describirla. Asigna las característi- |
+cas apropiadas, haciendo los ajustes al coste de la trampa que esos ele-|
+mentos requieren, y dile al jugador cuánto le costará fabricar la trampa,
+(posteriormente . él puede decidir cambiar o quitar algunos elementos] |
+aumentando o disminuyendo el coste). Cuando el jugador y tú estéis del
+acuerdo en qué elementos contiene la trampa, puedes determinar suVD,.
+y de este número deducir la CD de las pruebas de Arte (fabricación del
+L trampas) que el personaje debe hacer para construirla.
+1 Trampas mágicas: al igual que las trampas mecánicas, no tienes que
+¡hacer más que decidir qué elementos quieres y después determinar el
+| VD de la trampa resultante (ver tabla 3-14).
+Trampas mágicas diseñadas por PJs: si un personaje jugador: quiere diseñarl
+¿y construir una trampa mágica, debe tener la dore Fabricar objeto maravi-,
+llloso. Además, debe ser capaz de lanzar el conjuro. o conjuros que requiera!
+la trampa, o si no, tener la posibilidad de contratar aun PNJ para que lan-,
+ce los conjuros por él (ver “PNJs lanzadores de conjuros”, pág..107). Cuan:
+do el jugador y tú estéis de acuerdo en qué conjuros y_otros elementos!
+contiene la trampa, puedes determinar el coste de los componentes de la]
+misma y su VD. A
+TABLA 3—13: MODIFICADORES AL VD PARA TRAMPAS MECÁNICAS
+_Rasgo pre Modificador al VD Bl
+¿CD para Buscar
+15 o menos SIMA " ]
+306 más e PET A ATT
+CD para Inutilizar mecanismo
+15 o menos 1 PR
+_¡CD salvación Reflejos (fosos u otras trampas con TS) +
+Bonificador de ataque (trampa.de ataque cuerpo a cuerpo o a distancia). Sl
++0 Ó menos 2
+Daño/Efecto A
+Daño medio +1/7 puntosk
+¿Rasgos diversos q TE
+Activación retardada (1 asalto) +3
+Activación retardada (2 asaltos) +2.
+Activación retardada (3 asaltos) +1
+Activación retardada (24 asaltos) —1
+Ataque de toque +1
+Blancos múltiples +1 (6 0 si es inevitable)
+Dispositivo alquímico Nivel del conjuro cuyo efecto se imita
+Estacas en un foso a
+Líquido +5
+Veneno 5 VD del veneno usado (ver a continuación
+Aceite de sangreverde +1 Raíz de terinav +5
+Bilis. de dragón _——————- +6-.- Raíz sanguinaria +]
+Bruma de la demencia +4 Residuo de hoja de cativera +3
+Efluvios somarreros +6 Veneno de araña Mediana__ +2
+Esencia de sombra +3 Veneno de avispa gigante 4.
+Extracto de loto negro +8 Veneno de ciempiés Pequeño. +11
+Hiñito azul +1 Veneno de draco +5,
+Hoja mota +5 Veneno de escorpión Gran: |
+Líg. cerebral de carroñero reptante +1. Veneno de gusano púrpura +4
+|_ Pasta deraíz de viraguia +3. Veneno de víbora negra...
+Polvo de ungol +3  Vomicalia +4
+¿* Redondea al múltiplo de 7 más próximo (redondea hacia arriba si la media
+| está exactamente entre dos números). Por ejemplo, una trampa que causa |
++ 2d8 puntos de daño (una media de 9 puntos) se redondea a la baja a 7,
+tras que una que causa 3d6 puntos de daño (una media de 10'5) se
+redondea al. alza 214,

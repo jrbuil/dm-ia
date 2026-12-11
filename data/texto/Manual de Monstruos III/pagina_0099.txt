@@ -1,0 +1,91 @@
+Gólem de acero umbrío
+Constructo Mediano (extraplanaric
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Vl 30' (perfecta)
+CA: 33 (natural +20, Destreza +3), toque 13,
+desprevenido 30
+Ataque base/Presa: +13/+20
+Ataque: golpetazo +20 c/c (2d6+7)
+Ataque completo: 2 golpetazos +20 c/c (2d6+7)
+Frente/Alcance: 5/5
+Ataques especiales: onda de pulso negativa
+Cualidades especiales: inmunidad a la magia, rasgos de constr
+RD 10/adamantita y magia, visión en
+la oscuridad 60, visión en la penumbra
+Tiros de salvación: Fort +6, Ref +9, Vol +6
+Características: Fue 24, Des 16, Con —,
+Int, Sab 11, Car 7
+Habilidades: Esconderse +15, Moverse sigilosamente
+Dotes: -
+Entorno: plano de la Sombra
+Organización: solitario o equipo (1 más 2d4 sombras m:
+Valor de desafío: 11
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 19-26 DG (Mediano);
+Ajuste de nivel: la Noche interminable, y los ofreció a su aprendiz vampírico
+Osilvune. Entonces envió a su aprendiz para que crease un reino
+en Eberron. Osilvune se convirtió en gobernante de su propio
+reino, pero su ambición le acarreó demasiados enemigos. Un
+día, simplemente desapareció de la faz de la tierra. Sus sirvientes
+proclaman que escondió sus riquezas en cámaras subterráneas
+secretas guardadas por los gólem de acero umbrío de Jahakinir,
+pero estas nunca han sido encontradas. Si el liche creó otros
+gólem de acero umbriío o si los secretos de su construcción han
+perdurado, perteneces todavía al misterio.
+LOS GÓLEM DE ACERO UMBRÍO
+EN FAERÚN
+El imperio humano de Imaskar dio origen a los primeros gólem
+de acero umbrío, los cuales fueron construidos para guardar
+los vastos tesoros de los malignos reyes-magos de Imaskar. Los
+gobernantes de otros reinos han patrocinado expediciones a las
+ruinas conocidas de Imaskar para desenterrar el conocimiento
+perdido de la construcción de los gólem de acero umbrío, pero
+se desconoce si esas expediciones han tenido éxito.
+GOLEM ALQUIMICO
+Constructo Grande
+Iniciativa: +1
+Velocidad: 20' (4 casillas)
+CA: 26 (natural +16, Destreza +1, tamaño —1), toque 10,
+desprevenido 25
+Ataque base/Presa: +16/+26
+Ataque: golpetazo +21 c/c (2d8+6 mas 2d6 ácido)
+Gólem de acero umbrío mayor
+)] Constructo Grande (extraplanario)
+30' (6 casillas), VÍ 30 (perfecta) E
+33 (tamaño -1, natural +22, Destreza +2), toque 11,
+desprevenido 31
+onda de pulso negativa : :
+cto, inmunidad a la magia, rasgos de constructo, RD 1:5/
+adamantita y magia, visión en la oscuridad 60,
+visión en la penumbra
++19 Esconderse +10, Moverse sigilosamente +18 t
+plano de la Sombra
+ayores) solitario o equipo (1 más 2d4 sombras mayores)
+siempre neutral
+Ataque completo: 2 golpetazos +21 c/c (2d8+6 mas 2d6 ácido)
+Frente/Alcance: 10/10'
+Ataques especiales: arma de aliento, bersérker, toque ácido
+Cualidades especiales: curación alquímica, inmunidad a
+la magia, rasgos de constructo, RD 10/adamantita y 20/
+perforante o cortante, ruptura, visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +7, Ref +8, Vol +7
+Características: Fue 23, Des 12, Con -, Int -, Sab 10, Car 1
+Habilidades: —
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o grupo (2-4)
+Valor de desafío: 11
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 23-33 DG (Grande); 34-44 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura grande con forma humanoide, con rasgos hinchados y deformados, se acerca pesadamente hacia ti. Bajo su piel
+se agitan fluidos.
+El cuerpo de un gólem alquímico está compuesto de una sola
+membrana transparente y dura, que tiene una forma humanoide,
+cuyo rostro normalmente imita la apariencia de su creador.
+Dentro de esta membrana se encuentra una barboteante colección de fluidos químicos tóxicos, que se mezclan y se separan al
+azar y proporcionan vida a la criatura. Un gólem alquímico no
+lleva vestimenta ni tiene posesiones. A pesar de la membrana

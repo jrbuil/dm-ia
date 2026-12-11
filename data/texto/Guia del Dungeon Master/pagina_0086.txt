@@ -1,0 +1,109 @@
+Necrófagos (3): VD 1; muertos vivientes Medianos; DG: 2412; pg 13,
++2, Arq +2 c/c (1d6+1 y parálisis, mordisco); Atg compl +2 c/c. (1d3 y parálisis, garras); Espacio/Alcance 5/5, AE fiebre de necrófago, parálisis;
+CE resistencia a la expulsión +2, rasgos de muerto viviente; AL CM; TS.
+| Habilidades y dotes: Avistar +7, Equilibrio +6, Esconderse +6, Moverse
+ptes +6, Saltar +5, Trepar
++5; Ataques múltiples (consulta el
+¡Manual de monstruos), Sutileza
+¿con un arma (mordisco).
+| Fiebre de necrófago (Sb): los. que su-
+¡fran el mordisco del necrófago.deberán tener éxito en una salvación
+de Fortaleza CD 12 0.sucumbirán a
+la fiebre de necrófago (periodo de
+¡incubación 1 día, daño 1d3 Con y
+11d3 Des). Un humanoide que muepa de fiebre de necrófago revive coimonecrófago al día siguiente a medianoche (ver el Manual de
+monstruos para más información).
+Parálisis (Ex): todo aquel que sea
+mordido o tocado por las garras
+del necrófago debe superar un TS
+¡de Fortaleza (CD 12) o quedará paizado 1d4+1 minutos. Los elfos
+[son inmunes a esta parálisis.
+Rasgos de muerto viviente: visión
+len la oscuridad hasta los 60. Inmu-
+¡ne al veneno, los efectos mágicos
+Le dormir, a la parálisis, el aturdi-
+¿miento y la enfermedad, y a los
+selectos de muerte. No se ve afecta-
+¡do por heridas críticas, daño no letal, consunción de característica ni
+consunción de energía. Inmune a
+losefectos que requieran una salvación de Fortaleza (a no ser que el
+efecto también funcione sobre objetos o sea inofensivo). No puede morir a causa del daño masivo, pero queda;
+destruido inmediatamente si sele reduce a 0 puntos de golpe o menos. No se
+ve afectado por los conjuros o aptitudes de revivir a los muertos o reencarnar.
+Todo personaje y criatura del D8zD posee numerosas aptitudes y caracte-
+¿rústicas diferentes. El bloque de estadísticas. de una criatura resume estos
+laiburos.
+| Al final de la aventura de ejemplo anterior, se proporcionaban bloques
+¡de estadísticas para las arañas y.los necrófagos con que se encontraban los
+PJs, Esta información. se ha sacado de las secciones de Manual de monstruos para esas criaturas y se presenta aquí de forma abreviada. Muchas
+aventuras publicadas contienen, para comodidad del usuario, bloques de
+estadísticas para las criaturas que incluyen, evitando que tengas que buscar la información en uno de los libros básicos (normalmente el Manual
+de monstruos) para poder dirigir la aventura. >
+Algunos bloques de estadísticas son menos desallados. q que otros, a veces debido a que esos personajes.o criaturas son “jugadores insignifican-
+¿1es” (plebeyos u otros PN]Js sin importancia) y a veces porque sólo ciertos
+laspectos.de la aptitudes de la criatura son relevantes para la aventura.
+jemplo,.el bloque de estadísticas de un dragón de oro sólo debería hacer mención.a que el dragón puede respirar bajo el agua si el lugar
+es ensenia odos una masa de agua lo bastante grande como
+¡para que esta aptitud pudiera ser útil.
+A continuación está el resumen de los elementos principales del blo-| ]
+que de estadísticas. Todos los términos utilizados en este resumen se dis-,
+cuten.con más detalle en algún otro lugar de las reglas. Para ejemplos de,
+bloques de estadísticas para varios tipos de personajes, consulta los PNJs |
+de ejemplo del capítulo 4. Para ejemplos de bloques de estadísticas para |
+distintos tipos de criaturas, consulta “Familiares' en las págs. 200.4-204...
+¿-— Nombre: la palabra o frase que identifica a la criatura.
+L_. Raza y clase: se proporciona.sólo para personajes con niveles.
+VD: el VD de una criatura individual de este tipo.
+Tamaño y tipo: la categoría de
+tamaño de la criatura y su tipo (y
+subtipo o subtipos, si procede).
+DG: los DG de la criatura (y todos los puntos de golpe que gane
+o pierda debido a su modificador
+de Constitución).
+pg; el total de puntos de salpe|
+de la criatura (por lo general la
+media de todos sus DG).
+Inic: el modificador de la criatura.en las pruebas de iniciativa...
+Vel: la velocidad base por tierra
+de la criatura, seguida de las velocidades para otros modos de mo-,
+vimiento, sies. aplicable.
+CA: la CA de la criatura contra
+los ataques más comunes, seguida
+de la CA contra ataques de toque
+(que ignoran armadura) y de la!
+CA cuando está desprevenida (o ;
+en cualquier otro momento en el,
+que no se permita usar el bonifi-,
+cador de Destreza. a la CA).
+Atq base: el ataque base de la
+criatura sin modificadores.
+Pre: el bonificador de presa de
+la criatura (ataque base + modificador de tamaño + bonificador de
+Fue).
+Atq: el ataque único que realiza
+la.criatura cuando lleva a cabo
+una acción de ataque (bonificador
+de ataque modificado dependiendo de.si es cuerpo a cuerpo oa distancia,
+cuánto daño inflige el ataque, y. el arma utilizada para el ataque).
+Atq compl: todos los ataques físicos que.la criatura puede hacer cuando lleva.a cabo una acción de ataque.completo (generalmente es lo mismo que el apartado 'Atg).
+Espacio/Alcance: qué espacio cuadrático ocupa en el tablero de batalla
+y cuánto. se extiende su alcance natural. La gran mayoría de las criaturas
+tienen un espacio/alcance de 5'/5'; de este modo, un bloque de estadísticas
+podría omitir este apartado a no ser que sea diferente del “por defecto”.
+AE: los ataques especiales de la criatura (algunos de los cuales puede
+que se describan con más detalle en el párrafo “Habilidades y dotes”.
+CE: las cualidades especiales de la criatura (algunas de las cuales puede que se describan. con-más detalle en el párrafo “Habilidades y dotes”)
+AL: la abreviatura de una. o dos letras que denota el alineamiento de la
+criatura.
+TS: los bonificadores a los Tiros de salvación de la criatura.
+Puntuaciones de característica: las puntuaciones de característica de la |
+criatura en el orden habitual (Fue, Des, Con, Int, Sab, Car).
+Habilidades y dotes:. en un párrafo aparte, una lista de todos los mesas]
+cadores de habilidad y. dotes de la criatura. J
+Detalles: a continuación se cubren los ataques especiales y cualidades.
+especiales que necesitan más explicación.
+Conjuros conocidos: para hechiceros y miembros de otras clases que no,
+preparan conjuros.
+Conjuros preparados: para magos, clérigos y mierslrós de otras clases
+que preparan conjuros. El bloque de estadísticas de un clérigo también
+incluye los dominios a los que tiene acceso (los conjuros de dominio tie-

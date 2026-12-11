@@ -1,0 +1,117 @@
+parecidas siguen las mismas reglas que los personajes, incluyendo aquellas
+referentes a ataques adicionales por un ataque base alto y penalizadores por
+combatir con dos armas. Esta categoría también incluye las armas improvisadas: objetos que se pueden encontrar en cualquier sitio, tales como rocas y
+maderos, que una criatura puede utilizar en combate (en principio se considerará como tal cualquier arma que no sea intrínseca de la criatura).
+Ciertas criaturas combinan ataques con armas naturales y manufacturadas
+cuando efectúan un ataque completo, Cuando lo hagan de esta manera, consideraremos el ataque con el arma manufacturada como el ataque principal, salvo
+que se indique lo contrario en la descripción de la criatura (el hecho de utilizar
+el arma manufacturada consume la mayor parte de la atención de la criatura), y
+cualquier arma natural que también utilice la criatura la consideraremos como
+un ataque secundario. Estos ataques secundarios no interfieren con el ataque
+principal como lo hace un ataque con la mano torpe, pero sufren el penalizador
+habitual de -5 (-2 con la dote de Ataque múltiple), incluso si el arma natural
+utilizada es normalmente el arma natural principal de la criatura.
+Armas naturales: las armas naturales son armas que forman parte
+física de una criatura. Una criatura que efectúe un ataque cuerpo a cuerpo
+con un arma natural se considera armada y no provoca ataques de oportunidad. De igual modo, amenaza cualquier espacio que pueda alcanzar.
+Al utilizar armas naturales, las criaturas no obtienen ataques adicionales
+por un ataque base alto. La cantidad de ataques que una criatura puede efectuar con sus armas naturales depende del tipo de ataque: por regla general
+una criatura puede efectuar un ataque de mordisco, un ataque por cada
+garra o tentáculo, un ataque de cornada, un ataque de aguijón o un ataque
+de golpetazo (aunque las criaturas Grandes con brazos o extremidades como
+brazos pueden efectuar un ataque de golpetazo con cada brazo). Consulta la
+descripción individual de cada monstruo para más detalles al respecto.
+Salvo que se diga lo contrario, un arma natural posee una posibilidad de
+amenaza de golpe crítico con una tirada natural de 20.
+Cuando una criatura posee más de un arma natural, una de ellas (o algunas veces un par o grupo de ellas) es el arma principal. Todas las demás
+armas naturales restantes son armas secundarias.
+El arma principal es la que figura en la línea de Ataque de la criatura, y el
+arma principal (o armas principales) es la primera que encontrarás en la línea
+de Ataque completo. El arma natural principal de una criatura es su ataque
+natural más eficaz, por regla general a causa de la fisiología de la criatura, su
+entrenamiento o su talento innato con dicha arma. Un ataque con el arma
+natural principal utiliza el bonificador de ataque de la criatura al completo.
+Los ataques con las armas naturales secundarias son menos eficaces y se
+efectúan con un penalizador de —S a la tirada de ataque, sin que importe
+cuántos sean (las criaturas con la dote de Ataque múltiple reciben solamente
+un penalizador de —2 a los ataques secundarios). Este penalizador se aplica
+incluso cuando la criatura efectúa un único ataque con el arma secundaria
+como parte de una acción de ataque o como un ataque de oportunidad.
+Las armas naturales están clasificadas por tipo, igual que el resto de las
+armas. Á continuación, enumeramos las más comunes:
+Aguijón: la criatura ensarta a sus oponentes con un apéndice o aguijón,
+infligiendo daño perforante, Habitualmente, los aguijones suelen infligir
+daño por veneno además de los puntos de daño normales.
+Cornada: la criatura clava sus antenas, cuernos u otros apéndices parecidos a su oponente, infligiéndole daño perforante.
+Garra o desgarrón: la criatura rasga con un apéndice afilado, infligiendo
+daño perforante y cortante.
+Golpetazo o manotazo: la criatura golpea a sus oponentes con un apéndice, infligiendo daño contundente.
+Mordisco: la criatura ataca con la boca, infligiendo daño perforante, cortante y contundente.
+Tentáculo: la criatura azota a sus oponentes con un tentáculo poderoso,
+infligiendo daño contundente (y a veces cortante).
+Ataques sónicos (Sb): salvo que se indique lo contrario, los ataques sónicos seguirán las reglas correspondientes a las expansiones (consulta Dirigir
+un conjuro, en el Manual del jugador al respecto). El alcance de la expansión
+se medirá desde la criatura que esté utilizando el ataque sónico. Cuando un
+ataque sónico ya ha sido lanzado, ensordecer a su receptor o que se tapone sus
+oidos no evitará el efecto. Taponarse los oídos antes de tiempo permitirá alos
+oponentes evitar los TS contra ataques sónicos enajenadores, pero no suce-.
+derá así contra los de otro tipo (como los ataques sónicos capaces de infligir
+daño). Taponarse los oídos es una acción de asalto completo y requiere cera.
+otro material a prueba de sonido que haga las veces de tapón.
+Ausencia de características: algunas criaturas carecen de puntuación en
+ciertas características, Esto no significa que tengan valor O en las mismas, sino que
+carecen completamente de ellas. El modificador de una característica ausente es
++0. A continuación, te indicamos los demás efectos de las características ausentes. |
+Fuerza: toda criatura capaz de manipular objetos físicamente posee,
+como mínimo, 1 punto en Fuerza.
+Por regla general, una criatura sin puntuación en esta característica no puede |
+ejercer fuerza, debido a que carece de cuerpo físico (por ejemplo, un espectro)
+oa que no puede moverse (por ejemplo, un chillón). La criatura fallará automá:.
+ticamente todas sus pruebas de Fuerza. Si puede atacar, aplicará su modificador
+de Destreza a su ataque base en lugar del modificador de Fuerza.
+Destreza: toda criatura que pueda moverse tendrá, como mínimo, 1 punto en
+Destreza.
+Una criatura sin puntuación de Destreza no podrá moverse (por ejemplo)
+chillón). Si puede realizar acciones (por ejemplo, lanzando conjuros), aplicará su
+modificador de Inteligencia a las pruebas de iniciativa en lugar del modificador de
+Destreza. La criatura fallará todas sus salvaciones de Reflejos y pruebas de Destreza
+Constitución: toda criatura viva posee al menos 1 punto en Constitución.
+Una criatura sin puntuación en Constitución carece de cuerpo (por ejemplo, un espectro) o de metabolismo (un gólem). Es inmune a todo efecto que
+requiera una salvación de Fortaleza, a no ser que éste funcione en los objetos o;
+sea inofensivo. Por ejemplo, un zombi no resultará afectado por ningún tipo de
+veneno, pero sí que lo puede ser por el conjuro desintegrar. La criatura también.
+será inmune al daño de característica y las consunciones de característica y.
+energía; además, fallará de forma automática sus pruebas de Constitución.
+Inteligencia: toda criatura que pueda pensar, aprender o recordar tendrá,
+como mínimo, 1 punto en Inteligencia. |
+Una criatura sin puntuación en Inteligencia se considerará descerebrada, un autómata que se dejará guiar por sus instintos básicos o por
+instrucciones programadas. Será inmune a todos los efectos enajenadores
+(compulsiones, fantasmagorías, hechizos, pautas y efectos de moral) y
+fallará automáticamente todas sus pruebas de Inteligencia.
+Las criaturas descerebradas no adquieren dotes o habilidades, aunque
+pueden poseer dotes adicionales o bonificadores raciales a habilidades.
+Sabiduría: toda criatura capaz de percibir su entorno de algún modo
+tendrá, como mínimo, 1 punto en Sabiduría.
+Cualquier cosa que carezca de Sabiduría será un objeto, no una criatura. /
+Todo aquello que carezca de puntuación en Sabiduría también carecerá de
+puntuación en Carisma, y viceversa.
+Carisma: toda criatura capaz de distinguir entre sí y las cosas que no son
+ella misma tendrá, como mínimo, 1 punto en Carisma.
+Cualquier cosa que carezca de Carisma será un objeto, no una criatura,
+Todo aquello que carezca de puntuación en Carisma también carecerá de
+puntuación en Sabiduría, y viceversa.
+Cambiar de forma (Sb): una criatura con esta aptitud especial tiene la
+capacidad de asumir la apariencia de una criatura específica o tipo de criatura
+(por lo general un humanoide), pero conserva la mayoría de sus propias cualidades físicas. Una criatura no puede cambiar a una forma que sea más de una
+categoría de tamaño mayor o menor que su forma original. Cambiar de forma
+produce los cambios siguientes en la criatura.
+— La criatura mantiene el tipo y subtipo de su forma original. Obtiene dl
+tamaño de su nueva forma. ]
+— Pierde las armas naturales, modalidades de movimiento, y ataques espe-.
+ciales extraordinarios de su forma original.
+— Obtiene las armas naturales, modalidades de movimiento, y ataques.
+especiales extraordinarios de su nueva forma. |
+—La criatura conserva todas los demás ataques y cualidades especiales de
+su forma original (excepto los referentes a las armas de aliento y los ataques de
+mirada).
+—-Conserva las puntuaciones de característica de su forma original.

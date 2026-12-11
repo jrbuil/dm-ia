@@ -1,0 +1,113 @@
+El personaje que rompa el bastón tiene un 50% de probabilidad (01-50
+en d%) de viajar a otro plano de existencia (ver tabla 5-7, pág.-151), pero si
+esto no ocurriera (51-100), la explosión del conjuro le destroza. Sólo ciertos objetos, incluyendo el bastón de los magos y el bastón de poder.(pág. 234)
+son capaces de realizar un impacto de represalia. MA
+Todas las escuelas, fuerte. NL 20. Peso 5 lb. |
+Esfera de aniquilación: una esfera de aniquilación es un globo de os-|
+¡curidad absoluta, una bola de “nada” de 2' de diámetro. En realidad se tra-;
+¡ta de un agujero en la continuidad del multiverso. Cualquier materia que +
+¿entre en contacto con una esfera es instantáneamente absorbida por el;
+¡yacío, desaparece y es completamente destruida. Sólo la intervención di- |
+¡recta de una deidad puede restaurar aun personaje aniquilado.
+Una esfera de aniquilación permanece estática, descansando en algún sitio como si fuera un agujero normal, Puede ser movida, sin embargo, mediante fuerza mental (considéralo una forma mundana de telecinesis, demasiado débil para mover objetos reales pero es una fuerza a la que la
+¿esfera, al no tener peso,.es sensible). La aptitud de un personaje para ob-
+¡tener el control de una esfera de aniquilación (o para seguir controlando. |
+¿una).se basa en el resultado de una prueba de control contra CD 30 (una]
+¿acción de movimiento). La prueba de control es 1d20 + nivel del perso-|
+naje + modificador de Int del personaje. Si la prueba tiene éxito, el perso-,
+naje puede mover la esfera (tal vez para que entre en contacto con un enemigo) como una acción gratuita.
+El control de una esfera puede establecerse como máximo a 40' de distancia (el personaje no necesita acercarse demasiado). Una vez que se ha
+establecido el control, éste debe mantenerse realizando continuamente
+[pruebas de control (CD 30) cada asalto. Mientras.el personaje mantenga
+Lel control (no falle la prueba) en los asaltos siguientes, podrá controlar la
+Lesfera desde una distancia de 40' + 10' por nivel de personaje. La velocildad de la esfera en un asalto es 10' + 5' por cada.5 puntos en los.que el resultado de la prueba de control del personaje en ese asalto.exceda de 30.
+| Siuna prueba falla, la esfera se desliza 10' en dirección al personaje que
+¿trataba de moverla. E
+| Si dos.o más criaturas luchan por el control. de una esfera. de aniquila-
+| ción, las tiradas se oponen. Si ninguna tiene éxito, la esfera se desliza hacia la que haya obtenido el resultado más bajo.
+Si se lanza un conjuro de umbral sobre una esfera de. aniquilación Dapalra ¿
+probabilidad de un 50% (un resultado de 01-50 en un d%) de que el conju-+
+ro la destroce, una probabilidad de un 35% (51-85) de que el conjuro.no ha-|
+ga nada y una probabilidad de un 15% (86-100) de que se abra una grieta. en
+el entramado espacial que catapulte a otro plano todo aquello que se en-¿
+cuentre en un radio de 180' (ver pág. 151 para una manera de determinarlo |
+aleatoriamente). Si un cetro de cancelación. toca una esfera de aniquilación, se
+niegan mutuamente produciendo una explosión tremenda. Todo lo que se
+encuentre en un radio.de 60' sufre 2d6x10 puntos de daño. Disipar magia y
+disyunción de Mordenkainen no tienen efecto sobre la esfera.
+Consulta también el talismán de la esfera (pág. 280).
+¿ —Transmutación fuerte. NL 20. ELO
+| Libro de obras elevadas: este libro. es sacro para los lanzadores de
+¡conjuros divinos de alineamiento bueno (LB, NB, CB). El estudio de la
+Lobra requiere una semana, pero al terminar, se obtienen un bonificador
+inherente de +1 a la Sabiduría y los puntos de experiencia suficientes para llegar al siguiente nivel de experiencia y situarse a mitad de camino del
+siguiente superior. epunida
+Los lanzadores de conjuros. divinos. que no sean ni buenos ni malignos
+(EN, N, CN) pierden 2d6.x 1.000 PX al leer el libro. Los lanzadores de
+conjuros divinos malignos. (LM,.N.M,.CM) pierden dos.veces esa cantidad. Más aún, tendrán que expiar sus actos (consulta el conjuro de expiación) si quieren ganar más experiencia.
+¿+ Aquellos que no sean lanzadores. de conjuros y que. <manipulen, maneijeno lean el libro, no se ven afectados. Los lanzadores de conjuros arca- ,
+Lnos que lo lean sufrirán la consunción permanente de 1 punto de Inteli-
+Jgencia y perderán 1d6 x 1.000 puntos de experiencia a menos que
+¿superen un TS de Voluntad (CD 15). PET LN:
+Excepto en lo indicado arriba, la escritura de un libro de obras elevadas :
+no se puede distinguir de la de cualquier otro libro, tomo u obras por.el
+estilo hasta que se ha leído. Una vez acabado, el libro se desvanece y el;
+personaje nunca más volverá a verlo, ni podrá beneficiarse otra vez de la,
+lectura de un segundo tomo similar.
+Evocación fuerte [buena]. NL 19. Peso 3 lb. h
+Libro de conjuros infinitos: esta obra concede a un personaje de.
+¿cualquier clase la aptitud de utilizar los conjuros inscritos en sus páginas.
+¡Sin embargo, tras una primera lectura, cualquier personaje que no sea ca-
+¿paz de utilizar conjuros obtiene un nivel negativo durante todo el tiempo
+que el libro esté en su posesión o mientras utilice su poder. El libro de conjuros infinitos tiene 1d8+22 páginas. La naturaleza de cada página la deter-,
+¿mina una tirada de dado: 01-50, conjuro arcano, 51-100, conjuro divino...
+Determina el sortilegio exacto utilizando las tablas para decidir los;
+conjuros de los rollos. de pergamino mayores (la tercera. columna de la tabla 7-23: niveles de conjuro del rollo de pergamino, junto.con la tabla
+7-24: rollos.de pergamino de conjuros arcanos, y la tabla 7-25: rollos de ,
+pergamino de conjuros divinos). E,
+Una vez que se da vuelta a una página, no puede volverse atrás (el paso de]
+¿páginas en un libro de conjuros infinitos es de un solo sentido). Si el libro se cie-
+Lrra, siempre se abre de nuevo en la página donde estaba en el momento de ;
+| cerrarse. Cuando se de vuelta a la última página, el libro desaparece.
+¿— Una vez al día, el dueño del libro puede lanzar el conjuro de la página
+que esté abierta en ese momento. Si el sortilegio es uno de los que está en ,
+la lista de conjuros de la clase del personaje, puede lanzarlo hasta.cuatro ,
+veces por día. Las páginas no pueden ser extraídas sin destruir el libro. De
+igual manera, los sortilegios no pueden ser lanzados como conjuros de
+rollo de pergamino, ni pueden ser copiados a un libro.de conjuros, pues
+su magia está ligada permanentemente al libro...
+El dueño del libro no necesita llevarlo sobre su persona parapoder uti-]
+¿lizar su poder. El libro puede ser almacenado en un sitio seguro mientras.
+el dueño va de aventuras y todavía le permitirá lanzar los conjuros por;
+medio de su poder.
+Cada vez que se lanza un conjuro, hay una posibilidad de que la ensigta)
+relacionada con su uso haga que la página pase automáticamente a pesar de,
+que se tomen todas las precauciones. El dueño sabe que esto puede suceder;
+y podría incluso beneficiarse de ello al ganar acceso a un nuevo conjuro. La
+oportunidad de que una página pase depende del conjuro que contiene la
+página y a qué tipo de lanzador de conjuros pertenece el dueño:
+Condición Probabilidad de pase de la página
+El lanzador de conjuros emplea conjuros 10%
+utilizables por su clase y/o nivel
+El lanzador de conjuros emplea.conjuros extraños.a su clase y/o nivel 20%
+Un no lanzador de conjuros utiliza un conjuro divino 25%
+Un no lanzador de conjuros utiliza un conjuro.arcano 30%
+Considera cada conjuro utilizado como si se estuviera utilizando un rollo
+de pergamino, a efectos de determinar el tiempo de lanzamiento, fallo de
+conjuro y. todo lo demás.
+Todas las escuelas, fuerte. NL 18..Peso 3 1b.
+Libro de oscuridad vil: ésta esuna obra de increíble malignidad; la
+esencia misma del mal para los lanzadores de conjuros divinos de ese alineamiento (LM, NM, CM). Para consumir completamente sus contenidos se requiere una semana de estudio. Una vez acabado, se obtienen un
+bonificador inherente de +1 a la Sabiduría y los puntos de experiencia suficientes para llegar al siguiente nivel de experiencia y situarse a mitad de
+camino del siguiente superior.
+Los personajes legales neutrales, neutrales o caóticos neutrales sufren
+$d4 puntos de daño por manejar el libro, y leer sus páginas hace que se.
+vuelvan malignos (Voluntad niega a CD 13). Estos conversos buscan in-,
+mediatamente.a un clérigo maligno que pueda confirmarles en su nuevo;
+alineamiento (con un conjuro de expiación). RN |
+Los lanzadores de conjuros divinos que no sean ni buenos ni malignos.
+(LN, N,. CN). pierden 2d6x1.000.PX al leer el libro (un resultado de 01-50.
+en un d%).o se convierten.en malignos sin obtener ningún beneficio del,
+¿libro (51-100). Los lanzadores. de conjuros divinos buenos (LB, NB, CB)
+| que lean las páginas del libro de oscuridad vil tienen que conseguir una sallyación de Fortaleza (CD 16) o morirán. Si no mueren, deben tener éxito
+en una salvación de Voluntad (CD 15).0 sufrirán el efecto continuo de un

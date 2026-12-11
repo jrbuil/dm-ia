@@ -1,0 +1,95 @@
+Beneficio: el daño causado por uno de los ataques naturales
+de la criatura aumenta una categoría, como si su tamaño también
+sdó, 12d6. Un arma o ataque que cause 1d10 puntos de daño
+aumentará en esta progresión: 1d10, 2d8, 3d8, 4ds, 6d8, 8d8,
+CARGA PODEROSA (
+Una criatura con esta dote puede cargar con brío inusitado.
+Prerrequisitos: tamaño Mediano o mayor, ataque base +1.
+Beneficio: cuando la criatura con esta dote cargue, si su ataque
+en cuerpo a cuerpo impacta con éxito, causará 1d8 puntos de
+daño adicional (si es de tamaño Mediano). En el caso de criaturas Grandes el daño adicional será de 2d6 puntos; en el caso de
+seres Enormes, de 2d6; para Gargantuescos, 4d6; y para Colosales,
+Esta dotes sólo funciona cuando la criatura realiza una carga
+por sí misma, no cuando vaya sobre una montura. Si la criatura
+tiene la capacidad para realizar varios ataques tras Una Carga, sólo
+podrá aplicar este daño adicional a uno de ellos.
+Especial: un guerrero puede elegir Carga poderosa como una
+de sus dotes adicionales de guerrero.
+CONJURADOR DE BATALLA
+GITHYANKI [RACIAL]
+Una criatura con esta dote puede ignorar las probabilidades de
+fallo arcano, cuando lleve armadura ligera.
+Prerrequisitos: githyanki, aptitud para lanzar conjuros arcanos de 22 nivel, ataque base +3.
+Beneficio: la criatura ignora las probabilidades de fallo arcano
+derivadas de cualquier armadura ligera que lleve puesta. Si emplea
+armadura intermedia o pesada, o usa escudo, sufrirá las probabilidades de fallo arcano habituales.
+Especial: un guerrero o mago pueden elegir esta dote como
+una de sus dotes adicionales de clase.
+DUREZA MEJORADA
+Una criatura con esta dote es bastante más dura de lo normal.
+Prerrequisito: TS de Fortaleza +2.
+Beneficio: la criatura obtiene un número de pgigual a sus DG
+actuales. Cada vez que obtenga un DG (como al obtener un nivel
+o avanzar como monstruo), obtendrá 1 pg adicional. Si pierde
+un DG (si pierde un nivel, por ejemplo), también perderá 1 pg de
+forma permanente.
+Especial: un guerrero puede elegir Dureza mejorada como
+una de sus dotes adicionales de guerrero.
+FABRICAR CONSTRUCTO
+[CREACIÓN DE OBJETOS]
+Una criatura con esta dote puede crear gólem y otros autómatas
+mágicos que obedezcan sus órdenes.
+Prerrequisitos: Fabricar armas y armaduras mágicas, Fabricar
+objeto maravilloso.
+Beneficio: la criatura con esta dote puede crear cualquier
+constructo para el cual cumpla sus prerrequisitos. Encantar un
+constructo requiere un día por cada 1.000 po de su precio de mercado. Para encantar un constructo, el lanzador de conjuros debe
+gastar 1/25 del precio del objeto en PX y usar materias primas por
+valor de la mitad de dicho precio.
+o APP
+Una criatura con esta dote también puede reparar constructos
+que hayan sufrido daño. En un día de trabajo, la criatura puede
+reparar hasta 20 puntos de daño, a un coste de 50 po por cada
+punto reparado.
+Un constructo recién creado tendrá los pg medios para sus
+SOLPE DEMOLEDOR
+Una criatura con esta dote puede propinar golpes que envíen a las
+criaturas de menor tamaño volando por los aires.
+Prerrequisitos: Fue 25, Ataque poderoso, Embestida mejorada,
+tamaño Grande o mayor.
+Beneficio: como acción estándar, la criatura puede elegir restar
+4 a su tirada de ataque en cuerpo a cuerpo y propinar un golpe
+demoledor. Si la criatura golpea a un rival corporal más pequeño
+que ella, aquél deberá superar un TS de Reflejos (CD igual al daño
+causado) o salir volando 10' en la dirección elegida por el atacante
+y caer tumbado al suelo. La criatura atacante sólo puede empujar
+a su víctima en línea recta, y ésta no puede terminar su movimiento en una casilla más cercana a su atacante que la inicial. Si
+algún obstáculo evita el desplazamiento completo de la víctima
+del golpe demoledor, tanto el obstáculo como el infortunado que
+se estampe contra él sufrirán 1dé puntos de daño, tras lo cual la
+víctima caerá al suelo junto al obstáculo.
+Especial: un guerrero puede elegir Golpe demoledor como
+una de sus dotes adicionales de guerrero.
+JINETE DEL DRAGÓN GITHYANKI
+[RACIAL]
+Una criatura con esta dote tiene un don para llevarse bien con
+los dragones rojos.
+Prerrequisitos: githyanki, Montar 5 rangos.
+Beneficio: la criatura obtiene un bonificador +2 a sus pruebas
+de Diplomacia la tratar con dragones rojos, así como un bonificador +2 a sus pruebas de Montar para cabalgar a lomos de una
+de dichas criaturas. Mientras la criatura monte sobre un dragón
+rojo, ella y su montura obtendrán un bonificador +1 a sus TS de
+Reflejos y un bonificador +1 introspectivo a su CA.
+Especial: el bonificador a las pruebas de Diplomacia de esta
+dote se apila con el bonificador racial de los githyanki a la hora de
+tratar con los dragones rojos. Un guerrero githyanki puede elegir
+esta dote como dote adicional.
+SOLTURA CON UNA APTITUD
+Una aptitud especial concreta de la criatura que posea esta dote
+es más potente de lo normal.
+Prerrequisito: aptitud especial que permita un TS.
+Beneficio: suma 2 puntos a la CD de todos los TS contra la
+aptitud especial elegida al coger esta dote.
+Especial: una criatura puede obtener esta dote varias veces.
+Sus efectos no se apilan. Cada vez que se elija esta dote, se aplicará
+a una aptitud especial distinta.

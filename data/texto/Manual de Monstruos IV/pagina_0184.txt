@@ -1,0 +1,111 @@
+También puede elegir 10 en cualquier prueba de Nadar, incluso
+aunque esté distraída o en peligro, además de poder usar una
+acción de correr mientras nada (siempre que sea en línea recta).
+Unaabominación líder de secta es un comandante y mente suprema
+entre los yuan-ti. Lidera una pequeña célula de puracastas e híbridos,
+así como una gran variedad de orcos, ogros y otras criaturas brutales
+que actúan como mercenarios, esclavos y aliados. La personalidad
+magnética del líder de la secta le permite transformar al novato más
+patoso en un combatiente confiado y combativo.
+La abominación líder de secta descrita aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales y
+aumentos de característica por DG: Fue 13, Des 8, Con 14, Int12,
+Estrategias y tácticas
+Una abominación líder de secta está en su salsa cuando se encuentra rodeada por un buen número de lacayos. Sus niveles de clase
+como oficial le conceden increíbles aptitudes de liderazgo. Incluso
+los patéticos trasgos o kóbolds se tornan peligrosos cuando están
+bajo las órdenes de una abominación.
+Normalmente, el líder de la secta reunirá a sus seguidores
+de entre los supervivientes de las tribus y clanes convertidos
+por embaucadores híbridos. Lo normal es que estas tribus de
+humanoides causen suficientes problemas a las tierras civilizadas vecinas, como para que los gobernantes locales recluten a un
+ejército para aplastarlas. En ese punto, el embaucador llevará a los
+supervivientes ante su superior líder de la secta. Estas criaturas
+se convierten casi en esclavas, obligados a elegir entre servir a los
+yuan-ti o intentar sobrevivir por su cuenta en campo abierto.
+Con siervos orcos, ogros, trasgos y gnolls obtenidos de esta
+forma, la abominación líder de secta resulta ser un enemigo a
+tener en cuenta. Sus seguidores aprenden con rapidez que la servidumbre tiene sus recompensas, después de que la abominación
+las conduzca a sus primeras victorias y las deje participar del botín
+obtenido. Los yuan-ti erradican con rapidez a los descontentos e
+incompetentes, ejecutándolos de forma discreta.
+El líder de secta mantiene activa su aura de alentar Destreza
+casi todo el tiempo. Cuando empieza el combate, sus aliados y ella
+obtendrá un bonificador significativo a sus pruebas de Iniciativa.
+Una vez se hayan trabado en cuerpo a cuerpo, la abominación
+cambiará a su aura de maestro táctico. Después concederá una
+acción de movimiento a sus aliados para situarlos en posiciones
+de flanqueo. En ese punto ya estarán listos para aplastar a casi
+cualquier enemigo.
+Mientras se libre la batalla, la abominación procurará mantener a sus aliados entre ella y sus enemigos. Empleará su alcance
+superior para atacar con su alfanjón. Polimorfar funesto y sugestión
+le permitirán lidiar con los enemigos demasiado duros para sus
+lacayos. Cuando se vea enfrentada a grandes cantidades de oponentes, recurrirá a su aptitud de miedo.
+Las abominaciones líderes de secta desean obtener poder, riquezas einfluencia, sin importarle tratar con otras criaturas malignas
+de forma abierta. Ni los nigromantes o sumos sacerdotes malignos
+más poderosos se pueden resistira las melifluas palabras, los planes
+bien trazados y los razonables consejos de una abominación. Con
+su Inteligencia y Carisma por encima de 20, las abominaciones son
+lo bastante listas como para crear planes intrincados y lo bastante
+influyentes como para obtener aliados que las ayuden.
+Las líderes de secta tienen a sus órdenes tanto a embaucadores
+“ híbridos como asesinos puracasta, a los cuales emplean con gran
+acierto a la hora de alcanzar sus metas. Ni siquiera los yuan-ti bajo
+su mando tendrán una comprensión clara o global del verdadero
+alcance de los planes de su amo.
+ASESINO PURACASTA
+La figura humanoide ante vosotros lleva puesta ropa de color negro
+muy ajustada, aunque podéis detectar el brillo de una cota de malla
+entre los pliegues de su blusa. Parece humana, pero durante un
+momento sus ojos adoptan una apariencia serpentina. Con un sonido
+siseante, desenfunda su estoque y se lanza al ataque.
+ASESINO PURACASTA VD 10
+Hembra yuan-ti puracasta Pcr 1/Asn 7
+Humanoide monstruoso Mediano NM
+Inic +4; Sentidos visión en la oscuridad 60”; Avistar +17, Escuchar +17
+Idiomas abisal, común, dracónico, élfico, yuan-ti
+CA 21, toque 14, desprevenida 21; Esquiva, Movilidad, esquiva
+asombrosa, esquiva asombrosa mejorada (+4 Des, +6
+armadura, +1 natural)
+Fort +4 (+7 contra veneno), Ref +15, Vol +6
+Vel 30' (6 casillas); Ataque elástico
+C/C estoque +1 de azote de humanos +14/+9 (1d6+1/18-20 más
+veneno) o
+2d6 más veneno) contra humanos
+A distancia arco largo compuesto de gran calidad +14/+9
+(1d8+1/x3 más veneno)
+Espacio 5'; Alcance 5'
+Atq base +9; Prs +10
+Opciones de ataque Lucha a ciegas, ataque furtivo +5d6, ataque
+mortal, veneno (escorpión Grande, CD 14, 1d4 Con/1d4 Con)
+Acciones especiales forma alternativa
+Equipo de combate 3 dosis de veneno de escorpión Grande, 1 dosis
+de veneno de gusano púrpura (CD 24, 1d6 Fue/1d6 Fue), 1 dosis
+de esencia de sombra (CD 17, consunción de Fue/2d6 Fue)
+Conjuros de asesino conocidos (NL 7, 10% de prob. de fallo arcano):
+32 (3/día): círculo mágico contra el bien, falsa vida, sueño
+profundo (CD 16)
+2? (4/día): alterar el propio aspecto, astucia de zorro, gracia
+felina, invisibilidad
+12 (4/día): caída de pluma, impacto verdadero, niebla de
+oscurecimiento, saltar
+Aptitudes sortílegas (NL 12):
+A voluntad: detectar veneno (NL 6)
+1/día: causar miedo (CD 11), enmarañar (CD 11), hechizar
+persona (CD 11), oscuridad, trance animal (CD 12)
+Características Fue 12, Des 18, Con 13, Int 16, Sab 11, Car 11
+CE empleo de venenos, encontrar trampas, forma alternativa
+Dotes Alerta”, Ataque elástico, Esquiva, Lucha a ciegas”,
+Movilidad, Sutileza con las armas
+Habilidades Avistar +17, Concentración +8, Disfrazarse +14 (+19
+interpretando a un humano), Equilibrio +6, Esconderse +19,
+Escuchar +17, Moverse sigilosamente +19, Piruetas +18
+Posesiones equipo de combate más camisote de mithril +2,
+estoque +1 de azote de humanos, arco largo compuesto (bonif.
++1 Fue) de gran calidad con 40 flechas
+Ataque mortal (Ex): CD 20, efecto de parálisis dura 1d6+7 asaltos
+Un asesino puracasta ha recibido un entrenamiento de primera y
+la misión de adentrarse sin llamar la atención en las tierras de los
+humanos, identificara las figuras autoritarias y las amenazas potenciales para los planes de los yuan-ti, y asesinarlas o atraerlas a su causa
+mediante sobornos, promesas de poder u otras tentaciones.
+La asesina puracasta descrito aquí posee las siguientes puntuaciones de característica, antes de los ajustes raciales y aumentos de
+característica por DG: Fue 12, Des 15, Con 13, Int 14, Sab 10, Car 8.

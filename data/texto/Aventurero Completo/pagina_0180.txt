@@ -1,0 +1,91 @@
+una campaña de muchas maneras. En una con uno o más PJs
+miembros del gremio, varias aventuras deberían comportar
+la persecución de presas en beneficio de la organización,
+aunque desviarse de esta fórmula también es importante.
+Puesto que nunca renuncian a una presa, los sabuesos también
+son excelentes antagonistas para aventureros de nivel medio
+a alto. La persecución constante por parte de rastreadores
+experimentados puede hacer que incluso el más poderoso
+de los grupos se sienta acosado e inquieto. Sin embargo, la
+mejor manera de utilizar a los Sabuesos es como amenaza
+menor recurrente en vez de como antagonista principal de
+una campaña.
+Ejemplo de sabueso
+Sharla Arcorrojo: semielfa Exp 5; VD 5; humanoide Mediano
+espadón de gran calidad) o +9 a distancia (1d8+1/x3, arco largo
+compuesto +1); Atq compl +7 c/c (2d6+1/19-20, espadón de gran
+calidad) o +7/+7 a distancia (1d8+1/x3, arco largo compuesto +1);
+AE enemigo predilecto humanos +4, enemigo predilecto orcos
++2; CE beneficios del compañero animal, compañero animal
+(perro de monta), empatía salvaje +4 (+0 bestias mágicas), rasgos
+de semielfo, visión en la penumbra; AL NB; TS Fort +5, Ref
++7; Vol +3 (+5 contra encantamientos); Fue 12, Des 16, Con 13,
+Habilidades y dotes: Avistar +11, Buscar +8, Diplomacia +1,
+Esconderse +11, Escuchar +6, Moverse sigilosamente +11,
+Reunir información +7, Supervivencia +10 (+12 siguiendo
+rastros); Aguante”, Disparo a bocajarro, Disparo rápido”,
+Investigador, Rastrear”.
+Idiomas: común, elfo.
+Compañero animal (Ex): Sharla tiene un perro de monta
+entrenado para el combate llamado Intrépido como compañero
+animal. Las aptitudes y características de Intrépido se resumen
+más adelante.
+Beneficios de compañero animal: Sharla e Intrépido
+comparten las cualidades especiales de vínculo y compartir
+conjuros.
+Compartir conjuros (Ex): Sharla puede hacer que cualquier
+conjuro que lance sobre sí misma afecte también a Intrépido si
+éste estáa 5' o menos en el momento de hacerlo. Además, puede
+lanzar un conjuro con un objetivo de “tú” sobre su compañero
+animal.
+Vínculo (Ex): Sharla puede controlar a Intrépido como una
+acción gratuita. Además, gana un bonificador de circunstancia
+de +4a todas las pruebas de empatía salvaje y Trato con animales
+realizadas con relación a su perro de monta.
+Enemigo predilecto (Ex): Sharla gana un bonificador de
++4 a sus pruebas de Averiguar intenciones, Avistar, Engañar,
+Escuchar y Supervivencia cuando utiliza estas habilidades
+contra humanos. También obtiene el mismo modificador en
+las tiradas de daño con armas.
+Contra orcos, obtiene un bonificador de +2 en las pruebas
+de esas habilidades y las tiradas de daño con armas.
+Rasgos de semielfo: los semielfos poseen inmunidad alos
+efectos mágicos de dormir. Para todos los efectos relacionados
+con la raza, los semielfos son considerados elfos.
+Conjuro de explorador preparados (2. nivel de lanzador): 1:
+zancada prodigiosa.
+Posesiones: camisote de mallas de mithril, espadón de gran
+calidad, arco largo compuesto +1 (bonificador por Fue +1), 10
+flechas de hierro frío, 9 flechas de plata, 1 flecha sagrada +1,
+Intrépido, compañero perro de monta: VD >; animal
+desprevenido 14; Atq base +1; Pre +3; Atq o Atq compl +3 c/c
+(1d6+3, mordisco); AE derriba; CE olfato, trucos adicionales,
+visión en la penumbra; AL N; TS Fort +5, Ref +5; Vol +1; Fue
+Habilidades y dotes: Avistar +5, Escuchar +5, Nadar +3, Saltar
++8, Supervivencia +1 (+5 cuando rastrea olfateando); Alerta,
+Rastrear?.
+Derribar (Ex): un perro de monta entrenado para la guerra que
+impacte con un ataque de mordisco puede derribaral oponente
+(modificador de prueba +1) como una acción gratuita sin realizar un ataque de toque o provocar ataques de oportunidad. Si
+falla el intento, el adversario no puede reaccionar para derribar
+al perro.
+Olfato (Ex): Intrépido puede detectar individuos que se
+acercan, encontrar husmeando a enemigos ocultos y rastrear
+utilizando el sentido del olfato. Ver pág. 309 del Manual de
+monstruos
+Trucos: Intrépido conoce los siguientes trucos (incluyendo
+el adicional): ataca, atrás, ayuda en ataque, ayuda en rastreof,
+junta, quieto, rastrea.
+Nuevo truco descrito en pág. 102.
+LOS OJOS DEL GRAN REY
+Como uno de los principales grupos de obtención de información y espionaje, los Ojos del Gran rey son respetados e
+incluso temidos por los pocos que saben de su existencia
+Nacido para servir a una leyenda, el gremio se consagra a
+la preparación del mundo para el regreso del Gran rey, una
+figura casi mítica que supuestamente mantuvo unidas a
+las gentes humanas, elfas y enanas como una sola nación
+durante cientos de años en tiempos remotos. Los Ojos se
+centran en el espionaje y la recopilación de información,
+porque sus enseñanzas sostienen que serán los responsables
+de ayudar al recién ascendido Gran rey a ver el mundo tal
+y como es y de mantenerle informado de los asuntos más

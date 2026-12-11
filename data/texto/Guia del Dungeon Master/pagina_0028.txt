@@ -1,0 +1,113 @@
+VARIANTE: MOLIDO
+En definitiva, el daño no es importante hasta que el PJ queda inconsciente o
+muerto; no tiene efecto alguno mientras permanece de pie y luchando. No
+obstante, es fácil imaginar que pudiese ser golpeado con tanta rudeza que
+estuviera molido, más que inconsciente o muerto.
+Al aplicar esta variante, cuando un personaje pierde de una sola vez la
+mitad de sus puntos de golpe actuales (del momento), queda molido,
+Durante el siguiente turno sólo podrá realizar acciones parciales y, tras ese
+turno, dejará de estar molido.
+Si escoges esta variante, te llevará a luchas ligeramente más rápidas, ya
+que sufrir daño reduce de algún modo la capacidad de producirlo. También
+puede aumentar el factor de azar al crecer la importancia de producir daño
+real, aunque no letal. También hace que los puntos de golpe sean más importantes; los clérigos tendrían que curar a los guerreros mucho antes de que
+existiese el peligro de muerte, puesto que existe también el riesgo de quedar
+molidos. Finalmente, de cara a un contendiente de superior valía, será más
+fácil que tenga mala suerte. Este factor será, a la larga, menos favorable para
+los PJs que para los PNJs.
+VARIANTE: MUERTE POR DAÑO MASIVO BASADA
+EN EL TAMANO
+Si una criatura sufre 50 puntos de daño o más de un solo ataque, debe hacer
+un tiro de salvación de Fortaleza o morir. Esta regla se ha creado principalmente para dar un giro hacia el realismo con el sisterna abstracto de pérdida
+de puntos de golpe. Como toque adicional de realismo, puedes variar el
+umbral de daño masivo según el tamaño, de manera que cada nivel por
+encima o por debajo de tamaño Mediano aumente o disminuya ese umbral
+en 10 pg. Esta variante perjudica a gnomos, medianos, familiares y algunos
+animales de compañía, mientras que favorece, por lo general, a los monstruos.
+Tamaño Mi D Me P M G E Ga €
+VARIANTE: DAÑO A ZONAS DETERMINADAS
+Muchas veces, a pesar de la naturaleza abstracta del combate, vas a querer
+aplicar daño a una parte del cuerpo en concreto; como por ejemplo cuando
+las llamas prendan las manos de un personaje, cuando camine sobre abrojos o cuando esté mirando por el ojo de la cerradura y alguien dispare una
+flecha por el agujero desde el otro lado (es más frecuente que esta situación
+se produzca ante maquiavélicas trampas que pretenden cercenar los pies,
+aplastar dedos...).
+Cuando una parte específica del cuerpo sufra daño puedes aplicar un
+penalizador—2 a todas las acciones que se lleven a cabo usando esa parte del
+cuerpo. Por ejemplo, si los dedos de un guerrero sufren un corte, realizará las
+tiradas de ataque con un arma en esa mano a —2 y sufrirá un penalizador -2
+en las pruebas de habilidad que impliquen el uso de las manos. Si un personaje camina sobre abrojos sufre un -2 a las pruebas que impliquen el uso de
+los pies (además de los efectos descritos en el Manual del jugador).
+El capítulo 8 de este libro define los efectos que causa el daño sobre partes
+específicas del cuerpo, por ejemplo cuando un personaje queda cegado o
+ensordecido. Junto con esta información, usa la tabla siguiente como guía
+para saber qué tiradas se ven modificadas por los daños en partes concretas
+del cuerpo.
+Estas penalizaciones duran hasta que el personaje sana (por magia o
+descanso). Para heridas menores (como pisar un abrojo), las penalizaciones
+se anulan con una prueba de Sanar (CD 15), un punto sanado mágicamente
+o un día de descanso.
+Puedes también dejar que se haga una salvación de Fortaleza (CD 10 +
+daño recibido) para “aguantar el dolor” e ignorar la penalización. Además,
+estas penalizaciones no deberían apilarse: las heridas en las dos manos no
+confieren un 4 de penalización.
+Localiz. Afecta a:
+Mano Las pruebas de Abrir cerraduras, Arte, Escapismo, Falsificar, Inutilizar
+mecanismo, Juego de manos, Sanar, Trepar, y Uso de cuerdas; tiradas
+de ataque.
+Brazo Las pruebas de Trepar y Nadar; las tiradas de ataque; las pruebas
+de Fuerza,
+Cabeza Todas las tiradas de ataque, TS y pruebas.
+Un ojo Las pruebas de Avistar, Buscar, Tasación, Falsificar, Descifrar
+escritura, Abrir cerraduras, Inutilizar mecanismo, Arte, Averiguar
+intenciones y Conocimiento de conjuros; pruebas de Supervivencia
+(para seguir rastros); pruebas de iniciativa; pruebas de Destreza, los
+TS de Reflejos. Un daño grave en los dos ojos deja ciego al personaje.
+Un oído Las pruebas de Escuchar; pruebas de iniciativa. Un daño grave
+en los dos oídos deja sordo al personaje.
+Pie/Pierna Las pruebas de Trepar, Nadar, Piruetas, Saltar, Montar, Equilibrio
+y Moverse sigilosamente; las salvaciones de Reflejos; las pruebas
+de Destreza.
+VARIANTE: EQUIVALENCIAS ENTRE ARMAS
+El grupo mata a una draña armada con espadas cortas mágicas. Al pícaro
+mediano del grupo le encantan. Incluso el explorador humano del grupo
+quiere una. Como DM, les recuerdas amablemente que como son espadas
+cortas, son armas Grandes (ver 'Categorías de armas' en el Capítulo 7 del
+Manual del jugador). El explorador humano puede usar una de ellas como un
+arma a una mano con un penalizador —2, y el pícaro humano puede usar una
+como un arma a dos manos con un penalizador 4,
+Las reglas de las categorías de armas están basadas en la idea de que la
+mayoría de las armas no se parecen a las versiones más pequeñas o más
+grandes de otras armas, ni se usan de la misma forma. La forma de una
+espada larga refleja su uso principal; no se trata sólo de una daga grande.
+Esta variante sugiere las equivalencias entre armas para los DMs que deseen
+que a sus jugadores les sean de más utilidad las armas de los monstruos. Si
+un arma tiene un equivalente, un personaje que tenga competencia con su
+equivalente podrá usar el arma sin penalizadores.
+En la siguiente tabla, busca el arma Intermedia en cuestión en la columna de la
+izquierda y después sigue la línea hasta encontrar el tamaño de la criatura en cuestión. Por ejemplo, un hacha de batalla Intermedia es equivalente en este sistema a
+un hacha de mano Grande. Como alternativa, busca el tamaño del portador y baja
+por esa columna hasta encontrar su arma. La columna de armas muestra entonces a qué equivale para un personaje Mediano. Por ejemplo, un hacha de batalla
+Grande es equivalente en este sistema a una gran hacha Mediana.
+EQUIVALENCIAS ENTRE ARMAS
+Arma —————- Tamaño del arma equivalente
+Mediana Menuda Pequeña Grande
+Clava — Gran clava Cachiporra*
+Daga Espada larga Espada corta —
+Dardo Lanza Lanza corta =
+Espada corta Espadón Espada larga Daga
+Espada larga — Espadón Espada corta
+Espadón = = Espada larga
+Gran clava = — Clava
+Gran hacha = — Hacha de batalla
+Hacha de batalla — Gran hacha Hacha de mano
+Hacha de mano Gran hacha Hacha de batalla —
+Lanza == = Lanza corta
+Lanza corta = Lanza Dardo
+Mangual ligero == Mangual pesado  —
+Mangual pesado  — — Mangual ligero
+Maza ligera = Maza pesada —
+Maza pesada = =— Maza ligera
+Pico ligero — Pico pesado —
+Pico pesado — == Pico ligero
+*Una cachiporra inflige daño no letal

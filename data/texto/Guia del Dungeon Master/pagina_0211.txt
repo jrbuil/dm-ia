@@ -1,0 +1,113 @@
+Conocimiento de conjuros [épica]
+Añades dos conjuros arcanos adicionales a tu repertorio,
+Prerrequisito: capacidad de lanzar sortilegios del máximo nivel en
+una clase lanzadora de conjuros arcanos,
+Beneficio: aprendes dos nuevos sortilegios arcanos de cualquier ni-,
+vel, hasta el más alto que puedas lanzar. Esta dote no te otorga espacios y
+¡adicionales para conjuros. J
+| Especial: puedes adquirir esta dote varias veces. y
+Crítico arrollador [épica] ; ul
+¡Elige un tipo de arma cuerpo a cuerpo, como una espada larga o una gr
+hacha. Con ese arma infliges más daño en un impacto crítico,
+Prerrequisitos: Fue 23, Ataque poderoso, Crítico mejorado (con el arma que vas a elegir), Gran hendedura, Hendedura, Soltura con un arma
+(con el arma que vas.a elegir).
+Beneficio: cuando utilizas el arma que has seleccionado, infliges +1d6
+¿puntos de daño extra si impactas con un golpe crítico. Si el multiplicador de
+¡crítico del arma es X 3, añade en su lugar +2d6 puntos de daño extra, y si. el |
+| multiplicador de crítico.esx 4, añade +3d6 puntos de daño bonificado (los se- |
+| res que son inmunes a los golpes críticos no se ven afectados por esta dote)...
+Especial: puedes adquirir esta dote varias veces. Sus efectos no se acu- |
+mulan, se aplican a un arma diferente en cada ocasión.
+Enemigo predilecto mejorado [épica]
+Prerrequisitos: cinco o más enemigos predilectos,
+Beneficio: añade +1 a los bonificadores de las pruebas de Averiguar
+lintenciones, Avistar, Engañar, Escuchar y Supervivencia, y a las tiradas de
+| daño contra todos tus enemigos predilectos...
+Especial: esta dote se puede adquirir varias veces. Sus efectos se apilan.
+Expulsión planaria [épica]
+¡Puedes expulsar o reprender ajenos. 5
+Prerrequisitos: Sab 25, Car 25, aptitud para. expulsar o reprender
+| muertos vivientes.
+Beneficio: puedes expulsar o reprender ajenos como si fuesen muertos vivientes. Un ajeno tiene una resistencia efectiva contra expulsión
+igual a la mitad de su resistencia a conjuros (redondeando hacia abajo)...
+Si puedes expulsar muertos vivientes, expulsas (o destruyes).a todos;
+los ajenos malignos y reprendes (o.comandas) a todos los ajenos que no.
+sean malignos. Si puedes reprender muertos vivientes, reprendes (o.co-/
+mandas) a todos los ajenos malignos y expulsas (o destruyes) a todos los;
+ajenos que no sean malignos.
+Forma salvaje elemental mejorada lépica]
+Puedes adoptar la forma de una variedad de elementales mayor delo habitual.
+Prerrequisitos; Sab 25, aptitud para.asumir la forma salvaje de un
+elemental,
+Beneficio: tu aptitud para adquirir la forma salvaje de un elemental se
+| amplia para abarcar todas las criaturas elementales (no sólo elementales de
+Lagua, aire, fuego y tierra) de cualquier tamaño que puedas adoptar cuando te
+transformas en animal mediante la forma salvaje. Por ejemplo, si habitualmente eres capaz de conyertirte.en un animal de tamaño Enorme, gracias a
+la forma salvaje, ahora puedes asumir la forma de una criatura elemental
+Enorme. Obtienes todas las aptitudes extraordinarias y sobrenaturales de la
+criatura cuya forma adoptas.
+RARE ALTAR OIEA TAN CREE
+TRAS EL TELON: COMO CREAR UNA
+PROGRESION EPICA
+Las clases del juego DED están equilibradas desde el 1. nivel hasta el 20,
+pero continuar la progresión de poder de cada clase a partir de 202 nivel sin
+más, terminaría desequilibrando el sistema de juego. Esto se debe a que no
+todos los rasgos de clase siguen mejorando o aumentando después del nivel
+20. Por ejemplo, muchas de las aptitudes especiales del monje se adquieren
+únicamente a cierto nivel y no mejoran tras ese punto.
+Normal: sin esta dote, sólo puedes asumir la forma salvaje deu un ele-||
+mental Pequeño, Mediano o Grande de agua, aire, fuego o tierra. ]
+Gran castiga [épica] 18
+| Tus ataques de castigar son mucho más poderosos de lo normal.
+Prerrequisitos: Car 25, aptitud de castigar (del rasgo de clase o el po-
+¿der de domino concedido),
+Beneficio: cuando realices un ataque de castigar con éxito, añade dos.
+veces el nivel apropiado al daño (en lugar de sólo tu nivel). +
+Especial: puedes coger esta dote varias veces. Sus efectos se apilan (recuer-,
+| da que dos duplicaciones equivalen a una triplicación, y así sucesivamente) ]
+Inspiración perdurable [épica]
+Tus canciones continúan inspirando a los aliados mucho después de que,
+tus palabras se desvanezcan. Sc yl
+Prerrequisitos: Interpretar (una cualquiera) 25 rangos, rasgo de clase.
+¿música de bardo.
+L Beneficio: los efectos de tus aptitudes para inspiración con tu música ica de
+¿bardo duran 10 veces más tiempo del normal, después de que hayas dejado de .
+| cantar. Esto no tiene efecto sobre aptitudes de inspiración que no posean dul
+ración después de que hayas dejado de cantar (como inspirar gran aptitud).
+Metamagia mejorada [épical a |
+Puedes lanzar conjuros usando dotes de metamagia más fácilmente delo.
+habitual. 10
+Prerrequisitos: cuatro dotes metamágicas, Conocimiento de soni,
+ros 30 rangos. pad LL in
+Beneficio: el espacio de conjuro que debes emplear para lanzar un: )
+¿legio metamágico es un nivel inferior al habitual (hasta un mínimo de un
+nivel por encima del norma). Por ejemplo, puedes lanzar un contanacdla)
+rado como un sortilegio tres niveles superior al normal, en lugar de cuatro,
+niveles mayor. ml
+Esta dote no tiene efecto sobre dotes metamágicas cuyo que requieren
+un espacio de conjuro de 1 nivel por encima del habitual, o que ni siquiera.
+necesitan un espacio de conjuro superior.
+Especial: puedes adquirir esta dote varias veces. Sus efectos se e apilan,
+aunque no puedes reducir nivel de ningún espacio para conjuros metamágicos por debajo de un nivel más del habitual.
+Puñetazo aturdidor mejorado [épica]
+Prerrequisitos: Des 19, Sab 19, Ataque sin armas mejorado, Puñetazo
+aturdidor, ;
+Beneficio: suma +2 a la CD de tu ataque. aturdidor.
+Especial: esta dote se puede adquirir varias veces. Sus efectos se apilan.
+Rabia terrorífica lépical
+Mientras estás empleando tu furia, provocas el pánico en tus oponentes.
+Prerrequisitos: Intimidar 25 rangos, furia 5/día.
+Beneficio: mientras estás haciendo uso de tu furia, cualquier enemigo que te vea debe realizar una salyación de Voluntad enfrentada con una
+prueba tuya de Intimidar o estará despavorido (si sus DG son inferioresa
+tunivel de personaje) o estremecido (si sus DG igualan o superan hasta el
+doble tu nivel de personaje) durante 4d6 asaltos. Un enemigo cuyos DG
+estén por encima del doble de tu nivel de personaje no se verá afectado
+por esta dote.
+Esa es la razón por la que todas las clases cuentan con una progresión de
+dotes adicionales, además de algunos rasgos de clase que sí aumentan o
+mejoran. En algunos casos, como el del guerrero, esta progresión de dotes
+adicionales es, prácticamente, el único rasgo de clase de que se dispone en
+los niveles épicos, por ello se adquiere con mucha velocidad (una dote cada
+nivel). Para otros casos, como el del monje o el pícaro, esta progresión de
+dotes es tan sólo una parte de los beneficios de clase y, por lo tanto, es
+mucho más lenta (una dote cada cuatro niveles).

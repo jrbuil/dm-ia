@@ -1,0 +1,111 @@
+— Debido a que su cuerpo es una masa de materia inerte, un
+constructo es difícil de destruir. Obtiene pg adicionales según
+su tamaño, como se indica en la siguiente tabla:
+Tamaño Pg
+del constructo adicionales
+Minúsculo —
+Diminuto uz
+Menudo =
+Pequeño 10
+Mediano 20
+Grande 30
+Enorme 40
+Gargantuesco 60
+Colosal 80
+— Competencia con sus armas naturales, salvo que tenga
+una forma humanoide, en cuyo caso tendrá competencia con
+cualquier arma que figure en su descripción.
+— No poseen competencia con ninguna armadura.
+— Los constructos no comen, duermen ni respiran.
+Tipo dragón: un dragón es una criatura reptiliana, habitualmente alada, con aptitudes mágicas o inusuales.
+Aspectos: un dragón posee los siguientes aspectos.
+— Ataque base igual al total de sus DG (como un guerrero).
+— Salvaciones de Fortaleza, Reflejos y Voluntad buenas.
+— Puntos de habilidad iguales a (6 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: un dragón posee los siguientes rasgos (a menos que se
+indique lo contrario en la descripción de la criatura).
+— Visión en la oscuridad a 600' y visión en la penumbra.
+— Inmunidad a los efectos de sueño mágico y parálisis.
+— Competencia con sus armas naturales, a menos que posea
+forma humanoide (o sea capaz de asumirla), en cuyo caso posee
+competencia con todas las armas sencillas y cualquier otra que
+aparezca en su descripción.
+— Sin competencia con ninguna armadura.
+— Los dragones comen, duermen y respiran.
+Tipo elemental: un elemental es un ser compuesto de uno de
+los cuatro elementos clásicos: agua, aire, fuego y tierra.
+Aspectos: un elemental posee los siguientes aspectos.
+— Ataque base igual a 3/4 de sus DG totales (como un clérigo).
+—Salvaciones buenas que dependen del elemento: Fortaleza
+(agua y tierra) o Reflejos (aire y fuego).
+— Puntos de habilidad iguales a (2 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: un elemental posee los siguientes rasgos (a menos que se
+indique lo contrario en la descripción de la criatura).
+— Visión en la oscuridad a 60".
+— Inmunidad al veneno, efectos de sueño, parálisis y aturdimiento.
+— No son vulnerables a golpes críticos ni flanqueos.
+— Al contrario que la mayoría de seres vivos, un elemental
+no posee naturaleza dual: su cuerpo y alma forman un todo.
+Cuando un elemental muere, no se libera ninguna alma. Los
+conjuros que devuelven a la vida a los cuerpos, como revivir a los
+muertos, reencarnar y resurrección, no serán efectivos. Se necesitará
+un efecto mágico distinto, como deseo, deseo limitado, milagro o
+resurrección verdadera, para devolverlo a la vida.
+— Competencia con sus armas naturales, salvo que tengan
+apariencia humanoide, en cuyo caso también será competente
+con todas las armas sencillas y aquellas que aparezcan en su
+descripción. :
+— Competencia con el tipo de armadura (ligera, intermedia
+o pesada) que aparezca en su descripción, así como con todos
+los tipos más ligeros. Los elementales en cuya descripción no
+figure ninguna armadura no serán competentes con ninguna.
+Los elementales serán competentes con los escudos si lo son con
+algún tipo de armadura.
+— Los elementales no comen, duermen ni respiran.
+Tipo fata: una fata es una criatura con aptitudes sobrenaturales
+y vínculos con la naturaleza o alguna otra fuerza o lugar. Por lo
+general, las fatas tienen forma humanoide.
+Aspectos: una fata posee los siguientes aspectos.
+— Ataque base igual a 1/2 de sus DG totales (como un
+mago).
+— Salvaciones de Reflejos y Voluntad buenas.
+— Puntos de habilidad iguales a (6 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: una fata posee los siguientes rasgos (a menos que se
+indique lo contrario en la descripción de la criatura).
+— Visión en la penumbra.
+— Competencia con todas las armas sencillas y con cualquier
+arma que se mencione en su descripción.
+— Competencia con el tipo de armadura (ligera, intermedia
+o pesada) que aparezca en su descripción, así como con todos
+los tipos más ligeros. Las fatas en cuya descripción no figure
+ninguna armadura no serán competentes con ninguna. Las fatas
+serán competentes con los escudos si lo son con algún tipo de
+armadura.
+— Las fatas comen, duermen y respiran.
+Tipo gigante: un gigante es una criatura humanoide dotada
+de gran fuerza que, como mínimo, suele ser de tamaño Grande
+(NdC: ¡vaya!).
+Aspectos: un gigante posee los siguientes aspectos.
+— Ataque base igual a 3/4 de sus DG totales (como un clérigo).
+— Salvaciones de Fortaleza buenas.
+— Puntos de habilidad iguales a (2 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: un gigante posee los siguientes rasgos (a menos que se
+indique lo contrario en la descripción de la criatura).
+— Visión en la penumbra.
+— Competencia con todas las armas sencillas y marciales, así
+como con cualquier arma natural.
+— Competencia con el tipo de armadura (ligera, intermedia
+o pesada) que aparezca en su descripción, así como con todos
+los tipos más ligeros. Los gigantes en cuya descripción no figure
+ninguna armadura no serán competentes con ninguna. Los
+gigantes serán competentes con los escudos si lo son con algún
+tipo de armadura.
+— Los gigantes comen, duermen y respiran.
+Tipo humanoide: un humanoide suele tener dos brazos, dos
+piernas y una cabeza, o bien torso, brazos y cabeza de aspecto
+humano. Poseen pocas aptitudes sobrenaturales o extraordinarias (o ninguna), pero la mayoría puede hablar y suelen tener
+sociedades bien desarrolladas. Por lo general son de tamaño

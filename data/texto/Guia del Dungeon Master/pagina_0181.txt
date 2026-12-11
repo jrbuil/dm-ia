@@ -1,0 +1,101 @@
+TS contra todos los venenos, a partir de 2 nivel, que aumenta en +1 por
+cada dos niveles adicionales que gane el asesino (+2 en 4' nivel, +3 en 6:
+nivel y así sucesivamente).
+Conjuros: a partir de 1. nivel, un asesino gana la aptitud de lanzar algunos conjuros arcanos. Para lanzar un conjuro, un asesino ha de tener una.
+puntuación de Inteligencia de al menos 10 +el nivel del conjuro, así que un
+asesino con una inteligencia de 10 o. menor no puede lanzar estos sortile- |
+gios. Los conjuros adicionales se basan. en su Inteligencia, y los TS contra
+sortilegios de asesino tienen una CD de 10 + nivel de conjuro + modifica,
+dor de Inteligencia del asesino (silo hay), Cuando un asesino gana.0.con- ,
+juros diarios de un nivel concreto (por ejemplo, conjuros de 1"'nivel en el
+¡caso de un asesino, también, de 15 nivel), sólo gana conjuros adicionales, a
+los que tendría derecho según su puntuación de Inteligencia para ese nivel
+de conjuros. Los asesinos lanzan conjuros del mismo modo que los bardos.
+Al alcanzar 6. nivel, y todos los niveles pares a partir de éste (8? y 107),
+un asesino puede optar por aprender un conjuro nuevo en lugar de uno
+que ya conozca. El nivel del nuevo conjuro ha de ser el mismo que el del
+¡que se está intercambiando, y debe ser, como mínimo, dos niveles infe- ;
+¡rior que el del conjuro de mayor nivel que el asesino sea capaz de lanzar.
+Por ejemplo, tras alcanzar 6; nivel, un asesino podría intercambiar un
+único conjuro de 1.” nivel (dos niveles por debajo del conjuro más alto
+que es capaz de lanzar, que es de 3:) por otro distinto del ese mismo nivel.
+En los niveles 8? y 10, podría cambiar un único conjuro de 176 2> (puesto que en ese momento será capaz de lanzar conjuros de asesino de 4* nivel) por otro distinto del mismo nivel. En cada nivel, un asesino tan sólo
+puede intercambiar un conjuro, y debe decidir si lo cambia o no, al mismo tiempo que obtiene nuevos conjuros conocidos de ese nivel.
+TABLA 6-4: CONJUROS CONOCIDOS POR EL ASESINO
+————Conjuros conocidos ———
+¡Nivel me 25 ae 42
+Y Suponiendo que el asesino posea suficiente Inteligencia como para contar
+con un conjuro adicional de este nivel
+Empleo de venenos: los asesinos están entrenados en el empleo de
+venenos y nunca corren riesgo de enyenenarse accidentalmente cuando
+lo aplican a sus armas.
+Esconderse a simple vista (Sb): en 8* nivel, un asesino puede hacer
+uso de la habilidad de Esconderse incluso cuando está siendo observado.
+¡Mientras se encuentre a menos de 10' de una sombra de cualquier tipo,
+un asesino será capaz de ocultarse en campo abierto sin necesidad de que
+haya algo tras lo que esconderse en realidad, aunque no podrá hacerlo en
+su propia sombra,
+Esquiva asombrosa (Ex): a partir de 2.0 nivel, un asesino adquiere la
+aptitud de reaccionar ante el peligro antes de que sus sentidos sean siquiera capaces de alertarle. Retendrá su bonificador de Destreza a la CA
+(en caso de tenerlo) aunque le cojan desprevenido o sea atacado por un
+enemigo invisible (aunque seguirá perdiendo el bonificador en caso de
+quedar inmovilizado).
+Si un personaje adquiere esquiva asombrosa por pertenecer a una segunda clase (como en el caso de un bárbaro/pícaro), ganará automáticamente esquiva asombrosa mejorada (consulta a continuación).
+Esquiva asombrosa mejorada (Ex): en 5 nivel, un asesino ya no
+puede ser atacado por los flancos, puesto que es capaz de enfrentarse a
+enemigos que le rodeen con tanta facilidad como a un único atacante. Esta defensa imposibilita la aptitud de los pícaros para utilizar ataques por el
+flanco para atacar furtivamente al asesino. La excepción a esta defensa es
+que un pícaro de, como mínimo, cuatro niveles más que el asesino, podrá,
+flanquearle (y, por lo tanto, atacarle furtivamente).
+Si un personaje gana esquiva asombrosa (consulta con enioidadll
+por pertenecer a una segunda clase (como en el caso de un bárbaro/píca-.
+¿ro), ganará automáticamente esquiva asombrosa mejorada, y los niveles
+¡de ambas clases se apilarán a la hora de determinar el nivel mínimo que
+¡necesitará un pícaro para flanquear al personaje.
+Lista de conjuros del asesino j
+¿Los asesinos escogen sus conjuros de la siguiente lista: aa
+1 nivel: caída de pluma, detectar veneno, disfrazarse, dormir, impacto ue ver-]
+dadero, niebla de obscurecimiento, saltar, sonido fantasma....—......——
+2? nivel: alineamiento indetectable, alterar el propio aspecto, astucia. de zorrO,
+escritura ilusoria, invisibilidad, gracia felina, oscuridad, pasar sin dejar rastro...
+trepar cual arácnido. . de
+3." nivel: círculo mágico contra el bien, desorientar, falsa vida, indetectabili-
+_dad, oscuridad profunda, sueño profundo.
+4* nivel: clariaudiencia/clarividencia, invisibilidad mayor, labia, libertad de,
+movimiento, localizar criatura, modificar recuerdo, puerta dimensional, veneno. .,
+BRIBÓN ARCANO
+Los bribones arcanos combinan sus conocimientos de conjuros.con un ,
+poco de intriga, latrocinio o sencillamente pura malicia, Se cuentan entre
+los aventureros más. adaptables que existen... ———— .
+Las aptitudes de ataque furtivo y lanzamiento. de conjuros a arcanos son
+necesarias para formar parte de esta clase, convirriéndola en una elección .
+natural para magos/pícaros o hechiceros/pícaros multiclase. Los asesinos a;
+¡veces optan por esta clase, pero normalmente sólo.si ya tienen niveles de |
+mago o hechicero,
+Los bribones arcanos tienden a seguir el método de * “confiar en elinaia]
+to" para ir de aventuras, aprovisionándose de conjuros que mejoran su sigilo ¿
+y movilidad. Los PNJs de esta clase son del tipo de gente que.con la que te;
+podrías chocar en una taberna concurrida (comprueba tus bolsillos). =)
+Dado de golpe: d+.
+Prerrequisitos
+Para poder convertirse en bribón arcano, un personaje ha de reunir las siguientes características:
+Alineamiento: cualquiera no legal.
+Habilidades: Descifrar escritura 7 rangos, Escapismo 7 rangos, Inutilizar mecanismo 7 rangos, Saber (arcano) 4 rangos.
+Conjuros: aptitud para lanzar mano del mago y al menos un conjuro
+arcano de 3" nivel o superior...
+Especial: ataque furtivo +2d6. —
+Habilidades de clase
+Las habilidades de clase del bribón arcano (y la característica clave de cada
+una) son: Abrir cerraduras (Des), Artesanía (Int), Averiguar intenciones
+(Sab), Avistar (Sab), Buscar (Int), Concentración (Con), Conocimiento de
+conjuros (Int), Descifrar escritura (Int), Diplomacia (Car), Disfrazarse (Car),
+Engañar (Car), Equilibrio (Des), Escapismo (Des), Esconderse (Des), Escu- .
+char (Sab), Hablar un idioma (Int), Inutilizar mecanismo (Int), Juego de manos (Des), Moverse sigilosamente (Des), Nadar (Fue), Oficio (Sab), Piruetas
+(Des), Reunir información (Car), Saber (Int), Saltar (Fue), Tasación (Int), Trepar (Fue) y Uso de cuerdas (Des). Consulta el capítulo 4+ del Manual del jugador para las descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 4 + modificador de Int.
+Rasgos de clase
+A continuación se describen los rasgos de la clase de prestigio bribón arcano.
+Competencia con armas y armaduras: los bribones arcanos no ganan ninguna competencia con arma ni armadura. la
+Conjuros por día: cuando se obtiene un nuevo nivel de bribón arca- .
+no, el personaje consigue nuevos conjuros por día como si hubiera obtenido también un nivel en la clase de lanzador de conjuros a la que pertenecía antes de añadir la clase de prestigio. Sin embargo, no obtiene
+ningún otro de los beneficios que hubiera conseguido un personaje de .

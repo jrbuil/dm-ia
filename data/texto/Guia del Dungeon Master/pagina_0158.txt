@@ -1,0 +1,104 @@
+-ELPLANO ELEMENTAL DEL AGUA
+El plano Elemental del agua es un mar sin suelo ni superficie, uz un entorno completamente fluido iluminado por una iridiscencia difusa. Una vez
+el viajero ha superado el problema de la respiración en el medio, éste es
+uno de los planos Interiores más hospitalarios.
+Los océanos eternos del plano varían entre el frío hielo y el agua
+¡hirviendo, el agua salada y el agua dulce. El mundo está cambiando
+iperpetuamente, sacudido por corrientes y mareas. Los asentamienltos. estables del plano están sobre grandes restos sólidos suspendi-
+¡dos en el interminable líquido, y. se mueven a la deriva por efecto de
+¡las. mareas.
+¡El plano Elemental del agua tiene e los: siguientes rasgos.
++ Gravedad direccional subjetiva: la gravedad funciona de manera similar al plano Elemental del aire pero a diferencia de éste, ascender y
+hundirse es más lento y.menos peligroso.
++ Predominio de agua.
++ Magia mejorada: los conjuros y las aptitudes sortílegas que usen o cre-
+¿en agua están prolongadas y ampliadas (como si usaran las dotes Pro-
+¡—Jongar conjuro y Ampliar conjuro, aunque no necesitan un espacio de.
+| conjuro de mayor nivel). Los conjuros y las aptitudes sortílegas que ya
+estén prolongadas y ampliadas no se ven afectadas.
++ Magia obstruida: quedan obstruidos los conjuros y las aptitudes sortílegas que tengan un descriptor de fuego.
+Ejemplo de lugar en el plano Elemental del agua:
+una zona de calma de sargazos
+¿Las zonas de calma de sargazos, marañas esféricas de algas y musgos ma-
+Irinos de una milla de largo, sirven de hogara.muchos depredadores peli-
+¡grosos, que se alimentan de los peces herbívoros que. se comen las algas.
+Los personajes que exploren una zona de calma de sargazos descubri-
+¡rán que es difícil avanzar. Incluso si tienen velocidad de nadar, se nece-
+¡sitan 2 casillas de movimiento para abrirse paso.a través de cada casilla
+¿en la telaraña de algas. Sólo los que usen libertad de movimientos o pasar sin
+¡dejar rastro podrán moverse con normalidad por el área, La línea visual
+¡queda limitada a 30), y las criaturas a más de 20' de distancia tienen ocultación,
+La zona de calma de sargazos está infestada de tiburones terribles, que
+atacan en grandes grupos sin importarles su propia seguridad. Enemigos
+más siniestros como los abolez y. los dragones negros estudian alos intrusos mientras luchan contra los tiburones, decidiendo la mejor forma.
+de cazarlos si se quedan entre las algas.
+ENCUENTROS EN EL PLANO ELEMENTAL DEL AGUA (NE 10)
+d% Encuentro a EE NE medio
+01-20 1 elemental de agua anciano 11
+21-45 __1d3 tojanidas ancianas. 11
+46-65 1d4+2 tojanidas adultas 9
+86-100 1 elemental de agua Enorme 7
+¡En el centro de la zona de calma des; sargazos se encuentra una galera de
+guerra en ruinas, El barco, protegido por un conjuro de interdicción maximizado de alineamiento neutral, guarda el tesoro de una poderosa maga
+que además era una naga acuática, Los abolez y los dragones negros no saben lo que contiene el barco; si descubrieran lo que pueden ganar, contratarían a criaturas neutrales para que extrajeran las riquezas.
+Para dibujar un mapa de encuentro para las zonas de calma, incluye algunos agrupamientos irregulares de casillas adyacentes de unos 15' de
+largo. Estas casillas, que representan agrupaciones especialmente densas
+¡de sargazos, funcionan como.maleza espesa (ver Capítulo 3)...
+EL PLANO DE ENERGÍA NEGATIVA
+JEl plano de Energía negativa es un lugar árido y desierto. Un vacío sin fin
+¡con una noche perpetua y vacía, y lo peor de todo es que tiene la necesi-
+¿dad y la avaricia de extraer la vida a todo aquello que sea vulnerable. El calor y. la vida han desaparecido en el estómago del plano, y parece que tie-.
+ne más hambre.
+El observador se dará cuenta de que en el plano de Energía negativa.
+hay poco que ver, Es un lugar oscuro y vacío, un hoyo eterno donde pue- |
+de caer el viajero y en el que el propio plano quita toda luz y toda yida. .
+El plano de Energía negativa es el más hostil de todos los planos Interiores, .
+¿además de ser el másintolerante para con la vida. Sólo las criaturas que sean in-
+Lyulnerables a sus energías consumidoras de vida pueden sobrevivir aquí.
+1, Elplano de Energía negativa tiene estos rasgos.
++» Gravedad direccional subjetiva.
+¿ »  Predominio negativo mayor: las áreas dentro del plano tienen sólo el
+¿rasgo de predominio levemente negativo, y tienden a estar habitadas...
+¡+ Magia mejorada: los conjuros y la aptitudes sortílegas que usen energía negativa están maximizados (como si se usara la dote Maximizar
+conjuro aunque no se necesita un espacio de conjuros de niyel mayor). Los conjuros y las aptitudes sortílegas que ya estén maximizadas ,
+no se yen afectadas. Las aptitudes de clase como puede ser el controlar :
+o reprender a los muertos vivientes tienen un bonificador de +10 a la
+tirada para determinar los DG que afectan.
+»_ Magia obstruida: están obstruidos todos los conjuros y las aptitudes
+sortílegas que usen la energía positiva (en esta categoría se incluyen,
+los conjuros de curar). Los personajes que deban realizar un TS de Fortaleza para recuperar niveles perdidos por consunción de energía su- ,
+fren un penalizador de —10. l
+Encuentros aleatorios: como el plano de Energía negativa está prácticamente desprovisto de criaturas, los encuentros aleatorios en este plano son extremadamente raros.
+Ejemplo de lugar en el plano de Energía negativa:
+campo de piedras de vacío
+Hay algunos puntos del plano de Energía negativa en los: que laintensidad de)
+la energía es tan alta que ésta se dobla sobre sí misma y se estabiliza en forma de
+materia sólida oscura. Estos trozos de piedras de vacío pueden ser la base de ob- |
+jetos como una esfera de aniquilación (pág. 279), De hecho, cualquier cosa que en- |
+tre en contacto con uno de estos pedazos de piedra de vacío es destruida. ,
+A diferencia de la esfera de aniquilación el personaje que toque un pedazo
+de piedra de vacío deberá superar un TS de Fortaleza (CD 25) cada turno
+que esté en contacto con ella. Los nativos del plano también son vulnerables a estas piedras.
+También, a diferencia de la esfera de aniquilación, el efecto de las piedras
+de vacío no se puede controlar.a través de la energía mental.
+! Se pueden encontrar piedras de vacío de cualquier tamaño, desde unas
+cuantas pulgadas hasta docenas de pies. Para dibujarlas en un mapa de encuentro, pon pequeños puntos (que representan piedras de vacío muy pequeñas de apenas 1' de diámetro) en un 5% de las casillas, más o menos.
+Dibuja 3d6 piedras de vacío que ocupen una casilla completa, y añade
+unas cuantas más grandes que tengan 10' o más de diámetro.
+Las piedras de vacío muy pequeñas o muy grandes suelen ser inmóviles,
+pero las que ocupan un casilla pueden moverse, Cada asalto, en el momento de iniciativa O, las piedras de vacío que ocupen una casilla se mueven 1d3
+casillas hacia la criatura viva más cercana,
+Las noctorugas merodean entre las piedras de vacío, que les sirven de
+sistema de alarma (las piedras se quedan quietas porque las noctorugas son
+muertos vivientes). Los PJs que luchen contra estos seres tendrán también
+que afrontar la inexorable proximidad de las piedras de vacío. Las noctorugas han aprendido a usar el inusual terreno de otras formas; aprovecharán
+su peso para embestir a los enemigos hacia el olvido, por ejemplo.
+EL PLANO DE ENERGÍA POSITIVA
+Con lo mejor que se puede comparar el plano: de Energía positiva escon el |
+brillo más salláde ponia de comprensión de los ojos. mortales, Lan PP. ]
+¡teria y la energía se crean hinchándose y explotando como una fruta ma- |
+dura, esparciendo oleadas de gran poder por el plano. Es un plano vibrante |
+y tan lleno de vida que sólo con visitarlo los viajeros ya obtienen poder. |
+El plano de Energía positiva no tiene superficie y en este punto es muy
+¡parecido a la naturaleza abierta del plano Elemental del aire. Cada pedazo
+¿del plano crece de forma brillante con su poder innato, que es peligroso para las formas mortales que no han sido creadas para manejarlo.

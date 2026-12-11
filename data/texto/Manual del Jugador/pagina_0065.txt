@@ -1,0 +1,120 @@
+TABLA 43: EJEMPLOS DE CLASES DE DIFICULTAD
+Dificultad (CD) Ejemplo (habilidad utilizada]
+Muy Fácil (0) Yer algo grande que esté a plena vista (Ayistar]
+Fácil (5) Trepar por una cuerda anudada (Trepar)
+Normal (10) Escuchar a un guardia quese acerca (Escuchar)
+Dificil (15) Preparar la rueda de Len Curro para que $e caiga
+[Imutilizar mecanismo) h
+|Desañarte (20) Nadar en una tempestad Nadar] |
+¿Formidable [25] Abrir una cercadura normal ¡Abrir cerraduras]
+Heroica (30) Saltar sobee un abismo de 30' (Saltar) /
+Casi imposible (40) — Rastreara una escuadra de orcos sobre terreno dro
+después de veinticuatro horas de lluvia (Superivencia)
+Pruebas enfrentadas
+Una prueba enfrentada es aquella en la cual el éxito o el frucaso se determinan comparando el tesultado de la prueba con el resultado de la prue:
+ba de otro personaje. En una prueba enfrenada, el mayor resultado es el
+¡que cons|gue-el éxito, mientras que el menor falla, En caso de un empate, l
+Lgana el modificador de habilidad más alto. 51 estos valores son también |
+liguales, tira de nuevo para desempátar !
+Por ejemplo; para acercarse a hurradillas a al guien, realizas una prueba |
+de Moverse sigilosamente. Cualquiéra que pueda escucharte puede reali
+zar una prueba de Escuchar para percatarse de tu presencia Para que el
+oponente te escuche, el resultado de su prueba de Escuchar debe igualar
+osuperar el resultado de tu prueba de Moverse gilosamente
+TABLA 4-4: EJEMPLOS DE PRUEBAS EMFRENTADAS
+p Habilidad Hab. enfrentada
+¿Tarea carac. clave) fearact. clava]
+¿Hacerse pasar por otro Disfrazarse [Car] “eistar [Sab]
+imara alguien Engañar (Car) ¿ueriguar ins. [Sab]
+¿Esconderse de alguien Esconderse [Des] foistar [Sab]
+¿Crear un mapa falso Falsificar (Int) Falsificar fInt)
+Hacer que un brvución se retracte — Intirnidar [Car] Especial"
+Robar una bobsa Juego de manos (Des). Aniatar (Sab)
+Atar fuertemente un prisionero Uso de cuerdas (Des)  Escapismo (Des)
+Acercarse a hurtadillas a alguien Mowersesigililes) Escuchar (ab;
+Una prueba de Intirnidarse enfrenta a una prueba de nivel del objetivo, 00.3
+una proeba de habilidad. Consulta la descripción dela habilidad Imtirnidar enla
+pág 76, para más información >
+Repetir intentos
+Por normal general, puedes reperit una prueba fallida; de hecho, podrias
+intentarlo de nuevo una y ora vez Sin embargo, hay habilidades en las
+que fallar acúrrea ciertas consecuencias que conviene teneren cuenta, Algunas de ellas resultan prácticamente inútiles. tres un intento fallido, En
+la mayoria de las habilidades, obtener nuevos éxitos no suele servir para
+¡ada eras untéxico imicial,
+Si, porejemplo, Ciddo la presea follar una prueba de Abrir cerraduras
+¿podría seguir intentindolo una y otra vez Sin emburgo, imagina que la
+¡cerradura tuviera una trampa que se disparase con un fallo de 3 0 más en
+este c350, Írocasar en el intentó acirredrta 1 perjuicio
+Asimismo, Lidda podria seguir intentindolo si fallara una prueba de
+Trepar, pero se coeria si el follo fuera de 5 0 más [aunque podría levantar
+se y volvera intentarlo tr la coídaj.
+SiTordek tuviera puntos de golpe negativos y se espuviera muriendo, Lidda podría intentar una proeba no entrenada de Sanar para que sobresvtviera
+Si lo prueba resultara fallida; lo más probable esque Todek perdiera otro
+punto de golpe, pero Lidda podriavolvera intentarlo en el siguiente asalto
+ACCESO A LAS HABILIDADES
+Las reglas suponen que un personaje puede encontrar un modo de aprender cual
+quier habilidad. Si, por ejemplo, oran quisiera aprender un Oficio (marinero), nada
+en estas reglas podría impedirselo, Sin embargo, el DW es quien dirige el mundo,
+Mao q
+'Siuna habilidad no conlleva circunstancias adversas en caso de-fallar,,
+puedes elegir 20 y suponer que dedicas a ello el tiempo suficiente comoj
+pars acabar teniendo éxito (consulta Pruebas sin tirada, en la pág. 651)
+Pruebas de habilidades no entrenadas
+LEn general, cuando imentes utilizar una habilidad que no poseas tendrás
+¿que realizar uná prueba normal, gunque no podrás añadir rango algunos
+Itu modificador de habilidad por carecer de él, Sin embargo, habrá otras;
+valores que sí seaplicarin ol modificador de habilidad, como.el modibia,
+¿dorde li corecterisrica clóe correspondiente. __
+Muchas habilidades sólo pueden utilizarse cuando has sido entrenado]
+en su uso. Si, por ejemplo, curecieras de Conocimiento de conjuros, 16
+sabrias lo suficiente sobre magia como para lograr ldentificat un sorle.
+gio, sin importar cuáles fueran tus puntuaciones de caracteristica, clase yy
+niveles de experiencia. Las habilidades que no pueden utilizarse cae]
+ciendo de entrenamiento están marcadas con la palabra “No enlace:
+¿Aumni No entrenada! de la tabla 4-2: habilidades
+¿ — Por ejemplo, Krusicel bárbaro posee 4 rangos en Trepar, por lo que el e
+) de sus pruebanes4 puntos supertor que si 10 los puviera, pero incl
+150 Gimble el bardo, sinmingún rango eb Teepar, puede realizar una prueba,
+ya que Trepar puede utilizarse sin estar entrenada. El modificador de habilt
+dad del bardo es 4.40 porsu Fuera y-1 porsunmadura, pero nada le ur,
+pide intentarlo, Por el contrario los rangos de Gimble en Usar ubjero mig!
+co le permiten hacer algo quesin ellos no podria: usar un objeto mágion
+como sist lista de conjuros de clase roviera un confuso determinado del que
+carece entealidad. Krusk, que no tiene rangos code habilidad, no podria e;
+alízar unú prueba de Usar objeto mágico ni siquicraplicando penalizade)
+bres, ya que esta habilidad no puede utilizarse si po estientoenada ————+
+Condiciones favorables y desfavorables -
+Algunas situaciones pueden hacer que una habilidad resulee más flo]
+más dificil de utilizar, dando lugara un bonificador o un penalizador que
+se añadirá al modificador de la prueba, o bien a un cambio. enla CD del)
+misma, Krusk posee la habilidad Supetvivencia, pero para él, una cos es)
+cazar comida suficiente mientras acampa en un bosque frondosa y ora.
+muy distinta buscar sustento mientras viaja por un deslerto estéril.
+El DM puede cambiar las posibilidades de éxdto de cuntoo formas dis
+tintas al teneren cuenta las circunstancias crcepcionales:
+1. Conveder aquien use la habilidad un bonificador +2. de circunstan:
+cio que represente uno sirusción que permita mejorar la ejecución, como
+¿por ejemplo, tener la mejor herramienta para la tarea, ser ayudado par
+otro personaje [consulta Combinar intentos de habilidades, en la página
+650 disponer de información: más exucta de lo mormal.
+2. Imponer aquien use la habilidad un penalizador —2 de circunstun:
+cia que represente un obstáculo para la ejecución, como tener que wrilar
+herramientas improvisadas o disponer de información ervónea.
+3. Reducir la CD en 2 para: representar cecunstanciós que facilicen l
+tarea, como tener una audiencia amable o levar a cabo una labor cuyo ne
+sultado pueda estár por debajo de la media,
+4. Incrementar la CD en 2 para representar circunstancias que dificul»
+ten lu rares, como teneruns audiencia hostil o levar a cabo una labor que |
+deba salirperfecta.
+Las condiciones que afecten a tu capacidad de ejecutar una habilidad
+harán que cambie el modificador enla misma y aquellas otras que mode
+fiquenlo bien que tendrás que realizar io tarea para tener éxito harin que
+cambie la CD, Un bonificador al modificador de habilidad y una reduce
+ción en lo CD de la prueba tienen: el mismo resultado: permitirte mayo;
+res posibilidades de éxito: Sin embargo, ambas modificaciones IEpresen
+ten cimuostancias diferentes y, a veces, tol diferencia 6s.Lmp
+mn _— nn
+incluidas las deciolones sobre dónde pueden aprenderse ciertas habilidades y dónde
+no, Imagina que Jozán estuyiera viviendo en un desierto; el DM podra decidi que
+les Imposible aprender el oficio de rrarinero. El DM tiene da última palabra sobre
+las habíidades gue un personaje puede aprender en un entomo determinado.

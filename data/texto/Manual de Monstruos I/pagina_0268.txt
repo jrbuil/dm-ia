@@ -1,0 +1,86 @@
+Zombi, osgo Zombi, ogro
+| Muerto viviente Mediano Muerto viviente Grande
+Iniciativa: +0 2
+Velocidad: 30' (6 casillas; no puede correr) 40' (8 casillas; no puede c:
+CA: 16 (+5 natural, +1 escudo ligero de madera), 15 (-1 tamaño, 2 Des, +8
+toque 10, desprevenido 16 toque 7, desprevenido 15
+Ataque: maza de armas +6 c/c (1d8+3) 0 golpetazo gran clava +9 c/c (2d8+9) c
++6 c/c (1d6+3) o jabalina +3 a distancia c/c (1d8+9) o jabalina +1 a
+¿Ataque completo: maza de armas +6 c/c (1d8+3) o golpetazo gran clava +9 c/c (2d8+9)
+Espacio/Alcance: 5/5 10/10
+Ataques especiales:  — —
+Cualidades especiales: rasgos de muerto viviente, reducción del rasgos de muerto viviente,
+daño 5/cortante, solamente acciones del daño 5/cortante, solam
+únicas, visión en la oscuridad hasta 60' únicas, visión en la oscuric
+Salvaciones: Fort +2, Ref +2, Vol +5 Fort +2, Ref +0, Vol +6
+Características: Fue 17, Des 10, Con—, Fue 23, Des 6, Con—,
+Habilidades: — =
+Dotes: Dureza Dureza
+Entorno: montañas templadas colinas templadas
+Organización: cualquiera cualquiera
+Valor de desafío: 2 3
+¿Tesoro: ninguno ninguno
+¡ Alineamiento: neutral maligno neutral maligno
+| (siempre) (siempre)
+Avance: ninguno ninguno
+Ajuste de nivel: — —
+Zombi, draco Zombi, mole sombría
+Muerto viviente Grande Muerto viviente Grande
+Iniciativa: +0 +0
+Velocidad: 20' (4 casillas; no puede correr) 20' (4 casillas; no puede c
+CA: 21 (1 tamaño, +12 natural), toque 9, 19 (1 tamaño, +10 natural
+desprevenido 21 desprevenido 19
+Ataque completo: golpetazo +11 c/c (2d6+7) o garras +11 garra +14 c/c (2d4+7) o m
+Ataques especiales:  — o
+¿Cualidades especiales: rasgos de muerto viviente, reducción del rasgos de muerto viviente,
+del daño 5/cortante, solamente acciones del daño 5/cortante, solam
+únicas, visión en la oscuridad hasta 60' únicas, visión en la oscuric
+Salvaciones: Fort +4, Ref +4, Vol +9 Fort +5, Ref +5, Vol +10
+Características: Fue 21, Des 10, Con —, Fue 25, Des 11, Con—,
+Habilidades: =— =>
+Dotes: Dureza Dureza
+Entorno: colinas cálidas subterráneo
+Organización: cualquiera cualquiera
+Valor de desafío: 4 5
+Tesoro: ninguno ninguno
+Alineamiento: neutral maligno neutral maligno
+(siempre) (siempre)
+Ayance: 16-20 DG (Enorme) 18-20 DG (Grande)
+Ajuste de nivel: — —
+Zombi, minotauro
+Muerto viviente Grande
+x1rer) 30' (6 casillas; no puede correr)
+natural), 16 (1 tamaño, -1 Des, +8 natural), toque
+8, desprevenido 16
+golpetazo+9 gran bacha+10c/c (3d6+7/x3) 0
+distancia ornada +10 c/c (1d8+5) o golpetazo +10
+o golpetazo +9 gran hacha +10 c/c (3d6+7/x3) o
+y distancia cornada +10 c/c (1d8+5) o golpetazo +10
+reducción rasgos de muerto viviente, reducción del
+ente acciones daño 5/cortante, solamente acciones
+lad hasta 60' únicas, visión en la oscuridad hasta 60'
+Dureza
+subterráneo
+cualquiera
+ninguno
+neutral maligno
+(siempre)
+ninguno
+Zombi, desgarrador gris
+Muerto viviente Grande
+orrer) 30' (6 casillas; no puede correr)
+), toque O, 16 (1 tamaño, —1 Des, +8 natural), toque
+8, desprevenido 16
+disco +14. c/c mordisco +16 c/c(2d6+7) o golpetazo +16
+ordisco +14 mordisco +16 c/c(2d6+7) o golpetazo
+reducción rasgos de muerto viviente, reducción del
+ente acciones daño 5/cortante, solamente acciones
+lad hasta 60' únicas, visión en la oscuridad hasta 60'
+Int, Sab 10, Car 1
+Dureza
+marjales templados
+cualquiera
+ninguno
+neutral maligno
+(siempre)
+ninguno

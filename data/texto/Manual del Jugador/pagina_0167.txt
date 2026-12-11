@@ -1,0 +1,120 @@
+TABLA H-3: DUREZA Y PUNTOS DE GOLPE DELAS ARMAS,
+ARMADURAS Y ESCUDOS CORRIENTES
+Arma o escudo Ejemplo Dune pol
+Hoja ligora Espada corta 10 2
+Hoja a 4na mano Espada larga 10 sl
+Hoja a des ruanos Espadón 10 Hi.
+Arma ligera con mango metálico Maz ligera 10 10.4
+dema a na mano con mango metibco Maze pesada 10 E
+Árma ligera con mans Hacha de mar 5 ¿
+Armá a una máno con rmungo Hacha de batalta 5 5
+Arras dos marós coñ mango Gun hacha 5 10
+Arma de proyectiles Ballesta 5 3
+Armadura especial banif
+armadura 5
+Escudo ligero de madera + P
+Escudo priado de madera — 5 15
+Escudo kptro de aoero = e] 191
+¡Escudo pesado de aoero = 10 20
+Escudo pards — 5 F,+ N
+El valor de pg dadó es pará demas, armaduras y escudos Medianos. Divide
+el Walor entre 2 por cada categoría de ternaño por debajo de Mediaro, e
+multiplicalo par 2 por cada categoría por encima
+i Verla según el material, Consulta la tabla 9-9
+TABLA 9-9: DUREZA Y PUNTOS DE GOLPE DE MATERIALES
+Matonal Durera Puntos de golpe
+Papel o ropa o ¿pulgada de esperes
+¡Cuerda 0 ¿pulgada de espesor
+Widrio | Wpulrada de esperor
+Hielo ú 3 pulgada de espesor
+¿Cuero a plel ¿ 5 pulgada de esperor
+¡Madera 5 M/pulgada de espesor
+¡Piedra 8 15/pulgada de enpesor
+Hierro Acero 1 O/pulgada de espesos
+Mithril 15 JO/pulgada de espesor
+£damantia M0 +O/pulgada de espesos
+nificador a la CA normal Losobicros dañados (pero no los. des.
+004) puse der Arto elarse Cm) Ll haabriliciad ie Artesanias Pi 57
+Tiros de salvación: los objetos “destendidos” que no san de natundean,
+mágico rmncereilizan TS, Se considera que siempre fallan rales tirados, demo
+do que slermpre resultanio afectados, por ejemplo, por in conjuro de desire
+AAA A AAA
+¿CÓMO PUEDEN AYUDAR LOS JUGADORES?
+Aguí lens ura Cutias det para que las partidas veyan cobre fuedas
+Cartografia alguien deberta encargarse de trazar un mápa de los lugares
+aExprorados por el pripo para que sepass en 1000 Momento donde RACHA
+estado y qué 0 queda por explorar Si más de un jugador quessera encargarte
+de ello podrlals ir alternando la responsabilidad de realizar los mapas, tir
+embargo, la regla será que haya un solo cartógralo por sesión de juego
+Los mapas resultan más útes e importántes cuando bos personajes están
+explorando un dungean: un lugar repleto de pasillos, puertas y habltaciones
+por las que verla cotl imposible orientarse din un mapa que indique los lugares
+va erplo rado G aventureros
+hacer un mapa, debes coger una hoja en blanco (mejor que ses 00
+papel cuadricudado) € * Giujando la planta de dungeon 4 medióa que tu
+Supo lo esplore y el Dungeon Marte 0 viya describeendo lo que ven Por
+cemplo, cuando los personajes heguen 4 una nueva habitación vacia, el El
+dirá: “La puerta por la que acabáls de pasar se obre hacia el este a une habita
+clón de 25 de ancho y 10' de profundidad. La puerta us encuentra en medio de
+la pared occidental de lá gala, en cupo interior podáis ver obras dos puertas! una
+en la pared del norte, cerca del rincón con la pared oriental; y otra.en la del este,
+situada nos 5' al qur de su parte central”. 5 al grapo le resultara más ficil ver
+Tanta 9-10: TAMAÑO Y CÁ DE LOS OBJETOS |
+Tamaño lejemplo) Modif CA Tamiño fejample] Modif. CA |
+Colon! (lado largo 3 Iachiuro: (barril) +0 l
+de un granero) Pequeño (silla): 2
+¿Gargantuesos (lado corto 4 Merudo bro) *]
+4 de un granero) Dismiruto (rollo pergamino) «4
+¿ Enorme (cometa) + Mirúrculo poción) «
+Grande [puerta grande] —1
+TABLA 9-11: DUREZA Y PUNTOS DE GOLPE DE OBJETOS |
+| Objeto Duna PE CD para romper
+Cuerda (1* diámetro) 0 2 PE]
+Puerta normal de madera y 16 13
+Cólre pequeño 5 1 Y á
+Puerta buena de madera 5 14. 18
+Cofre de tesoro , 15 a
+¿Puerta secia de madera 3 20 Mm
+¿Muro de adbañiera (V' espesos) 4 50 e]
+¿Pedra sólbda (Y espesod 3 540 50
+¿Cedena 10 s de
+Crilletes 10 10 26
+Grilletes de gran catidad 10 10 En]
+Puerta de hierro (2 espesor) 1 £0 ¿8
+Tanta 9-12: CD PARA DERRIBAR O ROMPER OBJETOS
+Prueba de Fuerta pare ED
+Echar abajo una puerta normal 1
+¿Echar abajo una pucita buena 1 +
+Echar abajo ura puenta mea Pi]
+Romper unas lgadunas de cporda 23 4
+Dablar una barra de hierro 24 |
+Echar abajo ura puerta atraca na 4
+Romper Unas cadenas H5 |
+Echar abojo una puerta de hierro 28
+Condición Ajuste a la CD'
+Talar parto! +3
+Comañrá promo +10
+$ 106 aplican ambos, ubia E Mmimeto mayor
+gror. Un objeto “rendido” por un personaje Ísujeto, tensportmdo o puexto! re
+alisar su TS como si fuerael propio personaje quien tuviera que efiecraar la 6
+tadas (esto es, urilizando el boniicador que renga el personaje en el TS
+las cosas de otro mado, el DM podria expresar al la información: "Deide e
+extrerno sorte de la puerta, la pared nana des recuadros hacia el orbe, vel
+hacia el este. cinoo hacia el sur, seis hacia el oeste y luego vorber d encontre
+con la puerta hac el norte. Hay otra puerta en el sexto recuadro de la pareé
+septentrional y otra rrals en el cuarto recuadeo de la oriental”
+Notas de grupo: muchas veces compensa ir tomando notas durante la
+irentura: nombres de los PN]s con los que el grupo se ha encontrado, teno
+ros rmcuperados, secretos averiguados, etc El Dungeon Master puede
+conservar toda esta información para nacár provecho de ella, pero an usé, 4
+los jugadores les puede vente muy bien le anotar las cosas que puedan nece
+sitar más adelante; al menos, hecerlo os ahorratá tener que preguntarle y
+Dungeon Master: "¿Cómo +e llamaba aquel mejo con e que nos encontra
+met la semana pasada?”
+Notás del pescao debería anotar en un papel los puntos de polpe
+conjuros y dermás peculiaridades de tu personaje que Vayan Cum burdo
+durante la aventura. Puedes árotar parte de esta información en la hoja de
+pernonaje entre una sesión de Juego y la sigulente, peroo be preocupes por
+actualizarió constantemente, Borrar y arotar los puntos de golpe actuales de
+tu personaje cada vez que sufra daño resultaría muy aburrido y sólo nerviria
+para estropear la hoja

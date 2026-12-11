@@ -1,0 +1,117 @@
+Éste es el formato que tendcin las descripciones de las dotes:
+NOMBRE DE LA DOTE [TIPO DE DOTE] E!
+Una descripción sencilla de lo que la dore hace q representa. _
+Prerrequisito: la puntuación mínima de caracteristica, la dote o dotes, al j
+¿ataque base minimo, la habilidad o el nivel de experiencia que se debe tener
+¡pita poderadquirtt esta dove. Este apartado no aparece en aquellas dotes que |
+¡cirecen de prerrequisito. Una dote puede tener más de un prerrequisito. ,
+| Beneficio: lo que la dote permite hiucer al personaje (Vel en la des- |
+icripción), 51 un personaje tiene la misma dore más de una vez, sus bene-
+¡Hcios no se apllan a no ser que en la descripción ponga otra cosa. En ges
+neral, tener uno dote dos veces. es lo mismo que tenerla una sola vez,
+Normal: las limitaciónes o restricciones sufridas por los personajes
+que no disponen de esta dote. Este apartado no aparecerá en aquellas dodescuya curencia po suponga un conmatempo particular,
+| Especial: detalles adicionales que podrian resultarte de urilidad al de;
+¡clica adquirir la-dote- - ]
+ABSTENCIÓN DE MATERIALES [GENERAL]
+Puedes linzar conjuros sta depender de componentes materiales.
+Beneficio: puedes lanar cuilquierconjuro que tenga un componente
+material que cueste 4 po oomenos sin precisar ese componente, aunque
+rar el conjuro sigue provocando un atique de oportunidad de focma
+normal Siel conjuro requiere un componente material que cueste más de
+po debes disponer de él para lanzar el conjuro, de la manera normal.
+ACROBÁTICO [GENERAL]
+Mienes ina percepción corporal y una coordinación excelentes. |
+| Beneficios obtienes un bonificador +2 en EI de Pirus-
+(1 y Saltar,
+AFINIDAD CON LOS ANIMALES [GENERAL]
+¿Exes bueno con los animales.
+Benéficio: obtienes un bonificador +2 4 atodás lara pruebas de Montar
+y Tmto conanimales:
+AGIL [GENERAL]
+Ervs especialmente Mexible y tienes un buen equilibrio
+Beneficio: obtienes un bonificador +2 en todas las pruebas de Equilk,
+brio y Estapismo.
+AGUANTE [GENERAL]
+Eres capaz de reslizar grandes process de resistencia.
+Beneficio: obtienes un bonificador +4 4 los siguientes priebas y salva
+clones: pruebas. de Nadar realizadas para resistur daño no letal (ver pág. 79)
+¿pruebas de Constitución realicadas para seguir cordendo (pág. 144), prueas de Constiración para evitar daño no letal debidoa una marcha forzada
+¿pio det) pruebas de Conatimación paricaguantar la respiración (pag; 78),
+[grietas de Constitución parnevitar daño no letal debido a la sed y la inantción (ver la Guía del Durgorn Meter), salvaciones de Fortaleza para evitar da-
+Seno letal de entornos fríos o cálidos (ver la Girir del Dirigeon Master), y sal
+taciones de Fortaleza para resisticdaño por asfixia (ver la Guía del Diesgeón
+Mater). Adernás, puedes dormir con armadura ligera o intermedia sin que
+dor fitigado,
+Normal: un persomaje sin esta dote que duerma con una armadura inter:
+media o pesada está fangado de manera automática durante el siguiente día
+Especial: un explorar obtlene automiticamente Aguante como dote
+adicional a 3 nivel (ver la pág. 3%), por lo que no necesita elegicla
+ALERTA [GENERAL]
+¿ocenos sentidos muy agudos
+| Beneficio obtienes on +2 en las pruebas de Ayistar y Escuchar,
+Especial el amo de un familiar (consulta la barra Loteral Familiares,
+sy HL obtenda los beneficios de la dore Alerta siempre que tenga al fa
+slllaral plcance de la mano.
+AMPLIAR CONJURO [METAMÁGICA]
+Puedes lemzar conjuros con un alcance superior al normal, j
+Beneficio: puedes elterar un conjuro con un alcance corto, interne.
+dio o largo para aumentic ese alcanos hasta el doble, Un conjuro con un.
+inlcance cortotendrá obora un alcance de 50'+ 5/nivel, mientras que uno
+Le alcance intermedio legua los 200 420 mivel y uno de largo alcance
+[lepará hasta dos 800 +50/niveL Un sortilegio ampliado ocupa un espa
+cio de conjuroon nivel superior al desu nivel real
+Los conjuros que no tengan su alcance definido poruna distancia, asi.
+¿comodos conjuros quesrengan un alcance diferente corro, imermedio a)
+|largo, no podrán verampliadosu alcance.
+APLICADO [GENERAL]
+Tu acditud meticulosa te permite araltsar los detalles más pequeños que ,
+otros pasao poralto. E - l
+Beneficio: obtienes un bonificador «2 en rodas lis pruebas de Desci
+¿featesceitara y Tasación
+APRESURAR CONJURO [METAMÁGICA]
+¿Eres capaz de lanzar conjuros en 00 instante,
+Heneficio: langarun conjuro apresurado se consider una acción grapuió
+por tanto, podrás lleyara cabo otra acción (incluido ejecutar oro sortilegio] en,
+el nismo isalto ven que lnces un conjuro apresurado, Sólo puedes ejecutar un
+sortilegio apresurado porasalto,yuno podrás apresurar Un. con uro capo ñempo
+de linvariento sea superióc a una acción de asalto completo. Los sorrilegios
+apresuraidos ocupan un espacio de conjuro cuateo niveles superior el de suní
+vel real Liar un conjuro apresurado no provoca un ataque de oportunidad, |
+Especial: essa dote po puede aplicarse a ningún conjuno lanzado espon- |
+tineamente Ginciuldos conjuros de hechicero, conjuros de bardo y conjuros |
+de clérigo o druida lansados espontineamente), yu que aplicar una dote me
+timágicaa un conjuro lanzado de forma espontánea aumento nutomática;
+mente su tiempo de lanzamiento a una acción de asalto completo
+ARROLLAR MEJORADO [GENERAL]
+Eres hebil derribando a tus oponentes.
+Prerrequisito: Atague poderoso, Fue 13.
+Beneficio: cuendo intentas arrollara un oponente, el objetivono pue
+de decidir evitarte. Además, recibes un bonificador 44 a la prueba de
+Fuerza para derribar atu oponente.
+Normal: sinesta dote, el objetivo de un intento de arrollar puede ele
+girevitarte o bloquearte, a
+Especial: un guerrero puede elegir Arrollar mejorado como una de
+sus dotes adicionales (ver la pág. 41).
+ATAQUE AL GALOPE [GENERAL]
+Eres muy hábil stacarido:al galope desde una montura,
+Prerrequisito: Combatir desde una montura, Montar 1 rango
+Beneficio: cuando vayas sobre ina montura y uses la acción de carga,
+podrás mover y atacar comó si se trtáse de una cerga estándar y volvera
+moverte a continusción (siguiendo la línea recta de la carga Tu movi
+miento total durnte ese asalto no podtái exceder el doble de lo velocidad
+de tu mobcura Adernás, 1d y montura nd 1ú os verdis expuestos 1 1n abi
+que de oporrunidad por parte del oponente al que ataques.
+Especial: un guerrero puede elegir Ataque al galop+ corno una de sue
+dotes adicionales. (verla pág. 484
+ATAQUE DE TORBELLINO [GENERAL]
+Puedes golpear a los oponentes cercanos con un asombroso ataque giratorio;
+Preroequisitos: ataque base 44, Araque elástico, Des 13, Esquiva, Int,
+13, Movilidad, Perico en combate, |
+Beneficio: dl optar por la acción de ataque completo, puedes renunciar a]
+tus ataques normales y, ens lupa, asestar on golpe de cuerpo acuerpo conta
+ataque base completos todos los oponentes dentro de tunlcance Cuando usas.
+Mido dtque de torbellino pierdes cualquier ataque adicional proporcionado
+¿potoras dores o apicudes ¿cono la dote Héndedura o el conjuro acelerar)
+Especial. un guerrero puede elegir Araque de torbellino como una de
+sus dotes adicionales (ver la pag, 41)

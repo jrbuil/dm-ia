@@ -1,0 +1,106 @@
+locontrario, se supone que cada criatura tiene las cantidades medias en sus puntuaciones de características (todas 11 y 10) antes de los ajustes por modificadores raciales. Para determinar los ajustes raciales a las características de cualquier
+criatura, resta 10 de cualquier puntuación de característica par y resta 11 de cualquiera que sea impar (las excepciones figuran reseñadas en la parte de Combate
+del texto descriptivo de la criatura.) Por lo general, los guerreros humanoides
+están diseñados utilizando las puntuaciones de personajes corrientes: 13, 12, 11,
+10,9, 8. Las criaturas avanzadas (como el canarconte heroico) están diseñadas
+¿utilizando las puntuaciones de personajes de élite: 15, 14, 13,12, 10, 8.
+La mayoría de las características funcionan como se describe en el Capítulo
+1 del Manual del jugador, con las excepciones que se citan a continuación.
+Fuerza: comose indica en el Manual del jugador, los cuadrúpedos pueden trans-
+-portar cargas más pesadas que los bípedos. Cualquier criatura con cuatro extremidades o más puede transportar carga como si fuera un cuadrúpedo, incluso si para
+hacerlo no necesita utilizar todas las extremidades al mismo tiempo. Por ejemplo,
+los dragones transportan carga como si fueran cuadrúpedos.
+Inteligencia: las criaturas pueden hablar todos losidiomas mencionados en
+¿sutexto descriptivo, más uno adicional por punto que posean en su bonificador
+¿de Inteligencia. Toda criatura con una puntuación mínima de 3 en Inteligencia
+«entenderá al menos un idioma (el común, si no se indica lo contrario).
+Ausencia de características: algunas criaturas carecen de ciertas
+puntuaciones de característica. No es que tengan una puntuación de
+característica de 0, sino que carecen totalmente de la característica. El
+modificador para una característica sin puntuación es +0. Los otros efectos
+de las características sin puntuación están descritos en el glosario.
+Habilidades
+¡Este apartado muestra todas las habilidades de la criatura, junto a los modifica-
+¿dores de cada habilidad (incluyendo los ajustes de las puntuaciones de caracteurística, penalizadores de armadura a las pruebas y cualquier bonificador de dote
+oaptitud racial). A no ser que la criatura posea una clase de personaje (indicado
+«enla propia entrada), todas sus habilidades habrán sido adquiridas como habili-
+¿dades cláseas. El tipo de criatura y la puntuación de Inteligencia determinan la
+¿cantidad de puntos de habilidad que tiene el monstruo.
+Para facilitar las cosas, la sección “Habilidades” del texto descriptivo de
+una criatura resume sus bonificadores, tanto raciales como de otro tipo; estos
+bonificadores no han de ser añadidos a los modificadores de habilidades ya
+listados. En la sección de “Habilidades”, un asterisco (*) junto a una puntuación
+relevante indica un ajuste condicional, que se aplica solamente en ciertas circunstancias (por ejemplo, una gárgola obtiene un bonificador adicional +8 a las
+pruebas de Esconderse cuando se oculta en un fondo de piedra trabajada.
+Tendencias naturales: sencillamente, algunas criaturas no están hechas para
+algunostipos de actividad física. Los elefantes, a pesar de su elevada puntuación de
+Fuerza, son pésimos saltando. Los cocodrilos gigantes, pese a su alta puntuación
+de Fuerza, no trepan muy bien, igual que los caballos no pueden caminar sobre
+la cuerda floja. Si a ti te parece claro que una criatura en concreto simplemente
+no está hecha para un cierto tipo de actividad física, puedes decidir que sufre un
+.penalizador -8 a las pruebas de habilidad que desafíen sus tendencias naturales.
+¿En circunstancias extremas (por ejemplo, una marsopa intentando una prueba
+«de Trepar) puedes decidir que la criatura falla la prueba de forma automática.
+Dotes
+Este párrafo lista las dotes de la criatura. Un monstruo obtiene dotes al
+igual que un personaje: una por su primer DG, una segunda dote si tiene
+al menos 3 DG, y una adicional por cada 3 DG más que tenga (por ejemplo,
+una criatura con 9 DG tendría derecho a cuatro dotes).
+Algunas veces una criatura tiene una dote adicional o más, señaladas
+con una Á en superíndice (*). A menudo las criaturas no poseen los prerequisitos para una dote adicional. A pesar de ello, la criatura puede seguir
+utilizando la dote. Si quieres singularizar a la criatura con nuevas dotes,
+¡puedes adjudicarle otras en lugar de las que posea por sus DG, pero no
+¡cambiar sus dotes adicionales. Una criatura no puede tener una dote sin
+cumplir los prerrequisitos, salvo que se trate de una dote adicional.
+Entorno
+Esta línea proporciona un tipo de clima y terreno donde se encuentra de forma
+típicaa la criatura. Esto describe una tendencia, pero no es algo excluyente. Por
+ejemplo, un dragón de oro gran sierpe tiene un entorno habitual listado de llanuras cálidas, pero también se le podría encontrar en subterráneos, en colinas
+frías, o incluso en otro plano de existencia. Consulta el Capítulo 3 de la Guía del
+Dungeon Master para más información referente a tipos de terreno y clima.
+Organización
+Este párrafo indica los tipos de grupo que puede formar la criatura. Las variaciones numéricas entre paréntesis indican la cantidad de adultos listos para el
+combate que hay en cada tipo de grupo. Muchos grupos poseen cierta cantidad de no combatientes, expresada como un porcentaje de la población combatiente. Los no combatientes pueden incluir jóvenes, enfermos, esclavos u
+otros individuos no inclinados a luchar. El apartado Sociedad' de las fichas de
+algunas criaturas puede incluir más detalles acerca de los no combatientes.
+Si el párrafo de organización contiene el término “domesticado”, por lo
+general solamente se encontrará a la criatura en compañía de otras criaturas, a las que sirve con algunas de sus habilidades.
+Valor de desafío (VD)
+Éste es el nivel medio de un grupo de aventureros para el que un ejemplar
+de esta raza sería un encuentro de dificultad moderada. Supón que se trata
+de un grupo de cuatro personajes a plena potencia (con todos sus puntos
+de golpe y conjuros, además del equipo adecuado para sus niveles). Con
+un poco de suerte, el grupo debería poder salir victorioso del encuentro
+habiendo sufrido daño, pero no bajas. Para obtener más información
+acerca de los VD, consulta la Guía del Dungeon Master.
+Tesoro
+Este apartado indica cuánta riqueza posee la criatura, y hace referencia a la
+tabla 3-5: tesoro, en la Guía del Dungeon Master. En la mayoría de los casos, las
+criaturas guardan sus objetos de valor en sus hogares o guaridas y no los transportan durante sus viajes. Las criaturas inteligentes que posean tesoros útiles y
+portátiles (como objetos mágicos) tenderán a llevarlos consigo y a utilizarlos,
+dejando en casa los voluminosos. Consulta el glosario para más detalles sobre
+cómo utilizar el apartado Tesoro de la ficha de cada monstruo.
+Alineamiento
+Esta línea indica el alineamiento que la criatura poseerá con mayor probabilidad. Cada entrada incluye un calificativo que indica cómo es de aplicable ese alineamiento a la especie en su conjunto. Consulta el glosario para
+más detalles al respecto.
+Avance
+Este libro sólo muestra la versión de cada criatura que se puede encontrar
+de forma más común (aunque en algunas fichas se pueden encontrar
+referencias a monstruos avanzados). La línea Avance' indica lo fuerte que
+la criatura puede llegar a ser en términos de DG adicionales (este límite no
+es absoluto, pero las excepciones son extremadamente raras). A menudo,
+las criaturas inteligentes avanzan ganando un nivel en una clase de personaje en vez de simplemente ganar un nuevo DG.
+Ajuste de nivel
+Este punto se incluye en las fichas de las criaturas que pueden ser utilizadas
+como personajes jugadores o. como allegados (por lo general criaturas con una
+puntuación de Inteligencia mínima de 3 y que posean pulgares oponibles).
+Suma esta cantidad a los DG totales de la criatura, incluyendo niveles de clase,
+para obtener el Nivel efectivo de personaje de la criatura (NEP). El NEP de un
+personaje afecta a la experiencia que el personaje gana, la cantidad de experiencia que debe tener antes de ganar un nuevo nivel, y su equipo inicial. Consulta
+la Guía del Dungeon Master para más información al respecto.
+TEXTO DESCRIPTIVO
+El cuerpo principal de cada ficha comienza con una frase o dos que describen los que los personajes podrían ver al encontrarse por primera vez con
+un monstruo, seguido de una breve descripción de la criatura: qué hace,
+qué aspecto tiene y qué peculiaridades suyas destacan. Unas secciones
+especiales describen el modo de combate de la criatura y dan detalles
+acerca de sus ataques y cualidades especiales, habilidades y dotes.

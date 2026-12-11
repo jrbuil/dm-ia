@@ -1,0 +1,77 @@
+Atq base +4; Prs +11
+Opciones de ataque Ataque poderoso, furia 2/día (7
+Equipo de combate poción de escudo de la fe (+4), poc
+Características Fue 24, Des 13, Con 18, Int 6, Sab 10,
+CE movimiento rápido, sentido de las trampas +1
+Dotes Ataque poderoso, Soltura con un arma (gran |
+Habilidades Avistar +0, Escuchar +7, Saltar +17
+Posesiones equipo de combate más camisote de mall
+hacha de gran calidad, 3 jabalinas, capa de resiste,
+Cuando no está en furia, el bersérker orco tiene las si
+estadísticas:
+CA 16, toque 11, desprevenido 16
+C/C gran hacha de gran calidad +11 (1d12+7/x3)
+A distancia jabalina +5 (1d6+5)
+Prs +9
+Características Fue 20, Con 14
+Habilidades Saltar +15
+Un bersérker orco es un guerrero competente que
+demostrado su valía en combate, tanto en la
+guerra como en duelos contra sus
+rivales de la tribu. Es depravado y egoísta. El bersérker
+típico sólo se preocupa de
+obtener prestigio personal,
+tesoros y poder. Si la tribu también se benefcia de la derrota de su enemigo, pues mejor.
+Los bersérker no adoptan realmente un
+papel de líderes, sino que cuentan con seguidores que desean emularlos y compartir su
+gloria. La forma más sencilla para que un combatiente orco ascienda en las filas de su tribu es
+impresionar a un bersérker, ganándose su favor.
+Los caudillos orcos contemplan a sus bersérker casi
+como mascotas de lujo. Como campeones tribales, lc
+bersérker forman la espina dorsal de la fuerza comba
+tiva del grupo y sus victorias mejoran la reputación d
+su jefe. Para mantenerlos a raya y eliminar cualquie
+idea que pudieran tener acerca de hacerse con el
+poder, los caciques apaciguarán a sus bersérker
+con botines sólo superados por los suyos propios.
+El bersérker orco descrito aquí posee
+las siguientes puntuaciones de característica, antes de los ajustes raciales
+y aumentos de característica por DG:
+Estrategia y
+tácticas
+En combate, un bersérker
+orco deja que sus seguido- res
+combatientes se traben con el enemigo antes
+de unirse ala fiesta. Aprovechará para beber
+sus pociones mientras los combatientes
+toman posiciones. Un bersérker espera que
+sus acompañantes le ofrezcan buenas opciones de flanqueo, incluso aunque tengan :
+que exponerse a ataques de oportunidad -=
+para lograrlo. En combate, el bersérker
+buscará causar tanto daño como sea
+posible con su Ataque poderoso, incluso antes de comprobar si
+tiene posibilidades de golpear a su rival.
+Las fanfarronadas de un bersérker orco esconden cierto tinte de
+asaltos)
+ión de saltar
+Car 8 cobardía, ya que prefiere aterrorizar a los objetivos fáciles. A menos
+que cuente con un buen número de seguidores que lo apoyen, un
+1acha) bersérker huirá ante un enemigo poderoso para ir a buscar refuerzos. La tribu no es más que un recurso, al cual acude en busca de
+as +1, gran sustento y protección. Un bersérker orco astuto sabe que si huye
+acia +1 de una batalla perdida, siempre podrá encontrar una nueva tribu.
+guientes
+INFILTRADORA SEMIORCA
+Sólo un examen atento revela la sangre no humana de esta viajera.
+Parece inofensiva, pero en un abrir y cerrar de ojos su daga se dirige
+hacia tu estómago.
+INFILTRADORA SEMIORCA VD3
+Semiorca Per 3
+Humanoide Mediano (orco) NM
+e Idiomas común, orco
+CA 16, toque 12, desprevenida 14 (+2 Des, +4
+armadura)
+SÉ Inic +6; Sentidos visión en la oscuridad 60”; Avistar +0,
+Escuchar +0
+Bersérker, aullador de guerra
+y sacerdote de batalla orcos,
+e infiltradora semiorca

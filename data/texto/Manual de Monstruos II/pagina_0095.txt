@@ -1,0 +1,96 @@
+——ENCENURO DISYUSA 10
+Muerto viviente Mediano y
+Dados de golpe: 4d12+3 (29 pg) a
+Iniciativa: -1 co
+Velocidad: 30' es
+CA: 11 (1 Des, +2 narural), roque 9, desprevenido 11 m
+Ataques; golpetazo +6 c/c, 0 toque +6 toque c/c, o don de Kyuss ha
++1 toque a distancia
+Daño: golperazo 1d6+6 y don de Kyuss ra,
+Maques especiales: crear engendro, aura de miedo, don de Kyuss pi
+Cualidades especiales: transformación curariva, curación rápida fi
+5, resistencia a la expulsión +2, rasgos de muerto viviente re
+Salvaciones: Fort +1, Ref +0, Vol +4 m
+Caracrerísticas: Fue 18, Des 9, Con-, Int 6, Sab 11, Car 15 ur
+Habilidades: Avistar +6, Esconderse +5, Moverse
+sisilosamente +5, Saltar +10
+Dotes: Dureza
+Erreno/Clima: terrestre y
+subterráneo) cualquiera
+Organización: solitario, pareja, desbrozamiento )
+13), u horda (3-4 más 1-6 zombis Enormes
+omás grandes
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: caótico maligno (siempre)
+Wvance; 5-8 DG (Mediano) 9-12 DG
+(Grande)
+Loseng gendros de Ky 155 Son unas asqueroescraturas muertas vivientes, crea-
+: dispor Kyuss, un poderoso clérigo
+. maligno convertido en semidios.
+: Absolutamente fuera de sus casillas,
+dlengendro de Kyuss vaga por las cay mms, las criptas e incluso, a veces, en
+tampo abierto en busca de víctimas.
+. Un engendro de Kyuss parece un
+, 2mbi bastante corrupto. Sólo una
+1 te que se encuentra e unos 20'
+E dedistancia, se pueden observar
+' diramente los gusanós que se ress mercen, entrando y saliendo de sus orid ficos óseos. Un engendro de Kyuss nor-
+A milmente lleya unos ropajes podridos, aunque algunos pueden
+' lbsrpiezas de armadura con herrumbre (los menos), Un clérigo ur
+Ñ denivel 160 mayor puede hacer uso de un conjuro de crear (1
+/ mertos vivientes mayores para crear un nuevo engendro de Kyuss. to:
+, Ese proceso precisa de gusanos del cuerpo de una criatura enfer- sig
+eS El además de los componéntes materiales normales. nt
+Ñ El engendro de Kyuss suele separarse en grupos pequeños
+3 cendo crea a sus propios engendros, siendo poco frecuente en- pe
+z tóntrara tres de ellos juntos, al mismo tiempo. Á veces, una cria- Eo
+ia más grande cae bajo la influencia de la maldición de un en- do
+jandro de Kyuss, siguiéndolo como un zombi normal (ver abajo).
+MBATE
+contrario que los zombis, los enge ss nose limitan
+cciones parciales, sino que son lo suficientemente inteligentes
+mo para fingir que tienen un movimiento limitado, hasta que
+tán listos para atacar. Normalmente hacen uso de su aura de
+jedo para separar a las victimas, luego rodean a los individuos
+sta haber atrapado a todos los o ponentes,
+Crear engendro (5b): una Vez por asalto como acción gratuiun engendro de Kyuss puede transferir un gusano de su pro-
+> cuerpo al de un oponente. Puede hacer esto cada vez que in
+ge un ataque de golperazo, pero este traspaso también lo puede
+alizar por medio de un ataque cuerpo a cuerpo con éxito, o por
+edio de un ataque de toque a distancia, arrojando un gusano A
+enemigo, desde una distancia de 10' como máximo.
+Cada gusano es una sabandija Diminuta con CÁ 10 y 1 punto de
+Ipe. Se le puede matar con da ño normal O al entrar en contacto
+m plara. En la siguiente acción del hijo, el gusano se introduce en
+1 carne de hospedador uná criatura con un bonificador de armádura natural de +5 o superior, es inmune frente a este efecto perforante . El gusano sea bre paso hacia el cerebro del hospedador,
+infligiendo 1 punto de daño por ásalto, durante 1d4+1 asaltos, Al
+final de dicho periodo, alcanza el cerebro. Mientras el gusano se
+encuentra dentro de la víctima, un efecto de quitar maldición o
+quitar enfermedad puede destruirlo y un efecto de disipar el mal o
+neutralizar el veneno puede retardar su
+avance durante 10dé6 minutos.
+| Una prueba (CD 20) con éxito de
+Cura extrae y mata al gusano
+Una vez que el gusano alcanza el
+cerebro, inflige 1d2 puntos de daño de
+Inteligencia por asalto, hasta que o
+bien se le mata (con quitar maldición o quitar enfermedad), o acaba
+con su hospedador (la muerte llegs
+con Inteligencia 0). Una criatura Pequeña, Mediana, o Grande matada por
+un gusano, se alza convertida en un nuevo engendro de Kyuss 1d6+4 asaltos des
+pués. Una criatura Menuda o más pequeña se pudre rápidamente y una
+criatura Enorme o mayor, se convierte en un
+zombi de su tamaño correspondiente. Los nuevos hijos
+creados no se hallan bajo el control de sus progenitores,
+ijo que los creó.
+pero normalmente suelen seguir al |
+Aura de miedo (Sb): un engendro de Kyuss irradia continuamente
+¡efecto de miedo, Esta aptitud funciona como un conjuro de ruedo
+vel de lanzador 7; salvación de Voluntad CD 14), salvo que afecta a
+la criatura que se encuentre en un radio de 40, Toda criatura que congun tiro de salvación contra dicho efecto, no puede verse alectada de
+evo por el aura de miedo de ese engendro de Kyuss, en 24 horas.
+Don de Kyuss ($b): toda criatura alcanzada por un ataque de goltazo de un engendro de Kyuss, debe conseguir una salvación de
+rtaleza (CD 12) o contraerá esta enfermedad sobrenatural. El perio-
+¿de incubación es de 1 día, y la enfermedad conlleva 1dé puntos de
+ño de Constitución y 1d4 puntos de daño de Sabiduria (ver Enfer-

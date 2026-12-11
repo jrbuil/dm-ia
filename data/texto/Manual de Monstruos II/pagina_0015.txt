@@ -1,0 +1,88 @@
+tica, no importa cuántos puntos consuma. Si la cantidad recuperadaessuperior al daño sufrido por la criatura, ésta gana el exceso en
+forma de pg temporales, efecto que dura una hora como máximo.
+Algunos ataques de consunción de caracteristica permiten una
+salvación de Fortaleza con una CD de 104 1/2 DG dela criatura con:
+sumidora + el modificador de Carisma de la criatura consumidora.
+Sinose menciona ningún tiro de salvación, éste no está permitido.
+Daño de característica; este ataque reduce temporalmente la puntuación de caracteristica de un oponente. La descripción de la criatura especifica la caracteristica y el daño infligido. Si un ataque que
+cause daño de caracteristica resulta en un golpe crítico, la cantidad
+de daño será el doble de la indicada (si el daño está expresado en
+[orma de tirada, dobla el número de dados indicado), El daño term:poral de característica se cura de forma natural al ritmo de 1 punto
+de cada caracteristica afectada por dia.
+Pisotear (Ex): cada asalto, durante su turno y como acción es
+tándar, la criatura puede pisotear a un oponente cuya categoría de
+tamaño esté al menos una por debajo de la suya (a menos qué se indigue lo contrario). La criatura sólo tiene que pasar por encima de
+sus oponentes, infligiendo asi daño contundente (la cantidad se indica en la descripción),
+Un oponente piso: ed do puede realizar un auaque de oportu ni
+dad con un penalizador de +, o en su lugar intentar una salvación
+de Reflejos para sufrir sólo la mitad del daño. La CD es 10+1/2 DG
+de la criatura pisoteadora + el modificador de Fuerza de la criatura
+pisoteadora.
+Poderes psiónicos (St): las aptitudes psiónicas son generadas
+por el poder de la mente de la criatura. Por regla general, los poderes psiónicos son aptitudes sortilegas. Su uso requiere una acción
+estándar, y pueden ser usados un número limitado de veces al día o
+¿ voluntad, como se especifique en-la descripción de la criatura.
+Siutlizas el Manual de Prónica en tu campaña, sustituye estas aptitudes por el poder psiónico del mismo nombre. Con el Manual de
+Biónica también es posible desarrollar por completo las criaturas psiónicas de este libro (bráxar, dragones gema, thri-kreen), con modos de
+ataque y defensa psiónicos y equivalentes de clase para manifestar sus
+poderes, Estos detalles seindican en el apartado modos de ataque'defensa del epígrafe de psiónica de las criaruras psiónicas. Las notas entre paréntesis en el texto descriptivo de las criaturas psiónicas indican
+otros ajustes necesarios cuando se usa el Manual de Psiónica.
+Presencia pavorosa (Ex): esta aptitud hace que la sola presen:
+ciade la criatura resulte inquietante para sus enemigos. Tiene lugar
+automáticamente cuando la criatura realiza alguna tipo de acción
+dramática (como cargar, atacar o gruñir): Los oponentes que se encuentren dentro del alcance y presencien la acción pueden quedar
+estremecidos, asustados o despavoridos (ver Sumario de estados,
+enel capitulo 3 de la Guia del Dunceon Master)
+Las acciones necesarias para activar la aptitud aparecen indicadas en la descripción de la criatura. Normalmente, el alcance será
+de30, peto el epigrafe puede señalar excepciones. La duración más
+habitual es sdé asaltos.
+Esta aptitud sólo afecta a oponentes con menos DG o niveles que
+lacriarura. Todo oponente afectado puede resistirse a los efectos mediante un tiro de salvación de Voluntad. La CD es 10+ 1/2 DG de la
+criatura pavorosa + el modificador de Carisma de la criatura pavorosa. Todo oponente que tenga éxito en esta salvación será inmune a la
+presencia pavorosa de la criatura durante las siguientes 24 horas.
+Rayo (Sb o 5t): los rayos se comportan como ataques a distancia
+ver Dirigir un conjuro, en el capitulo 8 del Manual del jugador). Re
+quieren efectuar un ataque de toquea distancia, ignoran armaduras
+y escudos (sí se aplica la CA de toque del oponente) y utilizan el bonificador de ataque a distancia de la criatura, Los ataques de rayo
+Zam a corto alcance (sin incremento de dista nclas.
+siempre se rea
+La descripción de la criarura especificar el alcance máximo, etectos y tiros de salvación a plicables.
+ligen un daño ini
+Veneno(Ex): losataques con veneno i
+malmente en forma de daño de caracteristica) a los oponentes que falen tna salvación de Fortaleza. A menos que se indique lo contrario,
+es necesaria otra salvación 1 minuto después (independientemente
+del resultado de la primera salvación) para evitar el daño secundario
+del veneno. La descripción de la criatura incluirá los detalles
+La CD de la salvación de Fortaleza contra el veneno es 10 + 1/2
+DG de la criatura venenosa + el modificador de Constitución de la
+criatura venenosa. El éxito en la salvación negará el daño.
+CUALIDADES ESPECIALES
+Esta línea indica las cualidades especiales de la criatura. Si la cria
+tura carece de ellas, esta línea se omite. A continuación se detalan las cualidades especiales más comunes. Puede encontrarse
+más información en el texto descriptivo de las criaturas.
+Curación rápida (Ex): la criatura recu pera puntos de golpe aun
+ritmo excepcionalmente rápido (normalmente, 1. Ó más pg por
+asalto), según se indique en su entrada. Por ejemplo, un doppel-
+20 tiene curación rápida 8. La curación rápida es igua
+ganguer e
+que la curación natural (ver el capítulo € del Manual del jugador), ex
+cepto porque no recupera los pg perdidos por inanición, sed o astixia. La curación rápida sólo funciona con las criaturas vivas. Á menos que se indique lo contrario, esta aptitud no permite volvera
+unir partes separadas del cuerpo.
+Inmunidad: muchas criaturas son inmunes a diversos efectos
+dañinos. Por ejemplo, las criaturas con inmunidad al fuego no sufren daño procedente de éste. En algunos casos, un ataque puede
+infligir diferentes tipos de daño a la vez; en estos casos, la inmuni
+dad puede negar todo, parte o ningún daño.
+Algunos ataques combinan cantidades de daño más pequeñas
+en partes diferene iadas, Por ejemplo, un conjuro de tormenta de hie
+lo inflige 3d6 puntos de daño contundente y 2d6 puntos de daño
+por frio. Una criatura que tuviera sólo in munidad al frio subriria sólo el daño contundente dle este conjuro; una que tuviera sólo In
+munidad al daño contundente sufriría sólo el daño por trio,
+Otros ataques infligen varios tipos de daño simultaneamente.
+ige daño
+Por ejemplo, el ataque de mordisco de una criatura ¿1
+perforante, cortante y contundente, pero éste no está dividido en
+partes diferenciadas. En estos casos, una criatura vulnerable a cualquiera de los tipos de daño que inflige el ataque recibiría el daño
+completo. Por ejemplo, una criatura inmune al dano cortante sigue
+sufriendo el daño completo de un mordisco,
+Olfato (Ex): esta aptitud permite a la criatura detectar seres
+que se aproximan, descubrir enemigos escondidos que husmean, y rastrear mediante el sentido del olfato. Las criaturas con es

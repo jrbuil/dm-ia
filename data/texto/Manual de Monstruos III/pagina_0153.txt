@@ -1,0 +1,105 @@
+Humanoide monstruoso Mediano
+Dado de golpe: 3d8+3 (16 pg)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 15 (natural +2, cuero tachonado +3), toque 10,
+desprevenido 15
+Ataque base/Presa: +3/+5
+Ataque: gran hacha +6 c/c (1d12+3/x3) o
+Ataque completo: gran hacha +6 c/c
+Frente/Alcance: 5/5
+Ataques especiales: —
+Cualidades especiales: fervor de
+manada, visión en la oscuridad 60' $“
+Tiros de salvación: Fort +2, Ref +3, Vol
+Características: Fue 15, Des 11, Con 13,
+Habilidades: Avistar +4, Escuchar +4,
+Intimidar +4
+Dotes: Alerta, Soltura con un arma (gran
+hacha)
+Entorno: llanuras templadas
+Organización: solitario, pareja,
+escuadra (3-5) o manada (21-30
+más 25% de no combatientes más 1
+adepto, clérigo o hechicero de 3% o
+42 nivel y 1 bárbaro de 4% 0 5* nivel)
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: 4-6 DG (Mediano); 7-9 DG (Grande)
+Ajuste de nivel: +1
+Esta criatura, una mezcla entre humano y cabr
+peludo y sus piernas terminan en pezuñas.
+Los caprinos son criaturas similares a carneros
+robusta y se parecen mucho a los sátiros. Al cc
+hedonistas y traviesos parientes feéricos, los cap
+orientados al aspecto físico y prefieren un estilo d
+Los caprinos eligen a sus líderes mediante cc
+fuerte y agresivo dirige la manada. Por ello, el li
+sitorio y proclive al desafío. Tanto los machos co
+se imponen y ostentan esas posiciones de poder
+Estas criaturas se llaman asimismo ibixiano:
+tratan con ellos regularmente les llaman de igu
+coloquialmente han sido apodados como “caprir
+Los ibixianos son más grandes que la mayoría
+y casi todos los sátiros, llegando a medir entre 6 :
+y pesan unas 250 lb.
+Los ibixianos hablan común y su propio idion
+COMBATE
+Los ibixianos disfrutan con el combate cuerpc
+frecuencia comienzan una lucha simplemente ;
+combatir.
+Fervor de manada (Ex): a un ibixiano le enca:
+junto a otros de su raza. De esta manera se incren
+XIANO) de la lucha y añade ferocidad a sus ataques. Cuando un ibixiano
+se encuentra a menos de 30' de otro ibixiano, gana un bonificador de moral +2 al ataque y al daño y un bonificador de
+moral +4 a la salvación contra efectos de miedo.
+Habilidades: el caprino tiene un bonificador
+racial +4 a las pruebas de Intimidar.
+LOS CAPRINOS COMO'
+PERSONAJES
+Los personajes ibixianos poseen los siguientes rasgos raciales.
+— Fuerza +4, Constitución +2, Inteligencia -2, Sabiduría -2. *
+— Tamaño Mediano.
+— La velocidad táctica terrestre de
+un ibixiano son 30".
+— Visión en la oscuridad 60".
+— DG raciales: un ibixiano
+comienza con tres niveles de
+humanoide monstruoso, lo que le
+proporciona 3d8 DG, un ataque
+base de +3 y una salvación base
+— Habilidades raciales: los niveles de humanoide monstruoso de un
+ibixiano le proporcionan unos puntos
+de habilidad igual a 6 x(2 +modificador
+de Int, mínimo 1). Sus habilidades cláseas son Avistar, Escuchar,
+Intimidar y Supervivencia. Posee
+un bonificador racial +4 las pruebas de
+Intimidar.
+— Dotes raciales: los niveles de humanoide monstruoso de un
+ibixiano le otorgan dos dotes.
+— Competencia con armas: un ibixiano posee competencia
+con la gran hacha y todas las armas simples.
+a, tiene un torso — Bonificador de armadura natural +2.
+— Armas naturales: cabezazo (1d6).
+— Cualidades especiales (ver arriba): fervor de manada.
+Pueblo cabrío
+de constitución — Idiomas automáticos: ibixiano y común. Idiomas adicionantrario que sus les: élfico, gigante, gnomo, trasgo y silvano.
+rinos están más — Clase predilecta: bárbaro.
+e vida bárbaro. — Ajuste de nivel +1.
+»mbate y el más
+derazgo es tran- LOS CAPRINOS EN EBERRON
+mo las hembras Los asentamientos de caprinos suelen estar alejados de los lugatemporal. res concurridos. La mayor concentración de ibixianos se puede
+y las razas que  encontraren las estepas de hierba y en las colinas que rodean las
+al manera, pero montañas de las Cimas negras, en el norte de Breland y el sur de
+os”, Aundair. Durante la Última guerra, Aundair utilizó unidades de
+delos humanos infantería de ibixianos reclutados contra los ejércitos de Breland
+161/2 dealtura  yThrane. Después de comprobar en carne propia la efectividad
+de las tropas ibixianas, Breland hizo lo mismo. En la batalla cono-
+1a, el ibixiano. cida como el Enfrentamiento de los cuernos, los ibixianos de
+Aundair se enfrentaron a los de Breland en el campo de batalla.
+Después de una breve pero sangrienta escaramuza, los ibixianos
+) a cuerpo, con de ambos bandos unieron sus fuerzas y se revolvieron contra los
+or el placer de ejércitos de Aundair y Breland. Ambos ejércitos fueron rechazados, después de lo cual los ibixianos supervivientes se retiraron
+nta lucharcono alas Cimas negras. Permanecen escondidos hasta el día de hoy,
+senta el disfrute temiendo represalias por su traición.

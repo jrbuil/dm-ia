@@ -1,0 +1,98 @@
+Introducción
+Bienvenidos al Manual de monstruos III. Este libro contiene nuevas
+criaturas para utilizarlas en las aventuras de Duncronsé-DRAGONS.
+Normalmente, las descripciones de los monstruos están ordenadas
+alfabéticamente según el nombre, y los monstruos que están íntimamente relacionados se encuentran agrupados juntos. Además
+del listado alfabético que se encuentra al comienzo de este libro,
+los monstruos también aparecen ordenados por tipo y subtipo
+(página 7), por VD (página 224) y por NEP (página 224).
+(NdC: como solemos hacer en los libros de monstruos, al final encontrarás un glosario inglés-castellano. Ver pág. 223).
+Esta introducción explica cómo interpretar cada apartado de
+la fecha de las criaturas. A menudo se hace referencia al glosario,
+que se encuentra al final de este libro, donde se proporcionan
+más detalles acerca de las formas de ataque y las cualidades especiales asociadas con los monstruos.
+La descripción de cada monstruo esta organizada siguiendo el
+mismo formato general, tal y como se describe a continuación.
+Si quieres obtener información completa acerca de las características de los monstruos consulta el glosario de este libro, el del
+Manual del jugador, o el de la Guía del Dungeon Master.
+BLOQUE DE ESTADÍSTICAS
+Esta parte de la descripción del monstruo contiene información
+básica de juego sobre la criatura.
+Nombre
+Este es el nombre por el cual se conoce generalmente a la criatura. El texto descriptivo puede proporcionar otros nombres.
+Tamaño y tipo
+Esta sección describe el tamaño de la criatura (por ejemplo,
+Enorme). Las categorías de tamaño vienen definidas en el glosario.
+Un modificador de tamaño se aplica a la CA de la criatura y al
+bonificador de ataque. El tamaño de la criatura determina también
+cuánto puede alcanzar para atacar cuerpo a cuerpo y cuánto espacio
+ocupa durante un combate (consulta más abajo, Espacio/Alcance).
+Este apartado continua con la descripción del tipo de la criatura
+(por ejemplo, gigante). El tipo determina cómo afecta la magia a la
+criatura, por ejemplo, el conjuro inmovilizar animal afecta sólo a criaturas del tipo animal. El tipo de criatura también determina ciertos
+rasgos, como los DG por tamaño, el ataque base, la salvación base y los
+puntos de habilidad. Para una búsqueda rápida, el glosario ofrece una
+descripción completa de los rasgos y aspectos de cada tipo y subtipo.
+Dados de golpe (DG)
+Este apartado proporciona la cantidad y el tipo de DG de la criatura, y muestra también cualquier punto de golpe adicional que
+posea. Entre paréntesis aparece la media de puntos de golpe (pg)
+para una criatura con los DG indicados.
+Los DG totales de una criatura se consideran también como
+el nivel de esa criatura a efectos de determinar cómo afectan los
+conjuros a esa criatura, su ritmo de curación natural y el número
+máximo de rangos en una habilidad.
+Iniciativa
+Este apartado muestra los modificadores de la criatura a las tira-
+4, das de Iniciativa.
+Velocidad
+Este apartado proporciona la velocidad táctica terrestre de la
+criatura (la distancia que puede cubrir con una acción de movimiento). Si la criatura lleva una armadura que reduzca su velocidad, la velocidad táctica terrestre disminuye.
+Si la criatura posee otras modalidades de movimiento, estas
+se muestran después (o en lugar de) la velocidad terrestre. A
+menos que se especifique lo contrario, los tipos de movimiento
+son naturales (no mágicos). Consulta el glosario para obtener
+información acerca de los tipos de movimiento.
+Clase de armadura
+En este apartado aparece la CA para el combate normal e incluye
+una mención entre paréntesis de los modificadores que conforman
+la CA (habitualmente tamaño, Destreza y armadura natural). La
+CA de toque y desprevenido aparecen a continuación de la CA de
+combate.
+La competencia con armadura (si tiene alguna) depende de su
+tipo, pero en general una criatura posee competencia con cualquier tipo de armadura que aparezca mencionada en su descripción (ligera, mediana o pesada), y con todos los tipos de armadura
+más ligeros.
+Ataque Base/Presa
+El número que aparece delante de la barra separadora es el ataque
+base de la criatura (antes de que se le aplique cualquier modificador). El DM normalmente no necesita este número, pero a veces
+puede venir bien, especialmente si la criatura posee las dotes
+Ataque poderoso y Pericia en combate.
+El número detrás de la barra separadora es el bonificador de
+presa de la criatura, el cual se utiliza cuando la criatura realiza un
+ataque de presa o cuando alguien intenta apresar a la criatura. El
+bonificador de presa incluye todos los modificadores aplicables
+a las pruebas de presa de la criatura (ataque base, modificador
+de Fuerza, modificador especial por tamaño, y cualquier otro
+modificador aplicable, como un bonificador racial a las pruebas
+de presa).
+Ataque
+En este apartado viene descrito el ataque único que realiza la
+criatura con una acción de ataque. En la mayoría de los casos,
+éste también es el ataque que utiliza la criatura cuando realiza
+un ataque de oportunidad. También aparece descrita el arma
+utilizada (natural o manufacturada), el bonificador de ataque y el
+tipo de ataque (cuerpo a cuerpo o a distancia). El bonificador de
+ataque también incluye modificadores por tamaño y Fuerza (para
+ataques cuerpo a cuerpo) o Destreza (para ataques a distancia).
+Una criatura con la dote Sutileza con un arma puede utilizar su
+modificador de Destreza en sus ataques cuerpo a cuerpo.
+Si la criatura utiliza ataques naturales, el arma natural que aparece
+aquí es el arma natural principal de la criatura (consulta el glosario).
+Si la criatura tiene a su disposición distintas armas, también se
+muestran las alternativas, y cada rutina de ataque distinta aparece
+separada con un “6”.
+Una criatura puede utilizar una de sus armas naturales secundarias (consulta el glosario) cuando realiza una acción de ataque,
+pero si lo hace recibe una penalización al ataque, tal y como apa- |
+rece en la siguiente sección de Ataque completo". |
+El daño que hace cada ataque aparece entre paréntesis. Todos
+los ataques hacen siempre al menos 1 punto de daño, incluso si
+una sustracción de una tirada reduce el resultado a O o menos.

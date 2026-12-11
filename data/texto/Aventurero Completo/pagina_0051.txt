@@ -1,0 +1,92 @@
+Evasión (Ex): de verse sometido a un ataque que normalmente permite un TS de Reflejos para medio daño, Ji'ikala
+tosulre ninguno si realiza la salvación con éxito.
+Posesiones: barda de malla de gran calidad, silla de montar
+militar, 4 alforjas, bocado y brida.
+Un ladrón acróbata destaca en entrar y salir de lugares. Si
+todos los accesos de la casa del Gremio de joyeros a nivel de
+calle están cerrados con llave y bien vigilados, un ladrón
+acróbata simplemente salta hasta la parte superior del edifio desde el tejado de una posada cercana, lanza un garfio
+deescalada al minarete más alto, se acerca corriendo por la
+cuerda asegurada a una ventana con los postigos cerrados
+yabre la cerradura con rapidez. En caso de que su huida se
+tuerza una vez se ha hecho con el botín, su estilo de combate
+simnástico le mantiene alejado de todo daño.
+La mayoría de los ladrones acróbatas son pícaros que
+ascendieron rangos en el gremio de ladrones local antes de
+aprender el oficio del allanamiento de manos de ladrones
+de casas más experimentados. Personajes de otras clases,
+en particular bárbaros e ilusionistas, a menudo descubren
+que las habilidades acrobáticas y de escalada de esta clase de
+prestigio complementan bien sus aptitudes.
+Los grupos de aventureros con frecuencia sorprenden a un
+ldrón acróbata PNJ en pleno delito. En otras ocasiones, sin
+embargo, miembros de esta clase contratan los servicios de éstos
+para que les ayuden con embrollos especialmente peligrosos
+vincluso para crear una distracción mientras ellos trabajan.
+Adaptación: los gremios de ladrones, tanto grandes como
+pequeños, podrían tener un grupo base de élite de ladrones
+sgilosos y allanadores. Cambiar ligeramente el nombre de
+h clase puede tener un gran impacto en la considerac:
+que se tenga de ésta en tu juego. A pesar de su nombre, los
+miembros de la clase ladrón acróbata podrían no tener nada
+quever con el robo. Llamarla “acróbata aventurero' o algo por
+dlestilo le da a ésta una razón para existir que poco tiene que
+vercon robos en casas de altos vuelos.
+Dado de golpe: de.
+RERREQUISITOS
+lara poder convertirse en ladrón acróbata, un personaje ha
+dereunir las siguientes características:
+Habilidades: Equilibrio 8 rangos, Piruetas 8 rangos, Saltar
+Srangos, Trepar 8 rangos.
+Especial: rasgo de clase evasión.
+ABILIDADES DE CLASE
+Lashabilidades de clase del ladrón acróbata (y la característica
+tve de cada una) son Abrir cerraduras (Des), Artesanía (Int),
+Buscar (Int), Equilibrio (Des), Escapismo (Des), Esconderse
+(Des), Interpretar (Car), Inutilizar mecanismo (Ing), Moverse
+sigilosamente (Des), Piruetas (Des), Saltar (Fue), Tasación
+(Int) Trepar (Fue) y Uso de cuerdas (Des).
+Puntos de habilidad en cada nivel: 6 + modificador de
+Int.
+TabLa 2-12: EL LADRÓN ACRÓBATA
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+Jl +0 +0 +2 +0  Acrobacias rápidas,
+levantarse, postura
+estable
+5 combate ágil +1/+2
+35 +2 +1 +3  +l  Cargaacrobática, rodara
+la defensiva 1/día
+combate ágil +2/+3,
+maestría en habilidades
+52 +3 +l +4 +I Evasiónmejorada, rodara
+la defensiva 1/día
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio ladrón
+acróbata:
+Competencia con armas y armaduras: los ladrones
+acróbatas tienen competencia con todas las armas simples.
+Acrobacias rápidas (Ex): un ladrón acróbata puede evitar
+los penalizadores habituales por movimiento acelerado
+mientras utiliza sus talentos acrobáticos. Ignora el penalizador habitual de -5 cuando realiza una prueba de Equilibrio
+mientras se mueve a su velocidad normal completa. Asimismo,
+puede trepar a la mitad de su velocidad como una acción de
+movimiento sin sufrir el penalizador de -S en su prueba de
+Trepar. Por último, puede piruetear a su velocidad completa
+sin sufrir el penalizador de -10 en sus pruebas de Piruetas.
+Levantarse (Ex): un ladrón acróbata puede ponerse en pie
+desde una posición tumbada como una acción gratuita que no
+provoca ataques de oportunidad. Esta aptitud sólo funciona
+si no lleva armadura o sólo una ligera y su carga no excede
+de ligera.
+Postura estable (Ex): un ladrón acróbata se mantiene estable allí donde otros tienen dificultades para permanecer en
+pie. Cuando esté en equilibrio o escalando no se le considera
+desprevenido y suma su nivel de clase como bonificador a las
+pruebas de Equilibrio o Trepar para permanecer en el sitio
+cuando sufra daño.
+Caída ralentizada (Ex): a partir del 2? nivel, un ladrón
+acróbata reduce la distancia efectiva de las caídas en 20". A 42
+nivel, esto mejora hasta reducirla en 30”. Consulta el rasgo de
+clase del monje, pág. 51 del Manual del jugador. Si un ladrón
+acróbata ya posee esta aptitud de otra clase, las distancias para
+calcular la reducción de la de caída efectiva se suman.

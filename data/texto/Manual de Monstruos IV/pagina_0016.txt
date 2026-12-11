@@ -1,0 +1,55 @@
+Las momias de telaraña son las anfitrionas de las crías de araña
+de las tumbas. Se las puede encontrar en cualquier lugar donde
+dichas arañas vivan y procreen.
+Este ejemplo emplea a un plebeyo de nivel 1 como criatura
+base. Tenía las siguientes puntuaciones de característica antes de
+la aplicación de la plantilla y los aumentos de característica por
+CÓMO CREAR UNA MOMIA DE TELARAÑA
+“Momia de telaraña” es una plantilla adquirida que puede serañadida a cualquier gigante, humanoide o humanoide monstruoso
+(llamado a partir de ahora “criatura base”).
+Tipo y tamaño: el tipo de la criatura cambia a muerto viviente.
+No obtendrá el subtipo de criatura aumentada, pero sí retendrá
+los que ya tuviese excepto humanoide y los de alineamiento.
+Dados de golpe: aumenta todos los DG actuales y futuros a
+d12. Los DG base de la criatura aumentan en 3.
+Valor de desafío: depende de los DG originales, como se
+indica a continuación:
+DG VD
+Alineamiento: siempre neutral maligno.
+Clase de armadura: el bonificador de armadura natural de una
+momia de telaraña es +9 o el de la criatura base (el que sea mayor).
+Velocidad: la velocidad terrestre de una momia de telaraña
+decrece en 10' (hasta un mínimo de 10”). Las velocidades de otros
+Araña de las tumbas, momia de
+tipos de movimiento no cambian. La momia de telaraña también
+obtiene una velocidad de trepar de 20) si no tenía.
+Ataque: una momia de telaraña retiene todos los ataques dela criatura base y también obtiene uno de golpetazo, si no lo tenía ya. Si la
+criatura base puede emplear armas, la momia de telaraña conservará
+dicha aptitud, así como cualquier uso de armas naturales. Una momia
+de telaraña que luche sus armas empleará su golpetazo o su arma
+natural principal (si la criatura base la poseía). Una momia de telaraña
+equipada con un arma usará su golpetazo o el arma, a su elección.
+Daño: una momia de telaraña cuenta con un ataque de golpetazo. Si la criatura base no dispone de este tipo de ataque, emplea
+el daño apropiado en la siguiente tabla de acuerdo a su tamaño.
+Tamaño Daño
+Minúsculo 1
+Diminuto 1d2
+Menudo 1d3
+Pequeño 1d4
+Mediano 1d6
+Grande 1d8
+Enorme 2d6
+Gargantuesco 3d6
+Colosal 4d6
+Opciones de ataque: una momia de telaraña pierde todas las
+opciones de ataque de la criatura base, pero obtiene la descrita
+a continuación:
+Enfurecida (Ex): si la araña de las tumbas que ha creado a la y
+momia de telaraña muere, ésta quedará sumida en la furia y obten- e]
+drá un bonificador +2 a sus tiradas de ataque y daño durante los E
+siguientes 10 minutos. S
+Características: las puntuaciones de característica de una S]
+momia de telaraña se modifican de esta forma: Fue +12, Des +2, Sab 3
++2, Car -2. Como criatura muerta viviente sin mente, la momia de 3
+telaraña carece de puntuaciones de Constitución e Inteligencia.
+> telaraña y nidada de arañas

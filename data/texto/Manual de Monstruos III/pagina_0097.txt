@@ -1,0 +1,103 @@
+Los gólem son autómatas de gran poder creados mágicamente.
+Construir uno requiere la manipulación de una magia poderosa
+y de fuerzas elementales.
+Inmunidad a la magia (Ex): los gólem tienen inmunidad
+a los efectos mágicos y sobrenaturales que permiten RC. Las
+excepciones vienen indicadas.
+GÓLEM DE ACERO UMBRÍO
+Este autómata sombrío de 7” de altura está fabricado de un
+metal mate negro que parece absorber la luz. Una niebla llena
+los espacios huecos de su armazón esquelético y sus dos largos
+brazos terminan en afiladas garras metálicas. Una cabeza esculpida en forma de un cráneo severo se encuentra por encima de
+su torso amplio, pero el constructo carece de cuello. Se mueve
+lentamente y en silencio, flotando ligeramente por encima del
+suelo sin hacer ningún ruido mientras camina.
+Fabricados a partir de un metal extraído y forjado por completo
+en el plano de la Sombra, los gólem de acero umbrío son guardianes poderosos y silenciosos. Los nigromantes, liches y vampiros
+crean estos gólem planarios para defender sus criptas de los
+clérigos o paladines que no serían detenidos por sus secuaces
+muertos vivientes.
+LOS GOLEM PLANARIOS
+Los gólem planarios, como el gólem de penumbra y el gólem prismático, son tipos especiales del constructo hechos con la materia de un
+plano Exterior. Construir uno es una tarea que sólo puede llevar a cabo
+alguien que pueda controlar la misma esencia de los planos.
+Un gólem planario sólo puede ser construido en el plano en el cual
+es fabricado. Un espíritu de la materia planario es atrapado por un
+objeto mágico poderoso y a continuación ligado bajo la voluntad del
+creador. La materia es extremadamente difícil de moldear, y siempre
+destruye el costoso objeto en el proceso.
+Los gólem planarios son bastante difíciles de controlar, porque los
+planos tienen sus propias características que se superponen a las
+de los forjadores de estos gólem. Un gólem planario tiene algunos
+rasgos del plano del que proviene. El creador del gólem planario,
+así como cualquiera que quisiera controlarlo, debe ser de un alineamiento que coincida con el del plano utilizado para crear el gólem. Si
+el alineamiento del controlador cambia, el gólem se descontrola hasta
+que el controlador regresa a su antiguo alineamiento.
+Los gólem planarios tienen un subtipo extraplanario a menos que
+se encuentran en su plano natal. Por lo demás, los gólem planarios
+siguen las reglas normales para los gólem que aparecen descritas en
+el Manual de monstruos.
+COMO CREAR NUEVOS GÓLEM PLANARIOS
+Dos tipos de gólem planarios aparecen en este libro: el gólem de penumbra (de los Yermos grises del Hades) y el gólem prismático (de los
+Prados benditos del Elíseo). Otros tipos de gólem planario se pueden
+crear con la materia de otros planos. Estos incluyen los siguientes.
+Amorfión (el Caos cambiante del Limbo): compuesto de piedra
+derritiéndose, de agua, fuego, aire y color, un amorfión emana continuamente un aura de caos que hace que los conjuros o aptitudes sortílegas
+dentro de su área no funcionen de manera ordinaria, como si estuvieran
+afectados por el rasgo de magia salvaje planaria (consulta la Guía del
+Dungeon Master).
+Gólem de ceniza (la Eternidad desolada de Gehenna): fabricado con
+las cenizas piroclásticas de Gehenna, este gólem parece un gigantesco
+esqueleto de cenizas rodeado por una nube de ascuas incandescentes.
+Aquellos que ven a un gólem de acero umbrío suelen identificarlo erróneamente como un muerto viviente, ya que tiene una
+apariencia sombría y se mueve tan silenciosamente como un
+espectro. Al contrario que la mayoría de constructos, un gólem
+de acero umbrío es muy sigiloso, capaz de camuflarse entre la
+más tenue sombra. Sus creadores les utilizan como guardianes
+ocultos junto con una vigilancia más obvia, como gólem de
+hierro o zombis.
+Un gólem de acero umbrío mide 7 de alto y pesa unas 1.500
+lb., aunque flota con tal facilidad que parece que no pesa'nada.
+COMBATE
+Un gólem de acero umbrío carece de mente y reáliza cualquier
+acción que su amo le ordene. El creador de un gólem puede
+darle órdenes si el gólem se encuentra a menos de 60' y puede
+verle y oirle. Si no tiene ninguna orden, el gólem normalmente
+sigue la última instrucción que ha recibido lo mejor que puede,
+aunque el gólem siempre responderá frente a los ataques que
+sufra. El creador puede dar al gólem una orden simple que
+dirija sus acciones en su ausencia, como “ataca a cualquier criatura viva que entre en esta habitación”. Como la mayoría de los
+constructos, combate hasta la muerte a menos que se le haya
+ordenado retirarse.
+Gloria de batalla (los Dominios heroicos de Ysgard): este gólem
+esta hecho con los huesos, armaduras y armas de docenas de bárbaros exterminados, unidos en una masa que se arrastra y que lucha
+incansablemente.
+Gólem de engranajes (el Nirvana de los mecanismos de Mechanus): este gólem de precisión, una criatura mecánica, rechina y se
+mueve implacablemente como un autómata hacia sus enemigos.
+Puede agarrar sus enemigos y aplastarlos contra sus mecanismos,
+moliéndolos y quebrándolos.
+Gólem destrozamentes (las Profundidades azotadas por el viento
+de Pandemonium): este horripilante gólem se alimenta de la cordura
+y parece un gusano de 15” de longitud compuesto de sangre negra.
+Su mordisco transforma a sus víctimas en maniacos que gritan.
+Perfector (los Reinos pacíficos de Arcadia): este gólem está fabricado de plata y oro pulidos, y tienen la forma perfecta de un arconte,
+formícida o de otro ser legal. Puede quemar a las criaturas malignas
+con su mirada luminosa, y su toque puede quitar maldiciones y curar
+enfermedades.
+Centinela de Mithardir (los Claros boscosos de Arbórea): el cuerpo
+de este gólem parece un elfo fabricado con un polvo blanco como la
+tiza sacada de los interminables desiertos de Mithardir, la tercera capa
+de Arbórea. Se aprecian destellos por la superficie del gólem mientras
+camina y, en combate, el gólem puede canalizar esta electricidad
+hacia sus puños polvorientos o lanzar relámpagos zigzagueantes a
+enemigos distantes.
+Gólem de cadenas (las Profundidades tarterianas de Cárceri): este
+gólem parece una masa de cadenas, grilletes y esposas que se arrastra
+para enredar y atar a sus enemigos.
+Martillo de valor (los Siete montes de Celestia): este gólem parece
+un enano alado fabricado con alabastro de un blanco puro, y está
+adornado con filigrana de mithril. Puede castigar el mal, y el martillo
+de guerra de mithril que esgrime se considera un arma sagrada compasiva solamente en sus manos.
+Gólem vegetal colérico (las Tierras salvajes de las Bestias): una
+masa rodante de hojas crujientes, ramitas afiladas y espinos que
+inflige daño perforante, además de arrollar a sus enemigos.

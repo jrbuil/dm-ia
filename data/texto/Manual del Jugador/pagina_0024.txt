@@ -1,0 +1,121 @@
+En el caso de los personajes mulriclase, las dotes e incrementos de careteistica se obrienenen base al nivel del personaje, nal nivel de clase, Así, un
+magode3" nivel guerrero de 1/sertun personale de nivel 45en total y por
+anto, podrá escoger entogees su primer incremento de característica
+¿El resto de este capitulo, basta Degara la sección dedicada a los persona. |
+les multiclose, describe las distintas clases siguiendo el orden alfabérico, |
+¿Cada descripción comiéna cop una explicación general en términos del]
+mundo de juego”, es decir, el tipo. de descripción que los personajes de |
+lesemundo podrian entender y utilizaran para hablar de si mismos. A esdvsiguen unos consejos generales sobre el papel típico de un personaje
+deséste tipoen un gropo de aventureros. Estas descripciones $00 genere
+leg dos individuos que compartan la misma clase podrian diferenciarse
+porsus actitudes, puntos de yista y potros aspectos,
+INFORMACIÓN SOBRE REGLAS DE JUEGO
+¿Ins hdescripcióngenen de laclusese halla la información sobre las reglasdel |.
+(juego: las sigulentes categorias no henen por qué aplicarse u todas las clases, |
+Caracteristicas: estu sección indica cuáles son Lis caracteristicas más |
+importantes para los personajes de la clase en cuestión. Mada impide que
+los jugadores vayan “contra corriente", pero el personuje tipico de cualquier
+che tendrá las mejores puntuaciones donde más le convenga (o, en rérminos del mundo de juego; se senticiatraido por la clase que reejor seajus-
+Iepsu talento o para la que esté más cualificado). ——
+| Alineamiento: algunas clases poseen restricciones en cuanto a los
+[posibles lineamientos del personaje, Pocejemplo los bardos deben ve-
+[necuno que no sea legal. 81 se indica “cualquiera” querrá decir que le clo
+seen cuestión carece de restricciones de alineamiento,
+| Dado de golpe: el tipo de dado usado por los personajes de la clase indica
+Macaddad de puntos de golpe que obtienen por.cida nivel de experiencia
+¿Tipode DG Clase
+44 hechicero mago A
+de bardo, picaro o == F
+de clécigo, druida, explorador, monje — == , a
+¿10 guerrero, paladín - 14
+dlz bárbaro
+Les personajes lanzan un Dudo de
+golpe (DG] cada vez que adquieren
+imnveyo nivel le añaden o restan su MY
+modificador de Constitución y su W
+imán el resultado: 506 puntos de golpe
+totes, Poctanro todo personaje Miene
+la inistna cacldad de DIG que de ni-
+¿velee de experiencia En su primer
+[DG todos los personajes de 15 nivel
+lobrienen directamente el mayor re
+Istado posible de la tirada, en vez
+de tirer faunque los modificadores. A
+de Constitución seguicin aplicindo-" Y
+5, pasean positivos o negativos) —
+Por ejemplo, el DG de Vadando al ser.
+devido; es un de En el primer nivel, obtendrá diseramente 8 puntos de golpe Pa Artt
+en logar de realizarla tirada compa O
+puntuación de Constitución es 15,54 bonificador +4 bará que —
+¿iban ss, Cuando alcance el 20 nivel (cada nivel subsigulente), su
+¡ngadorvolveria lanzacundS añadir 1 (porsu banificador de Cons.
+Idimciónó sumarial resultado a los puntos de golpe totales de Vadanta,
+LS tu personaje tiene un penalizador en Conseltución y obtuviera un
+Lresultada de 0 0 inferiortras aplicarlo al resultado de un DG, se ignorida
+¡tisadayose soma la sus puntos de golpe totales, Al subir de nivel, es im.
+posible perder puntos de golpe (o nó ganar al menos uno), por muy baja].
+quesca la Consurución del personaje,
+Tabla de la clase; ost tabla describe cómo mejora un personaje ame- |
+dida que va adquiriendo niveles en la clase. Parte de la información apa |
+rece ya enda abla 3: salveción base y ataque base, Junque 1qui aparece
+un poco més detallado el modo en que tales números se aplican:a la. clase |
+¿en cuestión. Las tablas de las clases suelen incluirlo siguiente
+Mive: el nivel del personijeen e clase.
+Ataque ls el valor del araque bese del personaje y la cantidad de ara
+ques que puede realizar,
+8 de Fort lo salvación bese en los tivos de Fortaleza, El modificador de,
+¡Constitución del personaje también se aplica.
+| S de Ref de salvación base en los tiros de Reflejos, El modificador de.
+Destreza del personaje también seuplica.
+S de Vol: la salvación beye en los tiros de Voluntad. El modificador de
+Sabiduria del personaje también se aplica !
+Espec les aptitudes de close dependientes del ndvel. que senin.expli-,
+cados en la subslgulente sección “Rasgos de clase"
+Conjuro dirios le cantidad de conjuros por nivel de conjurel que el pes
+¿sonaje podrú lurizar coda día. 51: se indica "—*, el personaje no podrá lanzar,
+Loanjunos de ese nivel 5458 indica 0", el personaje sólo podrá lanar vomjte
+¿ros de ese nivel en caso de poseer conjuros adicionales gracias a una alta
+puntuación en licaracrertsrica ligada al larsamiento de conjuros os conju—,
+ros adicionales para los magos se basen en la meligencia para los clentgos,
+devidos, paledines y exploradores se basan en da Sabiduria y pari los bardos
+y hechiceros en el Carisma. Consulta la tabla 1-1: modificadores de caracte
+fistica y cobjtros adicionales, en li pg. 8) Sien lhoablade clase se mdica un
+número; el personaje puede lanzar cada dia. esacantidod de conjuros. más.
+les adicionales que poseyer !
+Un personaje siempre tiene la opción de memorizicun conjuro den;
+¿vel inferior para “rellenar” tn espacio de conjuro:de nivel más elevado |
+[consulta “Espacios de conjuro, en la pág. 178) |
+Hibilidades cláseas; esta sección proporciona la lista de habilidades chá;
+seas, el número de puntos de habilidad con que comienza un personaje de 1]
+nivel, yel número de puntos de habilidad que obtiene cada nivel posterior, Ca,
+de pesonajerecibe una cantidad concreta de puntos de habilidad pormivel que.
+ivance. porejemplo, 6 enel iso del explorador y 8:20 el del pican des
+te número habrá que siete o nstarle el modificador de Imeti
+tia del personaje (y 1 púnto adicional, si el persongjeas humano)
+par determiiarel total de puntos de habilidad que obtiene en ca
+denivel (aunque se venga tn penalizadoren Iueligencia, un per
+sonáje siempre obrendei como mínimo 1 punto de habilidad por
+nivel. Un persorjede 10 n00) empicss teniendo: 4 veces est
+cantidad de puntos de babilidad Como el rango máximo que se
+puede alcarzar en una habilidad dlásea equivale al nivel de expe
+riencia+3, en LS nivel puedes adquics hesta 4 tangos en cualquier
+habilidad de close, ul precio de 1 punto de habilidad por rango
+1 Porejemplo, Vadardo es una druida sermielís, por lo que obtiene 4
+puntos de habilidad por nivel, Además, ene un
+modificador 1 en Inteligencia, por lo
+queel vol aumenta 5 puntos de
+habilidad por nivel Enel £:
+nivel obtiene cuutro veces
+eso cantidad, es decir, 20
+puntos. El rango máx
+im que pode alcaruar en
+tino mmisto habilidad cláses es 4 así que podría dividir
+los Puntos Cnmce CLICO..
+halilidades distintas, |
+asignando 44 cada]
+LF Lresulia 1045,
+útil tener una]
+puntuación lia en pocas hábilidades que una baja enmuchas) !
+También se puedes sdquirir habilidades incluidas en las listas de otras
+clases; sin embargo, cada punto empleado sólo sioye para conseguir meidioxmaago eo una habilidad transclásea, y en-elle sólo podrá alcanzarse la
+Umitad de rings queen una habilidad clásea fpor tanto, en 17 nivel el rangomáximo paciuna habilidad transcláses es de 2)

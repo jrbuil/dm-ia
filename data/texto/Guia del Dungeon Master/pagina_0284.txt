@@ -1,0 +1,105 @@
+de un conjuro para incrementar su efectividad, o. acelerar un conjuro para que
+pueda ser usado como una acción gratuita, situándolo dentro del objeto a un
+nivel metamágico mayor. Consulta el Capítulo 5; dotes, del Manual del jugador,
+para saber más de las dotes metamágicas.
+Los costes base de creación de objetos son siempre la mitad del precio ,
+base en po y 1/25 del precio base en PX. Para la mayoría de los objetos, el ;
+¡precio de mercado equivale al precio base. Por ejemplo, una capa élfica tie- 1.
+¡ne un precio de mercado (y precio base) de 2.000 po. Hacerla cuesta 1.250 |
+¡po en materias primas más 100 PX. Da
+Las armaduras, los escudos, las armas y.los objetos cuyo valor dependa |.
+¡de sus propiedades mejoradas mágicamente añaden el coste del objeto al.
+¡precio de mercado. El coste del objeto no influencia el precio base (que
+¡determina el coste de los suministros mágicos y en PX), pero incrementa el precio final de mercado.
+Además, algunos objetos, sin embargo, lanzan o replican conjuros con
+componentes materiales costosos o con componentes en PX. Para estos
+¿objetos, el precio de mercado es igual al precio base más un precio extra
+¿por los componentes (cada PX en el coste de componentes añade 5 poal |
+¡Precio > de mercado). El coste de creación de estos objetos es el coste base |.
+¡en materias primas más el coste base en PX (ambos determinados por el |
+"precio base) más los costes por los componentes. Por ejemplo, un anillo de |
+tres deseos tiene un precio de mercado de 97.950 po, lo cual incluye 75.000
+po por los 15.000 PX adicionales que el creador debe gastar para forjar el
+anillo. El precio base del anillo es de sólo 22.950 po (el precio de mercado
+menos el coste adicional por el gasto en PX). la descripción de estos ob-
+¡jetos incluye un apartado que resume el coste total de creación del obje-
+¡to (no tienes que calcular los costes de creación, ya está hecho).
+¡El creador necesita también un sitio tranquilo, cómodo y bien iluminado, donde trabajar. Cualquier sitio adecuado para preparar conjuros
+!(consulta Cómo preparar conjuros de mago, en el Capítulo 10 del Ma-
+¿nual del jugador) es apropiado para hacer objetos. Crear un objeto requie-
+¿re un día por 1.000 po del precio base del mismo, con un mínimo de un
+¿día. Las pociones son una excepción a la regla: siempre se tarda sólo un
+| día en elaborar una, El personaje debe gastar el oro y los PX al comienzo
+del proceso de construcción.
+El lanzador trabaja durante 8 horas cada día y no puede acelerar el proceso trabajando más horas. No obstante, los días no tienen por qué ser .
+consecutivos, y el lanzador puede usar el resto de su tiempo como le con-,
+venga. Un personaje que se tome un descanso al crear un objeto para irse |
+de aventuras debería tener anotados cuántos días de ies le quedan a |.
+ese objeto. > pl
+Un personaje sólo puede trabajar en un objeto ala vez. Siun personaje empieza a trabajar en un nuevo objeto, todos los materiales usados y los
+PX gastados en el objeto que estaba en construcción se pierden.
+Los secretos para la creación de artefactos se PO hace mucho
+tiempo, .
+OBJETOS DE GRAN CALIDAD
+¿Tal como se detalla en el Capítulo 7 del Manual del jugador, los objetos
+¡de gran calidad son objetos extraordinariamente bien hechos. Son más
+¡caros, pero benefician al usuario con su calidad mejorada. No son en
+absoluto mágicos, Sin embargo, sólo los objetos de gran calidad pueden ser encantados para conseguir armaduras y armas mágicas (los objetos que no son armas.o armaduras pueden ser, o no, objetos de gran
+calidad).
+TRAS EL TELON: MATERIALES DE ARMAS
+ESPECIALES
+Cada uno de los materiales especiales descritos en esta sección tiene un
+efecto definido en el juego. Algunas criaturas, como las fatas, tienen reducción del daño según el tipo de criatura o el concepto base. Algunas pueden
+resistirtodo tipo de daño menos alguno especial, como el infligido por armas
+de alineamiento maligno o las armas contundentes. Otros son vulnerables a
+armas de un material en particular. Las fatas suelen ser susceptibles al hierro
+frio. Se combate mejor contra los gólem usando armas adamantinas.
+MATERIALES ESPECIALES
+Además de los objetos mágicos encantados con conjuros, algunas sustan- |
+cias tienen propiedades especiales innatas. Aunque aquí sólo citamos |
+unos cuantos de estos materiales, pueden existir otros materiales espe-
+¿Ciales en ciertas campañas. Si haces que una armadura o un arma tengan
+más de un material especial, sólo consigues el beneficio del que esté en
+¿mayor cantidad. Por ejemplo, una armadura completa hecha de adamantita y mithril podría proporcionar reducción del daño o pesar menos, pero no ambas cosas. No obstante, puedes construir un arma doble con ca-
+¿da cabeza de un material especial diferente. Un mangual doble, por,
+ejemplo, podría tener una cabeza de plata alquímica para luchar. contra li- |
+cántropos y una cabeza de hierro frío para luchar contra fatas,
+Adamantita: encontrado sólo en los meteoritos y en las vetas más raras
+de zonas mágicas, este metal ultraduro mejora la calidad de un arma o una ,
+armadura. Las armas construidas con adamantita poseen una aptitud natural para atravesar la dureza al romper armas o atacar objetos, ignorando las
+¡ durezas inferiores a 20. Una armadura hecha de adamantita otorga a su por-
+¿tador reducción del daño de 1/— si es una armadura ligera, 2/— si es initermedia, y 3/— si es pesada. La adamantita es tan costosa que las armas y
+¿armaduras hechas con ella siempre son de gran calidad; el coste de la gran
+calidad está incluido en los precios proporcionados más adelante, Así, las
+armas y la munición de adamantita tienen un bonificador de mejora +1 en
+las tiradas de ataque, y el penalizador de armadura de las armaduras de adamantita disminuye en 1 con respecto a la versión normal de la armadura.
+Los objetos sin partes metálicas no pueden estar hechos de adamantita,
+Una flecha podría hacerse de adamantita, pero un bastón no.
+Sólo las armas, armaduras y escudos hechos normalmente de metal pue- |
+¿den construirse a partir de adamantita. Las armas, armaduras y escudos nor- .
+malmente de acero que estén hechos de adamantita tienen 1/3 más de puntos de golpe de lo normal; por ejemplo, un espadón de adamantita tiene 13 ,
+puntos de golpe en vez de los 10 normales que tendría si fuera de acero,
+La adamantita tiene 40 puntos de golpe por cada pulgada de grosor y ,
+una dureza de 20. Un objeto hecho de este material suele llamarse adamantino (o adamantina para el género femenino).
+Tipo de objeto adamantino Modificador de coste del objeto
+Munición +60 po
+Armadura ligera +5.000 po
+Armadura intermedia +10.000 po
+Armadura pesada +15.000 po
+Hierro frío: este hierro extraido de las profundidades del subsuelo, conocido por su eficacia contra las fatas, está forjado auna temperatura más baja para
+conservar sus delicadas propiedades. Las armas hechas de hierro frío cuestan el
+doble que sus contrapartidas normales. Además, cualquier mejora mágica
+cuesta 2.000 po adicionales. Por ejemplo, un espadón +2 hecho de hierro frío costaría 10,330 po, porque el precio es el doble que el del propio espadón (de 15 po
+a 30 po), el bonificador de mejora +2 cuesta 8,000 po, y mejorar el hierro frío
+cuesta 2.000 po adicionales (el precio incluye 300 po por ser de gran calidad).
+Los objetos sin partes metálicas no pueden estar hechos de hierro frío.
+Una flecha podría hacerse de hierro frío, pero un bastón no.
+Un arma doble que sólo tenga la mitad hecha de hierro frío incrementa su coste un 50%, Una espada de dos hojas que tenga un extremo de
+hierro frío y el otro de acero costaría 150 po.
+Los personajes puede que quieran llevar varios tipos diferentes de armas,
+dependiendo de la campaña y de los tipos de criaturas con los que se encuentren con más frecuencia. Algunos pueden usar lustre de plata, descrito en la
+pág. 261, que está diseñado para añadir temporalmente la propiedad de plata
+alquímica a un arma. Su coste fue estudiado a fondo para no permitir que
+eclipsara a las armas que ya contienen fuego alquímico. Puede que te des
+cuenta de que no se menciona el lustre de hierro frío. Es a propósito. El atributo principal del hierro frío es su resistencia a la magia. Hacer un objeto
+mágico que imite este atributo rompe este concepto.

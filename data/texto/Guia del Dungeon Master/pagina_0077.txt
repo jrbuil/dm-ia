@@ -1,0 +1,104 @@
+Coste de una trampa de conjuro
+Una trampa de conjuro tiene coste sólo si el constructor yr debe contratar a
+un PNJ lanzador de conjuros para que la lance. Consulta la tabla 7-8: bienes y servicios, en el Manual del jugador, para estos costes.
+CD de Arte para trampas mecánicas )
+¡ Una vez que sabes el VD de una trampa que un PJ quiera diseñar y cons-4-
+¡truir, determina la CD de Arte (fabricación de armas) consultando la ta-;
+¡bla y modificadores que se dan a continuación. +
+¡VD de la trampa CD base de Arte (fabricación de trampas)
+Modificador a la CD de Arte
+¡Componentes adicionales... (fabricación de trampas)
+¿Disparador de proximidad +5 4
+¡Rearme automático +5 ¿
+Realizar las pruebas: para determinar cuánto progresa cada semana |
+un personaje al construir una trampa, éste realiza una prueba de Arte (fabricación de armas). El Manual del jugador contiene detalles sobre las
+pruebas de Arte y las circunstancias que pueden afectarlas.
+ECOLOGÍA DE UN DUNGEON
+¡Un dungeon habitado es en sí mismo todo un ecosistema. Las criaturas
+| que viven en él necesitan comida, agua, aire que respirar, y dormir igual
+| que las criaturas de los bosques, sin olvidar que los depredadores necesi-
+[tan cazar.
+Las criaturas que viven en un dungeon deben, poder moverse por él.
+¡Las puertas cerradas con llave o las que sólo se pueden abrir con manos
+| pueden evitar que las criaturas obtengan agua y comida.
+Considera estos puntos cuando diseñes aventuras.que quieres que sean verosímiles para tus jugadores. Si el entorno por sí mismo no tiene
+consistencia, durante la aventura los jugadores: no podrán tomar decisiones basadas en el razonamiento normal. Por ejemplo, si un personaje se,
+encuentra un estanque de agua potable en un dungeon, puede suponer;
+que es muy probable que las criaturas que viven allí acudirán a menudo a
+ese lugar. Por lo tanto, puede esperar una emboscada por parte de algún ;
+tipo de criatura que habite allí. Hay pequeños defectos que afectan a la lógica de un dungeon y que destruyen cualquier posibilidad de realismo,
+como por ejemplo que todas las puertas estén cerradas con llave cuando
+en el dungeon habitan muchas criaturas.
+ANIMALES DE DUNGEON.
+¿No.todo lo que vive en un dungeon es un monstruo. Hay otras criaturas
+| que habitan en estos oscuros laberintos.
+| Bichos que se arrastran: en los huecos oscuros de los dungeons hay
+Linsectos, arañas, larvas y. gusanos de todo tipo. No representan una amenaza real, pero sirven de alimento a los depredadores y carroñeros y éstos
+sí que dan problemas a los aventureros.
+Ratas: las ratas son una parte muy importante de la ecología de un dungeon. Estos bichos omnipresentes son la alimentación básica de muchos depredadores y carroñeros. En plagas enormes, se convierten en una amenaza.
+Murciélagos: al igual que las ratas, los murciélagos se encuentran en
+cualquier dungeon en el que entre aire del exterior. Aunque no son realmente peligrosos, una multitud de ellos volando puede oscurecer la vi-
+¿sión y complicar las acciones.de los. que exploran un dungeon, concreta-
+¡mente el lanzamiento de conjuros.
+| Otros animales: criaturas pequeñas como los tejones o hurones, o los
+Jgrandes omnívoros,.como los osos o los gorilas, pueden pasar toda su
+l existencia (o al menos la mayor parte) en unmundo subterráneo lleno de
+¡dungeons y cavernas. Los depredadores como los tigres, lobos y las serpientes, persiguen a sus víctimas hasta los dungeons y luego se quedan]
+en ellos pasando a formar parte de su ecología. Los exploradores de los,
+dungeons más profundos nos han traído historias de cavernas colosales,
+muy profundas donde había bandadas de pájaros volando, Por Supuesto,
+también hay arroyos subterráneos, lagos e incluso mares llenos. de todo;
+tipo de peces, mamiferos.y reptiles acuáticos.
+|. A través de generaciones, los animales de los dungeons han desarrolla- |
+do la visión en la oscuridad para poder sobrevivir. Se han adaptado a su enltorno y ahora pueden prosperar.en los confines oscuros de cavernas y pasadizos. Comen moho, hongos,-o.se comen los unos a los otros. Debido ala,
+carencia de luz solar, muchas criaturas se han vuelto blancas, mientras que.
+¿Otras se han vuelto oscuras para poder esconderse en la oscuridad...——,
+Limos, mohos y hongos plas 3
+En un dungeon oscuro y húmedo, prosperan las. Times los hongos.
+Aunque algunas plantas y hongos son monstruos (consulta el Manual de,
+monstruas)y-los limos, el moho y los hongos son seres.normales.e ino-;
+cuos, algunas variedades suponen encuentros muy peligrosos..En refe-.
+L rencia a los conjuros y a otros efectos especiales, todos los limos, mohos y
+¿hongos se tratan como si fueran plantas. Al igual que en las trampas, los,
+_jlimos y los mohos más peligrosos tienen VD y los personajes ganan ex-,jperiencia por los encuentros con ellos...
+Una capa fina y brillante de lodo orgánico cubre casi todo lo que está
+mucho tiempo en la humedad y la oscuridad. Este tipo-de limo, aunque,
+pueda ser repulsivo, no es peligroso. 1F7
+Los hongos y el moho florecen en los encara Ghia]
+dos. Mientras que muchos son tan inofensivos.como el limo común,
+otros son muy peligrosos. En muchos dungeonsse pueden encontrar se-,
+tas, bejines, levaduras, añublos y otros en formas de masas planas, bulbo,
+sas o fibrosas. Generalmente son a
+.mestibles (aunque tengan un aspecto o un sabor un tanto extraño).;
+Limo verde (VD 4): esta criatura de dungeon es una variedad peligrosa de limo normal Todo lo que entre en contacto con el limo verde, y,
+sea carne, cualquier sustancia orgánica o incluso el metal, será devo.
+por él. De un color verde fosforescente, húmedo y muy pegajoso, está.eny
+los suelos, en paredes y techos en forma de masas viscosas, donde se ya re-.
+produciendo a medida que consume materia orgánica. Cuando.detecta,
+movimiento (por lo tanto, posible comida), baja de las paredes.
+Una casilla de 5' de limo verde causa la pérdida temporal de 1d6 puntos de Constitución mientras está devorando carne. En el primer asalto
+de contacto, se puede quitar (lo mejor es arrancar o. destruir aquello a lo
+que se ha pegado), pero después debe ser. congelado, quemado o cortado
+¿de raíz (aplicando también el daño a su víctima). El frío o el calor extremo, la luz del sol o un conjuro de curar enfermedad destruyen una masa de
+limo verde. Contra la madera o.el metal, el limo verde hace 2d6 de puntos. de daño por asalto e ignora la dureza del metal (pero no la de la madera) y no afecta a la piedra.
+Los.enanos consideran que el limo verde es uno de los peligros más
+dañinos para la minería y las construcciones subterráneas. Tienen sus
+propios métodos que, como ellos dicen, son muy minuciosos, para quemar las áreas infestadas. “Si no lo haces bien, esa cosa volverá”, afirman.
+Moho amarillo (VD 6): si es molestado, una casilla de 5' de este,
+moho estalla en una nube de esporas. venenosas. Todos los que estén a
+10' de él deben pasar un TS de Fortaleza (CD 15) o pierden 1d6 puntos
+de Constitución. Un minuto después, debe pasarse un segundo TS de
+Fortaleza (CD 15), incluso quienes pasaron el primero, para evitar perder 2d6 puntos.más. El fuego lo.destruye, y la luz del sol le hace entrar
+en sopor.
+Moho marrón (CD 2): este moho se alimenta de calor, sxtzayéndolol
+de todo lo que le rodea. Generalmente aparece en masas de 5' de diáme-|
+tro y en sus alrededores la temperatura siempre es fría. Las.criaturas.a 5
+de él reciben 3d6 de daño no letal por frío. Un fuego a una distancia de 5'
+¿hace que instantáneamente doble su tamaño. El daño por frío,
+_del conjuro.cono de frío, lo. destruye instantáneamente,
+Hongo fosforescente (sin VD); estos extraños. hongos subterráneos,
+-SIecen en grupos que parecen : arbustos achaparrados. Los drow los culti-!.
+| van para comer y para iluminar. Dan una luz de un color violeta que ilu-
+Lmina las cavernas y los pasadizos subterráneos igual que lo hace una vela.
+Algún raro pedazo del hongo ilumina igual que una antorcha,
+ys e

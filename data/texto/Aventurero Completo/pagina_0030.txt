@@ -1,0 +1,90 @@
+otra criatura que esté en las cercanías. Si el nuevo objetivo
+está desprevenido, este ataque adicional se considera también
+un ataque pavoroso, aunque no cuenta en lo que respecta a
+su límite diario de esta última aptitud. Por lo demás, hendedura pavorosa funciona de la misma manera que la dote de
+Hendedura (ver pág, 98 del Manual del jugador).
+EJEMPLO DE ASESINO FANTASMA
+Qeng Yi: humano Per 2/Gue 4/Afm 3; VD 9; humanoide
+Vel 30; CA 18, toque 13, desprevenido 15; Atq base +8; Pre
+(1d8+3/x3, arco largo compuesto de gran calidad); Atq compl
+(1d8+3/x3, arco largo compuesto de gran calidad); AE ataque
+pavoroso 1/día, ataque furtivo +1d6, golpe súbito +1d6; CE
+encontrar trampas, evasión, paso fantasmal 1/día; AL NM;
+Habilidades y dotes: Abrir cerraduras +11, Avistar +9, Buscar
++8, Concentración +6, Equilibrio +5, Esconderse +9, Intimidar
++8, Moverse sigilosamente +9, Piruetas +11, Saltar +8, Supervivencia +1 (+3 siguiendo rastros), Trepar +10; Ataque elástico,
+Ataque poderoso”, Especialización con un arma (espadón),
+Esquiva”, Iniciativa mejorada”, Movilidad, Soltura con un
+arma (espadón), Voluntad de hierro”.
+Idiomas: común.
+Ataque furtivo (Ex): Qeng Yi inflige 1d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+no son vulnerables a éste. Qeng Yi puede elegir causar daño
+noletal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Ataque pavoroso (Sb): una vez al día, Qeng Yi puede
+designar un golpe súbito cuerpo a cuerpo como ataque pavoroso. Debe utilizar su dote de Ataque poderoso y aceptar un
+penalizador de al menos=1 a su tirada de ataque. Si inflige daño
+al objetivo, éste debe realizar un TS de Voluntad con CD 12.
+Sila víctima lo supera, queda estremecida durante 3 asaltos; si
+lo falla, muere de miedo de manera instantánea. Las criaturas
+inmunes a los efectos enajenadores, al miedo o con 10 DG o
+más no son vulnerables al ataque pavoroso de Qeng Yi.
+El resto de criaturas que se encuentren a 30' o menos y
+que sean testigos del ataque pavoroso (sin incluira Qeng Yi o
+sus aliados) quedan despavoridas (si tienen 1 DG o menos) o
+estremecidas (si tiene 2 DG o más) durante 3 asaltos (Vol niega,
+CD 12 + el bonificador de daño del Ataque poderoso).
+Encontrar trampas (Ex): Qeng Yi puede encontra: Te
+desarmar o desactivar trampas con una CD de 20 o superio:
+Puede utilizar la habilidad de Buscar para localizar trampa
+mágicas y la de Inutilizar mecanismo para desactivar
+(CD de 25 + el nivel del conjuro utilizado para crearlas).S'
+su resultado en Inutilizar mecanismo supera en 10 0 más"
+CD de la trampa, descubre cómo desactivarla sin tener qu:
+dispararla o desarmarla.
+Evasión (Ex): de verse sometido a un ataque que normil
+mente permite un TS de Reflejos para medio daño, Qengl
+no sufre ninguno si realiza la salvación con éxito.
+Golpe súbito (Ex): Qeng Yi inflige 1d6 puntos de daño!
+adicional en cualquier ataque contra un objetivo que pa
+cualquier razón no tenga su bonificador de Destreza ala CA!
+Este daño adicional se apila con el de un ataque furtivo, pa
+lo que Qeng Yi inflige 2d6 puntos de daño adicional a los
+oponentes desprevenidos, pero sólo 1d6 a los que flanquee
+Ver pág. 12 para más detalles.
+Paso fantasmal (Sh): Qeng Yi puede volverse invisible
+durante 1 asalto una vezal día. Ésta es una acción rápida que
+o provoca ataques de oportunidad (consulta Acciones rápida
+y acciones inmediatas, pág. 137).
+Posesiones: armadura de cuero tachonado +2, espadón +1, arcu;
+largo compuesto de gran calidad (bonificador por Fue+3) 1
+flechas, 10 flechas de plata, guanteletes de fuerza de ogro, capa
+de resistencia +1, 2 pociones de invisibilidad.
+CAMBIANTE DAGACONJURO
+[Col
+Enunsolitario monasterio en el corazón de un antiguo bosque;
+un grupo variopinto de druidas y lanzadores de conjutos
+arcanos se entrenan juntos. Los seguidores de este monasterio
+trabajan para perfeccionar un estilo de lucha y conjuración
+único que se basa en el manejo en todo momento de un par
+de dagas. Algunos de estos estudiantes, conocidos como
+cambiantes dagaconjuro, combinan el estilo de combate conh
+magia druídica, hilando una letal urdimbre de acero ante ellos
+mientras llevan a cabo poderosas proezas de magia natural,
+fundiendo sus dagas con las garras de sus formas salvajes.
+Los cambiantes ven los precisos poderes marciales de su
+estilo de dagas gemelas y su magia como una extensión de una
+profunda filosofía. Ellos buscan la verdad en todas las cosas,
+creyendo que se puede separar el bien del mal y la Naturaleza
+de la corrupción con un limpio corte de daga. Aunque nunca
+han sido" numerosos, los cambiantes son respetados como
+jueces, guerreros y defensores de los débiles.
+Los cambiantes dagaconjuro están estrechamente relacio:
+nados con la otra mitad de su cofradía, los magos dagaconjuro,
+Ambas protegen el trabajo de las buenas gentes y mantienen
+el equilibrio entre los intereses de las comunidades civilizadas

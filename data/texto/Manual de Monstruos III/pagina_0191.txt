@@ -1,0 +1,79 @@
+Gigante Grande
+Iniciativa: +7
+Velocidad: 30' con coraza (6 casillas), velocidad base 40'
+CA: 31 (Destreza +3, natural +14, tamaño 1, coraza +5), toque
+12, desprevenido 28
+Ataque base/Presa: +12/+26
+Ataque: espadón de gran calidad +23 c/c (3d6+15/19-20) o
+mordisco +21 c/c (1d8+10) o arco largo compuesto de gran
+calidad (bonificador Fue +10) +15 a distancia (2d6+10/x3)
+Ataque completo: espadón de gran calidad +23/+18/+13 c/c (8d6+15/
+mordisco +19 c/c (1d6+5); o arco largo compuesto de gran calidad
+Frente/Alcance: 10/10'
+Ataques especiales: golpe atontador
+Cualidades especiales: RC 20, RD 5/adamantita, regeneración
+9, olfato, visión en la oscuridad 90, visión en la penumbra
+Tiros de salvación: Fort +13, Ref +11, Vol +12
+Características: Fue 31, Des 16, Con 29, Int 8, Sab 15, Car 10
+Habilidades: Avistar +12, Escuchar +11
+Dotes: Alerta, Ataque múltiple, Iniciativa mejorada, Soltura
+con un arma (espadón), Voluntad de hierro
+Entorno: cualquiera
+Organización: solitario, pareja o banda (3-9)
+Valor de desafío: 12
+Tesoro: estándar (incluyendo espadón de gran calidad y arco
+largo compuesto de gran calidad [bonificador Fue +10])
+Alineamiento: normalmente legal maligno
+Avance: según clase de personaje
+Ajuste de nivel: +6
+Esta gigantesca criatura permanece erguida. Aunque posee los
+rasgos salvajes de un troll, su rugosa piel verde tiene un matiz
+oscuro metálico y lleva puesta abundante armadura. La criatura
+esgrime un espadón con facilidad y claramente se ve que es un
+guerrero hábil.
+Estas criaturas inteligentes y peligrosas fueron criadas específicamente para la guerra. Los trolls de guerra, que nunca salen sin
+sus armas ni armadura, no conocen la paz, solamente el caos de
+la batalla constante. Normalmente viajan de una batalla a otra
+en bandas de mercenarios. Al igual que los trolls de los bosques,
+son capaces de realizar tácticas sofisticadas que la mayoría de los
+demás trolls no pueden.
+Aunque ahora son una variedad separada de trolls, los trolls de
+guerra fueron antaño trolls normales con una fuétza y una inteligencia inusuales. Reunidos por una poderosa cábala de lanzadores de conjuros arcanos, estos trolls fueron criados y mejorados
+mágicamente. Entonces fueron apareados para producir soldados
+de una fuerza increíble.
+Los trolls de guerra sienten un gran aprecio por las armas y
+armaduras mágicas y buscan ese tipo de equipo de manera activa
+si está fabricado para su tamaño. Un troll de guerra típico mide
+9 de alto y pesa unas 700 lb (NdT: de ahí que le hayamos cambiado
+el tipo a gigante Grande; en el original ponía humanoide monstruoso
+Grande” y simplemente no cuadra).
+Los trolls de guerra hablan gigante.
+COMBATE
+Al contrario que sus parientes, los trolls de guerra son precisos y
+metódicos en combate. Confían en sus capacidades regenerativas
+para luchar contra enemigos más poderosos que ellos, por lo que
+concentran su atención en los lanzadores de conjuros al principio de cada escaramuza.
+Golpe atontador (Ex): la fuerza del impacto de un troll de
+guerra puede ser arrolladora. Si un troll de guerra impacta con
+su arma o su garra, el oponente debe realizar un TS de Fortaleza
+CD 25 o quedará atontado durante 1 asalto. La CD de la salvación
+se basa en la Constitución.
+Regeneración (Ex): al contrario que sus parientes menores,
+el ácido (no el fuego) inflige daño normal a un troll de guerra. Si
+un troll de guerra pierde un miembro o una parte de su cuerpo,
+la porción perdida vuelve a crecer en 2d4 minutos. La criatura
+puede volver a ensamblar el miembro cercenado instantá-
+A neamente uniendo el muñón.
+LOS TROLLS DE GUERRA
+EN EBERRON
+Los trolls de guerra normalmente refuerzan las unidades de
+infantería de Darguul y Droaam. Los trolls de guerra también
+estuvieron combatiendo durante la Última guerra, luchando
+junto a los ejércitos de Breland y Cyre contra los ejércitos de
+Thrane y Karrnath, respectivamente.
+TROLLS DE GUERRA MERCENARIOS
+Los trolls de guerra a menudo se reúnen en compañías mercenarias. Aunque su naturaleza indisciplinada y su brutalidad hacen que
+sean difíciles de controlar, pocos ejércitos pueden hacerles frente y
+por ello exigen salarios elevados. Un mercenario de a pie (un troll
+de guerra ordinario) no firmará por menos de 30 po diarias y un
+sargento (Gue 4. nivel) requiere 75 po diarias.

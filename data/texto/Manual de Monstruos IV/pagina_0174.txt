@@ -1,0 +1,114 @@
+AAPP bb
+Durante un momento, esta alta figura humanoide parece titilar como
+la luz de la luna reflejada en un estanque. Sostiene una enorme hacha
+con filo curvo en una de sus manos, mientras que la otra sujeta un
+escudo con dos lunas crecientes. Sus ojos emiten un pálido destello
+malévolo.
+SAQUEADOR LUNAR VD 7
+Fata Grande normalmente CM
+Inic +7; Sentidos visión superior en la penumbra; Avistar +19,
+Escuchar +19
+Idiomas común, gigante
+CA 24, toque 12, desprevenido 21 (-1 tamaño, +3 Des, +4
+armadura, +3 escudo, +5 natural)
+pg 105 (14 DG); RD 5/mágico y hierro frío
+Vel 40 (3 casillas)
+C/C hacha de batalla de gran calidad +14/+9 (2d6+6/x3)
+A distancia jabalina +9 (1d8+6)
+Espacio 10'; Alcance 10'
+Atq base +7; Prs +17
+Opciones de ataque Ataque poderoso, Hendedura
+Aptitudes sortílegas (NL 14):
+A voluntad: caminar por el aire, fuego feérico
+3/día: invisibilidad (sólo a sí mismo), pasar sin dejar rastro
+1/día: clariaudiencia/clarividencia (ver texto)
+Características Fue 23, Des 16, Con 18, Int 11, Sab 14, Car 8
+CE viaje lunar
+Dotes Ataque poderoso, Hendedura, Iniciativa mejorada,
+Rastrear, Soltura con un arma (hacha de batalla)
+Habilidades Avistar +19, Esconderse +15*, Escuchar +19,
+Moverse sigilosamente +19, Saber (Naturaleza) +19, Saltar +9,
+Supervivencia +19 (+21 en entornos naturales al aire libre)
+*Un saqueador lunar obtiene un bonificador +10 racial
+a sus pruebas de Esconderse realizadas al aire libre por la
+noche.
+Avance por clase de personaje; Clase predilecta bárbaro; ver texto
+Posesiones armadura de cuero tachonado +1, escudo pesado de
+madera +1, hacha de batalla de gran calidad, 8 jabalinas,
+cuerno de señales de bronce
+Visión superior en la penumbra (Ex): un saqueador lunar puede
+ver cinco veces más lejos que un humano en condición de
+iluminación tenue, y diez veces más lejos si dispone de luz de
+luna.
+Clariaudiencia/clarividencia (St): sólo visual; un saqueador lunar
+sólo puede visualizar zonas con las que esté familiarizado,
+que deben estar iluminadas por la luna en el momento de su
+visualización.
+Viaje lunar (Sb): igual que el conjuro teleportar mayor; a
+voluntad; NL 18. Emplear esta aptitud requiere 1 minuto de
+concentración. Cuando esté fuera de su cabaña, el saqueador
+lunar deberá permanecer bajo la luz de la luna para emplear
+este poder, pudiendo transportarse sólo a sí mismo y los
+objetos que lleve consigo a la cabaña más cercana. Si ya
+está dentro de una cabaña, el saqueador podrá emplear esta
+aptitud para viajar a cualquier punto en un radio de 10 millas.
+El saqueador lunar se volverá insustancial y brumoso justo
+antes de teleportarse.
+Los saqueadores lunares son fatas que viven para cazar. Estas criaturas sin miedo moran en cabañas o refugios de caza acunados
+entre las nubes. En las noches en las que la luna es visible en el
+cielo, cabalgan sus rayos para bajar al mundo de la superficie y
+cazar y matar. Los saqueadores lunares recogen siniestros trofeos
+y tesoros de sus víctimas antes de volver a sus cabañas a descansar,
+festejar y preparar su siguiente cacería.
+ESTRATEGIAS Y TÁCTICAS
+Cuando un saqueador lunar lucha solo, confía en sus aptitudes
+sortílegas para sorprender a sus enemigos, empleando pasar sin
+dejar rastro para no dejar ningún signo de su presencia e invisibilidad para acercarse a su presa. El saqueador observará a su objetivo
+durante algún tiempo, para determinar sus habilidades u obtener
+la ventaja del terreno. Si el adversario parece digno, el saqueador
+lunar empleará caminar por el aire para atacar desde arriba. Una
+vez trabado en combate, pondrá a prueba las defensas de su enemigo antes de usar su Ataque poderoso. Un saqueador solitario
+que se enfrente a un grupo buscará derrotar a un enemigo concreto, coger su cuerpo y huir con su trofeo a un lugar seguro para
+emplear su viaje lunar.
+Los saqueadores que actúen en grupo tratarán de cubrir el mayor
+terreno posible en sus cacerías. Se dispersarán formando una línea
+irregular, con entre 100' y media milla entre un saqueador y otro.
+Cada saqueador lanzará pasar sin dejar rastro sobre sí mismo para
+evitara cualquier perseguidor. Después peinarán la zona, haciendo
+que todas las criaturas huyan ante ellos. Vocearán sus gritos de
+guerra, harán sonar sus cuernos de bronce y se llamarán entre sí
+para permanecer en contacto y acorralar a sus presas.
+Cuando un saqueador aviste a un objetivo viable, que puede ser
+cualquier cosa desde un dragón expulsado de su guarida a unindefenso granjero que vuelve tarde a su casa, hará sonar su cuerno.
+Entonces todo el grupo hará uso de su invisibilidad. Las siguientes
+llamadas del cuerno les dirán a cada cazador dónde posicionarse
+para la emboscada, mientras que un único saqueador empujará a
+la presa hacia la trampa. Los saqueadores lunares lucharán con una
+despreocupación cruel tras haber acorralado a su objetivo. Varios
+de ellos harán uso de caminar por el aire para atacar desde arriba,
+mientras que el resto se acercará empleando su gran tamaño para
+bloquear cualquier ruta de escape. Algunos de ellos emplearán su
+Ataque poderoso desde el principio, haciendo que los demás también se unan a la fiesta si tienen éxito. Los cazadores repetirán este
+proceso durante toda la noche, cogiendo sus trofeos y saqueando
+a los muertos. Una partida de caza de saqueadores lunares suele
+huir si la mitad de sus miembros han muerto.
+“He oído los cuernos que suenan con la luna llena. He
+ayudado a enterrar los cuerpos decapitados de aquellos que
+se adentraron en el bosque en tales noches. A menos que
+quieras terminar como trofeo de un saqueador, te sugiero
+que pases la noche aquí”
+—Ostler el tabernero, aconsejando a Regdar
+ENCUENTROS DE EJEMPLO
+Los saqueadores lunares cazan solos o en grupo. Cuanta mayor
+sea la habilidad de un saqueador o su estatus, más probabilidad
+habrá de que busque su gloria a solas. A veces los saqueadores más
+jóvenes se embarcan en cacerías solitarias, para demostrar su valía
+y ganarse el respeto de su clan.
+Individuo (NE 7): un saqueador lunar solitario busca sangre
+y gloria.
+NE7: Ravnha, una joven saqueadora lunar que desea probarse a
+sí misma, ha colocado una trampa cerca de un puente de madera
+protegida por su aptitud de pasar sin dejar rastro. Ha roto varios de
+los pilares del puente, y vigila la carretera cercana en busca de
+viajeros. Cuando aviste a un grupo viable, lanzará invisibilidad y
+caminar por el aire sobre sí misma. Entonces empujará el último

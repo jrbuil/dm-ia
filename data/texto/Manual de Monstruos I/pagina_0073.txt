@@ -1,0 +1,123 @@
+efectuar una presa como acción gratuita sin provocar
+tunidad. Si tiene éxito en la prueba de presa resultant
+oponente y puede intentar engullirlo en el asalto siguier
+Engullir (Ex): un tiranosaurio puede intentar engull
+de hasta dos categorías de tamaño menor que él, al que !
+una prueba con éxito de presa.
+Una vez esté en el interior del monstruo, el oponente sul
+de daño por aplastamiento y 8 puntos de daño por ácido cac
+por el aparato digestivo del tiranosaurio. La criatura engul
+camino hasta el exterior utilizando un arma ligera cortante
+infligir 25 puntos de daño al tracto digestivo del tiranosauric
+la criatura se encuentre en el exterior, la acción muscular cíc
+lo tanto, cualquier otro oponente engullido deberá volvera
+En el estómago de un tiranosaurio pueden llegar a e:
+Medianos, 8 Pequeños, 32 Menudos, o 128 Diminutos o
+Habilidades: un tiranosaurio posee un bonificador
+pruebas de Avistar y Escuchar.
+TRICERATOPO
+Animal Enorme
+Iniciativa: —1
+Velocidad: 30 (6 casillas)
+CA: 18 (2 tamaño, -1 Des, +11 natural), toque 7, despre
+Ataque base/Presa: +12/+30
+Ataque: cornada +20 c/c (2d8+15)
+Ataque completo: cornada +20 c/c (2d8+15)
+Espacio/Alcance: 15'/10'
+Ataques especiales: carga poderosa, pisotear 2d12+15
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +19, Ref +9, Vol +6
+Características: Fue 30, Des 9, Con 25, Int 1, Sab 12, Ci:
+Habilidades: Avistar +12, Escuchar +13
+Dotes: Alerta, Dureza (4), Gran fortaleza
+Entorno: llanuras templadas
+Organización: solitario, pareja o rebaño (5-8)
+Valor de desafío: 9
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 17-32 DG (Enorme); 33-48 DG (Gargantuesco)
+Ajuste de nivel: —
+Este herbívoro gigantesco posee una enorme placa ósea que
+tege la parte delantera de su cabeza de G' de largo, desde do
+proyectan dos grandes cuernos, con otro más pequeño com
+protuberancia de su hocico.
+Este enorme herbívoro es bastante enojadizo y agresivo.
+Un tricerátopo tiene un cuerpo que mide unos 25' de
+pesa 20.000 lb. aproximadamente.
+Combate
+Es probable que estas bestias carguen y ensarten a toda
+de tamaño Grande (como mínimo) que entre en su territi
+tricerátopos utilizan su ataque de pisotear contra opone:
+pequeños.
+Carga poderosa (Ex): cuando un tricerátopo carga, su
+de cornada inflige 4d8+20 puntos de daño.
+Pisotear (Ex): CD de Reflejos 28 reduce el daño a la 1
+CD de la salvación utiliza el bonificador de Fuerza.
+DOPPEILGANGL
+Humanoide monstruoso Mediano (cambiaformas)
+Dados de golpe: 4d8+4 (22 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas) «e
+1 ataque de opor- CA: 15 (+1 Des, +4 natural), toque 11, desprevenido 14
+> inmoviliza a su Ataque base/Presa: +4/+5 ]
+te, Ataque: golpetazo +5 c/c (1d6+1) |
+ira un oponente, Ataque completo: golpetazo +5 c/c (1d6+1)
+¡aya agarrado con. Espacio/Alcance: 5'/5'
+Ataques especiales: detectar pensamientos
+rirá 2d8+8 puntos Cualidades especiales: cambiar forma, inmunidad a efectos de dormir
+a asalto, infligidos y hechizo
+ida puede abrirse Salvaciones: Fort +4, Ref +5, Vol +6
+o perforante para Características: Fue 12, Des 13, Con 12, Int 13, Sab 14, Car 13 j
+),(CA 12). Una vez Habilidades: Averiguar intenciones +6, Avistar +6, Diplomacia +3, Disfra-.
+rra el agujero; por zarse +9* (+11 a actuar), Engañar +10*, Escuchar +6, Intimidar +3
+cortar para salir. Dotes: Esquiva, Gran fortaleza
+1ber 2 oponentes Entorno: cualquiera
+más pequeños. Organización: solitario, pareja o banda (3-6)
+racial de +2 a las Valor de desafío: 3
+Tesoro: doble estándar
+Alineamiento: neutral (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +4
+Este humanoide huesudo de piel gris, posee piernas larguiruchas y una cabeza.
+bulbosa con grandes ojos saltones, parecidos a los de un pulpo. Aparte de esto,
+venido 18 su rostro está vacío y carente de rasgos.
+Los doppelgánguers (también llamados duplicantes) son seres extraños,
+capaces de adoptar las formas de aquellos con los que se encuentran.
+En su forma verdadera, el doppelgánguer tiene, más o menos, apa-..
+riencia humanoide, aunque es más delgado y de apariencia frágil,
+con extremidades largas y desgarbadas y rasgos a medio formar.
+Su carne es pálida y carece de pelo, y sus grandes ojos saltones son,
+amarillos y con una pupila estrecha. y
+Debido a que pueden adoptar la forma de cualquier huma-,
+noide de entre 4' y 8' de estatura, los doppelgánguers son
+espías y asesinos natos. Pueden pasar por delante de los
+centinelas, entrar en lugares seguros e incluso hacerse pasar
+por amantes o amigos cercanos. Son astutos, pacientes y, en
+lugar de atacar sin pensárselo, se muestran dispuestos a
+esperar hasta que se presente una oportunidad.
+Hacen un uso excelente de su mimetismo natural
+a la hora de tender emboscadas, colocar trampas o
+infiltrarse en la sociedad humanoide. Aunque no
+son exactamente malvados, solamente se interesan por sí mismos y consideran que los demás
+son juguetes para ser manipulados y engañados.
+En su forma natural, un doppelgánguer mide unos
+5 1/2 de alto y pesa aproximadamente unas 150 lb,
+COMBATE
+Cuando se encuentra en su forma natural, el doppelgánguer golpea con sus puños poderosos. En la forma de un
+combatiente u otra persona armada, ataca con cualquier
+arma que resulte apropiada. En tales casos, utiliza su
+aptitud de detectar pensamientos para emplear las mismas
+tácticas y estrategias que la persona a la que esté imitando.
+Detectar pensamientos (Sb): puede detectar pensamientos de forma continua, igual que con el conjuro.
+homónimo lanzado por un lanzador de 18? nivel (sal-,
+vación de Voluntad CD 13 niega). Puede suprimir o.
+reanudar esta aptitud como acción gratuita. La CD dela:
+salvación utiliza el bonificador de Carisma. ]
+Cambiar de forma (Sb): un doppelgánguer puede!
+adoptar la forma de cualquier humanoide Pequeño o.
+Mediano. En forma humanoide, la criatura pierde sus
+ataques naturales. Un doppelgánguer puede permanecer
+en su forma humanoide hasta que escoja adoptar una
+nueva. Un cambio de forma no se puede disipar, pero
+ataque
+nitad. La

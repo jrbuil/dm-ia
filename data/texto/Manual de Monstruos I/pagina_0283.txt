@@ -1,0 +1,111 @@
+CA: 15 (+3 Des, +2 natural), toque 13, desprevenida 12
+Ataque base/presa: +2/+5
+Ataque: mordisco +5 c/c (1d3+4)
+Ataque completo: mordisco +5 c/c (1d3+4)
+Espacio/Alcance: 5'/5'
+Ataques especiales; agarrón mejorado, constreñir 1d3+4
+Cualidades especiales: olfato
+Salvaciones: Fort +4, Ref +6, Vol +2
+Características: Fue 17, Des 17, Con 13, Int 1, Sab 12, Car 2
+Habilidades: Avistar +7, Equilibrio +11, Esconderse +10, Escuchar +7,
+Nadar +11, Trepar +14
+Dotes: Alerta, Dureza
+Entorno: bosques cálidos
+Organización: solitaria
+Valor de desafío: 2
+Ayance: 4-5 DG (mediana); 6-10 (Grande)
+Ajuste de nivel: —
+Habitualmente, la serpiente constríctor no es agresiva y huye cuando
+se le hace frente. Caza para conseguir comida, pero no intenta hacer
+un banquete de cualquier criatura que sea demasiado grande para
+constreñirla.
+Combate
+La serpiente constríctor caza agarrando a su presa con la boca y, a continuación, estrujándola con su poderoso cuerpo.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la serpiente constríctor debe acertar con su ataque de mordisco. Entonces puede intentar efectuar una presa como acción gratuita sin provocar un ataque de oportunidad.
+Si tiene éxito en la prueba de presa resultante inmovilizará a su oponente y
+podrá constreñir.
+Constreñir (Ex): la serpiente constríctor inflige 1d3+4 puntos de daño con
+una prueba con éxito de presa.
+Serpiente constríctor gigante
+Animal Enorme
+Iniciativa: +3
+desprevenida 12
+Ataque base/presa: +8/+23
+Ataque: mordisco +13 c/c (1d8+10)
+Ataque completo: mordisco +13 c/c (1d8+10)
+Espacio/Alcance: 15'/10'
+Ataques especiales: agarrón mejorado, constreñir 1d8+10
+Cualidades especiales: olfato
+Salvaciones: Fort +8, Ref +10, Vol +4
+Características: Fue 25, Des 17, Con 13, Int 1, Sab 12, Car 2
+Habilidades: Avistar +9, Equilibrio +11, Esconderse +10, Escuchar +9,
+Nadar +16, Trepar +17
+Dotes: Aguante, Alerta, Dureza, Soltura con una habilidad (esconderse)
+Entorno: bosques cálidos
+Organización: solitaria
+Valor de desafío: 5
+Avance: 12-16 (Enorme); 17-33 DG (Gargantuesca)
+Ajuste de nivel: —
+La serpiente constríctor gigante es más agresiva que sus prima más
+pequeña, debido, principalmente, a que necesita una gran cantidad de
+comida para sobrevivir.
+Víbora
+Estas criaturas varían ampliamente en tamaño. No son especialmente
+agresivas, pero con frecuencia suelen morder antes de intentar retirarse,
+Combate |
+Las víboras dependen de sus mordiscos venenosos para matar a sus presas |
+y defenderse. /
+Veneno (Ex): las víboras poseen un mordisco venenoso que inflige.
+un daño principal y secundario de 1dó6 Con. La CD de la salvación varía
+de acuerdo con el tamaño de la víbora, tal y como se mustra en la tabla
+siguiente. La CD de la salvación utiliza el bonificador de Constitución.
+Tamaño CD de Fort
+Menuda 10
+Pequeña 10
+Mediana 11
+Grande 1
+Enorme 14
+SIMIO
+¿Animal Grande
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Tr 30'
+CA: 14 (1 tamaño, +2 Des, +3 natural), toque 11, desprevenido 12
+Ataque base/presa: +3/+12
+Ataque: garra +7 c/c (1d6+5)
+Ataque completo: 2 garras +7 c/c (1d6+5) y mordisco +2 c/c (1d6+2)
+Espacio/Alcance: 10'/10'
+Ataques especiales: —
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref +6, Vol +2
+Características: Fue 21, Des 15, Con 14, Int 2, Sab 12, Car 7
+Habilidades: Avistar +6, Escuchar +6, Trepar +14
+Dotes: Alerta, Dureza
+Entorno: bosques cálidos
+Organización: solitario, pareja, o compañía (3-5)
+Valor de desafío: 2
+Avance: 5-8 DG (Grande)
+Ajuste de nivel: —
+Estos poderosos omnívoros se parecen a los gorilas, pero son mucho más
+agresivos; matan y se comen todo lo que pueden coger. Un simio macho
+adulto mide unos 5 1/2 de alto y pesa entre 300 y 400 lb.
+Combate
+A menudo, un simio comienza un ataque con una exhibición de agresividad, esperando intimidar a los enemigos potenciales.
+Habilidades: los simios poseen un bonificador racial de +8 a las pruebas de Trepar y siempre pueden elegir 10 en tales pruebas, incluso si están
+apresurados o amenazados.
+TEJON
+Animal Pequeño
+Dados de golpe: 1d8+2 (6 pg)
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Ec 10'
+CA: 15 (+1 tamaño, +3 Des, +1 natural), toque 14, desprevenido 12
+Ataque base/presa: +0/-5
+Ataque: garra +4 c/c (1d2-1)
+Ataque completo: 2 garras +4 c/c (1d2-1) y mordisco 1 c/c (1d3-1)
+Espacio/Alcance: 5/5
+Ataques especiales: Furia
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +4, Ref +5, Vol +1
+Características: Fue 8, Des 17, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +3, Escuchar +3, Escapismo +7
+Dotes: Rastrear”, Sutileza con las armas
+Entorno: bosques templados

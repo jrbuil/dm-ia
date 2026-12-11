@@ -1,0 +1,89 @@
+Sugestión (St): usa música o poesía para lanzar una sugestión
+(como el conjuro) sobre una criatura que previamente haya
+sido fascinada.
+Prestar talento (Ex): aceptando un penalizador a las
+pruebas de Interpretar (canto) o Piruetas, Brieta confiere un
+bonificador de capacidad a las pruebas de esas habilidades a
+todoslos aliados que se hallen a 30' o menos. El penalizador
+puede ser de hasta —4 y el bonificador es igual a la mitad de
+éste. Activar esta aptitud es una acción de asalto completo y el
+efecto dura mientras Brieta permanezca consciente y dentro
+delalcance.
+Rasgos de gnomo: los gnomos tienen un bonificador
+racial de-+1 alas tiradas de ataque contra kobolds y trasgoides
+yotro de +4 a la CA contra gigantes.
+“Los gnomos tienen un bonificador racial de +2 a los TS
+contra ilusiones.
+Conjuros de bardo conocidos (3/5/5/3/1; 102 nivel de lanzadoy) 0: detectar magia, leer magia, luces danzantes, mano del
+mago, nana (CD 16), sonido fantasma (CD 16); 1.: animar una
+cuerda, caída de pluma, distorsionar habla (CD 17), movimiento
+uceleradoj;2:: entramado de filost (CD 18), invisibilidad rápidat,
+silencio (CD 18), sugestión (CD 18); 3. esculpir sonido, intermitencia, labia, unir conversaciónt; 42: curar heridas críticas, libertad
+demovimiento.
+Nuevo conjuro descrito en el Capítulo 5.
+P osesiones: amuleto de armadura natural +1, brazales de armadura
++, anillo de protección +2, estoque +1, ballesta ligera de gran
+calidad, 10 virotes, 10 virotes de hierro frío, botas de zancadas
+ybrincos, capa de carisma +4, anillo de oro con amatista (1.700
+HSGON DE DUNGEONS (Foc)
+Engran medida, el fisgón de dungeons es la máxima expresión del pícaro aventurero. Está especializado en moverse
+sigilosamente por todo tipo de terreno de dungeon, detectar y
+desarmar trampas perjudiciales, evitar cerraduras, encontrar
+tesoros y birlar objetos protegidos.
+Ya que con frecuencia trabaja solo, debe aprender a pensar
+y actuar de manera independiente, sin contar con nadie
+excepto consigo mismo. Incluso cuando explora un dungeon
+en compañía de otros aventureros, a menudo se mantiene
+ircunspecto, adelantándose a explorar, desarmando trampas
+auna distancia segura del grupo o buscando tesoro mientras
+Josotros están distraídos.
+Elfisgón de dungeons típico vuelve la espalda a las habilidades sociales para concentrarse en los aspectos prácticos de
+hexploración de dungeons y la recuperación de tesoros. Los
+pícaros y los batidores se convierten en excelentes miembros
+deesta clase, así como los escasos ninja y robaconjuros que
+eligen seguir este camino. Los pícaros/exploradores multiclase que prefieren la oscuridad de las cavernas a la luz del
+cielo también constituyen buenos miembros de esta clase.
+Los mejores fisgones de dungeons PN]s se convierten en
+leyendas y son buscados por todo aquel que quiera recuperar
+un tesoro particularmente inaccesible, Algunos de ellos
+incluso aceptan estipendios regulares por parte de nobles
+para que dejen en paz sus riquezas. No obstante, sólo los
+mejores sobreviven para llegar a ser famosos; aquellos que
+carecen de la habilidad y el sentido común necesarios perecen
+anónimamente en expediciones fallidas, dejando atrás sus
+huesos para que algún colega más afortunado los descubra.
+Adaptación: algunas de las adaptaciones más interesantes
+para la clase de prestigio fisgón de dungeons implican asociarla con una raza determinada. Aunque los enanos y los
+gnomos son opciones naturales debido a sus lazos con la vida
+subterránea, las elecciones de otras razas menos obvias como
+humanos, elfos oscuros y medianos son también atractivas
+ya que tales personajes ofrecen algo más que la imagen estereotípica de su raza. El fisgón de dungeons y el infiltrador de
+la canción nocturna (ver pág. 42) también funcionan como
+clases de prestigio interesantes y semejantes a la de pícaro
+pero que no dependen de la aptitud ataque furtivo y podrían
+servir de modelo a la hora de crear otras similares en tu propia
+campaña.
+Dado de golpe: d6.
+PRERREQUISITOS
+Para poder convertirse en fisgón de dungeons, un personaje
+ha de reunir las siguientes características:
+Habilidades: Abrir cerraduras 10 rangos, Artesanía (mampostería) 5 rangos, Buscar 10 rangos, Esconderse 5 rangos,
+Inutilizar mecanismo 10 rangos, Moverse sigilosamente 5
+rangos, Saber (dungeons) 5 rangos.
+Trepar 10 rangos
+Dotes: Alerta, Lucha a ciegas.
+Especial: rasgo de clase encontrar trampas.
+Especial: el personaje debe sobrevivir a una dura experiencia de gran calibre bajo tierra. Esta vivencia normalmente
+toma una de las siguientes tres formas:
++ Una expedición por un dungeon en solitario que haga
+ganaral personaje la mitad de los puntos de experiencia que
+necesita para alcanzar el siguiente nivel (por ejemplo, uno
+de 72 nivel debe ganar 3.500 PX en un viaje en solitario).
+Debe completar la aventura en una semana, aunque puede
+salir del dungeon y regresar de muevo cuantas veces quiera
+durante ese tiempo.
++ Sobrevivir a un hundimiento o a otro tipo de derrumbe
+(ver pág. 66 de la Guía del Dungeon Master).
++ Vivir durante un año sin ver la luz del sol, normalmente
+entre habitantes de subterráneos como enanos de las
+profundidades o drow.

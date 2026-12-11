@@ -1,0 +1,108 @@
+ENCUENTROS ABISMALES (NE 15) A
+d% Encuentro NE medio
+01-10 1 márilith (demonio) 17
+11-25 1 gran basilisco abisal 15
+26-50 Comitiva de demonios: 1 nalfeshní, 15
+1 hezrou y 1d3 vrocs
+51-70 Comitiva de demonios: 1 glabrezu, 1 súcubo 14
+| y 1d3 vrocs
+ENCUENTROS INFERNALES (NE 15)
+d%e Encuentro NE medio
+01-20 1 diablo astado 16
+21-45 1 comitiva de diablos: 1 diablo gélido, 15
+1d3 diablos óseos y 2d4+3 diablos barbados
+, 46-70 1d3 diablos gélidos 15
+71:80 2d4+3 plagas de avispas infernales 14
+81-85 1d4+2 formícidas myrmarcas 14
+96-100 1 saga nocturna y 1 cauchemar (pesadilla) 12
+ENCUENTROS CELESTIALES (NE 15)
+d% Encuentro NE medio
+01-25 1d3 devas astrales 16
+26-45 1 planotáreo (ángel) 16
+46-60 1 canarconte heroico 16
+61-65 1 marut (inevitable) 15
+66-85 1 clangarconte 14
+86-90 1d4+2 formícidas myrmarcas . 14
+91-95 1d3 leonales (guardinales) 14
+26-100 1d4+2 avorales (guardinales) . 13
+ENCUENTROS BEATÍFICOS (NE 15)
+d% Encuentro NE medio
+01-15 1d3 devas astrales (ángel) 16
+16-30 1 planotáreo (ángel) 16
+31-35 1d3 ghaeles (eladrin) 15
+56-65 1d3 leonales (guardinal) 14
+66-80 1 corcel celestial (unicornio) 13
+81-90 1d4+2 avorales (guardinal) 13
+91-95 1 slaad de la muerte 13
+Encuentros aleatorios: en las Tierras exteriores, alterna entre las
+cuatro tablas de encuentros aleatorios en los planos Exteriores.
+Ejemplo de lugar en las Tierras exteriores: la ciudad de Sigil
+¡Sigil es el corazón de las Tierras exteriores y por lo tanto se ha autoprocla-
+¿mado como el centro de los planos. A Sigil también se la conoce como la
+ciudad de las Puertas. En cada distrito de la ciudad hay portales que llegan
+desde todas las partes del cosmos. La ciudad está en la parte interior de un
+anillo situado en la parte superior de la gran espira central del plano.
+La ciudad tiene un gran número de rasgos especiales y uno de los más
+significativos es su rasgo de gravedad direccional objetiva. “Abajo” es hacia el propio anillo. Todos los que escapan del anillo caen hacia uno de los
+lados de la espira. :
+Aunque cerca de la espira la magia está muy limitada, la ciudad de Sigil tiene el rasgo de magia normal,
+La ciudad tiene tal cantidad de portales que ni siquiera sus habitantes
+¡saben decir el número exacto, Hay portales a cada plano conocido de los
+¿planos Exteriores e Interiores. También hay portales que conectan Sigil
+¿con otros lugares de las Tierras exteriores. Estos portales necesitan objetos o palabras de mando para activarse.
+Sigil es una ciudad comercial. Hasta ella llegan bienes, mercancías e información. Hay un comercio muy importante de información acerca de los
+planos, en concreto acerca de las palabras y los objetos de mando que sirven
+para activar los portales que permiten a los viajeros seguir su camino.
+La ciudad está controlada por un gran número de facciones a los que |
+se les podría describir como “filósofos con garrotes”. Estas facciones se di: ;
+¿viden siguiendo los alineamientos tradicionales y controlan diferentes
+| partes de la ciudad y los servicios que se prestan dentro de sus áreas de in-
+¡fluencia. La gobernante suprema de la ciudad es un ser enigmático a la
+que sólo se conoce como la Dama del dolor, La Dama tiene aspecto de
+una mujer humanoide que levita, con un pelo cuyas mechas parecen cu- ,
+¿Chillas. Se desconoce el nivel de poder y las habilidades de la Dama, pero ,
+¡todo el mundo supone que su poder al menos iguala o supera al de las |
+propias deidades.
+Sigil es inmensa, del tamaño de una metrópolis del plano Material
+multiplicada por diez. De este modo, no existe ningún límite a las po ,
+cuando se compran o se venden bienes en la ciudad de las Puertas, y. aquí
+se pueden encontrar PNJs de cualquier clase o nivel,
+Para dibujar un mapa de encuentro en Sigil, comienza con una ciudad
+¿normal y añade tanta magia al entorno como puedas. Ilusiones de entre-
+¡tenimiento, “carros sin caballos” animados, edificios construidos con mu-,
+Lros de fuerza... cualquier cosa que te imagines probablemente exista en algún lugar de Sigil.
+ENCUENTROS ALEATORIOS
+EN LOS PLANOS EXTERIORES
+En esta página hay cuatro tablas de encuentros aleatorios basadas en el
+alineamiento, que puedes usar si los P]s se encuentran en uno de los planos Exteriores de forma inesperada. Si estás escribiendo una aventura |
+¡que tiene lugar en un plano Exterior en particular, puedes usarlas como ,
+punto de partida, diseñando tablas específicas que reflejen la naturaleza
+de la localización de la aventura y el nivel de los PJs.
+CÓMO CREAR
+A medida que construyas tu mundo, terminarás trasladándote hasta
+mundos completamente nuevos, planos nuevos donde todo es posible. Y
+si eres ambicioso, puedes crear tu propia cosmología.
+¿QUÉ PLANOS TE HACEN FALTA?
+j La cosmología que crees debería encajar con las necesidades de tu campaña.
+Suponiendo que el plano Material de tu campaña es fundamentalmente el
+mismo que el de la cosmología de DD, necesitas decidir qué es lo que contribuirá tu cosmología a la campaña. Aquí tienes una lista de características
+que una cosmología debería tener en una campaña “típica” de D8zD:
++ Unlugar donde residan o de donde provengan los dioses.
+» Un lugar de donde provengan las criaturas infernales.
++ Un lugar de donde provengan las criaturas celestiales.
+» Un lugar de donde provengan las criaturas elementales.
++ Un camino para ir de un plano a otro.
++» Una forma para que puedan funcionar los conjuros que usan el plano
+Astral, el plano Etéreo o el plano de la Sombra.
+Ninguno de estos requisitos es realmente imprescindible para tu campaña. Puedes jugar una campaña sin dioses, u otra en la que éstos sean
+inalcanzables o no tengan reinos extraplanarios. Puedes decidir que las
+criaturas infernales y las celestiales proceden todas del mismo plano o
+que las criaturas elementales proceden todas de un mismo vórtice. También puedes decidir que en tu campaña no existe ninguno de los planos
+Transitivos,
+Tu cosmología puede reflejar tus propios deseos para la campaña. Sien
+ella quieres potenciar la lucha entre el bien y el mal, es una buena idea
+¿crear planos con alineamientos de este tipo. De la misma manera, si quieres potenciar la lucha entre la ley y el caos, es muy recomendable crear.
+planos con un alineamiento fuertemente legal y otros con un alinea-
+¿miento fuertemente caótico. Puedes agregar y quitar planos como desees.
+Si dentro de tu cosmología quieres agregar un quinto elemento (como
+¿por ejemplo el frío elemental, la madera elemental o incluso el vacío elemental) puedes hacerlo.

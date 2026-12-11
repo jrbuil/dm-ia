@@ -1,0 +1,102 @@
+O —DESMODU
+Humanoide monstruoso Grande
+Iniciativa: 43
+Velocidad: 20' (40' cuando galopa), Tr 30
+,+3 cuero tachonado de
+gran calidad), toque 12, desprevenido 17
+Ataques: 2 garras +16 c/c
+y mordisco +14 c/c, o notbora de gran
+y notbora de gran calidad +15 c/c y
+arco largo compuesto reforzado de gran calidad (bonificador
+Fue +4) con flechas de gran calidad +16/+11/46 distancia
+Daño: garra 1d4+5, mordisco 1d6+2, notbora 2d6+5/19-20
+(mano hábil), notbora 2d6+2 (mano torpe), lanza pesada
+Grande 2d6+7/X3, arco largo compuesto reforzado de gran
+calidad (bonificador Fue +4) con flechas de gran calidad
+Frente/Alcance: 5 < 5/10
+Átaques especiales: chillido, aptitudes sónicas, herida
+Cualidades especiales: vista ciega hasta 120) visión en la
+oscuridad hasta 60', galopar, olfaro, hablar con los
+murciélagos, bonificador racial de +4 a los tiros de salvación
+contra efectos sónicos
+Salvaciones: Fort 10, Ref+11, Vol +10
+Características: Fue 20, Des 16, Con 18, Int 15, Sab 15, Car 11
+Habilidades: Avistar +11, Emparía animal +5, Equilibrio +12,
+Escuchar +11, Montar (murciélago) +10, Moverse
+sigilosamente +8, Piruetas +10, Saltar +14, Trato con animales
++5, Trepar +13, Uso de cuerdas +8
+Dotes: Ambidextrismo (A), Reflejos de combate, Pericia, Gran
+fortaleza, Ataque múltiple, Desenvainado rápido, COMBATE
+con dos armas (A)
+Terreno/Clima: subterráneo
+Organización: solitario, pareja, compañía (4-7), tropel (8-18,
+más un lider de 2257 nivel), colonia (20-80, más 5 veteranos
+“nivel) o enclave (100-600, más
+de 37 nivel y un lider de 4
+10 veteranos de 3." nivel, más 5 ancianos de 5 nivel, más un
+líder de 5.-97 nivel)
+Valor de desafío: 9
+Tesoro: monedas no, bienes 1/2, objetos estandar, más equipo
+Alineamiento: neutral bueno (normalmente)
+Avance: según clase de personaje
+Los desmodu son enormes humanoides parecidos a murciélagos,
+que habiran en cavernas bajo tierra. Son omnivoros, y normalmente no son peligrosos si no se les ataca. Hasta hace poco, la mayoría de los sabios pensaban que se habían extinguido, exterminados en antiguas guerras contra los drow.
+Un desmodu adulto mide de 8 a 9 de alto. Su cuerpo está recubierto de un pelaje negro rojizo o marrón rojizo. Tiene largos bra-
+705 y piernas cortas, y cabeza de murciélago. Una membrana de
+piel negra y correosa va desde cada una de sus muñecas hasta el
+tobillo correspondiente. Las manos y pies del desmodu son largos y estrechos, y sus dedos, rechonchos y curvados, terminan en
+garras rerractiles. Las palmas y talones, junto con los dedos de mz
+nos y pies, están provistos de cilios que aseguran a la eriatura un
+agarre firme.
+El desmodu es bipedo. Norma
+mente camina erguido, con anda
+res bamboleantes, pero también puede ponerse a cuatro patas y gt
+lopar al doble de su velocidad normal. El desmodu típico lleva laa
+madura y correas para llevar herramientas y armas, pero poco más
+Los desmodu hablan infracomún y térraro, además de su len
+gua propia. Esta lengua, llamada desmodu, incluye sonidos ulrre
+sónicos y subsónicos, de modo que sólo los desmodu pueden hs
+blarlo. Las voces de los desmodu son ricas y profundas, aunque?
+veces profieren agudos chillidos o roncos retumbares cuando es
+tán hablando en una lengua que no es la suya propia.
+COMBATE
+Los desmodu usan sus aptitudes sónicas para proporcionarse bo
+nificadores a si mismos y penalizadores a sus enemigos. Su arm
+cuerpo a cuerpo preferida es la notbora, un arma doble exótica de
+su propia invención.
+A menudo, estas criaturas se lanzan a la batalla a cuatro patas
+usando ahumaderas para cegar a sus enemigos. Á continuación
+hacen uso de su dote de desenvainado rápido para desenvaing
+sus norboras y atacar mientras que se leyantan. Los desmodu tam:
+bién son aficionados a dejarse caer sobre sus enemigos desde el
+techo de una caverna, y hacen buen uso de su gran alcance en |
+combare. Una vez comenzada la refriega, saltan y hacen piruetas |
+para sobrepasar la primera línea de enemigos y atacar a los lanze
+dores de conjuros o efectuar ataques de flanqueo.
+Chillido (Sb): una vez al día, el desmodu puede producir un
+chillido que puede, literalmente, destrozar objetos, La criatut :
+puede elegir uno de estos dos efectos:
+Rayo: un rayo inflige 5dé puntos de daño sónico a toda criatun
+u objeto al que golpee. Este ataque tiene un alcance de 30,
+Difusión: una sacudida sónica hará que todas las criaturas (ex :
+cepto otros desmodu) en una extensión de 30' centrada en el des y
+modu queden aturdidas durante 1d4 asaltos, Un tiro de sal vación |
+de Fortaleza con éxito (CD 20) niega el efecto. É
+Aptitudes sónicas (Sb): a voluntad, el desmodu puede emitl '
+vibraciones subsónicas, eligiendo uno de los dos efectos posibles y
+Invocar un efecto o concentrarse para mantenerlo requiere un
+acción estándar.
+Desesperación: todo enemigo en una extensión de 30' central: Ñ
+en el desmodu sufre un penalizador de moral de -2 en sus tiro ñ
+de salvación, tiradas de ataque y daño de armas, pruebas de cara b
+terística y habilidad, durante tanto tiempo como el desmodu per A
+manezca concentrado y 1d4 asaltos más después que deje de he d
+cerlo. Una salvación de Voluntad con éxito (CD 16) niega este 4
+efecto sónico enajenador.
+Esperanza: todo aliado en una extensión de 30' centrada en el des
+modu recibe un bonificador de moral de +2 en sus tiros de salva SC
+ción, tiradas de ataque y daño de armas, y pruebas de caracteristio
+y habilidad, durante tanto tiempo como el desmodu permaneza j
+concentrado, y 1d4 asaltos más después de que deje de hacerb d
+Herida (Ex): la saliva del desmodu contiene un anticoagulan '
+te que hace que las heridas de mordisco infligidas por la criatun

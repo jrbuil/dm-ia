@@ -1,0 +1,68 @@
+criatura dentro del cono que falle una salvación de Fortaleza (CD
+13) quedará aturdida durante un asalto (este valor incorpora el bonificador racial +5 a la CD de la salvación).
+Vista ciega (Ex): los pulverizadores son ciegos, pero pueden maniobrar y combatir como las criaturas con vista, gracias a un sónar co:
+mo el de los murciélagos. Esta aptitud les permite distinguir criaturas
+y objetos a una distancia de hasta 40. Normalmente, un pulverizador
+no necesita hacer pruebas de Avistar o Escuchar para detectar criaturas dentro de este alcance. Un conjuro de silencio niega esta aptitud.
+MARTILLEADOR
+Los martilleadores poseen una tosca forma humana, y son máquinas bipedas de guerra, que fueron adaptadas de otro autómata
+diseñado para levantar cargas pesadas en la construcción. Uno de
+los brazos de la criatura termina en una enorme garra o tenaza, y
+la otra, en un martillo aún mas enorme,
+Combate
+Los martilleadores no han sido construidos para las florituras tácticas, pero aun así son oponentes temibles. En el campo de bata
+lla, sus amos simplemente señalan un enemigo a grupos de estos
+constructos y los dejan ir.
+El potente brazo martillo que da su nombre a los martilleado
+res es una buena pieza: pesado, sólido y mortal. El brazo tenaza se
+usa principalmente para levantar cosas. El constructo puede atacar con un solo brazo cada vez, y aunque puede dar golpetazos
+con ambos, suele preferir el brazo martillo para todos sus ataques.
+o AVISPADETFAS _
+Bestia mágica Menuda ¿
+Dados de golpe: 2410 (L1pg) ]
+Iniciativa: +4 1
+Velocidad: 10, VI 60 (perfecta) !
+desprevenido 13 y
+Ataques: aguijón +0 c/c ]
+Daño: aguijón 1d4-4 ]
+Ataques especiales: proyectil mágico l
+Cualidades especiales: visión en la oscuridad 60', visión en |
+penumbra, ver lo invisible
+Salvaciones: Fort +3, Ref +7, Vol +2 :
+Características: Fue 3, Des 19, Con 10, Int 2, Sab 15, Car 6 í
+Habilidades: Ayistar +6, Escuchar +6, Supervivencia +3
+Dotes: Alerta
+Terreno/Clima: terreno templado o cálido/ cualquiera
+Organización: enjambre (5-20)
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 3-4 DG (Menuda); 5-6 DG (Pequeña) :
+Las avispas de fase son insectos de 18 pulgadas de longitud, que
+pueden ver y atacar a las criaturas etéreas e invisibles (en el pr:
+mer caso, sin tener que cruzar la frontera entre planos). Rare
+mente suelen atacar a las criaturas que sean tres o Cuatro veces
+mayores que ellas, a menos que se les provoque. Como las avis
+pas corrientes, estas criaturas viven en enormes colonias. Cadí
+colonia construye un nido de unos 10' de diámetro, del “papel
+que sus miembros han fabricado a partir de madera, papel mast:
+cado y de su propia saliva. Debido a que este nido necesita uni
+gran cantidad de papel, muchos magos y bibliotecas ofrecen re
+compensas para que se destruyan los nidos cercanos de las avis
+pas de fase.
+Aunque no hablan, las avispas de fase utilizan un elaborado sis
+tema de señales para comunicarse dentro de sus colmenas, Su
+“lenguaje de signos” parece estar basado en un sistema de olores
+sutiles, posturas corporales y formas de vuelo,
+COMBATE
+Normalmente una avispa de fase sólo ataca para defenderse a si
+misma, o a su nido. Atacan a los intrusos en enjambre, disparan
+sus proyectiles mágicos y luego se lanzan con sus aguijones, hasta
+poder volver a utilizar los proyectiles.
+Proyectil Mágico (St): una avispa de fase puede producir un efec
+to que funciona como el de un conjuro de proyectil mágico (nivel
+de lanzador 3). Una vez que ha utilizado esta aptitud, debe espe:
+rar 1d4 asaltos antes de poder volver a urilizarla.
+Ver lo invisible (St): una avispa de fase puede producir un
+efecto como el de un conjuro ver lo invisible (nivel de lanzador 3)
+salvo que siempre está activo.

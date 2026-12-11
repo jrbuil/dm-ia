@@ -1,0 +1,121 @@
+Ataque completo: 2 garras +13 c/c (1d4+4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: aptitudes sortílegas, debilidad, imitación
+Cualidades especiales: RC 18, visión en la oscuridad hasta 60'
+Salvaciones: Fort +6, Ref +7, Vol +7
+¡Características: Fue 19, Des 12, Con 12, Int 13, Sab 13, Car 14
+Habilidades: Artesanía u Oficio (uno cualquiera) +7, Avistar +11,
+Concentración +7, Esconderse +9, Escuchar +11; Nadar +12
+Dotes: Alerta, Conjurar en combate, Gran fortaleza, Lucha a ciegas
+Entorno: marjales templados
+¡Organización: solitaria o tríada (3 sagas de cualquier clase más 1-8
+ogros y 1-4 gigantes malignos)
+Valor de desafío: 5
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+¿Avance: según clase de personaje
+¡Ajuste de nivel: —
+¿Esta criatura tiene el aspecto de una mujer humana muy vieja. Tiene la
+tez verde pálida, con un cabello oscuro y enredado, que parece casi una
+parra retorcida.
+La saga cetrina se encuentra en pantanos desolados y bosques oscuros.
+Una saga cetrina mide y pesa aproximadamente lo mismo que una
+mujer humana.
+Combate
+¡La saga cetrina prefiere atacar desde un lugar oculto, normalmente
+¡después de distraer a sus enemigos. Utiliza a menudo su visión en la
+¡oscuridad, que le proporciona ventaja cuando ataca durante las noches
+sin luna.
+Aptitudes sortílegas: a voluntad: disfrazarse, don de lenguas, invisi-
+'bilidad, luces danzantes, pasar sin dejar rastro, respiración acuática y sonido
+fantasma (CD 12). Estas aptitudes son como los conjuros lanzados por
+un lanzador de 92 nivel. La CD de la salvación utiliza el bonificador de
+Carisma.
+Debilidad (Sb): una saga cetrina puede debilitar a un enemigo
+realizando un ataque de toque especial. El oponente afectado debe
+tener éxito en una salvación de Fortaleza (CD 16) o sufrirá un daño de
+2d4 puntos de Fuerza. La CD de la salvación utiliza el bonificador de
+Carisma.
+Imitación (Ex): una saga cetrina puede imitar los sonidos de casi
+cualquier animal presente en las proximidades de su guarida.
+Habilidades: una saga cetrina posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o
+evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar,
+incluso si está distraída o en peligro. Puede utilizar la acción de correr
+mientras esté nadando, siempre que lo haga en línea recta.
+SAGA MARINA
+Humanoide monstruoso Mediano (Acuático)
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas), Nd 40'
+CA: 14 (+1 Des, +3 natural), toque 11, desprevenida 13
+Ataque base/Presa: +3/+7
+Ataque: garra +7 c/c (1d4+4)
+Ataque completo: 2 garras +7 c/c (1d4+4)
+Espacio/Alcance: 5'/5'
+¡Ataques especiales: apariencia horrenda, mal de ojo
+Cualidades especiales: anfibio, RC 14
+¡Salvaciones: Fort +2, Ref +4, Vol +4
+Características: Fue 19, Des 12, Con 12, Int 10, Sab 13, Car 14
+Habilidades: Artesanía u Oficio (uno cualquiera) +3, Avistar +6,
+Esconderse +4, Escuchar +6, Nadar +12
+Dotes: Alerta, Dureza
+Entorno: acuático templado
+Organización: solitaria o tríada (3 sagas de cualquier clase más 1-8
+ogros y 1-4 gigantes malignos)
+Valor de desafío: +
+Tesoro: estándar
+Alineamiento: caótico maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: —
+Esta criatura parece una mujer humana vieja. Su carne es pálida y amarilla, y está cubierta de verrugas y llagas supurantes. Su pelo, largo y sucio,
+se parece a las algas podridas.
+La saga marina, posiblemente la más espantosa de todas, se encuentra
+en el agua de los mares o en lagos cubiertos de maleza.
+Una saga marina mide y pesa aproximadamente lo mismo que una
+mujer humana.
+Combate
+La saga marina no es discreta, y prefiere lanzarse directamente al
+combate. Suele permanecer escondida hasta que pueda afectar con su
+apariencia horrenda a tantos enemigos como sea posible.
+Anfibio (Ex): aunque las sagas marinas son acuáticas, pueden
+sobrevivir de forma indefinida en tierra.
+Apariencia horrenda (Sb): el aspecto de la saga marina es tan
+repugnante, que todo el que fije su atención en ella (excepto otra
+saga) debe tener éxito en una salvación de Fortaleza (CD 13) o quedará
+debilitado al instante, sufriendo un daño de 2d6 puntos de Fuerza.
+Esto no puede reducir la Fuerza a un valor negativo, pero todo el que
+yea su puntuación reducida a O se encontrará indefenso. Las criaturas
+que tengan éxito en la salvación no volverán a ser afectadas durante
+24 horas por la apariencia horrenda de esa misma saga. La CD de la
+salvación utiliza el bonificador de Carisma.
+Mal de ojo (Sb): tres veces al día, una saga marina puede lanzar
+su horrible mirada sobre una única criatura que se encuentre a 30' o
+menos. La víctima deberá tener éxito en una salvación de Fortaleza
+(CD 13) o quedará atontada durante tres días, aunque un conjuro de
+quitar maldición o disipar el mal puede restablecer la cordura en menos
+tiempo. Adicionalmente, una criatura afectada deberá tener éxito en
+una salvación de Fortaleza (CD 13) o morirá del susto. Las criaturas
+inmunes a los efectos de miedo no se ven afectadas por la aptitud de
+mal de ojo de una saga marina. La CD de la salvación utiliza el bonificador de Carisma.
+Habilidades: una saga marina posee un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o
+evitar un peligro. Siempre puede elegir 10 en una prueba de Nadar,
+incluso si está distraída o en peligro. Puede utilizar la acción de correr
+mientras esté nadando, siempre que lo haga en línea recta.
+TRÍADA DE SAGAS
+De vez en cuando, tres sagas se reúnen en una tríada. Normalmente,
+este grupo horrible incluye a una saga de cada tipo, aunque no siempre
+es así,
+Combate
+Las sagas que forman una tríada confían en el engaño y en sus aptitudes mágicas potenciadas durante el combate.
+Existe un 80% de probabilidades de que una tríada de sagas esté
+guardada por 1d8 ogros y 1d4 gigantes malignos que cumplan sus
+órdenes. A menudo, estos esbirros están disfrazados con un conjuro de
+velo para hacerlos parecer menos hostiles y son enviados por delante
+como espías. Muchas veces (el 60%), tales esbirros portan unas piedras
+mágicas conocidas como ojos de saga (consulta más adelante).
+Aptitudes sortílegas: 3 al día: controlar el clima, espejismo arcano,
+jaula de fuerza, lanzar maldición (CD 17), mensaje onírico, mente en blanco,
+polimorfar, reanimar a los muertos, velo (CD 19) y visión. Estas aptitudes
+son como los conjuros lanzados por un lanzador de 9; nivel. Para

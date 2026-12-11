@@ -1,0 +1,117 @@
+RATA TERRIBLE
+Animal Pequeño
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +3
+Velocidad: 40' (8 casillas), Tr 20'
+CA: 15 (+1 tamaño, +3 Des, +1 natural), toque 14, desprevenida 12
+¡Ataque base/Presa: +0/-4
+¡Ataque: mordisco +4 c/c (1d4 más enfermedad)
+¡Ataque completo: mordisco +4 c/c (1d4 más enfermedad)
+¿Espacio/Alcance: 5'/5'
+¡Ataques especiales: enfermedad
+¡Cualidades especiales: olfato, visión en la penumbra
+¡Salvaciones: Fort +3, Ref +5, Vol +3
+Características: Fue 10, Des 17, Con 12, Int 1, Sab 12, Car 4
+Habilidades: Avistar +4, Esconderse +8, Moverse sigilosamente +4, Nd
+¿Dotes: Alerta, Sutileza con las armas?
+torno: cualquiera
+¡Organización: solitaria o manada (11-20)
+¡Valor de desafío: 1/3
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 2-3 DG (Pequeña); 4-6 DG (Grande)
+Ajuste de nivel: —
+¿Esta rata enorme parece más grande y más cruel que la mayoría de los perros.
+E una piel áspera y erizada, ojos malignos, y una larga cola pelada.
+¡Las ratas terribles son animales carroñeros omnívoros, pero atacarán para
+¡defender sus nidos y territorio.
+| Unamtaterrible puede crecer hasta alcanzar los 4 de largo y pesar más de 501b.
+Combate
+¡Las manadas de ratas terribles atacan temerariamente, mordiendo y mas-
+¿cando con sus afilados incisivos.
+Enfermedad (Ex): fiebre de la mugre; mordisco, salvación Fortaleza
+(CD 11) periodo de incubación 1d3 días; daño: 1d3 Destreza y 1d3 Constitución. La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: las ratas terribles poseen un bonificador racial de +8.a las
+pruebas de Nadar.
+Una rata terrible posee un bonificador racial de +8 a las pruebas de Trepar y
+siempre puede elegir 10 en tales pruebas, incluso si está apresurada o amenazada. Utilizan su modificador de Destreza en las pruebas de Nadar y Trepar.
+SIMIO TERRIBLE
+Animal Grande
+Dados de golpe: 5d8+13 (35 pg)
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Tr 15'
+CA: 15 (4 tamaño, +2 Des, +4 natural), toque 11, desprevenido 13
+¡Ataque base/Presa: +3/+13
+Ataque: garra +8 c/c (1d6+6)
+Ataque completo: 2 garras +8 c/c (1d6+6) y mordisco +3 c/c (1d6+3)
+Espacio/Alcance: 10'/10'
+Ataques especiales: rasgadura 2d6+9
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref +6, Vol +5
+Características: Fue 22, Des 15, Con 14, Int 2, Sab 12, Car 7
+Habilidades: Avistar +6, Escuchar +5, Moverse sigilosamente +4, Trepar +14
+¿Dotes: Alerta, Dureza
+¿Entorno: bosques cálidos
+¡Organización: solitario o compañía (5-8)
+Valor de desafío: 3
+Tesoro: ninguno
+¡Alineamiento: neutral (siempre)
+Ayance: 6-15 DG (Grande)
+Ajuste de nivel: —
+Este simio grande y fiero tiene casi el tamaño de un ogro, pero es incluso más musculoso. Tiene un torso amplio y poderoso, está cubierto de un pelaje negro y posee
+largos brazos y un ancho hocico. Parece estar bien dotado de garras y dientes.
+Los simios terribles son territoriales y atacan a cualquier cosa que vean.
+Miden unos 9 de alto y pesan entre 800 y 1.200 1b.
+Combate
+El simio terrible ataca a todo lo que entra en su territorio, incluso a otros
+de su especie. Si la armadura del oponente detuviera los ataques del simio
+terrible, la criatura intentaría apresarlo y sujetarlo, utilizando su ataque de
+rasgadura cuando lo hubiera tumbado.
+Rasgadura (Ex): un simio terrible que acierte con ambos ataques de
+garra se pega al cuerpo de su oponente y le desgarra la carne. Este ataque
+inflige automáticamente 2d6+9 puntos de daño adicionales.
+Habilidades: un simio terrible posee un bonificador racial +8 a las
+pruebas de Trepar y siempre puede elegir 10 en tales pruebas, incluso si
+está apresurado o amenazado.
+TEJON TERRIBLE
+Animal Mediano
+Dados de golpe: 3d8+15 (28 pg)
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Ec 10'
+CA: 16 (+3 Des, +3 natural), toque 1, desprevenido 13
+Ataque base/Presa: +2/+4
+Ataque: garra 44 c/c (1d4+2)
+Ataque completo: 2 garras +4 c/c (1d4+2) y mordisco —1 c/c (1d6+1)
+Espacio/Alcance: 5'/5'
+Ataques especiales: furia
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +7, Ref +6, Vol +4
+Características: Fue 14, Des 17, Con 19, Int 2, Sab 12, Car 10
+Habilidades: Avistar +6, Escuchar +6
+Dotes: Alerta, Dureza, Rastrear*
+Entorno: bosques templados
+Organización: solitario o familia (2-5)
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 4-9 DG (Grande)
+Ajuste de nivel: —
+Esta criatura rechoncha y musculosa está cubierta de un pelaje espeso y erizado.
+Sus patas gruesas terminan en pies armados con garras, y su morro puntiagudo
+contiene una boca llena de dientes afilados.
+Estas criaturas violentas no toleran intrusión alguna. No pueden excavar en
+la roca sólida, pero pueden atravesar cualquier material que sea más blando.
+Habitualmente, cuando excava, un tejón terrible deja detrás de él un túnel
+utilizable de 5' de diámetro salvo que el material a través del que se mueva
+no sea muy firme,
+El tejón terrible alcanza entre 5 y 7 de longitud, y puede llegara pesar 500 1b.
+Combate
+El tejón terrible ataca con sus afilados dientes y garras.
+Furia (Ex): el tejón terrible que sufre daño en combate entra en una furia
+bersérker en el siguiente asalto, arañando y mordiendo como un loco hasta que
+él o su oponente estén muertos. El animal adquiere +4 a Fuerza, +4 a Constitución y 2 ala CA. La criatura no puede poner fin a su furia voluntariamente.
+TIBURON TERRIBLE
+Animal Enorme (acuático)
+Iniciativa: +2
+Velocidad: Nadar 60' (12 casillas)
+CA: 17 (1 tamaño, +2 Des, +7 natural), toque 10, desprevenido 15

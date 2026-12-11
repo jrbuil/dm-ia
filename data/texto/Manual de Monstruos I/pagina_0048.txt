@@ -1,0 +1,120 @@
+Rayos oculares (Sb): cada uno de los 10 rayos lanzados
+por los ojos pequeños de un contemplador se parece a un
+conjuro lanzado por un lanzador de 132 nivel. Cada rayo
+tieneun alcance de 150' y una CD de salvación de _—
+17.1a CD de la salvación utiliza el bonificador 4 e
+de Carisma. Los 10 rayos incluyen: - »
+— Dedo de la muerte: la víctima debe tener
+¡éxito en una salvación de Fortaleza o sufrirá un
+"efecto equivalente al de este conjuro. Si tiene
+¿éxito en el TS, sufrirá 3d6+13 puntos de daño.
+'Loscontempladores utilizan este rayo para eli-
+.minarcon rapidez a los enemigos peligrosos.
+— De la carne a la piedra: la víctima debe
+tener éxito en una salvación de Fortaleza
+o sufrirá un efecto equivalente al de este
+conjuro. A los contempladores les gusta
+¿dirigir este rayo a los lanzadores de conjuros — 1 A
+¡enemigos. También lo utilizan sobre todacria- 4
+¿fura cuya apariencia encuentren interesante Y Y
+¡(después de la lucha, se llevan la estatua a su
+guarida como elemento decorativo).
+— Desintegrar: la víctima debe tener éxito en
+unasalvación de Fortaleza o sufrirá un efecto equivalente al de este conjuro. A los contempladores les
+gusta utilizarlo sobre todo enemigo al que consideren
+«una verdadera amenaza. Couatl
+| — Dormir: funciona como el conjuro, excepto en
+¡que el rayo afecta a una criatura con cualquier cantidad DN
+¡de DG. Para resistirse, la víctima debe tener éxito en una salvación A22>
+¡de Voluntad. Alos contempladores les gusta utilizar este rayo contra
+¡combatientes y otras criaturas físicamente fuertes. Saben que sus enemigos
+' pueden despertar rápidamente a los que duermen, pero también saben que
+¿hacerlo les llevará tiempo, retrasando un contraataque efectivo.
+— Hechizar monstruo: el objetivo debe tener éxito en una salvación de Voluntidosuftirá un efecto equivalente al de este conjuro. Los contempladores utilizan
+este rayo para confundir a sus oponentes, por lo general suelen emplearlo al
+principio de un combate. Normalmente, estas criaturas ordenan a las víctimas
+hechizadas que o bien contengan a un camarada o bien se mantengan al margen.
+— Hechizar persona: la víctima debe tener éxito en una salvación de
+Voluntad o sufrirá un efecto equivalente al de este conjuro. Los contempladores utilizan este rayo de la misma forma que el de hechizar monstruo.
+— Infligir heridas moderadas: Funciona como el conjuro, infligiendo
+2d8+10 puntos de daño (Voluntad reduce a la mitad).
+— Miedo: funciona como el conjuro, excepto en que afecta a una criatura. La víctima debe tener éxito en una salvación de Voluntad o sufrirá
+un efecto equivalente al de este sortilegio. A los contempladores les gusta
+utilizarlo contra combatientes y otras criaturas poderosas al principio de la
+batalla, para así romper la oposición.
+' —Ralentizar: funciona como el conjuro, excepto en que afecta a una criatura.
+'Lavíctima debe tener éxito en una salvación de Voluntad para negar el efecto. Los
+.contempladores utilizan a menudo este rayo contra la misma criatura afectada por
+sustayos de desintegrar, de la carne a la piedra o dedo de la muerte. Sino de los rayos
+anteriores falla al eliminar al enemigo, éste podría, al menos, obstaculizarlo.
+— Telecinesia: el contemplador puede mover objetos o criaturas que
+pesen hasta 325 1b. (igual que el conjuro del mismo nombre). Las criaturas
+pueden resistirse con una salvación de Voluntad.
+lasociedad de los contempladores
+Los contempladores son detestables, agresivos y avariciosos, y atacan o
+«dominan a otras criaturas siempre que tienen oportunidad de salir impunes.
+'Exhiben una intolerancia xenófoba, odiando a todas las criaturas que no son
+'como.ellos. El tipo de cuerpo básico comprende una gran variedad de subes-
+'pecies de contempladores. Algunos están cubiertos con láminas superpuestas
+de quitina; otros tienen pieles lisas o tentóculos con forma de serpiente;
+también los hay con articulaciones de crustáceo. Pero incluso una diferencia
+tan pequeña como el color de la piel o el tamaño del ojo central puede hacer
+que dos grupos de contempladores se conviertan en enemigos jurados. Todos
+los contempladores proclaman que su propia forma
+es el “verdadero ideal del contemplador”, y que los
+demás no son sino copias desagradables que sólo
+sirven para ser eliminadas.
+Por regla general, los contempladores
+crean sus guaridas subterráneas ellos mismos
+== empleando sus rayos de desintegrar. En su
+%. arquitectura destaca lo vertical, y una guarida tiene normalmente una serie de tubos
+paralelos, con las habitaciones apiladas
+unas encima de otras. Prefieren lugares
+inaccesibles, que los enemigos atados al
+suelo solamente puedan alcanzar con
+dificultad.
+Ajeno Grande (nativo)
+Dados de golpe: 9d8+18 (58 pg)
+Iniciativa: +7
+Velocidad; 20' (4 casillas), VÍ 60' (buena)
+CA: 21 (1 tamaño, +3 Des, +9 natural), toque
+12, desprevenido 18
+Ataque base/Presa: +9/+17
+(¿Res Ataque: mordisco +12 c/c (1d3+6 más veneno)
+Ataque completo: mordisco +12 c/c (1d3+6 más
+veneno)
+Espacio/Alcance: 10'/5'
+Ataques especiales: agarrón mejorado, conjuros,
+constreñir 2d8+6, poderes psiónicos, veneno
+Cualidades especiales: excursión etérea, telepatía hasta 90, visión en
+la oscuridad hasta 60'
+Salvaciones: Fort +8, Ref +9, Vol +10
+Características: Fue 18, Des 16, Con 14, Int 17, Sab 19, Car 17
+Habilidades: Averiguar intenciones +16, Avistar +16, Buscar +15,
+Concentración +14, Conocimiento de conjuros +15 (+17 a descifrar
+pergaminos), Diplomacia +17, Escuchar +16, Piruetas +15, Saber (dos
+cualesquiera) +8, Saltar +0, Supervivencia +4 (+6 a seguir rastros),
+Usar objeto mágico +15 (+17 para pergaminos)
+Dotes: Abstención de materiales”, Esquiva, Elotar, Iniciativa mejorada,
+Potenciar conjuro
+Entorno: bosques cálidos
+Organización: solitario, pareja o escuadrilla (3-6)
+Valor de desafío: 10
+Tesoro: estándar
+Alineamiento: legal bueno (siempre)
+Avance: 10-13 DG (Grande); 14-27 DG (Enorme)
+Ajuste de nivel: +7
+Esta gran serpiente con alas emplumadas de los colores del arco iris parece confiada, poderosa y completamente consciente de todo lo que hay a su alrededor.
+El couatl es legendario por su belleza absoluta, vastos poderes mágicos
+e inquebrantable virtud. Su inteligencia y bondad han hecho de él un
+objeto de reverencia en las regiones en que habita.
+Mide unos 12' de largo, con una envergadura de alas de unos 15, y pesa
+aproximadamente unas 1.800 lb.
+Los couatl hablan común, dracónico y celestial, y también tienen el
+poder de la telepatía (consulta más abajo).
+COMBATE
+El couatl ataca sin provocación en contadas ocasiones, aunque siempre
+se lanza contra los malhechores a los que coge in fraganti, utilizando su
+aptitud de detectar pensamientos en cualquier criatura que levante sus sospechas. Debido a su gran inteligencia, suele lanzar conjuros a distancia
+antes de acercarse. Cuando se vea involucrado más de un couatl, el grupo
+discutirá la estrategia antes de la batalla.

@@ -1,0 +1,102 @@
+Resultado
+16-22 Puerta de hierro (hasta de 10' de ancho y 10' de alto y atrancada
+por uno de los lados; una vez puesta derecha se fija y crea 4
+bisagras por sí misma) +
++ 31-44 Escalera de mano de madera (24' de longitud) y
+45-51 Mula (con alforjas) ¿
+, 52-59 Pozo abierto (10' cúbicos)
+¡60-68  Poción de curar heridas graves. —-
++ 69-75 Bote de remos (12' de longitud)
+76-83 Rollo de pergamino.menor con.un conjuro determinado
+aleatoriamente a
+84-90 Un par de perros de guerra (considéralos perros de monta)
+91-96. Ventana (2' por 4! y de hasta 2' de fondo)
++ 97-100 Arijete portátil
+¡Se permiten múltiples objetos de la misma clase. Una vez despegados, ll
+¡objetos no pueden ser reemplazados.
+Transmutación moderada. NL 9. Fabricar objeto maravilloso, elaborar. |.
+Precio 7.000 po. Peso 1 lb.
+Túnica del archimago: esta prenda de aspecto normal puede ser
+blanca (un resultado de 01-45 en un d%, alineamiento bueno), gris (46-75,
+ni de alineamiento bueno ni de alineamiento maligno) o negra (76-100,
+alineamiento maligno). Su portador, si es un lanzador de conjuros arcanos, consigue los poderes siguientes: y
+|+ Bonificador de armadura de+5alaCA.
+le RCAS.
+|. Bonificador de resistencia de +4 atodos la TÉ a
+|» Bonificador de mejora +2 a las pruebas de nivel de lanzador realizadas
+| para superar una RC. ==
+_-Si una túnica blanca es portada por un persanajesmligna, inmediata-
+¡mente obtiene 3 niveles negativos. Lo mismo se aplica cuando una túnica negra es portada por un personaje bueno. Un personaje bueno o maligno que se ponga una túnica gris, o un personaje neutral que porte una
+túnica blanca.o negra, obtiene 2 niveles negativos. Aunque estos.niveles .
+negativos nunca producen una pérdida real de nivel, permanecen duran-4¿
+te todo el tiempo que se lleve la prenda y no pueden ser evitados.de nin- |
+guna manera (incluyendo conjuros de restablecimiento). pa:
+Varía, fuerte. NL 14. Fabricar objeto maravilloso, campo antimagia,.ax-4
+madura de mago o escudo de la fe, el creador debe de ser del mismo alinea- .
+miento que la túnica. Precio 75.000.po. Peso 1 lb.
+Umbral cúbico: este objeto está fabricado en cornalina. Cada una de
+las seis.caras del cubo está asociada aun plano, uno de los cuales es el plano Material. El personaje que cree el objeto debe escoger a qué planos están asociadas las otras cinco caras del cubo, Si un cubo de este tipo es en-
+,¿contrado en un tesoro, el DM puede determinar a su gusto qué planos
+son accesibles a través del mismo.
+¡Si se presiona una vez una cara del send cúbico, se abre un umbral al
+Lplano asociado con ese lado. Existe una probabilidad de un 10% por minuto de que un ajeno de ese plano (determinado aleatoriamente) se introduzca a través de él buscando comida, diversión o problemas. Presionar esa cara por segunda vez hace que se cierre el umbral. Es imposible
+abrir más de un umbral al mismo tiempo.
+Si se presiona una cara dos veces.en rápida sucesión, el personaje que
+lo haga es transportado aun punto aleatorio del otro plano, junto con todas las criaturas situadas en un radio de S' (los otros pueden evitar ese destino teniendo éxito en un TS de Voluntad a CD 23)...
+Conjuración fuerte, NL13. Fabricar objeto maravilloso, Weapon
+Ungiiento de eternidad: cuando se. aplica sobre cualquier materia
+que alguna vez estuviera viva (cuero, hojas, papel, madera, carne muerta
+ly.cosas por el estilo), permite a la sustancia soportar el paso del tiempo.
+¡Cada año de tiempo real afecta a la sustancia como si sólo hubiera pasado :
+un día. El objeto impregnado tiene un bonificador +1 de resistencia a to-|
+dos sus TS. El ungitento nunca desaparece, aunque puede ser quitado má. |
+gicamente (disipando su efecto, por ejemplo). Un frasco contiene sufi-,
+ciente material para cubrir ocho objetos de tamaño Mediano o menor. |
+Unobjeto Grande cuenta como dos Medianos, y uno Enorme como dos,
+Grandes. 3 |
+¿ Transmutación débil. NL 3, Fabricar objeto maravilloso. Precio 150-po.
+|. Ungiiento de resbalamiento: esta sustancia proporciona un bonifi-
+¡¿cador de capacidad +20 a todas las pruebas de Escapismo, lo que significa
+que es casi imposible hacer una presa a este personaje, atarlo.o encadenarlo. Además, obstáculos como las redes y telarañas (mágicas o no) no,
+¿afectan a un individuo untado. Las cuerdas mágicas o.similares no pue-,
+| den nada contra este ungilento. Si es derramado sobre un suelo o escalones, el derramamiento debería ser tratado como un conjuro de grasa de
+larga duración. Hacen falta 8 horas para que desaparezca de manera normal, o puede ser limpiado con una solución de alcohol (incluso vino)...
+El ungiiento de resbalamiento es necesario para recubrir la parte interior;
+de un contenedor que pueda contener el pegamento soberano.
+¡-—Conjuración débil. NL 6. Fabricar objeto maravilloso, grasa. Precio
+,——Ungúento pétreo: este extraño bálsamo tiene dos usos. Si se aplica 1,
+Loz. de este producto a la carne de una criatura petrificada, la retorna a su
+estado original (como el conjuro de la piedra a la carne). Si 1 0z. de este producto es aplicada a la carne de una criatura no petrificada, protege ala,
+criatura de la misma manera que un conjuro de piel pétrea,
+Transmutación y abjuración fuerte. NL 13. Fabricar objeto maravilloso, de la piedra.a la carne, piel pétrea. Precio 4,000 po por oz.
+Vaina de bordes afilados: esta vaina está confeccionada en piel curada y plata fina, y puede encogerse o alargarse para acomodar cualquier cu- |
+¿chillo, daga, espada o. arma similar hasta del tamaño de un espadón. Has-/
+ta 3 veces por día, a una orden, la vaina lanza afiladura sobre cualquier |
+hoja colocada en ella, !
+Transmutación débil, NL 5. Fabricar objeto maravilloso, afiladura. Pre- ,
+Vela de invocación: cadauno de estos cirios especiales está dedicado |
+a uno de los nueve alineamientos. Sólo con encender la vela se genera un
+aura favorable para el individuo que lo hace, siempre que el alineamiento
+de la vela y del personaje coincidan. Los personajes del mismo alineamiento que la vela encendida reciben un bonificador +2 de moral a sus tiradas de ataque, TS y pruebas de habilidades mientras estén a menos de
+30' de la vela. SA
+Un clérigo cuyo alineamiento coincida.con el de la vela funciona como
+si fuera de 2 niveles más alos efectos de determinar los conjuros que tiene
+por día si enciende la vela durante o justamente antes de su momento de
+preparación de conjuros. Puede incluso lanzar conjuros que normalmente serían inalcanzables para él, como si fuera de ese nivel más alto, pero sólo durante el tiempo que la vela continúe ardiendo. A excepción de casos
+especiales (consulta más adelante), la vela arde durante 4 horas.
+Además, la quema de la vela también permite al dueño lanzar un conjuro de umbral, con la única condición de que el demandado sea del mismo alineamiento que la vela, pero ésta se consume inmediatamente en
+ese acto. Es posible apagar la vela simplemente soplando, por lo que los
+usuarios a menudo la sitúan dentro de una linterna para protegerla de las
+corrientes de aire y fenómenos parecidos. Hacerlo no interfiere con sus
+propiedades mágicas.
+Conjuración fuerte. NL17. Fabricar objeto maravilloso, umbral, el creador debe ser del mismo alineamiento que la vela creada. Precio 8.400 po.
+Vela de la verdad: al quemarse, esta vela larga y blanca invoca un con- |
+juro de zona de verdad (Vol CD 13 niega) en un radio de 5' centrados en la |
+vela. La zona dura 1 hora, mientras la vela arde. Si la vela se apaga antes de
+este tiempo, el efecto.es cancelado y la vela se estropea, a ld
++ Encantamiento débil. NL 3. Fabricar objeto maravilloso, zona de ver-!
+Vestidura de los druidas: esta prenda ligera se lleva sobre las ropas |
+¿normales o la armadura. La mayoría de estas vestiduras son de color ver-
+¡de,.con bordados que simulan motivos vegetales o animales. Cuando es
+¡llevada por un personaje con la aptitud de forma salvaje, el personaje
+puede utilizar esa aptitud una vez adicional cada día.

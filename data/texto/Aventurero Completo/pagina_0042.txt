@@ -1,0 +1,89 @@
+pruebas de Tasación o Artesanía relacionadas con objetos de
+piedra o metal.
+*Los enanos tienen un bonificador racial de +2 a los TS
+contra conjuros y efectos sortílegos.
+Reducir (St): Morzul puede utilizar reducir persona sobre
+sí mismo tres veces al día a 3." nivel de lanzador.
+Posesiones: camisote de mallas de mithril +2, anillo de protección
++1, espada corta +1, ballesta ligera de gran calidad, 25 virotes
++1, 10 virotes de plata, 10 virotes de hierro frío, guanteletes de
+destreza +2, morral práctico de Heward, 4 pociones de curar heridas ligeras, rollo de 50' de cuerda de seda, garfio de escalada,
+herramientas de ladrón de gran calidad.
+INFILTRADOR DE LA
+CANCION NOCTURNA (Icn)
+Experto en allanar zonas “seguras”, un infiltrador de la canción nocturna es el perfecto ladrón y espía. Ya esté allí para
+robar oro, información, joyas o secretos, un infiltrador del
+Gremio de la canción nocturna (ver pág. 167) está entrenado
+para llevar a cabo su trabajo de manera rápida y eficiente. Para
+ello, practica extensivamente con cerraduras y trampas, concentrándose en hacer su trabajo bajo presión y en condiciones
+desfavorables. Por ejemplo, se prepara de modo extensivo en
+escalada, ya que a menudo debe trepar muros y alcanzar ventanas altas. Tiene poco tiempo para dedicar al entrenamiento de
+combate y deja esos asuntos a sus compañeros, los ejecutores
+dela canción nocturna (consulta la clase de prestigio descrita
+previamente en este mismo libro, pág. 34
+Los pícaros son los que con más frecuencia y facilidad
+se convierten en infiltradores de la canción nocturna. Asimismo, los bardos, los exploradores urbanos y los guerreros
+inteligentes pueden ser también buenos miembros de la clase.
+Más raros, aunque igualmente posibles, son los infiltradores
+que utilizan conjuros para entrar y salir de los sitios. ¡Pobres
+de aquellos que deseen proteger sus objetos de valor de un
+miembro del Gremio de la canción nocturna que puede
+volverse invisible, atravesar muros o teleportarse!
+Los miembros de este gremio raramente trabajan en
+solitario. Por lo general, operan en equipos, a menudo en
+parejas formadas por un infiltrador y un ejecutor de la canción nocturna (Para un PJ de esta clase, el otro miembro del
+equipo puede ser un aliado aventurero). Cuando forma parte
+de un equipo, un infiltrador funciona mejor como explorador
+avanzado e indicador, en tanto los otros miembros del equipo
+se encargan de las amenazas de las que él no puede ocuparse
+(guardias, por lo común).
+Adaptación: como sus compañeros los ejecutores, los
+infiltradores de la canción nocturna pueden utilizarse con
+facilidad para representara un grupo diferente. Puesto que sus
+miembros son especialmente efectivos en grupos pequeños,
+esta clase de prestigio es una elección excelente para cualquier
+organización que pudiera formar equipos de élite. Con sencillos cambios en su estilo, podría hacer las veces de grupos
+de mercenarios, organizaciones de información (privadas o
+gubernamentales) o grupos criminales.
+Dado de golpe: d6.
+PRERREQUISITOS
+Para poder convertirse en infiltrador de la canción nocturna,
+un personaje ha de reunir las siguientes características:
+Habilidades: Abrir cerraduras 5 rangos, Buscar 5 rangos,
+Inutilizar mecanismo 5 rangos, Trepar 10 rangos.
+Dotes: Alerta.
+Especial: rasgo de clase evasión.
+Especial: el personaje debe pasar por un entrenamiento
+intensivo y pruebas con el Gremio de la canción nocturna
+antes de poder adquirir las aptitudes de la clase.
+HABILIDADES DE CLASE
+Las habilidades de clase del infiltrador de la canción nocturna
+(y la característica clave de cada una) son Abrir cerraduras
+(Des), Artesanía (Int), Avistar (Sab), Buscar (Int), Desciftar
+escritura (Int) Diplomacia (Car), Disfrazarse (Car), Engañar
+(Car), Equilibrio (Des), Escapismo (Des), Esconderse (Des),
+Escuchar (Sab), Falsificar (Eno), Inutilizar mecanismo (Int)
+Juego de manos (Des), Montar (Des), Moverse sigilosamente
+(Des), Nadar (Fue), Oficio (Sab), Piruetas (Des), Reunirinformación (Car), Saltar (Fue), Tasación (Ing), Trepar (Fue), Usar
+objeto mágico (Car) y Uso de cuerdas (Des).
+Puntos de habilidad en cada nivel: 8 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio infiltrador
+de la canción nocturna:
+Competencia con armas y armaduras: los infiltradores
+de la canción nocturna no adquieren ninguna competencia
+con armas ni armaduras.
+Encontrar trampas (Ex): un infiltrador de la canción
+nocturna puede encontrar, desarmaro desactivar trampas con
+una CD de 20 o superior. Puede utilizar la habilidad de Buscar
+para localizar trampas mágicas y la de Inutilizar mecanismo
+para desactivarlas (CD de 25 + el nivel del conjuro utilizado
+para crearlas). Sisu resultado en Inutilizar mecanismo supera
+en 10 0 más la CD de la trampa, descubre cómo desactivarla
+sin tener que dispararla o desarmarla.
+Sentido de las trampas en equipo (Ex): un infiltradorde
+la canción nocturna posee un sentido intuitivo que le alerta
+del peligro de trampas, lo que le proporciona un bonificador
+de +1 a las salvaciones de Reflejos realizadas para evitarlas y
+uno de esquiva de +1 a la CA contra los ataques realizados

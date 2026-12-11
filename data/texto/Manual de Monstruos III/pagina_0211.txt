@@ -1,0 +1,110 @@
+ciativa en lugar del modificador de Destreza. La criatura falla la todos
+sus salvaciones de Reflejos y pruebas de Destreza.
+Constitución: toda criatura viva posee al menos 1 punto en Constitución.
+Una criatura sin puntuación en Constitución carece de cuerpo
+(por ejemplo, un espectro) o de metabolismo (un gólem). Esinmune
+a todo efecto que requiera una salvación de Fortaleza, a no ser que
+éste funcione en los objetos o sea inofensivo. Por ejemplo, un zombi
+no resultará afectado por ningún tipo de veneno, pero si puede
+serlo por el conjuro desintegrar. La criatura también será inmune al
+daño de característica y las consunciones de característica y energía;
+además, fallará de forma automática sus pruebas de Constitución.
+Inteligencia: toda criatura que pueda pensar, aprender o recordar
+tendrá, como mínimo, 1 punto en Inteligencia.
+Una criatura sin puntuación en Inteligencia se considerará descerebrada, un autómata que se dejará guiar por sus instintos básicos
+O por instrucciones programadas. Será inmune a todos los efectos
+enajenadores (compulsiones, fantasmagorías, hechizos, pautas y
+efectos de moral) y falla automáticamente todos sus pruebas de
+Inteligencia.
+Las criaturas descerebradas no adquieren dotes o habilidades,
+aunque pueden poseer dotes adicionales o bonificadores raciales a
+las habilidades.
+Sabiduría: toda criatura capaz de percibir su entorno de algún
+modo tendrá, como mínimo, 1 punto en Sabiduría.
+Cualquier cosa que carezca de Sabiduría será un objeto, no una
+criatura. Todo aquello que carezca de puntuación en Sabiduría
+también carecerá de puntuación en Carisma, y viceversa.
+Carisma: toda criatura capaz de distinguir entre sí y las cosas que
+no son ella misma tendrá, como mínimo, 1 punto en Carisma.
+Cualquier cosa que carezca de Carisma será un objeto, no una criatura. Todo aquello que carezca de puntuación en Carisma también
+carecerá de puntuación en Sabiduría, y viceversa.
+Cambiar de forma (Sb): una criatura con esta aptitud especial tiene
+la capacidad de asumir la apariencia de una criatura específica o tipo de
+criatura (por lo general un humanoide), pero conserva la mayoría de sus
+propias cualidades físicas. Una criatura no puede cambiar a una forma
+que sea más de una categoría de tamaño mayor o menor que su forma original. Cambiar de forma produce los cambios siguientes en la criatura.
+— La criatura mantiene el tipo y subtipo de su forma original.
+Obtiene el tamaño de la nueva criatura.
+— Pierde las armas naturales, modalidades de movimiento y
+ataques especiales extraordinarios de su forma original.
+— Obtiene las armas naturales, modalidades de movimiento y
+ataques especiales extraordinarios de su nueva forma.
+— La criatura conserva todos los demás ataques y cualidades
+especiales de su forma original (excepto los referentes a las armas de
+aliento y los ataques de mirada).
+— Conserva las puntuaciones de característica de su forma original.
+— La criatura conserva sus puntos de golpe y sus salvaciones.
+— Mantiene cualquier aptitud de lanzar conjuros que tuvieron su
+forma original, aunque debe ser capaz de hablar de forma inteligible
+para lanzar conjuros con componentes verbales y debe tener manos
+parecidas a las humanoides para lanzar conjuros con componentes
+somáticos.
+— La criatura se camufla de forma eficaz como una de su nueva
+forma y obtiene un bonificador +10 a las pruebas de Disfrazarse si
+utilizar esta aptitud para crear un disfraz.
+Carga de energía (Ex): esta aptitud concede energía vital con un
+toque, y ocurre automáticamente cuando impacta un ataque cuerpo a
+cuerpo o a distancia. Cada carga de energía realizada con éxito otorga
+uno o más niveles positivos (la descripción de la criatura especifica
+cuántos) sobre las criaturas vivientes. A menos que se especifique en la
+descripción de la criatura, una criatura drenadora pierde 5 puntos de
+golpe por cada nivel positivo que concede. Una criatura no puede tener
+más niveles positivos que su bonificador de Constitución (mínimo 1):
+Una criatura afectada gana un bonificador de competencia +1 atodas
+las pruebas de habilidad y característica, a todos sus ataques y a todas sus
+salvaciones, y gana un nivel efectivo o DG (cualquier nivel que se utilice
+en una tirada de dados o en un cálculo) por cada nivel positivo. Un
+lanzador de conjuros ganara un espacio de conjuro del mayor nivel de
+conjuro que pueda lanzar y (si es aplicable) un conjuro preparado de ese
+nivel. Estas ganancias persisten hasta que se pierde el nivel positivo.
+Los muertos vivientes reaccionan a los niveles positivos de la
+misma manera que los seres vivos reaccionan a los niveles negativos.
+Un personaje muerto viviente con niveles negativos que sean al
+menos igual a su nivel actual es destruido instantáneamente. Después de 24 horas, un muerto viviente debe realizar un TS Voluntad
+(CD 10+ 1/2 DG del atacante + modificador de Car del atacante) (la
+CD se proporciona en la descripción del atacante). Si tiene éxito en
+su salvación, el nivel positivo se desvanece sin dañar a la criatura. La
+criatura afectada realiza un TS distinto para cada nivel positivo que
+haya ganado. Si falla la salvación, el nivel positivo se desvanece, pero
+el nivel de la criatura (o DG) queda reducido en uno.
+Clase predilecta: un monstruo que adquiere niveles en una clase
+(o en más de una clase) tiene una clase predilecta, al igual que ocurre
+con los personajes jugadores. De forma adicional, por supuesto que
+los DG raciales de un monstruo también cuentan como clase predilecta: si el monstruo se convierte en un personaje multiclase, ni su
+clase predilecta ni sus DG raciales contarán cuando se determine si
+sufre una penalización de puntos de experiencia.
+Conjuros: algunas veces una criatura puede lanzar sortilegios arcanoso divinos de igual manera que puede hacer un miembro de las clases
+lanzadores de conjuros (y puede activar objetos mágicos según corresponda). Tales criaturas están sujetas a las mismas reglas de lanzamiento
+de conjuros que los personajes, con las siguientes excepciones.
+Una criatura lanzadora de conjuros que carezca de manos o
+brazos puede proporcionar cualquier componente somático que
+puede necesitar un conjuro mediante movimientos de su cuerpo.
+Una criatura semejante también necesitará componentes materiales para sus conjuros. Puede lanzar el conjuro ya sea tocando el
+componente requerido (pero no si el componente esta en posesión
+de otra criatura) o teniéndolo consigo. Algunas criaturas lanzadores
+de conjuros utilizan la dote de Abstención de materiales para evitar
+tener que preocuparse de componentes no muy costosos.
+Una criatura lanzadora de conjuros no es realmente miembro de
+una clase a no ser que lo diga su ficha, y tampoco obtendrá ninguna
+actitud de clase. Por ejemplo, una criatura que lance conjuros arcanos
+como un hechicero no podrá obtener un familiar. Una criatura con
+acceso a sortilegios de clérigo deberá prepararlos de la manera normal
+y recibirá conjuros de dominio si así está especificado, pero no recibirá
+los poderes concedidos de dominio salvo que tenga al menos un nivel
+en la clase de clérigo.
+Constreñir (Ex): tras una prueba con éxito de presa, la criatura
+puede estrujar al oponente, infligiendo daño contundente. La cantidad de daño aparece indicada en la ficha de la criatura. Si el monstruo dispone también de la aptitud de Agarrón mejorado (consulta
+este mismo glosario), infligirá daño por constricción además del que
+cause con el arma empleada para agarrar.
+Consunción de energía (Sb): este ataque mina la energía vital
+de un oponente vivo y tiene lugar de forma automática en cuanto la

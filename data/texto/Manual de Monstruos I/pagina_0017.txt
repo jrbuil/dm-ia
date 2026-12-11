@@ -1,0 +1,115 @@
+Características: Fue 25, Des 15, Con 15, Int 2, Sab 12, Car 10
+Habilidades: Avistar +7, Esconderse +0, Escuchar +7, Moverse
+sigilosamente +4, Supervivencia +2*
+Dotes: Alerta, Correr, Rastrear?*, Soltura con un arma (mordisco)
+Entorno: bosques templados
+Organización: solitario o manada (5-8)
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 7-18 (Grande)
+Ajuste de nivel: —
+Este inmenso lobo gris parece ser tan grande como un
+caballo. Posee ojos llameantes y una gruesa capa
+de pelaje.
+Los lobos terribles son unos cazadores en
+manada eficaces que matarán a cualquier cosa
+a la que puedan atrapar.
+El lobo terrible puede ser de un color
+negro o gris moteado, de unos 9 de longitud y unas 800 lb de peso.
+Combate
+Estas criaturas prefieren atacar en
+manada, rodeando y flanqueando a sus
+enemigos siempre que pueden.
+Derribar (Ex): cuando un lobo terrible
+acierta con su ataque de mordisco, puede
+intentar derribar a su oponente como
+acción gratuita (modificador de +11 a
+la prueba) sin realizar ataque de toque
+ni provocar ataque de oportunidad. Si
+falla, el oponente no podrá reaccionar
+intentando derribar al animal.
+Habilidades: los lobos terribles
+poseen un bonificador racial de +2
+a las pruebas de Avistar, Esconderse,
+Escuchar y Moverse sigilosamente.
+*También poseen un bonificador
+racial de +4 a las pruebas de Supervivencia cuando siguen un rastro mediante el olfato.
+MURCIELAGO TERRIBLE
+Animal Grande
+Dados de golpe: 4d8+12 (30 pg)
+Iniciativa: +6
+Velocidad: 20' (4 casillas), Vl 40' (buena)
+CA: 20 (-1 tamaño, +6 Des, +5 natural), toque 15, desprevenido 14
+Ataque base/Presa: +3/+10
+Ataque: mordisco +5 c/c (1d8+4)
+Ataque completo: mordisco +5 c/c (1d8+4)
+Espacio/Alcance: 10'/5'
+Ataques especiales: —
+Cualidades especiales: sentido ciego a 40), visión en la penumbra
+Salvaciones: Fort +7, Ref +10, Vol +6
+Características: Fue 17, Des 22, Con 17, Int 2, Sab 14, Car 6
+Habilidades: Avistar +8*, Esconderse +4, Escuchar +12*, Moverse
+sigilosamente +11
+Dotes: Alerta, Sigiloso
+Entorno: desiertos templados
+Organización: solitario o colonia (5-8)
+Valor de desafío: 2 Ci
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 5-12 DG (Grande)
+Ajuste de nivel: —
+Oso terrible
+Este murciélago aterrador posee un cuerpo tan grande como el de un caballo y unas | A
+alas coriáceas que, desplegadas, son mayores que las de un dragón. Un pelaje hirsuto | D
+cubre la mayoría de su cuerpo, dejando ver aquí y allá placas de anmadura ósea. h
+Estos cazadores nocturnos se excitan fácilmente, y por regla general inten- C
+tan matar o hacer huir a cualquier criatura que encuentren. ¡A
+Un murciélago terrible posee una envergadura de alas de 15' y pesa ¡A
+cerca de 200 lb. A
+Combate pa
+e El murciélago terrible se lanza en picado desde lo alto para sor- ne
+- $ prender a sus víctimas. S
+yy Sentido ciego (Ex): un murciélago terrible utiliza la localiza-, €
+ción mediante el eco para determinar la ubicación de criaturas E
+N a 40. Los oponentes todavía pueden tener ocultación total
+A contra el murciélago salvo que éste realmente pueda verles. LI
+Habilidades: los murciélagos terribles reciben un bonifica- ¿E
+dor racial de +4 a las pruebas de Avistar y Escuchar. “Estos. €
+bonificadores se pierden si se les niega el Sentido ciego. Y
+OSO TERRIBLE A
+Animal Grande A
+Iniciativa: +1
+Velocidad: 40' (8 casillas) E
+natural), toque 10, desprevenido 16 +
+Ataque base/Presa: +9/+23 IN AL
+" Ataque completo: 2 garras +19 c/c |
+Espacio/Alcance: 10'/5' 1
+Ataques especiales: agarrón C
+mejorado
+Cualidades especiales: olfato, (
+) visión en la penumbra t
+Es Salvaciones: Fort +12, Ref +9, Vol +9
+Características: Fue 31, Des 13, E
+Habilidades: Avistar +10, Escuchar S
+Dotes: Aguante, Correr, Dureza, Rastrear,
+Soltura con un arma (garra) SI
+Entorno: bosques fríos 2
+Organización: solitario o pareja 1
+Valor de desafío: 7 ]
+Tesoro: ninguno N
+Alineamiento: neutral (siempre) A
+Avance: 13-16 DG (Grande); 17-36 DG (Enorme) y
+Ajuste de nivel: — 4
+Este oso gigantesco tiene crestas óseas marrones y garras del tamaño de hoces, y ]
+sus ojos fríos y penetrantes poseen un brillo salvaje y destructivo. 4
+El oso terrible es omnívoro y, por regla general, no se mete con las criatu- :
+ras que intentan evitarle, pero defenderá de forma agresiva una pieza que (
+haya cazado o cualquier otra fuente de comida, y no vacilará en despedazar | ]
+cualquier cosa que pueda contener algo comestible. ] ]
+Un oso terrible mide unos 12 de largo y puede pesar hasta 8.000 lb. 3
+mbate | p
+El oso terrible ataca despedazando a sus oponentes con sus garras. p
+Agarrón mejorado (Ex): para usar esta aptitud, el oso terrible debe 4
+acertar con un ataque de garra. Entonces puede intentar efectuar una 4
+presa como acción gratuita sin provocar un ataque de oportunidad. z

@@ -1,0 +1,112 @@
+regresar a la última posición legal ocupada, o a la más cercana
+si hubiese una más próxima.
+Un ataque de pisoteo causa daño contundente (el daño de
+golpetazo de la criatura + una vez y media su modif. de Fue). La
+descripción de la criatura indicará la cantidad exacta.
+Los rivales pisoteados pueden realizar ataques de oportunidad,
+pero sufrirán un penalizador -4. Si deciden no llevar a cabo estos
+ataques, tendrán derecho a un TS de Reflejos para sufrir sólo la
+mitad del daño del pisoteo. La CD de la salvación será de 10 + 1/2
+de los DG: del atacante + modificador de Fue del atacante (la CD
+exacta se indicará en la descripción de la criatura). Una criatura
+con esta aptitud sólo puede infligir daño por pisoteo a cada objetivo una vez por asalto, sin importar cuántas veces su movimiento
+la lleve a pasar por encima del espacio ocupado por él.
+Presencia pavorosa (Ex): esta aptitud especial hace que la
+mera presencia de la criatura resulte insoportable para sus enemigos. Entra en efecto de forma inmediata cuando la criatura
+lleve a cabo algún tipo de acción dramática (como cargar, atacar
+o rugir). Los rivales situados dentro del radio de acción de la
+aptitud, y que la hayan presenciado, pueden quedar asustados
+o estremecidos.
+Las acciones necesarias para desencadenar este efecto aparecerán indicadas con claridad en la descripción de la criatura.
+Por regla general, el alcance es de 30' de radio y su duración de
+Sdé asaltos.
+Esta aptitud sólo afecta a los rivales que tengan menos DG
+o niveles que la criatura. Todo rival puede intentar un TS de
+Voluntad (CD 10 + 1/2 de los DG: de la criatura + el modif. de
+Car de la criatura; la CD exacta aparecerá indicada en la descripción) para resistirse. Quienes tengan éxito en su salvación serán
+inmunes a la presencia pavorosa de esa criatura durante 24 horas.
+La presencia pavorosa es un efecto enajenador de miedo.
+Psiónica (St): se trata de aptitudes sortílegas que la criatura
+genera mediante el poder de su mente. El TS (si ha lugar) contra
+una aptitud psiónica será de 10 + el nivel del conjuro al que imite
+o se parezca el poder + el modif. de Car de la criatura.
+Rasgadura (Ex): si una criatura con esta aptitud impacta con
+el ataque natural especificado, se aferrará al cuerpo de su rival
+y desgarrará su carne. Un ataque de rasgadura inflige un daño
+igual al ataque natural de la criatura + una vez y media su modif.
+de Fuerza. La descripción de la criatura indicará la cantidad
+exacta de daño.
+Rayo (Sb o St): esta forma de ataque especial es como un ataque
+a distancia (consulta Dirigir un conjuro, en el Manual del
+jugador). Impactar con un rayo requiere efectuar un ataque de
+toque a distancia ignorando armaduras, armaduras naturales y
+escudos, y empleando el bonificador de ataque a distancia del
+agresor. Los ataques de rayo no poseen incrementos de distancia. La descripción de la criatura especifica su alcance máximo,
+efectos y cualquier TS aplicable.
+Reducción de daño (Ex o Sb): una criatura con esta cualidad
+especial ignorará el daño de la mayoría de armas y ataques naturales. Sus heridas se curarán de inmediato o las armas rebotarán
+sin causarle ningún mal; en cualquier caso, su enemigo será
+consciente de que sus ataques no le están haciendo mella. La
+criatura sufrirá daño normal de los ataques de energía (incluso
+aquellos de naturaleza no mágica), conjuros y aptitudes sortílegas y sobrenaturales. A veces, la criatura podrá ser dañada por
+ciertos tipos de arma, como seindica a continuación.
+La descripción indicará la cantidad de daño ignorado (normalmente, entre 5 y 15 puntos) y el tipo de arma capaz de negar
+esta aptitud. Por ejemplo, la descripción del hombre lobo dice
+“RD 10/plata”: cada vez que un rival golpee al hombre lobo con
+su arma el daño que inflija se verá reducido en 10 puntos (hasta
+un mínimo de 0), a menos que el arma sea de plata, en cuyo caso
+le causará todo el daño normal.
+Algunos monstruos son vulnerables al daño contundente,
+cortante o perforante. Por ejemplo, el anciano marchito posee
+RD 5/cortante. Cuando sea golpeado por un arma contundente
+o perforante el daño causado por cada ataque se verá reducido
+en 5 puntos, mientras que un arma cortante inflingiría todo su
+daño.
+Algunos monstruos son vulnerables a ciertos materiales,
+como la plata alquímica, la adamantita o el hierro frío. Los
+ataques de las armas que no sean del material adecuado verán
+reducida su efectividad a la hora de causar daño, incluso aunque
+posean bonificador de mejora. Ejemplos: el antepasado enano
+dispone de RD 10/adamantita, el robagozos tiene RD 5/hierro
+frío, y el robarrostros disfruta de RD 10/plata.
+Algunos monstruos son vulnerables a las armas mágicas.
+Cualquier arma mágica que posea al menos un bonificador +1
+de mejora a las tiradas de ataque y daño servirá para anular la
+RD de la criatura. Las armas naturales de estas criaturas (pero
+no sus ataques con armas) se considerarán mágicos a efectos de
+superar las RD (consulta Impacto mágico”, en este mismo glosario). Por ejemplo, el balhannoth posee RD 15/mágico y puede
+atacar con sus armas naturales como si fuesen mágicas a efectos
+de superar las RD de otras criaturas.
+Algunos monstruos son vulnerables a las armas de alineamiento bueno, caótico, legal o maligno. Cuando un clérigo
+lanza alinear arma, las armas afectadas pueden obtener una o
+más de estas propiedades, y hay algunas armas mágicas que
+también las tienen. Por ejemplo, muchos demonios, como la
+bébilith tocada por Lolth, poseen RD 10/bueno, mientras que el
+justarconte dispone de RD 10/maligno. Una criatura que tenga
+un subtipo de alineamiento (bueno, caótico, legal o maligno)
+podrá superar este tipo de RD con sus armas naturales o las que
+empuñe, como si dichas armas poseyesen el alineamiento (o
+alineamientos) de su dueño. Un demonio nashrou, por ejemplo,
+posee los subtipos caótico y maligno, por lo que podría superar
+cualquier RD como si sus armas y ataques naturales fuesen de
+alineamiento caótico y maligno (consulta Impacto alineado,
+en este mismo glosario).
+Cuando la descripción de una RD indique un guión (-*) detrás
+de la barra separadora, significará que ninguna arma puede
+superar esa RD.
+Un puñado de criaturas puede ser dañado por más de un tipo
+de arma. El demonio kastighur, por ejemplo, posee RD 5/hierro
+frío o bueno, lo cual significa que ambos tipos de arma (de hierro
+frío o buenas) servirán para superar su RD.
+Otras pocas criaturas requieren combinaciones de diferentes
+tipos de ataque para superar su RD por completo. Por ejemplo, el
+demonio bebealmas posee RD 15/bueno y legal, lo que significa
+que un arma debe ser buena y legal para superar su RD.
+Regeneración (Ex): una criatura con esta aptitud es difícil de
+matar y todo el daño que se le inflige se considera no letal. La
+criatura regenerará automáticamente el daño no letal a un ritmo
+fijo por asalto, tal y como se indique en su ficha (por ejemplo, una
+plaga de flores terroríficas tiene regeneración 5). Ciertas formas
+de ataque, normalmente fuego y ácido, infligen daño letal a la
+criatura, que esta aptitud no podrá regenerar. La descripción del
+monstruo indicará los detalles.

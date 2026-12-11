@@ -1,0 +1,117 @@
+Dotes Ataque poderoso, Hendedura, Iniciativa mejorada,
+Rastrear, Sutileza con las armas
+Habilidades Avistar +14, Equilibrio +8, Esconderse +15, Escuchar
++14, Moverse sigilosamente +14, Piruetas +14, Saltar +15,
+Supervivencia +12, Trepar +8
+Posesiones equipo de combate más espada corta +1, arco corto
+compuesto +1 (bonif. +3 Fue), carcaj de Ehlonna con 20 flechas
+normales, 10 de adamantita, 10 de hierro frío y 10 de plata,
+guantes de Destreza +2, morral práctico de Heward, garfio de
+escalada, cuerda de seda (50')
+Esquiva ki (Sb): acción rápida, un uso diario del poder ki,
+ocultación (probabilidad de fallo del 20%) durante 1 asalto. El
+aventurero completo.
+Impacto repentino (Ex): un ataque furtivo, pero que no causa
+daño adicional al flanquear. El aventurero completo.
+Arma de aliento (Sb): línea de 40', una vez cada 1d4 asaltos, 4d4
+por ácido, Reflejos CD 17 mitad. El daño del arma de aliento
+aumenta 1d4 cada 2 DG adicionales.
+Gran salto (Sb): siempre realiza las pruebas de Saltar como si hubiese
+tomado carrerilla con la dote Correr. El aventurero completo.
+Poder del ki (Sb): gasta un uso diario para activar las aptitudes
+basadas en él (paso fantasmal o esquiva ki); bonificador +2 a
+los TS de Voluntad mientras le quede al menos un uso diario.
+El aventurero completo.
+Paso fantasmal (Sb): acción rápida, un uso del poder del ki,
+invisibilidad durante 1 asalto. El aventurero completo.
+Los ninjas lideran pequeños grupos de incursores de la progenie negra.
+Un ninja que llegue a nivel 6 obtiene el título de “exterminador”.
+La exterminadora de la progenie negra descrita aquí posee las
+siguientes puntuaciones de característica, antes de los ajustes
+raciales, aumentos de característica por DG y bonificadores por
+CONOCIMIENTO SOBRE LOS INCURSORES
+DE LA PROGENIE NEGRA
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los incursores de la progenie negra. Cuando un
+personaje realice una prueba con éxito descubrirá estos datos, incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (Naturaleza)
+CD Resultado
+14 Esta criatura es un incursor de la progenie negra, un
+humanoide monstruoso descendiente de los dragones
+negros. Este resultado revela todos sus rasgos de
+humanoide monstruoso.
+19 Los incursores de la progenie negra son inmunes al
+ácido, la parálisis y los efectos de sueño. También
+tienen un arma de aliento ácido.
+24 Estos carnívoros sádicos prefieren el sigilo y las
+emboscadas. Suelen emplear pociones en combate.
+29 La meta última de los incursores de la progenie negra
+es matar a un dragón bueno. Se sabe que pueden
+comerciar a cambio de información que lleve a la
+guarida de alguna de esas criaturas.
+Saber (religión)
+CD Resultado
+14 Los incursores de la progenie negra forman parte de la
+progenie de Tiamat.
+19 Los incursores de la progenie negra adoran a Tiamat
+como su creadora y diosa.
+Estrategias y tácticas
+Los exterminadores de la progenie negra suelen liderar grupos de
+entre dos y cuatro incursores de la progenie negra. Estos aliados
+le servirán como apoyo al realizar emboscadas y para ofrecerle
+buenos flanqueos.
+Esta exterminadora empezará bebiendo una poción de invisibilidad para obtener una buena posición inicial. Durante el combate,
+usará su aptitud de paso fantasmal para hacerse invisible y realizar
+un impacto repentino con daño adicional. Su excelente habilidad
+de Piruetas le permitirá maniobrar sin peligro por casi cualquier
+campo de batalla.
+Encuentros de ejemplo
+Lo más probable es que los PJs interactúen con los incursores de
+la progenie negra por las malas. La partida de caza es la forma de
+encuentro más común.
+Partida de caza (NE 6-8): estos grupos suelen constar de entre
+dos y cuatro individuos.
+NE $: Drago, Vthex y Sseth son tres jóvenes varones que desean
+impresionar a la misma hembra, Ssvess, que lidera este grupo en
+concreto. Todos ellos desean cazar ala presa más grande y tener éxito
+en su misión, pero también desean causar buena impresión a Ssvess
+para que piense en ellos en la próxima temporada de apareamiento.
+Partida de guerra (NE 10-14): los exterminadores de la progenie negra actúan como capitanes de las unidades de combate
+reducidas.
+NE 11: Korth, un exterminador de la progenie negra (Nnj 6),
+lidera una partida de caza de cuatro incursores, con la misión de
+acabar con un dragón de cobre muy joven.
+Tribu (NE 17): una tribu suele consistir en un líder guerrero
+(Nnj 10), dos exterminadores (Nnj 6), cuatro sargentos (Nnj 2) y
+16 incursores adultos. Los acompañan unas dos docenas de no
+combatientes inmaduros. También vigilan unos 40 huevos.
+Ecología
+Los incursores de la progenie negra son nómadas carnívoros.
+Cazan para comer y no son quisquillosos en lo que respecta a sus
+presas. Ratas, jabalís, elfos... les da igual. Algunas criaturas saben
+mejor que otras, pero todas son comestibles.
+Aparte de cazar para conseguir comida, no obstante, los incursores de la progenie negra suelen matar por placer. Rastrear,
+encontrar y derrotar a un enemigo digno les sirve para calmar
+una especie de deseo primigenio. Tras un combate, probarán
+de forma ritual la carne de su víctima y sorberán un trago de su
+sangre. Pero hay un tipo de presa que inunda a los incursores de
+la progenie negra con un ansia abrumadora por cazar y darse un
+festín: un dragón de alineamiento bueno.
+Su otra pasión al margen de la caza es la reproducción, que en
+su caso es ovípara. Las hembras se vuelven fértiles unas cuatro
+veces al año y luchan entre sí por obtener a los mejores varones.
+La gestación lleva unas cuatro semanas. Una hembra puede poner
+entre 2 y 8 huevos de cada vez, cada uno de los cuales puede haber
+sido fertilizado por un macho diferente.
+Los huevos son resistentes, con cáscaras gruesas y correosas, y
+de unas 6” de diámetro. Para poder eclosionar, los huevos deben ser
+mantenidos en un lugar cálido y protegidos de los movimientos
+bruscos, como ser agitados. Tras unas 4 semanas, emergerán crías
+Menudas. Cada cría se convertirá en adulto en un año o así.
+Entorno: orgullosos de su linaje de dragón negro, los incursores de la progenie negra se sienten muy cómodos en marismas
+templadas. No obstante, pueden vivir casi en cualquier lugar y
+desplazarán sus campamentos para buscar mejores territorios de
+caza. Pueden viajar muchas millas siguiendo algún rumor sobre
+sus presas favoritas.

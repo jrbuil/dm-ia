@@ -1,0 +1,79 @@
+tenga al menos un bonificador de mejora igual al del escudo.o.arma golpeados. Cada +1 del bonificador de mejora añade 1 a la dureza y puntos de
+golpe del arma o escudo (consulta la tabla 8-8 del Manual del jugador, para ver la dureza y puntos de golpe para las armas comunes).
+Activación: normalmente un personaje se beneficia de un arma mágica +.
+de la misma manera que un personaje lo hace de un arma mundana: es. decir, ,
+'usándola. Si el arma tiene una aptitud especial que el usuario necesita activar +
+TABLA 7—9: ARMAS l
+¿Menor Intermedia Mayor Bonif. del arma Precio base! ...
+1 Este precio es para 50 flechas, virotes de ballesta o balas de honda.
+2 Un arma no puede tener realmente un bonificador mayor de +5. Utiliza estas
+líneas para determinar el precio cuando se les añadan aptitudes especiales.
+Ejemplo: una daga +3 que también tenga la aptitud especial de veloz (modif. +4;
+consulta la tabla 7-14: aptitudes especiales de las armas cuerpo a cuerpo) se
+considera una daga +7 para establecer su precio y. por ello, se valora en 98.000 po.
+13 Consulta la tabla 7-16: armas específicas.
+¿4 Consulta la tabla 7-14: aptitudes especiales de las armas.de cuerpo.a.cuerpo, si es
+un arma cuerpo a cuerpo, o la tabla 7-15: aptitudes.especiales de las armas a
+distancia, si es un arma de ataque a distancia.
+TABLA 7-70: DETERMINACIÓN DEL TIPO DE.ARMA
+d% Tipo de arma
+01-70 Arma cuerpo a cuerpo común (consulta la tabla 711)
+71-80 Arma infrecuente (consulta la tabla 7-12)
+81-100 Arma de ataque a distancia común (consulta la tabla 7-13) $
+TABLA 7—11: ARMAS CUERPO A CUERPO COMUNES y
+d% Arma Coste del arma
+13-22 Espada bastarda +335 po
+23-27 Espada corta +310 po
+28-40 Espada larga +315 po
+(65-75 Hacha de guerra enana +330 po
+1 Añádelo al precio base según el bonificador de mejora de la tabla 7 -9: armas,
+para determinar el precio total de mercado,
+¿2 Las armas dobles de gran calidad cuestan el doble a causa del trabajo de gran
+calidad, pues hay que tener en cuenta las dos cabezas (+300 po de coste por gran
+calidad por cabeza para un total de +600 po). Las. armas dobles tienen bonif.
+mágicos diferenciados para cada cabeza, Si se determina aleatoriamente, la
+segunda cabeza de un arma.doble tiene el mismo-bonificador de mejora que la...
+cabeza principal (01-50 en un d%), doblando el coste del bonificador; o su boníf.
+de mejora.es uno menos (51-100 en un d%) y no tiene aptitudes especiales,
+Todas las armas mágicas son también de gran calidad.
+(como.el poder de rayo solar de una hoja solar), entonces el usuario normal-,
+mente tendrá que pronunciar la palabra de mando (una acción estándar)!
+_Armas mágicas y golpes críticos: algunas cualidades de armas y unas.
+cuantas armas específicas poseen un efecto adicional en los golpes críticos.
+¿Un arma explosiva ígnea, por ejemplo, causa daño adicional por fuego.con
+_Lun acierto crítico. Este efecto especial funciona contra criaturas que no resul-
+¿ten afectadas por golpes críticos,como los muertos vivientes, los elementales
+y los constructos. Cuando se lucha contra dichas criaturas, tira para golpes
+críticos como lo harías contra humanoides o cualquier otra criatura que se,
+_¡yea afectada por los golpes críticos. Si tienes éxito en una tirada crítica, aplica,
+l el efecto especial, pero no multipliques el daño normal del arma. Por ejem-¿
+plo, si Jozan consigue un 20 natural en su tirada de ataque contra. un gólem,
+de hierro cuando usa una maza del castigo, tira otra vez. Si saca lo suficiente como para golpear la CA del gólem de hierro, entonces no aplicará el doble de ;
+daño, sino. que lo destruirá completamente. CS IT
+TABLA 7-12: ARMAS INFRECUENTES ñ
++ 4% Arma Coste del arma! ,
+' 06-09 Ballesta de mano +400 po
+22-24 Espada de dos hojas? +700 po |
+4.25-26 Gran clava ALSO po
+PIT A -Guantelete 4302 0
+31-32 Guantelete armado +305 po
+35-38 Hacha de batalla +310 po
+41-43 Hacha doble orca? +660 po
+51-52 Lanza ligera de caballería +306 po
+53-54 Lanza pesada de caballería +310 po
+58-60 Mangual doble? +690 po
+61-64 Mangual ligero +308 po
+65-69 Mangual pesado +315 po
+70-72 Martillo de guerra +312 po
+EE Martillo ganchudo gnomo? +620 po
+76-77 Martillo ligero +301 po
+TAB Maza de armas... +308 po
+1 Añádelo al precio base-según el bonificador de mejora de la tabla 7-9; 1
+armas,.para determinar el precio total de mercado. sbesayla ni
+2 Las armas dobles de gran calidad cuestan el doble a causa del trabajo de gran. —!
+4 calidad, pues.hay que tener en cuenta las dos cabezas (+300 po de coste po
+gran calidad por cabeza para un total de +600 po). Las armas dobles tienen_——4bonif. mágicos diferenciados para cada cabeza. Si se determina aleatoriamente, 4.
+3 la segunda cabeza de un arma doble tiene el mismo bonif. de mejora que la
+4 cabeza principal (01-50.en un d%), doblando el coste del bonif; o su bonif. de
+| mejora es uno menos (51-100 en un d%) y no tiene aptitudes especiales.
+Todas las.armas mágicas son de también de gran calidad.

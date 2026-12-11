@@ -1,0 +1,76 @@
+Habla a subsónica (Ex): una criatura debe tener la actit
+sentido de la vibración, vista ciega o sentido ciego basado €
+oído agudo o sensibilidad a las vibraciones, para escuchar el
+subsónica de los gulgar.
+Estas criaturas pueden escuchar el habla subsónica de los
+gulgar utilizando las reglas normales de Escuchar; no
+necesitan que el gulgar que habla se encuentre dentro
+del alcance de su sentido de la vibración, sentido
+ciego o vista ciega.
+El habla subsónica de un gulgar tiene un alcance
+cinco veces mayor que el habla normal. Esto significa que para escuchar a un gulgar hablando, la criatura que pueda escuchar su habla subsónica recibe una
+penalización de -1 a sus pruebas de Escuchar por cada
+so' de distancia hasta el hablante. Una puerta aumenta la
+CD de Escuchar solamente en 1 y un muro de piedra la
+incrementa en 3.
+Estos modificadores reemplazan a los que se proporcionan en el Manual del jugador.
+Las criaturas sin la capacidad de escuchar el habla
+subsónica de los gulgar aún pueden leer sus labios
+utilizando la habilidad de Avistar. La CD base para
+leer los labios de un gulgar es 20 y la criatura que lea
+los labios debe hablar térraro.
+Habilidades: los gulgar tienen una pobre visión pero
+poseen un excelente sentido del oído. Tienen un bonificador racial +4 a las pruebas de Escuchar y una penalización racial de —4 a las pruebas de Avistar.
+LA SOCIEDAD DE LOS GULGAR
+Los gulgar viven en tribus dentro y alrededor
+de las colinas donde los yrzak suelen anidar.
+Cuando llegaron al plano Material, los gulgar se
+encontraron a los yrzak y descubrieron que eran
+manejables debido a su vulnerabilidad a los efectos sónicos y a que se basaban en el oído para detectar
+sus presas. Muchos yrzak sirven ahora a las tribus g:
+como monturas o bestias de carga. Algunos lo hacen p
+protección y la comida que proporciona una tribu gu
+pero la mayoría están esclavizados y sirven por temor
+ataques de pulso sónico de los gulgar.
+Los gulgar mantienen un nivel de subsistencia. Aunque
+omnívoros, les chiflan los cristales que consumían en el y
+Elemental de la tierra y por ello exploran y excavan const
+mente en busca de los delicados cristales. Su trabajo les
+a descubrir vetas de metal, las cuales utilizan para fab
+armaduras, armas y toscas esculturas que cuentan la hi:
+de su huida del plano Elemental de la tierra y de sus gra
+enemigos, los genios.
+Sus excavaciones a menudo les ponen en contacto con
+criaturas subterráneas. Si esas criaturas no molestan
+gulgar en su trabajo, los gulgar las ignoran; si intentan de:
+a los gulgar o atacarles, el resultado siempre es un amargo
+flicto.
+LOS GULGAR CON NIVELES
+DE CLASE
+La clase predilecta de un gulgar es la de guerrero, pero la n
+ría de los líderes gulgar son exploradores o druidas. Los g
+exploradores a menudo eligen a humanoides (enanos) y be
+Gulgar
+11gar q
+or la
+lgar, mágicas como sus enemigos predilectos. Pocos gulgar son cléria los gos, pero aquellos que lo son pueden elegir entre los dominios
+Animal, Tierra, Protección y Fuerza.
+> son
+lano LOS GULGAR EN EBERRON
+ante- Enelescenario de campaña de EsErRon, los gulgar provienen
+lleva originariamente de Lamannia, el Bosque del crepúsculo.
+ricar Suelen encontrarse con más frecuencia cerca de los picos
+toria orientales de los baluartes de Mror, que hacen frontera con
+ndes los principados de Lhazaar, aunque las mantícoras y los dracos
+son una amenaza constante. Comercian regularmente con los
+otras enanos de los baluartes de Mror, ofreciendo ganado a cambio
+a los de cristales.
+tener
+con- LOS GULGAR EN FAERÚN
+Las tribus gulgar se encuentran por las montañas del Amanecer que forman la frontera occidental del páramo Sin fin. Sin
+embargo, todos los gulgar que habitan en la superficie pueden
+trazar sus orígenes hasta una serie de grandes enclaves exca-
+1ayo- vados en los muros de las murallas de la Noche, un abismo
+ulgar subterráneo en una región de la Infraoscuridad conocida como
+>stias la Raíz de la tierra (ubicada bajo Zhay).
+TAS

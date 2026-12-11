@@ -1,0 +1,104 @@
+—RECOLECTOR DE CADAVERE:
+Constructo Grande
+Iniciativa: +4
+Velocidad: 40' (8 casillas)
+desprevenido 29
+Ataque base/Presa: +12/+26
+Ataque: golpetazo +22 c/c (4d8+10)
+Ataque completo: 2 golpetazos +22 c/c (4d8+10)
+Frente/Alcance: 10/10'
+Ataques especiales: agarrón mejorado, arma de aliento,
+empalar, pisotear 4d8+15
+Cualidades especiales: inmunidad a la magia, rasgos de
+constructo, RD 10/adamantita, visión en la oscuridad 60,
+visión en la penumbra
+Salvaciones: Fort +5, Ref +5, Vol +8
+Características: Fue 31, Des 10, Con—, Int 5,
+Habilidades: Avistar +15, Escuchar +15
+Dotes: Alerta, Ataque natural mejorado (golpetazo),
+Ataque poderoso, Hendedura, Iniciativa mejorada,
+Soltura con un arma (golpetazo)
+Entorno: llanuras cálidas
+Organización: solitario, pareja o escuadra (3-5)
+Valor de desafío: 12
+Tesoro: estándar
+Alineamiento: normalmente legal
+neutral
+Avance: 18-34 DG (Grande)
+Ajuste de nivel: —
+Esta enorme criatura jorobada,
+construida de piedra y metal se
+avecina sobre ti. Sus largos
+brazos cubiertos con placas
+pesadas casi se arrastran
+por el suelo y sus grandes
+hombros enmarcan una
+cabeza plana y rectangular, pero su espalda es
+lo que llama tu atención.
+Púas de varios tamaños,
+todas dentadas y cubiertas
+de sangre seca y jirones de
+carne, surgen de las placas
+metálicas de su espalda.
+Unos pocos cuerpos permanecen
+empalados en las púas, con sus
+bocas abiertas en un silencioso y
+eterno grito de terror.
+Los recolectores de cadáveres fueron construidos
+originalmente con el propósito exacto que su nombre
+implica. Aquellos que tenían
+un interés en recolectar muertos habían desarrollado estos constructos para traer de regreso los
+cuerpos de los campos de batalla. Los 4
+cadáveres recolectados de esta forma a Recolect
+Y menudo eran usados por los generales para obtener información
+sobre las fuerzas enemigas, asi como ayudar en la investigación
+mágica o médica.
+Sin embargo, era más frecuente que los recolectores de cadáveres fueran enviados para recoger cuerpos para la creación de
+muertos vivientes. Esta actividad después de una batalla acababa
+habitualmente en represalias de uno u otro bando, ya que pocos
+ejércitos desean ver a sus muertos regresar para caminar por la
+tierra como muertos vivientes. y
+En tiempos de paz, los recolectores de cadáveres suelen estar
+parados, encontrando lugares apartados cerca del sitio de su
+última gran batalla donde esperar a un nuevo amo que-les dé
+órdenes. Otros encuentran empleo realizando su espeluznante
+tarea para amos a quienes no importa dónde se recolectan los
+cadáveres. Aún así, otros han encontrado, a través de una lógica,
+que pueden encontrar maneras de comenzar un conflicto para
+que vuelva a haber cuerpos disponibles y puedan continuar
+con su labor una vez más. Algunos simplemente han cesado de
+funcionar correctamente. Sin un propósito, son incapaces de distinguir entre los cuerpos de los vivos y los muertos, y recolectan
+ambos indiscriminadamente.
+Un recolector de cadáveres, incluso encorvado por su joroba,
+mide unos 12' de alto y pesa unas 4.000 lb. Aunque no lo hablan,
+entienden un idioma, habitualmente común, conocido por su
+creador.
+COMBATE
+Un recolector de cadáveres suele comenzar el combate
+con su arma de aliento, a continuación
+apresa a cualquier oponente paralizado y lo empala contra sus púas para
+que muera antes de encararse a otros
+adversarios. Si los enemigos
+son resistentes a su arma de
+aliento, no vacila en agarrar y
+empalar a cualquier enemigo al
+que pueda alcanzar.
+Ñ Arma de aliento (Sb): cono de
+PV EZ 30, una vez cada 1d4 asaltos, gas
+paralizante, Reflejos CD 18 niega.
+Duración: 1 minuto o hasta que
+la criatura paralizada sufra daño
+letal. La CD del TS se basa en la
+Constitución.
+Agarrón mejorado (Ex):
+para utilizar esta aptitud, un
+recolector de cadáveres debe
+impactar con un ataque de golpetazo. Á continuación puede
+intentar comenzar una presa
+como acción gratuita sin provocar ataques de oportunidad.
+Si gana la prueba de presa, establece un agarre y puede intentar
+empalar en el siguiente asalto.
+Empalar (Ex): si el recolector de cadáveres ha conseguido
+2... con éxito una prueba de presa
+contra un oponente Mediano o
+más pequeño, puede intentar emparr de cadáveres lar a la criatura en las púas de su espalda realizando

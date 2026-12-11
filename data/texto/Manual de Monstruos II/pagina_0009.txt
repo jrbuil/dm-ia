@@ -1,0 +1,90 @@
+Los constructos son inmunes a los efectos enajenadores l hechizos,
+compulsiones, fantasmagorias, pautas y efectos de moral), de dormir,
+de muerte y nigrománticos, así como a los venenos, la parálisis, el
+aturdimiento y la enfermedad, y a cualquier efecto que requiera una
+salvación de Fortaleza, a menos que el efecto también funcione en objetos. No pueden resultar afectados por golpes criticos, daño atenuado, daño de característica, o consunciones de característica o energía.
+Un constructo no puede morir a consecuencia de daño masivo (ver
+Heridas y muerte, en el capitulo 8 del Manual del jugador), pero es inmediatamente destruido cuando sus puntos de golpe llegan a 0. No se
+puede reviviro resucitara un constructo, ya que nunca ha estado vivo.
+Los constructos no pueden CUFarse por s1 Mismos, sl bien pueden ser
+reparados, del mismo modo que se haría con un objeto. Los constructosque posean la cualidad especial de curación rápida si podrán bene
+ficiarse de ella, a pesar de carecer de puntuación de Constitución.
+Dragón: los dragones son criaturas reptilianas, normalmente
+aladas, que poseen capacidades inusuales o mágicas.
+Dado de Golpe: d12.
+Ataque base: como el guerrero (DG).
+Tiros de salvación buenos: Fortaleza, Reflejos, Voluntad.
+Puntos de habilidad: (6 + modificador de Int) x DG.
+Dotes: 1 +1 por cada 4 DG.
+Ejemplo: dragón zafiro.
+Notas: los dragones son inmunes a la parálisis y los efectos de
+dormir, y a menos que se indique otra cosa, poseen tanto visión
+en la penumbra como visión en la oscuridad hasta 60",
+Elemental: los elementales son criaruras compuestas de uno
+de los cuatro elementos clásicos: aire, agua, fuego y tierra.
+Dado de Golpe: d8.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo)
+Tiros de salvación buenos: Reflejos (aire y fuego) o Fortaleza (tierra y agua).
+Puntos de habilidad: (2 < puntuación de Int) + (2 < DGA).
+Dotes: bonificador de Int +1 por cada 4 DGA.
+Ejemplo: misterio elemental de agua
+Notas: los elementales son inmunes a los efectos de dormir, al veneno, la parálisis y el aturdimiento. Dado que carecen de partes frontal y
+trasera diferenciadas, no pueden ser afectados por golpes críticos o ser
+flanqueados. A menos que se diga lo contrario, poseen visión en la oscuridad hasta 60. Un elemental muerto no puede ser revivido ni resucitado, si bien un conjuro de milagro o deseo puede devolverlo a la vida.
+Fata: estas criaturas tienen capacidades sobrenaturales y conexiones con la naturaleza o con alguna otra fuerza o lugar. La
+mayor parte de las fatas tienen forma humana.
+Dado de Golpe: de,
+Ataque base: como el mago (1/2 DG, redondeando hacia abajo).
+Tiros de salvación buenos: Reflejos y Voluntad,
+Puntos de habilidad: (3 < puntuación de Int) + (2 x DGA).
+Doles: 1 + bonificador de Int + 1 por cada 4 DGA,
+Ejemplo: jermlén.
+Notas: las fatas son competentes con todas las armas simples vá
+menos que se diga otra cosa, están dotadas de visión en la penumbra.
+Gigante: los gigantes son criaturas humanoides dotadas de
+gran fuerza. La mayoría son de tamaño Grande, cuando menos.
+Dado de Golpe: ds.
+Ataque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: Fortaleza
+Puntos de habilidad: 6 + modificador de Int + DGA.
+Dotes: 1:+ 1 por cada 4 DGA,
+Ejemplo: firbolg,
+Notas: los gigantes son competentes con todas las armas simples y, a menos que se indique lo contrario, poseen visión en la
+oscuridad hasta 60
+Humanoide: los humanoides tienen habitualmente dos brazos,
+dos piernas y una cabeza, o un torso, brazos y cabeza de aspecto humano. Suelen ser de tamaño Pequeño o Mediano, y poseen escasas
+(o ninguna) aptitudes sobrenaturales o extraordinarias. Son compe
+tentes con todas las armas sencillas
+Dado de Golpe: d8.
+Alaque base: como el clérigo (3/4 DG, redondeando hacia abajo).
+Tiros de salvación buenos: normalmente, Reflejos, pero varia según la criatura en concreto.
+Puntos de habilidad: 6 + modificador de Int + DGA.
+Dotes: 1 +1 por cada 4 DGA
+Ejemplo: trasgo (ver Manual de monstruos),
+Nolas: todos los humanoides tienen un modificador de tipo
+(ver la sección siguiente), normalmente el nombre de una raza o
+tipo racial. Por ejemplo, tanto los trasgos como los osgos pertenecen al tipo humanoide (trasgoide).
+Humanoide monstruoso: éstas criaturas Genen algunos
+rasgos humanoides y otros monstruosos o animales. A menudo
+poseen capacidades sobrenaturales.
+Dado de Golpe: de
+Alaque base: como el guerrero (DG).
+Tiros de salvación buenos: Reflejos y Voluntad.
+Puntos de habilidad: (2 Xx puntuación de Int.) +(2 Xx DGA).
+Dotes: 1+ bonificador de Int + 1 por cada 4 DGA.
+Ejemplo: bráxar
+Notas: los humanoides monstruosos son competentes con todas las armas simples. A menos que se indique lo contrario, po
+seen visión en la oscuridad hasta 60,
+Muerto viviente: los muertos vivientes son criaturas que estuvieron vivas en su día, y han sido reanimadas por fuerzas espintuales o sobrenaturales,
+Dado de Golpe: d12.
+Ataque base: como el mago (1/2 DG, redondeando hacia abajo).
+Tiros de salvación buenos: Voluntad.
+Punlos de habilidad: (3 x< puntuación de Ino) + (2 x DGA).
+Dotes: 1 + bonificador de Int + 1 por cada 4 DGA.
+Ejemplo: banshee
+Notas: los muertos vivientes carecen de puntuación de Constitu
+ción. Son inmunes al veneno, la parálisis, el anirdimiento y la enfermedad, asi como a los efectos de dormir, de muerte, nigromanticos y enajenadores (compulsiones, fantasmagorías, hechizos,
+pautas y efectos de moral), y a cualquier efecto que requiera una salvación de Fortaleza, a menos que éste funcione también sobre objeros. No son afectados por golpes criticos, daño atenuado, daño de
+caracteristica o consunciones de caracteristica o de energía.
+Un muerto viviente sin puntuación de Inteligencia 10) puede cu
+Farse por sí mismo, aunque sl puede ser curado; en cambio, los Mmuer

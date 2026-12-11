@@ -1,0 +1,76 @@
+Planta Colosal (extraplanaria)
+Iniciativa: +0
+Velocidad: 60' (12 casillas)
+CA: 21 (tamaño -8, natural +19), toque 2, desprevenido 21
+Ataque base/Presa: +23/+51
+Ataque: golpetazo +27 c/c (2d8+18)
+Ataque completo: golpetazo +27 c/c (2d8+18)
+Frente/Alcance: 30/30'
+Ataques especiales: agarrar, enfermedad verde, pisotear
+Cualidades especiales: insustancial, rasgos de planta, visión
+en la penumbra
+Tiros de salvación: Fort +25, Ref +10, Vol +10
+Características: Fue 35, Des 10, Con 26, Int—,
+Habilidades: —
+Dotes: -
+Entorno: las Profundidades tarterianas de Cárceri (Cathrys)
+Organización: solitario o revoltijo (2-4)
+Valor de desafío: 17
+Tesoro: estándar
+Alineamiento: siempre neutral
+Avance: 32-62 DG (Colosal)
+Ajuste de nivel: —
+Esta enorme bola de arbustos, que puede tener fácilmente
+tamaño de un edificio, rueda hacia ti.
+Estas monstruosas criaturas vegetales, similares a arbust
+rodantes, se desplazan rodando a lo largo de las vastas llanura:
+escarlatas de Cathrys, la segunda capa de Cárceri. Una plaga de
+maleza suele tener 35' de anchura y pesan hasta 40 toneladas.
+COMBATE
+Una plaga de maleza sólo tiene un instinto: rodar sobre las co:
+para aplastarlas y matarlas. Sin embargo, la criatura no es prec
+sobre cómo completar su objetivo. Una vez que rueda sobre u
+obstáculo suele ignorarlo después. No es extraño para una plag
+de maleza rodar a través de un campamento o una comunida
+y continuar rodando simplemente.
+Enfermedad verde (Sb): una plaga de maleza está rodeada
+constantemente por una nube de esporas en un radio de 30”.
+Las esporas actúan como un veneno inhalado (Fortaleza CD
+33); daño inicial y secundario 2d6 Fue y 1d4 Con. La CD de la
+salvación se basa en la Constitución.
+Agarrar (Ex): cualquier criatura pisoteada con éxito por
+una plaga de maleza puede ser recogida y llevada por la
+maleza. La plaga de maleza puede intentar inmediatamente comenzar una presa como una acción gratuita
+sin provocar ataques de oportunidad. Si gana la prueba
+de presa, recoge a la víctima y la lleva con ella mientras se
+mueve.
+De esta manera, una plaga de maleza puede recoger hasta :
+criaturas Enormes, 8 Grandes, 32 Medianas, 128 Pequeñas
+512 Menudas.
+Una criatura agarrada por una plaga de maleza se consid
+que está apresada.
+Pisotear (Ex): Reflejos CD 37 mitad. La CD de la salvación
+basa en la Fuerza.
+AN Insustancial (Ex): como una plaga de maleza está rodando
+constantemente y su anatomía está compuesta de una (relativamente) pequeña cantidad de materia vegetal y montones
+de espacios vacíos, es difícil saber dónde atacar a la criatura.
+Cualquier ataque cuerpo a cuerpo o ataque a distancia con un
+arma perforante dirigida contra la plaga de maleza tiene un 20%
+de posibilidades de fallo. El golpe o el proyectil pasa a través
+del cuerpo de la criatura sin dañara. Incluso un efecto de visión
+verdadera es inútil para determinar dónde y cuando golpear a la
+criatura.
+LAS PLAGAS DE MALEZA EN EBERRON
+En Eberron, las plagas de maleza no son extraplanarias (pierden
+su subtipo extraplanario). Por el contrario, son un peligro para
+aquellos lo suficientemente valientes, bobos o desesperados
+como para aventurarse en las tierras Enlutadas. Creadas para
+debilitar a las tropas por medio de su enfermedad verde, las
+plagas de maleza sirvieron como unidades de vanguardia en la
+Última guerra; ahora vagan al azar por la tierra desolada.
+LAS PLAGAS DE MALEZA EN FAERÚN
+En el escenario de campaña de REINOS OLVIDADOS, las plagas de
+maleza recorren los Eriales de ruina y desesperación. Es raro,
+aunque no imposible, que esas criaturas encuentren un camino
+hacia otros planos. S]
+Plaga de maleza

@@ -1,0 +1,117 @@
+Ataques especiales: abalanzarse, conjuros, desgarramiento 2443, rugido
+Cualidades especiales: visión en la oscuridad hasta 60', visión en la
+penumbra
+Salvaciones: Fort +12, Ref +8, Vol +7
+Características: Fue 25, Des 10, Con 19, Int 16, Sab 17, Car 17
+Habilidades: Avistar +18, Escuchar +18, Intimidar +17, Saber (uno
+| cualquiera) +18, Supervivencia +18
+po Alerta, Ataque en vuelo, Ataque poderoso, Gran hendedura,
+Hendedura, Rastrear
+¿Entorno: desiertos cálidos
+¡Organización: solitaria
+¡Valor de desafío: 9
+Tesoro: estándar
+Alineamiento: caótica buena (siempre)
+Ajuste de nivel: +5 (allegado)
+¡Esa criatura es más grande que un caballo y tiene el cuerpo de león, de un '
+prolor tostado, grandes alas de halcón y un rostro de varón humanoide.
+“Estas esfinges siempre son
+machos. Son inteligentes y
+por regla general, de buen corazón,
+pero pueden ser oponentes salvajes.
+Aunque por fuera parezcan seres rudos
+y. de mal carácter, las
+¡androesfinges tienen
+¡un corazón noble y son
+un poco introvertidas.
+¡Aprecian los pequeños
+wmplidos, pero muy
+¡pocas veces lo admi-
+«ten, y las adulaciones
+¿hacen que se sientan
+lincómodas.
+Combate
+En combate, la androesfinge despedaza a sus enemigos con sus *
+garras afiladas como cuchillas. En la lucha, confía en su armamento natural, empleando sus conjuros para defenderse o curarse,
+Desgarramiento (Ex): bonificador de ataque +18 c/c, daño  Gíxoes
+Rugido (Sb): tres veces al día, una androesfinge puede emitir un
+poderoso rugido. La primera vez quelo haga, todas las criaturas que se encuentren
+4500' o menos deben tener éxito en una salvación de Voluntad (CD 19) o serán
+afectadas durante 2d6 asaltos como si les hubieran lanzado un conjuro de miedo.
+Si la esfinge ruge una segunda vez durante el mismo encuentro, todas
+¿las criaturas que se encuentren a 250' o menos deberán tener éxito en una
+¡salvación de Fortaleza (CD 19) o quedarán paralizadas durante 1d4 asaltos;
+¡además, todas las que se encuentren a 90! o menos quedarán ensordecidas
+¡durante 2d6 asaltos (sin posibilidades de salvación).
+Si ruge una tercera vez durante el mismo encuentro, todos los que se
+encuentren a 2500 menos deberán tener éxito en una salvación de Fortaleza
+(CD 19) o sufrirán durante 2d4 asaltos un daño de 2d4 puntos de Fuerza.
+Además, toda criatura de tamaño Mediano o menor que se encuentre a 90'
+o menos deberá tener éxito en una salvación de Fortaleza (CD 19) o caerá al
+suelo y sufrirá 2d8 puntos de daño. La fuerza de este rugido es tan grande,
+que inflige 50 pg a cualquier objeto de piedra o cristal que se encuentre en un
+radio de 90". Los objetos mágicos (y los que estén atendidos o transportados)
+¿pueden evitar el daño con una salvación con éxito de Reflejos (CD 19).
+¡Las demás androesfinges son inmunes a estos efectos. La CD de la
+o utiliza el bonificador de Carisma.
+Labor”
+Conjuros: una androesfinge lanza conjuros divinos como si fuera un
+dlérigo de 6) nivel; puede ejecutar sortilegios de la lista de clérigo y de los
+¡dominios de Bien, Curación y Protección.
+Conjuros de clérigo preparados habituales (5, 5, 5, 4, CD de la salvación 13
++nivel de conjuro): 0: curar heridas menores, detectar magia, luz, orientación
+divina, resistencia; 1.2: convocar monstruo 1, escudo de la fe, favor divino, protección ,
+contra el mal*, quitar miedo; 22: convocar monstruo 11, escudar a olro*, fuerza de
+loro, quitar parálisis, resistir energía; 3%: curar heridas graves*, huz abrasadora, luz
+del día, purgar invisibilidad.
+*Conjuros de dominio: Bien y Curación.
+CRIOESFINGE
+Bestia mágica Grande
+Iniciativa: +0
+Velocidad: 30' (6 casillas), VI 60' (mala)
+CA: 20 (1 tamaño, +11 natural), toque 9, desprevenida 20
+Ataque base/Presa: +10/+20
+Ataque:
+topetazo +15.
+Ataque completo:
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse,
+desgarramiento 1d6+3
+Cualidades especiales: visión en la oscuridad hasta
+60', visión en la penumbra
+Salvaciones: Fort +10, Ref +7, Vol +3
+Características: Fue 23, Des 10, Con 17, Int 10, Sab
+Habilidades: Avistar +1, Escuchar +11, Intimidar +8
+Dotes: Alerta, Ataque en vuelo, Ataque poderoso,
+5, Hendedura
+“Dz Entorno: desiertos cálidos
+, Organización: solitaria
+AA Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: neutral (siempre)
+(Enorme)
+Ajuste de nivel: +3 (allegado)
+Esta criatura es más grande que un
+caballo y tiene el cuerpo de león, de un
+«color tostado, grandes alas de halcón y
+cabeza de carnero.
+Esta bestia, que es siempre masculina, no es ni buena ni maligna, y carece
+de la inteligencia de la androesfinge.
+Las crioesfinges están buscando constantemente ginoesfinges, pero, si
+no encuentran ninguna, intentarán enriquecerse por encima de todo lo
+demás. El mejor trato que un aventurero puede esperar de una crioesfinge
+es un viaje seguro a cambio de todo su tesoro.
+Combate
+La crioesfinge ataca con sus garras, como hacen las de su especie, pero
+también puede golpear con sus cuernos. No lanzan conjuros, y solamente
+emplean las tácticas de batalla más simples.
+Desgarramiento (Ex): bonificador de ataque +15 c/c, daño 1d6+3.
+GINOESFINGE
+Bestia mágica Grande
+Dados de golpe: 8d10+8 (52 pg)
+Iniciativa: +5
+Velocidad: 40' (8 casillas), V1L 60" (mala)
+CA: 21 (1 tamaño, +1 Des, +11 natural), toque 10, desprevenida 20
+Ataque base/Presa: +8/+16
+Ataque completo: 2 garras +11 c/c (1d6+4)
+Espacio/Alcance: 10'/5'

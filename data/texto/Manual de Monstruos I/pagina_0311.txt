@@ -1,0 +1,113 @@
+salvación de Voluntad con éxito (CD 10 + 1/2 de los DG raciales de la criatura
+pavorosa + el modificador de Carisma de la criatura pavorosa; la CD exacta
+aparecerá indicada en el texto descriptivo de la criatura). Todo oponente que
+tenga éxito en la salvación será inmune a la presencia pavorosa de la criatura
+durante un día. La presencia payorosa es un efecto enajenador de miedo.
+Rayo (Sb o St): esta forma de ataque especial se comporta como un ataque
+a distancia (consulta Dirigir un conjuro, en el Manual del jugador). Golpear con
+un rayo requiere efectuar un ataque de toque a distancia, ignorando armaduras,
+armaduras naturales y escudos y utilizando el bonificador de ataque a distancia de
+la criatura. Los ataques de rayo no poseen incremento de distancia. La descripción
+de la criatura especificará el alcance máximo, los efectos y cualquier TS aplicable.
+Reducción del daño (Ex o Sb): una criatura con esta cualidad especial ignora
+el daño de la mayoría de armas y ataques naturales. Sus heridas se curarán inmediatamente o las armas rebotarán sin infligirle daño (en cualquier caso, el oponente será consciente de que su ataque no ha surtido efecto). La criatura sufrirá el
+daño normal de los ataques de energía (incluso aquellos de naturaleza no mágica),
+conjuros y aptitudes sortílegas y sobrenaturales. A veces, la criatura puede ser
+dañada normalmente por un arma mágica tal y como indicamos a continuación,
+La ficha indicará la cantidad de daño ignorado (normalmente, entre 5 y 25
+puntos) y el tipo de arma capaz de negar la aptitud. Por ejemplo, la ficha del
+hombre-lobo dice: “reducción del daño 10/plata”; cada vez que un oponente
+alcance al hombre-lobo con su arma, el daño que inflija se verá reducido en 10
+puntos (hasta un mínimo de 0). Sin embargo, un arma argentada infligirá todo
+el daño a la criatura. Algunos monstruos son vulnerables al daño contundente,
+cortante o perforante. Por ejemplo, los esqueletos poseen una reducción del
+daño 5/contundente. Cuando son golpeados por armas cortantes o perforantes, el daño infligido por cada ataque se reduce en 5 puntos, pero las armas
+contundentes infligen el daño completo.
+Algunos monstruos son vulnerables a ciertos materiales, tales como la
+plata refinada (NAT: también llamada alquímica o pura por habérsele extraído las
+impurezas), la adamantita y el hierro frío (NAL: también llamado hierwo sin forjar
+o templado en frío, por haber sido templado a una temperatura más baja de lo normal,
+lo que hace que sea más quebradizo). Los ataques de las armas que no sean del
+material adecuado sufrirán la reducción del daño, incluso si el arma posee
+un bonificador de mejora. Ejemplos: la reducción del daño del hombre-lobo
+10/plata, la del gólem de hierro 15/adamantita y la de la ninfa 10/hierro frío.
+Algunos monstruos son vulnerables a las armas mágicas. Cualquier arma
+mágica que posea al menos un bonificador de mejora +1 a las tiradas de ataque
+y daño se sobrepone a la reducción del daño de esos monstruos. Las armas
+naturales de tales criaturas (pero no sus ataques con armas) se consideran armas
+mágicas en lo referente a sobreponerse a la reducción del daño. Por ejemplo, la
+gárgola posee una reducción del daño 10/mágica y puede golpear comosi fuera
+un arma mágica para los efectos de sobreponerse a la reducción del daño.
+Unos pocos monstruos muy poderosos, tales como el solar y la tarasca, solamente son vulnerables a armas épicas; o sea, a armas mágicas con al menos un
+bonificador de mejora de +6. Las armas naturales de tales criaturas también se
+consideran armas épicas en lo referente a sobreponerse a la reducción del daño.
+Algunos monstruos son vulnerables a las armas de alineamiento bueno, caótico, legal o maligno. Cuando un clérigo lanza alinear arma, las armas afectadas
+pueden obtener uno de esas propiedades o más, y ciertas armas mágicas también poseen esas propiedades, Por ejemplo, muchos demonios tanari y diablos
+baatezu poseen una reducción del daño 10/bueno, mientras que muchos celestiales poseen una reducción del daño 10/maligno. Una criatura con un subtipo
+de alineamiento (bueno, caótico, legal o maligno) puede sobreponerse a este tipo
+de reducción del daño con sus armas naturales y las armas que empuñen como
+si dichas armas o armas naturales poseyeran un alineamiento (o alineamientos)
+que correspondan a los de los subtipos de la criatura, y por ello las criaturas del
+ejemplo pueden sobreponerse a la reducción del daño como si sus armas y
+armas naturales tuvieran alineamiento maligno y bueno, respectivamente,
+Cuando después de la barra separadora figura un guión (—*) ningún arma
+niega la reducción del daño.
+Unas pocas criaturas pueden ser dañadas por más de un tipo de arma. Por
+ejemplo, el demonio babau posee una reducción del daño 10/buena o hierro
+frío. Tanto un tipo de arma como otro, de alineamiento bueno o de hierro frío,
+se sobreponen a su reducción del daño.
+Algunas otras pocas criaturas requieren combinaciones de diferentes tipos de
+ataques para sobreponerse a sus reducciones del daño. El ghaele eladrín posee
+una reducción del daño 10/hierro frío y maligna, lo que quiere decir que unarma
+debe haber sido templada en frío y poseer alineamiento maligno para sobrepo-.
+nerse a la reducción del ghacle eladrín. Un liche posee una reducción del daño
+15/contundente y mágica, lo que significa que solamente las armas contundentes
+con al menos un bonificador de mejora +1 le infligen el daño completo. Un arma
+que sea de una categoría pero que no tenga la otra propiedad no servirá para sobreponerse a la reducción del daño de la criatura, una espada mágica o una maza no
+mágica no serán mejores para dañar al liche que cualquier otra arma.
+Regeneración (Ex): una criatura con esta aptitud es difícil de matar, y todo
+el daño que se le inflige se considera no letal. La criatura regenerará automáticamente el daño no letal a un ritmo fijo por asalto, tal y como se indique en su.
+ficha (un troll, por ejemplo, tiene regeneración 5”). Ciertas formas de ataque,
+normalmente el fuego y el ácido, infligirán daño letal a la criatura, que la aptitud
+no podrá regenerar. El texto descriptivo del monstruo indicará los detalles,
+Una criatura regeneradora que caiga inconsciente a consecuencia del
+daño no letal sufrido podrá ser despacahada por medio de un golpe de gracia,
+(consulta el Manual del jugador al respecto). Este ataque no puede pertenecera
+ningún tipo que pase a ser automáticamente daño no letal.
+Las formas de ataque que no inflijan daño haciendo perder puntos de golpe (por,
+ejemplo, la mayoría delos venenos y la desintegración) ignoran la regeneración. Esta
+aptitud tampoco sirve para recuperar los puntos perdidos a causa de la inanición, la
+sed o la asfixia. Las criaturas regeneradoras pueden recuperar porciones perdidas
+de su cuerpo y pueden reengancharse extremidades y fragmentos corporales; los
+detalles al respecto se indicarán en la ficha de la criatura. Los fragmentos cercenados .
+que no se reenganchen se pudrirán y morirán de forma normal.
+Una criatura debe tener una puntuación de Constitución para poseer la
+aptitud de Regeneración.
+Resistencia a conjuros (Ex): una criatura con RC puede evitar los efectos
+de los conjuros y aptitudes sortílegas que la afecten de una manera directa. Para.
+determinar si un conjuro o aptitud sortilega funciona, el lanzador de conjuros
+debe realizar una prueba de nivel de lanzador (1d20 + nivel de lanzador). Si el
+resultado es igual o superior al valor de RC de la criatura, el sortilegio funcionará con normalidad, aunque la criatura seguirá teniendo derecho a un TS.
+Resistencia a la energía (Ex): una criatura con esta cualidad especial
+ignora parte del daño del tipo indicado cada vez que se le inflige daño de esa
+clase (normalmente, por ácido, frío, fuego o electricidad). La ficha indicará el
+tipo y la cantidad de daño ignorado. Por ejemplo, una lilenda posee Resistencia al fuego 10, por lo que ignora los primeros 10 puntos de daño por fuego
+infligidos cada vez que sea alcanzada por un ataque que inflija daño por fuego.
+Resistencia a la expulsión (Ex): una criatura que posea esta aptitud especial
+(porregla general, un muerto viviente) es más difícil de afectar por clérigos y paladines (consulta al respecto Expulsar o reprender muertos vivientes, en el Manual
+del jugador). A la hora de resolver un intento de expulsar, reprender, comandar
+o reforzar muertos vivientes, añade el bonificador indicado al total de DG de la
+criatura. Por ejemplo, una sombra posee “resistencia ala expulsión +2” y 3 DG. Los
+intentos de expulsar, reprender, comandar o reforzara la sombra tratarán a la criatura comosi tuviera 5 DG, aunque ésta tendrá 3 DG para cualquier otro efecto.
+Sentido ciego (Ex): mediante la utilización de otros sentidos que no sean la
+vista, tales como un olfato u oído agudo, una criatura con sentido ciego puede
+detectar cosas que no puede ver, Habitualmente, quien la posea no necesita,
+realizar pruebas de Avistar o Escuchar para localizar con precisión a una criatura
+dentro del alcance de su aptitud de sentido ciego. Cualquier oponente que la
+criatura no pueda ver todavía tienen ocultación total contra la criatura con sentido.
+ciego, y la criatura aún y así tiene la posibilidad normal de fallo cuando ataque a,
+enemigos que tengan esa ocultación. La visibilidad todavía afecta al movimiento.
+de las criaturas con sentido ciego. Una criatura con sentido ciego a pesar de eso no.
+recibe su bonificador de Destreza ala CA contra ataques que no pueda ver.
+Sentido de la vibración (Ex): una criatura con sentido de la vibración
+es sensible a las vibraciones del suelo y puede localizar de forma automática

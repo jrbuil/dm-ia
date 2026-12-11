@@ -1,0 +1,82 @@
+Hojas de furia (Sb): tres veces al día, un ciclónido puede ex
+pandirse hacia delante en un radio de 15, ocupando dicho espa
+tio por completo, con sus armas giratorias. Este atraque inflige
+10d6 puntos de daño cortante a toda cratura que se encuentre
+dentro de esta zona (CD 26 Reflejos mitad). Inmediatamente tras
+este ataque, el ciclónido vuelve a su tamaño y forma normales.
+Una vez que ha utilizado su ataque de hojas de furia, debe esperar
+1d++1 asaltos, antes de poder volver a hacerlo. Un ciclónido no
+puede hacer uso de las hojas de furia y del torbellino a la vez.
+Torbellino (Sb): un ciclónido puede intensificar el aire giratorio
+que conforma su forma normal, hasta alcanzar la fuerza de un torbellino, como acción gratuita. Cuando esto sucede, se transforma
+enuna masa de aire, un torbellino armado, de 5 de ancho y 20' de alto.Toda criatura que sea al menos dos categorías de tamaño inferioresal ciclónido y que entre en contacto con él, debe conseguir una
+salvación de Reflejos (CD26) o se llevará 3dé6 puntos de daño, Aunque logre dicha salvación, una criatura alcanzada debe realizar inmediatamente una segunda salvación de Reflejos contra la misma
+CD. El fracaso significa que la criatura afectada resulta atrapada por
+losvientos, llevándose 1d8 puntos de daño adicional en ese asalto y
+en cada asalto posterior, en el que permanezca suspendido en el aire. (El ciclónido también puede dirigir ataques armados contra las
+criaturas atrapadas dentro de su torbellino, si lo desea, aunque no
+gana bonificadores especiales por ello). Una criatura arrojada, puedesalir del torbellino con una salvación de Reflejos con éxito, aunque sigue llevándose daño en el asalto en que lo hace.
+Un ciclónido también puede hacer que su torbellino toque el
+suelo, levantando una nube giratoria de polvo de 10' de radio, Esta
+nube oscurece la visión (incluida la visión en la oscuridad) más allá
+de 5, Las criaturas que se encuentren a esta distancia de 5, tienen
+media ocultación y los que se hallen mas allá, tienen una ocultación
+total Una criatura apresada en esta nube de polvo, debe conseguir
+una prueba de Concentración (CD20) para lanzar un conjuro.
+Invisibilidad (Sb): cuando lo desee, un ciclónido puede suprimirel torbellino y volverse invisible. Por otra parte, esta aptitud funciona como un conjuro de invisibilidad (nivel de lanzador 205).
+Verlo invisible (Sb): esta aptitud funciona como el conjuro ver
+linvisible (nivel de lanzador 20) salvo que siempre está activa.
+Combate con múltiples armas superior (Ex): un ciclónido lucha.con seis armas a la vez. Ya que la criatura es una amalgama de
+muchos guerreros muertos, cada arma es controlada por una mente
+inteligente y separada, Así, el ciclónido no sufre penalización en titadas de ataque con múltiples armas, y el número de ataques y el bonificador al daño para cada arma, están calculados como si el arma
+fuera blandida por una mano hábil.
+Rasgos de muerto viviente: un ciclónido es inmune a los efectos
+enjenadores, el veneno, el sueño, la parálisis, el arurdimiento, la enfermedad, los efectos mortales, los efectos nigrománticos y cualquier efeclo que requiera una salvación de Fortaleza, a menos que también fun
+cione sobre objetos. No está sujeto a golpes críticos, daño atenuado,
+deño de caracteristica, consunción de energía o muerte por daño masiw.Nose puede revivir a un ticlónido y la resurrección sólo funciona si
+dlo desea. La criatura tiene visión en la oscuridad (60 de distancia).
+Competencia con arma: un ciclónido es competente con todas las armas marciales y simples.
+Cieno Gargantuesco
+Iniciativa: —5
+Velocidad: 20'
+CA: 1 (4 tamaño, 5 Des), toque 1, desprevenido 1
+Ataques: 2 golpetazos +26 c/c
+Daño: golpetazo 2d8+15, más consunción de caracteristicas
+más herida
+Frente/Alcance: 30 30/15
+Ataques especiales: consunción de caracteristicas, fundir
+huesos, envolver, herida
+Cualidades especiales: cieno, vista ciega 60', RD 30/+5, KC 32
+Salvaciones: Fort +15, Ref +1, Vol +1
+Características: Fue 40, Des 1, Con 28, Int-, Sab 1, Car 1
+Terreno/Clima: subterráneo/cualquiera
+Organización: solitario
+Valor de desafío: 21
+Jesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 21-30 DG (Gargantuesco); 31-60 DG (Colosal
+Los cienos óseos se deslizan por los subterráneos, escarbando en
+busca de huesos. A estas repugnantes criaturas se las llama también tumbas rodantes, por todos los huesos que flotan en sus
+cuerpos
+Un cieno óseo es una masa inmensa y ondulante de porquería
+del color de los huesos blanqueados. Proruberancias óseas irr
+lares sobresalen de la masa del monstruo aquí y allá, y más huesos
+en diversas fases de digestión se hallan suspendidos en su cuerpo
+translúcido. Un cieno óseo suele mantener una forma más o. menos esférica, que mide más de 30' de diámetro, y pesa más de
+40.000 libras, si bien puede alterar su forma para pasar a través de
+una abertura pequeña, hasta de 5 x 5. Debido a que los huesos
+que contiene prestan a su masa amorfa una consistencia mayor
+que la del cieno típico, el cieno óseo necesita un asalto para conseguir pasar por una abertura demasiado pequeña para sus di
+mensiones normales.
+COMBATE
+El cieno óseo ataca golpeando a sus oponentes o rodando sobre
+ellos. Siempre que sea posible, tratará de envolver a sus oponentes, de modo que pueda usar su aptitud de fundir huesos. Los ata
+ques de un cieno óseo causan heridas que sangran.
+Consunción de características (Ex): un ataque de golperazo
+del cieno que tenga éxito absorberá parte de la estructura ósea de
+la víctima. Todo impacto cuerpo a cuerpo infligirá 1d de consunción de Fuerza, 1d6 de consunción de Destreza y 1d6 de consunción de Constitución. Si el golpe es crítico, la cantidad consu
+mida de cada caracteristica es doble. Cada vez que consume
+características, el cieno óseo recupera 5 puntos de daño (10 con
+un golpe crítico) que haya sufrido. Si la cantidad de puntos recu
+perados excede el daño sufrido por la criatura, ganará este exceso
+en forma de pg temporales por un período de 1 hora.

@@ -1,0 +1,120 @@
+de sus víctimas e infestar tanto a las vivas como a las muertas, utilizándolas
+como horribles marionetas vivientes (o muertas vivientes) para llevar a
+cabo actos de iniquidad que una plaga de insectos jamás podría intentar.
+Los ataques de enjambre de una plaga de avispas infernales se consideran como un arma de alineamiento maligno y un arma mágica para los
+efectos de sobreponerse a la reducción del daño.
+Distracción (Ex): cualquier criatura viva que empiece su turno con
+¡una plaga de avispas infernales en su casilla deberá tener éxito en una
+¡salvación de Fortaleza (CD 18) o quedará mareada durante 1 asalto. La CD
+¿de la salvación utiliza el bonificador de Constitución.
+¡Habitar (Ex): una plaga de avispas infernales puede entrar en el cuerpo de
+¡una criatura muerta o indefensa reptando a través de su boca y demás orificios
+corporales. Habitar requiere 1 minuto; la víctima debe ser de tamaño Pequeño,
+Mediano o Grande, aunque 4 plagas juntas pueden habitar una criatura
+Enorme. La plaga puede abandonar el cuerpo habitado en cualquier momento,
+aunque hacerlo requiere 1 asalto completo. Cualquier ataque contra el huésped
+¡inflige también la mitad del daño a la plaga de avispas infernales, aunque las
+¡inmunidades y resistencias de la plaga pueden negar parte o todo de ese daño.
+¡—Siuna plaga de avispas infernales habita un cadáver, puede restablecer el
+¿movimiento de la criatura y controlarlo, transformándolo en efecto en un
+zombi del tamaño apropiado mientras la plaga permanezca en su interior.
+Si una plaga de avispas infernales habita un cuerpo vivo, puede neutralizar
+el efecto de su propio veneno y controlar los movimientos y actos de la víctima como si estuviera utilizando sobre ella dominar monstruo. Las avispas
+infernales consumen rápidamente a una víctima viva, infligiendo al cuerpo
+huésped 2d4 puntos de daño de Constitución por hora que lo habiten. Un
+¿cuerpo reducido a Constitución O estará muerto.
+| Unacriatura habitada por avispas infernales es relativamente fácil de
+¿descubrir, debido a que se puede notar la forma de los insectos que reptan
+¿bajo su piel. La plaga es lo bastante inteligente como para intentar escon-
+¡der debajo de ropajes amplios o una gran capa su presencia para evitar
+¡ser detectada. Puede intentar una prueba de Disfrazarse para esconder el
+¿hecho de que habite a un huésped, con una penalización de —4 si en ese
+¿momento está habitando un cuerpo Pequeño.
+Un conjuro de quitar enfermedad o sanar lanzado sobre una víctima
+habitada obligará a la plaga de avispas infernales a abandonar su huésped.
+Mente colectiva (Ex): cualquier plaga de avispas infernales que tenga al
+menos 1 punto de golpe por DG (o 12 puntos de golpe para una plaga estándar de avispas infernales) forma una mente colectiva, lo que le proporciona
+una puntuación de Inteligencia de 6. Cuando una plaga de avispas infernales cae por debajo de ese umbral, se convierte en descerebrada.
+Veneno (Ex): herida, Fortaleza CD 18, daño inicial y secundario 1d6
+Destreza. La CD de la salvación utiliza el bonificador de Constitución.
+PLAGA DE CIEMPIES
+Sabandija Diminuta (plaga)
+Dados de golpe: 9d8-9 (31 pg)
+Iniciativa: +4
+Velocidad: 20' (4 casillas), trepar Tr 20
+¿CA; 18 (+4 tamaño, +4 Des), toque 18, desprevenida 14
+¿Ataque base/Presa: +6/—
+Ataque: enjambre (2d6 más veneno)
+Ataque completo: enjambre (2d6 más veneno)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción, veneno
+Cualidades especiales: inmune al daño por armas, rasgos de plaga,
+: rasgos de sabandija, sentido de la vibración 30”, visión en la oscuridad
+hasta 60'
+Salvaciones: Fort +5, Ref +7, Vol +3
+¿Características: Fue 1, Des 19, Con 8, Int -, Sab 10, Car 2
+Habilidades: Avistar +4, Trepar +12
+¿Dotes: Sutileza con las armas?
+Entorno: subterráneo
+Organización: solitaria, maraña (2-4 plagas) o colonia (7-12 plagas)
+Valor de desafío: 4
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: ninguno
+Ajuste de nivel: —
+Una masa brillante que no deja de retorcerse de insectos de un azul negruzco,
+avanza como un ejército venenoso,
+Una plaga de ciempiés es una masa reptante de ciempiés voraces que
+puede trepar por encima de los obstáculos para alcanzar a su presa.
+Combate
+Una plaga de ciempiés intenta rodear y atacar a cualquier presa viva a la
+que encuentre. Su ataque de enjambre inflige 2d6 puntos de daño a cualquier criatura cuyo espacio ocupe la plaga a final de su movimiento.
+Distracción (Ex): cualquier criatura viva que empiece su turno con
+una plaga en su casilla deberá tener éxito en una salvación de Fortaleza
+(CD 13) o quedará mareada durante 1 asalto. La CD de la salvación utiliza
+el bonificador de Constitución.
+Veneno (Ex): herida, Fortaleza CD 13, daño inicial y secundario 1d3
+Destreza. La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: una plaga de ciempiés posee un bonificador racial de +4
+a las pruebas de Avistar y Esconderse y un bonificador de +8 a las pruebas
+de Trepar. Utiliza su modificador de Destreza en vez del de Fuerza para
+tales pruebas y siempre puede elegir 10 en tales pruebas, incluso si está
+apresurada o amenazada.
+PLAGA DE LANGOSTAS
+Sabandija Diminuta (Plaga)(plaga)
+Dados de golpe: 6d8-6 (21 pg)
+Iniciativa: +4
+Velocidad: 10' (2 casillas), Vl 30' (mala)
+CA: 18 (+4 tamaño, +4 Des), toque 18, desprevenida 14
+Ataque base/Presa: +4/—
+Ataque: enjambre (2d6)
+Ataque completo: enjambre (2d6)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción
+Cualidades especiales: inmune al daño por armas, rasgos de plaga,
+rasgos de sabandija, visión en la oscuridad hasta 60'
+Salvaciones: Fort +4, Ref +6, Vol +2
+Características: Fue 1, Des 19, Con 8, Int—, Sab 10, Car 2
+Habilidades: Avistar +4, Escuchar +4
+Dotes: —
+Entorno: llanuras templadas
+Organización: solitaria, nube (2-7 plagas) o azote (11-20 plagas)
+Valor de desafío: 3
+Tesoro; ninguno
+Alineamiento: neutral (siempre)
+Avance: ninguno
+Ajuste de nivel: —
+Una nube chasqueante que se arremolina de insectos voraces parecidos a los
+saltamontes aletea rápidamente más y más cerca, llenando el aire con un
+zumbido de tono agudo.
+Una plaga de langostas es una nube de miles de sabandijas aladas que
+devoran todo material orgánico que encuentran en su camino,
+Combate
+Una plaga de langostas intenta rodear y atacar a cualquier presa viva a la
+que encuentre. Su ataque de enjambre inflige 2d6 puntos de daño a cualquier criatura cuyo espacio ocupe la plaga a final de su movimiento.
+Distracción (Ex): cualquier criatura viva que empiece su turno con
+una plaga en su casilla deberá tener éxito en una salvación de Fortaleza
+(CD 12) o quedará mareada durante 1 asalto. La CD de la salvación utiliza
+el bonificador de Constitución.
+Veneno (Ex): herida, Fortaleza CD 13, daño inicial y secundario 1d3
+Destreza. La CD de la salvación utiliza el bonificador de Constitución.

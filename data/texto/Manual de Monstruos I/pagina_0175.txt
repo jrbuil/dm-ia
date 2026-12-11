@@ -1,0 +1,104 @@
+igual que hacen los lobos normales. En forma híbrida, pueden e
+armas manufacturadas o luchar con sus garras y mordisco.
+Derribar (Ex): cuando el señor de los hombres-lobo en
+de lobo terrible acierta con su ataque de mordisco puede i
+derribar a su oponente como acción gratuita (modificador de
+prueba) sin realizar ataque de toque ni provocar ataque de of
+dad. Si falla, el oponente no podrá reaccionar intentando de:
+animal.
+Empatía con los lobos (Ex): esta criatura puede comunicarse
+lobos y lobos terribles y posee un bonificador racial de +4 a las:
+basadas en Carisma contra lobos y lobos terribles.
+Forma alternativa (Sb); un señor de los hombres-lobo puede
+la forma de un lobo terrible o de un híbrido bípedo.
+Maldición de licantropía (Sb): cualquier humanoide o
+alcanzado por un ataque de mordisco de un señor de los hombres
+forma animal o híbrida deberá tener éxito en una salvación de E
+(CD15) o contraerá la licantropía.
+Habilidades: “los señores de los hombres-lobo en forma h
+animal poseen un bonificador racial de +4 a las pruebas de Super:
+cuando rastrean mediante el olfato.
+Posesiones: camisote de mallas +2 de mithril, escudo pesado +3, espada
++2, guanteletes de fuerza de ogro, capa de resistencia +2, arco largo comp:
+gran calidad (bonificador +4 a Fue) (señores de los hombres-lobo
+tes tendrán distintas posesiones).
+HOMBRE-O0SO
+Este humanoide gigantesco está cubierto por un pelaje hirsuto de colo
+y posee largas garras y una cara parecida a la de un oso. Lleva una gro
+en una de sus zarpas.
+Hombre-oso, forma humana
+Humanoide Mediano
+(cambiaformas, humano)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 15 (+2 natural, +3 cuero tachonado),
+toque 10, desprevenido 15
+Ataque base/Presa: +5/+6
+Ataque: gran hacha +6 c/c (1d12+1/x3)
+o hacha arrojadiza +5 a distancia (1d6+
+Ataque completo: gran hacha +6 c/c (1d12+1/x3) o hach
+arrojadiza +5 a distancia (1d6+1)
+Espacio/Alcance: o
+Ataques especiales:  —
+Cualidades especiales: empatía con los osos, forma alternativ.
+olfato, visión en la penumbra
+Salvaciones: Fort +8, Ref +5, Vol +4
+Características: Fue 13, Des 12, Con 11,
+Habilidades: Avistar +4, Escuchar +4, Nadar +1,
+Trato con animales +3
+Dotes: Aguante, Ataque múltiple, Ataque
+poderoso, Correr, Rastrear*, Voluntad
+de hierro?
+Entorno: bosques fríos
+Organización: solitario, pareja, familia (3-4) o comitis
+(2-4 más 1-4 osos pardos)
+Valor de desafío: S
+Tesoro: estándar
+Alineamiento: legal bueno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: +3
+sgrimir Los hombres-oso en forma humanoide tienden a ser corpulentos, muscu-.
+losos y peludos. Su pelo castaño es espeso, y los varones suelen lleyar barba..
+¿forma Pueden tener el cabello rojo, rubio, color marfil o negro, coincidiendo con..
+ntentar el pelaje de su forma ursina, Visten prendas sencillas y adornos de cuero:
++15 ala que resulten fáciles de quitar, arreglar o reemplazar. En su forma de animal,
+ortuni- los hombres-oso son temperamentales y gruñones. Solamente les gusta su
+ribar al propia compañía, y buscan criaturas malignas para acabar con ellas.
+conlos. Combate
+pruebas Los hombres-oso en forma animal combaten igual que los osos pardos, En]
+forma humanoide o híbrida, prefieren las armas grandes y pesadas, tales como.
+asumir las grandes hachas o los espadones. La gran hacha de un hombre-oso es un
+arma Mediana, por lo que puede blandirla a una sola mano en forma híbrida.
+gigante Agarrón mejorado (Ex): para utilizar esta aptitud, el hombre-oso.
+lobo en debe tener éxito con un ataque de garra. Entonces puede intentar efectuar!
+ortaleza una presa como acción gratuita sin provocar un ataque de oportunidad.
+Empatía con los osos (Ex): esta criatura puede comunicarse con los
+brida o osos y osos terribles y posee un bonificador racial de +4 a las pruebas basa-.
+vivencia das en Carisma contra osos y osos terribles.
+Forma alternativa (Sb): un hombre-oso puede asumir la forma de un
+bastarda oso pardo o la de un híbrido de oso y humanoide.
+1esto de Maldición de licantropía (Sb): cualquier humanoide o gigante alcanzado.
+diferen- por un ataque de mordisco de un hombre-oso en forma animal o híbrida deberá
+tener éxito en una salvación de Fortaleza (CD15) o contraerá la licantropía,
+Habilidades: los hombres-oso poseen un bonificador racial de +4 a las
+pruebas de Nadar en cualquier forma de oso.
+“marrón |
+n hacha El hombre-oso que te presentamos aquí es un combatiente humano de
+1: nivel y licántropo nacido, que posee las puntuaciones de característica.
+Hombre-0so, forma de oso Hombre-oso, forma híbrida
+Humanoide Grande Humanoide Grande
+(cambiaformas, humano) (cambiaformas, humano)
+toque 10, desprevenido 16 toque 10, desprevenido 16
+agarrón mejorado, maldición maldición de la licantropía
+de la licantropía
+1, empatía con los osos, forma alternativa, empatía con los osos, forma
+olfato, RD 10/plateada, visión alternativa, olfato, RD 10/plateada,
+en la penumbra visión en la penumbra
+Avistar +4, Escuchar +4, Nadar +13, Avistar +5, Escuchar +4, Nadar +9, Trato
+Trato con animales +3 con animales +3
+(igual que en forma humana) (igual que en forma humana)
+bosques fríos bosques fríos
+a (igual que en forma humana) (igual que en forma humana)
+estándar estándar
+legal bueno (siempre) legal bueno (siempre)
+según clase de personaje según clase de personaje

@@ -1,0 +1,111 @@
+no actúan rápidamente, el tubo.se va corriente abajo y.se pierde en un
+asalto. El tubo contiene el tesoro. €
+Para los personajes será difícil atrapar el mapa a no.ser.que reaccionen
+con rapidez y saquen una buena tirada. .Sin embargo, la recompensa es
+muy buena, pues este mapa muestra un pasaje secreto que, de lo contra- 4.
+rio, probablemente no descubrirían. ¿
+Tesoro: dentro de este tubo impermeable de marfil hay un mapa de.
+¡vitela manchado por alguna que otra filtración de agua. j
+Según como decidas hacerlo, este mapa puede representar las demás.)
+¿habitaciones de la bodega del monasterio (si quieres desarrollarlas y.con-¿
+¡tinuar con la aventura) o algún otro sitio. que quieras usar como trampo- |
+¿lín para otras aventuras.
+3. Cámara ceremonial vacía
+Esta habitación grande y cuadrada parece un callejón sin salida. La
+bóveda arqueada que forma su techo se eleva hasta 25' en su parte
+central. En el lado este de la cámara, una corriente de agua de S' de
+ancho va de norte a sur. H
+Este área puede representarse mediante la habitación de 3 por 5 casillas que está al |
+sur del área de la que vienen los PJs (ignora las paredes que bloquean las dos casillas de la esquina sureste).
+Después de la muerte de un creyente, los monjes traían aquí su cuerpo, lo purificaban y lo trasladaban a su lugar final de reposo en las criptas. Aquí había
+Luna plataforma de madera puesta contra la pared, que servía de estrado en el
+| que haceruna ceremonia, y que era también el medio paraaccedera una puerta secreta que conduce a las criptas que hay en dirección oeste. La plataforma
+¿ya no está en este sitio desde hace mucho años; cuando estaba aquí,.se elevaba
+¿hasta unos 9 por encima del suelo y la parte inferior. de la puerta secreta em-
+¡pezaba 1 por encima de la plataforma. Hay dos agarraderas justo por encima
+¿del nivel de la desaparecida plataforma y que parecen poco más que protubeirancias de la pared: pero, cuando se empujan simultáneamente, abren una
+porción dela pared de 5' por 5' que, con un gran rechinar, sale al exterior.
+Para seguir avanzando por la bodega del monasterio, los PJs deberán resolver el enigma de cómo abrir el pasadizo secreto. Los dos agarraderas.que es necesario empujar simultáneamente están a 10' del suelo, en las casillas adyacen- ,
+tesala esquina suroeste de la habitación. Antes de que los personajes empiecen]
+asuponerlo, deberán enfrentarse a los otros ocupantes de la habitación. +
+Criaturas: tres necrófagos que están al acecho en el extremo este de,
+esta cámara al otro lado de la corriente de 5' de ancho. Se abalanzan para
+atacar a los PJs en cuanto todos ellos hayan entrado en esta cámara.
+A partir de aquí
+Si usas estas tres áreas de encuentro al comienzo de una aventura en los
+¿pasillos y cámaras que hay bajo el monasterio, podrás llevar la aventura en
+lla dirección que quieras después de que los PJs se ocupen de los necrófa-
+¿gos y descubran cómo abrir la puerta secreta. Esa puerta podría llevar a
+un largo corredor plagado de trampas (para impedir que los saqueadores
+entren en las criptas), podría proporcionar una salida hacia una enorme
+cámara con numerosos pasillos diferentes que llevan fuera de aquí... o
+cualquier otra cosa en la que puedas pensar.
+ESTADÍSTICAS DE MONSTRUOS
+Aquí están los bloques de estadísticas (una forma condensada de las estadísticas de criatura) de las criaturas mencionadas anteriormente. Estos
+bloques muestran toda la información que se necesita para jugar elen-
+¿cuentro con las arañas y el de los necrófagos. Parta tener información so-
+¡bre cómo leer un bloque de estadísticas, consulta la página siguiente.
+| En tus propias anotaciones puedes escribir esta información de manera
+¿tan detallada como desees. Lo mejor es que al principio incluyas toda la in-
+| formación que necesites; más adelante, a medida que te familiarices con las
+¿habilidades de las criaturas a través de varios encuentros, ya lo irás anotando de forma más abreviada (por ejemplo: necrófagos, pg 13 cada uno, fiebre. |
+de necrófago, parálisis, tipo muerto viviente). pi
+Araña monstruosa Pequeña (1): VD 1/2 ; sabandija Pequeña; DG;
+Atq base +0; Pre -6; Atq +4 c/c (1d4-2 y veneno, mordisco); Atq com:
+c/c (1d4-2 y veneno, mordisco); Espacio/Alcance 5'/5' AE Veneno, tela:!
+|raña; CE sentido de la vibración, rasgos de sabandija; AL N; TS Fort +2.
+| Habilidades y dotes: Ayistar +12*, Esconderse +11*, Saltar +4, Trepar +11;
+| Sutileza con un arma...
+Veneno (Ex): herida, Fortaleza CD 10, inicial y secundario 1d3 Fuel 4
++ Telaraña (Ex): esta. araña produce seda. Las arañas pueden esperar en,
+[sus telarañas y, cuando una victima pasa por debajo, descienden silencio-|
+samente sobre ellas, sujetas a una fina hebra de seda. Una única hebra de.
+seda es lo suficientemente fuerte para sostener a la araña y auna presa del.
+mismo tamaño. *Las arañas monstruosas obtienen un bonificador +8.de;
+capacidad en las pruebas de Esconderse y Moverse sigilosamente cuando,
+usan sus telarañas.
+y —Las arañas tejedoras pueden lanzar una telaraña ocho vecesal día Este
+Jataque es similar al araque con una red, pero su alcance máximo es de 50)
+con un incremento de distancia de 10', y es. efectivo contra criaturas has;
+ta una categoría de tamaño más pequeñas. La telaraña atrapa a la victima
+y no deja que se mueva. La criatura atrapada de esta manera puede esca,
+par si supera una prueba de Escapismo (CD 15).0 la rompe con una prue-,
+ba de Fuerza (CD.14). Las dos son acciones estándar... mn
+Las arañas tejedoras a menudo crean finas láminas de red pegajose.Las]
+criaturas que se aproximen a ellas deben superar una prueba de Avistar:
+(CD 20) para detectar la telaraña; de lo contrario, tropiezan con. ella y se,
+quedan atrapadas como si hubieran sufrido un ataque con éxito. Los in-!
+¿tentos de escapar o de romper la telaraña obtienen un bonificador + ]
+¿criatura atrapada tiene algún lugar donde caminar o donde agarrarse;
+mientras tira para liberarse. Cada sección de S' tiene 4 pg y las telas ti |
+una Reducción del daño (BD) 5/fuego.
+La araña monstruosa puede moverse por la tela a su velocidad de trepar y puede conocer con.exactitud la posición de una criatura.que a.
+la red.
+Sentido de la vibración (Ex): una araña monstruosa puede detectar yla
+calizar a cualquier criatura u objeto que esté en contacto con. el suelo a
+menos de 60', o a cualquier criatura u objeto que esté en contacto.con la
+telaraña con alcance ilimitado.
+Rasgos de sabandija: visión en la oscuridad hasta a: 60. Descerebrada; no
+tiene puntuación de Inteligencia, y. es inmune a todos los efectos enaje-
+¿nadores (hechizos, compulsiones,-pautas, fantasmagorías y efectos de
+moral), A
+Arañas monstruosas Menudas (6) VD 1/4; sabandijas Menudas;
+venido 12; Atq base +0; Pre -12; Atq +5.c/c (1d3-4 y veneno, mordisco);
+Atq compl +5 c/c (1d3-4 y veneno, mordisco); Espacio/Alcance 2 1/2'/0;
+AE veneno, telaraña; CE sentido de la vibración, rasgos de sabandija; AL
+Habilidades y dotes: Avistar +12*, Esconderse +15*, Saltar +0, Trepar +11;
+Sutileza con un arma. EP |
+Veneno. (Ex): herida, Eorraleza: CD 10,. inicial y secundario 1d2 Fue.
+Telaraña (Ex): las telarañas de este encuentro las ha creado su madre;
+consulta los datos de la araña monstruosa Pequeña. *Las arañas monstruosas obtienen un bonificador +8 de capacidad en las pruebas de Es
+conderse y Moverse sigilosamente cuando usan sus telarañas.
+Estas arañas monstruosas pueden moverse a lo largo de la red que. teje,
+su madre a su velocidad de trepar y pueden detectar la posición exacta de
+cualquier criatura que toque la telaraña. AR
+Sentido de la vibración (Ex): una araña monstruosa puede. detectar y_lo-
+¿calizar cualquier criatura u objeto que esté en contacto.con el suelo a menos de 60', o. cualquier criatura u objeto que esté en contacto con.
+¿raña con alcance ilimitado,
+| Rasgos de sabandija: visión enla oscuridad hasta. 260, Descerebrada; no!
+4 uesecptistración de Inteligencia, y es inmune a todos los efectos enaje-
+¿nadores. (hechizos, compulsiones, pautas, fantasmagorías y efectos de
+mol

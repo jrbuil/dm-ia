@@ -1,0 +1,93 @@
+trepar a la mitad de ésta como una acción de movimiento
+sin sufrir el penalizador de -S en su prueba de Trepar. Por
+último, puede piruetear a su velocidad completa sin sufrir el
+penalizador de -10 en sus pruebas de Piruetas.
+Ataque furtivo (Ex): Diana inflige 3d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza, Este daño adicional se aplica a los ataques a distancia
+siel objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+noson vulnerables a éste. Diana puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+ara este propósito, como una cachiporra.
+Caída ralentizada (Ex): Diana puede valerse de un muro
+próximo para ralentizar su caída. Sufre daño como si ésta
+tuviera 30' menos de los que tiene en realidad.
+Carga acrobática (Ex): Diana puede cargar a través de
+terreno difícil que normalmente ralentizaría el movimiento
+ventre aliados que obstaculicen su paso.
+Combate ágil (Ex): Diana obtiene un bonificador de
+esquiva de +2 a la CA. Cuando luche a la defensiva o use
+defensa total, éste pasa a ser de +3. Además, no sufre penalizadorasuCA oa sus tiradas de ataque cuerpo a cuerpo cuando
+esté arrodillada, sentada o tumbada.
+Encontrar trampas (Ex): Diana puede encontrar, desar-
+'maro desactivar trampas con una CD de 20 o superior. Puede
+> vilzarla habilidad de Buscar para localizar trampas mágicas
+yla de Inutilizar mecanismo para desactivarlas (CD de 25 +
+el nivel del conjuro utilizado para crearlas). Si su resultado
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+odesarmarla.
+Esquiva asombrosa (Ex): Diana conserva su bonificador
+de Destreza a la CA incluso aunque la cojan desprevenida o
+seaatacada por un enemigo invi.
+perdiéndolo en el caso de quedar inmovilizada).
+Evasión (Ex): de verse sometida a un ataque que normalente permite un TS de Reflejos para medio daño, Diana no
+sufte ninguno si realiza la salvación con éxito.
+Levantarse (Ex): Diana puede ponerse en pie desde una
+posición tumbada como una acción gratuita que no provoca
+ble (a pesar de ello, seguirá
+ataques de oportunidad.
+Maestría en habilidades (Ex): Diana domina las habilidades de Equilibrio, Piruetas, Saltar y Trepar hasta tal punto
+quepuede elegir 10 con ellas incluso bajo presión. Estas habilitades tienen la anotación “* en el bloque de estadísticas.
+Postura estable (Ex): a Diana no se le considera desprevenida cuando esté en equilibrio o escalando y obtiene un
+honificador de +4 a las pruebas de Equilibrio o Trepar para
+permanecer en el sitio cuando sufra daño.
+Rodar a la defensiva (Ex): Diana puede echar a rodar para
+sufrir menos daño cuando sus puntos de golpe vayan a quedar
+reducidos a 0 o menos por culpa de un ataque realizado con un
+arma. Si tiene éxito en un TS de Reflejos (CD igual al daño del
+ataque), sólo sufre la mitad de daño. Diana puede reaccionar
+únicamente ante ataques de los que sea consciente; si no dispone
+de su bonificadora la CA por cualquier razón, no puede utilizar
+esta aptitud. Evasión no se aplica a rodar a la defensiva.
+Posesiones: armadura de cuero tachonado +1, lanza +1, ballesta
+ligera con 20 virotes, botas de zancadas y brincos, cuerda de
+escalada.
+___ JÍRICO FOCHLUCAN (Le)
+Guerrero, ladrón, espía, poeta, campeón de los bosques...
+el lírico fochlucan es una figura legendaria que ejerce de
+heraldo y maestro de grandes reyes, campeón de la gente
+común y guardián de conocimiento largamente olvidado
+en otros lugares. Sólo los mejores y los más brillantes son
+invitados a convertirse en uno de ellos y los que finalmente
+se ganan la aprobación de los maestros del Colegio Fochlucan
+son ciertamente individuos notables, versados en esgrima,
+magia y diplomacia.
+Los que aspiran a unirse al Colegio Fochlucan se enfrentan
+aun camino largo y arduo. Los grandes bardos que lo dirigen
+escogen únicamente a individuos que han demostrado poseer
+pericia con lasarmas y el sigilo, conocimiento eingenio, talento
+soberbio con el laúd y oído para las historias de antaño. Por
+último, todos los candidatos deben estudiar primero el saber
+delos druidas, aprender las sendas de la medranza y los secretos
+ocultos de la naturaleza. Pocos pueden de hecho estara la altura
+del riguroso escrutinio de los maestros de esta escuela.
+Los líricos fochlucan van de aventuras para obtener
+información. Son espías y chismosos, siempre en guardia a
+la espera de noticias de acontecimientos que puedan alterar
+el equilibrio que pretenden mantener. Uno de ellos puede
+actuar de diplomático, mensajero o asesino, según sea necesario. Los fochlucanos creen con firmeza en el fomento de
+las carreras de otros aventureros cuyos puntos de vista se
+adhieran a los suyos, y muchos líricos se unen a compañías
+de éstos expresamente con el propósito de encaminar a sus
+compañeros a que se opongan a los enemigos adecuados y
+promuevan los intereses del Colegio Fochlucan.
+Adaptación: esta clase es una fusión entre las básicas de druida
+y bardo. Una variante interesante podría ser la adaptación de la
+clase a una combinación entre las de druida y explorador.
+Dado de golpe: d6.
+PRERREQUISITOS
+Para poder convertirse en lírico fochlucan, un personaje ha
+de reunir las siguientes características:

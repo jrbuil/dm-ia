@@ -1,0 +1,105 @@
+Concepto clave 1: las pruebas se usan para realizar algo; las salvaciones se usan para evitar algo.
+Concepto clave 2: las pruebas no siempre reflejan el nivel. Las salvaciones siempre lo hacen. Si una tarea debiera resultar sencilla para
+un personaje de nivel alto es un TS. Si crees que la tarea tiene que re-1
+sultar igual de difícil para dos personajes con la misma puntuación en |
+la característica pertinente, haz una prueba. Por ejemplo, abrir una]
+¡puerta (NAC: por las bravas).es una pura cuestión de fuerza, no de expe-|
+| riencia. Por lo tanto, es una prueba de Fuerza. El término medio es una]
+prueba de habilidad, como una de Equilibrio para evitar caer mientras |
+¡se corre por un suelo resquebrajado. Una prueba de Equilibrio sólo refleja el nivel si el personaje tiene rangos en la habilidad.
+CLASES DE DIFICULTAD
+Éste es tu trabajo: asignar CD; pero normalmente las reglas son bastante directas. Existe una regla estándar para la CD de un TS contra los
+¿conjuros, y.las criaturas y objetos mágicos con aptitudes que obligan a
+¿los demás a realizar TS siempre tienen bien especificada la CD del mis- |
+¡mo (si no es que funcionan igual que un conjuro, y empleas la regla pa-1
+ra ese conjuro). Las reglas generales son: '
+Conjuros: 10.+ nivel del conjuro + modificador de característica |
+del lanzador.
+Aptitudes de monstruos: 10 + Dados de Golpe a la mitad (1/2
+DG) + modificador de característica.
+Otros: de 10 a 20. En la duda, usa 15.
+Como ocurre con las pruebas, puede modificarse o bien la tirada de dado
+¡de los TS, o bien la CD. Consulta 'El mejor amigo del DM, en la pág. 30.
+TOMAR DECISIONES
+¡En los niveles medios (6 a 11), la mayoría de los personajes lanzan con-
+¡juros y usan objetos mágicos, muchos de los.cuales provocan efectos
+| mágicos extraños. Hacer un buen uso de los conjuros y. sus.efectos
+marca a menudo la diferencia entre una buena y una mala partida.
+VARIANTE:
+EXITO O FRACASO CRITICO
+Si un jugador saca un 20 natural (sin modificar) en una prueba, permítele
+hacer otra prueba. Si en la segunda tiene éxito, ha conseguido un crítico en
+el uso de la habilidad o de la característica, y tiene lugar algo particularmente bueno.
+Del mismo modo, si un jugador obtiene un 1 natural, tira otra vez. Si la
+segunda prueba también falla, el jugador ha tenido un fracaso crítico (una
+pifia garrafal) y sucede algo realmente malo.
+Depende de ti determinar los resultados de los éxitos o fracasos críticos.
+A continuación tienes algunos ejemplos:
+Éxitos críticos
+Mientras trepa o nada, el personaje se mueve al doble de la velocidad
+normal.
+Al usar Diplomacia, el personaje hace un buen amigo, fiable y duradero.
+Al usar una de las habilidades de Conocimiento, el personaje llega a una
+importante conclusión relacionada con la tarea entre manos.
+Al Buscar, el personaje descubre algo que de otro modo nunca hubiera
+descubierto (de haber algo que descubrir).
+Al usar Supervivencia para rastrear, el personaje deduce un detalle difícil acerca de la presa. Por ejemplo, gracias a la posición que ocupan las
+huellas de cada uno respecto de las de los otros, se percata de que los tres
+sujetos a los que está siguiendo no se llevan demasiado bien ya que, de vez
+en cuando, se paran y discuten.
+Al usar Sanar para proporcionar primeros auxilios el personaje cura 1
+punto del daño infligido al sujeto.
+DESCRIPCIÓN DE EFECTOS DE CONJURO |
+La magia es deslumbrante. Cuando los personajes lanzan conjuros o,
+usan objetos mágicos, deberás describir cómo es el conjuro, qué ven,,
+qué oyen, huelen o sienten, así como sus efectos en el juego.
+| Un proyectil mágico puede seruna emanación de energía en forma de daga
+| que cruza volando el aire. También puede ser una creación en forma de puño
+¡que impacta sobre su objetivo, o incluso la repentina aparición de una cabeza
+demoníaca que vomita un rayo de energía. Cuando alguien se vuelve invisible, desaparece. Un demonio convocado aparece de la nada entre relámpagos,
+¿de energía de color sangre y olor a azufre, Otros conjuros producen efectos,
+L visuales más obvios. Una bola de fuego y un rayo relampagueante, por ejemplo,
+se perciben sin apartarse demasiado de como se describen en el Manual del
+jugador. Pero en aras del dramatismo, podrías describir el rayo relampagueante
+como un fino arco voltaico de energía azul y la bola de fuego como un chorro,
+de fuego verde con chispas rojas centelleando en su interior. ]
+Puedes dejar que tus jugadores describan sus propios conjuros. Pero
+¿no.permitas que la descripción haga parecer que el conjuro sea.más.po-
+Lderoso de lo que es. Una bola de fuego que crea una ilusión de un dragón,
+lescupiendo es ir demasiado lejos. , 4
+¿Los conjuros sin efectos visuales obvios también pueden disponer
+de una descripción. Puesto que el objetivo que realiza un TS contra un
+conjuro sabe que algo le ha ocurrido, podrías describir un intento de,
+hechizar o de someter a compulsión como una fría garra que amenaza!
+con atenazar su. mente, de la que al final consigue librarse (si el conjuro tuviese éxito, el objetivo no tendría consciencia de tal efecto, ya que
+su mente no sería enteramente suya). : a
+El sonido puede también ser una olmos a.” descriptiva. Pue]
+¡des decir que un rayo relampagueante va acompañado de un rugiente,
+trueno. Un cono de frío suena como un susurro de viento seguido de un,
+inquietante tintineo de hielo cristalino 3
+MANEJAR LAS ADIVINACIONES 18
+Conjuros tales como augurio, adivinación y conocimiento de leyendas re-,
+quieren que proporciones información sobre la pregunta formulada. .
+Al tratar con tales adivinaciones surgen dos problemas: E
+Fracasos críticos
+Cuando Actúa, el personaje desagrada tanto al público que éste le quiere
+agredir.
+Al Trepar, el personaje cae en tan mala postura que sufre 1d6 puntos de
+daño. En la caída, destruye algunos de los agarraderos haciendo más difícil
+un posterior intento de subida (+5 CD).
+Al Disfrazarse, el personaje no sólo no parece lo que pretendía sino que
+parece algo ofensivo o desagradable para aquellos que le ven.
+Al usar Escapismo, el personaje se enmaraña y se lía todavía más: sumará
+un +5 a la CD en un próximo intento.
+Al Usar una cuerda, ésta se rompe.
+Al intentar Forzar una cerradura, la ganzúa se parte con tan mala fortuna
+que un trozo queda trabado dentro, haciendo imposible cualquier otro
+intento,
+Al usar cualquier tipo de herramienta, el personaje la rompe.
+Algunas veces, no hay nada más que pueda conseguirse (o suceder) en un
+sentido u otro, éxito o fracaso. En tal caso, ignora esta variante.
+También se recomienda ignorar esta variante cuando un personaje
+decida elegir 10 o elegir 20. No es posible conseguir un éxito crítico cuando
+todo lo que intentas hacer es acabar una tarea y no te preocupa en lo más
+mínimo hacerla del mejor modo posible. Tampoco se puede tener un
+fracaso crítico en una acción si no estás bajo ningún tipo de presión al realizar la prueba.

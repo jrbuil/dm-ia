@@ -1,0 +1,74 @@
+medades en el capitulo 3 de la Guia del dungeon Master). Estos efectos
+se manifiestan en forma de carne putrefacta y demencia. Una criatu
+ra afectada solo recibe la mitad de los beneficios de la curación mágica y natural, aunque un efecto de curar enfermedad elimina dicho mal.
+Transformación curativa (Ex): un engendro de Kyuss recupera los puntos de golpe perdidos, a un ritmo de 5 por asalto. La
+curación rápida no recupera los puntos de golpe perdidos por la
+inanición, la sed o la asfixia, ni tampoco permite que el engendro
+de Kyuss regenere o ensamble los miembros perdidos
+Resistencia a la expulsión (Ex): un engendro de Kyuss se
+considera como un muerto viviente con 6 DG, en lo concerniente
+a la expulsión, la reprensión, el comando y los intentos de reforzar.
+Rasgos de muerto viviente: un engendro de Kyuss es inmune
+a los efectos enajenadores, el veneno, el sueño, la parálisis, el arurdí
+miento, la enfermedad, los efectos mortales, los efectos nigrománticos y todo efecto que requiera de una salvación de Fortaleza, salvo
+si también funciona sobre objetos, La criatura no está sujeta a golpes criticos, daño atenuado, daño de caracteristica, consunción de
+característica, consunción de energía o muerte por daño masivo,
+No se le puede revivir y la resurrección depende de su voluntad, La
+criatura tiene visión en la oscuridad (60' de distancia).
+————ESCARABEO ETEREO
+Ajeno Menudo
+Dados de golpe: 1d8 (4 pg)
+Iniciativa: +6
+Velocidad: 10
+CA; 14 (+2 tamaño, +2 Des), toque 14, desprevenido 12
+Ataques: mordisco +2 c/c
+Daño: mordisco 1d3-1
+Ataques especiales: herida
+Cualidades especiales: rasgos de ajeno, explosión de muerte,
+desgarramiento planario
+Salvaciones: Fort +2, Ref +4, Vol +1
+Caracteristicas: Fue 8, Des 15, Con 10, Inc1, Sab9, Cara
+Habilidades: Avistar +0, Esconderse +11, Escuchar +0
+Dotes: Iniciativa mejorada
+Terreno/Clima: terrestre o subterráneo/cualquiera
+Organización: solitario, pareja, agrupamiento (3-5) o plaga
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 2-3 DG (Pequeño
+Estos inquietos escarabajos, aparentemente inofensivos, son
+nativos del
+no Etéreo. Una amplia variedad de predadores
+etéreos se alimentan de escarabeos etéreos, de modo que éstos
+lesarróllado la aptitud de huira través de las fronteras entre
+planos. A menudo se les puede encontrar en el plano Material,
+junto a edificios u otros grandes objetos junto a los que han hecho sus guaridas en el plano Etéreo,
+arabeos etéreos tienen seis patas parecidas a tentáculos? 2
+un duro caparazón quitinoso veteado de amatista, marcado qu
+arremolinados y coloridos diseños. Lucen dos pares de mandíl
+de aspecto feroz, que usan para desgarrar los límites entre
+COMBATE
+El tímido escarabeo etéreo casi siempre huye del peligro. Sisen
+forzado a combatir, muerde con sus mandíbulas, A los esc:
+etéreos no les gusta la gravedad del plano Material, de modo qe
+rif
+siempre vuelven a su plano de origen en cuanto es seguro ha
+Herida (Ex): una herida causada por un ataque de mordisco dew
+escarabeo etéreo sangrara, infligiendo en lo sucesivo 1 punto de des
+adicional en cada asalto. Varias heridas causadas por estos ataques
+que la pérdida de sangre se acumule (dos heridas infligirán 2 puntosá
+daño por asalto, etc). La hernorragia sólo puede ser detenida media
+tna prueba con éxito de Sanarí(CD 10) 0 la aplicación de un coniwnd
+curar o de otros conjuros curativos (curar circido cumtivo, y similares)
+Explosión de muerte (Ex): un escarabeo etéreo que muers és
+el plano Material explotará de forma inofensiva, causando un de
+garramiento planario (ver más adelante) entre el plano Material ydl
+plano Etéreo, Este agujero en el tejido planario durará 1d4+1 asabo:
+Desgarramiento planario (Sb): desgarrando el tejido pla
+con las mandíbulas, un escarabeo etéreo puede crear un porta
+reccional entre su propio plano y otro (normalmente el plano Mare
+rial), Este agujero entre planos parece muy pequeño, pero cualquier
+criarura Grande o menor puede atravesarlo en cualquier dirección
+El desgarramie nto planario se cierra al cabo de 1d4+1 asaltos,
+Rasgos de ajeno: el escarabeo eté posee visión en la oscut:
+dad hasta 60. No puede ser revivido ni resucitado

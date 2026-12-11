@@ -1,0 +1,86 @@
+2-13: eL uíRICO FOCHLUCAN
+Ataque S. de S. de S. de
+Nivel base Fort Ref Vol Especial
+PB +1 +0 +2 +2 Conocimiento de bardo,
+música de bardo, desligamiento
+E E E
+Vínculo (Ex): Tyrea puede controlar a Fanger como una
+ción gratuita. Además, gana un bonificador de +4 de cir-
+-cunstancia a todas las pruebas de empatía salvaje y Trato con
+animales realizadas con relación a su comadreja terrible.
+Encontrar trampas (Ex): Tyrea puede encontrar, desarmar
+'odesactivar trampas con una CD de 20 o superior. Puede utiliotarla habilidad de Buscar para localizar trampas mágicas y la
+“delnutilizar mecanismo para desactivarlas (CD de 25 + el nivel
+[conjuro utilizado para crearlas). Si suresultado en Inutilizar
+mecanismo supera en 10 o más la CD de la trampa, descubre
+¡cómo desactivarla sin tener que dispararla o desarmarla.
+Evasión (Ex): de verse sometida a un ataque que normal-
+"mente permite un TS de Reflejos para medio daño, Tyrea no
+sufte ninguno si realiza la salvación con éxito.
+Música de bardo: Tyrea puede utilizar música de bardo
+“óveces al día, Consulta el rasgo de clase bardo, pág. 29 del
+mual del jugador.
+Contraoda (Sb): usa música o poesía para contrarrestar
+os mágicos que dependan del sonido.
+Fuscinar (Sh): usa música o poesía para hacer que una o más
+criaturas queden fascinadas con ella.
+fundir valor (Sb): usa música o poesía para fortalecer a sus
+aliados frente al miedo y mejorar sus aptitudes de combate.
+Inspirar gran aptitud (Sb): usa música o poesía para ayudar
+aun aliado a tener éxito en una tarea.
+Pisadasin rastro (Ex): Tyrea no deja huella cuandose mueve
+'porentornos naturales, por lo que no puede ser rastreada.
+Rasgos de semiel£o: los semielfos poseen inmunidad a los
+Hectos mágicos de dormir. Para todos los efectos relacionados
+'conla raza, los semielfos son considerados elfos.
+Resistirla atracción de la naturaleza (Ex): Tyrea obtiene
+de++en los TS contra las aptitudes sortílegas de las fatas.
+Conjuros diarios/conocidos
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++I nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros arcanos existente
+y +1 nivel en una clase lanzadora de conjuros divinos existente
+Zancada forestal (Ex): Tyrea puede atravesar terreno
+natural con arbustos espinosos, brezos, cubierto por maleza
+y similar a velocidad normal y sin sufrir daño o verse perjudicada de otro modo. No obstante, los terrenos que hayan sido
+manipulados mágicamente para obstaculizar el movimiento
+sí que le afectarán.
+Conjuros de bardo conocidos (3/4/3 al día; 6? nivel de lanzador):
+0: atontar (CD 13), convocar instrumento, luces danzantes, mano
+del mago, nana (CD 13), sonido fantasma (CD 13); 12: alarma,
+alineamiento indetectable, disfrazarse, hechizar persona (CD 14); 22:
+detectar pensamientos (CD 15), imagen múltiple, invisibilidad.
+Conjuros de druida preparados (6*nivel de lanzador): 0: conocer
+la dirección, crear agua, curar heridas menores, detectar magia,
+purificar comida y bebida; 1%: enmarañar (CD 16), garrote, hablar
+con los animales, pasar sin dejar rastro, zancada prodigiosa; 2%:
+animal mensajero, forma arbórea, gracia felina, trepar cual arácnido;
+32: curar heridas moderadas, hablar con las plantas, tormenta de
+aguanieve.
+Posesiones: camisote de mallas de mithril +2, anillo de protección
++1, bastón almacenaconjuros +1 (veneno), arco corto de gran
+calidad con 20 flechas, capa de carisma +2, presca de sabiduría
++2, botas élficas, rollo de pergamino divino de protección contra
+la energía, lira de gran calidad, 27 po.
+_LUCHADOR CALLEJERO (Lcd
+Los luchadores callejeros han encontrado un lugar, e incluso
+algo de fama, entre las zonas sombrías y peligrosas de las grandes ciudades del mundo. Algunos dejan sus hogares, poniendo
+a prueba sus capacidades contra monstruos peligrosos en
+tumbas perdidas o luchando por placer para la nobleza, pero
+siempre recuerdan las lecciones aprendidas en las calles.

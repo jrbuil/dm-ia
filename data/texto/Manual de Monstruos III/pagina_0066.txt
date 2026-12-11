@@ -1,0 +1,91 @@
+Dragón de furia
+Dragón Grande
+Iniciativa: +7
+to Velocidad: 60' (12 casillas)
+CA: 20 (tamaño -1, Destreza +3, natural +8),
+toque 12, desprevenido 17
+Ataque base/Presa: +14/+26
+Frente/Alcance: 10/5
+Ataques especiales:  agarrón mejorado, abalanzarse,
+desgarramiento, furia, inquietar
+Cualidades especiales: inmunidad al sueño y parálisis,
+sentido ciego 30, visión en la oscuridad
+visión en la penumbra
+Tiros de salvación: Fort +15, Ref +12, Vol +10
+Características: Fue 27, Des 17, Con 23,
+Habilidades: Ayistar +15, Esconderse +9, Escuchar +1
+Saltar +31, Moverse sigilosamente +13
+Dotes: Ataque natural mejorado (garra),
+Ataque natural mejorado (mordisco),
+Ataque poderoso, Crítico mejorado (gar
+Iniciativa mejorada
+Entorno: bosques fríos
+Organización: solitario o pareja,
+Valor de desafío: 9
+Tesoro: no
+Alineamiento: normalmente caótico maligno
+Avance: 15-28 DG (Grande); 29-42 DG (Enorme)
+Ajuste de nivel: -
+Castigar el bien: una vez al día, un dragón de furia infernal
+puede realizar un ataque normal cuerpo a cuerpo para infligir 20
+puntos de daño extra contra un enemigo bueno.
+LOS DRAGONES DE FURIA
+COMO MONTURAS
+Aunque son demasiado inteligentes como para ser entrenados
+con la habilidad Trato con animales, los dragones de furia en
+ocasiones pueden ser sobornados o amenazados para sirvan
+como monturas de jinetes extremadamente poderosos. Cabalgar
+sobre un dragón de furia, incluso sobre uno completamente
+intimidado, siempre es arriesgado y el jinete siempre debe estar
+preparado para tratar con los intentos del dragón de hacerse con
+el control o volverse contra su jinete. Controlar una montura es
+especialmente difícil cuando la criatura entre en furia; todas las
+pruebas de Montar mientras el dragón está enfurecido incrementan su CD en 10.
+Un dragón de furia que sirva como montura y que esté entrenado para el combate cuesta al menos 15.000 po. Recompensas
+frecuentes a base de comida, bebida y piedras preciosas pueden
+mantener a un dragón de furia contento y relativamente leal. En
+general, el jinete de un dragón de furia debería esperar gastar
+entre 500 y 1.500 po al mes en la criatura si quiera mantener a la
+bestia contenta (o tan contenta como puede estar un dragón de
+furia).
+Dragón de furia infernal
+Dragón Grande
+20 (tamaño —1, Destreza +3, natural +8),
+toque 12, desprevenido 17
+agarrón mejorado, abalanzarse, castigar el bien,
+desgarramiento, furia, inquietar
+inmunidad al sueño y parálisis, RC 26, RD 10/magia,
+60, RE 10 (frío y fuego) 10, sentido ciego 30, visión en la
+oscuridad 60' visión en la penumbra
+5 Avistar +19, Esconderse +14, Escuchar +19, Saltar +36,
+Moverse sigilosamente +17
+Ataque natural mejorado (garra), Ataque natural
+mejorado (mordisco), Ataque poderoso, Crítico mejorado
+ra), (garra), Dureza mejorada, Hendedura, Iniciativa
+mejorada, Gran hendedura
+bosques fríos
+solitario o pareja,
+normalmente caótico maligno
+LOS DRAGONES DE FURIA
+EN EBERRON
+Los dragones de furia se pueden encontrar en grandes números
+en el continente de Argonnessen, estableciéndose en cavernas
+excavadas en riscos peligrosos cerca de la costa. También se
+les puede encontrar en un número alarmante en el continente
+de Khorvaire, peleando contra los dracos por el territorio. Los
+barcos de los principados de Lhazaar a veces llevan figuras talladas que parecen dragones de furia. Las criaturas son cazadas,
+respetadas y temidas por toda la costa oriental de Khorvaire. Las
+tribus bárbaras de Argonnessen utilizan a los dragones de furia
+como monturas.
+LOS DRAGONES DE FURIA
+EN FAERUN
+Los dragones de furia pueblan varias cadenas montañosas en el
+Este inaccesible, sobre todo en las montañas del Capitel gigante
+en Narfell y en las montañas de la Quijada del dragón en Zhesk
+y Aglarond. Dragones de furia esclavizados sirven a varios magos
+rojos de Zhay. También se les han encontrado en gran cantidad al
+sur, tan lejos como las montañas Rechonsapo del Sheír oriental.
+Los mercaderes de Shiertalaran también ha avisado de dragones
+de furia en los Huesos de la sierpe, que atacan a las caravanas
+que se acercan a la ciudad de Kormul y a las embarcaciones que
+navegan por el río Talar.

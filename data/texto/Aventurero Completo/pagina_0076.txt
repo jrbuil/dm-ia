@@ -1,0 +1,92 @@
+tución (de tener) las salvaciones de Voluntad realizadas para
+resistir ataques especiales o conjuros de su presa.
+Moverse como el viento (Ex): desde el 4? nivel, un sabueso
+puede moverse de manera sigilosa incluso a paso rápido. Ya
+no sufre el penalizador de =5 a las pruebas de Esconderse
+y Moverse sigilosamente cuando se mueve a una velocidad
+superior a la normal y sólo uno de -10 (en vez de -20) cuando
+corre (sufre el de -20 habitual cuando ataca o carga).
+Lisiar con un impacto (Ex): comenzando a 5*nivel, un
+sabueso puede asestar golpes contra su presa con tanta precisión que cada ataque con éxito también le inflige 2 puntos de
+daño a la Fuerza. Puede lisiar con un impacto con un ataque
+cuerpo a cuerpo o uno a distancia desde una distancia no
+superior a 30" Consulta el rasgo de clase del pícaro, pág. 57
+del Manual del jugador.
+Rastrear lo irrastreable (Sb): a partir del 5? nivel, un
+sabueso puede rastrear a una criatura que se halle bajo los efectos
+de pasar sin dejar rastro o efectos similares, aunque sufre un
+penalizador de -20 a su pruebas de Supervivencia al hacerlo.
+Mente escudada (Sb): a 6? nivel, un sabueso obtiene
+resistencia a conjuros contra los de adivinación igual a 15 +
+su nivel de clase de prestigio. Este beneficio no se apila con
+otras formas de resistencia a conjuros.
+Verlo invisible (St): esta aptitud, obtenida a 6 nivel, funciona como un conjuro de verlo invisible, excepto que está en
+efecto constantemente y que sólo revela presas invisibles.
+Localizar criatura (St): una vezal día, un sabueso de 7?nivel
+osuperior puede generar un efecto idéntico al de un conjuro de
+localizar criatura con un nivel de lanzador igual al de personaje.
+Libertad de movimiento (St): al alcanzar 8 nivel, un
+sabueso puede actuar con normalidad independientemente
+delos efectos mágicos que obstruyan el movimiento, como
+si estuviera influido por un conjuro de libertad de movimiento.
+El efecto tiene una duración total diaria de 1 asalto por punto
+de bonificador de Sabiduría que posea (mínimo 1). Éste tiene
+lugar de manera automática tan pronto como se aplique, dura
+hasta que se acabe o ya no se necesite y puede usarse varias
+veces al día (hasta el límite de asaltos total diario). El nivel
+de lanzador del personaje es igual al de sabueso.
+Olfato (Ex): a 9: nivel, un sabueso gana la aptitud olfato
+(ver pág. 309 del Manual de monstruos).
+Encontrar la senda (St): en el 10?nivel, un sabueso puede
+utilizar encontrar la senda dos veces al día como el conjuro. Su
+nivel de lanzador es igual al de sabueso.
+EJEMPLO DE SABUESO
+Ulfur: semiorco Btd 4/Gue 1/Sbs 3; VD 8; humanoide
+a distancia de 30' o menos (1d8+3/x3, arco largo compuesto +1);
+Tasa 2-21: eL SABUESO
+Ataque S.de S.de S.de
+Nivel — base Fort Ref Vol Especial
+22 42 +3 +3 +0  Fuerzanoletal listoy
+esperando
+(velocidad +10"), traedlos
+vivos
+42 +4 +4 +4 +1 Dedicación del cazador,
+moverse como el viento,
+presa (2)
+59 45 +4 +4 +1 Lisiarconunimpacto,
+rastrear lo irrastreable
+persecución tenaz
+(velocidad +20), ver lo
+invisible
+72 +7 45 45 +2  Localizarcriatura, presa (3)
+82 +8 +6 +6 +2 Libertad de movimiento
+9% +9 +6 +6 +3  Olfato, persecución tenaz
+(Velocidad +30)
+a distancia (1d8+3/x3, arco largo compuesto +1); AE fuerza no
+letal, hostigar (+1 CA, +1d6 daño), traedlos vivos; CE encontrar
+trampas, esquiva asombrosa, listo y esperando, persecución
+tenaz, pisada sin rastro, presa (1), rasgos de semiorco, rastrezdor veloz, visión en la oscuridad 60; AL N; TS Fort +8, Ref
+Habilidades y dotes: Avistar +10, Buscar +10, Esconderse
++13, Moverse sigilosamente +13, Reunir información +5,
+Saltar +14, Supervivencia +10 (+12 seguir rastros), Trepar
++10; Aguante, Disparo a bocajarro, Disparo preciso, Rastrear,
+Soltura con un arma (arco largo).
+Idiomas: común, orco.
+Encontrar trampas (Ex): Ulfur puede encontrar, desarmar
+o desactivar trampas con una CD de 20 o superior. Puede utilizar la habilidad de Buscar para localizar trampas mágicas y la
+de Inutilizar mecanismo para desactivarlas (CD de 25 +el nivel
+del conjuro utilizado para crearlas). Sisuresultado en Inurtilizar
+mecanismo supera en 10 o más la CD de la trampa, descubre
+cómo desactivarla sin tener que dispararla o desarmarla.
+Esquiva asombrosa (Ex): Ulfur conserva su bonificador
+de Destreza a la CA incluso aunque le tomen desprevenidoo
+sea atacado por un enemigo invisible (a pesar de ello, seguirá
+perdiéndolo en el caso de quedar inmovilizado).
+Fuerza no letal (Ex): Ulfur puede utilizar un arma cuerpo
+a cuerpo que inflija daño letal para que lo haga no letal sin
+sufrir el penalizador habitual de -4 a su tirada de ataque.
+Hostigar (Ex): Ulfur gana un bonificador de capacidad de
++1alaCA e inflige 1d6 puntos de daño adicional en todos los
+ataques que realice durante cualquier asalto en el que se mueva
+al menos 10. Éste se aplica solamente a los ataques realizados
+durante su turno, así como a los ataques a distancia contra

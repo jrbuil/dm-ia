@@ -1,0 +1,116 @@
+ACECHADOR DE LA PROGENIE NEGRA
+Con aspecto de ser un cruce entre un dragón negro y una araña de
+proporciones aberrantes, esta criatura contempla el mundo con seis
+ojos siniestros. De sus mandíbulas gotea un infecto ácido verde que
+sisea y humea al contacto con el suelo. Dos colas con púas expulsan
+glóbulos de telaraña pegajosa.
+ACECHADOR DE LA PROGENIE NEGRA VD9
+Bestia mágica Grande (sangre dracónica) siempre CM
+Inic +2; Sentidos olfato, sentido de la vibración 60”, visión en la
+oscuridad 60', visión en la penumbra; Avistar +3, Escuchar +3
+Idiomas dracónico
+CA 25, toque 11, desprevenido 23 (-1 tamaño, +2 Des, +14
+natural)
+Inmune ácido
+cada uno (1d8+3)
+A distancia 2 telarañas +11 toque a distancia cada una
+(enmarañar, Mdj, página 121)
+Espacio 10'; Alcance 5' (10' con coletazo)
+Opciones de ataque Ataque poderoso, carga mortal 4d6+9
+Acciones especiales escupir ácido
+Características Fue 23, Des 15, Con 21, Int 5, Sab 13, Car 11
+CE bendición de Tiamat (ácido)
+Dotes Ataque múltiple, Ataque poderoso, Crítico mejorado
+(mordisco), Rastrear
+Habilidades Avistar +3, Escuchar +3, Saltar +12, Supervivencia +6,
+Trepar +16
+Avance 11-183 DG (Grande); 19-30 DG (Enorme)
+Carga mortal (Ex): un acechador de la progenie negra suele
+empezar el combate cargando contra un rival. Además de
+los beneficios y perjuicios habituales de las cargas, esto
+le permite realizar un único ataque de cornada con un
+bonificador de ataque +15 que causa 4d6+9 puntos de daño.
+Telaraña (Ex): un acechador de la progenie negra puede arrojar
+dos telarañas por asalto hasta ocho veces al día. Cada uno de
+estos ataques es similar a un ataque con una red, pero tiene un
+alcance máximo de 50', con un incremento de distancia de 10',
+y será efectivo contra objetivos de tamaño Enorme o inferior.
+La telaraña aprisionará a su objetivo en el sitio, impidiéndole
+cualquier movimiento. Los intentos por escapar o romper la
+telaraña obtendrán un bonificador +5 si la criatura apresada
+dispone de algo a lo que agarrarse mientras se libera.
+Una criatura enmarañada puede escapar mediante una
+prueba de Escapismo contra CD 20 o rasgar la tela con una
+prueba de Fuerza contra CD 20. Las CD de las pruebas se
+basan en Constitución. La telaraña tiene 12 pg, dureza 0, y sufre
+doble daño por fuego.
+Un acechador de la progenie negra puede crear superficies
+de tela pegajosa de hasta 20” de lado. Suele colocar estas telas
+de forma que atrapen a las criaturas voladoras, pero también
+puede situarlas en el suelo. Las criaturas que se acerquen a
+ella deberán superar una prueba de Avistar contra CD 20 para
+detectarla; si no, caerán en la trampa y quedarán apresadas
+igual que mediante un ataque de telaraña con éxito. Cada
+sección de 5' de tela tiene 12 pg y reducción de daño 5/-.
+Un acechador de la progenie negra puede moverse por
+sus propias telarañas a su velocidad de trepar, así como
+determinar la situación exacta de cualquier criatura que esté
+tocando una sola hebra de su tela.
+Escupir ácido (Sb): un acechador de la progenie negra puede escupir
+su saliva ácida a una distancia de 60”, como acción estándar.
+Se trata de un ataque de toque a distancia sin incremento de
+distancia, que causa 5d6 puntos de daño por ácido.
+El daño por ácido aumenta 1d6 por cada 2 DG adicionales
+de la criatura.
+Bendición de Tiamat (ácido) (Sb): todos los engendros de la
+progenie de Tiamat a 5' de un acechador de la progenie negra
+obtienen inmunidad al ácido.
+Habilidades: los acechadores de la progenie negra obtienen
+un bonificador +8 racial a sus pruebas de Trepar, y siempre
+pueden elegir 10 en dichas pruebas, incluso aunque estén
+apresurados o amenazados.
+Los acechadores de la progenie negra son cazadores consumados,
+pero carecen de la inteligencia de sus progenitores dracónicos.
+Fueron creados por Tiamat para infundir pánico y pavor en sus
+presas, de los cuales extrae fuerzas la reina de los dragones malignos. Los acechadores de la progenie negra son voraces y siempre
+están ansiosos por encontrar su siguiente comida.
+Estrategias y tácticas
+Los acechadores de la progenie negra son pacientes. Ponen trampas, normalmente situando sus telarañas sobre el suelo o entre
+los árboles, según requiera la situación. Si la presa logra evitar sus
+CONOCIMIENTO SOBRE LOS ACECHADORES
+DE LA PROGENIE NEGRA
+Los personajes con rangos en Saber (arcano) pueden aprender
+más cosas sobre los acechadores de la progenie negra. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (arcano)
+CD Resultado
+14 Esta criatura es un acechador de la progenie negra, una bestia
+mágica depredadora relacionada con los dragones negros.
+Este resultado revela todos sus rasgos de bestia mágica.
+19 Los acechadores de la progenie negra son inmunes al ácido.
+Su saliva es corrosiva en grado sumo, y pueden escupirla a
+distancia considerable. Cuando cazan, pueden tejer telas de
+araña o arrojarlas desde lejos a sus presas.
+24 Un acechador de la progenie negra suele empezar el
+combate cargando y empalando a un rival con sus
+enormes cuernos. Los acechadores machos también
+emplean estos cuernos en sus competiciones de fuerza
+para obtener los favores de una hembra.
+29 Los acechadores de la progenie negra prefieren cazar
+desde la seguridad de los árboles, empleando su pericia
+en trepar para obtener ventaja sobre sus presas.
+34 Los acechadores de la progenie negra se aparean cada año,
+creando hasta seis nidos de huevos. Muchos pájaros grandes o
+criaturas voladoras se alimentan de estos huevos.
+Saber (religión)
+Resultado
+14 Los acechadores de la progenie negra forman parte de la
+progenie de Tiamat.
+19 A veces se puede encontrar a los acechadores de la
+progenie negra en compañía de adoradores de Tiamat,
+especialmente dragones negros.
+24 Los acechadores de la progenie negra desean engendrar al
+siervo definitivo de Tiamat.

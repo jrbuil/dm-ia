@@ -1,0 +1,86 @@
+——__ SABUESO SEPULC
+Muerto viviente Enorme
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 26 (natural +16, Destreza +2, tamaño -2), toque 10
+desprevenido 24
+Ataque base/Presa: +10/+32
+Ataque: mordisco +17 c/c (2d8+19)*
+Ataque completo: mordisco +17 c/c (2d8+19)*
+Frente/Alcance: 15/10'
+Ataques especiales: desgarrar 4d6+21, integración cc
+Cualidades especiales: aversión a la luz diurna, dure:
+sacrílega, presencia espantosa, rasgos de muerto vivi
+RC 23, RD 10/plata y magia, visión en la oscuridad é
+Salvaciones: Fort +7, Ref +9, Vol +12
+Características: Fue 38, Des 14, Con—, Int,
+Habilidades: —
+Dotes: Ataque poderoso*
+Entorno: llanuras frías
+Organización: solitario, pareja o banda (3-4)
+Valor de desafío: 13
+Tesoro: estándar
+Alineamiento: siempre caótico maligno
+Avance: 22-31 DG (Enorme); 32-63 DG (Gargantuesco)
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso.
+Esta criatura con la forma de un sabueso mide al m
+hasta sus hombros. Un vistazo más detallado revela que
+la criatura tiene la forma de un sabueso, su cuerpo e
+puesto de cientos de cuerpos humanoides en putrefacci
+Los sabuesos sepulcrales son un logro increíble de
+algún nigromante loco o del dios de los muertos. Su mera presencia es una proclamación del
+poder nigromántico. La manera en que los
+cuerpos que conforman la forma del sabueso
+gritan, murmuran y se mueven sirven para
+espeluznar y aterrorizar a quienes lo contemplan.
+Los sabuesos sepulcrales, una vez creados, son muertos vivientes autosuficientes
+que causan destrucción y se encuentran
+de noche vagando por las llanuras donde
+han tenido lugar batallas, o vagan en áreas
+bajo tierra lo suficientemente grandes para acomodar :
+tamaño. Durante el día excavan
+grandes agujeros para enterrarse
+y escapar del sol. Cuando los
+clérigos o los nigromantes son lo
+suficientemente poderosos como
+para mandar a un sabueso sepulcral,
+suelen utilizarlos como
+guardianes.
+Un sabueso sepulcral mide unos 20
+de alto y pesa unas
+RAL COMBATE
+Un sabueso sepulcral ataca ferozmente a cualquier criatura viva
+que encuentre. Cuando vence a un enemigo (especialmente
+humanoide), lo integra inmediatamente en su propio cuerpo,
+incluso si el enemigo aún no está muerto del todo. "
+Un sabueso sepulcral utiliza su dote de Ataque poderoso
+para atacar habitualmente con una penalización de -5 al ataque,
+ganando un bonificador +5 al daño.
+Aversión a la luz diurna (Ex): los sabuesos sepulcrales odian
+la luz diurna. Si es expuesto a la luz del día (no solamenté al conjuro luz del día), el sabueso sepulcral recibe una penalización de
+-4 a todos sus ataques, TS y pruebas de habilidad.
+rporal Desgarrar (Ex): un sabueso sepulcral que impacte con sus
+za dos garras, se agarra al cuerpo de su oponente y desgarra su
+ente, carne. Esto inflige automáticamente 4d6+21 puntos de daño
+10) adicional.
+Dureza sacrílega (Ex): un sabueso sepulcral gana un bonifcador a sus puntos de golpe igual a su modificador de Carisma x
+sus DG.
+Integración corporal (Sb): cuando un sabueso sepulcral
+reduce a puntos de golpe negativos a un humanoide vivo de
+tamaño Grande o menor, este enemigo debe realizar inmediatamente un TS de Fortaleza CD 24. Si falla el TS la víctima queda
+instantáneamente absorbida dentro de la forma del sabueso
+sepulcral, curando al sabueso una cantidad de puntos de daño
+igual a 3 x DG de la víctima. Este efecto mata a la víctima y
+dificulta a los compañeros de esta recuperar su cuerpo o equipo
+a menos que el sabueso sepulcral sea derrotado y se busque el
+cuerpo entre la pila de cadáveres resultante. La CD de la salvación
+se basa en el Carisma.
+enos 20' Presencia espantosa (Sb): un sabueso sepulcral puede ins-
+, AUNQUE pirar terror cuando ataca o carga. Las criaturas afectadas deben
+e. cons tener éxito en un TS de Voluntad CD 24 o quedarán
+estremecidas, permaneciendo en este estado
+mientras permanezcan a 60' del sabueso
+sepulcral. La CD de la salvación se basa
+en el Carisma.
+Sabueso sepulcral

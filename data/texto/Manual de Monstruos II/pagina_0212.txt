@@ -1,0 +1,76 @@
+Daño: cornada 1d8+13 (primario), Gran hacha Enorme 2d8
+13/X3, cornada 1d844 (secundario)
+Frente/Alcance: 5 5'/L0'
+Ataques especiales: arma de da
+Cualidades especiales: visión en la oscuridad 60, RD 10/+1,
+iento (cono de fuego 15), carg
+inmunidades, astucia natural, rasgos de ajeno, olfato
+Salvaciones: Fort +14, Ref +11, Vol 49
+Características: Fue 29, Des 16, Con 25, Int 9, Sab 12, Car 10
+Habilidades: Avistar +11, Buscar +7, Escuchar +11, Intimidar
+Dotes: Ataque múltiple (A), Ataque poderoso, Gran fortaleza,
+Iniciativa mejorada (A),
+Terreno/Clima: subterráneo/cualquiera
+Organización: aolitario, pareja o banda (3-4
+Valor «de desafío: 6
+Tesoro: doble estándar
+Alineamiento: caótico malieno (normalmente
+Avance: según clase de personaje
+Arma de aliento (Sb): cada 1d4 asaltos, el minotauro de —
+leyenda puede exhalar un cono de fuego de 15' que inflige
+3dé puntos de daño de fuego (CD 20 Reflejos mitad
+Carga (Ex): un minotauro de leyenda normalmente inicia
+lucha cargando contra un oponente bajando la cabeza para q
+sus poderosos cuernos entren en acción. Además de las ventaj
+mite a la criatura realizar
+y riesgos propios de la carga, esto
+único ataque de cornada que inflige 4d6413 puntos de dañ
+inmunidades (Ex): un minotauro de leyenda es inmune
+ácido y los efectos enajenadores.
+Astucia natural (Ex): aunque un minotauro de leyenda no
+especialmente inteligente, posee astucia innata y apritud lógi
+Esto hace que sea inmune a los conjuros de laberinto, que eviti
+que se pierda, facilitándole rastrear a los enemigos. Además,
+criatura nunca puede ser cogida desprevenida.
+Rasgos de ajeno: un minotauro de leyenda tiene visión en
+oscuridad (60' de distancia), No se le puede revivir o resucit:
+Olfato (Ex): un minotauro de leyenda puede detectar a los en
+migos que se aproximan o se esconden, rastreándolos con el olfar
+——EEMENDADO SORTU EGC
+Las criaturas remendadas sortilegas son muertos vivientes que h:
+sido poderosamente reforzados y fortalecidos, por medios arcanc
+El muerto viviente gana la aptitud de lanzar conjuros, puede res:
+tira la expulsión y se hace más dificil de atacar en el cuerpo a cue
+po. El proceso beneficia mucho más a los muertos vivientes con i
+teligencia que a los descerebrados, ya que los muertos vivient
+con inteligencia pueden lanzar sus conjuros siguiendo una táctic
+El signo exterior de que una criatura muerto viviente ha sic
+remendada, es que su cuerpo está lleno de runas. Las runas está
+o bien grabadas en los huesos del muerto viviente esquelético,
+bien tatuadas sobre la carne corrupta. Estas runas pueden no s
+das inmediatamente por e
+detect:
+observador ya que parece
+simples cortes óseos o
+O. arrugas de la piel,
+al Las criaturas remendadas sortilegas sólo
+pueden ser creadas por un mago o hechicero, que posea el nivel
+eS suficiente para lanzar los conjuros que se imbuyan en el cuerpo
+a. del muerto viviente. El proceso para la creación de una criatura
+in remendada sortilega necesita gastar 1.000 po para esculpir o tala tuar los materiales y $00 Xp por cada punto de Sabiduría que po
+sea la criatura muerto viviente. Los muertos vivientes que sean
+la lanzadores de conjuros pueden remendarse ellos mismos.
+e- CREAR UNA CRIATURA REMENDADA
+o. SORTILEGA
+Un “remendado sorrilego” es una plantilla que se puede unira
+cualquier muerto viviente corporal (lo que se llamará criatura
+) base en adelante). La plantilla utiliza las estadísticas y las cam ractreristicas especiales de la criatura base, salvo cuando se in-
+'S. dica.
+ES Ataques especiales: una criatura remendada sortilega conser-
+Y va todos los ataques especiales de la criatura base y gana los si-
++ guientes ataques especiales,
+Aptitudes sortilegas: una criatura remendada sortilega con una
+a. puntuación de Sabiduria de 10 o superior, puede resultar imlo buida de aptitudes sortilegas. Todos los conjuros seleccionados
+n, deben pertenecer a las escuelas de Conjuración, Evocación o
+o Nigromancia. Estas aptitudes son utilizadas como si los conjuros fueran lanzados por un hechicero del mismo nivel que el
+n número de DG que posee la criatura remendada sortilega.

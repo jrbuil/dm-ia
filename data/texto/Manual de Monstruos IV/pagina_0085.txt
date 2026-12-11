@@ -1,0 +1,104 @@
+Aparecidos por vez primera en el Manual de monstruos, losimplacables, militaristas y psiónicos githyanki habitan en el plano Astral.
+Raza brutal, adusta y dura donde las haya, antaño fueron esclavos
+de los azotamentes. Ahora viajan por los planos, conquistando
+mundos y cazando a los ilícidos allá donde los encuentren, todo
+en nombre de su temida reina liche.
+Los githyanki son artesanos y herreros consumados. Cuando
+no libran una guerra o desatan alguna incursión, se mantienen
+ocupados creando el equipo necesario para sus conflictos futuros. Creen que sólo el más fuerte debe sobrevivir y que la única
+libertad verdadera se consigue por medio del poder directo. Los
+githyanki han jurado no volver a ser subyugados nunca jamás.
+A continuación se muestran varios ejemplos de githyanki
+típicos que podrían cruzarse en el camino de los aventureros,
+separados o como fuerza de incursión.
+CAPITÁN GITHYANKI
+Este humanoide delgado es tan nervudo y ágil como un gato salvaje.
+Viste una coraza negra como la noche, que se asemeja a un torso
+esquelético con sus costillas delineadas en oro pulido. Empuña un
+gigantesco espadón de plata, y de su espalda cuelga un arco compuesto.
+CAPITÁN GITHYANKI VD 10
+Varón githyanki Gue 7/Grd 2
+Humanoide Mediano (extraplanario) LM
+Inic +0; Sentidos visión en la oscuridad 60”; Avistar +1, Escuchar +1
+Idiomas dracónico, githyanki
+CA 17, toque 11, desprevenido 17 (+6 armadura, +1 desvío)
+Vel 20' (4 casillas) con coraza; base 30'
+C/C espada plateada +15/+10 (2d6+9/17-20 más veneno) o
+A distancia arco largo compuesto de gran calidad +10/+5
+Atq base +9; Prs +13
+Opciones de ataque Ataque poderoso, Hendedura, Romper
+arma mejorado, castigo, veneno (gusano púrpura, CD 24, 1d6
+Fue/2d6 Fue)
+Equipo de combate piedra del trueno, 1 dosis de veneno de
+gusano púrpura, poción de curar heridas moderadas
+Conjuros de guardia negro preparados (NL 2):
+12: arma corrupta, perdición (CD 12)
+Aptitudes sortílegas (NL 9):
+A voluntad: detectar el bien
+3/día: atontar (CD 10), contorno borroso, desplazamiento de
+plano (CD 17), mano de mago, puerta dimensional,
+telecinesia (CD 15)
+Características Fue 18, Des 10, Con 16, Int 12, Sab 12, Car 10
+CE aura maligna, uso de venenos
+Dotes Ataque poderoso”, Crítico mejorado (espadón),
+Especialización con un arma (espadón)*, Hendedura”, Jinete
+del dragón githyankij, Romper arma mejorado”, Soltura con
+un arma (espadón), Voluntad de hierro
+| Dote descrita en la página 203
+Habilidades Avistar +1, Concentración +7, Diplomacia +2,
+Disfrazarse +0 (+2 actuando), Engañar +5, Esconderse +4,
+Escuchar +1, Intimidar +2, Montar +5, Saber (religión) +3
+Posesiones equipo de combate más coraza +1, espada plateada,
+arco largo compuesto de gran calidad (bonif. +4 Fue) con
+20 flechas, 2 dagas, guanteletes de fuerza de ogro, anillo de
+protección +1
+Un capitán githyanki lidera las incursiones y los grupos de asalto,
+luchando a veces en vanguardia sobre un dragón rojo.
+El capitán descrito aquí posee las siguientes puntuaciones de
+característica, antes de los ajustes raciales, aumentos de puntuaciones de característica por DG y bonificadores por equipo: Fue
+Estrategias y tácticas
+Al igual que sus subordinados, los capitanes githyanki se aseguran
+de activar su contorno borroso para mejorar sus defensas. Harán
+un uso liberal de sus puertas dimensionales en combate. Si deben
+escapar, lo harán mediante un desplazamiento de plano.
+Si tiene tiempo para prepararse, un capitán githyanki lanzará
+arma corrupta justo antes del combate, para que sus amenazas de
+crítico se confirmen automáticamente contra enemigos buenos.
+También buscará a los rivales psiónicos, empleando su espada
+plateada (MM, página 136) para interferir sus poderes.
+Cuando luchen a lomos de un dragón, los capitanes lanzarán
+flecha tras flecha contra sus enemigos, permitiendo que su montura escupa fuego una o dos veces antes de lanzarse al combate
+en cuerpo a cuerpo.
+GISH
+Esta enjuta humanoide está protegida por un camisote de malla de
+aros plateados y grises, que forman dibujos circulares como las nubes
+de un cielo tormentoso. La criatura también lleva una túnica crema
+de un color casi idéntico a su piel, mientras en sus manos sostiene un
+arco y un espadón muy trabajado.
+GIsH VD 3
+Mujer githyanki Gue 2/Evo 5
+Humanoide Mediano (extraplanario) LM
+Inic +2; Sentidos visión en la oscuridad 60'; Avistar +3, Escuchar +3
+Idiomas común, dracónico, githyanki, infernal, infracomún
+CA 18, toque 13, desprevenida 16 (+2 Des, +5 armadura, +]
+desvío)
+Vel 30' (6 casillas)
+C/C espadón de gran calidad +7 (2d6+3/19-20) o
+A distancia arco largo compuesto de gran calidad +7 (1d8+2/x3) o
+Atq base +4; Prs +6
+Opciones de ataque Disparo a quemarropa, Disparo preciso
+Equipo de combate poción de curar heridas graves, varita de fuerza
+de toro (37 cargas)
+Conjuros de mago preparados (NL 7):
+3: acelerar, inmovilizar persona (CD 17), rayo relampagueante
+2»: flecha ácida de Melf (toque a distancia +6), partículas
+rutilantes (CD 16), rayo abrasador (2) (toque a distancia +6)
+13: escudo, impacto verdadero, proyectil mágico (2), rayo de
+debilitamiento (toque a distancia +6)
+0: cuchichear mensaje, detectar magia, rayo de escarcha (2)
+(toque a distancia +6), resistencia
+¡ Ya lanzado
+Aptitudes sortílegas (NL 7):
+3/día: atontar (CD 9), contorno borroso, mano de mago, puerta
+dimensional
+Características Fue 14, Des 15, Con 14, Int 18, Sab 8, Car 8

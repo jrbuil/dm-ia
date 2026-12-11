@@ -1,0 +1,114 @@
+Disruptora: un arma disruptora. es el azore de todo muerto viviente.
+Una criatura de este tipo impactada en combate deberá superar una salvación de Fortaleza (CD 14) o será destruida. Un arma disruprora debe
+ser contundente; si esta propiedad sale de forma aleatoria para un arma
+perforante o cortante, vuelve a tirar. +
+Conjuración fuerte. NL 14. Fabricar armas y armaduras mágicas, sanar...
+¡Precio: bonificador +2. o ] +
+Distante: este encantamiento sólo puede ser lanzado sobre un arma;
+¡de ataque a distancia. Un arma a distancia tiene el doble de incremento
+¡de distancia que otras armas de sutipo. A]
+¡ Adivinación moderada. NL 6. Fabricar armas y armaduras mágicas, |
+¡clariaudiencia/clarividencia, Precio: bonificador +1.
+—Electrizante: a una orden, el arma electrizante se carga de electricidad, que no daña al que sujeta el arma. Las armas electrizantes infligen
+1d6 puntos de daño adicionales por electricidad tras un golpe con éxito.
+Los arcos, ballestas y hondas encantados de esta manera transmiten la
+¡energía eléctrica a su munición. —
+¡ Evocación moderada, NL 8. Fabricar armas y armaduras mágicas, la-4
+pmar.al relámpago o rayo. relampagueante. Precio: bonificador +1.
+| Explosiva eléctrica; un arma explosiva eléctrica funciona como un |
+"arma eléctrica que, además, produce una explosión también eléctrica al |
+conseguir un golpe crítico. La electricidad no daña a quien sujeta el arma.
+Las armas explosivas eléctricas infligen 1d10 puntos de daño por electricidad adicionales con un golpe crítico con éxito. Si el multiplicador de
+crítico del arma es X3, añade, en vez de lo anterior, 210 puntos de daño
+¿por electricidad adicionales y, si el multiplicador es X4, añade 3d10 puntos de daño por electricidad adicionales, Los arcos, ballestas y hondas en-
+[cantados de esta manera transmiten la energía eléctrica a su munición.
+Eyocación moderada. NL 12. Fabricar armas y. armaduras mágicas, llaimar al relámpago o rayo relampagueante, Precio: bonificador +2,
+| Explosiva gélida: un arma explosiva gélida funciona como un arma con-
+¡geladora que, además, produce una explosión de escarcha al conseguir con
+¡éxito un golpe crítico. La escarcha no daña las manos del que sujeta el arma.
+¡Las armas explosivas gélidas infligen 1d10 puntos de daño por frío adicionalles con un golpe crítico con éxito, Si el multiplicador de crítico del arma es
+x3, añade, en vez de lo anterior, 2410 puntos de daño por frío adicionales y, si
+el multiplicador es <4, añade 3d10 puntos de daño por frío adicionales, Los.
+arcos, ballestas y hondas encantados de esta manera transmiten la energía gé- ¿
+lidaa su munición. Incluso si la aptitud congeladora no está activa, elarmast- |.
+gue infligiendo su daño por frío adicional con un golpe crítico con éxito. |.
+Evocación moderada, NL 10. Fabricar armas y armaduras mágicas, he- +
+lar metal o tormenta de hielo. Precio: bonificador +2,
+Explosiya ígnea: un arma explosiva ígnea funciona como un arma
+flamígera que, además, estalla en llamas al conseguir tener éxito en un
+golpe crítico. El fuego no daña al que sujeta el arma. Además del daño adicional por la aptitud de flamigera (ver más adelante), un arma explosiva
+ignea inflige 1d10 puntos de daño por fuego adicionales con un golpe crí-
+¿tico.con éxito, Si el multiplicador de crítico del arma es X3, añade, en vez
+¡de lo anterior, 2d10 puntos de daño por fuego adicionales y, si el multi-
+¡plicador es x4, añade 3d10 puntos de daño por fuego adicional. Los arcos,
+¡ballestas y hondas encantados de esta manera transmiten la energía ígnea
+asu munición. Incluso si la aptitud flamígera no está activa, el arma sigue
+infligiendo daño por fuego adicional tras un golpe crítico con éxito,
+Evocación fuerte. NL 12. Fabricar armas y armaduras mágicas, filo flamígero, descarga flamígera o bola de fuego. Precio: bonificador +2.
+Fantasmal: un arma fantasmal inflige daño de manera normal contra
+las criaturas incorporales, sea cual sea su bonificador. La probabilidad de
+un 50% de evitar el daño que tienen las criaturas incorporales no se aplica con las armas fantasmales, Más aún, en cualquier momento puede ser
+¿recogida y movida por las criaturas incorporales. Un fantasma que se ma-
+¡nifieste puede blandir el arma contra criaturas corporales. Esencialmen-
+, un arma fantasmal se considera tanto corporal como incorporal en
+ee momento, lo que sea más beneficioso para el que la empuña.
+. Conjuración moderada. NL 9. Fabricar armas y armaduras mágicas, :
+¡desplazamiento de plano. Precio: bonificador +1.
+Flamígera: a una orden, un arma flamígera se reviste de llamas, duel 4
+no dañan al que la sujeta. Las armas flamígeras infligen 1d6 puntos de da- |
+ño por fuego adicionales con un golpe con éxito. Los arcos, ballestas y..
+hondas encantados de esta manera transmiten la energía de fuego a su |
+munición, 4
+Evocación moderada. NL 10. Fabricar armas y armaduras mágicas, filo |
+¿Jlamígero, descarga flamígera o. bola de fuego. Precio: bonificador +1.
++ Foco de ki: el arma mágica transmite el ki del portador, permitiéndo-
+¡le usar sus ataques especiales. de ki a través del arma como si fuera un ataque sin armas. Entre estos ataques se incluyen el ataque aturdidor del
+monje, el impacto ki, la palma temblorosa, y la dote Puñerazo aturdidor. .
+¿Sólo las armas cuerpo a cuerpo pueden canalizar el ki, a
+Transmutación moderada. NL 8. Fabricar armas y armaduras mágicas,..
+el creador debe ser un monje, Precio: bonificador +1.
+Hendiente: un arma hendiente permite al portador con la dote de
+Hendedura hacer un intento adicional de Hendedura en un asalto, Sólo ,
+se permite un intento adicional de esta dote por asalto, /
+Eyocación moderada. NL 8. Fabricar armas y armaduras mágicas, poder
+divino, Precio: bonificador +1.
+¿+ Hiriente: un arma hiriente inflige un daño de 1 punto de Constitu- ,
+¿ción por desangramiento cuando golpea a una criatura. Un golpe crítico,
+¿no multiplica el daño de Constitución. Las criaturas inmunes a los golpes
+críticos (como las plantas y los constructos) son inmunes al daño de
+Constitución infligido por este arma, ¿
+Evocación moderada. NL 10, Fabricar armas y. armaduras mágicas, espada de Mordenkainen. Precio: bonificador +2. AE
+Maliciosa: cuando un arma maliciosa impacta aun oponente, crea un
+enlace de energía dañina que conecta al oponente y al portador, que inflige 2d6 puntos de daño adicionales al adversario, y. 1dá puntos de daño |
+lal portador, Sólo las. armas cuerpo a cuerpo pueden ser maliciosas. ¿
+Nigromancia moderada. NL 9. Fabricar armas y armaduras mágicas, |
+enervación, Precio: bonificador +1. = ¿
+Radiante: un arma radiante posee una parte significativa de sí misma!
+(como el filo, la cabeza del hacha o la punta de la flecha) transformada en |
+luz, aunque esto no modifica el peso del objeto. Produce una luz tan inten- |
+sa como la de una antorcha (20' de radio). Un arma radiante ignora la materia no viva. Los bonificadores de armadura y de mejora a la CA no cuentan
+contra ella porque el arma pasa a través de la armadura (los bonificadores de
+Destreza, desvío, esquiva, armadura natural y otros por el estilo siguen aplicándose). Un arma radiante no puede hacer daño a muertos vivientes,
+constructos, ni objetos. Esta propiedad sólo puede aplicarse a armas de ataque cuerpo a cuerpo, arrojadizas y.a la. munición de las armas a distancia.
+Transmutación fuerte, NL 16, Fabricar armas y armaduras mágicas, forma gaseosa, llama continua. Precio: bonificador +4,
+Retornante: este encantamiento sólo puede ser colocado sobre un arma que pueda ser lanzada. Un.arma retornante vuelve, atravesando el aire, hasta la criatura que la lanzó, en el asalto siguiente al cual fue lanzada,
+justo antes del nuevo turno de la criatura, y está por tanto lista para ser
+utilizada ese turno.
+Coger un arma retornante cuando vuelve es una acción gratuita, Si el
+personaje no puede cogerla, o si se hamovido desde que la lanzó, el arma
+cae al suelo en la casilla en el que fue arrojada.
+Transmutación moderada. NLZ,.Fabricar armas y armaduras mágicas,
+telecinesia, Precio: bonificador +1...
+Sacrílega: un.arma sacrílega está imbuida de poder sacrílego. Este
+poder hace que el arma tenga alineamiento maligno y de este modo ignora la reducción de daño correspondiente. Inflige 2d6 puntos de daño
+adicionales contra todo lo que sea de alineamiento bueno, El arma otorga un nivel negativo a cualquier criatura buena que la empuñe, que per- |
+siste durante todo el tiempo que se sujete el arma y desaparece cuando |
+deja de blandirse. El nivel negativo nunca implica una pérdida real de |
+nivel, pero no puede ser evitado de ninguna manera (conjuros de resta- |
+¡blecimiento incluidos) mientras se sujete el arma. Los arcos, ballestas y |
+hondas que estén encantados de esta manera transmiten el poder sacrí- |.
+¿lego a su munición,
+¡ —Eyocación moderada [maligna]. NL 7. Fabricar armas y armaduras má-
+[ gicas, azote sacrílego, el creador debe ser maligno, Precio: bonificador +2.
+¿ Sagrada: un arma sagrada está imbuida de poder sagrado. Este poder
+hace que el arma tenga alineamiento bueno y de este modo ignora la re-

@@ -1,0 +1,101 @@
+Aberración Grande
+Iniciativa: +3
++ Velocidad: 40' (8 casillas), Tr 20'
+CA: 21 (armadura natural +5, tamaño —1, Destreza +3, desvío
++4), toque 16, desprevenido 18
+Ataque base/Presa: +6/+18
+Ataque: tentáculo +14 c/c (1d8+8)
+Ataque completo: 4 tentáculos +14 c/c (1d8+8) y 1 mordisco
+Frente/Alcance: 10/10' (tentáculo hasta 15”)
+Ataques especiales: agarrón mejorado, constreñir
+Cualidades especiales: aura absorbe vida, curación
+rápida 5, piel reforzada mágicamente, visión en la
+oscuridad 60'
+Tiros de salvación: Fort +9, Ref +6, Vol +12
+Características: Fue 27, Des 16, Con 23, Int 7, Sab 18,
+Car 8
+Habilidades: Avistar +10, Escuchar +10,
+Esconderse +3*,
+Saltar +12, Trepar +16
+Dotes: Alerta, Reflejos de combate,
+Soltura con un arma (tentáculo),
+Voluntad de hierro
+Entorno: subterráneo
+Organización: solitario, pareja o
+agrupamiento (3-4)
+Valor de desafío: 8
+Tesoro: estándar
+Alineamiento:
+normalmente neutral
+maligno
+22 DG (Enorme)
+Ajuste de nivel: —
+Esta criatura parece un ovoide
+hinchado sostenido por tres
+piernas rechonchas. Un tallo
+ocular similar a una vid se alza unos 2' por
+encima de su cuerpo hinchado y cuatro
+gruesos tentáculos se extienden desde
+sus lados. La horrible boca de la
+criatura se abre abarcando toda la
+mitad frontal de su cuerpo y aloja
+múltiples hileras de dientes afilados. La piel gruesa de la criatura se
+retuerce y contorsiona sobre su extraña
+figura, casi como estuviese dotada de una horrible energía.
+Al igual que los otyugh más comunes, el otyugh absorbevida es
+un grotesco monstruo subterráneo que acecha entre los montones de basura.
+Deformados por magia arcana que desbarataba el poder curativo
+de los lanzadores de conjuros divinos, los otyugh absorbevida se
+alimentan con la energía de los conjuros curativos cercanos.
+Como muchos otros otyugh normales, el otyugh absorbevida
+pasa la mayor parte de su tiempo en su guarida. Mantiene su guarida llena con basura y carroña, cubriéndose bajo los desperdicios.
+Los lanzadores de conjuros divinos malignos se han percatado
+de que los otyugh absorbevida pueden ser compañeros eficaces y
+mortales. Estos clérigos malignos se dan cuenta incluso de que
+cuando ahorran su preciada magia curativa para ellos mismos, el
+otyugh absorbevida aún puede obtener el beneficio de su curación.
+Un otyugh absorbevida típico tiene 8' de diámetro y pesa 700 lb.
+Los otyugh absorbevida hablan común.
+COMBATE
+Aunque poseen menos capacidad mental que un humano medio,
+los otyugh absorbevida tienen una astucia cruel que le sirve bien en
+situaciones de combate. Sabedores de que su aptitud para absorber las
+curaciones mágicas toma a muchos por sorpresa, los otyugh absorbevida suelen intentar herir pronto en un encuentro a los lanzadores de
+conjuros divinos. Ñ
+Constreñir(Ex): un otyugh absorbevida inflige automáticamente
+daño con sus tentáculos si realiza con éxito una prueba de presa.
+Piel reforzada mágicamente (Sb): la pegajosa piel gris de un
+otyugh absorbevida está llena con energía mágica. Esta extraña
+energía otorga a un otyugh absorbevida un bonificador de
+desvío +4 a su CA.
+Aura de absorción de vida (Sb):
+cuando un conjuro o aptitud sortílega con el descriptor curación
+sea utilizado sobre una criatura
+a menos de 60' de un otyugh
+absorbevida, el otyugh gana el
+beneficio del conjuro curativo
+como si hubiese sido uno de los objetivos de dicho conjuro. Si un conjuro de
+curación lanzado a menos de 60' de un
+otyugh absorbevida le concediese suficientes puntos de golpe para sobrepasar
+su total habitual, ganaría los puntos de
+golpessobrantes como puntos de golpe
+temporales. Un otyugh absorbevida
+no puede tener debido a su aura más
+puntos de golpe temporales que el
+total de sus puntos de golpe normales.
+Los puntos de golpes temporales obtenidos de esta manera duran 1 hora.
+Esta aptitud afecta a objetos de finalización de conjuros y a objetos desencadenantes de conjuros (como pergaminos, bastones
+y varitas), pero no a otros objetos mágicos.
+Agarrón mejorado (Ex): para usar esta aptign absorbevida tud, un otyugh absorbevida debe impactar con
+su ataque de tentáculo. A continuación, puede
+intentar comenzar una presa como acción gratuita sin provocar
+ataques de oportunidad, si consigue la presa, puede constreñir.
+Habilidades: un otyugh absorbevida tiene un bonificador racial
++8 alas pruebas de Trepar y siempre puede elegir 10 en una prueba de
+Trepar, incluso si está apresurado o amenazado. *Un otyugh absorbevida gana un bonificador racial +8 a las pruebas de Esconderse cuando
+se encuentren su guarida, debido a su pigmentación natural.
+LOS OTYUGH ABSORBEVIDA
+EN EBERRON
+Se puede encontrar con más facilidad a los otyugh absorbevida en
+Droaam, donde las hijas de Sora Kell y sus acólitos humanoides los utilizan como guardianes y monturas. Los orígenes de los otyugh absorbevida se pueden trazar hasta el gran imperio de Dhakaan y los magos
+dhakaani son acusados en general de crear estas monstruosidades.

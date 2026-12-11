@@ -1,0 +1,107 @@
+señase a Abrir cerraduras y Montar sería menos probable (a pesar de que ambas
+habilidades se basan en la Destreza), ya que tienen dos utilidades bien distintas:
+manipular con precisión un mecanismo y controlar una montura en combate.
+Y aún más escasas son las posibilidades de encontrar a un instructor que imparta el conocimiento de Gran hendedura y de Forjar anillo (estas dotes tienen |
+un funcionamiento y finalidades tan dispares que la probabilidad de que un ;
+| personaje posea las dos a la vez es prácticamente nula). j
+A costa de algo de realismo (y si lo permites), un personaje puede reci- |
+bir el entrenamiento por adelantado. Un jugador con un personaje a 2.)
+¿nivel, sabiendo que se recibe una nueva dote a 3." nivel, puede decidir ;
+| que su personaje se entrene para esa dote ahora: bien porque se le ha pre-
+¡sentado la oportunidad, bien para tenerlo ya hecho.
+Diferenciar habilidades de dotes: puedes tratar de diferente manera
+a las habilidades y las dotes en este contexto. Por ejemplo, puedes exigir el
+entrenamiento o el contacto con las habilidades, pero no para las dotes, entendiendo que las dotes son algo que el propio individuo desarrolla en su
+¿vida de aventurero. O bien puedes exigir que las dotes, y no las habilidades,
+¿deban entrenarse, con la justificación de que las dotes son más potentes |
+| que las habilidades y requieren un mayor esfuerzo por parte de los P]Js. |
+CÓMO APRENDER NUEVOS CONJUROS
+Los lanzadores de conjuros divinos simplemente reciben nuevos conjuros cuando ganan la aptitud de lanzarlos. Sus deidades, o los poderes a los
+que reverencian, se ocupan de todo por ellos. No encontrarás a un explorador en una biblioteca tratando de aprender un nuevo conjuro.
+Los lanzadores de conjuros arcanos no lo tienen tan fácil. Los magos tienen
+| que aprender nuevos conjuros y luego añadirlos a sus libros. Este proceso vie-
+|ne detallado en el Manual del jugador (consulta “Escritura mágica arcana).
+| Si exiges que los magos tengan que emplear tiempo en investigación
+| de conjuros para ganar esos nuevos sortilegios, calcula un día por conju-
+Lro (pero no es necesario superar ninguna prueba para los sortilegios ga-
+¿nados con el avance de nivel) y que su coste económico es el doble de lo
+que normalmente cobraría un PNJ por lanzar ese conjuro para el jugador
+| (consulta “PN]Js lanzadores de conjuros, en la página 107).
+Es completamente correcto el intercambio de conjuros entre dos PJs
+magos.
+De acuerdo con las reglas estándar, los hechiceros y bardos no necesitan estudiar libros para obtener conjuros, sino que simplemente los ganan ,
+cuando suben de nivel. Sin embargo, puedes exigir que los hechiceros |
+tengan que contactar con una entidad sobrenatural inteligente (desde un |
+lamasu hasta un demonio) para aprender nuevos conjuros. Este tipo de ;
+criaturas no suele querer oro a cambio, sino que prefieren imponer un trato. Los mecenas sobrenaturales enseñan conjuros a sus alumnos mortales
+a cambio de algún servicio ocasional (lo que puede, por derecho propio,
+conducir a una excitante aventura). Interpretar al mecenas está supeditado a la especie de criatura que se haya escogido y el DM debería también
+exigir un trato acorde con su naturaleza. Te ofrecemos un par de ejemplos:
+¿+ Un lamasu sólo hace tratos con hechiceros de alineamiento bueno. A
+cambio de sus conjuros, una vez por cada nivel, el hechicero debe enmendar un error o realizar un acto bondadoso específico, como liberara un clérigo encarcelado injustamente, construir un hospicio para
+mendigos enfermos o destruir un templo maligno.
++ Un dragón sólo hace tratos con hechiceros de su mismo alineamiento. A
+cambio de los conjuros, un dragón pedirá tanto tesoros mágicos como setvicios. Si es un tesoro, el objeto mágico debe valer el doble de lo que a un
+PNJ le costaría lanzar ese conjuro para el jugador (consulta 'PNJs lanzadores de conjuros, en la página 107). Si es un servicio, lo típico es que el hechicero tenga que realizar durante el resto de niveles alguna tarea fijada
+to específico al dragón, matar a una criatura que considere amenazante o
+nociva, o espiar a un enemigo del dragón e informar de lo descubierto.
+| Los bardos ganan conjuros aprendiendo nuevas canciones. Puedes ha-
+| cer lo. mismo que con los magos, pero en lugar de estudiar en bibliotecas
+lo con otros magos, los bardos estudiarían con otros bardos y aprenderían
+canciones nuevas. Alternativamente, puedes reglamentar que los bardos
+necesitan tiempo y dinero para recorrer lugares en busca de nuevas can- |
+ciones, rumores, etc.
+Investigación de conjuros originales WEY"
+Si decides permitir que los personajes creen conjuros originales, puedes |
+valerte de estas pautas para regular el proceso. E:
+Cualquier lanzador de conjuros puede crear un conjuro nuevo. La in-|
+|vestigación para hacerlo requiere acceso a una biblioteca bien provista, tí-
+¡picamente la de una gran ciudad o metrópoli. La investigación requiere la
+¡inversión de 1.000 po por semana y dura una semana por nivel de conjuro.
+Este dinero se gasta en cuotas, consultas, componentes materiales para la
+experimentación y otros gastos varios. Al finalizar este tiempo, el persona- |
+_¡je hace una prueba de Conocimiento de conjuros (CD 10 + nivel del con:
+juro). Si la tirada tiene éxito, el personaje aprende el nuevo sortilegio si la
+investigación ha resultado en un conjuro viable. Si la tirada falla, el perso.
+naje debe realizar de nuevo todo el proceso si desea seguir intentándolo.
+Un conjuro viable es aquel que el DM permite en el juego. No le digas |
+al jugador. si crees que el sortilegio es viable cuando inicie la investiga-|
+ción (ése es el propósito de la misma). No obstante, no tengas reparos en .
+trabajar conjuntamente con el jugador para guiarlo en los parámetros por
+Llos cuales ese conjuro sería aceptable en tus partidas.
+La investigación de conjuros originales es independiente de cualquier |
+otra relacionada con la obtención de sortilegios que ya formen parte de
+tu campaña (puede que decidas aplicar también la investigación de con- ,
+juros para la adquisición normal de los conjuros a los que tengan derecho ,
+los lanzadores que suban de nivel).
+Recuerda, no obstante, que los hechiceros y bardos es están estrictamen- ,
+te limitados en el número de conjuros que pueden conocer y nunca pueden excederse de ese límite, ni siquiera por: A
+conjuros originales. 4
+OBTENCIÓN DE BENEFICIOS DECIASE—
+Puedes requerir que, para obtener cualquiera de los beneficios a escapa] j
+que se ganan al avanzar de nivel en una clase (es decir, para obtener los |
+beneficios por avanzar de nivel), un personaje necesite realizar algún 1 ti-|
+po de entrenamiento general. Este entrenamiento requiere una semana
+por cada dos niveles, redondeando hacia arriba. El entrenamiento requiere, además, que un personaje entrene con otro de su misma clase que
+sea de mayor nivel, y cuesta 1.000 po por semana. Si ese personaje concreto no es hallado, el coste es el mismo, pero el tiempo necesario se duplica, Este dinero se gasta en cuotas, consultas y materiales para el entrenamiento y otros gastos. Sin el entrenamiento, un personaje no adquiere
+más puntos de golpe, rasgos de clase, bonificadores de ataque o salvacio-
+¿nes, conjuros diarios, puntos de habilidad, nuevos sortilegios, etc.
+INACTIVIDAD GENERAL.
+Si no te agrada la idea de incluir este formalizado entrenamiento en la
+épica y heroica campaña que estás jugando, exige simplemente que cuando un personaje suba de nivel, tenga que estar inactivo un día por nivel (o
+sólo 1d4 días). Durante este tiempo, el personaje está entrenando frenéticamente concentrándose o simplemente descansando, y no puede lanzar
+conjuros, irse de aventuras, ni nada por el estilo.
+OBTENCIÓN DE PUNTOS DE GOLPE FIJOS
+En lugar de tirar los puntos de golpe cuando se avanza de nivel, un jugador puede (si empleas esta variante) escoger la tirada media de la clase
+(consulta la tabla que hay a continuación. Se siguen aplicando los modificadores de Constitución. Unos puntos de golpe inferiores a la media
+perjudican a un PJ] mucho más de lo que le benefician si están por enci- ,
+ma de ésta, con lo cual, esta variante hace que los personajes sean ligera- |
+mente más poderosos. . DS
+MA Clérigo Cierro ——
+Hechicero Bardo Druida Explorador_______,
+Mago Pícaro Monje Paladín. Bárbaro
+¿Dado de golpe d4 d6 de d10 d12 4
+| Puntos de golpe en. ML E) IM 6
+¡niveles pares (2. 4: etc.)
+¿Puntos de golpe en 3 4 5 6 7
+niveles impares (3:, 5, etc.)

@@ -1,0 +1,110 @@
+_—_ > ERINTAR
+Gigante Enorme
+Iniciativa: +1
+Velocidad: 70' (14 casillas)
+CA: 37 (Destreza +1, natural +28, tamaño —2), toque 9,
+desprevenido 36
+Ataque base/Presa: +19/+38
+Ataque: golpetazo +29 c/c (3d6+11) o nódulo explosivo +18 a
+distancia (ver texto) o roca +18 a distancia (2d8+16)
+Ataque completo: 8 golpetazos +29 c/c (3d6+11) y mordisco
++23 c/c (2d6+5); o nódulo explosivo +18 a distancia (ver texto)
+o roca +18 a distancia (2d8+16)
+Frente/Alcance: 15/15
+Ataques especiales: aptitudes sortílegas, lanzamiento de
+rocas, machacar, nódulos explosivos
+Cualidades especiales: atrapar rocas, esprintar, inmunidades,
+RC 28, RD 10/adamantita y magia, regeneración 8, salto,
+visión en la penumbra
+Tiros de salvación: Fort +23, Ref +11, Vol +13
+Características: Fue 33, Des 12, Con 26, Int 11, Sab 17, Car 18
+Habilidades: Avistar +11, Escapismo +9, Escuchar +11,
+Piruetas +13, Saltar +45, Trepar +19, Uso de cuerdas +1 (+3
+para ataduras)
+Dotes: Ataque natural mejorado (se aplica al golpetazo),
+Ataque poderoso, Embestida mejorada”, Golpe demoledor,
+Gran hendedura, Hendedura, Reflejos de combate, Reflejos
+rápidos, Romper arma mejorado*, Soltura con un arma
+(golpetazo), Voluntad de hierro
+Entorno: pantanos templados
+Organización: solitario, pareja o banda (6-9 más 20% de no
+combatientes)
+Valor de desafío: 19
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: 27-40 DG (Enorme); 41-78 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta gigantesca criatura de seis brazos se alza hasta una altura
+de 30'. Su piel áspera y gris está cubierta por gruesas placas
+protectoras, de las que sobresalen protuberancias puntiagudas
+parecidas a enormes abrojos. La cabeza de la criatura se encuentra hundida entre sus hombros macizos y cada uno de sus cuatro
+brazos tiene dos articulaciones de codo, lo que confiere a la criatura una manera de andar suave y ondulante.
+Los geriviar son gigantes nómadas que profesan un odio visceral
+contra cualquiera que invada sus tierras desoladas. Los geriviar
+merodean por ambientes hostiles y prefieren las montañas agrestes o los pantanos inhóspitos. Donde quiera que establezcan sus
+moradas, los geriviar normalmente buscan el aislamiento, ya sea
+en solitario o en pequeños grupos familiares. Algunos miembros
+de esta raza han sido obligados a prestar servicio en ejércitos,
+desempeñando el papel de armas de asedio vivientes.
+Estos gigantes con pinchos son extremadamente hostiles contra
+cualquier otra criatura a la que perciban como amenaza, lo que
+incluye a casi todo lo que se mueva. Les disgusta especialmente
+las criaturas o razas que buscan reclamar la tierra mediante la
+construcción de estructuras permanentes sobre ella. Los geriviar
+sienten un odio increíble hacia los edificios de cualquier tipo y ven
+cualquier construcción permanente como una afrenta personal.
+Los geriviar son tenaces e inflexibles en casi todas sus tareas. Una
+vez que un geriviar lleva a cabo una tarea o se decide a realizar algo,
+solamente la muerte o una increíble voluntad pueden evitar que
+continúe hasta completar dicha tarea.
+Este extraño comportamiento, combinado el conjunto de
+aptitudes únicas que posee, ha llevado a que muchos sabios a
+suponer que los geriviar originariamente fueron creados hace
+mucho tiempo de manera artificial por señores de la guerra,
+para utilizarlos como máquinas de asedio móviles. Debido a que
+están especialmente adaptados para esta ocupación, los pocos
+que han visto a un geriviar en acción apenas pueden refutar esta
+suposición.
+Los geriviar raramente permanecen en el mismo sitio derñasiado tiempo porque están poseídos por una paranoia casi insaciable de alguien podría estar construyendo en las tierras que
+habitan actualmente.
+Los geriviar, al igual que muchos gigantes, llevan su tesoro en
+sacos o en otros contenedores, siempre que se pueda transportar.
+Se visten con la mínima ropa que necesiten para protegerse del
+frío y algunos llevan armaduras y armas, aunque la mayoría prefieren sus ataques naturales.
+Un geriviar mide entre 25 y 30' de alto y pesa unas doce toneladas. El escaso pelo de su cuerpo suele ser negro y la tonalidad
+de su piel posee matices del gris. Los geriviar hablan gigante.
+COMBATE
+Los geriviar atacan a distancia, intentando acabar con las fuerzas
+de un oponente arrojándole rocas y nódulos explosivos antes de
+enzarzarse en combate cuerpo a cuerpo. Una vez en combate
+cerrado, utilizan su dote de Romper arma mejorado para destruir
+las armas del enemigo, o su dote de Embestida mejorada para
+arrojar alos enemigos por las colinas o hacia zonas peligrosas del
+suelo de los pantanos.
+Machacar (Ex): un geriviar es especialmente feroz y experto
+atacando objetos desatendidos. Cuando ataca un objeto de este
+tipo, ignora la mitad de la dureza del objeto. Esta aptitud no
+permite a un geriviar ignorar la mitad de la dureza de los objetos
+cuando intenta romper armas.
+Nódulos explosivos (Ex): el cuerpo del geriviar se encuentra
+cubierto de pequeños nódulos espinosos esféricos, cuya longitud oscila entre 1 y 2 de diámetro. Cada uno de esos nódulos
+esta lleno de pequeños fragmentos de las placas protectoras que
+cubren el cuerpo del geriviar, asi como de un líquido volátil y
+explosivo segregado a través de la piel del gigante. Un geriviar
+puede desprenderse de hasta dos nódulos cada asalto (hasta que se
+agoten) y lanzárselos a sus oponentes como una acción estándar.
+Cada nódulo es un arma deflagradora que inflige 5dé6 puntos
+de daño perforante y 5d6 puntos de daño por fuego en un área
+de 10' (TS de Reflejos CD 31 mitad). La CD de la salvación se basa
+en la Constitución.
+Un geriviar sano normalmente lleva 12 nódulos en un
+momento dado. Los nódulos tardan 3d6 minutos antes de volver
+a crecer una vez se han desprendido. Un geriviar puede hacer
+recrecer múltiples nódulos al mismo tiempo. Sin embargo, si la
+regeneración de un geriviar es anulada de alguna manera, tardan
+20 3 días en regenerar los nódulos.
+Lanzamiento de rocas (Ex): un geripiar arroja rocas de 60 a
+80 lb. de peso (objeto Mediano) hasta uña distancia de 160. Un
+geriviar puede arrojar hasta dos rocas por asalto, utilizando dos
+de sus cuatro brazos para izarlas del suelo o sacarlas de su saco y
+los cuatro brazos para arrojarlas.

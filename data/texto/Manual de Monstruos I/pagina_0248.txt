@@ -1,0 +1,102 @@
+¿Ataque completo: golpetazo +4 c/c (1d6+3 más 2d6 fuego)
+¿Espacio/Alcance: 5'/5'
+¿Ataques especiales: calor, quemadura
+¿Cualidades especiales: inmunidad al fuego, rasgos de elemental,
+sentido de la vibración hasta 60”, visión en la oscuridad hasta 60',
+vulnerabilidad al frío
+Salvaciones: Fort +4, Ref +4, Vol +2
+Características: Fue 15, Des 13, Con 13, Int 6, Sab 12, Car 10
+Habilidades: Escuchar +6, Moverse sigilosamente +3, Supervivencia +3
+Dotes: Alerta, Rastrear
+Entorno: plano Elemental del fuego
+¡Organización: solitario o pareja
+¿Valor de desafío: 2
+Tesoro: ninguno
+¡Alineamiento: neutral (normalmente)
+¿Ayance: 4-9 DG (Grande)
+¿Ajuste de nivel: —
+Esta criatura posee un cuerpo sinuoso que está segmentado 10d |
+como el de una lombriz de tierra. Todo su cuerpo brilla con un
+calor blanco anaranjado.
+El thoqqua es un monstruo parecido a un gusano con un cuerpo lo bastante caliente como para derretir la roca sólida. Tiene un humor colérico
+y un temperamento desagradable. Aunque procede del plano Elemental
+del fuego, se sabe que también habita en el plano Elemental de la tierra.
+La criatura pasa la mayor parte del tiempo excavando a través de
+la roca en busca de minerales que comer. Su excavación deja detrás
+de él un túnel utilizable, aunque uno bastante pequeño con paredes
+abrasadoras por el calor.
+Esta criatura mide aproximadamente 1' de diámetro y entre 4' y 5'
+¿de largo, y pesa aproximadamente 200 lb.
+COMBATE
+¿Cuando es molestado, la primera reacción del thogqua es atacar. Su
+táctica favorita es dirigirse directamente hacia el enemigo, ya seay
+reventando la roca o enrollando su cuerpo y lanzándose como
+un muelle. Trata esta maniobra como si fuera una carga
+incluso aunque el thoqqua no tenga que moverse
+10' antes de atacar.
+Calor (Ex): el mero hecho de tocar a un thogqua
+(o ser tocado por él) inflige automáticamente 2d6
+puntos de daño por fuego.
+Quemadura (Ex): cuando el thoqqua acierta con
+¿su ataque de golpetazo, el oponente debe tener éxito en
+¿una salvación de Reflejos (CD 12) o se prenderá fuego.
+¿La CD de la salvación utiliza el bonificador de Cons-
+¡titución, El fuego arderá durante 1d4 asaltos. La criatura pr
+que esté ardiendo puede usar una acción de asalto completo para
+apagarse las llamas (para más información consulta 'Prender fuego', en
+la Guía del Dungeon Master).
+Ajeno Enorme (caótico, extraplanario)
+Iniciativa: +1
+a, Velocidad: 40' con armadura de placas y mallas (8 casillas); velocidad
+CA: 38 (2 tamaño, +19 natural, +11 armadura de placas y mallas +4),
+toque 8, desprevenido 38
+Ataque base/Presa: +20/+44
+Ataque: martillo de guerra Gargantuesco +3 de adamantita +37 c/c
+Ataque completo: martillo de guerra Gargantuesco +3 de adamantita
+Espacio/Alcance: 15'/15'
+Ataques especiales: aptitudes sortílegas, arma descomunal
+Cualidades especiales: reducción del daño 15/legal, RC 32, visión
+en la oscuridad hasta 60'
+Salvaciones: Fort +26, Ref +13, Vol +21
+Características: Fue 43, Des 12, Con 39, Int 21, Sab 28, Car 24
+Habilidades: Artesanía (una cualquiera) +28, Averiguar intenciones
++32, Avistar +32, Buscar +28, Concentración +37, Conocimiento
+de conjuros +17, Diplomacia +11, Disfrazarse +7 (+9 a actuar),
+Equilibrio +7, Engañar +19, Escuchar +32, Interpretar (oratoria)
++30, Intimidar +32, Nadar +16, Saber (uno cualquiera) +28, Sanar
++20, Supervivencia +9 (+11 a seguir rastros), Trepar +22
+Dotes: Apresurar aptitud sortílega (relámpago zigzagueante), Ataque
+poderoso, Embestida mejorada, Golpe demoledor, Hendedura,
+Lucha a ciegas, Romper arma mejorado
+Entorno: los claros boscosos de Arbórea
+Organización: solitario o pareja
+e Valor de desafío: 21
+Tesoro: doble estándar más armadura
+de placas y mallas +4, martillo de guerra
+Gargantuesco +3 de adamantita y
+jabalina +3.
+Alineamiento: caótico bueno (siempre)
+(Gargantuesco)
+Ajuste de nivel: —
+Este ser tiene la apariencia de un
+humano de tamaño gigante
+de gran fuerza física y belleza.
+Lleva un martillo de guerra
+E gigantesco y
+€ 73 parece lleno de
+7 vida y seguro de
+sí mismo.
+Los titanes son
+seres esculturales
+de proporciones
+heroicas, mente ágil
+y Cuerpo poderoso.
+Muchos provienen
+del plano de
+y Arbórea.
+, Los titanes prefie-
+2 ren las armaduras
+pesadas grabadas
++ con diseños antiguos.
+Llevan extrañas y valiosas joyas que, generalmente,
+les hacen parecer hermosos y muy fuertes.

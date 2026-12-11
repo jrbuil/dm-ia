@@ -1,0 +1,87 @@
+— Convocar (St): un tanarri posee la aptitud de convocar a
+otros de su raza (la posibilidad de éxito y el tipo de tanarri convocado se especificarán en la ficha de cada criatura).
+— Telepatía.
+Subtipo tierra: este subtipo se emplea habitualmente para los
+ajenos y elementales que tengan alguna conexión con el plano
+Elemental de la tierra. Las criaturas de tierra suelen poseer velocidad de excavación y la mayoría puede atravesar roca sólida.
+Subtipo trasgoide: los trasgoides son humanoides furtivos que
+viven de la caza y el pillaje; todos ellos hablan trasgo.
+Subtipo yugoloth: los yugoloth, posiblemente los seres más
+codiciosos y egoístas de los planos Exteriores, son los gobernantes supremos de los ajenos malignos de Gehenna.
+Rasgos: los yugoloth poseen los siguientes rasgos (a menos que
+se indique lo contrario en la descripción de la criatura).
+— Inmunidad al ácido y al veneno.
+— RE 10 (electricidad, frío y fuego).
+— Telepatía.
+Tamaño: las nueve categorías de tamaño son, en orden ascendente, Minúsculo, Diminuto, Menudo, Pequeño, Mediano,
+Grande, Enorme, Gargantuesco y Colosal. El tamaño de una criatura le concede un modificador a la CA, al bonificador de ataque,
+las pruebas de presa y las de Esconderse. La tabla “Tamaños de
+las criaturas”, en esta misma página, proporciona un resumen
+de los atributos aplicables a cada tamaño.
+Telepatía (Sb): una criatura con esta aptitud puede comunicarse
+de forma telepática con cualquier otra, dentro de cierto alcance
+(que se especificará en la ficha correspondiente, pero que por
+norma general es de 100') que posea un idioma. Es posible dirigirse a varias criaturas al mismo tiempo de forma telepática,
+aunque mantener una conversación con más de una será tan
+difícil como hacerlo verbalmente.
+Tesoro típico: este apartado de la descripción de un monstruo
+indica cuánta riqueza posee la criatura. Consulta las páginas 51
+a 56 de la Guía del Dungeon Master para ver más detalles sobre
+los tesoros, en especial las tablas 3-5 a 3-8. En la mayoría de los
+casos, una criatura guardará los objetos valiosos en su hogar o
+guarida y no los llevará consigo cuando se desplace. Las criaturas
+inteligentes que posean objetos útiles portátiles (como objetos
+mágicos) sí serán propensas a hacer uso activo de ellos, dejando
+los más voluminosos en su casa.
+TAMAÑOS DE LAS CRIATURAS
+Modif. CA/  Modif. Modif.
+Tamaño ataque presa Esconderse Dimensión Pes
+*Altura de los bípedos; longitud del cuerpo de los cuadrúpedos (del ho
+**Se supone que la criatura posee la densidad aproximada de un anim
+mientras que una gaseosa pesaría mucho menos.
+Tipo aberración: una aberración posee una anatomía extraña,
+aptitudes desconocidas, una mentalidad alienígena, o cualquier
+combinación de las tres.
+Aspectos: una aberración posee los siguientes aspectos:
+— Ataque base igual a 3/4 de sus DG totales (como un clérigo).
+— Salvaciones de Voluntad buenas.
+— Puntos de habilidad iguales a (2 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: una aberración posee los siguientes rasgos (a menos
+que se indique lo contrario en la descripción de la criatura).
+— Visión en la oscuridad a 60”.
+— Competencia con sus armas naturales. Si tiene una
+forma básicamente humanoide, será competente con todas
+las armas sencillas y cualquier arma que aparezca en su descripción.
+— Competencia con el tipo de armadura (ligera, intermedia
+o pesada) que aparezca en su descripción, así como con todos
+los tipos más ligeros. Las aberraciones en cuya descripción no
+figure ninguna armadura no serán competentes con ninguna.
+Las aberraciones serán competentes con los escudos si lo son
+con algún tipo de armadura.
+— Las aberraciones comen, duermen y respiran.
+Tipo ajeno: un ajeno está compuesto al menos en parte de la
+esencia (pero no necesariamente de la materia) de algún otro
+plano distinto al Material. Algunas criaturas empiezan siendo
+de otro tipo y se convierten en ajenos cuando alcanzan un estado
+de existencia espiritual más elevado (o inferior).
+Aspectos: un ajeno posee los siguientes aspectos.
+— Ataque base igual a sus DG totales (como un guerrero).
+— Salvaciones de Fortaleza, Reflejos y Voluntad buenas.
+— Puntos de habilidad iguales a (8 + modif. Int, mínimo 1)
+por DG, con el cuádruple de puntos para su primer DG.
+Rasgos: un ajeno posee los siguientes rasgos (a menos que se
+indique lo contrario en la descripción de la criatura).
+— Visión en la oscuridad a 60”.
+— Al contrario que la mayoría de las criaturas vivas, un ajeno
+no posee una naturaleza dual, sino que su cuerpo y alma forman
+un todo. Cuando un ajeno muere, no se libera alma alguna. Los
+conjuros que devuelven a la vida a los cuerpos, como revivir a los
+muertos, reencarnar y resurrección, no serán efectivos. Se necesitará
+un efecto mágico distinto, como deseo, deseo limitado, milagro o
+resurrección verdadera, para devolverlo a la vida. Un ajeno con
+el subtipo nativo (consulta más atrás en este mismo glosario)
+Espacio Alcance (alto) Alcance (largo)
+pa (en casillas) (en casillas) (en casillas)
+cico al nacimiento de la cola)
+al corriente. Una criatura hecha de piedra pesaría bastante más,

@@ -1,0 +1,110 @@
+Malignos y caóticos hasta la médula, los demonios, más que ninguna otra criatura, tienen como único objetivo destruir y mutilar.
+Son nativos de las Capas infinitas del Abismo y su entorno complementa a la perfección sus naturalezas. Los demonios se deleitan
+con el dolor y la desgracia ajenas. Algunos son astutos y zalameros,
+mientras que otros se muestran mucho más directos y brutales.
+Algunos demonios pertenecen a una raza (y subtipo) conocida
+como tanarri. Los tanarri forman el grupo más grande y diverso
+de demonios, considerados los amos indiscutibles del Abismo
+(al menos, a sus propios ojos). Los tanarri poseen varios rasgos
+raciales distintivos, que se resumen en el glosario de este libro.
+A menos que se indique lo contrario, los demonios hablan
+abisal, celestial y dracónico.
+BEBEMUERTES
+Esta enorme criatura es del tamaño de un gigante, con una cornamenta recta y astillada de la cual cuelgan cuerpos y cráneos disecados.
+La criatura viste una armadura muy elaborada, incluidas unas grebas
+oscuras llenas de hoyuelos que cubren sus patas terminadas en pezuñas.
+En sus manos de incontables dedos sostiene una ancha espada larga.
+BEBEMUERTES VD 18
+Ajeno Enorme (caótico, extraplanario, maligno) siempre CM
+Inic +6; Sentidos visión verdadera; Avistar +30, Escuchar +30
+Aura antivida (10')
+Idiomas abisal, común
+CA 35, toque 10, desprevenido 33 (-2 tamaño, +2 Des, +7
+armadura, +18 natural)
+Inmune energía negativa, veneno
+Resiste ácido, electricidad, frío y fuego 10; RC 29
+Vel 35' (7 casillas) con coraza; base 50'
+Espacio 15'; Alcance 15'
+Opciones de ataque Apresurar aptitud sortílega (teleportar
+mayor), Apresurar aptitud sortílega (disipar magia mayor),
+Ataque poderoso, Desenvainado rápido, Gran hendedura,
+Hendedura, Reflejos de combate, gloria en la matanza, golpe
+alineado (caótico, maligno)
+Equipo de combate aceite de alinear arma, aceite de arma
+corrupta, aceite de bendecir arma
+Aptitudes sortílegas (NL 20):
+A voluntad: caminar por el aire (sólo a sí mismo), disipar magia
+mayor, teleportar mayor (sólo él mismo más 50 lb. de objetos)
+Características Fue 30, Des 14, Con 27, Int 10, Sab 11, Car 11
+CE beber la muerte
+Dotes Apresurar aptitud sortílega (teleportar mayor), Apresurar
+aptitud sortílega (disipar magia mayor), Ataque poderoso,
+Crítico mejorado (espada larga), Desenvainado rápido, Gran
+hendedura, Hendedura, Iniciativa mejorada, Reflejos de
+combate, Voluntad de hierro
+Habilidades Avistar +30, Concentración +38, Esconderse +21,
+Escuchar +30, Intimidar +30, Moverse sigilosamente +29,
+Saber (los Planos) +30, Saltar +37, Supervivencia +0 (+2 en
+otros planos)
+Avance por clase de personaje; Clase predilecta clérigo; consulta
+el texto
+Posesiones equipo de combate más coraza +2, espada larga +3
+de adamantita, gemas y joyas (13.000 po).
+Visión verdadera (Sb): igual que el conjuro del mismo nombre;
+continuo; NL 20.
+Aura antivida (Sb): las criaturas a 10' o menos de un bebemuertes
+sufrirán 2d6 puntos de daño al final del turno del demonio. Se
+trata de un efecto de energía negativa. Los muertos vivientes
+se curarán dicha cantidad de daño.
+Gloria en la matanza (Ex): un bebemuertes obtiene un
+bonificador +5 de moral a sus tiradas de ataque, daño y TS
+durante 1 minuto, tras haber matado a un rival digno (una
+criatura con 10 DG o más).
+Beber la muerte (Sb): si un bebemuertes causa suficiente daño
+a una criatura como para matarla, ya sea gracias a su aura
+antivida o mediante un ataque físico, se curará de inmediato
+1d3 puntos de daño por cada DG de su víctima.
+Un bebemuertes colecciona las almas de aquellos lo bastante
+desafortunados como para cruzarse en su camino. Criaturas
+de fuerza bruta y violencia sangrienta, los bebemuertes ansían
+el combate con sádico regocijo, instilando pavor incluso entre
+otros demonios.
+Estrategias y tácticas
+Un bebemuertes es muy móvil en el campo de batalla, gracias
+a su teleportar mayor apresurado que le permite alcanzar a los
+lanzadores de conjuros o arqueros que se queden en segunda
+fila. El demonio también tiene caminar por el aire activo en todo
+momento, lo que le permitirá teleportarse junto a criaturas voladoras. Siempre disfruta del pánico que causa cuando emplea su
+teleportar mayor apresurado para aparecer delante de un lanzador
+de conjuros volador, antes de someterlo a un durísimo castigo de
+ataques en cuerpo a cuerpo. También podrá emplear su disipar
+magia mayor apresurado para “suavizar” a sus rivales antes de
+entrar en combate cerrado. Siempre usará su Ataque poderoso, a
+menos que algún enemigo concreto sea difícil de golpear.
+Un bebemuertes emplea a sus aliados en beneficio personal,
+ya que suele ir acompañado por muertos vivientes que gozan de
+su aura antivida. Un bebemuertes herido no dudará en matar a
+uno de sus lacayos heridos o prescindibles para curarse, usando
+después su Hendedura para ir a por algún enemigo cercano.
+Encuentros de ejemplo
+Un bebemuertes será un rival formidable. A menudo va acompañado por muertos vivientes o demonios de menor VD. Aunque
+CONOCIMIENTO SOBRE LOS BEBEMUERTES
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los bebemuertes. Cuando un personaje realice
+una prueba con éxito descubrirá estos datos, incluyendo los de las
+CD inferiores.
+Saber (los Planos)
+CD Resultado
+15 Esta horrible criatura es, sin duda, un demonio de
+algún tipo. Este resultado revela todos sus rasgos de
+ajeno.
+28 Este demonio es conocido como bebemuertes. Se
+deleita con las matanzas.
+33 Un bebemuertes es resistente al ácido, electricidad,
+frío y fuego. La energía negativa no lo daña, ni los
+venenos, pero sus ataques sí emplean el poder de la
+muerte.
+38 Matar a otra criatura cura a los bebemuertes y
+aumenta su pericia en batalla. Un bebemuertes estará
+dispuesto a matar a un aliado para obtener estos
+beneficios.

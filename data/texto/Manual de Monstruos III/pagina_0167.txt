@@ -1,0 +1,82 @@
+Maestría con la cuchilla (Ex): las cuchillas de un saqueador
+putrefacto son idénticas en apariencia a unas hachas de mano +1;
+excepto que en manos de un saqueador, estas cuchillas infligen
+daño cuádruple con un impacto crítico (en lugar del daño triple
+habitual de un hacha de mano).
+Reprender muertos vivientes (Sb): un saqueador putrefacto
+puede reprender muertos vivientes como si fuera un clérigo
+maligno de 102 nivel. La criatura puede controlar cualquier
+muerto viviente de 5 DG o menos cuando afecta a muertos
+vivientes con su actitud de reprender. También puede
+comandar hasta 10 DG de muertos vivientes en cualquier momento.
+Pudrir herida (Sb): siempre que un saqueador putrefacto hiera a una criatura viviente con una de sus cuchillas,
+puede realizar inmediatamente un ataque de toque con una de
+sus lenguas cancerosas negras (bonificador de ataque +9). Si el
+ataque de toque tiene éxito, la criatura sufre 1 punto de daño a
+la Constitución y es vulnerable a la aptitud de reanimar a los
+muertos del saqueador putrefacto.
+Las criaturas inmunes al daño de característica son inmunes
+a este ataque especial.
+Reanimar a los muertos (Sb): como una acción estándar, un
+saqueador putrefacto puede reanimar a cualquier criatura muerta
+que se encuentre a menos de 60' y que también haya sido afectada
+por su actitud de pudrir heridas hace menos de 24 horas. Las criaturas animadas por un saqueador putrefacto se alzan como zombis.
+Un saqueador putrefacto puede reanimar un número de
+DG de criaturas igual a sus propios DG. Cualquier intento
+de reanimar a una criatura cuyos DG superen este límite falla
+automáticamente. Estos muertos vivientes reanimados están
+bajo el control del saqueador putrefacto y no cuentan contra el
+número total de DG de muertos vivientes que el saqueador puede
+controlar utilizando su actitud de reprender muertos vivientes.
+Consunción de muerte en vida (Sb): siempre que un
+saqueador putrefacto inflija daño a una criatura muerta viviente
+con una de sus cuchillas, se curará él mismo un número de
+puntos de golpe igual al daño infligido.
+Inmunidad a la consunción de energía (Sb): los saqueadores
+putrefactos son inmunes a los ataques de consunción de energía.
+Habilidades: un saqueador putrefacto tiene un bonificador
+racial +8 a las pruebas de Trepar y siempre puede elegir 10 en una
+prueba de Trepar, incluso si está apresurado o amenazado.
+NIGROCAMPEÓN
+Aberración Mediana
+Iniciativa: +6
+Velocidad: 20' con armadura completa (4 casillas), Tr 15' con
+armadura completa; velocidad base 30' velocidad base Tr 20'
+CA: 28 (natural +7, Destreza +1, armadura completa +1 +9, dote
+Defensa con dos armas +1), toque 11, desprevenido 27
+Ataque base/Presa: +15/+18
+Frente/Alcance: 5/5'
+Ataques especiales: maestría con la cuchilla, pudrir herida,
+reprender muertos vivientes 11/día (+4, 2d6+24, 202)
+Cualidades especiales: consunción de muerte en vida,
+inmunidad a la consunción de energía, reanimar a los
+muertos, visión en la oscuridad 60'
+Nigrocampeón
+Tiros de salvación: Fort +12, Ref +8, Vol +14
+Características: Fue 17, Des 15, Con 19, Int 12, Sab 14, Car 18
+Habilidades: Averiguar intenciones +25, Avistar +25,
+Diplomacia +6,25 Escuchar +6, Trepar +6
+Dotes: Combate con dos armas Defensa con dos armas,
+Expulsión incrementada, Gran fortaleza, Iniciativa mejorada,
+Lucha con dos armas, Pericia en combate, Soltura con un
+arma (hacha de mano)
+Entorno: cualquiera
+Organización: solitario o séquito (1 más 1d4 trogloditas
+zombis)
+Valor de desafío: 12
+Tesoro: estándar más dos cuchillas +1 y una armadura completa +1
+Alineamiento: normalmente neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+A primera vista, esta criatura parece un simio embutido en una
+armadura negra. Sus lenguas gemelas, de las que gotean un
+desagradable fluido, serpentean desde su cabeza acorazada y se
+enroscan alrededor de sus brazos blindados.
+Los nigrocampeones son malvados campeones sanguinarios de la
+especie de los saqueadores putrefactos. Físicamente se parecen a
+sus parientes saqueadores, pero su forma simiesca está embutida
+en una armadura completa mágica de color negro. Con sus poderosas opciones de combate y su capacidad de crearincontables hordas
+de muertos vivientes, un nigrocampeón es un peligro capaz de
+arrasar comunidades enteras. Como es lo suficientemente listo
+como para darse cuenta de que sus depredaciones pueden atraer
+la atención de aventureros poderosos, un nigrocampeón suele

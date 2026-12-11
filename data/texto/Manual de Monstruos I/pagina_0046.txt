@@ -1,0 +1,119 @@
+Ácido (Ex): el pudin negro segrega un ácido digestivo que disuelve el
+material orgánico y el metal con rapidez, pero que no afecta a la piedra. Todo
+golpe de cuerpo a cuerpo o ataque de constreñir inflige daño por ácido. Las
+armaduras y vestiduras se disuelven y vuelven inútiles inmediatamente si no
+tienen éxito en una salvación de Reflejos (CD 21). Cualquier arma de madera
+o metal que golpeeal
+¿cieno gris también
+¡se disolverá inme-
+¡diatamente si no
+¡tiene éxito en
+¡una salvación
+¡de Reflejos (CD
+21). La CD de la
+salvación utiliza
+el bonificador de
+Constitución.
+. Agarrón mejorado
+¿(Ex): para utilizar esta
+aptitud, el pudin negro debe acertar con su
+¡ataque de golpetazo. Entonces puede intentar
+efectuar una presa como acción gratuita sin provocar
+un ataque de oportunidad. Si tiene éxito en la
+prueba de presa resultante inmoviliza a su
+oponente y puede constreñir.
+Constreñir (Ex): un pudin negro inflige
+daño automático por golpetazo y ácido con una prueba con
+¡éxito de Presa. La ropa y armadura del oponente sufrirán un
+¡penalizador +4 a las salvaciones de Reflejos contra el ácido.
+| Dividir (Ex): los ataques con armas cortantes o perforantes no
+¡infligen daño a esta criatura. En su lugar, el pudin negro se divide en dos
+¡criaturas idénticas, cada una con la mitad de puntos de golpe de la original
+¡(redondeo hacia abajo). Un pudin negro con 10 puntos de golpe o menos
+¿no puede dividirse y muere si llega a O puntos de golpe.
+Habilidades: un pudin negro posee un bonificador racial de +8 a las
+pruebas de Trepar y siempre puede elegir 10 en tales pruebas, incluso si
+está apresurado o amenazado.
+PUDIN NEGRO ANCIANO
+Los pudines negros más ancianos son amplios estanques de muerte
+negruzca.
+Combate
+LaCD de la salvación para el ataque de ácido del pudin negro anciano (CD 29)
+está ajustada a sus DG adicionales y su mayor puntuación de Constitución.
+o — COCATRIZ
+Bestia mágica Pequeña
+¡Dados de golpe: 5d10 (27 pg)
+Iniciativa: +3
+¡Velocidad: 20' (4 casillas), Vl 60' (mala)
+CA: 14 (+1 tamaño, +3 Des), toque 14, desprevenida 11
+Ataque base/Presa: +5/—1
+Ataque: mordisco +9 c/c (1d4-2 más petrificación)
+Ataque completo: mordisco +9 c/c (1d4-2 más petrificación)
+Espacio/Alcance: 5'/5'
+Ataques especiales: petrificación
+Cualidades especiales: visión en la oscuridad hasta 60, visión en la
+penumbra
+¡Salvaciones: Fort +4, Ref +7, Vol +2
+¡Características: Fue 6, Des 17, Con 11, Int 2, Sab 13, Car 9
+¡Habilidades: Avistar +7, Escuchar +7
+Dotes: Alerta, Esquiva, Sutileza con las armas*
+Entorno: llanuras templadas
+Organización: solitaria, pareja, escuadrilla (2-4) o bandada (6-13)
+Valor de desafío: 3
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 6-8 DG (Pequeña); 9-15 DG (Mediana)
+/ Ajuste de nivel: —
+Esta criatura aviar tiene casi el tamaño
+¿ de un ganso grande o un pavo. Posee la
+7 cabeza y el cuerpo de un gallo joven, alas
+7 de murciélago, la cola larga de un lagarto,
+y sus ojos brillan con un destello violeta de
+aspecto peligroso.
+La cocatriz, cuya mala fama se debe a su aptitud de
+transformar la carne en piedra, es un misterioso y
+repulsivo ser híbrido.
+AN 7 La cocatriz macho posee cresta y carúncula, al igual
+po que el gallo. Las hembras, mucho más raras que
+los machos, solamente se diferencian de éstos
+en que no tienen carúnculas ni
+DN ) cresta. Una cocatriz
+a añ .
+y La pesa cerca de unas
+COMBATE
+Lacocatrizataca con fiereza a cualquier cosa que considere
+una amenaza para ella o su guarida. Las bandadas de cocatrices hacen
+Cocatriz todo lo posible para abrumar y confundir a sus enemigos y, a veces, se
+lanzan volando directamente hacia el rostro de sus oponentes.
+Petrificación (Sb): las criaturas golpeadas por el ataque de mordisco de
+una cocatriz deben tener éxito en una salvación de Fortaleza (CD 12) o se
+transformarán en piedra instantáneamente, La CD de la salvación utiliza el
+bonificador de Constitución,
+Estas criaturas son inmunes a la aptitud de petrificación de otras cocatrices, pero otros ataques de petrificación les afectarán con normalidad (mirada
+de medusa, aliento de gorgón, conjuro de la came a la piedra, o parecidos).
+— CONTEMPLADOR
+Flota ante ti un cuerpo bulboso, con un ojo central que no parpadea y una gran boca
+llena de dientes largos y afilados como dagas. Unos ojos más pequeños, unidos a unos
+apéndices que se retuercen, brotan de la parte superior de este cuerpo con forma de orbe.
+El contemplador es el material del que están hechas las pesadillas. Esta
+criatura, también llamada “esfera de los muchos ojos” u “ojo tirano”, es un
+adversario mortal.
+Los contempladores hablan su propio idioma y el común.
+COMBATE
+El arma principal tanto del gauth como del contemplador es una serie de
+rayos oculares letales.
+Rayos oculares (Sb): cada uno de los pequeños ojos de un contemplador
+puede producir un rayo mágico una vez por asalto como acción gratuita.
+Durante un mismo asalto, la criatura solamente puede apuntar con dos rayos
+oculares (el gauth) o tres (el contemplador) a objetivos situados en un arco
+cualquiera de 90% (es decir: superior, delantero, trasero, izquierdo, derecho o
+inferior). Los ojos restantes deben señalar a arcos distintos o no ser utilizados
+en absoluto. Un contemplador puede inclinar y ladear su cuerpo cada asalto
+para cambiar los rayos que estén apuntando a un arco concreto.
+El efecto de cada ojo se parece a un conjuro (lanzado por un lanzador
+de conjuros de 8 nivel para el gauth, o de 13 para el contemplador), pero
+todos ellos siguen las reglas de los rayos (consulta 'Cómo dirigir un conjuro, en el Manual del jugador).
+Visión periférica (Ex): los contempladores son extremadamente vigilantes y cautos, Sus múltiples ojos les conceden un bonificador racial de
++4 a las pruebas de Avistar y Buscar, y no pueden ser flanqueados.
+Volar (Ex): el cuerpo del contemplador es flotante por naturaleza. Ello
+le permite volar a una velocidad de 20. También le concede un efecto permanente de caída de pluma (como el conjuro) con alcance personal.

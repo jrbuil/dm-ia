@@ -1,0 +1,77 @@
+Este ser tiene la apariencia de un tigre humanoide vestido con ropajes costosos. Su cuerpo parece en su mayor parte humano excepto por su lujuriante
+piel y cabeza de tigre.
+Hay quienes dicen que los rakshasa son la personificación del mal, pues
+pocos seres son más malévolos que ellos.
+Un vistazo más de cerca revela que las manos de estas criaturas están
+vueltas del revés: tienen la palma donde se encontraría el dorso de la
+mano de un hombre y viceversa. Aunque esto no priva a la criatura de
+destreza manual, resulta inquietante para aquellos que no están familiarizados con ella.
+Un rakshasa tiene aproximadamente la misma altura y el mismo
+peso que un humano.
+Los rakshasa hablan común, infernal e infracomún.
+COMBATE
+En combate cerrado, que el rakshasa suele desdeñar, por considerarlo
+innoble, la criatura emplea sus afiladas garras y su poderoso mordisco.
+Siempre que es posible, utiliza sus otras aptitudes para que tales encuentros sean innecesarios.
+Cambiar forma (Sb): un rakshasa puede asumir cualquier forma humanoide o regresar a la su propia forma, como una acción estándar. En forma
+humanoide, el rakshasa pierde sus ataques de garras y mordisco, aunque en
+cambio a menudo se equipa con armas y armadura. La criatura puede permanecer en una forma hasta que escoge asumir una nueva. Un cambio de forma
+no puede ser disipado, pero el rakshasa recuperará su forma natural cuando
+muera. Un conjuro de visión verdadera revelará su forma natural.
+Conjuros: un rakshasa puede lanzar conjuros como un hechicero de
+72 nivel,
+Conjuros de hechicero conocidos habituales (6, 7, 7, 5; CD de la salvación
+13 + nivel de conjuro): 0: cuchichear mensaje, detectar magia, leer magia,
+luz, mano del mago, resistencia, toque de fatiga; 1: armadura de mago, escudo,
+hechizar persona, imagen silenciosa, proyectil mágico; 22: flecha ácida de Melf,
+invisibilidad, resistencia de oso; 32: acelerar, sugestión,
+Detectar pensamientos (Sb): un rakshasa puede detectar continuamente los pensamientos, igual que con el conjuro lanzado por un
+lanzador de 182 nivel (salvación de Voluntad CD 15 niega). Puede suprimir o reanudar esta aptitud como acción gratuita. La CD de la salvación
+utiliza el bonificador de Carisma.
+Habilidades: un rakshasa posee un bonificador racial de +4 a las
+pruebas de Disfrazarse y Engañar.
+“Cuando utiliza su aptitud para cambiar de forma, consigue un bonificador de circunstancia de +10 (adicional) a las pruebas de Disfrazarse. Si
+está leyendo la mente de un enemigo, el bonificador de circunstancia para
+las pruebas de Disfrazarse y Engañar aumenta otro +4.
+LOS RAKSHASA COMO PERSONAJES
+Los personajes rakshasasrakshasa poseen los rasgos raciales siguientes.
+— +2 Fuerza, +4 Destreza, +6 Constitución, +2 Inteligencia, +2 Sabiduría, +6 Carisma.
+— Tamaño Mediano
+— La velocidad táctica terrestre de un rakshasa es de 40”.
+— Visión en la oscuridad hasta 60".
+— Dados de golpe raciales: un rakshasa comienza con 7 niveles de ajeno,
+lo que le proporciona 748 DG, un ataque base de +7, y unos bonificadores a los
+tiros de salvación base de Fort +5, Ref+5, y Vol +5.
+— Habilidades raciales: los niveles de ajeno de un rakshasa le proporcionan
+una cantidad de puntos de habilidad igual a 10 x (8 + modificador de Int). Sus
+habilidades de clase (o cláseas) son: Averiguar intenciones, Avistar, Disfrazarse,
+Engañar, Escuchar, Interpretar y Moverse sigilosamente. Un rakshasa posee un
+bonificador racial de +4 a las pruebas de Disfrazarse y Engañar y puede obtener
+bonificadores adicionales utilizando cambiar forma (+10 a laspruebas de Disfrazarse) y detectar pensamientos (+4a las pruebas de Disfrazarse y Engañar).
+— Dotes raciales: los niveles de ajeno de un rakshasa le proporcionan 3
+dotes.
+— Bonificador de armadura natural de +9.
+— Armas naturales: mordisco (1d6) y 2 garras (1d4).
+Rakshasa
+— Detectar pensamientos (Sb): la CD de la salvación es de 13 + modifi
+cador de Carisma del personaje.
+— Conjuros: un rakshasa lanza conjuros como un hechicero de 7;
+nivel. Si el personaje adquiere niveles adicionales de hechicero, esos
+niveles se apilan a la aptitud base de lanzar conjuros del rakshasa para
+conjuros conocidos, conjuros por día, y demás efectos que dependan del
+nivel de lanzador. Por ejemplo, un rakshasa 2? nivel de hechicero tendría
+los mismos conjuros conocidos, conjuros por día y nivel de lanzador que
+cualquier otro hechicero de 9 nivel. De igual modo un personaje rakshasa
+utiliza la suma de sus niveles raciales de lanzador de conjuros y sus niveles
+de clase para determinar las aptitudes de su familiar.
+— Cualidades especiales (ver más arriba): cambiar forma, reducción
+del daño 15/buena y perforante, resistencia a conjuros igual a 27 + niveles
+de clase.
+— Idiomas automáticos: común, infernal. Idiomas adicionales; infracomún, silvano.
+— Clase predilecta: hechicero.
+— Ajuste de nivel: +7.
+Ajeno Mediano (extraplanario, fuego) |
+Dados de golpe: 4d8+7 (25 pg)
+Iniciativa: +5
+Velocidad: 5' (1 casilla), Vl 60' (buena)
+CA: 15 (+1 Des, +4 natural), toque 11, desprevenido 14

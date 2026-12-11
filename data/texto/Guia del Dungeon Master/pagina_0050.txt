@@ -1,0 +1,95 @@
+NE 11, equivalente a ocho criaturas de VD 5 (como los mastines sombrí-
+05). De todas maneras, este cálculo no funciona con criaturas con un VD
+1 0 menor, así que es recomendable usar la tabla 3-1: número en encuentros, para este tipo de encuentros, =
+Parejas mixtas: cuando tratas con criaturas que tienen un VD sólo un e
+punto menor que el NE deseado, puedes incrementarlo en un punto aña- |
+¡diendo una segunda criatura tres puntos menor que el NE deseado. Bor |
+ejemplo, el DM desea preparar un encuentro con un abolez (VD 7) para|
+hn grupo de 8 nivel. Dos abolez serían un NE 9 y lo que se quiere es un )
+¿NE de 8, por lo tanto se proporciona al abolez un compañero o una mas- |
+¡cota que lleve al NE hasta 8. Buscando en la tabla 4-1: número en en- |
+[cuentros, se ve que el valor para un encuentro de nivel 8 en la columna
+¿Parejas mixtas' es 7+5. Esto significa que un monstruo de VD 7 y uno de
+VD 5 juntos hacen un NE de 8.
+En general, puedes tratar a un grupo de criaturas como si fueran una
+única criatura con un VD equivalente al NE del grupo. Por ejemplo, en
+¡ez de que los PJs se topen con una criatura de VD 4 (un oso pardo, por
+piemplo) puedes sustituirlo por dos criaturas de VD 2 (un par de osos ne- +
+¡los dos juntos hacen un NE de 4. No obstante, las criaturas cu
+VD esté muy por debajo del nivel del grupo no suelen presentar la más;
+mínima dificultad, así que no sustituyas a una sola criatura de VD alto por |,
+hordas de criaturas de VD bajo.
+Algunos VD de monstruos son fraccionarlos. Por ejemplo, un orco
+(VD 1/2) no es un buen desafío, incluso para un grupo de nivel 1. Esto
+significa que debes calcular los PX como si el orco tuviese un VD 1 y lue-
+¿go dividir el valor entre 2 o tratar cada par de orcos como si fueran un
+¡onstruo con VD Y adds
+[Los encuentros con más de 12 criaturas son difíciles de valorar, Si
+¡necesitas 13 o más criaturas para dar los PX necesarios para un en-
+|cuentro normal, seguramente a nivel individual, estos monstruos seirán muy débiles y no son adecuados para un buen encuentro, Éste es
+lel motivo por el cual la tabla 3-1: número en encuentros, no tiene va-
+¡lores superiores a 12.
+TABLA 3—l: NÚMERO EN ENCUENTROS -
+AE ENANA NP TA |
+¿Qué es una situación desafiante? .
+¿O sea, ¿qué se considera un desafío? Dado que una sesión de juego pro-
+¡bablemente incluirá varios encuentros, seguro que no quieres que cada ,
+encuentro ponga a los PIs al límite de sus posibilidades. Querrán poder |
+la la aventura y descansar durante un tiempo después de cada comba- ,
+te, y.esto ralentiza el juego. Un encuentro con un NE igual al nivel de los |
+¡P]s es uno en que los PJs invertirán un 20% de sus recursos (puntos de |
+golpe, conjuros, uso de objetos mágicos...). Esto implica que, de media, |
+después de unos cuatro encuentros del nivel del grupo, los PJs necesita: ,
+rán descansar, curarse y recuperar conjuros. Un quinto encuentro seguramente los eliminaría. f
+Los PJs deberían poder resistir más encuentros si éstos fueran menores |
+que el nivel del grupo, pero resistirían menos si fueran de un nivel mayor. |
+¿Como regla general, si el NE es dos veces menor que el grupo, los PJs de-
+1berían poder resistir el doble de encuentros antes de parar y recuperarse;
+¡otros dos niveles menos y, de nuevo, el NE que podrán manejar se doblará.
+¡ Por el contrario, un encuentro superior en uno o dos al nivel del grupo puede llevar a éste al limite de sus posibilidades, aunque con un poco de suer- ,
+_te podrán resistir dos encuentros de este tipo antes de ser necesaria la recu- ,
+|peración. Recuerda que cuando el NE es superior al nivel del grupo, la
+posibilidad de que ocurran desastres aumenta sobremanera. .
+Encuentros con un solo monstruo po |
+Muchas aventuras alcanzan su clímax cuando el grupo encuentra a la men- |
+te maestra que hay tras el complot, o cuando rastrean a un monstruo grande,
+¿como un dragón o un contemplador, hasta su guarida. Por desgracia, los en-
+¿cuentros con un solo monstruo pueden llegar a ser “visto y no visto”. Si los ,
+3PIs emplean tiempo en usar la habilidad de Reunir información y conjuros ,
+de adivinación, pueden empezar el encuentro siendo inmunes a las armas
+: más poderosas del monstruo. Si ganan la iniciativa, pueden unirse en contra ;
+del monstruo y debilitarlo gravemente antes de que éste pueda actuar. |
+Cuando planifiques aventuras, considera alguno o todos los puntos siguien- |
+tes para hacer que los encuentros con un solo monstruo sean más divertidos:
++ Si tu monstruo usa conjuros u objetos mágicos, ten preparados bloques
+de estadísticas adicionales para mostrar el impacto de los conjuros que .
+mejoran características y otros sortilegios y efectos defensivos (NAC: que |
+se llaman en inglés, en su conjunto, “power-up suite”), Dependiendo de la an- |.
+telación con la que el monstruo advierta la llegada del grupo, podrá tener |
+todo tipo de defensas adicionales. Recuerda, no obstante, que preparar |
+una acción es una acción de combate, y el monstruo no podrá hacerlo |
+hasta que éste comience (no está bien preparar una bola de fuego antes de |
+que nadie haga pruebas de sorpresa o tire iniciativa). |
++ Prepara con antelación las tácticas del monstruo, incluyendo lo que
+haría si pierde la tirada de iniciativa. Puede que huya, o que simplemente decida lanzar sus conjuros y ataques en distinto orden.
+» Distraeo divide al grupo. Si todoslos PJs pueden unirse contra un único oponente, podrán terminar con él enseguida (sobre todo si ganan la iniciativa).
+»  Ponal grupo en situaciones en las que deban agotar recursos para seguir adelante. Por ejemplo, un entorno muy caliente podría causar daño cada asalto, forzando al grupo a usar conjuros como soportar los elementos, o usar la mayoría de los sortilegios del clérigo para curar
+después de atravesar un área caliente.
++ Ponteagresivo, Deja que el monstruo ataque al grupo antes de que éste tengala oportunidad de usar sus mejoras de característica y efectos defensivos.
++ Engaña al grupo, Usa dobles y señuelos para convencerles de que da comienzo un encuentro importante, y que usen muchos de sus conjuros de
+nivel alto y objetos poderosos antes de encontrarse con tu monstruo único.
+DIFICULTAD
+A veces los P]s se toparán con un encuentro que es un juego de niños pa- |
+ra ellos; otras veces será demasiado difícil y deberán correr. Una buena
+aventura tiene una gran variedad de encuentros a diferentes niveles de
+dificultad, La tabla 3-2: dificultad de los encuentros, muestra (en términos de porcentaje) cuántos encuentros de un tipo concreto de dificultad
+debe tener una aventura.
+TABLA 3—2; DIFICULTAD DE LOS ENCUENTROS
+% del total Encuentro Descripción ____________]
+10% Fácil NE inferior al nivel del grupo |
+¿20% Fácil sise maneja correctamente Especial (consulta más 1
+¿50% Desafiante NE igual al nivel del grupo |
+115% Muydifícil OA NE 1.a 4 puntos superior al
+Ls : nivel del grupo
+15% Abrumador NE 5 o más puntos superior al
+nivel del grupo

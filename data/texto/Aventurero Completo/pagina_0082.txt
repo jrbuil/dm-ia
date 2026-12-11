@@ -1,0 +1,96 @@
+inflige 1d8 puntos de daño (1dó puntos para señores de los
+tiburones Pequeños). Además, obtiene la aptitud respiraragua
+mientras su aspecto salvaje esté activo. A 7*nivel, el daño por
+mordisco aumenta a 2d6 puntos (o 1d8 para los Pequeños).
+Hablar con los animales (St): a partir del 4? nivel, un
+señor de los animales puede utilizar hablar con los animales
+(como el conjuro) una vezal día para conversar con animales
+de su grupo elegido.
+Convocar animal (St): comenzando a 5? nivel, un señor
+de los animales puede convocar uno o más animales de su
+grupo escogido una vez al día. Esta aptitud funciona igual
+que convocar aliado natural V, con la diferencia de que un
+señor de los animales puede convocar únicamente criaturas
+de su grupo elegido, tal y como se detalla a continuación. La
+duración de este efecto es de 1 minuto por nivel de clase.
+Señor de los ofidios: 1 serpiente constríctor gigante, 1d3 víboras
+Enormes o 1d4+1 serpiente constríctor o serpientes Grandes.
+Señor de los primates: 1d3 simios terribles o 1d4+1 simios.
+Señor de los osos: 1 oso polar, 1d3 osos pardos o 1d4+1 osos
+negros.
+Señor de las aves: 1d4+1 águilas, águilas gigantes', cuervos,
+halcones, lechuzas o lechuzas gigantes".
+Señor de los felinos: 1 león terrible, 1d3 tigres o 1d4+1 leones.
+Señor de los caballos: 1d4+1 caballos de guerra ligeros,
+caballos de guerra pesados, caballos ligeros, caballos pesados,
+ponis o ponis de guerra.
+Señor de los lobos: 1d4+1 lobos terribles o lobos.
+Señor de los tiburones: 1d3 tiburones Enormes? o 1d4+1
+tiburones Grandes”.
+1 Sólo pueden ser convocadas por señores de las aves no
+malignos.
+2 Sólo pueden ser convocados en un entorno acuático o
+ACUOSO.
+Segundo tótem: a 6? nivel, un señor de los animales gana
+una dote adicional relacionada con su grupo elegido, incluso
+si no cumple con los prerrequisitos. Si ya la tiene, puede elegir
+cualquierotra de la que cumpla los prerrequisitos. Señor de lasaves:
+Ataque en vuelo (ver pág. 303 del Manual de monstruos); Señor de
+los caballos: Pisotear; Señor de los felinos: Reflejos rápidos; Señor de
+loslobos: Derribo mejorado; Señor delosofidios: Iniciativa mejorada;
+Señor delososos: Presa mejorada; Señor de los primates: Braquiacióni;
+Señor de los tiburones: Crítico mejorado (mordisco).
+“Nueva dote descrita en pág. 105.
+Crecimiento animal (St): una vez al día, un señor de los
+animales de 7*nivel o superior puede utilizar crecimiento animal
+con un único animal de su grupo elegido como una acción
+rápida (ver Acciones rápidas y acciones inmediatas, pág. 137)
+como si fuera un lanzador de conjuros de su nivel de clase.
+Aparte de eso, esta aptitud funciona igual que el conjuro.
+Telepatía animal (Sb): a partir del 8* nivel, un señor de
+los animales puede conversar telepáticamente con cualquier
+animal de su grupo escogido al que pueda ver y que se halle
+en un radio de 100".
+Tercer tótem: a 10? nivel, un señor de los animales gana un
+aumento permanente de 2 puntos en una de sus puntuaciones
+de características, determinada por su grupo de animales
+elegido, tal y como sigue. Señor de los primates: +2 a Fuerza;
+Señor de los osos: +2 a Constitución; Señor de las aves: +2 a Sabiduría; Señor de los felinos: +2 a Destreza; Señor de los caballos:
++2 a Constitución; Señor de los tiburones: +2 a Fuerza; Señor de
+los ofidios: +2 a Carisma; Señor de los lobos: +2 a Fuerza.
+EJEMPLO DE SEÑOR DE LOS ANIMALES
+Kozakh: semiorco Bbr 5/Sda 3; VD 8; humanoide Mediano
+CA 18, toque 12, desprevenido 18; Atq base +8; Pre +13; Atq+4
+c/c (1d12+7/<3, gran hacha de hierro frío de gran calidad) o-+3
+de hierro frío de gran calidad) o +13/+13 c/c (1d4+5, garra); AE
+aspecto salvaje, furia 2/día; CE empatía salvaje +3 (+7 grupo elegido, -1 bestias mágicas), esquiva asombrosa. esquiva asombro
+mejorada, rasgos de semiorco, sentido de las trampas +1, visión
+en la oscuridad 60' visión en la penumbra; AL CN; TS Fort +9,
+Habilidades y dotes: Saber (Naturaleza) +1, Saltar +19, Trato
+con animales +5 (+9 simios), Trepar +19; Ataque poderoso,
+Dureza, Hendedura.
+Idiomas: común, orco.
+Aspecto salvaje (Sb): una vez al día, Kozakh puede asumir
+su aspecto salvaje para ganar dos ataques de garra principales
+(descritos en el bloque de estadísticas anterior). Si impacta a un
+oponente con ambos ataques, le desgarra infligiéndole 2447
+puntos de daño adicional (o 2d4+40 mientras está enfurecido).
+Detectar animales (St): Kozakh puede detectar la presencia
+de cualquier mandril, mono, simio o simio terrible a voluntad,
+como si hubiese lanzado un detectar animales o plantas.
+Esquiva asombrosa (Ex): Kozakh conserva su bonificador
+de Destreza a la CA incluso aunque le tomen desprevenidoo
+TaBLa 2-23: EL SEÑOR DE LOS ANIMALES
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+19 +1 42 +2 +0 Vínculoanimal, detectar
+animales, empatía salvaje
+22 +2 43 +3 +0 Primertótem,visiónenla
+penumbra
+ES +3 +3 +3 +I  Aspectosalvaje1/día
+42 +4 +4 +4 +1  Hablarconlos animales
+BS +5 +4 +4 +1 Convocaranimal
+segundo tótem
+7 +7 +5 +5 +2 Crecimiento animal
+EN +8 +6 +6 +2 Telepatíaanimal
+9s +9 +6 +6 +3  Aspectosalvaje3/día

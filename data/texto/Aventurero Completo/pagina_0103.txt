@@ -1,0 +1,95 @@
+ganas un bonificador de circunstancia de +2 a la tuya. Antes
+de poder aprender este truco, un animal debe conocer el de
+rastrea (Manual del jugador, pág. 158).
+Casa (CD 20): el animal regresa al lugar predefinido por su
+adiestramiento, viajando campo a través si es necesario.
+Caza (CD 15): el animal intenta cazar y buscar comida para
+tiutilizando su Supervivencia. Para más detalles sobre cómo
+utilizar esta habilidad para tales tareas, ver pág. 82 del Manual
+del jugador. Aunque un animal sabe de manera automática
+cómo hacerlo para satisfacer sus propias necesidades, este
+truco hace que regrese con comida en vez de simplemente
+devorar lo que encuentre.
+Inmoviliza (CD 20): el animal inicia un ataque de presa
+e intenta inmovilizar a un enemigo designado con sus
+patas, garras o dientes. Uno que tenga la aptitud de agar
+mejorado utiliza ésta en el intento; de lo contrario, el ataque
+provoca ataques de oportunidad. Antes de poder aprender
+este truco, un animal debe conocer el de ataca (Manual del
+jugador, pág. 158).
+Noquea (CD 20): el animal ataca a una criatura objetivo
+indicada para infligirle daño no letal, admitiendo un
+penalizador de —4 en su tirada de ataque. Detiene su ataque
+cuando ésta queda inconsciente. Antes de poder aprender
+este truco, un animal debe conocer el de ataca (Manual del
+jugador, pág. 158).
+Roba (CD 20): el animal agarra algo en posesión de una
+criatura objetivo, se lo arrebata y te lo trae. Si hay varios
+objetos disponibles, intenta robar uno al azar. Antes de
+poder aprender este truco, un animal debe conocer el de trae
+(Manual del jugador, pág. 158).
+Entrenar a un animal para un fin: los propósitos genenales aquí descritos amplían los presentados en el Manual
+del jugador. Para adiestrar a un animal para un fin, éste debe
+tener una puntuación de Inteligencia de 2.
+Latrocinio (CD 20): un animal entrenado para latrocinio
+conoce los trucos busca, casa, junta, roba, trabaja y trae.
+Adiestrar un animal para este fin requiere seis semanas.
+Lucha superior (CD 20): un animal entrenado para lucha
+superior conoce los trucos ataca, atrás, ayuda en ataque,
+inmoviliza, noquea y quieto. Adiestrar un animal para este
+inrequiere cinco semanas. También puedes “mejorar” a un
+animal entrenado para lucha a lucha superior con dos semanas
+detrabajo y una prueba con éxito de Trato con animales a CD
+20.El nuevo propósito general y los nuevos trucos reemplazan
+alos que anteriormente conocía.
+Vigilancia defensiva (CD 20): un animal entrenado para
+vigilancia defensiva conoce los trucos atrás, avisa, defiende,
+inmoviliza, noquea y vigila. Adiestrar un animal para este
+fin requiere seis semanas. También puedes “mejorar” a un
+animal entrenado para vigilancia a vigilancia defensiva con
+tressemanas de trabajo y una prueba con éxito de Trato con
+animales a CD 20. El nuevo propósito general y los nuevos
+trucos reemplazan a los que anteriormente conocía.
+TREPAR (FUE; PENALIZADOR DE ARMADURA)
+Los escaladores diestros pueden trepar mucho más deprisa
+que otros o incluso luchar de manera eficaz mientras lo
+hacen. La opción de ascenso rápido apareció por primera
+vez en el Manual de niveles épicos, pero los siguientes usos de
+Trepar están disponibles para personajes de cualquier nivel
+siempre y cuando estén dispuestos a aceptar el penalizador
+apropiado.
+Ascenso rápido: puedes escalar más deprisa de lo habitual.
+Aceptando un penalizador de -20 a tu prueba de Trepar,
+puedes moverte a tu velocidad (en vez de a 1/4 de ésta).
+Escalar en combate: puedes moverte con la suficiente
+libertad como para evitar ser alcanzado por golpes mientras
+escalas. Aceptando un penalizador de -20 a tu prueba de
+Trepar, conservas tu bonificador de Destreza a la CA mientras
+escalas.
+USO DE CUERDAS (DES)
+Puedes hacer nudos más rápido de lo habitual.
+Hacer nudos rápido: puedes intentar hacer un nudo,
+un nudo especial o atarte con una cuerda más deprisa de
+lo habitual. Aceptando un penalizador de -10 a tu prueba
+de Uso de cuerdas, puedes lograr cualquiera de estas tareas
+como una acción de movimiento (en vez de una de asalto
+completo).
+DOTES
+Las dotes son la piedra angular de los talentos de cualquier
+aventurero. Definen sus capacidades proporcionando
+nuevas maneras de utilizar habilidades, mejorando rasgos
+de clase o aportando opciones de combate completamente
+nuevas. Las dotes de este apartado hacen hincapié en el
+uso de habilidades, proporcionan opciones para personajes
+multiclase, abren otras nuevas para la aptitud de música
+de bardo y acentúan las capacidades de personajes muy
+habilidosos como pícaros, bardos, exploradores, batidores,
+robaconjuros y ninja.
+APROVECHADO
+Estás preparado para lo inesperado.
+Prerrequisitos: Des 15, Reflejos de combate.
+Beneficio: obtienes un bonificador de +4 a las tiradas de
+ataque cuando realizas ataques de oportunidad.
+ATAQUE EN SALTO
+Puedes combinar una poderosa carga y un salto tremendo
+en un ataque devastador.

@@ -1,0 +1,85 @@
+Ritmo insidioso: el receptor tiene un penalizador de -4 a
+las pruebas de habilidad basadas en Inteligencia y en las
+de Concentración, y debe realizar una prueba de Concentración para lanzar conjuros.
+Silencio férreo: la armadura tocada no tiene penalizador de
+armadura a Esconderse y Moverse sigilosamente durante
+1 hora/nivel.
+Volar rápid
+durante 1 asalto.
+[ONJUROS DE BARDO (3. NIVEL)
+Acorde disonante: inflige 1d8/2 niveles de daño sónico en
+: rápido. Obtienes velocidad de vuelo de 60'
+una explosión de 10"
+Allegro: tú y tus aliados obtenéis velocidad +30' durante 1
+min/nivel.
+Coro armónico: proporciona a otro lanzador +2 niveles de
+lanzador y +2 a los TS mientras te concentres.
+Endecha de discordia: todos en un radio de 20' sufren -4 a
+las tiradas de ataque, pruebas de Concentración y Destreza,
+y reducen su velocidad en un 50%.
+Himno de alabanza: suma +2 niveles de lanzador a todos
+los lanzadores de conjuros divinos buenos dentro del
+alcance.
+Llamentación infernal: suma +2 niveles de lanzadora todos los
+lanzadores de conjuros divinos malignos dentro del alcance.
+Unir conversación: tú y otra criatura podéis hablar, sin
+importar la distancia.
+ONJUROS DE BARDO (4.2 NIVEL)
+Arma espectral: rápido. Utiliza un arma cuasi real para
+llevar a cabo ataques de toque.
+Grito de guerra: rápido. Obrienes un bonificador de moral
+de +2 a las tiradas de ataque y de daño, o de +4 si cargas,
+durante 1 asalto/nivel. Cualquier oponente debe superar
+con éxito un TS o queda despavorido durante 1 asalto.
+ÓMO USAR EL FILO AOJADOR CON EL AVENTURER
+flo aojador (una nueva clase estándar presentada en el Combainte completo) tiene su propia lista de conjuros de clase, que se
+tra en los de encantamiento, nigromancia y transmutación pero
+le también incluye algunas abjuraciones, ilusiones y otros efectos.
+utilizas esta clase, añade a su lista los siguientes conjuros nuevos
+le aparecen en este libro.
+juros de filo aojador (1.:* nivel)
+Distraer al asaltante: rápido. Una criatura queda desprevenida
+¡ante 1 asalto.
+juros de filo aojador (2? nivel)
+Impacto crítico: rápido. Durante 1 asalto obtienes +1d6 al daño,
+Moneda escucha: puedes escuchar a escondidas mediante
+una moneda mágica.
+CONJUROS DE BARDO (5. NIVEL)
+Gemido mortal: inflige 1d4 de daño/nivel en un cono de 30' y
+además los objetivos quedan despavoridos o estremecidos.
+Improvisación: ganas una reserva de puntos de suerte igual al
+doble de tu nivel de lanzador y puedes gastarlos para mejorar
+tus tiradas de ataque y pruebas de habilidad y características.
+CONJUROS DE BARDO (6.2 NIVEL)
+Escudo de cacofonía: un escudo a 10' de ti bloquea los
+sonidos, inflige 1d6+1/nivel de daño sónico y ensordece a
+las criaturas que lo atraviesen.
+Protegido: el receptor puede utilizar música de bardo y conoc.
+de bardo como si fuera un bardo de la mitad de tu nivel.
+Retrospectiva”: ves el pasado.
+NUEVOS CONJUROS
+JE CLERIGO
+CONJUROS DE CLÉRIGO (1:" NIVEL)
+Golpe sepulcral: rápido. Puedes afectar con tu ataque furtivo
+a muertos vivientes durante 1 asalto.
+CONJUROS DE CLÉRIGO (22 NIVEL)
+Intuición divina: obtienes un bonificadorintrospectivo de
+5 + el nivel de lanzador a una sola prueba de habilidad.
+Llamamiento al saber curativo: si tienes 5 0 más rangos en
+Sanar, puedes eliminar estados adversos mediante conjuros
+de conjuración (curación).
+Silencio férreo: la armadura tocada no tiene penalizador de
+armadura a Esconderse y Moverse sigilosamente durante
+1 hora/nivel.
+O COMPLETO
+doblas el rango de amenaza, y ganas +4 a las tiradas de ataque para
+confirmar golpes críticos.
+Invisibilidad rápida: rápido. Te vuelves invisible durante 1 asalto o
+hasta que ataques.
+Conjuros de filo aojador (3. nivel)
+Arma espectral: rápido. Utiliza un arma cuasi real para llevar a cabo
+ataques de toque.
+Conjuros de filo aojador (4 nivel)
+Forma sombría: obtienes +4 a las pruebas de Esconderse, Moverse
+sigilosamente y Escapismo, y ocultación; puedes moverte a través de
+obstáculos si tienes rangos en Escapismo.

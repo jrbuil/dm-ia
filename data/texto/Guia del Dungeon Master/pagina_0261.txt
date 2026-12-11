@@ -1,0 +1,107 @@
+Gafas de visión minuciosa: las lentes de este objeto están hechas
+de un cristal especial. Cuando se sitúan sobre los ojos del portador, le
+permiten ver mucho mejor de lo normal a distancias de 1' o menos,
+concediéndole un bonificador de +5 a las pruebas de Buscar al intentar localizar puertas secretas, trampas y objetos ocultos similares. Am-,
+bas lentes han de estar colocadas ante los ojos para que la magia sea;
+efectiva. |
+Adivinación débil. NL 3, Fabricar objeto maravilloso, visión verdadera, ,
+Gema de visión: esta piedra finamente tallada y pulida no se distin: |
+¡ gue aparentemente de cualquier otra joya ordinaria. Cuando se mira a tra-
+| vés de ella, permite al usuario yer como si estuviera afectado por un conjuro de visión verdadera. Una gema de visión puede usarse un máximo de 30
+minutos al día, divididos en los periodos de minutos o asaltos que el usuario quiera.
+Adivinación moderada. NL 10; Fabricar objeto maravilloso, visión verdadera. Precio 75.000 po.
+Gema del resplandor: este cristal aparenta ser un prisma alargado y,
+| sin pulir, Al pronunciarse la palabra de mando, emite una luz brillante de |
+L uno de estos tres tipos:
+Una palabra de mando hace que la gema irradie una luz pálida en un
+cono de 10' de largo. Este uso de la gema no gasta cargas.
+Otra palabra de mando hace que la gema del resplandor proyecte un rayo muy brillante de 1 de ancho y 50 de largo. Golpea como un ataque de
+toque a distancia y cualquier criatura golpeada por este haz queda cegada
+durante 1d4 asaltos a menos que tenga éxito en una salvación de Reflejos
+| (CD 14). Este uso de la gema gasta 1 carga.
+Con la tercera palabra de mando, la gema despide un destello de luz
+' brillante en un cono de 30' de largo. Aunque este fulgor dura sólo un mo-
+| mento, todas las criaturas dentro del área deben hacer una salvación de
+| Fortaleza (CD 14) 0 quedarán cegadas durante 1d4 asaltos. Este uso gasta
+5 cargas.
+Una gema del resplandor recién creada tiene 50 cargas. Cuando todas las
+| cargas se gastan, se queda sin magia.
+Evocación débil. NL 6. Fabricar objeto maravilloso, luz del día. Precio
+Gema elemental: esta gema contiene un sortilegio de conjuración
+conectado a un plano Elemental específico (del aire, de la tierra, del fue-,
+go o del agua). Cuando se incrusta, se machaca o se rompe (una acción es- |
+tándar), un elemental Grande aparece como si hubiera sido convocado.
+con un conjuro de convocar aliado natural. El elemental está bajo el control ,
+de la criatura que rompió la gema.
+El color de la gema varía según el tipo de elemental que convoca. Las
+gemas elementales de aire son transparentes, las gemas elementales de tierra
+son de color marrón oscuro, las gemas elementales de fuego son de color naranja rojizo y las gemas elementales de agua son de color azul verdoso.
+Conjuración moderada. NL 11. Fabricar objeto maravilloso, convocar
+¿aliado natural V. Precio 2.250 po.
+Grilletes dimensionales: estos grilletes tienen runas doradas traza-
+| das sobre su superficie de hierro. Cualquier criatura retenida por ellos se
+¡ye afectada de la misma manera que si un conjuro de ancla dimensional
+hubiera sido lanzado sobre ella (sin salvación), Encajan en cualquier criatura de un tamaño entre Pequeño y Grande. La CD para romperlos o escapar de ellos es 30,
+Abjuración moderada. NL 11. Fabricar objeto maravilloso, ancla dimensional. Precio 28.000 po. Peso 5 1b.
+Guante almacenador: este objeto es un sencillo guante de cuero. A
+una orden, un objeto colocado en la mano que lleva el guante desaparece.
+El objeto no puede pesar más de 20 lb. . debe ser posible sujetarlo con
+¿una mano. Mientras está almacenado, el peso del objeto es despreciable.
+¡Con un chasquido de los dedos enguantados el objeto reaparece. Un
+| guante sólo puede almacenar un objeto. Almacenar o recuperar el objeto
+les una acción gratuita, El objeto es mantenido en estasis y encogido a un
+| tamaño tan pequeño en la palma de la mano que no puede ser visto. Muchos dueños de estos objetos los ven como una manera útil y efectista de
+almacenar armas, varitas e incluso (puesto que el objeto es almacenado
+en estasis) antorchas encendidas. Las duraciones de los conjuros no se suprimen, sino que continúan hasta que expiran. Si el efecto es suprimido,
+o disipado, el objeto guardado aparece instantáneamente.
+Transmutación débil. NL 6. Fabricar objeto maravilloso, encoger objeto]
+Precio 10.000 po (un guante). )
+Guantelete oxidante: este sencillo guantelete de metal parece oxida-
+| do y estropeado pero en verdad es bastante poderoso. Una vez al día pue-
+¡de afectar a un objeto de la misma manera que un conjuro de contacto herrumbroso. También protege completamente al portador y.a su equipo del
+óxido (mágico o de cualquier otro tipo), incluyendo el ataque de un,
+monstruo corrosivo. Pl
+Transmutación débil NL 7. Fabricar objeto maravilloso, contacto he-/
+rrumbroso. Precio 11.500. po, Peso 2 1b. er
+Guanteletes de fuerza de ogro: estos guanteletes están in hechos de un
+cuero bastante duro con remaches de hierro distribuidos porla parte pos-/
+terior de las manos y dedos. Otorgan al portador una gran fuerza, aña-/
+diendo un bonificador +2 de mejora a su puntuación de Fuerza, Hay que
+¿Jleyar ambos guanteletes para que su magia sea efectiva.
+Transmutación débil. NL 6. Fabricar objeto maravilloso, fuerza de toro. ,
+_ Guantes de atrapar flechas: una vez puestos, estos guantes parecen fundirse con las manos, haciéndose casi invisibles. Dos veces al
+día, el portador puede actuar como si tuviera la dote Atrapar flechas, ,
+incluso si no cumple los prerrequisitos para tenerla. Ambos guantes
+deben ser llevados para que la magia sea efectiva, Cuando se usan, al
+menos una mano debe estar libre para conseguir alguna ventaja de la
+magia. 16
+Abjuración débil. NL 3. Fabricar objeto maravilloso. escudo. Precio 4
+Guantes de Destreza: estos guantes de cuero fino sc son. 0.muy flexibles
+y permiten la manipulación delicada. Mejoran la puntuación de Destreza |
+del portador al concederle un bonificador de mejora de +2, +4 0 +6. Am-|
+bos guantes deben ser llevados para que la magia sea efectiva, esa
+Transmutación moderada. NL 8. Fabricar objeto maravilloso, gracia. fe)
+Guantes de nadar y trepar: estos guantes ligeros de peso y aparentemente normales otorgan un bonificador de capacidad de +10 3 las pruebas de Nadar y Trepar. Ambos guantes deben ser lleyados para que la magia sea efectiva.
+Transmutación débil. NL 5. Fabricar objeto maravilloso, fuerza de toro,
+gracia felina. Precio 6.250 po. ==
+Herraduras del céfiro: estas cuatro herraduras de hierro se fijan
+igual que las herraduras normales y permiten viajar a un caballo sin tocar
+el suelo. La superficie a atravesar debe ser medianamente horizontal y el
+movimiento tiene lugar aproximadamente a unas 4” por encima de ella).
+Esto significa que superficies no sólidas o inestables, como el agua o la lava, pueden ser atravesadas y que el movimiento se hace sin dejar rastro de
+ningún tipo. El caballo se mueve a su velocidad normal. Las cuatro herraduras deben ser utilizadas por el mismo animal para que la magia sea
+efectiva.
+Transmutación débil. NL 3. Fabricar objeto maravilloso, levitar. Precio
+Herraduras de velocidad: estas herraduras de hierro vienen en juegos de cuatro al igual que las herraduras ordinarias. Cuando se colocan en
+las pezuñas de un caballo, aumentan 30' la velocidad base por tierra del
+animal.
+Al igual que otros efectos que aumentan la velocidad, las distancias de
+salto aumentan proporcionalmente. Las cuatro herraduras deben ser uti- .
+lizadas por el mismo animal para que la magia sea efectiva. E
+Transmutación débil, NL 3. Fabricar objeto maravilloso, acelerar. Pre-| -)
+Hilo de cuentas de plegaria: este objeto aparenta seruna cuerdans nor- mal de cuentas de plegaria (NAC: o sea, un rosario o su equivalente en otras re-l
+¿ligiones) hasta que el portador lanza un conjuro divino. Una vez ocurre |
+l eso, el dueño sabe al instante los poderes de las cuentas de plegaria y có-
+| mo activarlas.
+Cada hilo incluye dos. o más cuentas especiales, cada una con un poder
+mágico diferente:

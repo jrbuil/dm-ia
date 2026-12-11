@@ -1,0 +1,115 @@
+dura hasta que la enredadera muere o decide ponerle fin al mismo (también una acción gratuita). La CD de la salvación utiliza el bonificador de
+Sabiduría. Por lo demás, la aptitud es parecida al conjuro enmarañar lanzado por un lanzador de 4* nivel.
+Vista ciega (Ex): las enredaderas asesinas no tienen órganos visuales,
+pero pueden averiguar dónde se encuentran todos sus enemigos en un
+radio de 30' utilizando el sonido, el olor y la vibración. C
+Camuflaje (Ex): puesto que una enredadera asesina parece una planta
+normal cuando está en reposo, se necesitará una prueba con éxito de Avistar (CD 20) para darse cuenta de ella antes de que ataque. Aquellos que
+tengan Supervivencia o Saber (naturaleza) podrán intentar detectarlas utilizando estas habilidades en lugar de Avistar. Los enanos pueden utilizar la
+afinidad con la piedra para detectar la versión subterránea.
+AA ENT
+Planta Enorme
+Dados de golpe: 7d8+35 (66 pg)
+Iniciativa:1
+Velocidad: 30' (6 casillas)
+desprevenido 20
+Ataque base/Presa: +5/+22
+Ataque: golpetazo +12 c/c (2d6+9)
+Ataque completo: 2 golpetazos+12
+Espacio/Alcance: 15/15
+Ataques especiales: animar los ¿$$ ?
+árboles, doble daño contra 4%
+objetos, pisotear
+Cualidades especiales: rasgos
+de planta, RD 10/cortante,
+visión en la penumbra,
+vulnerabilidad al fuego
+Salvaciones: Fort +10, Ref 1+,
+Vol +7
+Características: Fue 29, Des 8,
+Habilidades: Averiguar intenciones +8, Avistar +9, Diplomacia
++3, Esconderse:9*, Escuchar +8, Intimidar +6, Saber (naturaleza)
++6, Supervivencia +8 (+10 encima de la superficie)
+Dotes: Ataque poderoso, Romper arma mejorado, Voluntad de hierro
+Entorno: bosques templados
+Organización: solitario o arboleda (4-7)
+Valor de desafío: 8
+Tesoro: estándar
+Alineamiento: neutral bueno (siempre)
+Avance: 8-16 DG (Enorme); 17-21 DG (Gargantuesco)
+Ajuste de nivel: +5 '
+Este ser de gran estatura se parece mucho a un árbol ala :
+mado. Su piel es gruesa y marrón, con una textura
+parecida a la corteza. Sus brazos son nudosos
+como ramos, y sus piernas se asemejan al
+tronco partido de un árbol. Sobre los ojos. “p
+y por la cabeza tienen docenas de pequeñas "
+ramas de las que salen grandes hojas.
+El ent, también llamado treant, combina rasgos de árbol y Ent
+de humano. Estos seres son pacíficos por naturaleza, pero
+pueden resultar mortíferos si se les enfurece. Odian la maldad y el uso indiscriminado del fuego, considerándose a sí mismos como guardianes de los árboles.
+Las hojas de un ent son de un verde oscuro en primavera y verano. En
+otoño e invierno, sus hojas cambian de color a un amarillo, naranja o rojo,
+pero rara vez se caen. Las piernas de un ent encajan la una con la otra cuando
+las cierran para parecer el tronco de un árbol, por lo que un ent inmóvil es
+casi indistinguible de un árbol.
+Un ent mide unos 30' de altura, con un “tronco” de unos 2 de diáme
+y pesa aproximadamente unas 4.500 lb. Y
+Los ents hablan su propio idioma, más común y silvano. La mayoría,
+también posee conocimientos elementales de casi todas las demás logal
+humanoides, al menos lo suficiente para decir: “¡Aléjate de mis árboles",
+OMBATE
+Los ents prefieren observar detenidamente a sus enemigos potenciales.
+antes de atacar. A menudo, cargan de repente desde un sitio cubierto para 4
+pisotear a los que destrozan los bosques. Si se les presiona mucho, anima:
+rán algunos árboles como refuerzo. j
+Animarlos árboles (St): el ent puede animar árboles a voluntad en unradio de.
+180, controlando hasta dos de ellos a la vez. Un árbol normal tarda un asalto
+completo en desenraizarse. Una vez animado, se moverá a una velocidad de.
+10 y luchará como un ent en todos los aspectos. Los árboles animados pierden,
+su capacidad para moverse si el ent que los ha animado queda incapacitado,
+se aleja más de lo permitido. Por lo demás, la aptitud es similar al conjuro ¡obk
+guardián lanzado por un lanzador de conjuros de 12” nivel. Los árboles anima:
+dos tienen la misma vulnerabilidad al fuego que tiene un ent. Al
+Doble daño contra objetos (Ex): todo ent o árbol animado que realice
+== un ataque completo contra un objeto o construcción infligirá doble daño. ;
+; Pisotear (Ex): CD de Reflejos 22 para mitad de daño. La CDdeh,
+salvación utiliza el bonificador de Fuerza, Z e.
+; Habilidades: *los ents poseen un bonificadorracial
+de +16 a las pruebas de Esconderse cuando.
+se encuentran en zonas forestales,
+A ES EINGE
+"a JA Las esfinges son criaturas enigmáticas,
+J con grandes alas emplumadas y cuerpo
+de león. Todas las esfinges tiene:
+JS gran sentido de la territoriali
+sE pero las más inteligentes pueden.
+A 3 diferenciar entre la intromisión del
+A 5, berada y la entrada involuntaria
+, o temporal.
+Una esfinge típica mide unos 10
+de largo y pesa cerca de 800 1b,
+Las esfinges hablan esfinge, común
+y dracónico.
+(7 COMBATE
+/ La mayoría de las esfinges luchan en el suelo
+empleando sus alas para ayudarse a dar saltos simi
+lares a los de los leones. Cuando una esfinge se vea
+superada en número por criaturas que no puedan
+Y) volar, alzará el vuelo y atacará desde el aire.
+Abalanzarse (Ex): si una esfinge carga contra
+A un enemigo, puede efectuar un ataque completo
+ES incluyendo dos ataques de desgarramiento. ]
+Desgarramiento (Ex): toda esfinge que se abalance
+2% sobre un enemigo puede realizar dos ataques de des:
+/ garramiento con sus patas traseras. En la descripción
+ES. _ individual de cada esfinge aparecerán su bonificador
+bs y ») de ataque y el daño.
+ANDROESFINGE
+Bestia mágica Grande
+Iniciativa: +0
+Velocidad: 50 (10 casillas), V1 80 (mala)
+CA; 22 (4 tamaño, +13 natural), toque 9, desprevenida 22
+Ataque base/Presa: +12/4+23
+Ataque completo: 2 garras +18 c/c (2d4+7)
+Espacio/Alcance: 10'/5'

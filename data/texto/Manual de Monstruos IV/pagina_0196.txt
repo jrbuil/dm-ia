@@ -1,0 +1,80 @@
+Los zern (consulta la página 193) han transformado a otras
+criaturas vivas en seres de aspecto odioso. Algunos de estos monstruosos experimentos han sobrevivido al proceso y ahora sirven
+a sus creadores como guardias. Los zern también pueden vender
+sus creaciones a otros seres “inferiores”.
+ARCANÓVORO ZERN
+Una cabeza bulbosa con rojizas venas pulsantes oscila sobre un cuerpo
+abigarrado, con prominencias óseas que recorren toda su espalda.
+Un pequeño pico sobresale de la parte frontal de su cabeza sin ojos
+aparentes. De la parte inferior de su cuerpo encorvado surgen largas
+patas de ave, que terminan en garras de aspecto cruel.
+ARCANÓVORO ZERN VD 7
+Aberración Pequeña siempre LM
+Inic +7; Sentidos visión en la oscuridad 60'; Avistar +0, Escuchar +0
+Idiomas comprende común
+CA 19, toque 14, desprevenido 16; Esquiva, Movilidad (+1
+tamaño, +3 Des, +5 natural)
+Probabilidad de fallo 20% (repulsión de armas)
+Vel 30” (6 casillas)
+C/C 2 garras +7 cada una (1d4-1)
+Espacio 5'; Alcance 5'
+Atq base +7; Prs +2
+Acciones especiales campo antimagia 3/día
+Aptitudes sortílegas (NL 10):
+A voluntad: disipar magia, ver lo invisible, vista arcana
+Características Fue 8, Des 17, Con 14, Int 6, Sab 11, Car 6
+Dotes Conjurar en combate, Esquiva, Iniciativa mejorada,
+Movilidad
+Habilidades Avistar +0, Concentración +5, Conocimiento de
+conjuros +4, Esconderse +7, Escuchar +0
+Avance 11-15 DG (Mediano); ver texto
+Repulsión de armas (Sb): un arcanóvoro zern emite
+constantemente un campo de energía telecinética, que
+impone una probabilidad de un 20% de fallo a todos los
+ataques realizados contra él. Esta aptitud no funciona
+mientras esté activo el campo antimagia del zern.
+Campo antimagia (Sb): igual que el conjuro homónimo;
+3/día; NL 7. Este campo emana desde la criatura, tiene
+un radio de 20' y dura hasta el inicio del siguiente turno
+del arcanóvoro.
+Los arcanóvoros, que se cuentan entre las criaturas de
+mayor éxito creadas por los zern, son un anatema para la
+magia de todo tipo. Pueden disipar efectos mágicos existentes
+avoluntad y exudan un aura de antimagia que elimina toda magia
+durante un breve instante.
+Estrategias y tácticas
+Los arcanóvoros zern dependen de la protección y guía
+de criaturas más poderosas. Los zern venden a sus arcanóvoros a azotamentes, demonios, diablos u otros amos
+malignos. Creados y criados por los zern para obtener una
+lealtad a prueba de bombas, los arcanóvoros cumplen bien
+su papel como tropas de apoyo en cualquier plan que puedan
+desarrollar sus amos. Estos seres distan de ser genios, pero en
+combate cumplen con su tarea de forma eficaz, eliminando las
+protecciones mágicas de los enemigos para que los ataques de sus
+aliados sean más efectivos.
+Una vez en combate, un arcanóvoro zern empleará su aptitud de
+disipar magia contra el rival con el mayor número de auras activas.
+Si un lanzador de conjuros le causa problemas, se acercará todo lo
+posible a él y activará su campo antimagia.
+Encuentros de ejemplo
+Ya sea en compañía de sus creadores originales u otros amos
+malignos, los arcanóvoros zern prefieren no entrar en combate
+solos. Suelen ser hallados junto a azotamentes, rakshasas, ajenos
+malignos o sacerdotes viles.
+Compañía esclavista (NE 10): Xalxanorix, un esclavista azotamentes, se ha puesto en marcha para obtener esclavos y, con un
+poco de suerte, conseguir algunos objetos mágicos que aumenten su
+influencia en su ciudad natal. Acompañado por dos leales esclavos
+troll y un arcanóvoro zern, el ilícido podría cruzarse con aventureros que viajen por la superficie o bajo tierra. Una de las tácticas
+favoritas de Xalxanorix es la de obtener discretamente el control
+de una pequeña comunidad humana con sus poderes mentales. El
+azotamentes no tiene ningún interés en los sencillos campesinos,
+pero una vez que el asentamiento está dominado, hace que los lugareños pidan ayuda por alguna razón para atraer un goteo constante
+de aventureros. El ilícido embosca a los personajes (a poder ser, uno
+a uno), se queda con su equipo mágico y quizá los añada a su colección de guardianes sumisos si tienen las aptitudes necesarias.
+Pandilla demoníaca (NE 13): una banda de demonios liderada por Ballhanaroth, un hezrou, ha dado con sus huesos en los
+subterráneos que hay bajo un templo de Hextor. Los demonios
+formaban parte de una hueste dispersada por un grupo de héroes
+poderosos y una sierpe de oro. Ballhanaroth tiene a sus órdenes a
+dos vroc y un arcanóvoro zern, y está dispuesto a ayudar al templo
+a cambio de asilo frente a los aventureros que los persiguen. Este
+Arcanovoro zern

@@ -1,0 +1,102 @@
+Dotes adicionales: el monje épico. obriene una dote adicional cda
+cinco niveles después del 20” nivel (25;, 30:, y así sucesivamente).
+PALADÍN ÉPICO 2.
+El paladín épico se encuentra en el frente de batalla contra el caos y la;
+maldad del mundo, brillando como un faro de esperanza para todos los;
+¡que combaten a favor del bien. — —
+¡Dado de golpe: d10. ,
+Puntos de habilidad en cada nivel adicional: 2 + modificador denme] Int. 4 /
+¿Imposición de manos (Sb): cada día, el paladín épico puede curarun |
+¡número de puntos de golpe igual a su bonificador por Carisma (si lo tie- 1
+¡ne) por su nivel de clase, como siempre.
+Castigar al mal (Sb): el paladín épico añade su nivel de clase al daño
+de cualquier ataque de castigar al mal, como siempre. Puede castigar una
+vezadicional al día cada cinco niveles superiores a 20: (6/día en 25*, 7/día
+en 307, y así sucesivamente)
+¡ Expulsar muertos vivientes (Sb): el paladín expulsa muertos vi-
+¡vientes como un clérigo de tres niveles menos, como es habitual. |
+| —Conjuros: el nivel de lanzador de un paladín es igual a la mitad des]
+¡nivel de clase, como es habitual. El número de conjuros diarios de un pa- 4
+ladín no aumenta después de 20: nivel. y
+Montura especial: la montura de un paladín épico continua creciendo en
+poder. Cada cinco niveles después del 20." (25.”, 30.*, 35.”, y así sucesivamente),
+la montura especial adquiere +2 DG adicionales, su armadura natural se incrementa en +2, su ajuste de fuerza aumenta en +1 y su inteligencia se eleva en +1.
+La resistencia a conjuros de la montura es igual al nivel de clase del paladín +5.
+¡Quitar enfermedad (St): el paladín épico puede utilizar quitar enfermedad
+luna vez adicional por semana cada tres niveles por encima del 18" (7/se-
+| mana en 21, 8/semana en 24, y así sucesivamente).
+| Dotes adicionales: el paladín épico obtiene una dote adicional cada
+¡tres niveles después del 20:. Sé
+PÍCARO ÉPICO —
+¡El pícaro épico es un ladrón y un tramposo, un detector de trampas y un
+.embustero. Sus habilidades son legendarias y las historias de sus audacias
+loson aún más. Si das crédito a sus relatos, no hay nada que no pueda hacer.
+Dado de golpe: dé.
+Puntos de habilidad en cada nivel adicional: 8 + madiicader de Int. +
+Ataque furtivo: el daño del ataque furtivo de un pícaro épico se incre
+Aptitudes especiales: el pícaro no obtiene aptitudes especiales de pí-1
+caro después del 19: nivel, pero puede escoger una aptitud especial de pícaro del Manual del jugador (lisiar con un impacto, rodar a la defensiva,
+evasión mejorada, oportunismo, mente escurridiza o maestría en habilidades) en lugar de una dote adicional.
+Dotes adicionales: el pícaro épico obtiene una dote adicional cada
+cuatro niveles después del 20” (24, 287, y. así sucesivamente).
+CÓMO CREAR PERSONAJES POR ENCIMA
+DE 20? NIV
+Si quieres crear personajes de nivel superior 220; (o permitir a los jugadocs que lo hagan), utiliza la tabla que hay. a continuación para asignar
+un valor a sus equipos iniciales.
+Nivel del personaje Riqueza Nivel del personaje Riqueza
+Limitar los objetos mágicos: de igual modo que cuando creas per- 1.
+sonajes de nivel superior a 1* (o permites a los jugadores que lo hagan;
+consulta la página 199), es posible que estipules que un personaje por en-,
+cima de 20; nivel tiene una selección limitada de objetos mágicos entre |
+los que escoger, o que sólo puede gastar un porcentaje determinado de su!
+riqueza inicial en un único componente de su equipo. j
+¿— Por ejemplo, podrías decidir que un personaje recién creado no puede ad-
+| quirir un único objeto que represente más del 25% de su riqueza inicial, y no
+más de tres objetos adicionales que cuesten más del 10% de su riqueza inicial.
+Así, un personaje recién creado de nivel 22.”, que disponga de 1.200.000 po para gastar, no podría tener un objeto que costase más de 400.000 po, además de ,
+_,tres adicionales cuyo valor (individual) no sobrepasase las 120.000po y
+MONSTRUOS COMO PERSONAJES ÉPICOS
+Las reglas épicas de este apartado también son aplicables a los monstruos con niveles de personaje, utilizando el nivel efectivo de personaje de la criatura (NEP).
+en lugar de limitarte a sus niveles de clase. Por ejemplo, unosgo (3-DG, ajuste de ¿
+nivel +2) que también es guerrero de 14? nivel guardia negro de 3*, tendrá un
+¿NEP de 22 y por lo tanto, obtendrá un bonificador al ataque y la salvación épicos,
+¿ — El Manual de monstruos muestra los ajustes de nivel de numerosos mons- ;
+_jtruos que pueden actuar como personajes. Utilizalos para calcular los modi- ,
+¿ficadores adecuados para otras razas de PJ que te gustase incluir.
+DOTES ÉPICAS o
+Las siguientes dotes sólo están disponibles para personajes épicos. ¿Cuan
+do un personaje épico adquiere una nueva dote, puede escogerla de entre ,
+las que hay en el Manual del jugador o de las descritas a continuación.
+Ataque furtivo mejorado [épica] A j
+¿Tus ataques furtivos son más mortales de lo habitual... j
+Prerrequisito: Ataque furtivo +8d6. - , 4
+Beneficio: añade +1d6.al daño de tu ataque furtivo.
+Especial: esta dote puede adquirirse varias veces. Sus efectos se aptas]
+Capacidad de conjuros mejorada [épica]
+Puedes preparar sortilegios que sobrepasen los límites normales del lanzamiento de conjuros. a
+Prerrequisito: capacidad para lanzar conjuros del máximo Siyilas en, al
+menos, una clase lanzadora de conjuros. A
+Beneficio: cuando seleccionas esta dote, ganas un espacio de conjuro
+por día de cualquier nivel, hasta un nivel mayor que el nivel más alto que
+puedas lanzar en una clase lanzadora de conjuros en particular. Por ejemplo, si esta dote la escoge un mago de 21” nivel, puede ganar un espacio
+de conjuro de mago de cualquier nivel hasta el 10:. El personaje debe poseer la puntuación de característica requerida (10 + nivel del conjuro) para poder lanzar cualquier sortilegio almacenado en ese espacio. Si, además, cuenta con un modificador de característica lo suficientemente
+elevado.como para obtener uno o más conjuros adicionales de ese nivel,
+también ganará el sortilegio adicional para ese nivel de conjuro.
+Esta dote no proporciona la aptitud de lanzar conjuros a una clase que no
+disponga ya de ella. Un personaje debe usar el espacio de conjuro en una clase en la que ya pueda lanzar los sortilegios de nivel máximo (Por ejemplo, un
+explorador de 5: nivel /hechicero de 22: 1o podría añadir un espacio de con-.
+juro para explorador, ya que no puede lanzar conjuros del mivel máximo de
+dicha clase, Debe añadir el espacio de conjuro a sus sortilegios de hechicero).
+Especial: puedes adquirir esta dote varias veces.
+Conjuro de familiar [épica]
+Tu familiar puede lanzar un conjuro. /
+Prerrequisito: Int 25 (si tu lanzamiento de conjuros se basa enla In-/
+teligencia) o Car 25 (si tu lanzamiento de conjuros se basa. en el Carisma).
+Beneficio: escoge un conjuro que conozcas de 8* nivel o menor, como.1-1
+¿lámpago zigzagueanie o círculo de muerte. Ahora, tu familiar puede usar ese con-4
+juro una vez.al día como una aptitud sortilega, con un nivel de lanzador igual /
+¿al que tú poseas. No puedes conferir un conjuro a tu familiar si el conjuro tie- 1
+¿ne un componente material que cuesta más de 1 po.o.cuesta PX.
+| Especial: puedes adquirir esta dote varias veces. Cada vez que adquie-
+| ras. esta. dote, puedes conferir a tu familiar una aptitud sortílega diferente
+o.incrementar una vez al día el uso de la misma aptitud sortílega.

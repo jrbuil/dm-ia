@@ -1,0 +1,91 @@
+Romper arma mejorado: a 3-* nivel, un inquisidor azote
+de sombras se convierte en un experto en hacer pedazos
+lisarmas de sus enemigos y los objetos mágicos corruptos.
+Obtiene Romper arma mejorado como dote adicional.
+Ataque furtivo (Ex): comenzando a 4"nivel, un inquisidor
+azote desombras inflige 1d6 puntos de daño adicional cuando
+lanquea a un oponente, o siempre que su objetivo no puede
+beneficiarse desu bonificador de Destreza. Este daño adicional
+seaplicaa los ataques a distancia si el objetivo se encuentra a
+3/'0menos y se incrementa a 2d6 puntos en el 7*nivel y a 3d6
+enel 10. Consulta el rasgo de la clase de pícaro, pág. 57 del
+Manual deljugador. Si un inquisidor azote de sombras consigue
+unbonificador de ataque furtivo de otra fuente (como teniendo
+niveles de pícaro), los bonificadores al daño se apilan.
+Pureza despiadada (Sh): a partir del 5*nivel, un inquisidor
+anote de sombras se beneficia de la muerte de sus enemigos.
+Cuando una criatura que él haya designado como corrupta
+"muere, gana un bonificador sagrado de +1 a las salvaciones de
+Tonaleza y Reflejos durante las siguientes 24 horas. Un inquisidordesigna una criatura como corrupta a sujuicio utilizando
+su aptitud de castigo (ver anteriormente) como parte de un
+álaque cuerpo a cuerpo contra ésta, aunque no es necesario
+quesea el inquisidor el que la mate. Éste puede aprovecharse
+deesta aptitud una vez al día; las muertes posteriores de otras
+criaturas que haya designado como corruptas no le confieren
+ningún beneficio especial.
+Fervor justo (Sh): cuando un inquisidor de 82 nivel o
+superior designa una criatura como corrupta, obtiene un
+bonificador sagrado de +1 a las tiradas de ataque y daño
+conta ella durante el resto del encuentro. Un inquisidor
+designa una criatura como corrupta utilizando su aptitud de
+astigo (ver anteriormente) como parte de un ataque cuerpo
+cuerpo contra ésta. Este bonificador no se aplica al intento
+de castigo, sólo a los ataques posteriores contra la criatura
+guesean llevados a cabo durante ese encuentro.
+Iwzardiente (Sb): en el 9nivel y superior, un inquisidor
+puede gastar uno de los usos diarios que tiene de su aptitud
+de expulsar muertos vivientes para infligir daño a las criaturas que le rodean. Para ello, debe tener activa su aptitud
+detraspasar las sombras. Todos aquellos que se encuentren
+dentro de área iluminada (excepto el inquisidor) sufren 4d6
+puntos de daño. Éste es resultado directo del poder divino,
+porlo que no puede reducirse con RE. Utilizar esta aptitud
+requiere una acción estándar.
+Nota sobre los multiclase: un paladín puede adoptar la
+clase deinquisidor azote de sombras sin perder su capacidad de
+adquirirniveles adicionales de paladín. Además, puede convertirseenmulticlase libremente con las clases de paladín y pícaro
+incluso adquirir niveles de pícaro adicionales. Sin embargo,
+debe continuar siendo legal bueno para poder conservar sus
+aptitudes de paladín y adquirir niveles de esta clase.
+Tasa 2-10: EL INQUISIDOR AZOTE DE SOMBRAS
+Ataque S.de S.de S.de
+Nivel — base Fort Ref Vol Especial
+YE +1 +2 +0 +0  Convicción absoluta,
+traspasar las sombras
+sigilo sacro (+4)
+32 43 +3 +1 +I  Romperarmamejorado
+52 +5 +4  +I +I  Purezadespiadada
+sigilo sacro (+8)
+castigo 3/día
+INQUISIDORES CAÍDOS
+Al igual que los paladines, los inquisidores azote de sombras a
+veces caen en la oscuridad y el mal. La luz de la propia rectitud
+brilla con fuerza dentro de un inquisidor, y éste nunca se
+enfrenta a las dudas sobre uno mismo o a los dilemas morales
+con los que otros héroes con menos convicción deben tratar.
+No obstante, es esta aplastante confianza en sus propias capacidades para definir lo que está bien y lo que está mal lo quea
+veces le conduce hacia la oscuridad. La senda del inquisidor es
+larga y peligrosa, y aquellos que la recorren por completo se
+encuentran entre los más poderosos y persistentes oponentes
+al mal. En cambio, los que caen, tras haber conocido la cúspide
+de la pureza, se vuelven inimaginablemente malvados.
+Convencidos de su propia pureza moral, los inquisidores
+caídos se aplican a sus viles planes sin sentir dudas jamás y a
+menudo son lo suficientemente carismáticos como para atraer
+y atrapar a otros en sus pérfidos plantes. En caso de que uno
+que también tenga niveles de paladín adquiriese niveles en
+la clase de guardia negro, los de inquisidor azote de sombras
+se apilan con los de paladín a efectos de calcular las aptitudes
+adicionales que el guardia negro obtiene por los niveles de
+paladín. Por ejemplo, si un paladín de 5nivel/pícaro de 15
+nivel/inquisidor azote de sombras de 5? nivel adquiere un
+nivel de guardia negro, gana rasgos de clase de guardia negro
+adicionales como si fuera un paladín caído de 102 nivel.
+EJEMPLO DE INQUISIDOR AZOTE
+DE SOMBRAS
+Kalva: humano Pcr 2/Pal 4/laz 2; VD 8; humanoide
+CA 20, toque 10, desprevenido 20; Atq base +7; Pre +10; Atq
+(1d10+5/19-20, espadón +1); AE ataque furtivo +1d6, castigar
+el mal 1/día, castigo 1/día, expulsar muertos vivientes 5/día
+(+4, 2d6+3, 11); CE aura buena, aura de valor, convicción
+absoluta, detectar el mal, encontrar trampas, evasión, gracia
+divina, imposición de manos 8/día, salud divina, sigilo sacro,

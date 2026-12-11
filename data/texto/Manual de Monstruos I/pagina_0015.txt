@@ -1,0 +1,123 @@
++34, Escapismo +30, Esconderse +26, Escuchar +32, Intimidar 423,
+Moverse sigilosamente +30, Saber o Artesanía (cinco cualesquiera) +33,
+Supervivencia +7 (+9 a seguir rastros), Uso de cuerdas +5 (+7 con ataduras)
+Dotes: Ataque poderoso, Esquiva, Gran hendedura, Hendedura,
+Iniciativa mejorada, Movilidad, Rastrear, Romper arma mejorado.
+Entorno: cualquier plano de alineamiento bueno
+Organización: solitario o pareja
+Valor de desafío: 23
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: bueno ( siempre; cualquiera)
+Avance: 23-33 DG (Grande); 34-66 DG (Enorme)
+Ajuste de nivel: —
+La criatura tiene la apariencia de un humanoide de una gran altura y complexión poderosa, con ojos brillantes de color topacio, piel argéntea o dorada y
+brillantes alas blancas.
+Los solares son los celestiales más poderosos, y suelen ser guardianes cercanos
+a una deidad o campeones de alguna labor que suponga un beneficio a nivel
+cósmico (como eliminar un tipo concreto de fechoría). Un solar posee una voz
+profunda e imperiosa, y mide unos 9 de alto, pesando cerca de las 500 1b.
+Combate
+Los solares son campeones incomparables. Solamente los infernales más
+poderosos pueden compararse a ellos en poder. Más terribles aún que sus
+espadones +5 danzantes vorpalinos son sus arcos largos compuestos +2, que crean
+cualquier tipo de flecha asesina al prepararse para ser utilizados.
+Las armas naturales de un solar, así como cualquier arma que pueda
+blandir, se consideran como de alineamiento bueno en lo referente a
+sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: ancla dimensional, animar los objetos,
+auxilio divino, castigo divino (CD 21), cautiverio (CD 26), comunión, convocar
+monstruo VI, disipación mayor, hablar con los muertos (CD 20), invisibilidad (sólo
+a sí mismo), llama continua, olas de fatiga, palabra de poder atuntidor, polimorfarse,
+quitar el miedo (CD 18), quitar enfermedad (CD 20), quitar maldición (CD 20),
+resistir energía, y restablecimiento menor (CD 19); 3/día: barrera de cuchillas (CD
+23), cambiar de forma, hechizar monstruo en grupo (CD 25), olas de agotamiento,
+permanencia, resurrección, sanar (CD 23) y terremoto (CD 25) 1/día: deseo, palabra
+de poder aturdido», palabra de poder cegado», palabra de poder mortal, restablecimiento
+mayor(CD 24), rociada prismática (CD 24). El nivel efectivo de lanzador es 202,
+La CD de la salvación utiliza el bonificador de Carisma.
+Las siguientes aptitudes están siempre activas sobre la persona del solar
+(como los mismos conjuros lanzados por un hechicero de 20.0 nivel):
+detectar el mal, detectar trampas y fosos, discernir mentiras (CD 21), ver lo invisible y visión verdadera. Pueden ser disipadas, pero el solar puede reactivarlas
+como acción gratuita.
+Conjuros: los solares pueden lanzar conjuros divinos como si fueran
+clérigos de 20* nivel. Un solar tiene acceso a dos de los siguientes dominios: aire, Bien, Destrucción, Guerra o Ley (además de cualquiera de los de
+su deidad). La CD de la salvación utiliza el bonificador de Sabiduría.
+Conjuros de clérigo preparados habituales (6, 8, 8, 8, 7, 7, 6, 6, 5, 5; CD de salvación 17 + nivel de conjuro): 0: crear agua, detectar magia, orientación divina (2),
+resistencia (2); 15: bendecir (2), causar miedo, escudo de entropía, escudo de la fe, favor
+divino (2), niebla de obscurecimiento*; 2:* alinear arma, arma espiritual, consagrar,
+esplendor de águila, fuerza de toro (2), resistencia de oso (2); 32: círculo mágico contra
+el mal, luz del día, muro de viento, plegaria (2), protección contra la energía, purgar
+invisibilidad, vestidura mágica”; 4: custodia contra la muerte (2), exorcismo (2), neutralizar veneno (2), poder divino*,; 5:: controlar los vientos*, desplazamiento de plano,
+disipar el mal, poder de la justicia (2), romper encantamiento, símbolo de dolor; 62:
+curar heridas moderadas en grupo, de la muerte viviente a la muerte, destierwo, festín
+de los héroes, palabra de regreso, rayo relampagueante*; 7:: controlar el clima", destrucción, excursión elérea, máxima, palabra sagrada, regenerar, S.: aura sagrada (2), curar
+heridas críticas en grupo (2), torbellino, tormenta de fuego; 92: enjambre elemental
+(aire), elereidad, milagro, sanar en grupo, tormenta de venganza.
+“Conjuro de dominio. Dominios: aire y Guerra.
+Regeneración: un solar sufre daño normal de armas de alineamiento
+maligno y de conjuros y efectos con el descriptor maligno.
+Salv:
+| Care
+Los animales terribles son versiones más grandes, fuertes y feroces de los, Hab
+animales normales. Su aspecto tiende a ser cruel, prehistórico o incluso, Dot:
+demoníaco. Ent
+Org;
+COMADREJA TERRIBLE Valo
+Animal Mediano Teso
+Dados de golpe: 3d8 (13 pg) ¿Ali
+Iniciativa: +4 , ¿Ava
+Velocidad: 40' (8 casillas) Ajus
+CA: 16 (+4 Des, +2 natural), toque 14, desprevenida 12 h
+Ataque base/Presa: +2/+4 Esta
+Ataque: mordisco +6 c/c (1d6+3) form
+Ataque completo: mordisco +6 c/c (1d6+3) Son
+Espacio/Alcance: 5/5
+Ataques especiales: absorción de sangre, aferrarse Se s
+Cualidades especiales: olfato, visión en la penumbra ¿dest
+Salvaciones: Fort +3, Ref +7, Vol +4 ¿des
+Características: Fue 14, Des 19, Con 10, Int 2, Sab 12, Car 11 MEESE
+Habilidades: Avistar +5, Esconderse +8, Escuchar +3, Moverse pue
+sigilosamente +8
+Dotes: Alerta, Sigiloso, Sutileza con las armas* Coml
+Entorno: colinas templadas El g
+Organización: solitaria o pareja otra
+Valor de desafío: 2 E
+Tesoro: ninguno ¿Cóle
+Alineamiento: neutral (siempre) ¿loco
+Avance: 4-6 DG (Mediana); 7-9 DG (Enorme) e:
+Ajuste de nivel: — ¿Pon
+Esta criatura cubierta de un pelaje liso y brillante posee un cuerpo más largo de J AB
+lo que de alto es un humano. Tiene una cabeza en forma de cuña coronada por Ani
+cuernos cortos, cuatro patas cortas y una cola rechoncha. Sus movimientos son .Dac
+Jluidos y muy rápidos. Ini
+Vel
+Las comadrejas terribles son criaturas agresivas, casi maníacas, con una CA:
+energía ilimitada. Ata
+La comadreja terrible crece hasta alcanzar los 10' de longitud y puede Ata
+llegar a pesar 700 Ib. Ata
+Est
+Combate Ata
+La comadreja terrible acecha a sus presas en la oscuridad y, a continuación, Cu:
+salta sobre ellas, mordiendo y desgarrando. Sal
+Absorción de sangre (Ex): cada asalto que la comadreja terrible Ca
+permanezca aferrada a su oponente, le absorberá sangre por valor de 1d4 Hal
+puntos temporales de Constitución. Do
+Aferrarse (Ex): si una comadreja terrible acierta con su ataque de mordisco, En
+utilizará sus poderosas mandíbulas para pegarse al cuerpo de su oponente einfli- Or,
+girá automáticamente daño por mordisco cada asalto que permanezca aferrada. Val
+Una comadreja aferrada pierde su bonificador de Desa la CA y tendrá CA 12. Tes
+Una comadreja terrible aferrada puede ser golpeada con un arma o apre- Ali
+sada a su vez. Para quitarse una comadreja terrible aferrada mediante una Av:
+presa, el oponente debe conseguir un resultado de 'sujetar' contra la criatura. Aju
+GLOTÓN TERRIBLE Est
+Animal Grande Pos
+Dados de golpe: 5d8+23 (45 pg) bril
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Tr 10' Lo:
+CA: 16 (1 tamaño, +3 Des, +4 natural), toque 12, desprevenido 13 vag
+Ataque base/Presa: +3/+13 ¿em
+Ataque: garra +8 c/c (1d6+6) jab
+Ataque completo: 2 garras +8 c/c (1d6+6) y mordisco +3 c/c (1d8+3)
+Espacio/Alcance: 10'/5' Com
+Ataques especiales: furia Un
+Cualidades especiales: olfato, visión en la penumbra sus

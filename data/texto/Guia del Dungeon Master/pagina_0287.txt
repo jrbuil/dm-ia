@@ -1,0 +1,110 @@
+para convertirse en un arma mágica y el coste de la gran calidad se añade
+al coste total del encantamiento para determinar su yalor final de mercado. Los costes adicionales por los materiales han sido sumados al coste de
+creación del arma mágica: la mitad del precio de mercado listado en la tabla 7-9: armas, de acuerdo al bonificador total efectivo del arma. l
+La creación de un arma mágica tiene un prerrequisito especial: el nivel de |
+¡lanzador del creador debe ser de al menos 3 yeces el del bonificador de me- |
+|jora del arma. Así, un creador de 6; nivel puede fabricar una espada larga +2, ,
+¡un creador de 92 nivel puede crear la misma espada larga, pero hacerla +3, y 1
+“un creador de 15* nivel puede hacerla +5, Si un objeto tiene a la vez un bo-;
+nificador de mejora y alguna aptitud especial (como fantasmal), ha de cum-
+'plirse el más alto de los dos requisitos en lo que respecta al nivel de lanzador.
+Un arma mágica debe tener al menos un bonificador de mejora de +1 para
+que pueda tener alguna de las aptitudes listadas en las tablas 7-14 6 7-15. Un
+personaje no puede crear sin más ni más un estoque afilado, por ejemplo. Un estoque afilado primero necesita tener un bonificador de mejora de al menos +1.
+Si hay conjuros involucrados en los prerrequisitos para fabricar el arma,
+¿el creador debe haber preparado los conjuros que han de ser lanzados (o de- |
+! be conocerlos, en el caso de un hechicero o un bardo) y además es necesario |
+| que satisfaga los componentes materiales o de foco que necesite el conjuro |
+y los costes en PX inherentes aun conjuro que sea prerrequisito cuando pro- |
+ceda a la creación del objeto. El acto de trabajar en el arma desencadena los
+conjuros preparados, haciendo que no sea posible lanzarlos durante todos
+los días que dure la creación del arma; esto es, esos espacios de conjuro se
+pierden del total de conjuros preparados, como si hubieran sido lanzados.
+En el momento de la creación, el creador debe decidir si el arma brilla
+¡o no como un efecto secundario de la magia embebida en ella. Esta deci-
+Isión no afecta al precio o tiempo de creación, pero una vez que el objeto
+ise acaba, la decisión es inamovible.
+La creación de armas mágicas de dos cabezas es tratada.como la crea-
+¡ción de dos armas mágicas para determinar coste, tiempo, PX y aptitudes
+especiales. Por ejemplo, un mangual doble podría tener una cabeza +1 fla-
+_mígera y una cabeza +3 disruptora.
+La creación de algunas armas puede exigir otros prerrequisitos que vayan más allá del mero lanzamiento de conjuros o sean diferentes. Consulta
+las descripciones individuales en las páginas 223 a 229 para los detalles.
+La fabricación de armas mágicas requiere un día por cada 1.000 po del
+precio base. Una espada larga +2 tiene un coste de objeto de 315 po y un,
+precio base de 8.000 po. Se tarda 8 días en construir. |
+Dote de creación de objeto requerida: Fabricar armas y armaduras |
+mágicas.
+CREACIÓN DE ANILLOS
+Para crear un anillo, un personaje necesita una fuente de calor. También necesita ciertos materiales, siendo el más obvio un anillo o las piezas del anillo
+que será ensamblado. El coste de los materiales ha sido sumado al coste de
+creación del anillo. Los costes de un anillo son difíciles de resumir. Consultala tabla 7-33 de la pág, 285 y usa los precios de los anillos de este capítulo
+¡como guía. Crear un anillo cuesta la mitad del precio de mercado listado.
+Los. anillos que duplican conjuros con materiales costosos o compo-
+¡nentes de PX añaden el valor de 50X el coste de los componentes del conjuro. Tener un conjuro con un componente costoso como prerrequisito
+no tiene este coste automáticamente, Trabajar en el anillo desencadena los
+conjuros preparados, haciendo que no sea posible lanzarlos durante los días que dure la creación del anillo; esto es, esos espacios de conjuro se pierden del total de conjuros preparados, como si se hubieran lanzado.
+La creación de algunos anillos puede exigir otros prerrequisitos que vayan más allá del mero lanzamiento de conjuros o sean diferentes. Consulta
+las descripciones individuales en las páginas 229 a 232 para los detalles.
+Forjar un anillo requiere un día por cada 1.000 po del precio base.
+Dote de creación de objeto requerida: Forjar anillo,
+CREACIÓN DE BASTONES
+|El personaje necesita ciertos materiales, siendo el más obvio un bastón o las
+piezas del bastón a ensamblar. El coste de los materiales ha sido sumado al
+coste de creación del bastón: 375 po X nivel del conjuro más alto nivel del |
+lanzador más un 75% del valor de la siguiente aptitud de mayor coste.
+(281,25. pox nivel del conjuro X el nivel del lanzador) más la mitad del va- |
+lor de las otras aptitudes ( (187,5 po X nivel del conjuro X el del lanzador). |
+Sise desea, un conjuro se puede introducir en el bastón a sólo la mitad |
+¡de su coste normal, pero la activación de ese conjuro en particular costa-
+_rá 2 cargas. El nivel de lanzador de todos los conjuros de un bastón ha de
+¡ser el mismo, y ningún bastón puede tener un nivel de lanzador inferior
+¡a 8, incluso si todos los conjuros del bastón son de nivel bajo.
+El creador debe haber preparado el conjuro que ha de ser a (o de-,
+lesisponait de foco que requiera el conjuro, así como o los costes necesarios |
+en componentes materiales y de PX para activar el conjuro un número máximo de veces (50 dividido por el número de cargas que gasta un uso del conjuro). Esto se añade al coste en PX para construir el bastón en sí. Los compo- ¿
+nentes materiales se consumen cuando empieza el trabajo, pero los focos.no
+(un foco usado en la creación de un bastón puede reutilizarse). Trabajar en el
+¡bastón desencadena los conjuros preparados, haciendo que no sea posible
+Llanzarlos durante los días que dure la creación; esto es, los espacios de conjuro se pierden del total de conjuros preparados, como si se hubieran lanzado. ,
+| Lacreación de algunos bastones puede exigir otros prerrequisitos que
+van más allá del lanzamiento de conjuros. Consulta las descripciones individuales en las páginas 233 a 235 para los detalles. >
+Crear un bastón requiere un día por cada 1.000 po del precio base.
+Dote de creación de objeto requerida: Fabricar bastón,
+CREACIÓN DE CETROS A
+El personaje necesita ciertos materiales, el más obvio el cetro o. las piezas del
+¡cetro que será ensamblado. El coste de los materiales ha sido sumado al coste /
+de creación del cetro. Los costes de un cetro son difíciles de resumir. Consulta la tabla 7-33 de la pág. 285 y usa los precios de los cetros de este capítu- ,
+lo como guía. Crear un cetro cuesta la mitad del precio de mercado listado, |
+Si hay conjuros involucrados en los prerrequisitos para fabricar el cetro, |
+el creador debe haber preparado los conjuros que han de ser lanzados (o de- |
+be conocerlos, en el caso de hechiceros o un bardos), pero no es necesario
+que satisfaga los componentes materiales o de foco que necesite el conjuro
+ni los costes en PX inherentes a un conjuro que sea prerrequisito cuando
+proceda a la creación del objeto. El acto de trabajar en el cetro desencadena
+los conjuros preparados, haciendo que no sea posible lanzarlos durante todos los días que dure la creación del cetro; esto es, esos espacios de conjuro
+se pierden del total de conjuros preparados, como si hubieran sido lanzados.
+La creación de algunos cetros puede exigir otros prerrequisitos que van
+más allá del mero lanzamiento de conjuros o sean diferentes. Consulta las
+descripciones individuales en las páginas 235 a 238 para los detalles.
+La creación de un cetro requiere un día por cada 1.000 po del precio base.
+Dote de creación de objeto requerida: Fabricar cetro.
+CREACIÓN DE POCIONES
+El creador necesita una superficie de trabajo horizontal y al menos unos
+cuantos recipientes en los que mezclar líquidos, así como una fuente de
+calor para hervir la poción. Además, necesita ingredientes. Los costes adicionales por materiales e ingredientes han sido sumados al coste de ela- |
+boración de la poción: 25 po X el nivel del lanzador. Los ingredientes y
+materiales usados en elaborar la poción deben ser frescos y no haber sido
+utilizados. El personaje debe pagar el coste total de elaboración de cada
+poción (no hay reducción de costes al elaborar cantidades mayores).
+El que beba la poción se considera que es tanto el lanzador como el objetivo; por lo tanto, los conjuros como escudar a otro no se pueden almacenar un.
+forma de poción. Los conjuros con alcance personal no pueden convertirse |
+en pociones, así que conjuros como escudo nunca existen en forma de poción. |
+El creador debe haber preparado el conjuro que va a ponerse en la poción (o ,
+¡debe saber el conjuro, en el caso de hechiceros o bardos) y aportar cualquiercom- |
+ponente material o de foco que requiera el conjuro. Si lanzar el conjuro hace que ¿
+se reduzca el total de PX del lanzador, debe pagar el coste en PX al empezara ela- |
+'borar la poción además del coste en PX por hacer la poción. Los componentes
+| materiales se consumen cuando se empieza a trabajar, pero los focos no (un foco
+| usado en la elaboración de una poción puede reutilizarse). La elaboración desen-
+Tásdena el conjuro preparado, haciendo que no sea posible lanzarlo hasta que el

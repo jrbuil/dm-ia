@@ -1,0 +1,73 @@
+TaBLa 4-9: RAZA O ESPECIE DE PN] BUENO
+Bbr_ Brd Clr Drd Exp. Gue Hcr Mag
+Vuelve a tirar para determinar la raza o.especie base del PN] (al volver a tirar, igr
+2Si la criatura es excepcionalmente poderosa, reduce el nivel de clase a fin de que
+INTERPRETACIÓN DE LAS DESCRIPCIONES
+¡Las descripciones de PNJ que hay a continuación resumen gran cantidad
+¡deinformación sobre los PNJs descritos. Los tipos de información se des-
+¿criben a continuación. 7 ,
+| Puntuaciones de característica iniciales; todos.estos PNJs poseen
+¡puntuaciones de característica iniciales que fueron definidas con el re-
+¡parto de élite (15, 14, 13, 12, 10, 8) y situando las puntuaciones como más
+[convenga al personaje (consulta la página 169 para más información sobre el reparto de élite y. otros métodos alternativos para generar las puntuaciones de característica). AS
+Puntuaciones de característica incrementadas: algunas de las:
+puntuaciones de característica de los PNJs aumentan en los niveles supe- 4
+riores, ya sea porque el personaje haya alcanzado un nivel en el que se ga-!.
+na un aumento de puntuación de característica o porque consigue un.ob-¿.
+jeto mágico que mejora una de ellas, Las puntuaciones de característica;
+mejoradas mediante magia están entre. paréntesis.
+Tasa 4-10: RAZA O ESPECIE DE PNJ NEUTRAL
+Bbr _Brd Clr_ Drd ¡AA Gue Mnj
+'Vuelve a tirar para determinar la raza o especie base del PN) (al volver a tirar, ignor:
+2Si la criatura es excepcionalmente poderosa, reduce el nivel de clase a fin de que qu
+Mnj Pld Per _Raza/especie Nivel 2
+01-02 01-10 — Aasimar (planodeudo) Normal
+— — =_—— Enano de las profundidades Normal
+03 11-20 01-05 Enano de las colinas Normal
+— 21 06, Enano de las montañas Normal
+— - —- Elfo gris Normal
+— = — Elfo salvaje Normal
+= = = Elfo del bosque Normal
+ES = 20 Gniomo del bosque Normal
+— 22 21-25 Gnomo de las rocas Normal
+19 28 36-60 Mediano piesligeros. Normal |
+20 29 61-66 Mediano de las profundidades Normal |
+- — 67-72 Mediano grandullón , Normal
+—= -- 97 Svirfneblin, gnomo 1
+98 98 98 Semicelestial] zz -
+100 100 100 Hombre-oso (licántropo)? 2
+ora los resultados marcados con 1).
+.quede más equilibrada. Si su nivel de clase resulta O o menor, vuelve a tirar.
+Cuerpo a cuerpo ya distancia: todos los PNJs están equipados con un
+arma de combate cuerpo a cuerpo y otra a distancia (el monje cuenta con un |
+Lataque sin armas que también está listado). Estas. columnas de la tabla pro-4
+¿porcionan el bono total de ataque del PNJ según su clase y.nivel. La cifra “a ]
+distancia” no incluye los bonificadores por munición que podrían aplicarse...
+F/R/V: los bonificadores basados en el nivel de clase de las salvaciones de Fortaleza, Reflejos y Voluntad.
+Pts, de habilidad/Dotes: el número de puntos de habilidad y dotes. que]
+posee un PNJ se calculan tomando.como referencia a un personaje no humano; para un humano, añade los puntos de habilidad y. las dotes correctas, El
+número total de dotes incluye cualquier dote adicional que otorgue la clase,
+Conjuros: la cantidad de conjuros de cada nivel que tiene un lanzador
+de conjuros están listados por orden de nivel, del más bajo al más alto.
+Así, “6/7/4” para un hechicero de 4/ nivel, significa seis conjuros de nivel
+0, siete de nivel 1 y cuatro de nivel 2.
+Equipo: en esta columna se listan la armadura básica, las armas genéricas de cuerpo a cuerpo y a distancia (normales, de gran calidad o mágicas)
+Her Mag Per Raza/especie Nivel?
+— — 01 Enano de las profundidades Normal
+— — 02-04 Enano.de las colinas Normal
+= - — Enano de las montañas Normal
+01 = — Elfo gris Normal
+= — — Elfo. salvaje Normal
+27-28 03 09 Elfo del bosque Normal
+— — — Gnomo del bosque Normal
+29 = 10 Gnomo de las rocas Normal
+45-47 14 26-53 Mediano piesligeros Normal
+— 15 54-58 Mediano de las profund......_.Normal
+48-49 — 59-63 Mediano grandullón Normal
+— OST Hombre lagarto Normal
+E — = Svirfneblin, gnomo A
+98 _Á 98 Doppelgánguer 3
+99 = 99 Hombre-jabalí (licántropo)! 1
+100 —= 100 Hombre-tigre (licántropo)' =1
+1 los resultados marcados con 1).
+iede más equilibrada. Si.su nivel de clase resulta.0 o.menor, vuelve a tirar.

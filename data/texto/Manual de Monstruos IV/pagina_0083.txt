@@ -1,0 +1,105 @@
+Retorcido y deforme, este enorme gigante parece tener agrestes formaciones rocosas creciendo de su cuerpo en ángulos extraños. Su expresión en salvaje y frenética, a medida que se arrastra hacia delante.
+CRAA'GHORAN VD 10
+Gigante Enorme (tierra) normalmente NM
+Inic +0; Sentidos sentido de la vibración 60”, visión en la
+oscuridad 60”, visión en la penumbra; Avistar +11,
+Escuchar +11
+Idiomas gigante, térraro
+CA 24, toque 8, desprevenido 24 (-2 tamaño, +16 natural)
+Vel 40” (8 casillas); atravesar la tierra
+Espacio 15”; Alcance 15'
+Opciones de ataque Ataque poderoso, Golpe demoledor,
+Hendedura, desgarrar 4d8+15
+Aptitudes sortílegas (NL 15):
+3/día: muro de piedra, piedras punzantes (CD 13)
+Características Fue 31, Des 10, Con 23, Int 12, Sab 13, Car 8
+Dotes Ataque natural mejorado (garra), Ataque poderoso,
+Golpe demoledor, Hendedura, Soltura con un arma (garra),
+Voluntad de hierro
+Habilidades Artesanía (cantería) +15, Avistar +11, Escuchar +11,
+Saber (Naturaleza) +13, Saltar +14, Supervivencia +11 (+13 en
+entornos naturales al aire libre)
+Avance por clase de personaje; Clase predilecta: experto; ver texto
+Atravesar la tierra (Ex): un craa'ghoran puede moverse a través de
+piedra y tierra, pero no metales, con tanta facilidad como un
+pez nada en el agua. Su excavación no deja túnel ni hoyos, ni
+crea ondulaciones en la superficie ni ningún otro signo de su
+avance.
+Desgarrar (Ex): si un craa'ghoran impacta con ambos ataques
+de sus garras, se aferrará al cuerpo de su víctima y podrá
+desgarrar su carne. Este ataque causa automáticamente
+4d8+15 puntos de daño adicional.
+Los gigantes craa'ghoran son una rara progenie de gigantes de
+piedra, creados hace milenios cuando la energía elemental de la
+tierra deformó y mutó a sus antepasados. Tienen la capacidad de
+atravesar la tierra igual que los elementales. Combinado con su
+poder para lanzar muro de piedra, los crarghoran son expertos en
+la construcción de trampas letales y lugares de emboscada en lo
+alto de las montañas.
+ESTRATEGIAS Y TÁCTICAS
+Aunque su aspecto es bestial, los gigantes craaghoran son cazadores astutos, que emplean su entorno y los muros de piedra que
+crean para dividira un grupo antes de atacar, con la intención de
+eliminar a sus integrantes uno a uno. Un craaghoran se dedica
+a construir cuidadosamente una intrincada serie de pasadizos,
+puentes y túneles cerca de su guarida con su aptitud de muro de
+piedra. Su especialidad es la creación de “puntos ciegos” en donde
+los muros giren de golpe, para que los intrusos tengan un campo
+de visión lo más limitado posible. En un entorno tan reducido y
+angosto, el gigante podrá hacer uso de un último muro de piedra
+para separar de golpe a sus rivales. La aptitud de atravesar la tierra
+le permitirá ignorar estas barreras pétreas cuando ataque.
+Una vez el craa'ghoran haya logrado dividir a un grupo de enemigos, caerá sobre ellos con rapidez para intentar acabar con el
+primer integrante cuanto antes, empleando su Ataque poderoso
+y desgarramiento con efectos letales. Puede que incluso decida
+emerger del suelo o atacar desde el techo, si con ello cree que
+logrará un efecto más aterrador.
+ENCUENTROS DE EJEMPLO
+Los gigantes craa'ghoran se reúnen en pequeños grupos. Á veces
+se alían con gigantes de piedra malignos, y a menudo cuentan
+COn Orcos, Ogros u otras criaturas más pequeñas como esclavos
+o aliados forzosos.
+Esclavista (NE 10): un craa'ghoran ambicioso desea capturar
+enanos para esclavizarlos como artesanos cualificados. La criatura
+atraviesa la tierra para espiar discretamente a cualquier grupo de
+aventureros que cuente con un enano en sus filas. Cuando por fin
+ataque, empleará su muro de piedra para separar al enano del resto.
+Después lo atacará con la intención de apresarlo, causándole primero daño letal hasta donde se atreva, para después pasar a golpes
+que causen daño no letal. Si el craa'ghoran cuenta con una ruta de
+huída clara, agarrará al enano y tratará de escapar con él.
+Gemelos (NE 12): un par de craaghoran emplean su aptitud de
+atravesar la tierra para confundir y asustar a sus enemigos. Estas
+dos criaturas son gemelos idénticos y emplean su parecido para
+desorientar a sus presas. Los gigantes atacan de forma normal,
+pero entran en combate de uno en uno. El primer gigante ataca,
+se lanza contra sus rivales y luego huye a través del suelo cuando
+quede reducido a la mitad o menos de sus pg. Tras un asalto o
+dos, cuando el grupo se relaje, el segundo gigante emergerá de
+la tierra. El primero hará uso de sus muros de piedra para proteger
+a su pariente y frustrar los intentos del grupo por organizar la
+defensa; se volverá a unir a la pelea en el momento que considere
+oportuno.
+ECOLOGÍA
+Los craa'ghoran fueron creados originalmente como una mezcla
+de gigantes de piedra y la esencia de los elementales de tierra. El
+influjo de la energía elemental deformó sus cuerpos, confiriéndoles la aptitud para controlar y moldear la tierra a cambio de su
+CONOCIMIENTO SOBRE LOS CRAAGHORAN
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los gigantes craa'ghoran. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+20 Esta extraña criatura deforme es un craa'ghoran, un
+gigante mutado y alterado por las energías
+elementales. Este resultado revela todos sus rasgos de
+gigante y el subtipo de tierra.
+25 La gruesa piel rocosa de un craa'ghoran absorbe buena
+parte de los golpes que le propinen.
+30 El talento más peligroso de un gigante craa'ghoran es
+su capacidad de atravesar la tierra y piedra como un
+pez nada en el agua. Estas fieras criaturas pueden
+emerger del suelo bajo los pies de un grupo
+desprevenido.
+35 Un craa'ghoran puede crear muros de piedra como
+aptitud mágica. Emplea estas barreras para atrapar y
+dividir a sus enemigos.

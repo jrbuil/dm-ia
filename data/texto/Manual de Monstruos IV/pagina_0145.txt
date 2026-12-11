@@ -1,0 +1,112 @@
+DESLIZADOR DE LA PROGENIE BLANCA
+Una alargada criatura lagartoide se desliza hacia vosotros a través del
+hielo, con sus fauces llenas de dientes abiertas con ansia, y sus rechonchas patas impulsando al unísono su cuerpo cubierto de escamas
+blancas. Tan grande como un caballo, no detiene su avance ni siquiera
+cuando está a punto de chocar con vuestras armas.
+DESLIZADOR DE LA PROGENIE BLANCA  VD6
+Bestia mágica Grande (frío, sangre dracónica) siempre CM
+Inic +0; Sentidos visión en la oscuridad 60', visión en la
+penumbra; Avistar +12, Escuchar +4
+Idiomas —
+CA 17, toque 9, desprevenido 17 (-1 tamaño, +8 natural)
+Inmune frío
+Debilidades vulnerabilidad al fuego
+Vel 40' (8 casillas)
+Espacio 10'; Alcance 5'
+Atq base +9; Prs +21
+Opciones de ataque Arrollar mejorado, Ataque poderoso,
+impacto mágico
+Acciones especiales arma de aliento
+Características Fue 27, Des 10, Con 18, Int 2, Sab 14, Car 7
+CE atravesar el hielo, bendición de Tiamat (frío)
+Dotes Arrollar mejorado, Ataque poderoso, Soltura con un arma
+(mordisco), Soltura con una aptitud (arma de aliento)
+Habilidades Avistar +12, Escuchar +4, Saltar +12
+Avance 10-11 DG (Grande); 12-18 DG (Enorme)
+Arma de aliento (Sb): cono de 30”, una vez cada 1d4 asaltos, daño
+6d6 por frío, Reflejos CD 20 mitad. Las criaturas que fallen
+su TS quedarán congeladas en el sitio. Considera como si
+hubiesen quedado apresadas por una bolsa de maraña (Mad),
+pag. 128), por lo que sufrirán un penalizador —2 a sus tiradas
+de ataque y un penalizador —4 a su Destreza, y no podrán
+moverse a menos que superen un TS de Reflejos contra CD
+15. El efecto dura 2d4 asaltos. La CD del TS contra el efecto
+congelante aumenta en 1 por cada DG adicional del deslizador.
+Además, las superficies dentro del área cubierta por arma
+de aliento del deslizador de la progenie blanca quedarán
+cubiertas por capas de hielo (GDM, pag. 91).
+Atravesar el hielo (Sb): los deslizadores de la progenie blanca
+ignoran todos los penalizadores al movimiento relacionados
+con la nieve o el hielo sobre el suelo. Siempre superan sus
+pruebas de Equilibrio contra los efectos del hielo, o de
+conjuros o aptitudes especiales con el descriptor “frío”.
+Bendición de Tiamat (frío) (Sb): todos los engendros de la
+progenie de Tiamat a 5' de un deslizador de la progenie
+blanca obtienen inmunidad al frío.
+Los deslizadores de la progenie blanca sirven a los ejércitos de
+Tiamat como monturas en entornos fríos. Cuando viven por su
+cuenta, vagan por la tundra en busca de presas.
+Estrategias y tácticas
+Los deslizadores de la progenie blanca suelen ser solitarios, pero
+las parejas estables cazan juntas. Un deslizador atacará a la criatura de aspecto más débil del grupo, con la esperanza de obtener
+una victoria rápida. Empezará las hostilidades soltando su aliento
+gélido para dañar a su objetivo e inmovilizarlo en su sitio. Si una
+criatura de aspecto más fuerte se mete en medio, el deslizador
+tratará de arrollarla (+16 a la prueba de Fuerza). Una vez trabado
+en combate, el deslizador morderá con furia hasta que su objetivo
+caiga al suelo. Después ralentizará a cualquier enemigo que aún
+siga en pie con su aliento y huirá con la comida.
+Encuentros de ejemplo
+Los deslizadores de la progenie blanca suelen ser encontrados
+en solitario o formando una pareja estable. Otras criaturas (habitualmente, otros engendros de Tiamat) pueden usarlos como
+monturas o bestias guardianas.
+Pareja (NE 8): un rastro de tesoro parcialmente enterrado
+atraviesa la nieve hasta una cueva en el hielo de un glaciar, donde
+una pareja de deslizadores se alimenta con su última presa. La
+escorrentería del glaciar atraviesa la cueva formando un arroyo
+rugiente, lo cual contribuye a amortiguar los sonidos de los
+intrusos (todas las CD de las pruebas de Escuchar aumentan 5
+puntos).
+Partida de guerra de la progenie blanca (NE 6-9): grupos
+de retoños o cazadores de la progenie blanca a menudo patrullan
+sobre deslizadores.
+NE7: una partida de guerra de seis retoños de la progenie blanca
+ataca, bajo el mando de un retoño bárbaro de nivel 3 y acompañados por un deslizador. El bárbaro y otro retoño entran en combate
+sobre la grupa del deslizador, aunque no son capaces de controlar
+sus acciones. Cuando el deslizador arrolle a un enemigo, los retoños saltarán sobre la criatura tirada en el suelo.
+Familia (NE 9-10): los deslizadores adultos de un núcleo familiar enseñan a las crías a cazar.
+NE 9; tres deslizadores de la progenie blanca buscan comida:
+una madre, un padre y su cría. El joven deslizador está ansioso
+A A A A A A E
+CONOCIMIENTO SOBRE LOS DESLIZADORES
+DE LA PROGENIE BLANCA
+Los personajes con rangos en Saber (arcano) pueden aprender
+más cosas sobre los deslizadores de la progenie blanca. Cuando
+un personaje realice una prueba con éxito descubrirá estos datos,
+incluyendo los de las CD inferiores. Quienes reconozcan el linaje de
+estas criaturas también podrán hacer uso de una prueba de Saber
+(religión) para aprender más.
+Saber (arcano)
+CD Resultado
+16 Esta criatura es un deslizador de la progenie blanca,
+una bestia mágica depredadora relacionada con los
+dragones blancos. Este resultado revela todos sus
+rasgos de bestia mágica.
+21 Los deslizadores de la progenie blanca son inmunes al
+frío y vulnerables al fuego. Pueden expulsar conos de
+frío por la boca, paralizando a sus presas bajo una
+capa de escarcha.
+26 Los deslizadores de la progenie blanca viven de forma muy
+similar a los osos, pero “hibernan” en la estación cálida.
+31 Aunque su inteligencia es básicamente animal, los
+deslizadores de la progenie blanca son criaturas
+malignas por naturaleza. A veces regresan al lugar de
+un ataque anterior con éxito, sólo para aterrorizar a los
+supervivientes.
+Saber (religión)
+CD Resultado
+16 Los deslizadores de la progenie blanca forman parte
+de la progenie de Tiamat.
+21 Los deslizadores de la progenie blanca a veces
+acompañan a los adoradores de Tiamat, actuando
+como sus monturas y guardianes.

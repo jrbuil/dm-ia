@@ -1,0 +1,121 @@
+Personal; el conjuro sólo te after:
+Toque: debes tocar un objero o criutura pera quesenafocade porel opajuro.
+Un conjuro de toque que inflija daño puede producir un impacto critico ips
+que uinacina. Un conjuro de inque produce na armenia de critico. con tuna ti
+tada natural de 20, einflige doble daño con unimpacto critico con éxito Algue
+rós conjuros dezoque, como deleportar o carr sobre les aguas te permiten tor.
+¿cura varios objetivos Puedes tocar tantos objetivos voluntarios cómo puedas.
+lalcanzar como parte del lamarmiento. pero todos los objerivos del conjura de.
+¡ben ser tocados en el mismo asolto en que termines de Linzar el sortilegio..
+Corto el conjuro llegará hasta 25: de distancia desde donde estés, El.
+alcance máximo se incrementará en $ por cada dos niveles (complenos).
+de lonzador (30 4 nivel de lanzador 2:,35 a nivel de lonzador 4, etc).
+Intermedio: el conjuro llegará basta 100 + 10' por nivel de lanzador.
+Largo: el conjuro Megará hasta 400 +40 por nivel de lanzador
+Dimitado: el conjuro Hegerá a cualquier lugar del mismo plano de
+existencia en el que se esté.
+Alcance expresado en pies; algunos conjuros carecen de uns cate
+¡ocivestindar de alcance; sólo disponen de un valor expresado en pies.
+DIRIGIR UN CONJURO |
+Dependiendo del ipo de conjuro que ejecutes, tendris que elegir a quién afectario en qué lugar tendrá su orlgen. La siguiente línea en la desenpelón de un
+conjuro define su objetivo (1 objetivos), su efecto 6 su área, según lo apropiado.
+Uno o varios objetivos: algunos conjuros, como hochizar persona, poseen
+to ovarios objerivos. Podrás lanzar tales sortilegios directamente sobre crio
+turas u objetos, tal y como se defina en-el propio conjuro. Deberás sercaparde
+pero toceral objetivo y tendrás que escoger especificamente u esteúltimo. Por
+Lejemplo, no podrás lenzar un proyectil mágico (que siempre acierta su objetivo]
+joontra un grupo de bandidos dándole insrrueciones de golpear “a su lider”, Pu-
+¡mpoderálcanzaral lider, deberás poder verlo e identificado lo imaginar quién
+¿podria ser y tener un poco de suerte No obstante, no estis obligado a elegir
+¡ntobjetivo hasta el momento en que finalices cl lamarmiento del conjuro.
+Si el objetivo del conjuro eres tú mismo (ladeseripción del conjuro lene
+¡una línea que indica “Cibjerivo: má”) no tendes derecho a teallarTs y nose
+aplica lo resistencia a conjuros, En estos conjtrás les lineas Tiro de sabrición!
+y Resistencita conjuros se har omitido,
+Algunos conjuros te restringen sólo a objetivas. voluntarios Declontrse
+como objetivo volenrario es algo que puede hacerse en cualquier momen:
+to (incluso aunque estés desprevenido 0.0584 hi turno). Las criaturas Lie
+conscientes son consideradas automáticamente voluntarias, anque. un.
+peesonaje que esté inmovilizado o indefenso peto consciente [como al
+guien stado, aterrado, aturdido, paralizado. participando en una presa o su
+jetolmo se considera de manera automática un objetivo voluntario.
+Algunos conjuros, como esfera emigea o arma espiritual te permiten
+redirigir el efecto nuevos objecivos. o zonas después de lunar el sortileglo. Redicigir un conjuro es uni acción de moriemlento que o provoca
+ataques de oportunidad.
+¿—Efecto:algunos conjuros, como los de correr mansiruo, crean 0 Convocan
+ciorras en logar de afectar a cosas ya presentes, Como lencados, tendiis que
+¡slegice] lugar en que aparecerán tales seres, ya sea viéndolo o definiéndolo
+¿fcomoal decir "la plaga de insecdosaparecerá 20 dentro del área de oscuridad en
+la que se están ocultando las pagas * El alcance determina lo lejos que puede
+tener lugar un efecto, noobstime, si el efectos móvil (un monstruo convoado, por ejemplo), puede desplazarse sin importar el ulcunce del conjuro.
+Expansión: algunos efectos ¡prncipalmente nubes y nieblas) se expanden desde su punto de origen, que debe ser una intersección del rablera.
+Estos efectos podrán doblar. esquinas y extenderse zonas que no puedas
+ver, Calcula hasta dónde llegan según lo distancia que recorran realmen:
+te, teniendo en cuenta los giros. que eye a.cobo el efecto del conjuro,
+¿Cuando determines la distancia para efecnos de expansión, calcula dindo
+¿evuelta alos muros, no atravesándolos. Como sucede con el moyimienplano traces diaponales a aves de lis esquinas. Como lanzador, debes de-
+Jsipnacel punto de origen de un efecto de este tipo, pero no necesitas dis
+aponer de linea de efecto lver más adelante) con todas las purtes del
+¡mieno. Ejemplos núebla de obsicurecimiento
+Rayos algunos efectos son considerados tapes (por ejemplo, mayo de deblítoniento) 4) lanzarlos, dirigirés el royo como si fuera un arma de ataque
+distancia, sunque, normalmente, llevarás a cabo un ataque de toque a dis-,
+tuncicen luparde un ataque a distancia normal. Al igual que sucede con las.
+armas de ntaque y distancia, puedes disparar hacia la oscuridad o contra ina |
+ciutura invisible cón la esperanza de alcanzar a tu oponente. No tendrás por.
+¿qué vera la criatura blanco para intentar alcanzara, al contrario de lo que 5u-
+Loede con los conjuros con un objetivo. Sin embargo, las ertaturis y obstácu-
+¿os que haya en media podrian bloquear tu línea de visión o proporciónar
+cobertura a la cristura ala que estuvieras apuntando.
+Cuando un conjuro de sste tipo posea duración, se trara-de la duración +
+¿del efecto causado, no.del periodo de tempo que permanezca el coo ens.
+Sun conjuto demyodoflige daño, puedes lograrun impacto critico tal y 1o-.
+mosi fuese un arma. Un conjuro de riyo produce una amenaza de critico con
+na tirads natural de 20, e inflige doble daño conun impacto critico. conexo.
+Área: algunos conjuros afectóna un área. Aveces un sortilegío describe ,
+ut área definida especialmente, pero lo más normal es que ésta se encuen;
+tee exure las categorias descritas a continuación.
+Andependientemente de la forma del área, como lanzador eliges dónde
+¿comenzará el conjuro, pero por lo demás no puedes controlar qué criaturas
+¡uobjeros resultarán afectados porel El punto de origen de un conjuro siem-,
+pre debe ser una intersección del tableso, Cuando desermines si tuno comtimen concreto esta dentro del úreo de un somilegio cuenta ls distancia des
+de el punto de odgen en casillas, tal y como si estuvicses moviendo.a un,
+personaje o determinando el alcance de unateque adissntia Loúnica dife
+rencia es queen lugar de contardesde-el centro de uno casilla hasta el cen
+tro de la siguiente, cuentas de una intersección a pita Puedes conti en disgonal, pero recuerda que cada segunda casilla contada en disganal cuenta
+como dos casillas de distancia Si el extremo más alejado de uno casillo esta |
+identro del área de un conjuro, cualquier cosa en-esa casilla estra en cl mea.
+¿Sel área del conjuro sólo toca. el borde más próximo de la casilla, cualquier,
+cosa que esté en ella no resul afectada por el sortilegio.
+Enanación, exparsión o explosión: la mayoría de los conjuros que afectan un
+ies fincionan como una emanación, una expansión o wma explosión. En cada |
+caso, eliges el punto de origen del conjoro, y calculos los efectos desde alli.
+Un confuro de emanación funciona como un conjuro de explosión
+(véase 1 continuación), selvo en que el efecto continua irradisndo desde
+el punto de origen durante la duración del conjuro. La mayoria de los
+emanaciones son conos o esferas. Ejemplo: detector magia.
+Un conjuro de expansión funciona coro un conjuro de explosión (véase
+«cóntinuación), pero puede doblaresquines, Como lansador, seleccionas el punto de origen y el sortilegio se expande hasta cubrir cierta distancia en todas direcciones Calculo la distancia según la distancia recorrida realmente, contando
+los giros que lleve a cabo el efecto del cónjuro. Ejeriplo: bola de fuego
+Lin conjuro de explosión afecta a cualquier cosa dentro de su área, incluyendo a los crlaturas que no puedas ver Si, por ejemplo, designaras tn
+crmce de dos pasillos como punta de erigen de te divipar magia, el conjuro
+explotediicn las cuarro direcciones, probablemente afectando a cristuras
+que po pudieras ver por estartras las esquinas. No puede afectar a criaturas
+que tengan coberrara total con respectoal punto de origen (en otras palo
+bras, el efecto no dobla esquinas), Li forma babirnal para un efecto de es
+plosión esuna esfera, pero algunos conjuros de este tipose describen espe
+cificamente como conos, El área de una explosión define la distancia basta
+la quese. extiende desde el punto de origen. Ejemplo: castigo divino
+Cilindro, como, esferas linea la mayoría de los conjuros que afectan tn dea
+tienen una forma determinada, entre lis cuales están lás de cilindro, cono,
+estera y línea. Cuando lances un conjuro.con forma de cilindro, eliges el
+punto de origen del sortilegío. Este punto es el centro de un circulo hor
+2ontal, desde donde el efecto del conjuro descendérá formando un ciltn:
+dro. Un conjuro conforma de cilindro ignora cualquier obstrucción enel |
+interior desuácea. Ejemplo: descargo fumigeno, |
+Un conjuro con torne de cono avanza desde donde te halles hacia la direc]
+¿ción designada ocupando un cuarto de círculo, El cono empezara en 110 pronto
+situsdo en cualquier esquina de tu casilla y.se irá ensinchando a medida que,
+¿mamoe- La moypria.de los conos son también emanaciones o exploslotms vet,
+imásordba), porlo que no pueden doblar esquinas Ejermple: cor de frío,
+| Un conjuro con forma de esfera se expande desde su punto de origen
+¿para llenar un área esférica. Las esferas pueden seremanicioónes, expansiones o.cxplosiones. Ejemplo: globode imaidlnerabilidad

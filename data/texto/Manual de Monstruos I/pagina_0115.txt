@@ -1,0 +1,112 @@
+Ataques especiales: abalanzarse, aptitudes sortílegas, desgarramiento 1d6+2
+Cualidades especiales: visión en la oscuridad hasta 60; visión en la penumbra
+Salvaciones: Fort +7, Ref +7, Vol +8
+Características: Fue 19, Des 12, Con 13, Int 18, Sab 19, Car 19
+Habilidades: Averiguar intenciones +15, Avistar +17, Concentración
++12, Diplomacia +8, Disfrazarse +4 (+6 a actuar), Engañar +15,
+Escuchar +17, Intimidar +13
+Dotes: Conjurar en combate, Iniciativa mejorada, Voluntad de hierro
+Entorno: desiertos cálidos
+Organización: solitaria o sororal (2-4)
+Valor de desafío: 8
+Tesoro: doble estándar
+Alineamiento: neutral (siempre)
+Avance: 9-12 DG (Grande); 13-24 DG (Enorme)
+Ajuste de nivel: +4 (allegado)
+Esta criatura es más grande que un caballo y tiene el cuerpo de león, de un color
+tostado, grandes alas de halcón y un rostro de mujer humanoide.
+Esta esfinge es la contrapartida femenina de la androesfinge
+Con frecuencia, estas criaturas regatean de buen:
+gana para conseguir tesoro y servicios, pero
+buscan constantemente desafíos para su
+asombroso intelecto. Disfrutan muchísimo con los acertijos, enigmas y otros
+problemas semejantes. Las ginoesfinges encuentran detestables
+a las crioesfinges y a las
+hieracoesfinges.
+Combate
+En combate cerrado, la ginoesfinge utiliza sus poderosas
+garras para destrozar la carne
+de sus enemigos. Sin embargo,
+a pesar de su mortífera naturaleza, prefiere evitar el combate
+siempre que es posible.
+Desgarramiento (Ex): bonificador de ataque +11 c/c, daño 1d6+2
+Aptitudes sortílegas: 3 al día:
+clariaudiencia/clarividencia, detectar magia, leer
+magia y ver lo invisible; 1 al día: comprensión idiomática, conocimiento de leyendas, disipar magia, localizar objeto y
+quitar maldición (CD 18). Estas aptitudes son como conjuros lanzados
+por un lanzador de 14" nivel. La CD de la salvación utiliza el bonificador
+de Carisma.
+Una vez por semana, la ginoesfinge puede crear 1 símbolo de atundimiento,
+simbolo de dolor, simbolo de locura, simbolo de miedo, símbolo de muerte, simbolo de persuasión y simbolo de sueño (uno de cada) como si fueran los conjuro lanzados por
+un lanzador de 18? nivel, excepto que todas las salvaciones tienen CD 22 y que
+cada símbolo permanece un máximo de una semana después de serinscrito. La
+CD de la salvación utiliza el bonificador de Carisma.
+HIERACOESFINGE
+Bestia mágica Grande
+Iniciativa: +2
+Velocidad: 30' (6 casillas), Vl 90' (mala)
+CA: 19 (1 tamaño, +2 Des, +8 natural), toque 11, desprevenida 17
+Ataque base/Presa: +9/+18
+Ataque: mordisco +13 c/c (1d10+5)
+Ataque completo: mordisco +13 c/c (1d10+5) y 2 garras +8 c/c (1d6+2)
+Espacio/Alcance: 10'/5'
+Ataques especiales: abalanzarse, desgarramiento 1d6+2
+Cualidades especiales: visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +8, Ref +8, Vol +5
+Características; Fue 21, Des 14, Con 15, Int 6, Sab 15, Car 10 |
+Habilidades: Avistar +14, Escuchar +10 y
+Dotes: Alerta, Ataque en vuelo, Ataque poderoso, Hendedura y
+Entorno: desiertos cálidos
+Organización: solitario, pareja o bandada (4-7)
+Valor de desafío: 5
+Tesoro: ninguno
+Alineamiento: caótico maligno (siempre)
+Ajuste de nivel: +3 (allegado) )
+Esta criatura es más grande que un caballo y tiene el cuerpo de león, de un color.
+tostado, grandes alas y cabeza de halcón.
+De todas las esfinges, solamente estas criaturas son malignas hasta la:
+médula. Son siempre masculinas y pasan la mayor parte de su tiempo.
+buscando ginoesfinges, pero generalmente se contentan con agredira
+alguien para ser felices.
+Combate
+La hieracoesfinge puede utilizar sus garras para despachar con.
+rapidez incluso a los oponentes más peligrosos. No son.
+». muy inteligentes, pero sí lo bastante astutas para caeren
+picado sobre sus enemigos con su aptitud de vuelo.
+Desgarramiento (Ex): bonificador de
+Habilidades: la hieracoesfinge posee:
+un bonificador racial de +4 a las pruebas.
+de Avistar. J
+Muerto viviente Mediano y
+(incorporal)
+Dados de golpe: 7412 (45 pg)
+Iniciativa: +7
+Velocidad: 40' (8 casillas), VÍ 80" (perfecta)
+desprevenido 13 |
+Ataque base/Presa: +3/—
+Ataque: toque incorporal +6 c/c (1d8 más |
+consunción de energía) P
+Ataque completo: toque incorporal +6 c/c (1d8 más ¡
+consunción de energía)
+Espacio/Alcance: 5'/5 .
+Ataques especiales: consunción de energía, crear engendro 1
+Cualidades especiales: aura antinatural, impotencia ante la luz del q
+sol, rasgos de incorporal, rasgos de muerto viviente, resistencia a la
+expulsión +2, visión en la oscuridad hasta 60'
+Salvaciones: Fort +2, Ref +5, Vol +7 ar
+Características: Fue -, Des 16, Con -, Int 14, Sab 14, Car 15 1 TI
+Habilidades: Avistar +14, Buscar +12, Esconderse +13, Escuchar +14, 1
+Intimidar +12, Saber (religión) +12, Supervivencia +2 (+4 a seguir rastros) v
+Dotes: Alerta, Iniciativa mejorada, Lucha a ciegas C
+Entorno: cualquiera terrestre y subterráneo A
+Organización: solitario, banda (2-4) o plaga (6-11) A
+Valor de desafío: 7 A
+Tesoro: ninguno
+Alineamiento: legal maligno (siempre) bo A
+Avance: 8-14 DG (Mediano) j 6
+Ajuste de nivel: — )
+Este ente se asemeja a un humano, pero su cuerpo es casi transparente y débi!. H
+mente luminoso. 0
+ES : Di
+Los espectros son muertos vivientes incorporales que a menudo son Er
+confundidos con fantasmas y demás horrores de ese tipo. Frecuentan los

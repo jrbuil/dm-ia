@@ -1,0 +1,107 @@
+Objetos mágicos y detectar magia
+Cuando detectar magia identifica la escuela de magia deunobjeto mágico; e estainformación se refiere a la escuela del conjuro situado dentro de la poción, rollo de
+pergamino o varita, o a los prerrequisitos dados para el objeto. La descripción de
+cada objeto proporciona la potencia de su aura y la escuela a la que pertenece. +
+Para los objetos que crees tú mismo, si se da más de un conjuro como y
+pS utiliza el de nivel más alto. Si no se incluyen conjuros entre +
+prerrequisitos, utiliza las siguientes guías por defecto: =—+
+¿Naturaleza del objeto E EA Escuela
+¡Armadura u objeto de protección Abjuración |
+¡Armas 1 objetos ofensivos Evocación
+«Bonificador a una puntuación de característica, Transmutación
+prueba de habilidad, etc.
+UTILIZAR LOS OBJETOS
+¡Si quieres utilizar un objeto mágico debes activarlo, aunque muchas veces
+jaa activación simplemente comporta algo tan simple como ponerse un |
+dedo, Algunos objetos, una vez puestos, funcionan de mane
+¡constante. En la mayoría de los casos, utilizar un objeto requiere una ac-4
+ción estándar que no provoca un ataque de oportunidad. Por su parte, los |
+objetos de finalización de conjuros son tratados igual que los conjuros en
+una situación de combate, y por ello provocan ataques de oportunidad.
+La activación de un objeto mágico es una acción estándar a menos que
+la descripción del objeto indique otra cosa, Sin embargo, el tiempo de lan-
+¿tamiento de un conjuro es también el tiempo requerido para activar el mis-
+[mo poder en un objeto, tanto si es un rollo de pergamino, una varita o un
+iparde botas.a.menos que la descripción del objeto especifique lo contrario. ;
+t Las cuatro maneras de activar objetos mágicos son:
+| Finalización de conjuro: éste es el modo de activación para los rollos de perino. Un rollo de pergamino es un conjuro casi terminado, Los preparativos
+[ansido hechos por el lanzador por lo que no se necesita. un tiempo previo de
+¡preparación como el necesario para el lanzamiento de conjuros de la manera nor-
+[ mal. Sólo queda por realizar la última parte del lanzamiento (las palabras, gestos fie: el estilo), que suele ser corta y sencilla. Para utilizar un objeto de
+finalización de conjuro de forma segura, un personaje tiene que tener el nivel suficiente en la clase adecuada para poder lanzar ese conjuro. Sino puede lanzar el .
+conjuro, existe la posibilidad de que cometa un error (consulta Percances. con ro- +
+llos de pergamino, en la pág, 243, para las posibles consecuencias)
+de un objeto de finalización de conjuro es una acción estándar que provoca un
+ataque de oportunidad, de la misma manera que lo hace el lanzar un conjuro. 4
+Desencadenante de conjuro: la activación de un objeto desencade-!
+nante de conjuro es similar a la de los de finalización de conjuro pero más
+simple, No se necesita ningún gesto o terminación de conjuro, sólo un
+conocimiento especial del personaje en las artes mágicas y la pronunciación de una única palabra, Esto significa que, si un mago empuña un objeto desencadenante de conjuro (como un bastón o una varita) y éste alyMaceha un conjuro de mago, sabe cómo usarlo; más aún, cualquiera que
+tenga un cierto conjuro en su lista sabe cómo usar un objeto desencade-
+¿nante de. conjuro que lo almacene. Esto pasaría incluso con un personaje
+¡que aún no fuera capaz de lanzarlo, como un paladín de 3." nivel. El usuario deberá averiguar, sin embargo, qué conjuro está almacenado en el objeto antes de activarlo, La activación de un objeto desencadenante de conjuro es una acción estándar que no provoca ataques de oportunidad.
+Palabra de mando: si ni la descripción del objeto ni la naturaleza de
+su tipo indican un método de activación, supón que se necesita una palabra de mando para activarlo, La activación por palabra de mando simplemente quiere decir que un personaje pronuncia la palabra y entonces el
+objeto se activa. No es necesario ningún otro conocimiento especial.
++ La palabra de mando es como la llave que abre la. cerradura imaginaria
+¡del objeto, Puede ser una palabra común como “Vibrante”, “Cuadrado”, o ,
+"Caballo", pero, en.estos casos, el que sujeta el objeto corre el riesgo de ac-,
+tivar el objeto accidentalmente si pronuncia la palabra durante una con-.
+cho más a menudo, la palabra de mando es alguna |
+¡palabra sin sentido aparente o una palabra o frase en un antiguo idioma |
+que ya no se utilice. La activación de un objeto mágico por palabra de |
+mando es una acción estándar que no provoca ataques de oportunidad...
+Ayeces la palabra de mando necesaria para activar un objeto está escrita,
+en el mismo objeto, De vez en cuando, puede estar oculta dentro de una |
+pauta. o diseño grabado sobre éste, esculpida en su interior o construida |
+dentro de él, o el objeto puede indicar alguna pista para descubrir la palabra |
+¿de mando. Por ejemplo, si la palabra de mando es “Rey”, el objeto podría te-
+¿ner la imagen de un rey. o una corona grabada en su superficie. Una versión
+¿más difícil de la misma pista podría ser la del nombre del rey del lugar, en
+el tiempo de la creación del objeto, En este caso el personaje deberá hacer
+algo de investigación histórica para identificar el nombre. 4
+| Las habilidades de Saber (arcano) o Saber (historia) pueden ser úriles.;
+| para identificar palabras de mando o descifrar pistas relacionadas con;
+ellas. Se necesita una prueba con éxito (CD 30) para averiguar la palabra
+de mando buscada. Si la prueba falla, el éxito en una segunda prueba (CD
+25) podría dar alguna pista. ¿
+Los conjuros identificar y analizar esencia mágica revelan palabras de mando. ;
+Activación por uso: para activar este tipo de objeto sólo se necesita
+usarlo. El personaje deberá beber una poción, blandir una espada, interpo-
+¿nerun escudo para desviar un golpe en combate, mirar a través de unas lentes, esparcir el polvo, llevar un anillo o ponerse un sombrero. La activación ,
+¿por uso normalmente es fácil de entender y se explica por sí misma.
+Muchos objetos de activación por uso forman parte de los que suele llevar ;
+puestos el personaje, Objetos de funcionamiento continuo, como una capa de |
+resistencia o una diadema del intelecto, casi siempre son objetos que uno lleya
+puestos. Unos pacos, como la perla de poder, sencillamente deben estar en posesión del personaje (sobre su persona, no en casa ni en un baúl bajo llave).
+Sin embargo, algunos objetos hechos para ser llevados, como un anillo de:invisibilidad, también deben ser activados. Aunque esta activación requiere a ve- 1
+¡ces de una palabra de mando (ver más arriba), normalmente quiere decir que
+se desea mentalmente su activación. La descripción del objeto suele estable- /
+cer si en tales casos se necesita una palabra de mando.
+A menos que se diga lo contrario, activar un objeto mágico de activación |
+por uso o es una acción estándar o no es ni siquiera una acción, y no provo- |
+ca ataques de oportunidad a menos que su uso implique realizar na acción ¿
+que provoque un ataque de oportunidad por ella misma, como correr con
+botas mágicas a través de un área amenazada. Si la utilización del objeto necesita que pase un tiempo antes de que el efecto mágico se produzca (como
+beber una poción o ponerse o quitarse un anillo o sombrero), entonces la
+activación por uso es una acción estándar. Si la activación del objeto se produce al utilizarlo y no requiere un tiempo adicional (tal como blandir una
+espada mágica imbuida con un bonificador de mejora), la activación por
+uso no es ni siquiera una acción.
+La activación por uso no significa que si utilizas el objeto sabes automáticamente qué puede hacer, No basta sólo con ponerse un anillo de salto para que se active inmediatamente. Debes saber (o al menos intuir) qué puede hacer el objeto y después utilizarlo de la manera adecuada para su
+activación, a menos que los efectos del objeto se produzcan automáticamente, como al beber una poción o blandir una espada.
+TAMAÑO Y OBJETOS MÁGICOS
+Al encontrar algún tipo de ropaje, joya. o armadura mágica, la mayor parte de las veces el tamaño no debería serun problema. Muchas vestimentas mágicas están hechas para que se puedan ajustar fácilmente o se ajusten mágicamente por sí mismas al portador. Como regla general, el
+tamaño no debe evitar que personajes con sobrepeso, personajes de uno
+u otro sexo o personajes de diferentes tipos utilicen objeros mágicos. No
+se debería penalizar a los jugadores por escoger un personaje mediano o
+por decidir que su personaje sea especialmente alto. |
+Sólo di: “Nose ajusta” si hay una buena razón. Las capas hechas especí- |
+ficamente por los engreídos y narcisistas elfos drow podrían ser utiliza- |
+das sólo por los elfos, Los enanos podrían hacer objetos que pudieran só-]
+¿Jo ser utilizados por personajes de tamaño o forma enana para evitar que |
+puedan ser utilizados contra ellos. Tales objetos deberían ser la excepción!
+¿y no la regla, pl 4
+|El tamaño de las armas y las armaduras: las armas y armaduras que se
+¿encuentren de forma aleatoria tienen un 30% de posibilidades de ser Peque-
+|ñas(01-30) un 60% de posibilidades de ser Medianas (31-90), y un 10% de po-
+'sibilidades de ser de cualquier tamaño que decida el DM (91-100).

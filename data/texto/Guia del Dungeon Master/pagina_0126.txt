@@ -1,0 +1,101 @@
+cuerpo (1d6+4, 2 pezuñas) y +1 cuerpo. a cuerpo (1d4+2, mordisco); Espacio/Alcance 10'/5 CE evasión mejorada, olfato, visión en la penumbra;
+Habilidades y dotes: Avistar +4, Escuchar +5; Aguante, Correr.
+Evasión mejorada (Ex): cuando se ve afectada por un ataque que nor-+
+malmente permite un TS de Reflejos para sufrir la mitad de daño, esta ,
+| montura no sufre daño alguno si supera la salvación, y la mitad si la falla. |
+— Olfato (Ex): puede percibir enemigos que se acercan, descubrir ad- |
+|_ yersarios ocultos mediante el olfato, y rastrear gracias a este sentido. y
+¡— Visión en la penumbra (Ex): con poca luz es capaz de ver al doble de,
+distancia que un humano, PP... l
+¿Salud divina (Ex): este paladín.esinmune a todas las enfermedades, in-
+«cluidas las de origen mágico, como la putridez de momia y la licantropía.
+Vínculo de empatía (Su): este paladín es capaz de comunicarse telepáticamente con su montura, si se encuentra a menos de 1 milla de distancia. El paladín comparte la misma conexión que tenga la montura con un objeto o lugar.
+Conjuros de paladín preparados (1; salvación CD 12 + nivel del conjuro):
+¡12 bendecir arma.
+| Lertenencias: armadura completa, escudo pesado de acero de gran ll
+¡dad, espada larga de gran calidad, arco largo compuesto de gran calidad ,
+(bonificador de Fue +2), 10 flechas normales, 10 flechas de hierro frío, 10,
+flechas argentadas, 4 pociones de curar heridas leves, poción de resistencia de oso,
+2 rollos de pergamino de arma mágica, 2 rollos de pergamino de protección
+contra el mal, bocado y brida (montura), daga, 3 víales de agua bendita, material de curandero, barda de cota de escamas de gran calidad (montura),
+silla militar (montura), alforjas (montura), símbolo sagrado de plata.
+¡Ejemplo de PNJ paladín de nivel 15:: humano Pal 15; VD 15; hu-
+¡desprevenido 26; Atq base +15; Prs.+17; Arq +21 cuerpo a cuerpo
+¡puesto +1 [bonificador de Fue +2]); Atq completo +21/+16/+11 cuerpo a
+¡(1d8+3/%3, arco largo compuesto +1 [bonificador de Fue +2)); AE castigar al
+¿mal 4/día, expulsar muertos vivientes 11 /día; CE aura de valor, compartir conjuros con la montura, detectar el mal, gracia divina, imposición de
+manos, montura caballo de guerra pesado, quitar enfermedad 4/semana, .
+salud divina, vínculo de empatía con la montura; AL LB; TS Fort +14, Ref;
+Habilidades y dotes: Concentración +19, Sanar +20, Montar +17; Ataque |
+al galope, Combatir desde una montura, Crítico mejorado (espada larga), 4
+Expulsión incrementada, Reflejos rápidos, Soltura con un arma (espada
+larga), Voluntad de hierro.
+Castigaral mal (Sb): cuatro vecesal día, este paladín puede intentar castigar al
+mal con un ataque normal en cuerpo a cuerpo, añadiendo +4 a la tirada de ataque y causando 15 puntos adicionales de daño. Si se castiga a una criatura que
+no es malvada el ataque no surte efecto, pero se consume ese uso para ese día.
+Expulsar muertos vivientes (Sb): como un clérigo de 12* nivel.
+Aura de valor (Sb): este paladín es inmune al miedo, tanto mágico como
+¡de otro tipo. Los aliados que se encuentren a menos de 10' de él obtienen
+¡un bonificador de moral de +4 en los TS_contra los efectos de miedo.
+Detectar el mal (St): este paladín es capaz de detectar el mal a voluntad, como el conjuro.
+Gracia divina (Sb): este paladín aplica su bonificador de Carisma a todos sus
+TS (el modif ya está calculado en las cifras que se han dado con anterioridad).
+Imposición de manos (Sb): este paladín puede curar 60 puntos de golpe
+de heridas al día. o - - -
+Montura caballo de guerra pesado: siempre que lo desee, este paladín puede invocar el servicio de un caballo de guerra pesado especial, Sus aptitu-
+¿des y características se resumen a continuación.
+Caballo de guerra pesado: bestia mágica Grande; DG 12d8+12; pg
+66; Inic +1; Vel 60; CA 24, toque 10, desprevenido 23; Atq base +3; Prs
+1 +13; Atq +8 cuerpo a cuerpo (1d6+4, pezuña); Atq completo +8/+8
+| cuerpo a cuerpo (1d6+44, 2 pezuñas) y +1 cuerpo a cuerpo (1d4+2, mordisco); Espacio/Alcance 10'/5'; CE dar órdenes, evasión mejorada, olfato, resistencia a conjuros 20, visión en la penumbra; TS Fort +7, Ref+5,..
+Habilidades y dotes: Avistar +4, Escuchar +5; Aguante, Correr. !
+Darórdenes(St): utilizable 7/día contra otros equinos (Vol CD 21 niega). |
+_Evasión mejorada.(Ex): cuando se ve afectada por un ataque que nor- |
+malmente permite un TS de Reflejos para sufrir la mitad de daño, esta. |
+¿+ montura no sufre daño alguno si supera la salvación, y la mitad si la falla.
+L Olfato (Ex): puede percibir enemigos que se acercan, descubrir ad-
+| versarios ocultos mediante el olfato, y rastrear gracias a este sentido.
+Visión en la penumbra (Ex): con poca luz es capaz de ver al doble de
+distancia que un humano.
++ Quitar enfermedad (Sh). este paladín puede quitar enfermedades, como. al!
+| conjuro, cuatro veces a la semana.
+Salud divina (Ex): este paladín es inmune a todas las enfermedades, incluidas las de origen mágico, como la putridez de momia y la licantropía.
+Vínculo de empatía (Su): este paladín es capaz de comunicarse telepáticamente con su montura, si se encuentra a menos de 1 milla de distancia. El pa- 1
+ladín comparte la misma conexión que tenga la montura con un objeto o lugar.
++ —Conjuros de paladín preparados (3/2/1/1; salvación CD 14 + nivel del
+¿conjuro): 1: bendecir arma (2), favor divino; 2: escudar a otro, fuerza de toro;
+13% sanar a una montura; 4; espada sagrada. — 4
+1 Pertenencias: armadura completa +3, escudo pesado de acero +3, anillo de protección
++1, espada larga +3, arco largo compuesto +1 (bonificador de Fue +2), 10 flechas ,
+normales, 10 flechas +2, 10 flechas de hierro frío, 10 flechas argentadas, 8 fle-;
+chas de adamantita, capa de carisma +2, bolsa de contención de tipo 1, 2 pociones de
+curar heridas moderadas, 2 pociones. de curar heridas graves, poción de vuelo, poción de
+sabiduría del búho, poción de don de lenguas, rollos de pergamino de custodia contra la muerte, 3 rollos de pergamino de lentificar veneno, 2. rollos de pergamino
+de arma mágica, 2 rollos de pergamino de quitar parálisis, 2 rollos de pergami- |
+¿no de resistir energía (fuego), 2 dosis de contraveneno, bocado y brida (montura), 4
+daga, 4 viales de agua bendita, barda de cota de bandas de gran calidad (mon- |
+tura), silla militar (montura), alforjas (montura), símbolo sagrado de plata...
+PNJ PÍCARO. |
+Puntuaciones de característica iniciales: Fue 12, Des 15, Con 13,
+Puntuaciones de característica incrementadas: 4, Des 16;8:, Des 17,12,
+Ejemplo de PNJ pícaro de nivel 5: trasgo Per 5; VD 5; humanoide Peprevenido 19; Atq base +3; Prs 1; Atq +5. cuerpo a cuerpo (1d4/19-20, daga
+de gran calidad) o +9 a distancia (1d4/X3, arco corto de gran calidad); Atq
+completo +5 cuerpo a cuerpo (1d4/19-20, daga de gran calidad) o +9 a distancia (1d4/X3, arco corto de gran calidad); AE ataque furtivo +3d6; CE encontrar trampas, esquiva asombrosa, evasión, sentido de las trampas +1; AL
+Habilidades y dotes: Abrir cerraduras +12, Avistar +8, Buscar +10, Equilibrio +6, Esconderse +20, Escuchar +8, Inutilizar mecanismo +10, Montar
+(wargo) +8, Moverse sigilosamente +12, Piruetas +12, Saltar +2, Tasación
++10, Usar objeto mágico +6; Competencia con escudo, Iniciativa mejorada.
+Encontrar trampas (Ex): este pícaro puede valerse de la habilidad de Buscar
+para localizar trampas cuando la tarea tiene una CD superior a 20. Encontrar
+una trampa que no sea mágica tiene, como mínimo, una CD de 20, y si está
+bien oculta es aún mayor. Dar con una trampa mágica tiene una CD de 25 +
+el nivel del conjuro empleado para crearla. Los pícaros pueden utilizar la habilidad de Inutilizar mecanismo para desarmar las trampas mágicas. Desactivar una trampa mágica suele tener una CD de 25 + el nivel del conjuro que
+empleado para crearla. Por lo general, un pícaro que supere la CD de una
+trampa en 100 más con una prueba de Inutilizar mecanismo, puede estudiarla, deducir cómo funciona y eludirla (con su grupo) sin desarmarla. |
+Esquiva.asombrosa (Ex); este pícaro es capaz de reaccionar ante el peligro |
+antes de lo que sus sentidos le permitirían hacerlo normalmente, Mantie-
+¿ne su bonificador de Des a la CA incluso cuando está desprevenido,
+Evasión (Ex): si este pícaro.se ve afectado por un efecto que normal-;
+mente permite un TS de Reflejos para la mitad de daño,.no recibirá daño |
+alguno si consigue superar el TS.
+Sentido de las trampas (Ex): este picaro posee un sentido intuitivo que le aler-
+¿ta de la amenaza de trampas, otorgándole un bonificador de +1 en las salvaciones de Reflejos y otro de +1 de esquiva en la CA contra los ataques de trampas.

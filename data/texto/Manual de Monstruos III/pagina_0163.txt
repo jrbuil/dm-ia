@@ -1,0 +1,81 @@
+Replicante, Gue de 1.” nivel
+Humanoide Mediano (cambiaformas)
+Dado de golpe: 1d8+1 (5 pg)
+Iniciativa: +1
+Velocidad: 30' (6 casillas) 30' (6 casillas)
+CA: 14 (Destreza +1, cuero tachonado +3),
+toque 11, desprevenido 13
+Ataque base/Presa: +1/+0
+o ballesta ligera +2 a distancia
+Ataque completo: estoque +2 c/c (1d6-1/18-20)
+o ballesta ligera +2 a distancia
+Frente/Alcance: 5/5
+Ataques especiales: —
+Cualidades especiales: cambio de forma menor, rasgos de replica
+Salvaciones: Fort +3, Ref +1, Vol -1
+Características: Fue 8, Des 13, Con 12,
+Habilidades: Averiguar intenciones +2, Avistar +1,
+Disfrazarse +0*, Engañar +2, Intimidar +2
+Saltar +0
+Dotes: Sutileza con un arma
+Entorno: cualquiera
+Organización: solitario, banda (2-4 más 1 líder
+de no combatientes, más 1 jefe
+de 3:" nivel cada 10 adultos,
+2 líderes de 5 nivel, más 1 cabeza
+de clan de 7* nivel)
+Valor de desafío: 1/2
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: según clase de personaje
+Ajuste de nivel: +0
+LOS REPLICANTES
+COMO PERSONAJES
+Los personajes replicantes poseen los siguientes rasgos raciales.
+— Tamaño Mediano.
+— La velocidad táctica terrestre del replicante es de 30”,
+— Bonificador racial +2 a los TS contra sueño y efectos de
+encantamiento.
+— Bonificador racial +2 a las pruebas de Engañar, Intimidar y
+Averiguar inténciones.
+—Lingúista natural: los replicantes añaden Hablar un idioma
+a la lista de habilidades cláseas para cualquier clase que escojan.
+— Idiomas automáticos: común. Idiomas adicionales: aurano,
+enano, élfico, gigante, gnomo, mediano y térraro.
+— Clase predilecta: pícaro.
+Replicante espía, Pcr de 3: nivel
+Humanoide Mediano (cambiaformas)
+14 (Destreza +1, cuero tachonado +3), toque 11,
+desprevenido 13
+estoque de gran calidad +5 c/c (1d6-1/18-20)
+o ballesta ligera +4 a distancia (1d8/19-20)
+estoque de gran calidad +5 c/c (1d6-1/18-20),
+o ballesta ligera +4 a distancia (1d8/19-20) :
+ataque furtivo +2d6
+rte cambio de forma menor, encontrar trampas, evasión,
+percibir trampas +1, rasgos de replicante
+Averiguar intenciones +10, Buscar +7,
+Diplomacia +6, Disfrazarse +8 (actuar +10), Engañar +10,
+Equilibrio +3, Esconderse +7, Intimidar +6,
+Inutilizar mecanismo +7, Moverse sigilosamente +7,
+Piruetas +7, Reunir información +8, Saltar +0
+Iniciativa mejorada, Sutileza con un arma
+cualquiera
+solitario o banda (1 más 2-4 guerreros replicantes)
+estándar (incluyendo el estoque de gran calidad
+y un camisote de malla +1)
+normalmente neutral
+según clase de personaje
+Cambio de forma menor (Sb): los replicantes poseen la
+aptitud sobrenatural de alterar su apariencia como si utilizasen
+el conjuro disfrazarse, pero afecta a sus cuerpos sin afectar a sus
+posesiones. No es un efecto ilusorio, sino una alteración física
+menor de los rasgos faciales del replicante, del color de su piel y
+su textura, y del tamaño, todo dentro de los límites descritos para
+el conjuro. El replicante puede utilizar esta actitud a voluntad, y
+la alteración dura hasta que vuelva a cambiar de forma. Un replicante revierte a su forma natural cuando muere. Un conjuro de
+visión verdadera revela su forma natural. Utilizar esta aptitud es
+una acción de asalto completo.
+Habilidades: *cuando utiliza su aptitud de cambio de forma
+menor, un replicante consigue un bonificador por circunstancia
++10 a las pruebas de Disfrazarse.

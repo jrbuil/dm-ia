@@ -1,0 +1,54 @@
+Ráfaga Cuerpo
+¡Nivel pg CA sin arma de golpes a cuerpo
+' Dote adicional: Presa mejorada o Puñetazo aturdidor.
+1 Dote adicional: Desviar flechas o Reflejos de combate.
+3 Dote adicional: Derribo mejorado o Desarme mejorado.
+¿da +2); AE impacto ki +4, palma temblorosa, ráfaga de golpes; CE alma dia-
+¿mantina, caída ralentizada 70', cuerpo diamantino, evasión mejorada, menlteen calma, paso abundante, plenitud corporal, pureza corporal; AL LN; TS
+Habilidades y dotes: Equilibrio +23, Esconderse +21, Piruetas +23, Saltar +22,
+Trepar +20; Ataque elástico, Crítico mejorado (impacto sin arma), Crítico mejorado (kama), Desarme mejorado, Esquiva, Iniciativa mejorada, Movilidad, Presa
+mejorada, Reflejos de combate, Soltura con un arma (kama), Voluntad de hierro.
+Impacto ki (Sb): el impacto sin arma de este monje puede causar daño a
+una criatura con reducción de daño, como si el golpe se hubiese dado con
+un arma legal con un bonificador de mejora de +1.
+Palma temblorosa (Sb): una vez por semana, este monje puede utilizar
+¡un impacto sin arma para inundar el cuerpo de otra criatura de vibracio-
+¡nes potencialmente letales. El monje ha de tener más niveles que DG el
+objerivo. Si la víctima sufre daño del golpe ejecutado por el monje, el ata-
+¡mr la palma temblorosa surte efecto. Dentro de los 15 días posteriores, el monje es capaz de hacer que el objetivo muera en cualquier mo-
+¡mento (como acción gratuita), a menos que éste consiga superar una
+salvación de Fortaleza CD 21. Si la salvación tiene éxito, la víctima deja de
+verse amenazada por ese ataque de palma temblorosa en particular,
+Pts. habilidad/
+A distancia F/R/V Dotes Equipo
++7 +7/+8/+8 36/7* brazaletes de armadura +1, cuerpo a
+cuerpo +1, a distancia dgc, 2.000 po
++8 +7/+8/+8 40/7 brazaletes +1, anillo de protección +1,
+cuerpo a cuerpo +1, a distancia dgc, 1.500 po
+brazaletes +1, anillo +1, cuerpo a cuerpo
++1, a distancia dgc, 1.750 po
+cuerpo-a-cuerpo +2, a distancia +1, 350 po
+cuerpo a cuerpo +3, a distancia +2, 10.000 po
+a cuerpo +3, a distancia +2, guantes de
+destreza +2, presea de sabiduría +2, 11.000 po
+cuerpo a cuerpo +4, a distancia +2,
+cuerpo a cuerpo +5, a distancia +2,
+guantes +4, presea +4, piedra loun azul
+pálido, piedra loun rosa, 36.000 po
+Ráfaga de golpes (Ex): este monje puede utilizar una acción de ataque
+completo para ejecutar dos ataques adicional por asalto con un impacto
+sin arma o un arma especial de monje, empleando su ataque base más alto.
+Alma diamantina (Ex): este monje posee una resistencia a conjuros de 25.
+Caída ralentizada (Ex): un monje que tenga una pared al alcance de su
+mano puede emplearla para frenar su descenso al caer. Este monje sufre
+daño como si la caída tuviese 70' menos de los que tiene en realidad,
+Cuerpo diamantino (Sb); este monje esinmune a cualquier tipo de veneno.
+Evasión mejorada (Ex): cuando se ve afectado por un ataque que normalmente permite un TS de Reflejos para sufrir la mitad de daño, este
+monje no sufre daño alguno si supera la salvación, y la mitad si la falla.
+Paso abundante (St): este monje es capaz de deslizarse mágicamente entre espacios una vez al día, como con el conjuro puerta dimensional, empleado por un lanzador de 7* nivel.
+Plenitud corporal (Sb): este monje puede sanar hasta 30 puntos de golpe
+de sus propias heridas al día, y puede dividir esta curación en varios usos. |
+¡Pertenencias: amuleto de armadura natural +1, brazaletes de armadura +3,.anillo de protección +1, kama +3, honda +2, guantes de destreza +2, cinturón de mon- |
+je, presea de sabiduría +2, poción de heroísmo.
+PNJ PALADÍN
+| Puntuaciones de característica iniciales: Fue 14, Des 8, Con 12, Int

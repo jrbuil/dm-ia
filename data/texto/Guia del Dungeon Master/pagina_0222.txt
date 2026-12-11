@@ -1,0 +1,103 @@
+TABLA 7-8: ESCUDOS ESPECÍFICOS
+Menor Intermedio Mayor Escudo específico... Precio de mercado
+01-30 01-20 =- Broquel de maderaoscura 205 po
+E específicos bs Lens
+«Los siguientes escudos específicos suelen estar preconstruidos con las
+cualidades exactas que se describen aquí.
+Broquel de maderaoscura: este escudo ligero de madera no mágico
+está hecho de maderaoscura y suelen elegirlo pícaros y magos. No tiene
+¿ningún honificador de mejora, pero-su material de construcción lo hace.,
+¿más ligero. que un escudo de madera normal. Pesa 2 1/2 lb. y no tiene pe-L
+nalizador de armadura.
+¡Sin aura (no es mágico). Precio 205 po. As l
+Escudo absorbente: este escudo pesado de acero +1 es de color negro |.
+mate y parece absorber la luz. Cada dos días y a una orden, podrá desintegrar el objeto que toque, del mismo modo que el conjuro, pero requiere
+un ataque de toque cuerpo a cuerpo.
+Transmutación fuerte. NL 17. Fabricar armas y armaduras mágicas, de-
+¡Escudo alado: este escudo circular pesado de madera tiene un boni-
+¡ficador +3.de mejora. Unas pequeñas alas con plumas rodean el escudo.
+¡Una vez al día y.a una orden, podrá volar (como. el conjuro) llevando al
+¿portador. El escudo puede llevar hasta 133 1b. y. moverse a.60' por asalto, o
+¡hasta 266 lb. moviéndose 40' por asalto.
+| Transmutación débil, NL 5. Fabricar armas y armaduras mágicas, volar.
++ Escudo de maderaoscura: este escudo pesado de madera. no mágico
+lestá hecho de maderaoscura. No tiene ningún bonificador.de mejora, pero su material de construcción lo hace más ligero que un escudo de madera.normal. Pesa 5 Ib. y no tiene penalizador de armadura.
+Sin aura (no es mágico). Precio 257 po. ES
+Escudo del lanzador de conjuros: este escudo ligero de madera+Liene |
+una pequeña cinta de cuero en la parte trasera donde el lanzador de conju- 1.
+ros puede inscribir un solo conjuro como en un rollo de pergamino. El con-¿
+juro así inscrito tiene sólo la mitad de los costes en materiales (ver página.
+287). El coste en puntos de experiencia y.en componentes es el mismo. La
+cinta no puede acomodar conjuros superiores al nivel 3;, y es reutilizable.
+Un escudo del lanzador de conjurosaleatorio tiene una probabilidad de un
+50% de tener un único conjuro de rollo.de pergamino intermedio inscrito en él. El conjuro es divino (01-80 en un d%).o.-arcano (81-100).
++—Este escudo tiene un 5% de probabilidad de fallo de conjuro arcano.
+¿Abjuración moderada. NL 6. Fabricar armas y armaduras mágicas, Inscri-
+¡bitrollo.de pergamino, el creador debe ser al menos de 6: nivel. Precio
+13.153. po (más el valor del conjuro en rollo de pergamino si hay alguno
+Escudo del león: este escudo pesado de acero +2 está construido para que
+se parezca a la cabeza de un león que ruge. Tres veces al día, como acción
+gratuita, puede ordenarse.a la cabeza del león que ataque (independientemente del portador del escudo), mordiendo con el ataque base del portador (incluyendo ataque múltiples,si el portador los tiene) e infligiendo
+2d6 puntos de daño. Este ataque se suma a cualquier otra posible acción
+que realice el portador. A ás
+Conjuración moderada. NL 10. Fabricar armas y nadas anágicas,
+¡convocar aliado natural 1V. Precio 9,170.po: Coste 4.670.po+360.PX.
+Escudo espinoso: este escudo pesado de acero +1 está cubierto de espinas, actúa como.un escudo.con púas normal. Al darle una orden, hasta
+tres veces por día, el portador del escudo hace que lance una de sus.espi- |
+¿nas. Una espina lanzada tiene un bonificador de mejora de +1, un incre- |
+mento de distancia de 120' e inflige 1d10 puntos de daño (19-20/X2). Las.
+espinas lanzadas se regeneran cada día. y!
+Bubión NL 6. Fabricar armas y armaduras mágicas, pro-4
+yectil mágico. Precio 5.580 po. Coste 2.740 po + 100 PX.
+Escudo pesado de mithril: este escudo pesado está hecho de mich. |
+til, y por ello es mucho más ligero que un escudo de acero normal. Tiene |
+¿una probabilidad de fallo de conjuro.arcano de un 5% y no tiene penali-
+_Lzador de armadura. Pesa 5. lb.
+¿Sin aura (no es mágico). Precio 257 po.
+ARMAS an ¿
+¿En lo que respecta a los objetos mágicos, las armas mágicas son el ele-/
+[mento esencial de todas las campañas; tienen un bonificador de mejora
+que yaría entre +1 y-+5. Los bonificadores se aplican tantoa las tiradas de
+ataque como a las de daño cuando se emplean en combate. Todas las armas mágicas son también armas de gran calidad, pero-su bonificador de /
+gran calidad al ataque no se apila con el A 4
+que ya tienen.
+¿Las armas se dividen en dos categorías básicas: de cuerpo a cuerpo y. de
+¿ataque a distancia. Algunas de las armas listadas como armas de cuerpo a:
+¿cuerpo (por ejemplo, las.dagas) pueden. ser.usadas también como armas.
+¿de ataque a distancia. En.ese caso, sus bonificadores de mejora se a a
+a cualquiera de los dos tipos. de ataque. j
+Además de sus bonificadores de mejora, las-armas pueden tener aptitu-.
+des especiales, como. la de flamear o.la de atacar por sí mismas. Las aptitu- |
+des especiales cuentan como bonificadores adicionales ala hora de determinar el precio de mercado del objeto, pero no modifican los bonificadores
+al ataque y al daño (salvo.cuando se indique). Lina sola/arma no puede tener .
+un bonificador modificado (bonificador de mejora-más cualquier otro bo-1
+¿nificador equivalente por aptitud especial) mayor de +10. Un arma con una
+aptitud especial debe tener, al menos, un bonificador de mejora de +1.
+Nivel de lanzador para armas: el nivel de lanzador para unarmacon
+una aptitud especial se da en la descripción del objeto. Paraun objeto que!
+sólo tenga bonificadores de mejora, el nivel del lanzador es 3 veces el del;
+bonificador de mejora. Siun objeto tiene a la vez un bonificador de me-,
+jora y una aptitud especial, debe cumplimentarse el mayor de los dos niveles de lanzador requeridos.
+Dados adicionales de daño: algunas armas mágicas jnfligen dados
+adicionales de daño. Al contrario que otros modificadores al daño,.los dados adicionales de daño no se multiplican cuando el atacante consigue
+un golpe crítico. Ya,
+Armas a distancia y munición: los. bonificadores de mejora de las
+armas de ataque a distancia no seapilan con los bonificadores de mejora
+de la munición. Sólo se aplica el mayor de los dos bonificadores.
+La munición que dispara un-armaa distancia con un bonificador de
+mejora. de +1 o superior.se consideran arma mágica en lo que se refiere
+ala reducción del daño. Por ejemplo, una piedra de honda que dispare
+una honda.+1se considera un arma mágica. De forma similar, la munición
+disparada por un arma a distancia con alineamiento (como un arco largo
++1 o una ballesta de gran calidad bajo el efecto de un conjuro de alinear
+arma) obtiene el alineamiento de ese arma a distancia (además de cualquier otro.que ya pudiera tener), Por ejemplo, una flecha sacrílega +1 disparada por un arco corto anárquico.+2 sería de alineamiento maligno y caótico ala vez (el primero por su propia.aptitud especial sacrílega, lo
+segundo debido al arco corto) [NAC: evidentemente, es posible que se combinen efectos de alineamiento de los dos ejes (bueno-neutral-maligno y legal-neutral-caótico), pero.no del mismo eje]...
+Munición mágica y rotura: cuando una flecha, un virote de ballesta
+o una bala de honda mágicos fallan su objetivo, hay una probabilidad de .
+un 50%. de que se rompan o se conviertan en inservibles. Una flecha, virote o bala mágicos que golpeen contra su objetivo quedan destruidos. |
+Generación de luz: un 30% de las armas mágicas irradian una luz!
+¿equivalente aun conjuro de luz (luz brillante en un radio de 20, luz difusa en un radio de 40”). Estas. armas que brillan son, obviamente, mágicas...
+Este tipo de armas no pueden ser ocultadas al ser blandidas, ni su luz pue- |
+¿de ser apagada. Algunas armas específicas de las detalladas más abajo, o
+¡siempre brillan o nunca lo hacen, según se defina en sus descripciones.
+Dureza y puntos de golpe: un atacante no puede dañar un arma mágica que posea un bonificador de mejora, a menos que su propia arma

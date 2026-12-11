@@ -1,0 +1,109 @@
+MINOTAURO, GRANCUERNO
+Ante vosotros se alza un minotauro alto y corpulento, de pelaje corto
+del color de la pizarra. Sus cuernos se extienden casi 5' desde su cabeza,
+pero casi os preocupa más el gigantesco martillo que empuña.
+MINOTAURO GRANCUERNO VD 7
+Humanoide monstruoso Grande (tierra) normalmente CM
+Inic -1; Sentidos olfato, sentido de la vibración 120”, visión en la
+oscuridad 60”; Avistar +8, Escuchar +8
+Idiomas gigante, infracomún
+CA 15, toque 8, desprevenido 15 (-1 tamaño, -1 Des, +7 natural)
+Vel 30' (6 casillas); atravesar la tierra
+Espacio 10'; Alcance 10'
+Opciones de ataque Ataque poderoso, Golpe demoledor
+Acciones especiales deformar la tierra
+Características Fue 24, Des 8, Con 20, Int 9, Sab 10, Car 10
+CE astucia natural
+Dotes Ataque natural mejorado (cornada), Ataque poderoso,
+Golpe demoledor”, Gran fortaleza, Rastrear
+Habilidades Avistar +8, Buscar +3, Escuchar +8, Intimidar +3,
+Supervivencia +3
+Avance por clase de personaje; Clase predilecta bárbaro; ver texto
+Posesiones gran martillo
+Atravesar la tierra (Ex): un minotauro grancuerno puede moverse
+a través de piedra y tierra, pero no metales, con tanta facilidad
+como un pez nada en el agua. Su excavación no deja túnel ni
+hoyos, ni crea ondulaciones en la superficie ni ningún otro
+signo de su avance.
+Deformar la tierra (Sb): como acción rápida, el grancuerno
+puede hacer que la tierra y la roca a su alrededor se deforme
+y agriete en una emanación de 60' de radio, duplicando los
+costes de movimiento por ella. La piedra natural, la piedra
+trabajada y las superficies de tierra son vulnerables a este
+efecto. La emanación no se mueve con el minotauro; cuando
+éste deje la zona, el suelo volverá a retomar su aspecto
+original. El minotauro grancuerno ignora los penalizadores al
+movimiento generados por su aptitud de deformar la tierra o
+la de otro de su especie.
+Astucia natural (Ex): los minotauros grancuerno son inmunes a
+los conjuros de laberinto, nunca se pierden y pueden rastrear
+a sus enemigos. Nunca se consideran desprevenidos.
+Habilidades: los minotauros grancuerno tienen un bonificador +4
+racial a sus pruebas de Avistar, Buscar y Escuchar.
+Un grancuerno es un poderoso pariente subterráneo de los minotauros normales. Estáimbuido con el poder de la tierra elemental,
+lo cual lo hace mucho más fuerte y le concede la capacidad de
+manipular tierra y piedra a su alrededor.
+ESTRATEGIAS Y TÁCTICAS
+Un minotauro grancuerno acecha bajo el suelo, emergiendo para
+atacar a sus presas por detrás. Prefiere empezar aislando a los
+miembros más débiles del grupo, ralentizando su huída y a los
+posibles refuerzos mediante su aptitud para deformar la tierra. La
+bestia usará su Golpe demoledor para alejar de ella alos guerreros
+más competentes, y después renovar sus ataques contra su objetivo
+original. El grancuerno usará su gran martillo para rematar a su
+objetivo, atacando con ferocidad y empleando Ataque poderoso
+tanto como pueda.
+ENCUENTROS DE EJEMPLO
+Los minotauros grancuerno suelen ser hallados en sus guaridas,
+o liderando a otros minotauros en el subsuelo.
+Individuo (NE 7): un minotauro grancuerno solitario ha
+creado un laberinto cerca de territorio duergar, con la esperanza
+de capturar y devorara tantos enanos grises como pueda. Emboscará a cualquier humanoide que pase cerca.
+Pareja (NE 9): unida hace poco, esta pareja luchará en equipo.
+La hembra iniciará el ataque. En cuanto se haya trabado en combate, el macho emergerá del suelo para coger a algún enemigo
+desprevenido y flanqueado.
+Templarios (NE 11): cuatro minotauros grancuerno se han
+puesto al servicio de un templo consagrado al aspecto de tierra
+del Ojo elemental arcano (consulta la página 22). Patrullan la zona
+cercana al santuario, expulsando a los intrusos. Los minotauros
+emplearán tácticas de guerrilla para minar poco a poco la fuerza
+de sus enemigos. Si la lucha se vuelve en su contra, huirán o se
+ocultarán en la roca; los heridos regresarán al templo para alertar
+asus ocupantes y vengar a sus camaradas caídos.
+ECOLOGÍA
+Los minotauros grancuerno se alzaron en las insondables profundidades de los reinos subterráneos, como prole de la raza
+minotaura. Grandes pozos de energía elemental terrestre deformaron y mutaron a varias tribus de minotauros, dando vida a los
+temibles seres que ahora vagan por los laberintos y pasadizos del
+subsuelo.
+Los minotauros grancuerno cazan para comer, y podrán devorar casi cualquier cosa que maten. No obstante, por encima de
+cualquier otro manjar, les encanta el sabor de la carne fresca de
+criaturas inteligentes. Las presas humanoides son sus favoritas.
+Una vez cada varios años, los minotauros grancuerno se embarcan
+en grandes migraciones. Los eruditos creen que los minotauros
+siguen los flujos y reflujos de las corrientes de energía elemental
+terrestre.
+Entorno: los grancuerno viven bajo tierra y rara vez salen a la
+superficie. Se apoderarán de territorios ya colonizados por otros
+habitantes del subsuelo siempre que les sea posible, adaptándo-
+CONOCIMIENTO SOBRE LOS MINOTAUROS
+GRANCUERNO
+Los personajes con rangos en Saber (Naturaleza) pueden aprender
+más cosas sobre los minotauros grancuerno. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+Saber (Naturaleza)
+CD Resultado
+17 Esta criatura es un minotauro grancuerno, un
+humanoide monstruoso que vive bajo tierra y está
+imbuido por la tierra elemental. Este resultado revela
+todos sus rasgos de humanoide monstruoso y el
+subtipo de tierra.
+22 Los minotauros grancuerno tienen una piel dura y
+rocosa. Emplean sus grandes cuernos para empalar a
+sus rivales.
+27 Estas criaturas pueden ocultarse en la roca,
+emergiendo de golpe para matar a cualquiera que se
+adentre en sus territorios de caza.
+32 Los minotauros grancuerno pueden modificar la roca,
+dificultando el movimiento a su alrededor. Son
+especialistas en aislar a un enemigo de sus aliados.

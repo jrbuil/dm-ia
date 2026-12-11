@@ -1,0 +1,112 @@
+VD. Marjal cálido 20 Dragón negro sierpe
+1/2 Estirge 22 Dragón negro gran siel
+2 Cocodrilo (animal)
+2 Lagarto electrizante VD Montañas cálidas
+3 Cría de dragón negro 4 Cría de dragón rojo
+4 Cocodrilo gigante (animal) 5 Dragón rojo muy jover
+4 Dragón negro muy joven ¿ 7 Dragón rojo joven
+5 Dragón negro joven ) 8 Esqueleto, dragón rojo
+5  Mantícora J ¿9 Roc
+1-6  Pirohidra de cinco cabezas 1 110. Dragón rojo juvenil
+|_7__Dragón negro juvenil SE 10. Gigante del fuego
+| 7. Pirohidra de seis cabezas l ¿13 Dragón rojo joven adul
+1.8 Pirohidra de siete cabezas | 113 Gigante de la torment:
+9 Dragón negro joven adulto 15 Dragón rojo adulto
+9  Pirohidra de ocho cabezas 18 Dragón rojo adulto ma
+10 Pirohidra de nueve cabezas q 20 Dragón rojo viejo
+10  Rakshasa : 21. Dragón rojo muy viejo
+11 Dragón negro adulto 23 Dragón rojo venerable
+11 Pirohidra de diez cabezas ! 24 Dragón rojo sierpe
+12  Pirohidra de:once cabezas 26 Dragón rojo gran sierp
+13  Pirohidra de doce cabezas /
+14 Dragón negro adulto maduro | JVD Llanuras cálidas
+16 Dragón negro viejo j A 1/3 Escarabajo de fuego gi
+18 Dragón negro muy viejo L 11/2_Mandril (animal)
+19 Dragón negro venerable E y 41/2 Mediano
+| Para crear una tabla de encuentros al aire libre, decide primero cuál
+[quieres que sea el NE medio. Después mira la lista correspondiente, eli-...
+| giendo monstruos cuyo VD esté en el intervalo que va desde el NE -6 has-
+Lra el NE +2 (NAC: o sea, para un NE 10, escógelos entre VD 4 y VD 12), Añade a
+| tus elecciones unas cuantas de otras fuentes, como. las siguientes.
+¡+ La lista de Cualquier entorno al aire libre, a criaturas de to-
+L+  Laslistas de otros climas (añadiendo unos cuantos monstruos de bosque cálido, por ejemplo).
+» Algunos PNJs apropiados para el área (enanos bárbaros es en 0 las. montañas, tal vez, o.elfos druidas en el bosque). 0 !
+«Ahora construye tu tabla de encuentros línea a línea. Procura que. ¡ue haya va
+ríedad de NE en la tabla. Igual que no diseñarías un dungeon donde todas |
+las habitaciones tuvieran exactamente NE 7, tampoco deberías crearunatabla de encuentros al aire libre donde todos los apartados fueran de NE7..¿
+Si el VD de un monstruo es mayor, igual, o 1 punto menor que tu NE
+elegido, puede aparecer en la tabla como un monstruo solitario. Si tu NE
+elegido es 8, puedes poner un apartado que ponga sólo 'ent' porque los
+ents tienen VD 8,
+Para monstruos que tengan un , VD. significativamente inferiora tu NE
+elegido, querrás que el encuentro presente más de una de estas criaturas.
+¿La tabla 3-1 (pág. 49) te indica cuántos monstruos necesitas para un en-
+| cuentro con un NE determinado. Convierte ese número a un intervalo
+¡de dados. apropiado para la tabla de encuentros. Por ejemplo, si sabes que
+| quieres un encuentro con cinco gárgolas (individualmente de VD 4) para hacer un encuentro de NE 8, añadirás un apartado de “2d4 gárgolas” en
+la tabla de encuentros, porque tirar 2d4 tiene un resultado medio de 5.
+Los apartados de organización de las criaturas en el Manual de monstruos pueden serte de gran ayuda. Te dicen qué posibilidades hay de que el monstruo se
+junte con otros de su clase; los alip son casi siempre solitarios, por ejemplo, por
+lo que no querrás una entrada de “2d6 alips” en tu tabla de encuentros. Los apartados de organización también indican combinaciones de monstruos que forman un encuentro eficaz. Los ettin suelen tener osos pardos como mascotás, por
+¿lo que un encuentro de “1 ettin y 1d2.osos pardos” podría ser apropiado,
+_ Una vez tengas preparados todos los apartados de tu tabla de encuen- /
+tros, sólo necesitas asignarles porcentajes. Puedes ajustar rigurosamente
+¿los porcentajes para asegurarte de que la tabla de encuentro presenta un 4
+¿NE medio exactamente igual a tu NE elegido, pero en realidad no es ne- | j
+| cesario. Simplemente asigna las mayores posibilidades a las líneas que se- )
+pas que generan encuentros cercanos a tu NE elegido, o asigna menores| /
+posibilidades alas que tengan un NE significativamente mayor o menor.|
+1 1 Gnoll
+pe | 1 Mula (animal)
+2. Guepardo. (animal)
+3  Ankheg
+3__León (animal) —
+¿4 Rinoceronte (animal) )
+¡EA IA al
+joven adulto 5 Cría de dragón de oro l
+7_—Dragón de oro muy joven.
+7 7 Elefante (animal) a
+3. Tiranosaurio (dinosaurio) e
+to. 9 Dragón de oro joven
+11 Dragón de oro juvenil 2.
+14 Dragón de oro joven adulto
+duro 16.._Dragón de oro adulto
+19 Dragón de oro adulto maduro
+21 Dragón de oro viejo
+22 Dragón de oro muy viejo
+24 Dragón de oro venerable a
+e 25 Dragón de oro sierpe
+27 Dragón de oro gran sierpe
+gante A
+s ciudades suelen ser lugares en los que los personajes descansan entre una!
+aventura y otra, pero las zonas urbanas tienen muchos de los elementos que.
+hacen emocionante una aventura: persecuciones a través de calles serpenteantes, duelos en la plaza, e intrigas durante el banquete del rey. La
+adoquín” de una metrópolis puede ser tan peligrosa como un dungeon.,
+A primera vista, una ciudad es muy similar a un dungeon, pues tiene
+paredes, puertas, habitaciones y pasillos. Sin embargo, las aventuras que,
+transcurren en las ciudades tienen dos diferencias importantes con.respecto a sus equivalentes en los dungeons: los personajes tienen acceso a
+más recursos, y deben lidiar con los representantes de la ley.
+Acceso a recursos: puede haberun templo amigo provisto de sanadoresa
+la vuelta de la esquina, y un rollo. de pergamino de localizar objeto puede conseguirse con sólo bajar a una tienda. A diferencia de los dungeons y del terreno
+al aire libre, en una ciudad los personajes pueden comprar y vender equipo rápidamente. Una gran ciudad o.una metrópolis probablemente tenga PNJs de
+alto nivel y expertos en oscuros campos de conocimiento que puedan proporcionar ayuda y descifrar pistas, y cuando a los PJs les hayan molido a palos
+podrán retirarse a la comodidad de una habitación en una posada.
+La libertad de retirada y el pronto acceso al mercado implican que los
+jugadores tienen mayor grado de control sobre el ritmo de una aventura
+urbana. Pueden obtener curación y reponer sus recursos tras cada encuentro, silo desean, razón por la cual tienes más libertad para usar contra,
+ellos encuentros de mayor nivel de la que tendrías en un entorno diferen-:
+te. En una ciudad, puedes preparar desafíos con uno o dos NE mayores
+quelos habituales en un dungeon y, oportunamente, las ciudades están repletas de PNJs.de alto nivel que proporcionan tales desafíos.
+Representantes de la ley: la otra diferencia clave entre las aventuras en
+una ciudad y la exploración de un dungeon es que éste es, casi por defini-.
+ción, un lugar donde la única ley que rige es la de la jungla: matar o- morir...
+Una ciudad, sin embargo, está protegida por un código de leyes, muchasde,
+las cuales están diseñadas explícitamente para impedir el tipo
+tamiento en el que los aventureros suelen o
+Incluso.así, la mayoría de las leyes de las ciudades consideran alo
+monstruos como una amenaza para la estabilidad de la que depen i
+dad, y las prohibiciones acerca del asesinato rara vez.se aplican a monstruos.
+como aberraciones y ajenos. La mayoría de los humanoides malignos, sin |
+embargo, suelen estar protegidos por las mismas leyes que protegen a los
+ciudadanos. Tener alineamiento maligno no es un crimen (excepto tal vez
+en algunas ciudades de gobierno totalmente teocrática, y que disponen de

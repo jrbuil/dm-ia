@@ -1,0 +1,109 @@
+Ajeno Pequeño (caótico, extraplanario, incorporal)
+Iniciativa: +8
+Velocidad: Vl 40' (perfecto) (8 casillas)
+CA: 19 (Destreza +4, desvío +4, tamaño +1), toque 19,
+desprevenido 15
+Ataque base/Presa: +8/-
+Ataque: —
+Ataque completo: —
+Frente/Alcance: 5/5
+Ataques especiales: campanas
+fúnebres, controlar la furia
+Cualidades especiales:
+inmunidad a la magia,
+invisibilidad natural,
+rasgos de ajeno, rasgos
+incorporales, RD
+15/legal, visión en
+la oscuridad 60, vista
+ciega 60'
+Tiros de salvación: Fort +9,
+Características: Fue -, Des 19,
+Habilidades: Avistar +15, Buscar
++11, Concentración +14, Esconderse +19, Escuchar +15,
+Intimidar +15, Averiguar intenciones +15, Supervivencia +15
+(seguir rastros +17)
+Dotes: Apresurar aptitud sortílega (campanas fúnebres),
+Iniciativa mejorada, Soltura con una habilidad (controlar la
+furia)
+Entorno: plano de Energía negativa
+Organización: solitario
+Valor de desafío: 8
+Tesoro: no
+Alineamiento: siempre caótico neutral
+Avance: 9-24 DG (Pequeño)
+Ajuste de nivel: —
+Trilokh
+No hay nada que ver aquí.
+Un trílokh es un parásito del plano de Energía negativa. Causa
+discordia e imprudencia en las criaturas que le rodean y sobrevive alimentándose de la esencia moribunda de aquellos que
+caen en medio del caos que provoca. Siempre están cerca de una
+criatura violenta hasta que la criatura es destruida y entonces
+siguen a quien la haya destruido.
+Un trílokh es invisible de manera natural. Incluso si su presencia es detectada, los conjuros como ver lo invisible revelan solamente una pulsación de energía amorfa. Se requiere un conjuro
+de visión verdadera o una adivinación igual de poderosa para ver la
+verdadera forma de un trílokh; un extraño cruce entre un hongo
+con alas, un crinoideo (NAT: los crinoideos o comátulas son primos
+de las estrellas de mar y de los lirios de mar, y reciben este nombre por
+su apariencia externa, con largos y delgados brazos llenos de pelos finos)
+y un crustáceo. Un trílokh totalmente extendido puede medir
+unos 3' de largo, con una envergadura real similar. Los trílokh
+no pesan. L
+Los trílokh no pueden hablar, pero entienden todos los idiomas hablados.
+COMBATE
+Un trílokh no puede luchar por si mismo, debido a que no posee
+ataques. Controla la furia de cada criatura a la que pueda afectar,
+al igual que previene el lanzamiento de conjuros. Cuando las
+criaturas llegan a puntos de golpe negativos, utiliza su aptitud de
+campanas fúnebres para alimentarse de la muerte prematura. Si es
+dañado, un trílokh se desvanece en un muro cercano.
+Las armas naturales de un trílokh, así como cualquier
+arma que esgrima, se consideran de alineamiento
+caótico a efectos de superarla RD. *
+Controlar la furia (St):
+un tríilokh puede inspirar
+furia (como el conjuro
+furia, pero se permite un
+TS de Voluntad CD 18 para
+anular el efecto) a voluntad
+sobre todas las criaturas vivas que
+se encuentren a menos de 180”. Cada
+criatura gana un bonificador de moral
++4 a la Fuerza y Constitución, un bonificador de moral +2 a las salvaciones
+de Voluntad y una penalización -4 a la
+CA. Por lo demás, este efecto es idéntico a
+la aptitud de furia del bárbaro, excepto en que
+los sujetos no están fatigados al final de la furia. Si
+una criatura tiene la actitud de furia y cuando está en furia
+sus bonificadores son mayores que los proporcionados aquí, puede
+elegir sus otros bonificadores. La CD de la salvación se basa en el
+Carisma. Esta es un efecto de compulsión enajenador.
+Una criatura afectada puede terminar con su furia realizando un
+TS de Voluntad CD 19. El trílokh puede terminar el estado de furia
+sobre cualquier número de criaturas antes de tiempo, sin afectar a
+otras criaturas furiosas. También puede terminar con la furia causada por cualquier otro efecto, como la actitud de furia del bárbaro y
+en este caso, el bárbaro quedaría fatigado. Un trílokh siempre acaba
+con el estado de furia de una criatura que haya perdido más de sus
+puntos de golpe normales y se encuentre en los puntos de golpe
+adicionales otorgados por la furia; de esta manera mata a la criatura.
+Este efecto dura mientras el trílokh se concentre, más 1 asalto
+por DG de la criatura.
+Campanas fúnebres (St): un trílokh puede crear a voluntad,
+como una acción apresurada, un efecto similar al de campanas
+fúnebres sobre todas las criaturas que se encuentren a menos
+de 180. Cualquier criatura viva dentro del área que tenga 1
+puntos de golpe o menos, debe realizar un TS de Fortaleza CD
+16 o morirá. El trílokh no gana puntos de golpe ni ningún otro
+beneficio con las campanas fúnebres.
+Inmunidad a la magia (Ex): un trílokh es inmune a la
+mayoría de los conjuros o aptitudes sortílegas que permitan RC,
+excepto los siguientes: detectar magia y reloj de la muerte muestran
+su ubicación. Custodia contra la muerte protege a una criatura
+contra las aptitudes del trílokh controlar la furia y campanas fúnebres. Palabra sagrada y destierro devuelven al trílokh a su plano
+natal. Se considera un muerto viviente a efectos de ser afectado
+por conjuros de curar y niveles negativos y positivos.
+Invisibilidad natural (Sb): esta actitud es inherente y no
+está sujeta al conjuro purgar invisibilidad.
+OS TRÍLOKH EN EBERRON
+En el escenario de campaña de Eserron, los trílokh son nativos
+del plano de Mabar, la Noche interminable.

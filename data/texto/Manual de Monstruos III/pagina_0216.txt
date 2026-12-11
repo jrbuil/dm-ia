@@ -1,0 +1,100 @@
+Una criatura regeneradora que caiga inconsciente a consecuencia
+del daño no letal sufrido podrá ser despachada por medio de un
+golpe de gracia (consulta el Manual del jugador al respecto). Este
+ataque no puede pertenecer a ningún tipo que pase a ser automáticamente daño no letal.
+Las formas de ataque que no inflijan daño haciendo perder
+puntos de golpe (por ejemplo, la mayoría de los venenos) ignoran la
+regeneración. Esta aptitud tampoco sirve para recuperar los puntos
+perdidos a causa de la inanición, la sed o la asfixia.
+Las criaturas regeneradoras pueden recuperar porciones perdidas
+de su cuerpo y pueden reengancharse extremidades y fragmentos
+corporales; los detalles al respecto se indicarán en la ficha de la criatura. Los fragmentos cercenados que no se reenganchen se pudrirán
+y morirán de forma natural.
+Una criatura debe tener una puntuación de Constitución para
+poseer la actitud de Regeneración.
+Resistencia a conjuros [RC] (Ex): una criatura con RC puede
+evitar los efectos de los conjuros y aptitudes sortílegas que la afecten
+de una manera directa. Para determinar si un conjuro o aptitud sortílega funciona, el lanzador de conjuros debe realizar una prueba de
+nivel de lanzador (1420 + nivel de lanzador). Si el resultado es igual
+o superior al valor de RC de la criatura, el sortilegio funcionará con
+normalidad, aunque la criatura seguida teniendo derecho a un TS.
+Resistencia a la energía [RE] (Ex): una criatura con esta cualidad especial ignora parte del daño del tipo indicado cada vez que
+se le inflige daño de esa clase (normalmente por ácido, frío, fuego o
+electricidad). La ficha indica el tipo y la cantidad de daño ignorado.
+Por ejemplo, un cuchillo brujo tiene RE 5 (fuego), por lo que ignora
+los primeros 5 puntos de daño por fuego infligidos cada vez que sea
+alcanzado por un ataque que inflija daño por fuego.
+Resistencia a la expulsión (Ex): una criatura que posea esta
+aptitud especial (por regla general, un muerto viviente) es más difícil de afectar por clérigos y paladines (consulta al respecto Expulsar
+o reprender muertos vivientes, en el Manual del jugador). A la hora
+de resolver un intento de expulsar, reprender, comandar o reforzar
+muertos vivientes, añade el bonificadorindicado al total de DG de la
+criatura. Por ejemplo, un aullador mortal tiene 18 DG y resistencia
+a la expulsión +4. Los intentos de expulsar, reprender, comandar o
+potenciar a un aullador mortal se realizan como si tuviera 22 DG,
+aunque seguirá siendo una criatura de 18 DG para cualquier otro
+propósito.
+Sentido ciego (Ex): mediante la utilización de otros sentidos
+que no sean la vista, tales como un olfato u oído agudo, la criatura
+con sentido ciego puede detectar cosas que no puede ver. Habitualmente, quien la posea no necesita realizar pruebas de Avistar o Escuchar para localizar con precisión a una criatura dentro del alcance de
+su aptitud de sentido ciego. Cualquier oponente que la criatura no
+pueda ver todavía tiene ocultación total contra la criatura con sentido ciego, y la criatura aún y así tiene la posibilidad normal de fallo
+cuando ataque a enemigos que tengan esa ocultación. La visibilidad
+todavía afecta al movimiento de las criaturas con sentido ciego. Una
+criatura con sentido ciego a pesar de eso no recibe su bonificador de
+Destreza a la CA contra ataques que no pueda ver.
+Sentido de la vibración (Ex): una criatura con sentido de la
+vibración es sensible a las vibraciones del suelo y puede localizar de
+forma automática la situación de cualquier cosa que esté en contacto
+con el suelo. Las criaturas acuáticas que posean sentido la vibración
+también podrán detectar la localización de las criaturas que se
+muevan por el agua. El alcance de esta aptitud de estará especificado
+en el texto descriptivo de la criatura.
+Subtipo acuático: estas criaturas siempre poseen una velocidad
+natatoria y pueden moverse en el agua sin realizar pruebas de Nadar.
+Una criatura de este subtipo puede respirar bajo el agua. No puede
+respirar aire salvo que posea la cualidad de anfibio.
+Subtipo agua: habitualmente este subtipo es utilizado por ajenos
+elementales con una conexión con el plano Elemental del agua. Las
+criaturas con el subtipo 'agua' siempre poseen una velocidad natatoria y pueden moverse en el agua sin realizar pruebas de Nadar. Una
+criatura de este subtipo puede respirar bajo el agua y por lo general
+también puede respirar aire.
+Subtipo agrandado: una criatura recibe este subtipo en cualquier momento en que suceda alguna cosa que cambia su tamaño
+original. Algunas criaturas (aquellas con una plantilla heredada)
+han nacido con este subtipo, otros lo tienen cuando reciben una
+plantilla adquirida. El subtipo “agrandado' siempre va emparejado
+con el tipo original de la criatura. Por ejemplo, el cuervo familiar
+de un hechicero es una bestia mágica (animal agrandado). Por regla
+general, una criatura con el subtipo “agrandado' posee los rasgos del
+subtipo actual, pero los aspectos de su tipo original. Por ejemplo, el
+cuervo familiar de un hechicero posee los aspectos de un animal y
+los rasgos de una bestia mágica.
+Subtipo aire: habitualmente este subtipo es utilizado por ajenos
+y elementales con una conexión con el plano Elemental del aire. Las
+criaturas del subtipo “aire” siempre tienen una velocidad de vuelo y
+pobre la general poseen maniobrabilidad perfecta (consulta la sección de Modalidades de movimiento' el este mismo glosario).
+Subtipo bueno: por lo general este subtipo se aplica solamente
+a los ajenos originarios de los planos Exteriores de alineamiento
+bueno. La mayoría de las criaturas que tienen este subtipo también
+tienen alineamientos buenos; sin embargo, si su alineamiento
+cambiase a pesar de todo mantendrían el subtipo. Cualquier efecto
+que dependa del alineamiento afecta a una criatura de este subtipo
+como si fuese de alineamiento bueno, sin que importe el alineamiento que tenga verdaderamente. La criatura también sufrirá
+los efectos conforme a su alineamiento verdadero. Una criatura
+con el subtipo 'bueno' supera la RD como si sus armas naturales y
+cualquier arma que utilice tuvieran alineamiento bueno (consulta
+Reducción al daño”, anteriormente).
+Subtipo cambiaformas: un cambiaformas posee la aptitud
+sobrenatural de asumir una o más formas alternativas. Gran cantidad de efectos mágicos permiten alguna clase de cambio de forma,
+y no toda criatura que puede cambiar de forma posee el subtipo
+“cambiaformas..
+Rasgos: un cambiaformas posee los rasgos siguientes (salvo que se
+indique lo contrario en la ficha de la criatura).
+— Competencia con sus armas naturales, con todas las armas
+sencillas, así como con cualquier arma que se mencione su ficha.
+— Competencia con cualquier tipo de armadura (ligera, intermedia o pesada) que se describa que lleve, así como todos los tipos más
+ligeros. Los cambiaformas que no se indique que lleven armadura
+no son competentes con ninguna de ellas. Si son competentes con
+cualquier tipo de armadura también lo son con escudos.
+Subtipo caótico: por regla general es un subtipo que solamente se
+aplica a los ajenos originarios de los planos Exteriores de alineamiento

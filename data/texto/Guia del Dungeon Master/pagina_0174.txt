@@ -1,0 +1,82 @@
+PUNTUACIONES DE INTELIGENCIA DE LOS. Pis. MONSTRUO
+Tirada Puntuación de Inteligencia del monstruo———
+AAA AL 3 3 Lo PE |
+PUNTUACIONES DE CARACTERÍSTICA DE LOS P]S MONSTRUO
+Tirada — Punt, de caract. del monstruo (Fue, Des, Con, Sab, Car) —
+nivel para consultar la tabla 3-2. Por ejemplo, imagina que un monstruo +
+con 1 DG y un ajuste de nivel de +1 tiene dos niveles de pícaro. Su NEP
+es 4 (2 niveles de clase + 1 DG + ajuste de nivel de +1). Para alcanzar otro
+nivel de clase necesitará un total de 10.000 PX.
+Un monstruo con más de un DG, ajuste de nivel y que cuente con niveles de clase, sumará sus DG, sus niveles de clase y.el ajuste de nivel para consultar la tabla 3-2. Por ejemplo, un osgo tiene tres DG y un ajuste
+¡de nivel de +1. Después de añadir un nivel de pícaro, su NEP será de 5. Paira ganar su segundo nivel de pícaro necesitará un total de 15.000 PX.
+Interpretar PJs monstruo: muchas de las criaturas del Manual de mons-
+¿truos son malignas. Estas criaturas no solamente van a tener dificultades en
+escenarios corrientes, como las ciudades humanas, sino que además es posible que no quieras. PJs malignos en tu campaña. Sin embargo, es muy fácil
+justificar que un monstruo de naturaleza maligna sea de alineamiento neutral, o incluso bueno. Mira si alguna de las siguientes opciones de trasfondo
+resulta atractiva para tu jugador y concuerda con su concepto de personaje.
++ Criado por humanos, elfos,.enanos u otra raza.no.maligna,
++ Rescatado de un destino horrible por criaturas de alineamiento bueno.
++ Se arrepintió él mismo. E , Ca
+* Desilusionado de lo maligno. Ñ _ 7
+¡ Huyendo de criaturas malignas. A
+¡Alterado mágicamente.o bajo un conjuro de geas.
+) —Muchos PNJs suponen que los monstruos son malignas ¿nifeners
+¡dientemente del alineamiento del personaje. Dentro de una ciudad hu-
+¿mana o una villa élfica, un trasgo o troll serán temidos, aborrecidos o, en
+el mejor de los casos, desconfiarán de ellos. Decide tú mismo cuánto de- |
+seas enfatizar la dificultad de jugar con un monstruo en áreas civilizadas..,
+El jugador debe simplemente decidir cómo de bestial o de sofisticado.,
+quiere interpretar a su personaje monstruo y con qué fidelidad se ajusta- |
+rá el jugador al arquetipo del monstruo. Puede que te pida consejo, así 1
+que estate preparado para resolver estos problemas. ¿Quieres que el PJ:
+¿minotauro esté aterrorizando felizmente a los más pequeños que él o que
+¡esté esforzándose por integrarse entre los humanos?
+Recuerda que lo que es bueno para los PJs es bueno para los PNJs. Los
+PN]Js monstruos pueden tener también clases, puntuaciones de característica excepcionales y. puntos de golpe al máximo en el primer DG...
+Creación de nuevas razas
+Aunque las criaturas del Manual de monstruos son interesantes como opciones raciales de los PJs, no es realmente para lo que fueron hechas. Muchas fueron creadas para ser oponentes de los.PJs (razón por la cual son ;
+monstruos). Así pues, algunos DMs desearán crear nuevas razas.cuya finalidad principal será proporcionar a los jugadores nuevas opciones.
+, —Crear nuevas razas es difícil. Como norma. general, usa las razas del
+¿Manual del jugador como ejemplos y guías. Cuando tengas alguna duda,
+¿haz la nueva raza similar a las que se encuentran allí. Los monstruos del ,
+¿Manual de monstruos no fueron creados para ser razas de P] y no deberían
+usarse como modelos para otra cosa que no sean monstruos o PNJs. Si de- ;
+seas crear una raza felina con una alta Destreza, fíjate.en los elfos.como..
+ejemplo. Ganan un bonificador + 2.2 la Destreza y. sufren un penalizador
+de -2 a la Constitución. Por tener un gran beneficio, como disponer de
+una Destreza elevada, esa raza felina debería tener también una penalización considerable. Este detalle es importante: no todas las puntuaciones
+de característica son igual de importantes. Pena” j
+Por ejemplo, el semiorco tiene penalizadores.tanto.en Inteligencia como.
+en Carisma, pero solamente recibe un bonificador de Fuerza. Esto es porque
+ni un penalizador de Inteligencia, ni uno de Carisma son por sí mismos.
+equiparables a lo que supone un bonificador de Fuerza. Retomando el ejem ;
+plo de la raza felina: la Destreza es también una característica muy impor:
+tante, por lo que un bonificador de Destreza no se puede equilibrar con sólo...
+un penalizador de Carisma (es necesario añadir alguna otra desventaja).
+En general, la tabla siguiente muestra los penalizadores apropiados. para equilibrar los bonificadores. Algunas veces el emparejamiento de bonificadores/penalizadores no funciona en ambos sentidos. Por ejemplo,
+un bonificador en Fuerza es aproximadamente equiparable a un penalizador en Constitución, pero un bonificador a Constitución no lo es a un
+penalizador en Fuerza.
+EQUIVALENCIAS ENTRE PUNTUACIONES DE CARACTERÍSTICA
+Característica con bonificador___ Característica(s) con penalizador
+Fuerza Destreza, o Constitución, o Inteligencia y
+Carisma, o Inteligencia y Sabiduría, o
+Sabiduría y Carisma
+Destreza Fuerza, o Constitución, o Inteligencia y
+Carisma,-o Inteligencia y Sabiduría, o
+Sabiduría y Carisma
+Constitución Destreza, o Inteligencia, o Sabiduría, o
+Carisma
+Inteligencia Sabiduría, o Carisma
+Sabiduría Inteligencia, o Carisma
+Carisma Inteligencia, o Sabiduría
+Por supuesto, no hay realmente nada malo en penalizar una característica que sea más importante que aquella en la que se recibe la bonificación. .
+Podrías crear una frágil raza de amables y bellas criaturas con un +2a.Ca-..
+risma y.un—=2 ala Fuerza, pero sé consciente de que algunos jugadores no ;
+querrán jugar con esa raza. Otros a lo mejor sí, así que a tujuicio queda. |
+¡Consulta Manejo de PJs no equilibrados' (página 13), para ver algunos.
+consejos.sobre.lo.que puedes hacer si piensas que al introducir algo. en tu!
+partida (en este caso una nueva raza) has cometido un error. porque es de-
+¡masiado poderosa.o bien por no serlo suficiente.
+¡ Básicamente, las mismas pautas que debes considerar cuando se crean
+¡subrazas.o.se emplean monstruos. como razas se aplican a la creación de
+nueyas. razas. Ten cuidado con las aptitudes especiales, particularmente

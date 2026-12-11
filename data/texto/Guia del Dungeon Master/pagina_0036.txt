@@ -1,0 +1,100 @@
+El jugador podría enterarse de demasiado: el uso. estratégico de
+un conjuro de adivinación podría poner demasiada información en
+manos de los jugadores, echando a perder un misterio o revelando demasiado pronto una sorpresa. La forma de evitar estos problemas es tener siempre en mente las capacidades de los personajes al diseñar las,
+aventuras. No olvides que el clérigo puede ser capaz de usar su conju-;-
+¡ro de comunión a fin de descubrir la identidad del asesino del rey. Si,
+¡bien no deberías permitir que un jugador obtenga más información. |
+¡que la que quieres que tenga, tampoco deberías escatimarle los efectos.
+¡del conjuro al jugador en favor del argumento. Recuerda también que |.
+¡algunos conjuros como detectar.el mal. y discernir mentiras pueden pro-.
+¡teger de las adivinaciones, pero ésta no es la cuestión. No diseñes si-
+¡tuaciones que conviertan en algo inútil las. adivinaciones del personaje; diseña situaciones que las tengan en cuenta. Supongamos que el
+clérigo descubre la identidad del asesino del rey. Bueno, está bien, porque la aventura no sólo trata de su identificación sino también de su
+¡captura, y es especialmente importante detenerlo antes de que mate
+también a la reina
+En resumen, debes controlar la información, pero nunca ailal
+¡al jugador que se la ha ganado. J
+Improvisar respuestas: lo que suele suceder es que no sabes si un |
+personaje va a usar un conjuro de adivinación hasta que lo ha lanzado,
+por lo tanto a menudo te verás obligado a improvisar respuestas.
+Una de las soluciones a este problema es obvia: para responder a una
+pregunta de qué es lo que hay al final de la escalera oscura debes saber
+lo que hay allí, Es probable que ya sepas lo que hay,.o el jugador no se
+¡hubiera planteado hacer el esfuerzo de emplear la adivinación. Si no lo
+Isupieras, deberás pensar algo deprisa.
+1 Más difícil es encontrar la forma de dar la información. Por ejemplo,
+¡la descripción del conjuro de adivinación dice: “El consejo puede ser tan
+¡simple como una frase corta o tan elaborado.como una rima críptica o
+¡un presagio”, Las rimas crípticas no son fáciles de crear en medio de una
+¿partida. Un truco es crear una rima antes del juego que sirva para casi
+ltodo, como por ejemplo: “Si A es la semilla que plantaste, cuando coseches B sabrás lo que vale”, donde A es una acción y B el resultado. O “Si
+en el destino con A te cruzares, sólo al final B hallares”, donde A.es un
+lugar y Bun resultado o consecuencia como “peligro” o “tesoro”
+CREACIÓN DE NUEVOS CONJUROS _
+Introducir en tu juego un conjuro mal concebido hace más dañoal aljuego.!.
+que entregar un objeto mágico que desequilibre. Un objeto mágico pue- 4.
+de ser robado, destruido, vendido o arrebatado por otros medios. Pero |
+una vez que un jugador aprende un conjuro, ya a querer seguir usándolo.
+Al crear un conjuro nueyo, usa los existentes como referencia y, sobre todo, usa. el sentido común, Crear un conjuro es, en realidad, muy
+sencillo; lo que. cuesta más es asignarle un nivel. Si el “mejor” conjuro
+de segundo nivel es invisibilidad y el “mejor” de primero es hechizar per-
+VARIANTE: TS CON CARACTERÍSTICAS DISTINTAS
+Para resolver situaciones poco usuales, puedes cambiar la puntuación de característica que modifica una salvación, de la misma forma que lo puedes hacer con
+una habilidad (consulta la barra lateral de la página 33). Esto es meramente una
+variante porque no todos los DM desean llegar a este nivel de complicación.
+Las salvaciones de Fortaleza contra ataques mentales (como asesino fantasmal) podrían estar basadas en la Sabiduría: un cruce entre una salvación de
+Fortaleza y una de Voluntad. Aplica el bonificador que el personaje tenga por
+Fortaleza según su clase y nivel, y añade entonces el modificador que correspondería a una salvación de Voluntad en lugar del de Constitución.
+El DM puede permitir a un personaje que realice un conjuro apresurado de
+puerta dimensional como respuesta a caer en una trampa de foso. Reaccionar
+con velocidad ante una trampa requiere una salvación de Reflejos, pero en este
+caso el DM podría pedir un TS de Reflejos, con Sabiduría en vez de con
+Destreza puesto que lanzar un conjuro es esencialmente una acción mental.
+sona_o dormir, y. el nueyo conjuro parece estar a caballo entre ésos. en,
+cuanto a poder, probablemente sea un conjuro de segundo nivel; dor-.
+mires, no obstante, un caso bastante raro al perder utilidad a medida .
+que el lanzador de conjuros avanza en nivel, al contrario de lo que ocu- :
+¿rre con sortilegios como proyectil mágico o bola de fuego, que van mejo-
+¿xando, hasta un cierto límite, si los emplea gente con niveles superioires. Asegúrate de que los conjuros que sólo afectan a criaturas de nivel
+bajo sean conjuros de nivel bajo.
+Ahí van algunos consejos a tener a cuenta:
+¿* Si un conjuro es tan bueno que no puedes imaginar a un lanzador
+que no quiera estar utilizándolo todo el rato, o bien es demasiado
+poderoso, o bien tiene un nivel demasiado bajo.
++ Un.coste en puntos de experiencia es una buena forma de equilibrarlo. Un material caro es sólo una forma medio buena para equilibrarlo, El dinero puede llegar con facilidad mientras que la pérdida de PX siempre duele.
+» Al decidir el nivel, compara el alcance, la duración y el objetivo (o área)
+¿de otros conjuros para equilibrarlo. Una gran duración o un área gran-
+¿de pueden compensar un menor efecto, dependiendo del conjuro...
+¿+ Un conjuro muy limitado en su aplicación (sólo funciona contra
+dragones rojos) supondría con toda probabilidad un nivel inferior a
+uno equivalente con un uso más genérico. Incluso a niveles bajos, .,
+éste es el tipo de conjuro que un hechicero o un bardo nunca escogerían y que otros lanzadores de conjuros sólo querrían si supieran
+de antemano que les iba a ser útil. Ñ
+» Los hechiceros y los magos no deberían lanzar conjuros de curación, pero sí deberían disponer de los que podríamos llamar ofensi- |
+vos. Si el conjuro es deslumbrante o espectacular, posiblemente sea
+un conjuro de hechicero/mago.
++ Los clérigos son mejores con los sortilegios que tienen que ver con
+el alineamiento y. gozan de la mejor selección de conjuros curativos .
+y reparadores. También disponen de los mejores conjuros para reu- |
+nir información como comunión o adivinación. ¿
++ Los druidas prefieren sortilegios relacionados con plantas y animales.
++ Los exploradores y paladines no deberían disponer de conjuros espectaculares como proyectil mágico o bola de fuego.
++ Los conjuros de bardo son encantamientos, conjuros para reunir
+información e incluyen una mezcla de otros tipos de conjuros, pero sin incluir los grandes conjuros ofensivos. como cono de frío.
+Capacidades de daño de los conjuros
+Para los sortilegios que causan daño, usa las. tablas siguientes (una para
+conjuros arcanos, la otra para divinos) para tener una idea aproximada
+de la cantidad de daño que debería causar un conjuro. Recuerda que algunos conjuros (como manos ardientes) usa d4 para el daño, pero una
+bola de fuego usa d6. Para los clérigos el d8 cuenta como 2d6 para determinar el daño máximo que puede infligir un conjuro divino,
+ALSINA IA
+Los TS contra encantamientos podrían emplear el Carisma en lugar de lo
+habitual para Voluntad, puesto que el Carisma refleja mejor la fuerza de la
+personalidad.
+Los TS contra ilusiones podrían tener como clave la Inteligencia, característica que representa mejor el discernimiento.
+Igual que sucede con las habilidades, cambiar la característica clave de un
+TS debe hacerse sólo en contadas ocasiones. Estos cambios en las salvaciones no son frecuentes, a no ser que tú los instituyas como regla casera.
+Ten presente que cuando cambia la forma en la que funciona una salvación, eres tú quien decide cuándo este cambio es apropiado para la partida:
+no corresponde a los jugadores tomar este tipo de decisiones. Los jugadores
+intentarán argumentarte el por qué de usar una característica (con los bonificadores más altos) en TS que normalmente no van con esa característica,
+pero no permitas que este cambio de reglas tenga lugar (a menos que resulte
+que estás de acuerdo, claro).

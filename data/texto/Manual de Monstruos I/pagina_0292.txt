@@ -1,0 +1,106 @@
+nivel, tiene 66.000 PX, y debe obtener un total de 78.000 PX para llegar a ser
+de132 nivel y añadir otro nivel de clase.
+Si escoges proporcionar equipo a un monstruo, utiliza su NEP como su
+nivel de personaje para todo lo referente a determinar cuánto equipo puede
+comprar. Por lo general, solamente los monstruos con una nota en su apartado
+de Avance de “Según clase de personaje” recibirán equipo de PNJ, las demás
+criaturas que añaden niveles de personaje deberían ser tratadas como mons-
+¡truos de su VD correspondiente y asignárseles tesoro en vez de equipo.
+Adquisición de dotes e incrementos de puntuaciones de caracte-
+¡rística: la cifra que rige la adquisición de dotes y los incrementos de pun-
+¡tuaciones de característica de un monstruo es su total de DG, y no su NEP.
+Por ejemplo, un minotauro bárbaro de 1" nivel tiene un total de 7 DG.
+Tiene tres dotes (por sus 1%, 3% y 6 DG). Cuando alcance el 2” nivel de
+bárbaro, se convertirá en una criatura de 8 DG y mejorará una puntuación
+de característica en 1. Cuando alcance su 3." nivel de bárbaro, el minotauro
+se convertirá en una criatura de 9 DG y obtendrá su cuarta dote.
+INCREMENTO DE DADOS
+Si incrementamos los DG de una criatura, sus bonificadores de ataque y
+modificadores a los TS podrían mejorar. Obtendrá más dotes y habilidades, según su tipo, tal y como se muestra en la Tabla 4-1.
+Los bonificadores a los TS figuran en la tabla 3-1: salvación base y
+ataque base, en el Manual del jugador. Un TS “bueno” utiliza el valor más
+alto de los listados.
+Recuerda que si una criatura adquiere una clase de personaje, mejorará
+según su clase y no según su tipo.
+Consulta la barra lateral de la página 292 para ver un ejemplo de cómo se
+ajustan las estadísticas de una criatura a la que incrementamos sus DG.
+INCREMENTO DE TAMAÑO
+Una criatura puede hacerse más grande cuando inctementamos sus DG (el
+tamaño nuevo se anota entre paréntesis en el apartado de Avance del monstruo).
+Un incremento de tamaño afecta a cualquier aptitud especial que tenga
+la criatura cuyo tamaño ha variado. Los incrementos de tamaño también
+afectan a las puntuaciones de característica de la criatura, CA, bonificadores
+de ataque, y valores de daño como se indica en las Tablas 42 y 43.
+TABLA 4—2: CAMBIOS EN LAS CARACTERÍSTICAS POR TAMAÑO
+Anterior Nuevo Armadura  CA/
+tamaño” tamaño Fue Des Con natural Ataque
+Minúsculo  Diminuto Igual 2 Igual Igual 4
+Diminuto Menudo +2 =2 Igual Igual 2
+Menudo Pequeño +4 2 Igual Igual =]
+Pequeño Mediano +4 2 +2 Igual 1
+Grande Enorme +8 —2 +4 +3 al
+Enorme Gargantuesco +8 Igual +4 +4 2%
+Gargantuesco Colosal +8 Igual +4 +5 4
+* Repite el ajuste si la criatura aumentara más de una categoría de
+tamaño. Si, por ejemplo, una criatura pasara de tamaño Mediano
+a Enorme, se aplicaría +16 a su Fuerza, -2 a su Destreza y —2 a su
+bonificador de ataque y Clase de Armadura.
+TABLA 4—3: INCREMENTO AL DAÑO POR TAMAÑO
+Daño antiguo (por cada cosa)” Daño nuevo
+* Repite el ajuste si la criatura crece más de una categoría de tamaño.
+Por ejemplo, una criatura Mediana con dos ataques de garra que
+infligieran 144 puntos de daño cada uno, pasaría a infligir 1d8 con
+cada uno si creciera hasta convertirse en una criatura Enorme.
+e -ohAN DLEAS
+Podemos crear algunas criaturas añadiendo una plantilla (o rasgo genérico) a una criatura ya existente, Una criatura creada mediante una
+plantilla puede representar a un fenómeno de la naturaleza, la creación
+particular de un experimento único, o la primera generación de hijos de
+padres de diferentes especies.
+CUÁNDO AÑADIRLA
+Algunas plantillas pueden añadirse a las criaturas en cualquier momento. Un
+monstruo o personaje puede convertirse en un fantasma tras la muerte. Un
+lanzador de conjuros de al menos 11” nivel puede convertirse en liche. Una
+criatura con 5 o más DG muerta a manos de un vampiro puede convertirse en
+una criatura del mismo tipo. Este tipo de plantillas se llaman plantillas adquiridas, para señalar que la criatura no tuvo siempre los atributos de la plantilla.
+Otras plantillas, como la de celestial, infernal, semicelestial, semidragón y
+semiinfernal, dan por sentado que la criatura o personaje nació con los cambios indicados. Las plantillas como éstas se llaman plantillas heredadas.
+Es posible que una plantilla sea de los dos tipos. Por ejemplo, la plantilla de
+licantropía puede ser heredada por una criatura que nazca con la enfermedad,
+y también puede ser adquirida cuando una criatura es mordida por un licántropo nacido.
+CÓMO LEER PLANTILLAS
+Cada plantilla proporciona un conjunto de instrucciones para alterar una
+criatura existente, llamada criatura base.
+A continuación explicamos los cambios que una plantilla pueda causar a
+cada línea del bloque de estadísticas. Por lo general, si una plantilla no produce
+un cambio en una estadística en concreto, carecerá de la línea o apartado
+correspondiente en la descripción de la plantilla. Para una mayor claridad, la
+línea o apartado que no cambia a veces figura como Igual que la criatura base”.
+Tamaño y tipo: las plantillas a menudo cambian el tipo de criatura y
+pueden cambiar su tamaño,
+Si una plantilla cambia el tipo de la criatura base, la criatura también
+adquiere el subtipo agrandado (consulta la página 311) salvo que la descripción de la plantilla indique lo contrario. El subtipo agrandado siempre
+va relacionado con el tipo original de la criatura. Por ejemplo, un unicornio con la plantilla de semicelestial es un ajeno con el subtipo de bestia
+mágica agrandada. Salvo que la plantilla indique lo contrario, la nueva
+criatura tiene los rasgos del nuevo tipo, pero conserva las estadísticas del
+tipo original. El ejemplo del unicornio semicelestial posee rasgos de ajeno
+(visión en la oscuridad a 60', no tiene alma) y estadísticas de bestia mágica
+(DG de 10 caras, ataque base igual al total de sus DG, Fortaleza y Reflejos
+como salvaciones buenas, etc...).
+Si una plantilla cambia el tamaño de una criatura, utiliza la Tabla 4-2 para
+calcular los cambios a su armadura natural, CA, tiradas de ataque, y bonificador de presa,
+DG y puntos de golpe: la mayoría de las plantillas no cambian la cantidad de DG que tiene un monstruo, pero algunas lo hacen.
+Algunas plantillas cambian el tipo de DG (normalmente como consecuencia de un cambio de tipo de criatura). Algunas de ellas cambian completamente los DG adquiridos previamente, y siguen cambiando los DG
+obtenidos con niveles de clase, pero la mayoría de las plantillas que cambian
+los DG solamente lo hacen con el DG de la criatura original y dejan los DG
+de clase intactos.
+Si la línea de DG de la plantilla está ausente, entonces los DG y puntos
+de golpe no cambian excepto si lo hace el modificador de Constitución.
+Iniciativa: si la plantilla cambia la Destreza del monstruo, o si añade o
+quita la dote Iniciativa mejorada, esta línea cambia.
+Velocidad: si una plantilla modifica la velocidad de una criatura aquí
+se indica cómo sucede esto. Lo más común es que una plantilla añada un
+nuevo tipo de movimiento, como volar.
+CA: si la plantilla cambia el tamaño de la criatura, consulta la Tabla 4-2
+para determinar su nueva CA y para ver si cambia su armadura natural.
+En algunos casos, como en la plantilla de fantasma, el método para determinar la CA cambia radicalmente. Si eso pasa, la misma plantilla explica
+cómo ajustar la CA de la criatura.

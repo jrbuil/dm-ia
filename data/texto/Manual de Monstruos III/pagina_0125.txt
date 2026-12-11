@@ -1,0 +1,109 @@
+AAA
+Humanoide monstruoso Grande
+Iniciativa: +3
+Velocidad: 30' (6 casillas); Tr 20'
+CA: 15 (Destreza +3, natural +3, tamaño —1), toque 12,
+desprevenido 12
+Ataque base/Presa: +8/+16
+Ataque completo: lanza +7/+2 c/c (2d6+14/x3)* y mo
+Frente/Alcance: 10/10'
+Ataques especiales: telaraña enredadora
+Cualidades especiales: olfato, visión en la penumbr.
+visión en la oscuridad 60'
+Tiros de salvación: Fort +6, Ref +9, Vol +7
+Características: Fue 19, Des 17, Con 18, Int
+Habilidades: Saber (naturaleza) +6,
+Supervivencia +8 (+10 en entornos
+naturales de la superficie), Sanar +3,
+Trepar +13,
+Dotes: Ataque poderoso,
+Autosuficiente, Hendedura
+Entorno: bosques cálidos
+Organización: solitario,
+manada (2-5 más un
+explorador de 3.* nivel)
+o tropa (5-20 más dos
+exploradores de 3" nivel y un
+druida de 62 nivel)
+Valor de desafío: 4
+Tesoro: estándar
+Alineamiento: normalmente
+caótico neutral
+Avance: según clase de
+personaje
+Ajuste de nivel: +3
+“Incluye los ajustes por la dote
+Ataque poderoso.
+Esta criatura parece un gorila de piel negra de
+cintura para arriba y una araña monstruosa de
+cintura para abajo. Su inteligencia es obvia, ya que su
+equipo incluye varios cinturones y herramientas.
+Los lhosk son cazadores recolectores que viven en la
+sobreviven gracias a los numerosos recursos natural
+encuentran en sus hogares. Ágiles a pesar de su tamaño,
+extensos territorios en busca de agua y comida. Los 1h:
+que el mundo está lleno de espíritus, tanto de los seres ;
+tes como de los objetos como rocas y árboles. Los lhosl
+creen que fueron creados para interpretar y realizar los
+estos espíritus mientras los guardaban y protegían.
+Los lhosk viven en grupos familiares dirigidos por
+más fuerte. Los líderes se determinan mediante combate
+nido de lhosk incluye hembras (al menos la mitad que el n
+varones) y jóvenes (al menos la mitad que el número de h
+Un lhosk mide entre 6 y 7' de altura y pesa aproxim:
+1.000 lb. Tiene dos brazos, como un gorila normal, y 8 ]
+[OSK patas abarcan aproximadamente unos 10' de diámetro y la parte
+de araña de su cuerpo mide unos 3' de altura.
+Los lhosk hablan común y aquellos con una inteligencia por
+encima de la media suelen hablar los idiomas de sus vecinos,
+habitualmente dracónico, trasgo y orco. (.
+COMBATE
+Los lhosk son cautelosos con otras razas civilizadas, pero no son
+especialmente malintencionados. Prefieren utilizar sus telarañas
+disco +2 para colocar trampas e interrogar a los intrusos atrapados. Si el
+co +2 c/c intruso ignora sus instrucciones o ataca, se defienden hasta la
+muerte. No vacilan en atacar aquellos que amenacen a sus hembras y su progenie.
+Un lhosk normalmente atacan utilizando su dotes de Átaque
+poderoso, sufriendo una penalización de -4 a su ataque y ganando
+un bonificador +4 al daño (+8 si
+utiliza una lanza).
+Telaraña enredadora (Ex):
+un lhosk puede arrojar una telaraña 8 veces al día. Este es un
+ataque de toque a distancia con
+un incremento de alcance de 10'
+(alcance máximo, 50”); es eficaz
+contra objetivos hasta tamaño
+Enorme.
+Una criatura impactada por una
+telaraña enredadora queda enmarañada. Una criatura enmarañada
+puede escapar si realiza con éxito
+una prueba de Escapismo CD
+17 o se libera con una prueba
+de Fuerza CD 21. Las CD de la
+salvación se basan en la Destreza
+y la CD de la prueba de fuerza
+incluye un bonificador racial +4.
+Ambas son acciones estándar.
+Habilidades: un lhosk posee
+y y un bonificador racial +8 a las
+gr pruebas de Trepar y siempre
+EN EI NA 5 puede elegir 10 en las pruebas de
+AID. y Trepar, incluso si está apresurado o
+amenazado.
+LA SOCIEDAD DE LOS LHOSK
+Los lhosk viven en pequeños grupos nómadas. Durante el día
+viajan, buscando fruta, vegetales y cazando. Raramente permane-
+Lbhosk
+jungla y cen más que unos pocos días en cualquier parte de su territorio
+es que se antes de moverse a otro lugar en busca de mas comida. Consvaganpor  truyen refugios temporales con materiales naturales cuando se
+sk creen detienen, abandonandolos cuando se trasladan.
+inteligen- Una patrulla de lhosk generalmente está compuesta solamente
+también de machos. Una tropa de lhosk tiene la misma composición de
+deseos de machos, hembras y jóvenes que una manada (simplemente es una
+manada de lhosk que se está moviendo a un nuevo campamento).
+el macho
+ritual. Un LOS LHOSK CON NIVELES DE CLASE
+úmero de La clase predilecta de un lhosk es la de explorador, pero la
+embras). mayoría de los líderes lhosk son druidas. La mayoría de los lhosk
+damente eligen humanoides (elfos) como su enemigo predilecto, debido
+Jatas. Sus sus numerosos encuentros con los elfos en los bosques.

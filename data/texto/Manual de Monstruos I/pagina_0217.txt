@@ -1,0 +1,118 @@
+único modificador de iniciativa, una única velocidad, y una única CA, y efectúa
+los TS como una única criatura.
+Muchas criaturas diferentes pueden agruparse para formar plagas;
+aquí describimos plagas de arañas, de avispas infernales, de ciempiés, de
+langostas, de murciélagos y de ratas. El tipo de cada plaga varía de acuerdo
+a la naturaleza de la criatura que la compone (la mayoría son animales o
+sabandijas), pero todas las plagas poseen el subtipo plaga.
+Una plaga de criaturas Menudas consiste en 300 criaturas no voladoras
+0 1,000 voladoras. Una de criaturas Diminutas está formada por 1.500 criaturas no voladoras o 5.000 voladoras y una plaga de criaturas Minúsculas
+se compone de 10.000 criaturas, sean o no voladoras. Las plagas de criaturas no voladoras incluyen muchas más criaturas de las que podrían caber
+normalmente en una casilla de 10' de lado basándose en su espacio usual,
+debido a que las criaturas de una plaga están apretujadas y por lo general
+se arrastran unas por encima de otras y de sus presas cuando se mueven o
+atacan. Las plagas más grandes se representan mediante múltiples plagas
+individuales. El área ocupada por una plaga grande es totalmente moldeable, aunque por regla general la plaga permanece en casillas contiguas.
+COMBATE
+Para atacar, una única plaga se mueve al espacio de un oponente, lo que
+provoca un ataque de oportunidad. Puede ocupar el mismo espacio que una
+criatura de cualquier tamaño, debido a que se mueve por todos los lados de
+su presa, pero continúa siendo una criatura con un espacio de 10' de lado. los
+enjambres nunca efectúan ataques de oportunidad, pero pueden provocarlos.
+Al contrario que otras criaturas que ocupan ese espacio, una plaga es moldeable. Puede ocupar cuatro casillas contiguas cualesquiera, y puede escurrirse
+através de cualquier espacio lo suficientemente grande para contener a una de
+las criaturas componentes; por ejemplo, una plaga de murciélagos podría escurrirse a través de un espacio por el que pudiera pasar una criatura Menuda.
+Para todo lo referente al ataque que efectúan las plagas, el ataque de
+enjambre, consulta el apartado Subtipo plaga del capítulo 7. glosario.
+Vulnerabilidad de las plagas
+Es extremadamente difícil combatir a las plagas con ataques físicos. Sin
+embargo, tienen algunas vulnerabilidades especiales, que te detallamos a
+continuación;
+Una antorcha encendida agitada como arma improvisada inflige 1d3
+puntos de daño por impacto.
+Un arma con una aptitud especial tal como famígera' o congeladora'
+inflige su daño completo de energía con cada golpe, incluso si el daño
+normal del arma no puede afectar a la plaga.
+Una linterna encendida puede utilizarse como arma arrojadiza, infligiendo 1d4 puntos de daño por fuego a todas las criaturas en las casillas
+adyacentes a donde se rompa.
+PLAGA DE ARANAS
+Sabandija Diminuta (plaga)
+Dados de golpe: 2d8 (9 pg)
+Iniciativa: +3
+Velocidad: 20' (4 casillas), Tr 20
+CA: 17 (+4 tamaño, +3 Des), toque 17, desprevenida 14
+Ataque base/Presa: +1/—-
+Ataque: enjambre (1d6 más veneno)
+Ataque completo: enjambre (1d6 más veneno)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción, veneno
+Cualidades especiales: rasgos de plaga, rasgos de sabandija, sentido de
+la vibración 30, visión en la oscuridad basta 60'
+Salvaciones: Fort +3, Ref +3, Vol +0
+Características: Fue 1, Des 17, Con 10, Int, Sab 10, Car 2
+Habilidades: Ayistar +4, Escuchar +4, Trepar +11
+Dotes: —
+Entorno: bosques cálidos
+Organización: solitaria, maraña (2-4 plagas) o colonia (7-12 plagas)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: ninguno
+Ajuste de nivel: — y
+¿Un horrible ejército desenfrenado de arañas grandes como puños avanza ape
+.suradamente.
+Una plaga de arañas es una horda desenfrenada de arañas venenosas.
+Combate
+Una plaga de arañas intenta rodear y atacar a cualquier presa viva alag
+encuentre. Su ataque de enjambre inflige 1d6 puntos de daño a.
+criatura cuyo espacio ocupe la plaga a final de su movimiento, 3 +
+Distracción (Ex): cualquier criatura viva que empiece su turn
+una plaga en su casilla deberá tener éxito en una salvación de Fo
+(CD 11) o quedará mareada durante 1 asalto. La CD de la o
+el bonificador de Constitución.
+Veneno (Ex): herida, Fortaleza CD 11, daño inicial y sed 14 p
+¿Fuerza. La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: una plaga de arañas posee un bonificador racial de 444
+las pruebas de Avistar y Esconderse y un bonificador de +8 a las pr 7
+de Trepar. Utiliza su modificador de Destreza en vez del de Fuerza pan E
+tales pruebas y siempre puede elegir 10 en tales pruebas, incluso si estí e
+apresurada o amenazada. Y t
+PLAGA DE AVISPAS INFERNALES 3
+Bestia Mágica Diminuta (extraplanario, maligno, plaga)
+Iniciativa: +10
+Velocidad: 5' (1 casilla), Vl 40
+CA: 20 (+4 tamaño, +6 Des), toque 20, desprevenido 14
+Ataque base/Presa: +12/-
+Ataque: enjambre (3d6 más veneno)
+Ataque completo: enjambre (3d6 más veneno)
+Espacio/Alcance: 10'/0'
+Ataques especiales: distracción, habitar, veneno p h:
+Cualidades especiales: inmune al daño por armas, mente colectiva,
+rasgos de plaga, reducción del daño 10/mágica, resistencia al fuego
+10, visión en la oscuridad hasta 60', visión en la penumbra da
+Salvaciones: Fort +10, Ref +14, Vol +7 ur
+Características: Fue 1, Des 22, Con 14, Int 6, Sab 13, Car 9 les
+Habilidades: Avistar + 10, Esconderse +19, Escuchar +10
+Dotes: Alerta, Dureza, Iniciativa mejorada, Soltura con una aptitud De
+(veneno), Voluntad de hierro
+Entorno: la eternidad desolada de Gehenna
+Organización: solitaria, espanto (2-4 plagas) o terror (5-8 plagas) Sa
+Valor de desafío: 8 Da
+Tesoro: ninguno
+Alineamiento: legal maligno (siempre)
+Avance: ninguno
+Ajuste de nivel: — :
+Un zumbido furioso llena el aire alrededor de una nube de miles de insecas At:
+rojos como rubíes que vuela velozmente, Esj
+Ate
+Las avispas infernales son unos insectos mágicos, crueles y de un cari nd Cu
+repugnante de os planos infernales. Una única avispa infernal tiene
+riencia de una avispa normal del tamaño del pulgar, excepto que sucapara |
+es de un negro brillante con franjas rojo rubí, y sus ojos compuestos den!
+verde iridiscente. En forma de plaga, las avispas infernales crean unaintl
+gencia de mente colectiva con una astucia y ansia de sangre infernal.
+Combate |
+Como cualquier plaga, una de avispas infernales busca rodear y atacara
+cualquier presa viva que encuentre. Su ataque de enjambre inflige 3d:
+puntos de daño a cualquier criatura cuyo espacio ocupe la plaga a findé
+su movimiento. Pero además la plaga puede hacerse cargo de los cues

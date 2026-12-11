@@ -1,0 +1,73 @@
+TaLa 4-15: PN] DRUIDA
+Cuerpo Pts. habilidad/
+Nivel pg CA a cuerpo A distancia F/R/V Dotes
+Habilidades y dotes: Concentración +6, Conocimiento de conjuros +4,
+¿Equilibrio +6, Nadar +9, Saber (naturaleza) +8, Saltar +7, Supervivencia
+| +9, Trato con animales +3; Ataque múltiple (consultar el Manual de mons-
+¡truos), Inscribir rollo de pergamino, Rastrear.
+Compañero animal (Ex); este druida tiene un cocodrilo por compañero
+animal. La críatura es un camarada leal que acompaña al druida en las
+aventuras que resultan apropiadas para los de su especie. Sus aptitudes y
+características se resumen a continuación.
+Prs +6; Atq +6 cuerpo a cuerpo (1d8+6, mordisco), o +6 cuerpo a cuerpo (coletazo, 1d12+6); Atq completo +6 cuerpo a cuerpo (1d8+6, mordisco), o +6
+cuerpo a cuerpo (coletazo, 1d12+6); Espacio/Alcance 5/5; AE agarrón mejorado; CE truco adicional, aguantar la respiración, visión en la penumbra; AL
+Habilidades y dotes: Ayistar +4, Esconderse +7, Escuchar +4, Nadar
++12; Alerta, Soltura con una habilidad (Esconderse).
+Agarrón mejorado (Ex): para usar esta aptitud, un cocodrilo ha de golpear con su ataque de mordisco. Si gana en la prueba de presa, el cocodrilo agarra al oponente con sus fauces y lo arrastra bajo el agua, con la]
+intención de mantenerlo sujeto en el fondo. 4
+Conjuros por día Equipo.
+3/2 armadura de pieles, escudo pesado de madera,
+cuerpo a cuerpo dgc, a distancia dgc, 250 po
+4/3 a como. en 1. nivel, excepto 1,350 po
+5/4/3 como en 1. nivel, excepto 2.600 po
+5/4/4/3 armadura de pieles +1, escudo pesado de madera.
+cuerpo a cuerpo dgc, a distancia dgc,. 3.400. po
+6/5/4/4/2 armadura de pieles +1, escudo pesado de radial)
++1, anillo de protección +1, cuerpo a cuerpo dgc,.a.
+distancia dgc, 3.400 po. ME a]
+6/5/5//4/3/2 armadura de pieles +1, escudo pesado de madera |
++1, amuleto de armadura natural +1, anillo *+1,
+cuerpo a cuerpo dgc, a distancia dec, 8.000 po
+6/6/5/5/4/2/1 armadura de pieles +1, escudo pesado de madera
++1, amuleto +1, anillo *+1, cuerpo a cuerpo dgc,
+a distancia dgc, presea de sabiduría +2, 9.000 po
+6/7/5/5/4/4/2 armadura de pieles +1, escudo pesado de madera
++1, amuleto +1, anillo *+1, cuerpo a cuerpo +1, a
+distancia dgc, presea +2, 6.500 po
+6/7/6/5/5/4/2/1 armadura de pieles +2, escudo pesado de madera
++1, amuleto +1, anillo *+1, cuerpo a cuerpo +1, a.
+distancia dgc, presea +2, 19.500 po l
+6/7/7/5/5/4/4/2 armadura de pieles +2, escudo pesado de madera
++1, amuleto +1, anillo *+1, cuerpo a cuerpo +1, a,
+distancia dgc, presea +4, 17.500 po
+6/7/7/6/5/5/4/2/1 armadura de pieles +2, escudo pesado de madera
++1, amuleto +2, anillo *+1, cuerpo a cuerpo +1, a
+distancia dgc, presea +4, 29.500 po
+6/7/7/6/5/5/4/3/2 armadura de pieles +2, escudo pesado de madera
++1, amuleto +2, anillo *+2, cuerpo a cuerpo +2, a
+distancia dgc, presea +4, 31.000 po
+6/7/7/7/6/5/5/4/2N1 armadura de pieles +2, escudo pesado de madera
++2, amuleto +2, anillo *+2, cuerpo a cuerpo +2, a
+distancia dgc, presea +6, 41.000 po
+6/7/7/7/6/5/5/4/3/2 armadura de pieles +3, escudo pesado de madera
++4, amuleto +2, anillo *+2, cuerpo a cuerpo +2, a
+distancia dgc, presea +6, 54.000 po
+Truco adicional: este compañero 'o animal es capaz de aprender un truco,
+aparte de cualquier otro que el druida decida enseñarle (consultar la habil:
+dad Trato con animales, en el Manual del jugador). Este truco no requiere
+tiempo de entrenamiento, ni pruebas de Trato con animales, y tampoco,
+cuenta contra el límite normal de trucos conocidos porlla criatura. El druida!
+escoge este truco adicional y, cuando lo ha hecho, no puede sustituirse.
+Aguantar la respiración (Ex): esta criatura puede aguantar la respira:
+ción durante 68 asaltos, antes de sufrir riesgo de ahogarse.
+_Yisión en la penumbra (Ex): con poca luz es capaz de ver al doble de
+distancia que un humano.
+Compartir conjuros (Ex): este druida puede hacer que cualquier conjuro! L
+que lance sobre sí mismo afecte también a su compañero animal, si en ese|
+momento se encuentra a menos de 5”. El druida también es capaz de!
+sobre su compañero animal un conjuro que tenga “tú” e.
+Empatía salvaje (Ex): este druida es capaz de mejorar la actitud de
+animal del mismo modo que se utiliza una prueba de Diplomacia con los!
+¡seres inteligentes. El druida tira 1d20+10, o 1d20+6 si intenta influenciar|
+| a una bestia mágica con una puntuación de Inteligencia de 162.
+| Forma salvaje (Sh): este druida puede convertirse en un animal Pequeño o Mediano y volver a su estado normal una vezal día, como con el conjuro polimorfarse.

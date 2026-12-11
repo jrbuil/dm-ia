@@ -1,0 +1,90 @@
+Cuárafon
+Aberración Grande
+Iniciativa: +0
+Velocidad: 40' (8 casillas)
+CA: 16 (tamaño —1, natural +7), toque 9,
+desprevenido 16
+Ataque base/Presa: +6/+15
+Ataque: mordisco +7 c/c (1d8+8)*
+Ataque completo: mordisco +7 c/c (1d8+8)*
+Frente/Alcance: 10/5
+Ataques especiales:  bramido ensordecedor
+Cualidades especiales: visión en la oscuridad 60'
+Tiros de salvación: Fort +9, Ref +3, Vol +8
+Características: Fue 20, Des 10, Con 22,
+Habilidades: Avistar +6, Escuchar +6, Intimidar +5,
+Saltar +9, Supervivencia +5
+Dotes: Alerta, Ataque natural mejorado (mordisc:
+Ataque poderoso, Hendedura
+Entorno: llanuras templadas
+Organización: solitario, pareja, grupo (3-6), banda (9-12)
+o rebaño (13-50 más 1005 de no combatier
+Valor de desafío: S
+Tesoro: estándar
+Alineamiento: normalmente caótico neutral
+Avance: según clase de personaje
+Ajuste de nivel: +5
+ciosas a esta práctica. Por este motivo, ningún cuárafon “cuerdo” se
+asociaría voluntariamente con hechiceros o magos, además de ser
+expulsado de la tribu si se relacionara con esos personajes.
+Una vez cada 10 años, todas las manadas de cuárafones convergen
+en una localización acordada, siguiendo una antigua ruta migratoria.
+Esta reunión, llamada el encuentro de manadas, es un acontecimiento enorme y ruidoso, donde se lleva a cabo comercio, los machos
+más agresivos compiten en juegos bulliciosos y las hembras jóvenes
+son intercambiables entre las manadas para establecer alianzas o
+reforzar amistades. Se prohíbe estrictamente que otras criaturas
+asistan al encuentro de manadas y cualquiera que sea capturada se
+utilizará como “juego en vivo” en la próxima sesión de caza.
+LOS CUÁRAFONES COMO PERSONAJES
+Los cuárafones más excepcionales son bárbaros o guerreros.
+Los personajes cuárafones poseen los siguientes rasgos raciales.
+— Fuerza +10, Constitución +12, Inteligencia —4, Sabiduría +4.
+— Tamaño Grande. Penalización -1 ala CA, penalización 1 al
+ataque, penalización —4 a las pruebas de Esconderse, bonificador l
++4 a las pruebas de apresar, los límites de levantar y transportar
+son el doble que los personajes Medianos.
+— Espacio/Alcance 10/15.
+— La velocidad táctica terrestre de un cuárafon es 40".
+Cuárafon matón, Bbr 5* nivel
+Aberración Grande
+35' con coraza (7 casillas), velocidad base 50'
+23 (tamaño —1, Destreza +1, natural +7, coraza +1 +6),
+toque 10, desprevenido 23
+compuesto de gran calidad +12 a distancia (2d6+4/x3) o
+arco largo compuesto de gran calidad +12/+7/+2 a
+distancia (2d6+4/x3)
+bramido ensordecedor
+esquiva asombrosa, esquiva asombrosa mejorada, sentido
+de las trampas, visión en la oscuridad 60'
+Avistar +5, Escuchar +7, Intimidar +7, Saltar +8,
+Supervivencia +6, Trato con animales +4
+3), Alerta, Ataque natural mejorado (mordisco),
+Ataque poderoso, Crítico mejorado (gran clava),
+Hendedura
+llanuras templadas
+solitario, pareja, banda (1 más 2-5 cuárafones) o banda
+tes) (1 más 8-11 cuárafones)
+estándar (incluyendo coraza +1, gran clava +1, arco largo
+compuesto de gran calidad [bonificador Fue +4))
+caótico neutral
+según clase de personaje
+— Visión en la oscuridad 60".
+— Dados de golpe raciales: un cuárafon empieza con nueve
+niveles de aberración, lo cual le proporciona 9d8 DG, un ataque
+base +6 y una salvación base de Fort +3, Ref +3 y Vol +6.
+— Habilidades raciales: los niveles de aberración de un cuárafon le otorgan puntos de habilidad igual a 12 x(2 +modificador
+de Int, mínimo 1). Sus habilidades cláseas son Avistar, Escuchar,
+Intimidar y Supervivencia.
+— Dotes raciales: los niveles de aberración de un cuárafon le
+conceden 4 dotes.
+— Bonificador de armadura natural +7.
+— Armas naturales: mordisco (1d6) y 2 pezuñas (1d6).
+— Ataques especiales: bramido ensordecedor (ver anteriormente).
+— Idiomas automáticos: gigante.
+— Clase predilecta: bárbaro.
+— Ajuste de nivel +5.
+OS CUÁRAFONES EN EBERRON
+Los cuárafones reclaman las llanuras y la sabana de Xen'drik
+como sus territorios privados de caza. Cazan y se alimentan
+con las distintas especies de dinosaurios que vagan por las
+llanuras.

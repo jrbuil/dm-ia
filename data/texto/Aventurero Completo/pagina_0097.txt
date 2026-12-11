@@ -1,0 +1,103 @@
+DESCRIPCIONES AMPLIADAS Penedes:
+cualquier nivel sie
+2 DEJAS HABILIDADES — elpenalizadorape
+En el siguiente apartado se explican a grandes rasgos nuevos
+modos clarificados de utilizar algunas de las habilidades del
+juego DSzD. Las acciones nuevas y ampliadas descritas en
+éste están disponibles para cualquier personaje que pueda Creación rápid
+utilizar normalmente la habilidad a menos que se indique lo CD de la creación «
+contrario. Esta táctica te perm
+Tarea
+Creación rápida
+multiplicando esta
+ABRIR CERRADURAS (DES) para determinar e
+Puedes apresurar un intento de abrir cerraduras, reduciendo antes de realizar la
+el tiempo necesario para llevarlo a cabo. Artesanía (elabc
+Abrir cerraduras rápido: puedes intentar abrir una narmaterias primas
+cerradura más deprisa de lo habitual. Para reducir el tiempo como cuidado (por
+necesario para abrir cualquier cerradura a una acción de movi- éstos son ilegales).
+miento, suma 20 a la CD. Por ejemplo, abrir una cerradura (elaboración de ven:
+corriente requiere una prueba a CD 25 y una acción de asalto para todas las Artes
+completo, por lo que abrirla como una acción de movimiento Precio: el coste d
+requiere una prueba a CD 45. si el personaje tien
+w veneno o planta q:
+¡ARTESANIA (INT) un suministro pue
+Aumentando voluntariamente la dificultad de la tarea ante coste de 1/6 parte
+ti, puedes crear objetos con más rapidez de la normal, Esta Delo contrario, es
+opción apareció por primera vezen el Manual de niveles épicos, — siempre y cuando
+11 3-1: CD pe ARTESANÍA (ELABORACIÓN DE VENENOS)
+Veneno CD para crear Precio — Tipo CD para resisti
+Aceite de gárrala 90po Ingestión 15
+cite de sangreverde 100 po Herida 3
+Arsénico 120po Ingestión 3
+Biis de dragón 30 1.500po Contacto 26
+Bruma de la demencia 20 1.500po Inhalación 15
+Efluvios somarreros 25  2.100po Inhalación 18
+“Esencia de sombra 20 250po Herida 7
+Extracto de loto negro 35  4.500po Contacto 20
+Hiñito azul 15 120po Herida 1“
+Hoja mortal 25  1.800po Herida 20
+Líquido cerebral de carroñero reptante — 15 200 po Contacto 13
+Musgo del yo 15  125po Ingestión 14
+Pasta de raíz de viraguia 20 500po Contacto 16
+Polvo de liche 20 250po Ingestión Y
+“Polvo de ungol 20 1.000po Inhalación 15
+Pólvoras de asaltante oscuro 25  300po Ingestión 18
+Raíz de sanguin: 15 100po Herida n
+Raíz de terinav 25 750po Contacto 16
+Residuo de hoja de cativera 20 300po Contacto 16
+Seta listada 15 180po Ingestión n
+Veneno de araña Mediana 15 150po Herida 12
+Veneno de avispa gigante 20 210po Herida 14
+Veneno de ciempiés Pequeño 15 90po Herida 10
+Veneno de draco 25  3.000po Herida 17
+Veneno de escorpión Grande 20 200po Herida 14
+Veneno de gusano púrpura 20 700po Herida 25
+Veneno de víbora negra 15 120po Herida 17
+Veneno drow 15 75po Herida 3
+Vomicalia 20 650po Contacto B
+¿Consunción permanente, en vez de daño temporal.
+:esanía está disponible para personajes de
+npre y cuando estén dispuestos a aceptar
+piado.
++100 más a la CD
+puedes aumentar voluntariamente la
+le un objeto en cualquier múltiplo de 10.
+¡te crearlo con más rapidez (ya que estarás
+CD más alta por el resultado de tu prueba
+progreso). Debes decidir el incremento
+prueba.
+ración de venenos): el sublime arte de refien venenos eficaces requiere tanto paciencia
+no mencionar discreción, en zonas donde
+La fabricación de venenos con Artesanía
+-nos) sigue las reglas en el Manual del jugador
+anías, con las siguientes excepciones:
+e las materias primas depende mucho de
+e acceso al ingrediente activo, es decir, al
+1e en realidad proporcionan la toxina. Si
+de adquirirse fácilmente, éstas tienen un
+de su precio de mercado, en vez de 1/3.
+de al menos 1/3 de su precio de mercado,
+la sustancia en cuestión esté a la venta.
+r Daño inicial Daño secundario
+0 Inconsciencia
+1 Con 1d8 Con
+1d4 Sab 2d6 Sab
+1 Con* 3d6 Con
+1 Fue* 2d6 Fue
+3d6 Con 3d6 Con
+1 Con Inconsciencia
+1d6 Con 2d6 Con
+Parálisis 0
+1d4 Int 2d6 Int
+1 Des 2d4 Des
+2d6 Fue 1d6 Fue
+1d6 Des 2d6 Des
+1d4 Fue 1d4 Fue
+1d6 Des 1d6 Des
+1d2 Des 1d2 Des
+2d6 Con 2d6 Con
+1d6 Fue 2d6 Fue
+1d6 Con 1d6 Con
+Inconsciencia — Inconsciencia 2d4 h
+o 3d6 Con

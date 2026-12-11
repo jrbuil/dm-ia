@@ -1,0 +1,119 @@
+jetos del tesoro del encuentro son consumibles, como pueden ser pociones o rollos de pergamino, no querrás que constituyan todo el valor del
+tesoro, Si lo haces, los personajes puede que no encuentren nada más que
+botellas de pociones y tubos. de pergamino vacíos después de superar el
+encuentro. Z 10!
+PNJs con tesoro 1 : ]
+[El equipo que llevan los PNJs representa el grueso de su tesoro. El valor
+¡medio del equipo de un PNJ aparece en la tabla 4-23: valor del equipo,
+¡de un PNJ, y en el capítulo 4 aparecen algunos ejemplos de equipo es-¿
+pecífico que debe llevar cada personaje, dependiendo de su clase y ni-.
+¡vel Los PNJs deberían tener tesoro (a.tu discreción) aparte de su equi-
+¿po, pero su equipo debe representar ya unas tres veces el valor medio de
+tesoro que corresponde a su.nivel, Derrotar a un enemigo es una recompensa para los buscadores de tesoros pero, puesto que el botín
+consta en su mayor parte de objetos mágicos que los PNJs son capaces
+¡de emplear contra los personajes (algunos de los cuales son de un solo
+uso), acaba por compensarse. 1]
+TOS tesoros Ad
+Aveces, querrás generar disimuladamente un tesoro que no esté directa- |
+mente relacionado con un monstruo. Por ejemplo, puedes haber creado
+un dungeon maquiavélico, lleno de trampas y enigmas donde no hay
+ningún monstruo, pero en el que hay un “gran tesoro” protegido por todas estas trampas. No hay problema en que uses la tabla. Primero elige el
+¡nivel medio del grupo, después usa la tabla de la barra lateral Valores de
+¡tesoro! (página 54) para averiguar la riqueza que deberían ganar los PJs en
+lel transcurso de la aventura. Lo que queda es el valor del gran tesoro. Pue-
+¡des generar los contenidos al azar buscando el valor de tesoro medio que
+¡más se aproxime en la tabla 3-3: valores de tesoro por encuentro. Eso te
+¡dará el nivel del gran tesoro, y podrás usar eso para tirar en la tabla 3-5: te-
+¡soro, para ver las monedas, los bienes y los objetos...
+| TAO
+Uso de la tabla de tesoro ltz aa
+¡Relaciona el nivel del tesoro que aparece ala izquierda con el tipo de tesoro. El nivel de tesoro es equivalente al VD de los monstruos del encuentro. Un tesoro normal (que incluye monedas, bienes y.objetos).re-.
+quiere tres tiradas, una para cada categoría.
+TIPOS DE TESORO deca
+Hay muchos tipos de tesoro; gran variedad de monedas, bolsas con joyas,.,
+material útil para aventuras y objetos mágicos. |
+Monedas: el tipo de tesoro más. inmediato es el dinero. La tabla 3-5:
+tesoro, genera desde vulgares piezas de cobre hasta rarísimas piezas de
+platino, Cuando sirúes botines de monedas, recuerda que el volumen y
+peso de decenas de miles de monedas es considerable (el peso de 50 monedas es de 1 1b., por lo que 10.000 monedas pesarán 200 lb.).
+Gemas: el PJ elegante ama las gemas porque son pequeñas, ligeras y
+¡fáciles de ocultar, comparadas con el yalor equivalente en monedas.
+¡Los. tesoros en gemas son más interesantes cuando los describes y di-
+¡ces qué son, “Una lustrosa perla negra” es más interesante que “una ge-
+Arte: ídolos de oro macizo, collares con gemas engastadas, viejos retratos de reyes de la antigitedad, un jarro de oro con joyas engarzadas. La
+categoría “arte” incluye todo esto y. mucho más. Aquí, la facilidad en el
+transporte es un asunto importante,
+Un peine con joyas es fácil de llevar, pero una estatua ecuestre de
+bronce a tamaño natural no lo es, En general, el tesoro. que los personajes
+hallen en sus encuentros debería ser fácil de transportar (conun peso de
+¿101b,o.menos). El tesoro que.es imposible de sacar de un dungeon en re-
+¡alidad no es tesoro. E A
+| Objetos mundanos: aunque no son mágicos, estos objetos.son considerados tesoro, ya sea porque son útiles, porque tienen valor, o. por am-
+)bos.motiyos. Los adversarios con inteligencia van a emplear muchos de :
+¡estos tesoros más que limitarse a almacenarlos, como se suele hacer con ,
+monedas y gemas. +)
+TABLA 3-6: GEMAS.
+de Valor Media Ejemplos
+01-25  4d4 po 10 po Ágata listada, musgosa o aojada;
+azurita; cuarzo azul; hematites;
+k lapislázuli; malaquita; obsidiana;
+¿ rodocrosita; ojo de tigre; perla de agua
+j dulce (con irregularidades)
+26-50  2d4x10 po 50.po Heliotropo (piedra de sangre); cornalina;
+calcedonia; crisoprasa; ¡olita; jaspe;
+adularia (piedra. de luna);.ónice; peridoto;
+cristal de roca (cuarzo transparente); sarda;
+sardónice; cuarzo citrino,. rosado estrella,
+ahumado, rosado;.circón
+51-70 4d4x10 po 100 po Ámbar; amatista; crisoberilo; coral; 4
+granate rojo o amarillo verdoso; jade;
+azabache; perla blanca, dorada,
+H rosada o argéntea; espinela roja,
+¿ verde intenso o rojo vinoso; turmalina.
+3171-90. 2d4x100 po... 500po Alejandrita; aguamarina; granate
+; violáceo; perla negra; espinela azul
+intenso; topacio amarillo
+91-99  4d4x100po  1.000po Esmeralda; ópalo de fuego, blanco o
+negro; zafiro azul; corindón arnarillo
+intenso:o violado; zafiro negro o azul
+estrella; rubí estrella
+100 2d4x1,000 po 5.000 po Esmeralda diáfana y.de color verde de
+gran brillo; diamante azulado, castaño,
+rosa, ambarino.o hialino; jacinto
+TABLA 3—7; OBJETOS DE. ARTE
+d% Valor Media Ejemplos
+01-10 1d10x10po  55po Jarra de plata; estatua de marfil o hueso
+labrado; pequeño brazalete de oro
+finamente labrado
+11-25 3d6x10 po 105po Tela con hilo de oro; máscara.de
+terciopelo negro con gran cantidad de
+cuarzos citrinos; cáliz de plata.con
+gemas de lapislázuli
+26-40 1d6x100po  350po Tapiz de grandes dimensiones hecho de
+lana finamente trabajada; taza de cobre
+con incrustaciones de jade
+41-50 —_1d10x100 po 550po Peine de plata con adularias; espada larga
+de acero con baño de plata y una joya de
+azabache en la empuñadura.
+51-60 2d6x100po  700po  Arpatallada en una madera exótica con
+incrustaciones de marfil y circones; ídolo
+de oro macizo (10 lb.)
+61-70 3d6x100po  1.050po  Peine.en forma de dragón, en oro con ojo
+de granate rojo; tapón de botella de oro y
+topacio; daga ceremonial de electro con
+un. rubí estrella en el porno
+71-80 4d6x100po 1.400 po Parche para el ojo con ojo falso de zafiro y
+piedra de luna; colgante de ópalo de fuego
+con cadena de oro fino; cuadro antiguo
+(pintura) de gran calidad
+81-85 5d6x100po  1.750po Manto bordado en seda y terciopelo y
+adornado con numerosas piedras de luna;
+colgante de zafiro en una cadena de oro
+86-90  1d4x1.000po 2.500po Guante bordado y enjoyado; tobillera con
+joyas; caja de música de oro
+91-95. —.1d6x1,000 po 3.500 po. Ceño de oro con cuatro. aguamarinas;
+a collar de pequeñas. perlas rosadas
+96-99  2d4x1.000po 5.000 po Corona de oro enjoyada; anillo de electro
+con joyas engastadas
+¿100 2d6x1.000 po 7.000. po Anillo de oro y rubí; copa de oro decorada
+con.esmeraldas

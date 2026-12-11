@@ -1,0 +1,108 @@
+VD de una trampa
+Para calcular el VD de una trampas suma todos. los modificadores : al VD
+(ver tabla 3-13 para trampas mecánicas y.tabla 3 14 para trampas mágicas) al VD básico para el tipo de trampa. — a
+Trampa mecánica: el VD básico para una trampa mecánica es 0. Situ
+VD final es 0. 0.menos, añade rasgos hasta que alcances un VD de Lo su- ]
+¡perior.
+¡Trampa mágica: para una trampa de dispositivo mágico, el VD desea]
+les 1, Sólo el conjuro de mayor nivel utilizado modifica el VD.
+¡;—Daño medio: si una trampa (sea mecánica o mágica) causa pérdida de |
+¡puntos de golpe, calcula el daño medio de un impacto con éxito y redon- |
+[dea el valor al múltiplo de Zmás próximo. Usa este valor para ajustar el
+¿VD de la trampa, tal como se.indica en la tabla 3-13 o en la tabla 3-14. El
+daño por veneno y por estacas de un foso no cuenta para este valor, pero
+sí el daño por índice de fuerza alto y el daño adicional por ataques múltiples. Por ejemplo, si una trampa dispara 1d4 dardos a cada blanco, el daño
+¿medio es.la media del número de dardos x la media del daño por dardo,
+¡redondeado al múltiplo de 7 más próximo, es decir, 25 dardos x 2'5 punros de daño =6'25 puntos, que se redondea a 7.
+¿- Para una trampa mágica, sólo se aplica un modificador al VD, sea el ni-4
+vel del conjuro de nivel más alto usado en la trampa, o el valor medio de |
+daño, lo que sea mayor,
+Trampas múltiples: si una trampa son en realidad dos o más trampas
+conectadas que afectan aproximadamente la misma zona, determina el
+VD de cada una por separado.
+Trampas múltiples dependientes: si una trampa depende del éxito de otra
+[lesto es, puedes evitar la segunda trampa simplemente no cayendo vícti-
+¡ma de la primera), deben tratarse como dos trampas separadas.
+| Trampas múltiples independientes: si dos. o más trampas actúan de manela independiente (esto es, ninguna depende del éxito de la otra para acti-
+|yarse), utiliza sus VD para determinar su NE combinado como si se trata-
+¡se de monstruos, de acuerdo con la tabla 3-1 (pág,.49). El NE resultante
+¡es el VD para las trampas combinadas.
+TABLA. 3-14; MODIFICADORES AL VD PARA TRAMPAS MÁGICAS
+Rasgo Modificador al VD LT
+Conjuro de nivel más alto + nivel del conjuro ó +1/7 puntos de 4
+daño medio por asalto*
+*Ver la nota de la tabla 3-13. g A =
+Coste de una trampa mecánica -
+El coste básico de una trampa mecánica s son 1.000 po, Aplica todos Jos] |
+modificadores necesarios de la tabla 3-15 dependiendo de los rasgos que
+hayas añadido para obtener el modificador al coste básico.
+El coste final es igual a (coste básico modificado x VD) + costes extras. El coste mínimo para una trampa mecánica es de (VD x 100) po.
+Después de multiplicar el coste básico modificado por el VD, añade el
+coste de cualquier veneno o dispositivo alquímico que le hayas incorpo-
+Lrado. Si la trampa presenta alguno de estos elementos y tiene rearme aultomático, multiplica el coste del veneno o dispositivo alquímico por 20
+¡para asegurar un suministro adecuado.
+Trampas múltiples: si una trampa consta en realidad de dos o más
+trampas conectadas, determina el precio de mercado para cada una por
+separado y suma los valores. Esto.se aplica tanto a las trampas dependientes como a las independientes (ver sección previa).
+Coste de una trampa de dispositivo mágico
+Crear una trampa de dispositivo mágico cuesta oro y PX, y requiere los
+servicios de un lanzador de conjuros. La tabla 3-16 resume la informa-
+¿ción de coste para las trampas de dispositivo mágico, Sila trampa usa más
+¡de un e ejemplo, un an como disparador sónico o visual ,
+Pe , alarma, que es gratuito a no ser que deba ser laszado por un,
+PNJ; vera continuación). dad
+¡ Los costes de la tabla 3-16 suponen que el constructor está lanzando |
+los conjuros necesarios, o tal vez que algún otro PJ le está proporcionan: |.
+do los conjuros gratis). Si has contratado un PNJ lanzador de conjuros pa- |
+TABLA 3—15; MODIFICADORES AL COSTE PARA TRAMPAS MECÁNICAS
+Rasgo Modificador al VD
+Tipo de disparador
+Localización —
+¿ Proximidad +1.000 po
+¿Contacto ==
+| Contacto (unido) 100 po
+Tipo de rearme
+4 Sin rearme 500 po
+Por reparación 200 po
+Manual —
+Automático +500 po (6 0 si se utiliza con un disparador temporal)
+Tipo de desactivación
+Cerradura +100 po (Abrir cerraduras CD 30)
+Interruptor oculto +200 po (Buscar CD 25)
+, Cerradura oculta +300 (Abrir cerraduras CD-30, Buscar CD 25)
+¿CD para Buscar
+CD para Inutilizar mecanismo
+20 ES SS
+CD salvación Reflejos. (fosos u.otras trampas con TS)
+Bonificador de ataque (Trampa de ataque cuerpo a cuerpo oa distancia)
++90 menos -100 po X (10 - bonificador)
+Bonificador de daño
+Índice de fuerza alto +100X bonificador (máx +4)
+(trampa de ataque a distancia)
+Bonificador por +100 X bonificador (máx +8)
+Fuerza alta (trampa de ataque c/c)
+Rasgos diversos
+Inevitable +1,000 po
+Veneno Precio del veneno usado” (ver tabla 8-3, pág. 299)
+Dispositivo alquímico Precio del objeto* (ver el Manual del jugador)
+*Multiplica el coste por 20 si la trampa tiene rearme automático.
+ra hacerlo, consulta la tabla 7-8: bienes y servicios, en el Manual del jugador, para estos costes.
+Las trampas de dispositivo mágico requieren para su construcción de
+un día por cada 500 po de coste.
+TABLA 3-16: MODIFICADORES DE COSTE PARA TRAMPAS DE
+DISPOSITIVO MÁGICO je
+Rasgo : Modificador al coste
+Conjuro de alarma usado —
+en disparador
+Trampa de un uso
+Cada conjuro usado en la trampa +50 po X nivel del lanzador x nivel del
+conjuro, +4 PX Xx nivel de lanzador x
+nivel del conjuro j
+Componentes materiales + coste de los componentes materiales. |
+Componentes de PX + total de componentes de PX x 5 po
+Cada conjuro usado en la trampa +500 po X nivel del lanzador x nivel del |
+conjuro, +40 PX x nivel de lanzador x
+nivel del conjuro
+Componentes materiales + coste de todos los componentes
+1 E as materiales x 100 po
+Componentes de PX + total de componentes de PX x 500 po

@@ -1,0 +1,104 @@
+HOMBRE LAGARTO,
+Como se describe en el Manual de monstruos, los hombres lagarto
+son humanoides reptilianos primitivos que acechan en lugares
+pantanosos. La mayoría de ellos tienden a la neutralidad, pero la
+tribu de ejemplo descrita a continuación es una excepción. Los
+encuentros con los hombres lagarto de la Garra oscura pueden
+formar la base de una serie de aventuras.
+Los Garras oscuras son hombres lagarto homicidas, endurecidos por la infusión alquímica de la sangre de un dragón negro,
+que buscan conquistar todas las tierras de otras razas humanoides.
+Espoleados por su demente rey Yarshag, y druidas fanáticos, los
+Garras oscuras marchan desde su pantano a una siniestra cruzada.
+CAMPEÓN DE LA GARRA OSCURA
+Este enorme humanoide reptiliano posee escamas teñidas de negro.
+Empuña una clava descomunal.
+CAMPEÓN DE LA GARRA OSCURA (EN FURIA) VD 4
+Varón hombre lagarto Bbr 3
+Humanoide Mediano (reptiliano) NM
+Inic +1; Sentidos Avistar +1, Escuchar +7
+Idiomas común, dracónico
+CA 18, toque 9, desprevenido 18; esquiva asombrosa (+1 Des, +4
+armadura, +5 natural, -2 por furia)
+Vel 40' (8 casillas)
+C/C alfanjón de gran calidad +11 (2d4+9/18-20) y mordisco +8
+A distancia jabalina +5 (1d6+6)
+Atq base +4; Prs +10
+Opciones de ataque Lucha a ciegas, furia 1/día (8 asaltos)
+Equipo de combate jabalina relampagueante, poción de fuerza de
+toro
+Características Fue 22, Des 13, Con 20, Int 8, Sab 12, Car 8
+CE contener la respiración (30 asaltos), movimiento rápido,
+sentido de las trampas +1
+Dotes Ataque múltiple, Lucha a ciegas
+Habilidades Avistar +1, Equilibrio +6, Escuchar +7, Nadar +12,
+Saltar +19
+Posesiones equipo de combate más armadura de cuero +1,
+alfanjón de gran calidad, 2 jabalinas
+Cuando no está en furia, el campeón de la Garra oscura tiene las
+siguientes estadísticas:
+CA 20, toque 11, desprevenido 20
+C/C alfanjón de gran calidad +9 (2d4+7/18-20) y mordisco +6
+A distancia jabalina +5 (1d6+4)
+Prs +8
+Características Fue 18, Con 16
+CE contener la respiración (64 asaltos)
+Habilidades Nadar +10, Saltar +17
+La mayoría de comandantes de campo y campeones de la Garra
+oscura son bárbaros. Estos bersérker fueron los primeros hombres
+lagarto creados por el proceso alquímico de Yarshag.
+El campeón de la Garra oscura descrito aquí posee las siguientes
+puntuaciones de característica, antes de los ajustes raciales y los
+incrementos de característica por DG: Fue 15, Des 13, Con 14, Int
+Estrategias y tácticas
+Los campeones de la Garra oscura son combatientes de cuerpo a
+cuerpo directos, que lideran las cargas de la tribu sumidos en su
+profunda furia. Al igual que los soldados, estos campeones son
+expertos en la lucha en condiciones de mala visibilidad.
+Los campeones lideran partidas de guerra de entre seis y 10
+soldados. También actúan como guardaespaldas y sargentos para
+los druidas de la tribu.
+CHAMÁN DE LA GARRA OSCURA
+Un imponente humanoide reptiliano, adornado con múltiples talismanes, alza sus manos para llamar de los cielos al relámpago mientras
+grita una orden.
+CHAMÁN DE LA GARRA OSCURA VD 6
+Hembra hombre lagarto Drd 5
+Humanoide Mediano (reptiliano) NM
+Inic +0; Sentidos Avistar +3, Escuchar +3
+Idiomas aurano, común, dracónico, druídico
+CA 18, toque 10, desprevenido 18 (+3 armadura, +5 natural)
+Fort +7, Ref +5, Vol +8; +4 contra aptitudes sortílegas de las fatas
+Vel 30' (6 casillas); zancada forestal
+C/C 2 garras +4 cada una (1d4) y mordisco +2 (1d4)
+Atq base +4; Prs +4
+Opciones de ataque Lucha a ciegas
+Acciones especiales forma salvaje 1/día (5 horas), lanzamiento de
+conjuros espontáneo (convocar aliado natural)
+Equipo de combate poción de curar heridas moderadas
+Conjuros de druida preparados (NL 5):
+3: llamar al relámpago (CD 16), veneno (toque c/c +4, CD 16)
+22: nube brumosa, piel robliza, resistencia de oso
+1.2: enmarañar (CD 14), niebla de oscurecimiento, saltar,
+zancada prodigiosa
+O: crear agua, curar heridas menores, detectar magia, luz,
+resistencia
+Características Fue 10, Des 10, Con 15, Int 12, Sab 16, Car 12
+CE compañero animal, compartir conjuros, contener la
+respiración (60 asaltos), empatía salvaje +8 (+4 con bestias
+mágicas), pisada sin rastro, vínculo con el compañero
+Dotes Ataque múltiple, Conjurar en combate, Lucha a ciegas
+Habilidades Avistar +3, Concentración +10, Conocimiento de
+conjuros +5, Equilibrio +9, Escuchar +3, Montar +2, Nadar +9,
+Saber (Naturaleza) +7, Saltar +9, Supervivencia +9, Trato con
+animales +6
+Posesiones equipo de combate más armadura de cuero +1, capa
+de resistencia +1
+Compañero animal lagarto gigante (MM, página 274)
+El chamán típico de la Garra oscura es ambicioso, inteligente y
+carismático. Estos hombres lagarto ven a Yarshag como un ser casi
+divino, cuyos decretos deben ser obedecidos. Consideran que la
+Naturaleza es una fuerza destructiva que existe para servir a los
+hombres lagarto, y son los responsables de la captura y entrenamiento de monstruos, el liderazgo de las partidas de guerra y las
+purgas de la tribu en busca de herejes. Luchan junto a los soldados
+de la Garra oscura, aunque prefieren emplear sus conjuros para
+apoyar sus asaltos desde lejos, enzarzándose en combate cerrado
+sólo si se ven obligados.

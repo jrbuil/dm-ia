@@ -1,0 +1,82 @@
+Tatterdemanimal
+Constructo Pequeño
+Dados de golpe: 1d10 (5 pg)
+hiciativa: +5
+Velocidad: 40 VÍ, 40' (torpe)
+CA; 16 (+1 tamaño, +5 Des) Toque 16, desprevenido
+Ataques: golpetazo +1 c/c
+Daño: golpetazo 1d4
+Hente/Alcance: AX5/5
+Ataques especiales: — controlar hospedador, agarrón mejorado, envol
+Cualidades espec:: rasgos de constructo, inmunidad a armas embo
+tlvaciones: Fort +0, Ref +5, Vol +4
+Cxuacterísticas: Fue 10, Des 21, Con = Int 10, Sab 19, Car 15
+Terreno/Clima: cualquiera
+Organización: solitario, pareja o banda (3-4)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: caótico neutral (normalmente)
+Avance: 2-3 DG (Pequeño)
+Cazador del arroyo
+Constructo Mediano
+Dados de golpe: 8d10 (44pg)
+Iniciativa: +1
+Velocidad: 20, V1 20' (torpe)
+Cu 21(+1 Des, +10 natural ) Toque 11, desprevenido
+Maques: golpetazo +7 c/c
+Daño: Golpetazo 1d6+1
+Hente/Alcance: SxS/S
+Ataques especiales: — controlar hospedador, partículas rutilantes,
+agarrón mejorado, envolver
+Cualidades espec.: rasgos de constructo, inmunidades
+Silvaciones: Fort +2, Ref +3, Vol +5 Fort +4, Ref +4, Vol +8
+Características: Fue 13, Des 13 Con —, Int 10, Sab 16, Car 17
+Trreno/Clima: cualquiera
+Organización: solitario, pareja o banda (3-4)
+Vilor de desafío: 5
+Tesoro: ninguno
+Alineamiento: neutral (siempre
+Avance: 9-16 DG (Mediano) 17-24 DG (Grande)
+dteños. Normalmente, se encuentran cerca de cementerios y lupes donde hasta hace poco se han producido batallas mágicas,
+Un diablillo común parece un conjunto de ropa, sin armonía y
+iinportador alguno. Los tejidos parecen estar en buenas condiciones
+y probablemente se podrian utilizar, si se le pudieran quiter
+constructo.
+lombate
+combate. CU
+Un diablillo común dirige a su hospedador en e
+Cuando ha perdido el control sobre él, o cuando ya no lo necesi-
+Diablillo común
+Constructo Mediano
+golperazo +4 c/c
+golpetazo 1d6+3
+5xX5/S
+ver controlar hospedador, agarrón mejorado, asfixiar,
+envolver
+tadas Rasgos de constructo
+cualquiera
+Solitario, pareja o banda (3-4)
+ninguno
+neutral (siempre)
+4 DG (Mediano); 5-9 DG (Grande)
+Shrapnyl
+Constructo Grande
+20, VL1O' (torpe
+1/20 24 (1 tamaño + 15 natural), toque 9, desprevenido 24
+golperazo + 12 c/c, o comada 1d8+4
+golpetazo 1d8+4, cornada 1844
+nube de acero, controlar hospedador, agarron
+mejorado, envolver
+rasgos de constructo, vulnerabilidad a estallar
+cualquiera
+solitario o pareja
+ninguno
+neutral (siempre)
+Enorme)
+Controlar hospedador (Sb): la aptitud de control del diablillo sobre el hospedador, tiene una sa
+vación de Voluntad (CD 14).
+Agarrón mejorado (Ex): el bonificador de presa de un diablillo es de +4.
+Asfixiar (Ex): un díablillo común puede asfixiar a una criatura envuelta, extrayendo el aire de sus pulmones. Este ataque automáticamente supone 1d4 puntos de daño por asalto.
+AZADOR DEL ARROYO
+Los cazadores del arroyo suelen encontrarse en los aledaños de
+los campamentos de enanos, gnomos y semimfernales, Se for-

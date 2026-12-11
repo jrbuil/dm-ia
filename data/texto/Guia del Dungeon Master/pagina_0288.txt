@@ -1,0 +1,64 @@
+personaje haya descansado y recuperado conjuros; esto es, ese espacio de conjurose pierde del total de conjuros preparados, como si se hubiera lanzado.
+Elaborar una poción requiere un día. !
+Dote de creación de objeto requerida: Elaborar poción,
+PRECIOS BASE DE LAS POCIONES (SEGÚN LA CLASE DEL CREADOR)
+; Nivel de conjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+¿*El nivel de lanzador es la mitad de su nivel.
+¿Los precios se basan en que la poción se prepara al mínimo nivel de lanzador.
+COSTE BASE PARA ELABORAR UNA POCIÓN (SEGÚN LA CLASE
+DEL CREADOR)
+¿Nivel deconjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+*El nivel de lanzador es la mitad de su nivel,
+¿Los precios se basan en que la poción se prepara al mínimo nivel de lanzador.
+CREACIÓN DE ROLLOS DE PERGAMINO
+¿El personaje necesita proveerse de los materiales adecuados de escritura,
+¡cuyo coste ha sido sumado al coste de inscripción del rollo de pergamino:
+¿12'5 po X el nivel del conjuro X el nivel del lanzador. Todos los materiales
+¿e instrumentos de escritura necesarios para inscribir el rollo de pergami-
+¿no deben ser nuevos y no haber sido utilizados antes, El personaje debe
+pagar el coste total de inscripción de cada rollo de pergamino sin importar cuántas yeces haya inscrito el mismo conjuro previamente.
+El creador debe haber preparado el conjuro que ha de ser inscrito (o de-.
+be conocerlo, en el caso de hechiceros o bardos) y debe aportar cualquier;
+componente material o de foco que requiera el conjuro. Si lanzar el conju- |
+ro hace que se reduzca el total de PX del lanzador, debe pagar el coste en PX.
+al empezar el rollo de pergamino además del coste en PX por hacerlo, De .
+igual manera, los componentes materiales se consumen cuando se empieza a escribir, pero los focos no (un foco usado en la inscripción de un rollo
+de pergamino puede ser reutilizado). Inscribir desencadena el conjuro preparado, haciendo que no sea posible lanzarlo hasta que el personaje haya
+descansado y recuperado conjuros; esto es, ese espacio de conjuro se pierde
+del total de conjuros preparados, como si se hubiera lanzado.
+La inscripción de un rollo de pergamino requiere un día por cada
+11,000 po del precio base.
+Dote de creación de objeto requerida: Inscribir rollo de pergamino.
+PRECIOS BASE DE LOS ROLLOS DE PERGAMINO (SEGÚN LA
+CLASE DEL CREADOR)
+Nivel de conjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+*El nivel de lanzador es la mitad de su nivel.
+Los precios se basan en que el rollo de pergamino se inscribe al mínimo nivel de
+lanzador.
+COSTE BASE PARA INSCRIBIR UN ROLLO DE PERGAMINO
+(SEGÚN LA CLASE DEL CREADOR)
+Nivel de conjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+*El nivel de lanzador es la mitad de su nivel.
+Los precios se basan en que el rollo de pergamino se inscribe al mínimo
+nivel de lanzador.
+CREACIÓN DE VARITAS
+El personaje necesita ciertos materiales, siendo el más obvio un bastoncito o las piezas de la varita que será ensamblada. El coste por los materiales
+ha sido sumado al coste de creación de la varita: 375 po x nivel del conju-;
+ro X nivel de lanzador. Las varitas están siempre completamente cargadas
+(SO cargas) al crearse.
+PRECIOS BASE DE LAS VARITAS (SEGÚN LA CLASE DEL
+CREADOR)
+Nivel de conjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+*El nivel de lanzador es la mitad de su nivel.
+Los precios se basan en que la varita se construye al mínimo nivel de
+lanzador.
+COSTE BASE PARA ELABORAR UNA VARITA (SEGÚN LA CLASE
+DEL CREADOR)
+Nivel de conjuro Clr, Drd, Mag Hcr Brd Pld, Exp*
+*El nivel de lanzador es la mitad de su nivel.
+Los precios se basan en que la varita se construye al mínimo nivel de
+lanzador,
+El creador debe haber preparado el conjuro que ha de ser guardado (o
+¿conocerlo, en el caso de hechiceros o bardos) y debe aportar cualquier
+¿Componente material o de foco que requiera el conjuro. Se necesitan
+50 de cada uno de los componentes, uno por cada carga. Si lanzar los

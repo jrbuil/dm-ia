@@ -1,0 +1,72 @@
+ELEMENTAL DE LA TORMENTA
+Una oscura nube tormentosa crepita con relámpagos y reverbera
+con un estruendo sordo de truenos.
+Un elemental de la tormenta, la encarnación elemental de una
+tormenta viviente, muestra la misma naturaleza violenta y
+repentina de una tempestad. Casi nunca abandona su plano natal
+a menos que sea convocado o llamado, pero cuando lo hace es
+capaz de desplegar una gran destrucción.
+Cuando no se encuentran en el plano Elemental del aire, los
+elementales de la tormenta buscan las corrientes naturales y son
+felices en mitad de una rugiente tormenta eléctrica.
+Los elementales de la tormenta hablan aurano, pero pocas
+veces deciden hacerlo. La voz de un elemental de la tormenta es
+como un trueno distante.
+COMBATE
+Los elementales de la tormenta son muy fogosos, pero prefieren
+luchar en terreno abierto, en zonas agrestes, donde puede evitar los
+obstáculos volando. Permanecen en el aire siempre que es posible,
+manteniéndose fuera del alcance de sus enemigos. Su aptitud
+especial de truenos y relámpagos les proporcionan un ataque a
+distancia del que carecen la mayoría de los demás elementales.
+Maestría del aire (Ex): las criaturas aéreas reciben una
+penalización de —1 al ataque y al daño contra un elemental de la
+tormenta.
+Descarga (Sb): una vez por asalto, como acción gratuita, un
+elemental de la tormenta puede infligir una descarga eléctrica
+a un solo enemigo a menos de 10”. Este ataque inflige daño eléc-
+Elemental de la tormenta
+trico no letal a los adversarios vivos (Fortaleza mitad). La CD de
+la salvación se basa en la Constitución.
+Tamaño Altura Peso CD Fortaleza Daño
+Pequeño a 4 lb. 12 1d4
+Truenos y relámpagos (Sb): una vez por minuto, como una
+acción de asalto completo, un elemental de la tormenta puede
+emitir una explosión de truenos junto con relámpagos.
+El trueno inflige daño sónico (consulta la tabla) a todas las
+criaturas a 60” o menos del elemental de la tormenta.
+El relámpago es una línea de 120' que inflige daño eléctrico
+(consulta la tabla). Un TS de Reflejos reduce este daño a la mitad.
+La CD de la salvación se basa en la Constitución.
+Tamaño CD salvación  Dañosónico Daño Eléctrico
+Pequeño 12 1d6 2d6
+Mediano 14 2d6 4d6
+Curación eléctrica y sónica (Ex): los elementales de la Z
+tormenta no reciben daño de ataques eléctricos o sónicos. Por el $
+contrario, cualquier ataque eléctrico, como contacto electrizante o =
+relámpago zigzagueante, o cualquier ataque sónico, como explosión de S
+sonido, dirigido contra un elemental de la tormenta le cura 1 punto S
+de daño por cada 3 puntos de daño que hubiese causado el ataque. El >
+elemental de la tormenta no puede curarse atacándose a si mismo. S
+LOS ELEMENTALES DE LA TORMENTA
+EN EBERRON
+En el escenario de campaña de EBERRON, los elementales de la
+tormenta azotan el plano de Kythri, donde domina el caos. Los
+elementales de la tormenta encontraron su camino hacia Eberron
+en cualquier momento en que Kythri y el plano Material coexistieron. Los gnomos de Zilargo y los drow de Xendrik utilizan
+ocasionalmente a elementales de la tormenta atados para alimentar vehículos y objetos mágicos, una actividad peligrosa dado el
+carácter temperamental de los elementales. El 15 de lharvion del
+997 AR, en la ciudad de Puerto Trolan, el intento fallido de atar un
+elemental de la tormenta a un barco volador de la casa Lyrandar
+acabó con la muerte de cuatro artesanos mágicos gnomos y causó
+daños irreparables al barco.
+CÓMO CONVOCAR ELEMENTALES
+DE LA TORMENTA
+Los elementales de la tormenta se pueden añadira la lista de criaturas
+que pueden ser convocadas utilizando los conjuros de convocar monstruo y convocar aliado natural, como se muestra en la tabla inferior.
+Elemental Lista de conjuros
+Pequeño Convocar monstruo IV, convocar aliado natural 111
+Mediano Convocar monstruo VI, convocar aliado natural V
+Grande Convocar monstruo VII, convocar aliado natural VI
+Enorme Convocar monstruo VI!!, convocar aliado natural VI!
+Mayor Convocar monstruo IX, convocar aliado natural VI!!

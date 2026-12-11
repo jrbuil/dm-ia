@@ -1,0 +1,86 @@
+Esta criatura repulsiva parece un cruce entre un humano larguirucho y
+una araña hinchada. Tiene brazos largos y delgados y piernas que salen
+de un cuerpo redondo y carnoso. Posee cabeza de araña y un par de ojos
+negros bulbosos.
+Aunque poco inteligentes, los trácnidos (también llamados ettercap)
+son depredadores astutos. Igual que la araña monstruosa, en cuya
+compañía se les puede encontrar a menudo, son hábiles cazadores y
+tramperos.
+Acechando en las sombras, los trácnidos son criaturas solitarias que
+existen solamente para comer y reproducirse. A menudo construyen
+sus casas cerca de caminos transitados o senderos de caza, donde la
+comida abunda. Prefieren el sabor de la carne aún viva, y a menudo se
+comen a las presas imposibilitadas antes de que mueran.
+Les gustan mucho las arañas y suelen criarlas igual que otros seres
+crían abejas. A veces, esta criatura tiene varias arañas monstruosas como mascotas, que le son tan leales como un perro a su amo
+humano.
+Un trácnido mide unos 6' de altura y pesa cerca de las 200 lb.
+Los trácnidos hablan común.
+COMBATE
+Los trácnidos no son valientes, pero con frecuencia sus trampas
+ingeniosas aseguran que el enemigo nunca llegue a utilizar un arma.
+Cuando esta criatura entabla combate con un enemigo, ataca con sus
+garras de filo penetrante y su mordisco venenoso, aunque por regla
+general no se acerca a distancia de combate cuerpo a cuerpo de cualquier enemigo que todavía sea capaz de moverse.
+Telaraña (Ex): un trácnido puede lanzar una telaraña 8 veces al día.
+Esto es parecido a un ataque con red, pero tiene un alcance máximo de
+50', con un incremento de 10, y solamente resulta eficaz contra objetivos de tamaño Mediano como máximo. La telaraña sujeta a la víctima.
+en el sitio, impidiéndole moverse. |
+Una criatura enmarañada puede escapar con una prueba con éxito!
+de Escapismo (CD 13) o rompiendo la tela con una prueba con éxito;
+de Fuerza (CD 17). La telaraña tiene 6 puntos de golpe, dureza 0 y sufte
+el doble de daño infligido por el fuego. l
+Los trácnidos también pueden crear una telaraña pegajosa que
+cubra un cuadrado de entre 5' y 60' de lado. Suelen colocarla para atrapar criaturas voladoras, pero también pueden intentar atrapar presas.
+en el suelo. Las criaturas que se acerquen deben tener éxito en un,
+prueba de Avistar (CD 20) para percibir la tela o caerán en ella y que-.
+darán atrapadas como si hubieran sido alcanzadas por un ataque con.
+éxito de telaraña. Los intentos de escapar o romper la red recibirán un
+bonificador +5 si la criatura atrapada tiene algo por donde caminaroa;
+lo que agarrarse. Cada sección cuadrada de 5' de lado tiene 6 puntos de
+golpe, dureza 0 y sufre el doble del daño infligido por el fuego, C
+Un trácnido puede moverse por su propia red a su velocidad trepa
+dora y puede determinar la posición exacta en la red de toda criatura,
+atrapada en ella. |
+Veneno (Ex): herida, salvación Fortaleza (CD 15); daño inicial 1d6
+Destreza; daño secundario 2d6 Destreza. La CD de la salvación utiliza.
+el bonificador de Constitución e incluye un bonificador racial de +2, .
+Habilidades: los trácnidos poseen un bonificador racial de +4 a las pruebas de Artesanía (construcción de trampas), Ayistar y Esconderse, También
+poseen un bonificador racial de +8 a las pruebas de Trepar y siempre pueden
+elegir 10 en tales pruebas, incluso si están apresurados o amenazados,
+Trasgo, combatiente de 1." nivel ]
+Humanoide Pequeño (trasgoide) y]
+Dados de golpe: 1d8+1 (5 pg) )
+Iniciativa: +1
+Velocidad: 30' (6 casillas)
+CA: 15 (+1 tamaño, +1 Des, +2 cuero, +1 escudo ligero), toque 12,
+desprevenido 14
+Ataque base/Presa: +1/-3
+Ataque: maza de armas +2 (1d6) o jabalina +3 a distancia (1d4)
+Ataque completo: maza de armas +2 (1d6) o jabalina +3 a distancia (1d4)
+Espacio/Alcance: 5'/5
+Ataques especiales: —
+Cualidades especiales: visión en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +1, Vol 1
+Características: Fue 11, Des 13, Con 12, Int 10, Sab 9, Car 6
+Habilidades: Avistar +2, Esconderse +5, Escuchar +2, Montar +2,
+Moverse sigilosamente +5
+Dotes: Alerta
+Entorno: llanuras templadas
+Organización: banda (4-9), partida (10-100 trasgos, más 100% de
+no combatientes, 1 sargento de 3.* nivel por cada 20 adultos y un L
+líder de 4:: 62 nivel), partida de guerra (10-24 trasgos montados en á
+huargos) o tribu (40-400 trasgos, más un sargento de 3:* nivel por
+cada 20 adultos, 1-2 tenientes de 4.2 a 52 nivel, un líder de 6% 82
+nivel, y 10-24 huargos y 2-4 lobos terribles)
+Valor de desafío: 1/3
+Tesoro: estándar
+Alineamiento: neutral maligno (normalmente)
+Avance: según clase de personaje
+Ajuste de nivel: +0
+Este pequeño humanoide tiene una cara plana, nariz ancha, orejas pun-.
+tiagudas, boca amplia y pequeños colmillos afilados. Camina erguido, ¿
+pero sus brazos le cuelgan casi hasta las rodillas, | z
+Los trasgos (también llamados goblins) son humanoides pequeñosa
+los que muchos consideran poco más que una molestia. Sin embargo,
+no conviene ignorarlos por completo, pues su gran número, su rápido

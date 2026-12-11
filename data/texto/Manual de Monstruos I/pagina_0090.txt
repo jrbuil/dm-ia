@@ -1,0 +1,107 @@
+IDES DE LOS DRAGONES DE ORO POR EDAD
+Velocidad Iniciativa CA
+desprevenido 17
+toque 9, despreve
+toque 9, despreve
+E toque 9, despreve
+toque 8, despreve
+: toque 8, despreve
+toque 8, desprev:
+toque 6, despreve
+toque 6, despres
+toque 6, despreve
+toque 2, desprev
+toque 2, despreve
+“También puede lanzar como conjuros arcanos los sortilegios de clérigo y los pe:
+ncantarla para que le conceda buena suerte. Mientras el dragón lleve
+tsa gema, él y todas las criaturas buenas en un radio de 10 por categoría
+de edad del dragón recibirán un bonificador de suerte +1 a todos los TS
+y demás tiradas de dado similares, igual que se haría con una piedra de la
+huena suerte (consulta la descripción de este objeto en la Guía del Dungeon
+Master). Si el dragón le diera la gema a otra criatura, el único que recibiría
+el bonificador sería el portador. El encantamiento dura 1d3 horas más 3
+horasadicionales por categoría de edad del dragón, pero finaliza si la gema
+esdestruida. Esta aptitud es equivalente a un conjuro de 2* nivel.
+Detectar gemas (St): un dragón de oro puede utilizar esta aptitud tres veces
+al día. Este efecto de adivinación es similar al conjuro detectar magia, excepdo que solamente sirve para encontrar gemas. El dragón puede examinar
+'inarco de 60* por asalto, Concentrándose durante 1 asalto, sabrá si hay alguna
+'iedra preciosa dentro de ese arco; 2 asaltos de concentración revelarán la cantidad exacta de gemas; 3 asaltos indicarán sus ubicaciones, tipos y valores exactos.
+Otras aptitudes sortílegas: 3 al día: bendecir (juvenil o más viejo); 1
+tal día: geas/empeño (viejo o más anciano), explosión solar (venerable o más
+¡iejo) y presciencia (gran sierpe).
+E abilidades: Disfrazarse, Nadar y Sanar se consideran habilidades de
+idlase para los dragones de oro.
+Dragón de oro adulto: VD 16; dragón Enorme (fuego); DG 23d12+115,
+30; Ataq base +23; Presa +42; Atq +32 cuerpo a cuerpo (2d8+11, mordisco);
+'Atqcompleto +32 cuerpo a cuerpo (2d8+11, mordisco), +27 cuerpo a cuerpo
+0d6+5, 2 garras), +27 cuerpo a cuerpo (1d8+5, 2 alas), +27 cuerpo a cuerpo
+2d6+16, coletazo); Espacio/Alcance 15/10" (15' con mordisco); AE aplasta-
+"miento, aptitudes sortílegas, armas de aliento, conjuros, presencia pavorosa;
+¡CEbonificador de suerte, forma alternativa, inmunidad a dormir, fuego y paráis, RD 5/mágica, RC 23, respiración acuática, visión en la oscuridad hasta
+ión en la penumbra, vulnerabilidad al frío; AL LB; TS Fort +18, Ref
+Habilidades y dotes: Averiguar intenciones +27, Avistar +30, Buscar +28, |
+Concentración +20, Conocimiento de conjuros +28, Diplomacia +30,
+Disirazarse +28, Engañar +13, Esconderse -1, Escuchar +30, Intimidar +24,
+Moverse sigilosamente +7, Nadar +19, Saber (arcano) +20, Saber (local)
+95, Saber (nobleza y realeza) +15, Saltar +46, Supervivencia +15; Alerta,
+Nivel de
+Aptitudes esp, lanzador* Re
+que 10, Forma alternativa, invulnerabilidad = —
+al fuego, respiración acuática,
+vulnerabilidad al frío
+nido 19
+-13 natural), Te —
+nido 22
+16 natural), Bendecir ze =
+nido 25
+-19 natural), Reducción del daño 5/mágica 59 21
+nido 27
+22 natural),  Bonificador de suerte 72 23
+nido 30
+25 natural), Reducción del daño 10/mágica 9 25
+enido 33
+28 natural),  Geas/empeño, detectar gemas de 27
+nido 34
+-31 natural), Reducción del daño 15/mágica 133 28
+'enido 37
+34 natural), Explosión solar 152 30
+nido 40
+:37 natural), Reducción del daño 20/mágica 178 31
+enido 39
+40 natural),  Presciencia 192 33
+nido 42
+tenecientes a los dominios de Bien, Ley y Suerte.
+Ataque el vuelo, Ataque poderoso, Iniciativa mejorada, Liderazgo, Negociador, Sigiloso, Viraje brusco.
+Aplastamiento (Ex): área de 15 x 15; oponentes de tamaño Pequeño o
+menor sufren 2d8+13 puntos de daño contundente, y deben tener éxito en una
+salvación de Reflejos (CD 26) o quedarán sujetos; bonificador de presa +38.
+Arma de aliento (Sb): cono de 50”, daño 12d10 por fuego, Reflejos CD
+26 (o mayor si intensificado) para mitad de daño; o cono de 50', 6 puntos
+de fuerza, Fortaleza CD 26 (o mayor si intensificado) niega.
+Bonificador de suerte (St): 1 al día: todas las criaturas buenas en una
+emanación de 60' obtienen un bonificador de suerte +1 a todos los TS.
+Forma alternativa (Sh): tres veces al día, un dragón de oro puede
+adoptar cualquier forma animal o humanoide de tamaño Mediano o más
+pequeño a voluntad como acción estándar. Esta aptitud funciona como el
+conjuro de polimorfar lanzado sobre sí mismo a su nivel de lanzador, exceptuando que el dragón no recupera puntos de golpe por cambiar de forma
+y que solamente puede adoptar la forma de un animal o humanoide. La
+criatura puede permanecer en su forma animal o humanoide hasta que
+escoja adoptar una nuevo o volver a su forma natural.
+Presencia pavorosa (Ex): radio de 180, 22 DG o menos, Voluntad CD
+26 niega.
+Respiración acuática (Ex): un dragón de oro puede respirar bajo el
+agua indefinidamente y usar libremente sus conjuros, arma de aliento y
+demás aptitudes mientras está sumergido (bajo el agua, el cono de fuego
+se convierte en un cono de vapor a elevada temperatura).
+Aptitudes sortílegas: 3 al día: bendición. 7* nivel de lanzador.
+Conjuros: como hechicero de 7. nivel.
+Conjuros de hechicero conocidos habituales (6, 8, 7, 5; CD de la salvación
+15 + nivel de conjuro): 0: detectar magia, leer magia, llamarada, luz, mano del
+mago, marca arcana, prestidigitación; 1: escudo de la fe, hechizar persona, impacto
+verdadero, protección contra el mal, proyectil mágico; 2:: curar heridas moderadas,
+nube brumosa, resistir energía; 32: luz abrasadora, sugestión.
+DRAGON DE OROPEL
+Dragón (fuego)
+Entorno: desiertos cálidos
+Organización: cría, muy joven, joven, juvenil y joven adulto: solitario o
+nidada (2-5), adulto, adulto maduro, viejo, muy viejo, venerable, sierpe

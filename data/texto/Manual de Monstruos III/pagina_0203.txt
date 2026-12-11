@@ -1,0 +1,79 @@
+YUGOLOTH
+NS CALOTA
+Esta criatura verde con alas, aunque es grande y obviamente
+poderosa, evoca una sensación de velocidad y agilidad. Su cabeza
+con forma del perro gira rápidamente de un lado a otro, casi
+del mismo modo en que lo hacen las cabezas de los pájaros. Las
+garras que rematan sus poderosos dedos parecen un desafío
+incluso para la mejor armadura.
+Los nycaloth actúan como caballería de élite en los ejércitos
+yugoloth abatiéndose sobre los flancos del enemigo y desgarrando a las tropas desprevenidas. Se sienten orgullosos de su
+habilidad para golpear sin aviso y desaparecer rápidamente antes
+de que el enemigo tenga tiempo de responder.
+Un nycaloth parece una gran gárgola, con poderosos alas de
+murciélago y una piel verde fuerte. Sus cuatro miembros acaban
+en garras afiladas. Su cabeza es vagamente canina, con pequeñas
+orejas palmeadas y cuernos. La mayoría de los nycaloth llevan
+grandes hachas en la batalla. Un nycaloth medio mide 8' de
+altura y pesa 800 lb.
+Los nycaloth hablan infernal, abisal y dracónico.
+Combate
+La táctica predilecta de un-nycaloth-es-usar invisibilidad para
+acercarse por el suelo hasta el enemigo, y a continuación planean
+con sus garras extendidas. Si el oponente sobrevive al ataque, el
+nycaloth lo agarra y lo levanta, alzando el vuelo para dejarlo caer
+desde gran altura.
+Nycaloth
+Las armas naturales de los nycaloth, así como cualquier arma
+que esgrima, se consideran de alineamiento maligno a efectos
+de superar la RD.
+Un nycaloth ataca normalmente utilizando su dote de Ataque
+poderoso, sufriendo una penalización de -3 al ataque y ganando
+un bonificador +3 al daño (+6 con la gran hacha).
+Heridas sangrantes (Ex): una herida realizada por la garra
+de un nycaloth continúa sangrando después de haber inflingido
+el daño. Cada herida sangra 1 punto de daño por cadasasalto
+posterior. Múltiples heridas tienen como resultado una pérdida
+de sangre acumulativa (2 heridas infligen 2 puntos de daño por
+asalto y así sucesivamente). La hemorragia puede detenerse
+solamente con una prueba de Sanar CD 15 o la aplicación de un
+conjuro de curar o cualquier otro tipo de conjuro curativo (sanar,
+sanar a las masas, y similares).
+Agarrón mejorado (Ex): para utilizar esta aptitud, un nycaloth debe impactar con sus dos garras. A continuación, puede
+intentar comenzar una presa como acción gratuita sin provocar
+ataques de oportunidad. Si gana la prueba de presa, establece un
+agarre y puede intentar hacer daño con sus garras, desgarrar al
+objetivo apresado (ver más abajo) o utilizar su aptitud de despegar
+(ver a continuación).
+Despegar (Ex): un nycaloth-sólo-puede utilizar-esta aptitud
+cuando está en el aire. Un nycaloth que consigue agarrar a un
+oponente que no vuele y sea de tamaño Mediano o más pequeño
+puede ascender con la criatura apresada. Cuando lleva una carga
+media (una criatura que pese entre 267 y 532 1b), la velocidad de
+vuelo del nycaloth desciende hasta 60' y sufre una penalización
+=3 a las pruebas de Esconderse y Moverse sigilosamente; estas
+penalizaciones empeoran a -6 con una carga pesada (una criatura que pese entre 533 y 800 lb.). Un nycaloth no puede llevar
+una carga que pese más de 800 lb.
+Desgarramiento (Ex): bonificador de ataque +15, daño
+1d6+5. Un nycaloth que consiga un agarre puede realizar dos
+ataques de desgarramiento con sus patas traseras. Esto incluye
+utilizar la dote Ataque poderoso para sufrir una penalización de
+33 al ataque y ganar un bonificador +3 al daño.
+Aptitudes sortílegas: a voluntad: imagen múltiple, invisibilidad, miedo (CD 17), oscuridad profunda, profanar, teleportar mayor
+(solamente él más 50 lb. de objetos), ver lo invisible.
+Convocar yugoloth (St): una vez al día, un nycaloth puede
+intentar convocar a otro nycaloth o 1d3 mezzoloth con un 30%
+de posibilidades.
+Telepatía (Sb): los nycaloth pueden comunicarse telepáticamente con cualquier criatura que posea un idioma y se
+encuentre a menos de 100”.
+COMANDANTE NYCALOTH
+Los comandantes de las fuerzas nycaloth en los ejércitos
+yugoloth se ganan su rango siendo más grandes, más beligerantes y más duros que sus compañeros.
+El comandante nycaloth descrito aquí tiene las siguientes
+puntuaciones de característica antes de los ajustes raciales y
+de los incrementos de característica por DG: Fue 14, Des 8,
+Combate
+Un comandante nycaloth ataca normalmente utilizando su
+dote Ataque poderoso, sufriendo una penalización de -3 a su
+ataque y ganando un bonificador +3 al daño (+6 al daño con la
+gran hacha).

@@ -1,0 +1,106 @@
+OBJETOS MÁGICOS EN EL CUERPO
+Muchos objetos mágicos necesitan ser llevados por cualquier personaje
+que desee emplearlos o beneficiarse de sus propiedades. Una criatura cuyo cuerpo tenga forma humanoide puede llevar hasta 12 objetos mágicos
+ala vez. No obstante, cada uno de esos objetos deberá llevarse en una pat-,.
+te concreta del cuerpo, o sobre ella. - |
+Un cuerpo con forma humanoide puede llevar equipo mágico en ell
+| que se encuentre un objeto de cada uno de los siguientes grupos, según. j
+| el lugar del cuerpo en el que hay que ponerse el objeto: 4
+,- Una diadema, filacteria, sombrero.o yelmo en la cabeza a
+¡+ Un par de lentes o gafas sobre los ojos |
++ Un amuleto, broche, medallón, collar, presea o. escarabeo alrededor
+, — del cuello -
++ Unatuendo, vestidura o.camisa en el torso
++ Unatúnica o una armadura en el cuerpo (sobre un atuendo, vestidura
+o camisa) ,
+¡+ Uncinturón alrededor de la cintura (sobre una túnica o una armadura)
++ Unacapa, toga o manto sobre los hombros (sobre una túnica o una ar]
+madura) - e
++ Un par de brazales o de brazaletes en los brazos o en las muñecas,
++ Un guante, un par de guantes o un par de guanteletes en las manos |
++ Unanillo en cada mano (o dos anillos en una mano)
++ Un par de botas o de zapatos en los pies
+Desde luego, un personaje puede llevar o poseer todos los objetos del mismo tipo que desee, Puede tener una bolsa repleta de anillos mágicos, por ejemplo, pero sólo puede beneficiarse de los efectos de dos anillos a la vez. Si se po-
+¡ne untercer anillo, no funciona. Esta regla general se aplica a cualquier intento
+| de “doblar” objetos mágicos; por ejemplo, sin personaje se pone otra capa má-
+| gica sobre una que ya esté llevando, los poderes de la segunda no funcionan,
+Algunos objetos mágicos, como un collar de bolas de fuego, pueden llevarse
+| puestos o transportarse sin ocupar espacio en el cuerpo del personaje. En las
+| descripciones de los objetos se indica cuándo poseen dicha propiedad.
+TS.CONTRA LOS PODERES DEOBJETOS
+ES a
+Los objetos mágicos producen conjuros o efectos sortílegos. Para hacer un
+TS contra un conjuro o un efecto sortílego procedente de un objeto mágico,
+la CD es siempre 10 + el nivel del conjuro o efecto + el bonificador de carac-,
+terística de la puntuación de característica mínima necesaria para lanzar ese |
+nivel de conjuro. Por ejemplo, la CD de un conjuro de 2” nivel sería 10 +2]
+(por ser de 2” nivel) + 1 (por necesitar al menos un 12 en la puntuación de |
+característica relevante para lanzar un conjuro de 2> nivel): un total de 13.
+Los bastones son una excepción a esta regla. Considera el TS como si el lanzador lanzara el conjuro, incluyendo el nivel del lanzador y todos los modificadores a la CD de la salvación. Por ejemplo, si Devis el bardo desencadena hechizar persona de un bastón hechizador, tendrá una CD de salvación de 14 debido a
+que Devis tiene 17 en Carisma. Si Mialee la maga desencadena hechizar persona
+¿del mismo bastón, posee una CD de 16 debido a que su puntuación de Inteli-
+| gencia es 18 y tiene la dote Soltura con una escuela de magia (encantamiento).
+_La mayoría de las descripciones de los objetos mágicos dan la CD de
+llos TS contra los diversos efectos, especialmente cuando el efecto no tiene un equivalente exacto en un conjuro (haciendo así que su nivel sea difícil de determinar de otra manera).
+DAÑAR OBJETOS MÁGICOS
+Un objeto mágico no necesita hacerunTS ano ser que esté desatendido, sea
+el objetivo específico de un efecto, o su portador saque un 1 natural en su sal-
+VARIANTE: NUEVOS OBJETOS MÁGICOS
+De la misma manera que te puedes inventar nuevos conjuros y monstruos
+para tus campañas, también puedes inventarte nuevos objetos mágicos. De
+la misma forma que un PJ lanzador de conjuros puede investigar un nuevo
+conjuro, un P] puede ser capaz de inventar una nueva clase de objeto mágico;
+y de la misma manera que has de tener cuidado con los nuevos conjuros,
+también debes tener cuidado con los objetos mágicos nuevos.
+vación. Los objetos mágicos deberían obtener siempre un TS contralos con,
+juros que pudieran dañarlos (incluso contra ataques contra los que normal-|
+mente un objeto mundano no tuviera la oportunidad de salvar). Los objetos |
+mágicos utilizan el mismo bonificador alos TS para todas las salvaciones, no)
+Limporta de qué tipo sean (Fortaleza, Reflejos o Voluntad). El bonificador a!
+Los TS de un objeto mágico es igual a 2 + la mitad del nivel del lanzador (redondeado hacia abajo), Por ejemplo, una linterna de revelación, con un nivel
+| del lanzador de 5, tiene un bonificador en la salvación de Reflejos de +4sise,
+encuentra dentro del radio de acción de una bola de fuego, y un bonificador ;
+_¡en la salvación de Fortaleza de +4 si alguien intenta desintegra ánicas.
+Lexcepciones a esto son los objetos mágicos inteligentes, que hacen salvaciones de Voluntad basándose en sus propias puntuaciones de Sabiduría.
+Los objetos mágicos, a no ser que se especifique lo contrario, sufren daño
+de la misma forma que un objeto normal del mismo tipo. Un objeto mágico ,
+dañado continúa funcionando, pero si es destruido pierde todo su poder, |
+ARAR OBJETOS MÁGICOS
+Algunos objetos mágicos (sobre todo las armas mágicas y los escudos) su-;
+fren daños en el transcurso de una aventura, No cuesta más reparar un,
+Jobjeto mágico con la aptitud de Arte que lo. que cuesta reparar su equivalente no mágico. El conjuro de integrar también puede reparar un objeto;
+mágico, si no estároto del todo, ____________— E
+OBJETOS INTELIGENTES la
+Algunos objetos mágicos, particularmente las armas, tienen su propia inteligencia. Sólo los objetos mágicos permanentes (o sea, los que no tienen,
+un sólo uso o los que no tienen cargas) pueden ser inteligentes. Esto sig]
+Inifica que las pociones, rollos de pergamino y varitas, entre otros obj
+¿nunca son inteligentes. A —)
+Por lo general, menos de un 1% de los objetos mágicos poseen inreli- |
+gencia. Úsalos con moderación en tu campaña, puesto que requiere
+más trabajo de parte del jugador y del DM. O
+Consulta 'Objetos inteligentes', en la pág. 268, para más información.;
+OBJETOS MALDITOS a
+Algunos objetos están malditos: o bien han sido fabricados incorrectamente
+o bien han sido corrompidos por fuerzas ajenas. Los objetos malditos pueden
+ser peligrosos para el usuario o simplemente pueden ser objetos normales
+con pequeños defectos, un requisito inconveniente o un comportamiento
+impredecible. Los objetos generados aleatoriamente están malditos un 5% de
+¿las veces. Si deseas incluir objetos mágicos defectuosos y/o peligrosos en tu
+campaña, consulta 'Objetos malditos en la pág. 272, para más información.
+CARGAS, DOSIS Y USOS MÚLTIPLES
+Muchos objetos, particularmente las varitas y los bastones, tienen limitado su poder por el número de cargas que almacenan. Normalmente, los
+objetos cargados suelen tener como máximo 50 cargas. Si se encuentra un
+objeto de este tipo como parte aleatoria de un tesoro, tira un d%, y divide
+por 2 para determinar el número de cargas restantes ( redondeado hacia
+abajo, mínimo 1). Si el objeto tiene un número máximo de cargas posibles
+distinto de 50, tira de forma aleatoria para determinar cuántas cargas que- ,
+dan. Por ejemplo, un anillo de tres deseos aleatorio tiene 1d3 deseos.
+Los precios listados son siempre para objetos cargados hasta el máximo (cuando se crea un objeto, está totalmente cargado). Para un objeto
+que no tiene valor cuando sus cargas se agotan (lo que sucede con casi todos los objetos con cargas), el valor de un objeto parcialmente usado es,
+proporcional al número de cargas que le quedan. Una varita con 20 car- |
+Utiliza las descripciones de los objetos mágicos de este capítulo como ejemplos quete sirvan de base para nuevos objetos mágicos. Un nuevo objeto mágico
+necesita toda la información que posean objetos mágicos similares ya existentes,
+incluyendo, seguramente, el tipo de activación, el tiempo de activación y el nivel
+del lanzador. También deberías estar preparado para determinar el valor de
+mercado de un nuevo objeto mágico, incluso de uno que los P]s simplemente se
+encuentren, por si acaso un personaje quiere venderlo o duplicarlo.

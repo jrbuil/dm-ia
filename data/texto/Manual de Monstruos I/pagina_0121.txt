@@ -1,0 +1,122 @@
+Dotes: Ataque poderoso, Competencia con arma exótica (espada
+bastarda), Hendedura, Iniciativa mejorada, Lucha a ciegas, Soltura
+con un arma (espada bastarda)
+Entorno: llanuras templadas
+Organización: solitario, banda (2-4) o turba (7-12)
+Valor de desafío: 7
+Tesoro: ninguno
+Alineamiento: cualquiera
+Avance: —
+Ajuste de nivel: +5
+La salvación de Voluntad contra la malevolencia de este fantasma tiene
+una CD de 16.
+CÓMO CREAR UN FANTASMA
+“Fantasma' es una plantilla adquirida que
+puede añadirse a cualquier aberración, animal, bestia mágica, dragón, /
+gigante, humanoide, humanoide
+monstruoso o planta. La
+criatura (a la que llamaremos “criatura base” a
+partir de ahora) deberá
+tener una puntuación
+mínima de 6 en Car
+Un fantasma utiliza todas
+las estadísticas y aptitudes
+especiales de la criatura
+base, a excepción de lo
+que te indicamos aquí.
+Tipo y tamaño:
+el tipo de la misma
+pasará a ser “muerto
+viviente, No vuelvas a
+calcular el ataque base,
+las salvaciones o los
+puntos de golpe de la
+criatura base. Obtiene el
+subtipo 'incorporal' y
+su tamaño no cambia.
+Dados de golpe:
+todos los DG actuales y futuros pasan
+aser d12,
+Velocidad: los fantasmas poseen una velocidad de vuelo
+de 30 (a no ser que la criatura tenga ya una
+superior) con maniobrabilidad perfecta.
+CA: la armadura natural es la misma que la
+poseída por la criatura base, pero solamente se aplica a los
+encuentros etéreos. Cuando el fantasma se manifiesta (consulta más
+abajo), su bonificador de armadura natural es +0, pero éste obtiene un bonificador de desvío igual a su modificador de Carisma o +1 (el que sea mayor).
+Ataque: el fantasma conserva todos los ataques de la criatura base,
+aunque aquellos que dependan del contacto físico no afectarán a las criaturas no etéreas.
+Ataque completo: el fantasma conserva todos los ataques de la criatura base, aunque aquellos que dependan del contacto físico no afectarán a
+las criaturas no etéreas.
+Daño: contra las criaturas etéreas, el fantasma utilizará los valores de
+daño de la criatura base. Contra las criaturas no etéreas, lo normal es que
+no pueda infligir daño físico alguno, aunque sí podrá usar sus ataques
+especiales (si los tiene) cuando se manifieste (consulta más adelante).
+Ataques especiales: el fantasma conservará todos los ataques especiales de
+la criatura base, aunque aquellos que dependan del contacto físico no afectarán
+alas criaturas no etéreas. El fantasma obtendrá también la aptitud de Manifestación además de entre 1 a 3 de los ataques especiales descritos más abajo. Sino
+Fantasmas
+se indica lo contrario, las salvaciones tendrán una CD igual a 10 + 1/2 DG del
+fantasma + el modificador de Carisma del fantasma.
+Apariencia horrenda (Sb): toda criatura viviente en un radio de 60' que
+vea al fantasma deberá tener éxito en una salvación de Fortaleza o sufrirá!
+la consunción permanente de 1d4 puntos de Fuerza, 1d4 de Destreza y
+1d4 de Constitución. Toda criatura que tenga éxito en su salvación contra
+este efecto no resultará afectada por la apariencia horrenda del mismo
+fantasma durante 24 horas,
+Gemido pavoroso (Sb): el fantasma podrá gemir como acción estándar,
+Todas las criaturas viyas en una expansión de 30" deberán tener éxito en
+una salvación de Voluntad o quedarán despavoridas durante 2d4 asaltos,
+Este efecto de miedo es sónico, nigromántico y enajenador. Toda criatura
+que tenga éxito en su salvación contra el gemido no resultará afectada por
+el grito de ese mismo fantasma durante 24 horas.
+Malevolencia (Sb): una vez por asalto, el fantasma etéreo puede fundir
+Í, su cuerpo con una criatura del plano Material. Esta aptitud es similara
+Ze un conjuro de fransmigración lanzado por un lanzador de 10:
+; E nivel (o los DG del fantasma, lo que sea mayor), a
+e excepción de que no necesita recepiZ táculo. Para utilizar esta
+aptitud, el fantasma debe
+haberse manifestado y
+debe intentar moverse
+al espacio del objetivo;
+moverse hacia el espacio
+del objetivo no. provoca
+ataques de oportunidad. El
+objetivo puede resistirse al
+ataque con una salvación con
+éxito de Voluntad (CD 15+el.
+modificador de Carisma del
+fantasma). Toda criatura que
+tenga éxito en su salvación:
+será inmune a la malevolencia de ese fantasma
+durante 24 horas.
+Manifestación (Sb): todos los
+fantasmas poseen esta aptitud.
+Un fantasma habita en el plano
+nar Etéreo y, como criatura
+etérea, no puede afectara
+nada del mundo material
+ni ser afectada por éste,
+Cuando se manifiestán,
+los fantasmas entran
+parcialmente en el
+plano Material y se
+hacen visibles, pero
+siguen siendo incorporales en el plano Material Un
+fantasma manifestado solamente
+puede ser dañado por otras criaturas
+incorporales, armas mágicas o conjuros, con un 50% de posibilidades de ignorar
+cualquier daño que provenga de una fuente corpórea. Un fantasma manifestado
+puede pasar a través de objetos sólidos a voluntad, y sus propios ataques pasana
+ravés de las armaduras. Un fantasma manifestado se mueve sigilosamente.
+Un fantasma manifestado puede golpear con su ataque de toque o arma
+de toque fantasmal (consulta “Equipo fantasmal, más adelante). Un fantasma
+manifestado permanece parcialmente en el plano Etéreo, donde no esincor
+poral, y puede ser atacado por oponentes tanto en el plano Material comoen
+el Etéreo. La incorporeidad del fantasma le ayuda a protegerse de los enemigos,
+en el plano Material, pero no de los que haya en el plano Etéreo. Cuando un
+fantasma lanzador de conjuros se encuentra en el plano Etéreo, sus sortilegios
+no pueden afectar a los objetivos que estén en el Material, pero funcionarán
+normalmente contra las criaturas etéreas. Cuando un fantasma lanzador de
+conjuros se manifiesta, sus sortilegios siguen afectando a los objetivos etéreos
+pero también podrán afectar con normalidad a los materiales (a no ser queel

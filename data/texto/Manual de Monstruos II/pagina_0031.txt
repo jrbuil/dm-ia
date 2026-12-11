@@ -1,0 +1,78 @@
+! ANIMAL TERRIBLE
+) Los animales terribles son versiones mayores, más duras y más
+11 feroces de los animales normales. Tienden a tener un aspecto
+n cruel y prehistórico.
+COMBATE
+Los animales terribles son feroces luchadores que prefieren e
+combate cuerpo 2 cuerpo. Son territoriales, y atacan a cualquiera
+1 que entre en su territorio o amenace sus guanidas,
+Tiros de salvación: todos los tiros de salvación de un animal
+terrible son buenos.
+n P SAPO TERRIBLE
+o En general, estos anfibios son tímidos y poco agresivos, Normal.
+5- mente no son peligrosos para los humanoides.
+Combate
+1 Aunque los sapos terribles no son propensos a combatir, muerden si se les molesta. El ataque de lengietazo del sapo terrible tie-
+|;- neunalcance de 10', sin incrementos de distancia.
+sa Veneno (Ex): el sapo terrible inocula su veneno (salvación de Fore, taleza CD 14) con cada ataque de mordisco con éxito. El daño inicial
+Je y secundario es el mismo (1dé puntos de daño de Constitución)
+11- Agarrón mejorado (Ex): si un sapo terrible logra alcanzar con
+li unataque de mordisco o lengúetazo a otra criatura que sea al mete nos una categoría de tamaño menor que el, infligira daño normal e
+le intentará iniciar una presa como acción gratuita, sin provocar con
+pl. Caballo terrible Alce ter
+16 Animal Grande Animal
+O Iniciativa: +1 0
+de Velocidad: 60 50
+Or toque 10, desprevenido 15 despreve
+ra Ataques: 2 pezuñas +11 c/c golpetaz
+an y mordisco +6 0/0 o cornad
+ño Daño: pezuña 1d6+6, mordisco 1d4+3 golperaz:
+en cornada
+te Frente/Alcance: SxX10/5 10207
+la Ataques especiales:  — pisotear
+re- Cualidades espec.: visión en la penumbra, olfato visión er
+de Salvaciones: Fort +12, Ref+7, Vol +8 Fort +13,
+pE- Caracteristicas: Fue 22, Des 13, Con 22, Fue 24, 1
+ap Habilidades: Ayistar +8, Escuchar +8
+ira
+ay Terreno/Climma: terrestre cualquiera bosques,
+ra templadi
+a2 Organización: solitario o manada (6-30) solitario
+su Valor de desafio: 4 7
+Tesoro: ninguno ninguno
+ru Alineamiento: neutral (siempre) neutral (
+ello un ataque de oportunidad (bonificador a la presa +3), Silo inmoviliza, puede intentar engullir 2.54 ponente. Alternativamente,
+el sapo terrible tiene la opción de realizar la presa normalmente, o
+sencillamente usar la boca para inmovilizar a su oponente. Sufrirá
+un penalizador de -20 a las pruebas de presa, pero el sapo terrible
+no se considerará bajo la presa durante ese período. En cualquier
+caso, cada prueba de presa con éxito que realice en asaltos sucesivos
+infligirá automáticamente daño de mordisco.
+Engullir (Ex): el sapo rerrible puede engullira un oponente apresado que sea al menos una categoria de tamaño menor que él mediante una prueba de presa con éxito (bonificador a la presa +3). Una
+vez dentro del sapo, el oponente sufre cada asalto 1dé puntos de da
+ño contundente y 1d4 puntos de daño porácido del estómago del sa
+po terrible, Una prueba de presa con éxito permite a la criarura engullida trepar fuera del estómago hasta volver a la boca del sapo,
+donde necesitará otra prueba de presa con éxito para esca pa E Alter
+nativamente, una criarura engullida puede tratar de abrirse paso hacia el exterior con sus galTas, O usando un arma cortante O perí Drante ligera. Infligir 10 puntos de daño al buche (CA 13) de esta manera
+creará una abertura lo bastante grande como para poder escapar. Lina
+vez que la criatura logra salir, la acción muscular cierra la abertura, de
+modo que si hay más eponentes engullidos, cada uno deberá abrirse
+paso de este modo. El estómago de un sapo terrible Mediano puede
+contener 2 criaturas Pequeñas u 8 Menudas o menores,
+ble recibe un bonificador racial de
+Habilidades: el sapo ter
+dor racial de +82 las pruebas de Saltar.
+as pruebas de Avistar, Escuchar y Esconderse, y un bonificarible Elefante terrible
+Enorme Animal Gargantuesco
+maño, +7 natural ) toque 8, 10 (+4 tamaño, +44 natural), roque 6,
+nido 15 desprevenido 10
++14 c/c y 2 pezuñas 49 c/c,  golpetazo +26 c/c y dos pisotones
+¿la penumbra, olfato visión en la penumbra, olfato
+6, Escuchar +6 Avistar +8, Escuchar +8, Trepar +23
+colinas y montañas/ bosques y llanuras/cálido
+0 frio
+o rebaño (6-30) solitario o manada (6-30)
+ninguno
+siempre) neutral (siempre
+, (Enorme), 21-30 DG (Gargantuesco),
+3 (Gargantuesco) 31-45 DG (Colosal

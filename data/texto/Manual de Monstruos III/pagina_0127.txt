@@ -1,0 +1,96 @@
+Lumi
+Ajeno Mediano (extraplanario)
+Dado de golpe: 2d8+4 (13 pg)
+Iniciativa: +3
+Velocidad: 20' (4 casillas)(armadura de placas
+y mallas); base 30'
+CA: 18 (Destreza —1, armaduras de placas
+y mallas +7, escudo pesado de acero +2),
+toque 9, desprevenido 18
+Ataque base/Presa: +2/+3
+Ataque: maza de armas de gran calidad +5 c/c (1d
+Ataque completo: maza de armas de gran calidad +5 c/c (1d:
+Frente/Alcance: ss
+Ataques especiales: aptitudes sortílegas
+Cualidades especiales: cabeza flotante, cuerpo luminoso,
+rasgos de ajeno, visión nítida, visión
+en la oscuridad 60'
+Tiros de salvación: Fort +5, Ref +2, Vol +5
+Características: Fue 13, Des 8, Con 15,
+Habilidades: Averiguar intenciones +9, Avistar +9,
+Buscar +7, Concentración +7, Diplomacia
+Escuchar +7, Saber (los Planos) +5, Sanar -
+Dotes: Iniciativa mejorada*, Soltura con un arm:
+(maza de armas)
+Entorno: plano de Energía positiva
+Organización: compañía (2-4 guerreros o clérigos
+de 3.** nivel), escuadra (11-20 guerreros
+o clérigos de 3:" nivel más 2 guerrero/
+clérigo de 8* nivel y 1 clérigo de 122 nivel
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: a menudo legal neutral
+Avance: según clase de personaje
+Ajuste de nivel: +2
+LA SOCIEDAD DE LOS LUMI
+Los lumi tienen una sociedad muy ordenada, con una estricta
+jerarquía basada en su teología. Cada asentamiento es más o
+menos independiente, aunque periódicamente los sumos eclesiásticos de muchas ciudades se reúnen en una catedral escondida que flota solitaria en el plano de la Energía positiva.
+Los lumi se dedican a exterminar a los que engañan y a otros
+mentirosos; nada les gustaría más que invadir el plano Material
+y ejecutar a todas las criaturas deshonestas. Afortunadamente,
+su número es demasiado escaso para semejante castigo, por
+ahora. La población de lumi está creciendo rápidamente. Algunos temen que en menos de 20 años, los lumi puedan tener
+suficientes soldados como para llevar a cabo su visión purificadora. Una invasión de este tipo probablemente tendría graves
+consecuencias.
+LOS LUMI COMO PERSONAJES
+Los personajes lumi poseen los siguientes rasgos raciales:
+— Fuerza +2, Constitución +4, Sabiduría +4, Destreza —2.
+— Tamaño Mediano.
+— La velocidad base de un lumi es 30".
+Cruzado lumi, Gue 2" nivel/Clr 6.* nivel
+Ajeno Mediano (extraplanario)
+20' (4 casillas)(armadura completa +2); base 30' e
+21 (Destreza -1, armadura completa +2 +10, natural»
++2 amuleto de armadura natural +2), toque 9,
+desprevenido 21
+aptitudes sortílegas, conjuros, expulsar muertos vivientes
+auras de energía positiva, cabeza flotante, cuerpo
+luminoso, rasgos de ajeno, visión nítida, visión
+en la oscuridad 60'
+Averiguar intenciones +11, Avistar +9, Buscar +6,
++7, Concentración +11 (+15 conjurando a la defensiva),
++7 Diplomacia +6, Escuchar +8, Saber (los Planos) +4,
+Saber (religión) +3, Sanar +10
+a Ataque poderoso”, Conjurar en combate, Crítico
+mejorado (espadón), Expulsión incrementada, Iniciativa
+mejorada”, Romper arma mejorado, Soltura con un arma
+(espadón)*
+plano de Energía positiva
+solitario, cruzada (30-100 guerreros o clérigos de 3.*
+nivel más 1 cruzado por cada 10 miembros, 5 guerreros o
+paladines de 10* nivel, 3 clérigos de 12? nivel y
+) 1 paladín o guerrero/clérigo de 17* nivel)
+estándar
+a menudo legal neutral
+según clase de personaje
+— Visión en la oscuridad 60".
+— Dados de golpe raciales: un lumi comienza con dos niveles
+de ajeno, los cuales le proporcionan 2d8 DG, un ataque base de
++2 y una salvación base de Fort +3, Ref +3 y Vol +3.
+— Habilidades raciales: los niveles de ajeno de un lumi le
+proporcionan unos puntos de habilidad igual a 5 x(8 +modificador de Int). Sus habilidades cláseas son Averiguar intenciones,
+Avistar Buscar, Concentración, Diplomacia, Escuchar, Sanar y
+Saber (los Planos). Los lumi tienen un bonificador racial +2 a las
+pruebas de Averiguar intenciones, Avistar y Buscar.
+— Dotes raciales: los niveles de ajeno de un lumi le otorgan
+una dote. Gana la dote Iniciativa mejorada como dote adicional.
+— Ataques especiales: aptitudes sortílegas (ver anterior
+mente).
+— Idiomas automáticos: común, lumi. Idiomas adicionales:
+abisal, celestial, enano, infernal.
+— Clase predilecta: clérigo. Todos los clérigos lumi canalizan
+energía positiva sin importar su alineamiento. Un clérigo lumi
+venera a la luz y puede elegir entre los dominios de Ley, Sol y
+Guerra.
+— Ajuste de nivel +2.

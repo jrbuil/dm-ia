@@ -1,0 +1,111 @@
+PLAGA DE F]
+Planta Diminuta (extraplanaria, plaga)
+Iniciativa: +3
+Velocidad: Vl 60' (buena) (12 casillas)
+CA: 16 (natural +1, Destreza +3, tamaño +2), toque :
+desprevenido 13
+Ataque base/Presa: +5/—
+Ataque: enjambre (2d6)
+Ataque completo: enjambre (2d6)
+Frente/Alcance: 10/10
+Ataques especiales: absorción de sangre, distracc:
+polen venenoso
+Cualidades especiales: rasgos de planta,
+rasgos de plaga, sufre la mitad de daño
+perforante y cortante, regeneración
+5, visión en la penumbra
+Tiros de salvación: Fort +7, Ref
+Características: Fue 2, Des 17,
+Habilidades: Avistar +2,
+Escuchar +2, Esconderse +11*
+Dotes: Alerta”, Reflejos rápidos”,
+Soltura con una habilidad
+(polen venenoso)*
+Entorno: Tierras salvajes de las
+bestias
+Organización: solitario, pareja o
+colonia (3-8)
+Valor de desafío: 6
+Tesoro: no
+Alineamiento: siempre
+neutral
+Avance: —
+Ajuste de nivel: —
+Delante de ti puedes ver un
+maravilloso lecho formado por
+centenares de grandes flores rojas,
+salpicadas de oro y negro. Su dulce perfume no es
+lo suficientemente fuerte como para ocultar el olor
+a carne putrefacta. Examinándolas más de cerca, te
+das cuenta de que las flores están plantadas sobre
+cuerpos muertos. De repente, todas las flores se sac
+si una fuerte brisa las levantara por el aire. Se alza
+bandada de gorriones y descienden lentamente a t
+con las flores apuntando hacia arriba y sus tallo
+apuntando en tu dirección.
+Las flores terroríficas son plantas chupadoras
+originarias de las Tierras salvajes de las bestias q
+trasplantadas al plano Material por elfos que confi
+naturaleza.
+Una flor terrorífica individual es una flor carm
+longitud, salpicada con polen dorado y negro, acaba
+espina de 6” de largo rodeada en su base por un en
+raíces de una pulgada de longitud. Pocas criaturas y
+minar a las flores terroríficas con tanto detalle, ya qu
+de flores terroríficas suele encontrarse firmemente
+los cuerpos de sus últimas víctimas.
+ORES
+El p: S En vuelo, una plaga de flores terroríficas parece una bandada
+de pájaros revoloteando suavemente por el aire. Cada flor vuela
+con la espina hacia delante, agitando dos pétalos con la rapidez
+de un colibrí. Las criaturas de las Tierras salvajes de las bestias
+no molestan a los lechos de flores terroríficas, pero los habitántes
+del plano Material a menudo sienten curiosidad por las criaturas
+L5, muertas donde las plantas han arraigado. .
+COMBATE
+Una plaga de flores terroríficas desciende en picado para rodear
+a una criatura y atacarla. No utiliza ninguna táctica excepto
+moverse sobre una criatura y paralizarla con su polen. Evita las
+ón, zonas de frío o calor intenso; por lo demás ataca hasta
+que su víctima muere.
+Absorción de sangre (Ex):
+además del ataque de enjambre, una
+plaga de flores terroríficas hace 1d6
+puntos de daño a la Constitución a
+cualquier criatura viva paralizada o
+inmovilizada cuyo espacio ocupe al
+final de su turno.
+Distracción (Ex): cualquier cria-
+La S tura viva vulnerable al daño de enjambre que comience su turno con una
+Y plaga de flores terroríficas en su casilla
+esta mareada durante 1 asalto; un TS de
+Fortaleza CD 15 anula este efecto. Incluso
+después de un TS con éxito, lanzar o concentrarse en conjuros dentro del área de la
+plaga requiere una prueba de Concentración (CD 20 + nivel del conjuro).
+Utilizar habilidades que requieran
+paciencia o concentración requiere
+una prueba de Concentración CD
+20. La CD de la salvación está
+basada en la Constitución.
+Polen venenoso (Ex): una plaga de
+floresterroríficas exuda constantemente
+un veneno aéreo de contacto en un radio
+de 15. Las criaturas dentro del área o dentro
+de la plaga deben realizar un TS de Fortaleza
+CD 17 o quedarán paralizadas durante 1 asalto. El daño
+Plaga de flores terroríficas — secundario es parálisis durante 1 minuto. La CD de la
+salvación está basada en la Constitución.
+uden, como Regeneración (Ex): el fuego y el frío infligen daño normal a
+n como una una plaga de flores terroríficas.
+y alrededor, Habilidades: “una plaga de flores terroríficas gana un bonifis retorcidos  cador racial +10 a las pruebas de Esconderse en zonas boscosas.
+LAS PLAGAS DE FLORES
+de sangre TERRORIFICAS EN EBERRON
+1e han sido  Lasfloresterroríficasson nativas del plano de Lamannia, el Bosque
+indieron su del crepúsculo y se encuentran en las junglas de Aerenal. Hace
+milenios, los hechiceros elfos que vivían en Xen'drik trajeron
+esí de 1 de las primeras flores terroríficas a Eberron para utilizarlas contra
+ndo en una sus amos gigantes. Las plagas de flores terroríficas continuaron
+tramado de haciendo estragos con los habitantes de las junglas de Xen'drik
+ueden exa- y Aerenal. Los elfos de Aerenal han sido acusados de haber trase una plaga plantado deliberadamente y liberado plagas de flores terroríficas
+plantada en sobre sus enemigos, siendo la más reciente sobre las tribus orcas
+de la Marca sombría.

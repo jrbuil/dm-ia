@@ -1,0 +1,123 @@
+Mague elástico" Ataque base +4, Moilidad
+Expulsión incrementada? Aptitud para expulsar o reprender criaturas
+Expulsión mejorada Aptitud para expulsar o reprender eraturas
+Facildad para la magia ==
+Gantortaleza —
+Impacto sin arme mejorado! -
+Presa rijoracda! Des 13, Impacto sin arma mejorado
+Desviar lechas! Des 13, Impacto sin arma mejorado
+Atrapar bechas! Des-15, Deswiár fledzas, Impacto sis arma mejorado
+Puñetazo aturdidar' Ataque base +4, Des 13, impacto sn arma
+mejprado, Sab 13
+Iniciativa mejorada! -
+Imestigador —
+Liderazgo Nivel B* de personaje
+Lucha a ciegas! =
+Maestria conjuros! Mago de 15 nivel
+Manos hábiles --
+Nepéciador -
+Pereda en cormbate! Int 1
+Derribo mejorado! Pericla en cómbate
+Desarme mejorado! Perñció en combate
+Finta mejorada! Pericia cer combate
+AMuque de torbellino! Ataque base44, Ataque elástico, Des 13, Esquiva,
+Mesilidad, Pescia en combate
+PeraLaasio os
+Fasirear -
+Recarga rápida! Competencia con ballesta
+Fefejos de combate" felejos rápidos =
+Spilaso —
+Solturá don ur arrria Ataque base 41, Competencia cor et arma
+Especiabización con un arma! * Competencia con el arma, nivel d/ de guérreso,
+Soltura con un arma con el arma
+Solteras major con un arma? * Competencia cón el atra, nivel 87 de guerrero,
+Soltura.con un arma con el arma
+Especialización mayor con un armal* Competencia con el arma, Especialización con
+un arma con ebarma, nivel 127 de guerrero,
+Soltura-con un sema con el pera, Soltura magos
+can un arma can el arma
+Sotura conins escuelade magia?
+Sóltura mayor con escuela de magia? —
+Soltura.con ina habilidad”
+Sutleza con las armas?? Ataque base +1, Competencia con el asma
+Voluntad de hierro =
+Dotes de creación de objeto Prerrequisito
+Elaborar poción Nivel che larneados 3,
+Fabricar armas y armaduras mápicas Wivelde tanzador 57
+'abicar bastón Mivel de larnicachor 12
+Fabricaricatro Nivel de lanzador 9/*
+fabnaar objeto maravilloso Nivel de Lanzador 37
+Fabricarawaritir Nivel de lanzador 5!
+Forjar anillo Nivel he Larmencios 12
+Inscribireollo- de pergamino Nivel de tanzador 1:
+Dotes metamágicas Prerrequisito
+impiar conjuro —
+Apresurás conjuro —
+Conjuraren séendio —
+Coruarar sen raoverse =
+Extender conjuro —
+Intersificar conjuro -
+Mawmnizar conjuro -
+Potenciar compuro E
+Polongar conjuro —
+Ln guerrero puede elegirasta dote corno una de sus dotes adicionales,
+Puedes obtener esta dote varias veces, 5us electos no se apllan: Cada vez que adquiera
+' Puedes adquirir esta dote varias veces: 5us efectos se apilan.
+Puedes mover antes y después de un itaque cuerpo a Cuerpo
+Puedes expulsar o reprender d yecesm48 por dla
++1 nivel paradas pruebas de expulsión
+Bonif +2 en las pruebas de Conocimiento de conjuros y Usar objeto mágico
+Bonificador+2a las salvaciónes de Fortaleza
+5e te consdera armado aunque estés desarmado:
+Bonificador +44 las pruebas de presa. sin ataque de oportunidad
+Deswlás un ataque a distancia por asalto
+Puedes atrapar Un atague a distancia desnado
+Aturde 4 un oponente cor un impacto sin-arma
+Boniicador+1 ¿las pruebas de imiciafiva
+Bonificador +2 a las pruebas de Buscar Reunir InfoHmación
+Atras allegados y seguidores
+Vuelve a tirarla posibilidad de fallo por acotación
+Puedes preparar algunos confuros-sin-un libro de conjuros
+Bonificador +2 alas pruebas de Juego de manos y Uso de cuerdas
+Bonificador +24 das pruebas: de Averiguar intenciones y Diplomacia
+Cambia bonifcador de ataque por ¡CA (rredos: E puntos]
+Bonificador +4 4 los imentos de derribo; sin ataque de oportunidad
+Bonificador +44 los intentos de desarmar, sin ataque de oportunidad
+Fintar en combate corno acción de mowriento
+Lin ataque cuerpo a cuerpo comtra E ada oponente a no rrás de 5'
+Bonificador «Ta les pruebas de Engañar e Intirricar
+Lisas la habilidad de Supenssencia para tastrear
+Recargas lás ballestas más rápido
+Ataques de oportunidad adicionales
+Bonifcador 44 4des salvaciones de Reflejos
+Bonifcador+2.en les pruebas de Esconderse y Moverse sigilosamente
+Bonificador +14 las tiradas de ataque con el arma elegida
+Bonificador +2 en las tadas de daño con el arma elegida
+Benirador +23 las tirades de ataque corel arma elegida
+Banificador +4 en las tiradas de daño-cor el armá elegida
+Boni.+1 adas CD de las sahaciones contra una escuela de magia determitada
+Bona, +10 las CD de las sahaiciones contra una escueta de magia determinada
+Bonifcador +34 l=5 pruebas con la habilidad elegida
+Livia el modificador de Des en lugar del de Fue en las tiradas de ataque con
+armas ligeras de corpo:a cuerpo
+Bonifcador +2 en das salvaciones de Voluntad
+Beneficio
+Crear pociones mágicas
+Crear armas, armaduras y escudos mágicos
+Fabricar bastones
+Fa brcar cetras
+Fabric objetos maravillosos
+Fabeicirtraritas
+Crear anillos mágicos
+Ereartollos de pergarnino mágicos
+Benelcio
+Dobla el sicanor del conjuro
+Lánzas un conpuro como a0ción gratuita
+Larzas-conjuros sin el componente verbal
+Larnisas un Conjura sir componerie somática
+Dabla el des de un conjuro
+Lanas un conjuroca rayar nivel
+Masimiza los efectos numéricos vasables de un conjuro
+Aumenta dos electos nurmáricos variables de un conjuro en un 5046
+Dobla la duración debeonjuno
+s la dote se aplica a una nota arma, habilidad, escuela de mágla, ele

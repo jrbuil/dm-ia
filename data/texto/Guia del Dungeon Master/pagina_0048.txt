@@ -1,0 +1,96 @@
+mapa. Pon notas describiendo todo aquello que: sea importante, incluido
+el contenido de las habitaciones (estatuas, estanques, mobiliario, pilares,
+escalones, pozos, cortinas...). Planea minuciosamente las áreas que estén
+relacionadas entre sí debido a habitantes similares aliados. Sitúa las trampas, sin olvidar anotar la ubicación de los resortes que van a activarlas. Ten
+presente el alcance de los conjuros: si un PNJ mago se encuentra en un
+lugar y sabes que puede lanzar un conjuro en concreto, ahórrate tiempo
+¡en el desarrollo de la partida: apunta por adelantado qué efectos produce
+Idicho conjuro.
+Mientras trazas el mapa, piensa cómo representarás cada área en la
+mesa de juego. Por ejemplo, no es buena idea diseñar un sitio con mu-
+¡chas áreas que se salen del tablero en el que coloques las miniaturas. Si
+.esprobable que los jugadores pasen varias veces por dos habitaciones adyacentes, hazlas lo bastante pequeñas como para que quepan juntas en el
+tablero. Z d
+Recuerda que los PJs son los catalizadores de los cambios. Mientras
+juegas, ve apuntando los cambios producidos por su presencia; incluso
+¡puedes llegar a anotar esos cambios directamente sobre el mapa. Ésta es
+¡la mejor manera de que cuando pasen por allí una segunda vez, puedas
+¡acordarte de qué puertas fueron derribadas, qué trampas dispararon, qué
+tesoros se llevaron, qué guardias neutralizaron, etcétera.
+Crear la clave: estas claves no son más que un conjunto de notas (tan
+detalladas o tan escuetas como quieras) que describen el contenido de cada área, PNJs (descripción, estadísticas, posibles acciones) y todo aquello
+que haga especial a ese lugar. Por ejemplo, en el mapa de un exterior puedes marcar una zona en que puede haber un desprendimiento si se cruza,
+'un puente sobre un río guardado por hombres lagarto, y la guarida de un
+¡basilisco (con bastantes detalles: su interior repleto de tesoros, antiguas
+¡posesiones de las víctimas petrificadas y medio comidas al fondo de la ca-
+¡verna). Cada anotación debe incluir todo lo necesario para jugar el en-
+¡cuentro y, si en un área no va a ocurrir nada, no te molestes en poner na-
+¡da en la clave. AS
+Muchas aventuras en dungeons son aventuras basadas en localizacio-
+¡nes. Consulta la sección “El dungeon, en la pág. 57, así como la aventura
+de ejemplo en un dungeon que hay en la pág, 78.
+Una aventura basada en localizaciones permite alos PJs conducir la acción, Si llegan a una bifurcación en el sendero, son libres de decidir qué
+camino seguirán. No importa lo que elijan, en qué orden o si llegan a seguir un sendero concreto, Los personajes pueden abandonar el lugar y.
+volver, muchas veces empezando la aventura de nuevo tal y como la dejaron (aunque algunos aspectos del lugar pueden haber cambiado; todo
+depende de lo estático que sea el lugar; lee más adelante).
+Las aventuras basadas en localizaciones son fáciles de jugar una vez
+has hecho todos los preparativos. Toda la información está ante ti: en el
+mapa y en la clave. Entre las dos cosas, el mapa y la claye con las descripciones, se deberían cubrir todas las acciones potenciales que los PJs puedan realizar durante la aventura.
+Las aventuras basadas en localizaciones son atractivas para los PJs sólo
+¡por la propia fama de los lugares, pero a veces es una situación la que deisencadena la aventura que lleya a los PJs hasta ellos. Una vez se ha llega-
+¡do a destino, tu mapa y la clave entran en juego.
+ESTÁTICO O DINÁMICO
+Aveces las aventuras basadas en localizaciones ocurren en un lugar totalmente estático. El mapa muestra unas ruinas llenas de monstruos que las
+habitan donde, además de trampas y otros peligros, hay antiguos tesoros
+escondidos. Los PJs pueden llegar en cualquier momento, quedarse
+mientras lo deseen, salir cuando quieran y volyer luego y encontrarlo todo como lo dejaron (es posible que otros monstruos se hayan establecido
+¡allí y hayan hecho de las ruinas su nuevo hogar, o que unos cuantos se
+¿hayan marchado; quizá los monstruos hayan activado una trampa por lo
+¡que ya no afectará a los PJs, o. que una trampa que dispararon los PJs haya
+¡vuelto a ser armada).
+Es muy fácil diseñar una aventura basada en localizaciones. No necesitas pensar en cómo interactúan los habitantes de las diferentes zonas de
+encuentro, y cada encuentro sólo tiene en cuenta la premisa ¿qué ocurrirá cuando lleguen los PJs?
+Algo muy distinto sería un templo-fortaleza drow, un buen ejemplo
+de localización dinámica. Normalmente, las localizaciones dinámicas .
+presuponen algún tipo de organización inteligente. A medida que los PJs |
+se adentran en el lugar, descubren que ciertas acciones realizadas en lu-
+¡gares concretos afectan a los encuentros en otras zonas. Por ejemplo, si
+¿los PJs matan a dos de las sacerdotisas drow del templo-fortaleza, pero deijan escapar a una tercera, el templo movilizará sus habitantes, los defensores patrullarán de zona en zona y, ante desconocidos, estarán más propensos a atacar que a hablar. Tal vez las dos sacerdotisas muertas se
+¡levanten de entre los muertos como vampiras y comiencen a crear en-
+|gendros vampíricos como guardaespaldas.
+Diseñar una localización dinámica es un poco más complicado que
+una estática. Además de crear un mapa y una clave (que pueden variar
+mucho a medida que se desarrolle la partida), debes tener en cuenta algunos puntos como los que se detallan a continuación:
+»  Crealos planes defensivos de los habitantes: “Si los guardias son atacados usarán el gong para dar la alarma. El sonido del gong se oirá en
+las áreas A, B y D. Los que están en esas áreas se pondrán la armadura y volcarán las mesas para disponer de cobertura. El hechicero del
+área B lanzará un conjuro de invisibilidad sobre sí mismo y sobre el
+bárbaro”.
++» Desarrolla supuestos condicionales en las diferentes áreas: “Si alguien
+toca las tres gemas sacrílegas de encima del altar, se abren las puertas
+Infernales del área 5, que permiten el acceso a la ciudad de Dis, y además se conyocan 3d4 diablos barbazus que se instalan en el dungeon
+recorriéndolo de día, y al caer la noche realizan incursiones por el exterior del mismo en un radio de 5 millas”.
+je Crea los planes a largo plazo de los lugareños: “En el plazo de un
+mes, los trasgos habrán terminado la muralla de la zona 39, Con estas defensas cubriéndoles las espaldas empezarán el asalto a las cavernas de los kóbolds en las áreas 32-37. Si nadie interviene, en tres:
+semanas los trasgos limpiarán las cuevas de kóbolds y el trasgo adepto se hará con la varita de rayo relampagueante que está en la cámara
+secreta del área 35”.
+AVENTURAS BASADAS
+La muerte del rey. La Lluvia de fuego incoloro, La llegada del circo a la villa. Desapariciones inexplicables, Comerciantes de Druus que buscan
+guardaespaldas para sus caravanas. Los sucesos pueden desembocar en
+aventuras que involucren y envuelvan a los PJs en situaciones sorprendentes. Este tipo de aventuras pueden estar pensadas para ser del tipo:
+“Ocurre esto y si los PJs hacen aquello entonces sucederá lo siguiente”.
+Esto desarrolla una serie de sucesos influenciados por las acciones de los
+PJs. Las reacciones de los PJs cambian los sucesos que van a ocurrir, el orden en que ocurren, o ambas cosas a la vez.
+En este tipo de aventuras, los PJs normalmente tienen un objetivo
+que va mas allá de “Matar a todos los monstruos”, “Pillar tanto tesoro
+como sea posible”, o incluso “Explorar una zona”. En lugar de lo dicho,
+la aventura se centra en cumplir algún objetivo específico. Los encuentros se suceden como resultado de esto, tanto como consecuencia
+de sus acciones como por fuerzas contrarias que intentan pararlos, o
+ambas cosas a la yez.
+Este tipo de aventuras se describe de una forma mucho más fundamentada en una historia, porque son mucho más similares a un libro o a
+una película que a la simple exploración de un lugar pasivo, Generalmente, las ayenturas basadas en sucesos no requieren una clave habitación por habitación, sino más bien una serie de rotas de lo que ocurre en
+cada momento. Aquí hay algunas ideas para organizar estas notas:
+Organigramas: si dibujas cuadrados o círculos conectados con descripciones de sucesos en ellos, tendrás una manera fácil de visualizar lo
+que va a suceder. “Mientras los PJs investigan el asesinato, si preguntan al |
+¡posadero, éste les dirá que la noche anterior vio a alguien sospechoso va-
+¡gabundeando por la parte trasera del establo. Si le preguntan específica-
+¡mente sobre Gregor, les indicará dónde vive”. En este ejemplo, el organigrama presenta dos líneas que parten del posadero. Una va hacia el

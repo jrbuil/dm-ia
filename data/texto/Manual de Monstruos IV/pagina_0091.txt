@@ -1,0 +1,106 @@
+Posesiones equipo de combate más armadura completa, escudo
+pesado de acero, mangual de gran calidad, capa de resistencia +1
+Aunque algunos gnoll adoran a Erythnul, la mayoría de tribus
+rinde pleitesía a Yeenoghu, el príncipe demoníaco de los gnoll.
+Como señor demoníaco, Yeenoghu carece del poder de un verdadero dios, pero “bendice” a sus seguidores con visitas de demonios
+que comunican sus deseos. Estos demonios a veces se aparean
+con los gnoll, produciendo semiinfernales que inician linajes de
+gnoll infernales. Los gnoll semiinfernales a menudo se convierten
+en caudillos de sus tribus, y sus vástagos gnoll infernales actúan
+como sus lugartenientes. Muchos semiinfernales exigen que sus
+hijos se conviertan en clérigos de Yeenoghu, para compensar a su
+príncipe y darles acceso a magia curativa.
+Los clérigos infernales de Yeenoghu actúan como consejeros y
+guardaespaldas del líder de la tribu, más que como guías espirituales. La aprensión que sienten los gnoll por Yeenoghu se extiende
+únicamente a aquellos sirvientes que demuestran ser lo bastante
+fuertes como para mandar. La mayoría de clérigos de Yeenoghu
+escoge Destrucción, Guerra o Mal como sus dominios. Subordinados directamente a su cacique tribal, estos clérigos suelen
+conservar sus conjuros de curación para sí mismos y su líder.
+La clériga infernal aquí descrita posee las siguientes puntuaciones de característica, antes de los ajustes raciales y aumentos
+de puntuación característica por DG: Fue 13, Des 10, Con 14, Int
+Estrategias y tácticas
+Los clérigos infernales gnoll tienen tanta autoridad como el líder
+de la tribu les conceda provisionalmente. Cuando dispongan de
+mando directo sobre otros gnoll podrán seramos despiadados, pero
+si carecen de dicha autoridad se ocuparán de sus asuntos. Los clérigos
+infernales gnoll nunca se alejan de su líder a menos que se lo ordene,
+disfrutando de su influencia como consejeros directos y temerosos
+de la ira de su señor si no están a la vista cuando se los necesite.
+En combate, los clérigos infernales gnoll dependen de otros
+guerreros para que entretengan a sus enemigos, mientras lanzan
+sus conjuros desde lejos. Una vez protegido por su magia, el clérigo
+se lanzará al combate con su mangual y conjuros de infligir. Guardará sus conjuros de curación para sí mismo y su jefe. Siempre
+busca la oportunidad de lanzar su toque de fatiga sobre un enemigo
+que ya haya sido afectado por perdición o causar miedo.
+ESCLAVISTA
+Este humanoide es algo más alto que un humano medio. Tiene un
+cuerpo peludo y una cabeza similar a la de una hiena, con una melena
+marrón-grisácea. Sus ojos reflejan un brillo malicioso en la penumbra,
+mientras desenrolla una red.
+ESCLAVISTA VD 3
+Varón Gnoll Exp 2
+Humanoide Mediano CM
+Inic +1; Sentidos visión en la oscuridad 60”; Avistar +3, Escuchar +2
+Idiomas gnoll
+CA 17, toque 11, desprevenido 16; Defensa con dos armas (+1
+Des, +4 armadura, +1 escudo, +1 natural)
+Vel 30' (6 casillas)
+C/C espada corta de gran calidad +9 (1d6+4/19-20) o
+C/C espada corta de gran calidad +7 (1d6+4/19-20) y espada
+corta de gran calidad +7 (1d6+2/19-20)
+A distancia arco largo compuesto de gran calidad +5 (1d8+4/x3)
+A distancia red toque +0 (enmarañar, Mdj, página 121)
+Atq base +3; Prs +7
+Opciones de ataque enemigo predilecto (humanos +2)
+Equipo de combate poción de gracia felina, poción de fuerza de toro
+Características Fue 18, Des 13, Con 18, Int 8, Sab 12, Car 6
+CE empatía salvaje +0 (-4 bestias mágicas)
+Dotes Combate con dos armas”, Rastrear*, Soltura con un arma
+(espada corta), Voluntad de hierro
+Habilidades Avistar +3, Esconderse +5, Escuchar +2,
+Supervivencia +6
+Posesiones equipo de combate más camisote de mallas de
+gran calidad, 2 espadas cortas de gran calidad, arco largo
+compuesto de gran calidad (bonif. +4 Fue) con 20 flechas
+Los gnoll capturan esclavos con regularidad en sus asaltos a asentamientos de otras razas. Tratan a estos esclavos con dureza y tienden
+apensar en ellos como una despensa viviente, porlo que repondrán
+“existencias” siempre que puedan. Esta tarea suele recaer en los
+esclavistas. En la jerarquía de la manada, el esclavista suele ocupar
+el escalafón más bajo, por encima de la población normal.
+El esclavista descrito aquí posee las siguientes puntuaciones de
+característica, antes de los ajustes raciales y aumentos de puntuación
+característica por DG: Fue 14, Des 13, Con 15, Int 10, Sab 12, Car 8.
+Estrategias y tácticas
+Un esclavista gnoll rara vez actúa solo. Lo más frecuente es que una
+mescolanza de gnoll y hienas vayan con él. Las tribus más grandes
+pueden reunir grupos de esclavistas, mientras que las más pequeñas quizá envíen a uno con algunas hienas como compañeras.
+En combate, el esclavista empleará tácticas no letales para que
+algunos enemigos sobrevivan al combate y se conviertan en esclavos. Permitirá que sus compañeros carguen al combate, mientras él
+se esconde y se desliza furtivamente en busca de un momento para
+lanzar su red. Si cuenta con la ventaja de la sorpresa, el esclavista
+tratará de retener a sus aliados mientras bebe sus pociones. Una vez
+se una al combate, intentará enredar a uno o dos rivales. Después
+les propinará varios golpes no letales, recurriendo al daño letal sólo
+si se ve acorralado o un enemigo demuestra gran resistencia. Los
+gnoll y las hienas que siguen al esclavista no aceptan muy bien las
+órdenes de su líder provisional, pero saben que no deben alimentarse de los enemigos atrapados en las redes o aquellos reclamados
+por el esclavista. Las criaturas que queden inconscientes serán
+arrastradas de vuelta al campamento gnoll y encerradas.
+“Cuidaos de los gnoll, ya que son los peones de un demonio.
+No dejéis que aumenten sus filas, ya que convertirán sus
+tierras y las vuestras en eriales. Aborrecedlos, ya que son
+heraldos de la muerte.”
+—-Cornelius, clérigo sátiro de Ehlonna
+ENCUENTROS DE EJEMPLO
+Los gnoll pueden dar pie a encuentros excepcionales para personajes de casi cualquier nivel.
+Esclavistas (NE 6): un esclavista, dos gnoll ordinarios (MM,
+página 137) y cuatro hienas vagan por las lindes de un bosque, en
+busca de humanoides que comer o apresar. Las hienas cargarán
+contra cualquier objetivo potencial nada más verlo, mientras
+que los gnoll se quedarán detrás para lanzar flechas. El esclavista
+seguirá a las hienas al combate. Cuando los lanzadores de conjuros
+O arqueros enemigos estén neutralizados en las redes, llamará a
+los gnoll para que acudan a primera línea.
+Grupo de incursión (NE 9): un clérigo infernal gnoll está al
+mando de tres esclavistas, ocho gnoll ordinarios y cuatro hienas.
+Su misión es arrasar hasta los cimientos un asentamiento cercano

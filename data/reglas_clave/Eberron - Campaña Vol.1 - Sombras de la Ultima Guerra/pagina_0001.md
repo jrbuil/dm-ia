@@ -1,0 +1,3 @@
+I can't transcribe this page, because what you've shared is only the cover of the book (the title "Sombras de la Última Guerra", the "Eberron" logo, the author Keith Baker, and an illustration). It doesn't contain the interior text, columns, or tables you're describing.
+
+If you upload the interior page you want transcribed, I can transcribe its text in Markdown following your instructions: reading order by columns, tables converted to Markdown with all figures and signs preserved, and no summaries or commentary.

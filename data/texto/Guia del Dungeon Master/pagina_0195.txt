@@ -1,0 +1,119 @@
+Competencia con armas y armaduras: los Magos
+ren ninguna competencia con armas ni armaduras.
+Conjuros diarios: el entrenamiento de esta clase de
+tra en los conjuros arcanos, Por tanto, cuando consigue 1
+Mago rojo, el personaje obtiene nuevos conjuros diarios,
+hubiera adquirido un nivel en una clase lanzadora de cor
+¡que perteneciese antes de adoptar esta clase de prestigio.
+| ganará ningún otro beneficio que un personaje de esa cl
+Lner (dotes metamágicas o de creación de objetos adicion
+¿bardo o asesino, etc.). En esencia, esto significa que el p
+¡nivel de Mago rojo al de otra clase lanzadora de conjuro
+¡sea, ala hora de calcular sus conjuros diarios y su niv
+Si el personaje pertenece más de una clase lanzadora de conjuros arcanos antes de adoptar esta clase de +
+prestigio, tendrá que decidir a cual de ellas añadirá
+cada nivel de Mago rojo que consiga, a fin de de- £
+¿terminar sus conjuros diarios.
+¡ Especialización mejorada: al convertir-
+¡seen Mago rojo, aumenta la devoción del per-
+¡sonaje por la escuela de magia en que esté especializado. A cambio, debe sacrificar su estudio
+en una o más escuelas de magia. El Mago rojo
+debe elegir otra escuela o escuelas prohibidas,
+según las reglas del Manual del jugador. Jamás A
+podrá volver a aprender sortilegios de esas es- ¿
+cuelas prohibidas, y no podrá elegir aquellas
+¡que haya seleccionado como mago de 1: ni-
+Lvel, Podrá seguir utilizando los conjuros
+¿prohibidos que haya aprendido antes de con- *
+¡vertirse en Mago rojo, incluyendo el uso de ob-.. Y
+[jetos que se activen mediante finalización de
+¡conjuro o desencadenante de conjuros. Por ejem- E
+Lolo, Ghorus Toz está especializado en la escuela $
+| de transmutación, Sus escuelas prohibidas son
+labjuración y encantamiento, Al convertirse
+en Mago rojo, debe elegir otra escuelas
+prohibidas, y opta por escoger conjuración..
+Defensa de especialista: un Mago rojo
+adquiere un bonificador en los TS contra con- q
+juros que pertenezcan a la escuela en la que es- j
+tá especializado. Dicho bonificador comienza
+siendo de +1 y aumenta. en niveles superiores, tal y como muestra la tabla 6-15,
+Poder de conjuro: en 2; nivel, un Mago ro- Y,
+jo adquiere un bonificador que aumenta su nivel de lanzador efectivo a la hora de calcular las variables de los
+conjuros y en las pruebas de nivel de lanzador. El bonif
+¿siendo de +1 y aumenta en niveles superiores, tal y. come
+16-15, Esta aptitud se apila con otros beneficios de pode
+¡afecten a los sortilegios de la escuela en que esté especializ
+| _Dote adicional en 5* nivel, el Mago rojo adquiere una c
+ha de ser de creación de objetos, metamágica o la dote de Ma
+Líder de círculo: en 5; nivel, el personaje gana la c.
+vertirse en líder de círculo, que es. la persona que actúa
+magia de círculo de los Magos rojos (consulta los Nueve
+go rojo, más adelante).
+Inscribir tatuaje: en 7/ nivel, el Mago rojo adquiere l:
+los tatuajes mágicos de los magos zhayinos a los novicio:
+estén dispuestos a ello, concediéndoles la dote Foco tatua
+¿los en su círculo,
+¡ — Gran líder de círculo: en 102 nivel, el Mago rojo pus
+jun gran círculo, que puede incluir hasta nueve particip
+gar de tener sólo cinco.
+Nuevos rasgos del Mago rojo
+En un principio, la clase de prestigio de Mago rojo fue dise
+parte del Escenario de campaña de los Reinos olvidados *, y se b
+rojos no adquie- glas exclusivas de dicha campaña, Las hemos incluido para que puedas com-,
+a prender mejor cómo funciona la clase, pero piénsatelo dos veces antes de |
+prestigio se cen- añadirla a una campaña que no se desarrolle en los Reinos olvidados,
+in nueyo nivel de
+como sitambién| Nueva dote: Foco tatuado [especial]
+juros arcanos ala ! | Llevas los poderosos tatuajes mágicos de un Mago rojo de Zhay.
+Sinembargo,noj. 1  Prerrequisitos: especialización en una escuela de magia,
+ase pudiera obte- | Región: Zhay. —
+ales, aptitudes de | Beneficio: suma +1 ala. CD de todos los TS que se realicen contra con-,
+ersonaje sumael;  _,juros que pertenezcan a la escuela en la que estás especializado, Cuando
+s arcanos que po- | lejecutes sortilegios de dicha escuela, añades un bonificador de +1 a las]
+el de lanzador. pruebas de nivel de lanzador (1d20 + nivel del lanzador) para superar la
+; resistencia a conjuros de una criatura.
+_Especial: solamente los personajes con la dote Foco tatua- /
+do pueden tomar parte en la magia de círculo de los Ma-/
+gos rojos (consulta a continuación),
+' Magia de círculo
+Algunos de los conjuros mas poderosos y espectaculares que se |
+ejecutan alo largo y ancho de Faerún, se realizan mediante la magia de círculo, Se trata de una forma de magia basada en la cooperación, que permite al personaje que dirige el círculo elevar |
+f _significativamente su nivel y alcanzar unos resultados que, de
+' otromodo, estarían fuera de las posibilidades de los lanzadores
+que integran el círculo. Los Magos rojos de Zhay utilizan la
+magia de círculo con frecuencia y en Faerún abundan los rela-,
+tos acerca de otras modalidades de magia de círculo. !
+Participación: para ser apto y poder tomar parte en la].
+magia de círculo, es indispensable poseer la dote Foco ta-|
+tuado (ver más arriba). y
+Uno de los lanzadores de conjuros, generalmente. el]
+personaje más poderoso o experimentado que esté pre-|
+sente, se sitúa en el centro del círculo, en lo que se conoce!
+como el puesto de líder. Para poder ser líder de círculo, un.
+Mago rojo debe ser, como mínimo, de 5* nivel,
+Para formar un círculo hace falta un mínimo de dos participantes, aparte del líder, que puede llegara estar asistido por
+cinco participantes como máximo, en un círculo normal Un
+Mago rojo de 10; nivel puede dirigir un gran círculo, en el
+que pueden llegar a tomar parte otros nueve participantes.
+Todos aquellos que formen parte de un círculo deben situar-
+5 -— se a menos de 10' del líder de éste, que se encontrará en el centro,
+“ar wcop Poderes del círculo: la función básica de la magia de círculo
+Mago rojo es aumentar el poder del líder mediante la energía de quienes
+lo integran, para lo que se requiere una hora ininterrumpida de concentración por parte de todos los participantes, así como del propio líder del
+icador comienza círculo. Cada integrante ejecuta uno de sus conjuros preparados, que es
+) muestra la tabla absorbido por el círculo sin que produzca más efecto que el de haber sido
+r de conjuro que gastado por su lanzador. Los niveles de conjuro ejecutados por los partiado el Mago rojo. cipantes sirven para calcular los niveles adicionales que posee el círculo,
+lote adicional, que Cada nivel de conjuro puede emplearse para los siguientes propósitos: |
+estría en conjuros. Aumentar el nivel de lanzador del líder en uno por cada nivel adicioypacidad de con- nal del círculo que se gaste (hasta un máximo de nivel de lanzador 40;).
+como foco en la Este beneficio se aplica a las variables de un conjuro que dependen del
+os rasgos del Ma- nivel, como el alcance o la duración, y. alas pruebas de nivel (las que se realizan para disipar, para superar la RC, etc.).
+aptitud de hacer Aplicar las dotes metamágicas Intensificar, Maximizar o Potenciar |
+cualificados que conjuro a los sortilegios que tenga preparados en ese momento el líder |
+do y admitiéndo- del círculo. Cada nivel adicional del círculo cuenta como uno de los ni: |
+o veles de conjuro extra que se necesitan para aplicar la dote metamágica a]
+de ser el líder de ¡un sortilegio, El líder puede añadir una de las tres dotes mencionadas a!
+antes más, en lu- un conjuro, incluso en el caso de que no las conozca o a pesar de que ]
+Pe de la dote eleye el nivel del sortilegio más allá del límite normal que sea capaz de lanzar el líder (hasta un máximo de 20. nivel).
+Estos efectos duran 24 horas o hasta que son utilizados. Los niveles adiñada para formar |. ¡cionales del círculo pueden dividirse según juzgue adecuado el líder. Por
+asa en algunas re- + ejemplo, el Mago rojo Jauz Var dirige un círculo en el que toman parte

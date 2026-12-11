@@ -1,0 +1,98 @@
+Tanta 2-16: EL MAESTRO DE ESPÍAS
+Ataque S.de S.de S.de
+Nivel — base Fort Ref Vol Especial
+indetectable, identidad
+secreta
+defensa contra
+escudriñiamiento
+aura mágica
+42 +3 +1 +4  +l Identidad secreta, mente
+escun
+Se 43 +1 +4 +1 Disiparescudriñamiento
+72 +5 +2 +5 +2 Coberturaprofunda,
+identidad secreta
+Juego de manos +16, Moverse sigilosamente +14, Piruetas +14,
+Reunir información +14, Saltar +1; Iniciativa mejorada, Soltura
+con una habilidad (Engañan), Sutileza con las armas.
+Idiomas: común, elfo.
+Alineamiento indetectable (Ex): el alineamiento de
+Gilifar está oculto como si estuviera bajo los efectos de un
+conjuro de alineamiento indetectable siempre activo.
+Ataque furtivo (Ex): Gilifar inflige 4d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza.
+Este daño adicional se aplica a los ataques a distancia si el
+objetivo se encuentra a 30'o menos. Las criaturas con ocultación, las que no tengan una anatomía reconocible y aquellas
+inmunes al daño adicional de los impactos críticos no son
+vulnerables a éste. Gilifar puede elegir causar daño no letal
+con su ataque furtivo, pero sólo con un arma diseñada para
+este propósito, como una cachiporra.
+Aura mágica (St): Gilifar puede utilizar aura mágica de
+'Nystul a voluntad.
+Cambio relámpago (Ex): Gilifar puede ponerse un disfraz
+en 1d3 minutos y ponerse o quitarse armaduras en la mitad
+del tiempo habitual.
+Defensa contra escudriñamiento (Ex): Gilifar obtiene
+un bonificador de +3 a las salvaciones de Voluntad contra
+los conjuros de adivinación (escudriñamiento), así como a
+las pruebas de Avistar realizadas para detectar los sensores
+creados por éstos.
+Encontrar trampas (Ex):
+maro desactivar trampas con una CD de 20 o superior. Puede
+utilizarla habilidad de Buscar para localizar trampas mágicas
+y la de Inutilizar mecanismo para desactivarlas (CD de 25 +
+el nivel del conjuro utilizado para crearlas). Si su resultado
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+ilifar puede encontrar, desaro desarmarla.
+Esquiva asombrosa (Ex): Gilifar conserva su bonificador
+de Destreza a la CA incluso aunque la cojan desprevenida o
+sea atacada por un enemigo invisible (a pesar de ello, segur
+perdiéndolo en el caso de quedar inmovilizada).
+Evasión (Ex): de verse sometida a un ataque que normal
+mente permite un TS de Reflejos para medio daño, Gilifa
+ho sufre ninguno si realiza la salvación con éxito
+Identidad secreta (Ex): Gilifar ha adoptado una ident
+dad secreta como Falimet, una lastimosa mendiga que pid
+limosna cerca de la puerta de la ciudad.
+Rasgos de semielfo: los semielfos tienen inmunidadals
+efectos mágicos de dormir. Para todos los efectos relaciona
+con la raza, se considera que un semielfo es un elfo.
+Posesiones: armadura de cuero +2, anillo de protección +1, est
++1, capa de resistencia +1.
+MAESTRO DE MÚLTIPLES
+o FORMAS (Ml
+Un maestro de múltiples formas no tiene una que consider,
+propia. En vez de ello, ocupa el cuerpo que le sea más come
+niente según el momento. Mientras otros basan su identidad
+en sus formas externas, uno de ellos se acerca en realidad
+más a su verdadero yo mediante sus transformaciones. Pr
+fuerza, su noción de la propia identidad está cimentada m
+en su apariencia externa, sino en su alma, única constant
+real en su persona. Es la fuerza interior de esa alma lo quele
+permite tomar cualquier forma y seguir siendo él mismoen
+el interior.
+La senda del maestro de múltiples formas es ideal par
+aquellos lanzadores de conjuros de cualquier raza que hanexpe
+rimentado el cambio de forma y anhelan más de él. Uno deests
+personajes podría erigirse en una gran fuerza en el mundotant
+para bien como para mal. Uno maligno en particular represente
+una terrible amenaza, ya que puede aparecer dondequiera,
+cualquier cuerpo. Los mismos oponentes pueden enfrentarses
+él una y otra vez, en una forma tras otra, sin nunca darse cuenta
+de que en realidad afrontan un único enemigo.
+Los maestros de múltiples formas PNJs son generalmente
+solitarios que se mueven entre comunidades de diverss,
+criaturas según se les antoje. No obstante, a veces encuentran
+trabajo como espías o exploradores.
+La descripción que aquí presentamos es una versión
+actualizada de la clase de prestigio cambiante originalmente
+incluida en Señores de lo salvaje.
+Adaptación: los maestros de múltiples formas puedenst'
+introducidos en una campaña de muchas maneras. Podrían
+formar un grupo de élite de espías y exploradores, ser miem
+bros de alto rango de un culto adorador de doppelgángesso
+bien un pequeño grupo de druidas que ven belleza y pode
+en todas las formas de la naturaleza, no tan solo en las delos
+animales o los elementales.
+Dado de golpe: d8.

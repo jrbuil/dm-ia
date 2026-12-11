@@ -1,0 +1,98 @@
+Clase de armadura: o se utiliza el bonificador de armadura natural del diablillo, O bien el de la criatura
+base (si lo tuviere), dependiendo de cual sea el ma
+Mayor e
+Ataques: idénticos a los de la criatura base,
+modificados con modificadores de aptitud
+nuevos
+Daño: idéntico al de la criatura base,
+Ataques especiales: el diablillo os
+tenta el control de todos los ataques
+especiales que posea la criatura
+base, la que Lc luye conjuros Y
+aptitudes sortilegas. Los ata
+ques especiales del diablillo, envolver y agarron mejorado, no se
+encuentran disponibles mientras
+controla al hospedador.
+Cualidades especiales: tanto el
+diablillo como la criatura base,
+conservan todas sus cualidades
+especiales propias
+Easgos de constructo: un Capturado es inmune a los electos
+enajenadores, el yeneno, sueño, la parálisis, el arurdimiento, la enfermedad, los efectos mortales, los efectos nigrománticos y todo electo que requiera de una salvación de Forta
+eza, salvo si también actúa en objetos. La criatura no está sujera a
+golpes CrtIcos, daño atenuado, daño de característica, consunción
+de caracteristica, consunción de energía o muerte por daño masi
+vo. La parte del diablillo no puede curarse a sí misma pero puede
+ser curada mediante reparación; la parte de la criatura base se cura
+normalmente. No se puede hacerlo revivir o resucitar. Un captura
+do tiene visión en la oscuridad (60' de distancia).
+Sentidos (Ex): el diablillo ve y escucha tanto como la eriatura
+base
+Daño compartido (Ex): un ataque contra un capturado inflige la
+mitad del daño al diablillo y otro tanto a la criatura controlada.
+Salvaciones: un capturado utiliza las salvaciones de Fortaleza,
+Reflejos y Voluntad del diablillo.
+Características: un capturado hace uso de las puntuaciones
+de la criatura base de Constitución, Inteligencia, y Carisma y de
+las puntuaciones de Fuerza, Destreza y Sabiduría del diablillo,
+Habilidades: idénticas a las de la criatura base.
+Dotes: idénticas a las de la criatura base.
+Terreno/Clima: idéntico al del diablillo,
+Organización: solitario, pareja o banda (3-4).
+Valor de desafío: Idéntico al de la criatura base +2.
+Tesoro: estandar,
+Alineamiento: idéntico al del diablillo.
+Avance: idéntico al de la criatura base.
+Ejemplo de capturado
+Aquií se presenta un ejemplo de capturado, utilizando un osgo co
+mo criatura base junto al diablillo común.
+Osgo capturado/diablillo común (trasgoide)
+Constructo Mediano
+Dados de golpe: diablillo 3d10 (16 pg) y osgo 3d8+3 (16 pg)
+Iniciativa: +2
+Velocidad: 30
+CA: 20 (+22 Des, +5 natural +2 armadura de cuero, +1
+escudo pequeño de madera), toque 12, desprevenido 15
+Ataques: maza de armas +4 c/c, o jabalina +4 a
+distancia
+Daño; maza de armas 1d842, jabalina 1d6+2
+“rente/Alcance: 5x5'/8'
+Cualidades especiales: visión en la oscuridad 60,
+rasgos de constructo, sentidos, daño compartido
+Salvaciones: Fort +2, Ref +3, Vol 43
+Caracteristicas: Fuela, Des15, Con13, 1nt10,
+Sab15, Cao
+Habilidades: Avistar +5,
+Esconderse +4, Escuchar +5,
+Moverse sigilosamente +7
+lrepar +2
+Dotes: Alerta
+Terreno/Clima: cua Iquiera
+Organización: solitario,
+pareja o banda (3-4)
+Valor de desafio: 4
+Tesoro: estándar
+Alineamiento: neutral (siempre)
+Avance: según clase de personaje
+Rasgos de constructo: un osgo capturado es inmune a los efectos
+enajenadores, el veneno, sueño, la parálisis, el aturdimiento, la enfer
+medad, los efectos mortales, los efectos nigrománticos y todo efecto
+que requiera de una salvación de Fortaleza, salvo si también actúa en
+objetos. La criatura no está sujeta a golpes críticos, daño atenuado, da
+ño de característica, consunción de caracteristica, consunción de
+energía, o muerte por daño masivo. La parte del diablillo común no '
+puede CUTrarse a si misma, pero puede ser curada mediante tepatación
+la parte del osgo se cura normalmente. No se le puede revivir o resucitar. Un osgo capturado tiene visión en la oscuridad (60' de distancia)
+Sentidos: los dos componentes del osgo capturado ven y es
+cuchan lo mismo que el osgo.
+Daño compartido(Ex): el ataque contra un osgo capturado
+intlige la mitad del daño (redondeando a la baja) al diablillo y otro
+tanto (redondeando al alza) al osgo.
+_—_ CRIATURA QUIMERICA
+Las criaturas quiméricas son híbridos que combinan los rasgos de |
+una cabra monstruosa y un dragón cromático, además de los de
+una tercera criatura, que debe ser un animal, bestia o sabandija
+Una criatura quimérica posee al menos tres cabezas. La cabeza de
+cabra se sitúa a la derecha de las otras dos. Posee unos ojos ámbar
+muy brillantes y unos largos cuernos ocres. La cabeza de dragón es
+camado, de ojos negros, se sitúa a la izquierda. Las escamas del dra:

@@ -1,0 +1,71 @@
+Ajeno
+Unacechador de las dunas al que su convocador le haya asignado Dados
+una misión tratará de cumplir sus instrucciones al píe de la letra, ex- Inicia:
+cluyendo cualquier otra cosa. Le molesta pasar tiempo en el plano Velocí
+Material, e intentara hacer que su estancia alli sea lo más corta posi- CA: 15
+ble. En ocasiones, las instrucciones del convocador son expresadas Ataqu
+detal forma que el acechador de las dunas no puede cumplirlas. En Daño:
+tal caso, quedará atrapado en el plano Material, donde dará rienda Frente
+suelta a su frustración matando a todas las criaturas que encuentre, Ataque
+Á pesar de sus aptitudes sónicas, los acechadores de las dunas Cualís
+no hablan, aunque pueden entender común y térraro. corr.
+frío
+COMBATE Salvac
+La táctica preferida del acechador de las dunas es esconderse en Caraci
+un área rocosa y atacar tendiendo una emboscada. Cuando es po- Habils
+sible, intenta ponerse a una alrura superior a la de sus oponentes, Dotes:
+trepando a una roca o estructura para ocultarse.
+A menudo, comienza el ataque usando su alarido para desorientar Terrer
+¿un grupo de oponentes, y saltando después al combate para admí- Organ
+nistrar su beso de muerte. Cuando los enemigos están a su alcance, Valor
+elacechador de las dunas suele preferir otorgar un beso de muerte Tesore
+¿unsolo objetivo a proferir un alarido contra todo el grupo. El obje- Alinez
+| tivo predilecto es el que busca matar, el que representa un peligro lega
+mayor, o aquel cuyo alineamiento parezca más decididamente bue- Avanc
+no (dada la psicología demente del acechador de las dunas, este último podría ser cualquiera, pero los paladines suelen destacar), Los afi
+, Beso de muerte (Sb): el beso de muerte es un efecto sónico de provie:
+muerte que el acechador de las dunas produce con la cara presío- hasta a
+: nada directamente contra la de la víctima, Si el acechador de las Baator,
+dunas tiene éxito en un ataque de toque cuerpo a cuerpo (+9 c/c), descor
+el oponente deberá realizar una salvación de Fortaleza
+(CD 15; sí tiene éxito, quedará aturdido durante 1 asalto; si falla, letales vibraciones se propagarán por su
+cuerpo, y morirá instantáneamente. Esta aptitud se puede usar a voluntad.
+Alarido (St): tres veces al día, el acechador de las dunas puede crear un efecto idéntico al de un conjuro de
+alarido (nivel 67 de lanzador; salvación de Fortaleza CD
+14), excepto porque el sonido que produce parece una
+tos Sonora y áspera.
+Rastreo mejorado (Ex): el acechador de las dunas es
+un consumado rastreador, y acecha a sus víctimas tan
+bien como lo haria un acechador invisible, Al igual que
+esta críatura, para seguir el rastro de su presa realizará
+pruebas de Avistar, no de Supervivencia.
+Salto (Ex): a voluntad, el acechador de las duras puede
+producir un efecto de salto (nivel 6: de lanzador).
+Rasgos de ajeno: los acechadores de las dumas poseen visión en la oscuridad hasta 60. No pueden ser revividos ni resucitados.
+Habilidades: los acechadores de las dunas reciben un
+bonificador racial de +4 a las pruebas de Intímidar.
+O AFHIANIE
+Mediano (legal)
+de golpe: 1d8 (4 pg)
+tiva: +5
+(+1 Des, +4 natural), toque 11, desprevenida 14
+es: garra +1 c/c, o espada larga +1 c/c
+garra 1d6, espada larga 1d8/19-20
+es especiales: tormenta de cuchillas
+lades especiales: rasgos de ajeno, RD 5/+1 (sólo armas
+antes y perforantes), resistencia al fuego 5, resistencia al
+5, inmunidades
+dades: Arte +4 (fabricación de armas), Saltar +4
+Iniciativa mejorada
+10/Clíima: terrestre/cualquiera
+ización: solitario, pareja, compañía (3-6) o escuadra (11-20)
+de desafío: 1
+ninguno
+miento: legal (siempre); normalmente legal neutral o
+| maligno
+e: según clase de personaje
+antes son seres xenófobos con forma humanoide. Aunque
+ren del Aqueronte, los eruditos creen que esta raza emigró
+llí desde otro plano, posiblemente los Nueve infiernos de
+la Eternidad desolada de Gehenna, o incluso algún plano
+ocido basado en el metal.

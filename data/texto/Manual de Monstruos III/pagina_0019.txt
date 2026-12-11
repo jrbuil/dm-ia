@@ -1,0 +1,113 @@
+——_  AULIADORS
+Bestia mágica Mediana
+Iniciativa: +7
+Velocidad: 50' (10 casillas)
+CA: 16 (Destreza +3, natural +3), toque 13, desp
+Ataque base/Presa: +7/+11
+Ataque: mordisco +8 c/c (1d8+7)*
+Ataque completo: mordisco +8 c/c (1d8+7)* ;
+Frente/Alcance: 5/5'
+Ataques especiales: aullido de miedo,
+derribo
+Cualidades especiales: curación rápida 3,
+desplazamiento menor, inmunidades,
+visión en la penumbra, visión en la
+oscuridad 60'
+Tiros de salvación: Fort +13, Ref
+Características: Fue 18, Des 17,
+Habilidades: Avistar +5, Escuchar +5, Esconderse +13,
+Moverse sigilosamente +13
+Dotes: Ataque poderoso, Iniciativa mejorada, Sigiloso
+Entorno: montañas templadas
+Organización: solitario, pareja
+o manada sedentaria (6-10)
+Valor de desafío: 5
+Tesoro: estándar
+Alineamiento: siempre caótico
+maligno
+Avance: 8-14 DG (Mediano); 15-21 DG (Grande
+Ajuste de nivel: —
+*Incluye los ajustes por la dote Ataque poderoso
+Una criatura horrible se acerca silenciosament
+giendo sus ojos completamente blancos en tu di
+de piel cubren trozos de su cuerpo, dejando a lc
+de piel de un enfermizo color negro y llagas en «
+Una cabeza de aspecto felino y salvaje oscila.
+puedes apreciar una cola larga y demacrada osc
+la criatura mientras camina.
+Los aulladores salvajes son el resultado de expe
+mos de nigromancia que salieron mal. Ya pro
+riamente de bestias desplazadoras, de pantera
+elaboradas a partir de alguna bestia desconocic
+aulladores salvajes fueron retorcidos y perver
+enormes cantidades de magia. A causa de estos e:
+sólo han desarrollado una inmunidad a la magi
+sino que también han obtenido las aptitudes
+convertirse en eficientes asesinos. Los aullado:
+depredadores despiadados y no solo cazan por pl
+hacen por la mera emoción de la caza.
+Un aullador salvaje mide unos 7 de largo y
+de 400 lb. Aunque les encanta aullar, los aullad
+hablan en realidad; no obstante, algunos pueder
+nas palabras sencillas en trasgo.
+ALVA TE COMBATE
+Un aullador salvaje solitario siempre intentará emboscar a su presa.
+Cuando ataca, comienza el combate
+con su aullido de miedo, esperando
+distraer y debilitar a sus enemigos.
+A continuación carga hacia ellos,.
+confiando en sus ataques rápidos
+para terminar el combate lo antes
+posible. p>
+Un aullador salvaje prefiere
+atacar utilizando su dote de Ataque
+poderoso, normalmente recibiendo
+una penalización de -3 al ataque a
+cambio de obtener una bonificación
+de +3 al daño.
+Derribo (Ex): un aullador salvaje que impacte con su ataque de
+mordisco puede intentar derribar
+a su oponente (modificador +4 a
+la prueba) como acción gratuita
+sin realizar un ataque de toque o
+provocar ataques de oportunidad.
+Si el intento falla, el oponente no
+puede responder con un derribo
+al aullador salvaje.
+Aullido de miedo (Sb): cada
+1d4 asaltos, un aullador salvaje puede
+emitir un aullido ululante que insufla
+miedo en los corazones de todos los
+que pueden oírlo. Todas las criaturas a 60' o
+menos de un aullador salvaje que puedan oír este
+aullido son afectadas. Cada criatura afectada debe realizar
+un TS de Voluntad CD 16 o quedará estremecida mientras
+) se encuentre dentro del área de efecto y hasta 2d4 asaltos
+posteriores. Una criatura que tenga éxito en el TS seráinmune al
+aullido de miedo de ese aullador salvaje durante 24 horas. La CD
+de la salvación se basa en el Carisma.
+revenido 13
+Aullador salvaje
+e hacia ti, diri- Inmunidades (Ex): los aulladores salvajes son inmunes
+rección. Retazos a los efectos de miedo, energía negativa y consunción de
+vista porciones — energía,
+istintos lugares. Desplazamiento menor (Sb): un tenue resplandor que
+hacia el suelo y d a E
+A eforma la luz rodea continuamente al aullador salvaje, lo que
+ilando detrás de
+hace más difícil discernir la verdadera ubicación de la criatura.
+Cualquier ataque cuerpo a cuerpo o a distancia dirigido contra
+el aullador tiene un 20% de posibilidades de fallar, a menos que
+rimentos extre- el atacante pueda localizar a la bestia por otros medios que no
+vengan origina- sean visuales. Un efecto de visión verdadera permite al usuario
+s O hayan sido ver la verdadera posición de la bestia, pero ver lo invisible no tiene
+la, los primeros efecto.
+tidos mediante Habilidades: un aullador salvaje posee un bonificador racial
+xperimentos no +6 a las pruebas de Esconderse y Moverse sigilosamente.
+1 nigromántica,
+necesarias para LOS AULLADORES SALVAJES
+res salvajes son EN EBERRON
+acer, tambiénlo Los aulladores salvajes vagan por el Laberinto, una red de cañones y grietas que horadan el paisaje de los yermos Demoníacos.
+pesa alrededor También habitan en ruinas desoladas y en mazmorras por todo
+ores salvajes no Khorvaire, pactando alianzas ocasionales con señores de la
+¡aprender algu- guerra trasgos a cambio de tesoro o comida.

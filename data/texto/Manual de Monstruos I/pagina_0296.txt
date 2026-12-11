@@ -1,0 +1,113 @@
+Capítulo 5:
+creación de monstruos
+Todos los monstruos verdaderamente grandes, en el juego del Dé-D y
+en la literatura, tienen una cosa en común: puedes resumir lo que son
+con solamente unas pocas palabras. Ése es el primer ingrediente y el más
+fundamental en la receta de cualquier monstruo, una descripción clara y
+convincente de en qué consiste.
+' ELCONCEPTO DEL MONSTRUO
+Antes de que empieces a asignar estadísticas y otros detalles, tómate algún
+tiempo para pensar sobre la naturaleza básica o concepto de tu monstruo.
+Piensa en lo siguiente cuando estés trabajando en tu concepto.
+— ¿Qué esperas que haga la criatura en el juego? (¿Es amigo o enemigo
+de los PJs? ¿Depende principalmente de aptitudes físicas o mentales? ¿Se
+lo van a encontrar una vez, o reaparecerá periódicamente?)
+— ¿Dónde vive? (Un monstruo que vive en subterráneos puede tener
+rasgos no compartidos por monstruos que habiten en tierras salvajes, y
+viceversa.)
+— ¿Tiene algún enemigo especial o presa favorita?
+Después de que tengas una idea sobre en qué consiste tu monstruo, te
+será mucho más fácil escoger el tipo, las puntuaciones de característica,
+las dotes y habilidades, y los poderes especiales de tu criatura que sean
+apropiadas para tu concepto. Es correcto que tu nuevo monstruo tome
+como modelo una criatura ya existente en el juego; tendrás menos trabajo
+que hacer, y tu monstruo será más fácil de utilizar. Descubrirás que un
+pequeño repertorio de aptitudes especiales estrechamente relacionadas
+con tu concepto hacen el mejor monstruo, y hacen que sea mucho más
+sencillo de utilizar.
+DETERMINA EL TIPO DEL MONSTRUO
+i Una vez tengas claro el concepto de monstruo, es el momento de escoger
+] un tipo de criatura que se ajuste a tu concepto. Utiliza la información
+' siguiente para determinar el tipo más apropiado para tu monstruo (tal vez
+| puliendo tu concepto mientras lo haces).
+Aberración: una aberración tiene una anatomía extravagante, aptitudes insólitas, propósitos extraños, o cualquier combinación de las tres
+cosas. Este tipo funciona mejor para criaturas que son sencillamente anormales. Las aberraciones tienen aptitudes de combate y puntos de golpe
+regulares, pero habitualmente TS pobres.
+Si quieres que tu aberración sea un contrincante duro en combate, nece-
+| sitas proporcionarle alguna clase de aptitud de ataque especial. Por ejemplo,
+un carroñero reptante tiene ocho ataques de tentáculo paralizantes, mientras que una mole sombría tiene una mirada que causa confusión.
+Ajeno: un ajeno está compuesto al menos en parte de la esencia (pero
+ho necesariamente de la materia) del algún otro plano que no es el plano
+Material. Algunas criaturas empiezan siendo de otro tipo y se convierten
+en ajenos cuando alcanzan un estado de existencia espiritual más elevado
+(o más bajo). Los ajenos tienen buenas aptitudes de combate, puntos de
+golpe regulares, y TS buenos.
+Si tu criatura proviene de otro plano y no es un elemental, es un ajeno,
+Animal: un animal es una criatura viva, no humanoide, por lo general
+un vertebrado sin aptitudes mágicas y sin capacidad innata para tener un
+idioma o una cultura. Los animales tienen aptitudes de combate, puntos
+de golpe y TS regulares.
+Si tu criatura ha vivido alguna vez en la Tierra, y.no es ninguna clase de
+insecto, probablemente es un animal.
+Bestia mágica: una bestia mágica es parecida a un animal, pero puede
+tener una puntuación de Inteligencia superior a 2. Normalmente, las bestias
+mágicas poseen aptitudes sobrenaturales o extraordinarias, pero algunas veces
+sencillamente tienen una apariencia o costumbres extrañas. Las bestias mágicas tienen aptitudes de combate y puntos de golpe buenos, y TS regulares,
+Si tu criatura se parece a un animal, pero es inteligente o tiene aptitudes sobrenaturales o sortilegas, probablemente será una bestia mágica.
+También puedes utilizar este tipo para criaturas de aspecto animal que
+combinen los rasgos de dos o más animales, o sean parecidas a animales
+pero simplemente más resistentes.
+Cieno: un cieno es una criatura amorfa o mutante, por lo general
+descerebrada. Los cienos tienen aptitudes de combate regulares, buenos
+puntos de golpe, y TS muy pobres, pero poseen inmunidades a muchas
+formas de ataque.
+Si tu criatura tiene una fisiología extraña que adopta la forma de una
+masa amorfa y descerebrada, es un cieno. En caso contrario, se trata de una
+aberración.
+Constructo: un constructo es un objeto animado o una criatura construida de manera artificial. Los constructos tienen aptitudes de combate
+y puntos de golpe regulares, y TS muy pobres, pero poseen inmunidad
+contra muchas formas de ataque.
+Utiliza este tipo para cualquier criatura que haya sido hecha o construida en vez de ser vivípara u ovípara.
+Dragón: un dragón es una criatura reptiliana, habitualmente alada, con
+aptitudes mágicas o insólitas. Este tipo es excepcionalmente poderoso,
+combinando aptitudes de combate, puntos de golpe y TS buenos.
+Utiliza el tipo 'dragón' para variaciones del diseño básico de dragón (un
+reptil volador con aptitudes sobrenaturales). Si tu criatura es fundamentalmente sólo un reptil volador (como un pterodáctilo), el tipo animal o
+bestia mágica pueden ser más adecuados.
+Elemental: un elemental es un ser compuesto de uno de los cuatro
+elementos clásicos: aire, agua, fuego y tierra. Los elementales tienen aptitudes de combate y puntos de golpe regulares, y TS pobres, pero poseen
+inmunidades contra algunas formas de ataque.
+Utiliza el tipo elemental para una criatura de los planos Elementales de la
+existencia que sea más elemento que criatura. Si tu criatura es natural de los
+planos Elementales pero es más parecida a una criatura viva que a la encarnación de un elemento, probablemente deberías considerarla como un ajeno.
+Fata: una fata es una criatura con aptitudes sobrenaturales y vínculos
+con la naturaleza, o alguna otra fuerza o lugar. Por lo general, las fatas
+tienen forma humanoide. Tienen aptitudes de combates y puntos de
+golpe pobres, y TS regulares. Si quieres crear una fata dura y resistente,
+necesitarás asignarle puntuaciones de característica formidables, y ataques
+o defensas especiales si quieres que la criatura pueda sobrevivir.
+Las fatas incluyen a las criaturas feéricas y a muchas criaturas silvanas.
+También podría incluir a criaturas malignas como las hadas oscuras y los
+sidhe (duendes oscuros).
+Gigante: un gigante es una criatura humanoide, dotada de gran fuerza,
+que como mínimo suele ser de tamaño Grande. Los gigantes tienen aptitudes de combate y puntos de golpe regulares, y TS pobres, pero habitualmente su tamaño y sus puntuaciones de característica les convierten en
+combatientes peligrosos.
+Si tu críatura es de aspecto humanoide y al menos es tan grande como
+un ogro, hay muchas probabilidades de que sea un gigante, especialmente
+si no tiene muchas aptitudes especiales.
+Humanoide: un humanoide suele tener dos brazos, dos piernas y una
+cabeza, o bien, torso, brazos y cabeza de aspecto humano. Poseen escasas
+aptitudes sobrenaturales o extraordinarias (o ninguna), pero la mayoría
+pueden hablar y habitualmente tienen sociedades bien desarrolladas. Por
+lo general son Pequeños o Medianos. Toda criatura humanoide también
+posee un subtipo, como elfo, reptiliano o trasgoide.
+Los humanoides con 1 DG cambian los rasgos que le proporciona su
+DG humanoide por los rasgos de clase de una clase de PJ o PNJ. Estos
+humanoides se presentan como combatientes de 1" nivel, lo que significa
+que tienen aptitudes de combate regulares y TS pobres.
+Humanoide monstruoso: los humanoides monstruosos son parecidos a los humanoides, pero están dotados de rasgos animales o monstruosos. Á menudo también poseen aptitudes sobrenaturales. Los humanoides
+monstruosos tienen aptitudes de combate, puntos de golpe y TS buenos.
+Utiliza este tipo precisamente para cualquier cosa que combine elementos anatómicos de animales, humanoides o monstruos, salvo que
+sea lo suficientemente anormal para ser clasificado como una aberración.
+Aparte de eso, los humanoides monstruosos también podrían incluir criaturas humanoides que tuvieran aptitudes o puntos débiles extraños que
+normalmente no encontrarías en un humanoide.

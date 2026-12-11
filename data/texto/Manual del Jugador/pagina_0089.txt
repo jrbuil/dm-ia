@@ -1,0 +1,127 @@
+DOTES DE CREACIÓN DE OBJETOS
+Los lanzadores de conjuros pueden utilizar su poder personal para crear
+objetos mágicos duraderos; no obstante, conseguirlo puede consumir
+mucha energía, pues el linzador debe paner un poco de si
+da uno de los objeros que cree. .
+Una dote de creación de objetos permite a un danzador de conjuros crearun tipo concreto de objeto mágico. Todas las dotes de creación de objetos,
+¡sio importar de qué tipo sean Éstos) tienen clertas caracteristicas COMUNES.
+Coste en PX: el poder y la energía poseidos normalmente por el Lumador
+¿deconjunsse consumen al crear un objeto mágico, El coste en PX equivalea +
+1,25 del coste del objeto.en piezas de oro (consulta los costes de los objeros en
+¡la Gua dol Ditaurper Haste), Ningún personaje puede gastar en un objero funtos
+puntos de experiencia como para perder un nivel;sin embargo, al ganar los su
+hicientés PX como para adquicic un nuevo nivel, si podria gastarlos inmediatomente en la creación de un objeto en lugar de quedárselos para subir de nivel.
+Coste de las materias primas crear un objeso mágico requiere el uso de
+¿Anateriales caros, la mayoria de los cuales se consumen en el proc
+¿edo lis materias primas equivale a 1/0 del coste del objetoven pisas de oro. |
+| Por ejemplo, al alcanzar el nivel 127, Mialee la moga adquiere la dote,
+¿Fogar anillo y cres un omillo de protección: 43. El coste del mismo es 18,000,
+po; por tanto, crearlo requiere el gasto de 720 PX y 3.000 po ]
+El so de una dote desereación de objezos tombdén exige teneracceso a un
+MISTno en Cu
+laboratorio 0 taller mágico, 4 herennientas especiales, etc. Normal menre, los
+jempre y cuando no se
+personajes tendtán acceso a aquello que necesiren, :
+den circunstancios insólitas (por ejemplo; si están de viaje, lejos de su hogar)
+Tiempo: el dempo que sezarda encrearun objero mágico depende de
+da dote y del coste del objeto, El mínimo es un día
+| Coste del objeto: las dotes Elaborar poción, Inscribir zollo de pergamié
+Loy Fabricar varita crean objetos que reproducen directemente efectos de
+¿conjuro de poder equivalente al nivel del luadoresto.es dos sortilegios de
+Lestos objetos tendrán el mismo poder que si fuer ejecutados por un lunzador de ese nivel Una yarita de bolús de fuego con nivel de luvmador 8;, por
+¿¿jemplo, crearía bolas de fiego que infligición dé puntos de daño y llegariun hasta AY de distancia. El poecio de tales objeros (y, por tanto, también su
+coste en PX y el precio de sus materiales) dependerá del nivel de lanzador
+gue se pasea, y lo persona que ejecute el sortilegio debeser capaz de Lanzar
+lo a ese nivel. Pura dererminar el precio Éinal según el caso, multiplica el ni
+vel del lanzador porel nivel del conjura, y a continusción vuelve amultipli-,
+caro por una constante, tal y como sé muestra a continusción: |
+Rallosde pergamino: precio base=nivel del conjuro * nivel del laradorx25 pa. +
+Pociones: precio base = nivel del conjuro x nivel del lanzador 50 po.
+Vurilas precio base = nivel del conjuro x nivel del lanzador x 750 po.
+En lo referente a este cólculo, $e considera que los sortilegios de mivel
+cero tienencun nivel de conjuro de 4/2.
+Costes adicionales: toda poción, millo de pergarnino o varita que contenga conjuros con componentes materlales caros o coste en PX conllevará
+tn toste acorde con la inversión. En el caso de las pociones y de los rollos de
+pergamino, el creador deberi emplear los componentes materiales o gastar
+Los PX en el momento de-crear el objeto enel caso de la varita, deberá eniplegt so veces los componentes matertales.o pagar $0 veces el coste en PX.
+| Asimismo, algunos objeros mágicos exigen nbién gastos adicionales en
+componentes materiales o en inversión de PX, tal y como se indica en sedes
+cipciones Un anillo de bres deseos. por ejemplo, costani 15.000 PX adernás del
+coste normal (es decir tintos PX como costaria ejecutar el conjuro deso 3 veces!
+DOTES METAMAGICAS
+A medida que aumenta el conocimiento mágico de. un lanzador de conjuros,
+éste puede aprender ejecutar sortilepios de forma distinta ala empleada
+cuando fueron diseñados o aprendidos Por ejemplo, un lunzdor de conjumos puede aprender a lanosr un conjuro sin tener que prontenciarsu compo-
+¡nénte verbal, a ejecutarlo consiguiendo efectos mayores 0 a lanado en cues
+jtión de un segundo, Preparar y ejecutar conjuros de ese modo es-tnás dificil
+| dle lo normal pera, gracias a las dotes meramágicas, al menos resulta posible.
+| Porejemplo, Minles adquiere una dote al alcanzar el 37 nivel y. elige
+¡Confurar en silencio. la dote metamágica que le permite ejecutar an can:
+juro sin su componente verbal, Sin embargo, el precio de poder hacerlos]
+rá que, ala hor de preparar el conjura, éste ocupará un espacio un nivel,
+segueiócal que prisa en realidad. Si lo maga preparase hechtzar persona co,
+mo conjuro silencioso: éste ocoparivuno de los espacios de 2'nivel del per,
+sonaje Sin embergo, el sortilegto seguirá siendo de 1” nivel; por lo.que la,
+salvación de Voluntad contra él no resultará más dificil Mialee no podas,
+¿preparar conjuros de 2 nivel como conjuros silenciosos, pues ello pequerig ocupar un espacio de 35 nivel de conjuro y lumaga no podra utilizar es-
+Ipacios de conjuro de 35 nivel hasta que alcance el 5 nivel de experlencia
+Magos y lanzadores de conjuros divinos: los magos y los lanzado
+res de conjuros divinos (clérigos, druidas, exploradores y paladines! de,
+¿ben prepararsos sortilegios por adelantado: La preparación es.el momen
+lto.en que el mego y los lanzadores de conjuros divinos deben elegir qué
+conjuros preparar mediante dotes metamágicas (y por tonto, cuáles ecu.
+porán espacios de nivel más elevado del normal),
+Hechiceros y bardos: los hechiceros holder ecolimos al lar,
+sarlos; es en ese múmento cuendo deciden si san dotes metumágicas pun;
+imejorarlos. feual que los otros lurzadores de conjuros, los. conjuros inejore
+¿dos ocuoparin espacios de un nivel superior, pero como nel hechicero niél
+lbando preparan por adelantado el conjuro en forma metamigica, tendrán,
+¿que hacerlosobre la marcha. Por tanto, bundos y hechiceros necesitarán más .
+¿tiempo al lanzarun conjuro metamágico (uno mejorido par una doce me
+timágica) que uno corriente; 10] tiempo de lonsrmiento normal fuera una,
+acción, li versión metamógica del mismo exdpirña unaucción de asalto.com.,
+pleto por parte del mago o bardo (estomo es lo mismo que un tiempo de hirr |
+zamiento de 1 asalto, como se describen Liveruon conjuro, pág 1431 En
+losconjuros con un tiempo de lersamiento mayor ejecutarel sorrlegio me.
+tamigico exigiria una acción de asalto completo adicional.
+Larsmniento espontineo y dotes meramágicas los clérigos que dice
+¡cen espontineamente conjuros de curar o infligic ambién podrán ejecitar
+versiones metamágicas de los mismos. Por ejemplo, un cleigodentvel 11* po,
+deiorenonciara un conjuro de nivel é" que tuviera proparado para ejecuóne tab
+clnar heridos críticos potenciado. En este caso también será necesario Termpaj
+adicional Lanzar espontáneamente un sortlegio metamágico de Luna acción |
+se considera una acción dessalto completo, y los conjuros con un tiempode;
+lanzamiento mayor exigirán una acción de asalto completo adicional.
+Efectos de las dotes metamigicas en un conjuro: 1 1odos les efectos,
+un conjuro metamágico funciona igual que sí fuera de su nivel original,
+aunque se haya preparado y ejecutado como un conjura de nivel mayor,
+Las modificaciones a los salvaciónes no varían, dmenos que se indique ctm
+cosa in la descripción. Las modificaciones realizadas por estos conjuros só
+loe aplican a los sortilegios ejecutados divectamente por el usuario de la
+dote y noservicin paraalteracun conjuro lenzedo a particde uno varita, un
+rollo de pergamino u orotipo de objeto.
+Las dotes metomágicas que eliminan los componentes de un conjura
+como Conjurar en silencio y Conjurarsin moverse) no eliminan el ataque
+de oporunidad que prevoca larearun conjuro estando amenazado, Mo obs
+tanta, Lurarun conjuro modificado por Ápresurar Comfuro no provea un
+ataque de oportonided.
+Las dotes metamágicas no sor aplicables a sodos los conjuros; consulta
+descripción especifica de cada una paráver qué conjuros nopueden modificar
+Varias dotes metimigicas sobre 101 nismo conjero: un lrrsador de cojan,
+puede uplicar varias dores metomágicas 30 mismo sortilegio, pero los cambios]
+con respectoal nivel del mismo secinacumaletivos Porejemplo, una wersióne+
+lenciosa.e inmóvil de tn hochizar persona tendria que ser peeparada y ejecutada
+como un sortilegio de 30 nivel (un conjuro de 17 tel, aumentado en tn nivel
+porcada una de las dos dotes metamégicas| No puedes aplicar la misma dom
+metamágica más de una vez 4 un mismo conjuro [por ejemplo, no puedes Lan
+zarun propectll mágico potenchido des veces para Obrenet tin «1008cal daña |
+Objetos mágicos y dotes metamágicas: usando la dose de creación deob '
+jetos adecuada, podrias 0lmacener un conjuro metamáglco en un malo.
+¿gamino, poción o verto Los limitesal nivel de las pociones susi sespla
+¡nin al náyel aumentado del conjuro (tras da aplicación. a
+Un peesonajeno necesitara tener la dote metamágica correspondiente
+, ivarurcobjero que tenga alracenada una versión metunágica de un conjura.
+| Contraconjuros y conjuros metamágicos: el hecho de que un sort"!
+ic bíaya aldo mejorido mediante una dote metomágica no afecta a su tub
+¿nerabilidad a los contraconjuros niúsu capacidad para contrárrestar 00D
+"sortilegio tconsulta Contraconjures, enla pág. 1701.

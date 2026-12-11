@@ -1,0 +1,120 @@
+Ataques especiales: agarrón mejorado, aptitudes sortíilegas, convocar
+tanariri
+Cualidades especiales: inmunidad a la electricidad y al veneno, RD
+10/buena, RC 21, resistencia al ácido 10, al frío 10 y al fuego 10,
+telepatía hasta 100', visión verdadera, visión en la oscuridad hasta 60'
+Salvaciones: Fort +18, Ref +8, Vol +11
+Características: Fue 31, Des 10, Con 31, Int 16, Sab 16, Car 20
+Habilidades: Averiguar intenciones +18, Avistar +26, Buscar +18,
+Concentración +25, Conocimiento de conjuros +18, Diplomacia +9,
+Disfrazarse +5 (+7 a actuar), Engañar +22, Escuchar +26, Intimidar
++24, Moverse sigilosamente +18, Saber (dos cualesquiera) +18,
+Supervivencia +3 (+5 a seguir rastros)
+Dotes: Ataque múltiple, Ataque poderoso, Gran hendedura,
+Hendedura, Persuasivo
+Entorno: las capas infinitas del Abismo
+Organización: solitario o comitiva (1 glabrezu, 1 súcubo y 2-5 vroc)
+Valor de desafío: 13
+Tesoro: monedas estándar; bienes doble; objetos estándar
+Alineamiento: caótico maligno (Siempre)
+Avance: 13-18 DG (Enorme); 19-36 DG (Gargantuesco)
+Ajuste de nivel: —
+Esta criatura es tan alta como un gigante, con un cuerpo ancho y musculoso.
+Sus cuatro brazos están terminados en armas naturales: dos en manos provistas de garras, y dos en pinzas poderosas. Su cabeza canina está coronada con
+cuernos, y su hocico gotea, cuajado de dientes afilados. Sus ojos tienen una
+mirada fría, oscura y penetrante característica, que da indicios de su astucia e
+inteligencia.
+Al igual que los súcubos, los glabrezu se encargan de tentar a los humanos
+para corromperlos, pero prefieren usar el cebo del poder en lugar del de la
+pasión. También son oponentes formidables en la batalla.
+Los glabrezu poseen penetrantes ojos de color violeta, y sus tonalidades
+cutáneas van del marrón rojizo al negro más absoluto. Un glabrezu mide
+unos 15' de alto y pesa cerca de 5.500 lb.
+Combate
+Los glabrezu prefieren el subterfugio antes que el combate. Sin embargo, estos
+demonios enormes atacan de forma vengativa cuando no logran engañar al
+oponente. Tras atacar con confusión continúan con ataques cuerpo a cuerpo,
+esperando rematar a los enemigos heridos con martillo del caos y azote sacrílego.
+Las armas naturales de un glabrezu, así como cualquier arma que
+esgrima, se consideran como de alineamiento caótico y maligno para los
+efectos de sobreponerse a la RD.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el glabrezu debe
+alcanzar con un ataque de pinza a un oponente de tamaño Mediano o
+menor. Entonces puede intentar efectuar una presa como acción gratuita
+sin provocar un ataque de oportunidad.
+Aptitudes sortílegas: a voluntad: azote sacrílego (CD 19), confusión (CD
+19), disipar magia, imagen múltiple, invertir gravedad (CD 22), martillo del caos
+(CD 19), y teleportar mayor (solamente a sí mismo y hasta 50 lb. de objetos).
+1 al día: palabra de poder aturdidor. Estas aptitudes son como los conjuros
+lanzados por un lanzador de 14:" nivel. La CD de la salvación utiliza el
+bonificador de Carisma.
+Una vez al mes, un glabrezu pude conceder un deseo a un humanoide
+mortal. El demonio puede utilizar esta aptitud para ofrecer a un mortal
+cualquier cosa que éste desee, pero a menos que el deseo se utilice para
+crear dolor y sufrimiento en el mundo, el glabrezu exigirá como compensación o bien terribles actos malignos o bien un gran sacrificio.
+Convocar tanariri (Sh): una vez al día, un glabrezu puede intentar convocar 4d10 gibados o 1d2 vroc con un 50% de posibilidades de éxito, u otro
+glabrezu con un 20% de posibilidades de éxito. Esta aptitud es equivalente
+aun conjuro de 4" nivel.
+Visión verdadera (Sb): los glabrezu utilizan de forma continua su
+visión verdadera, como el conjuro lanzado por un lanzador de 14* nivel.
+Habilidades: los glabrezu poseen un bonificador racial de +8 a las
+pruebas de Avistar y Escuchar.
+HEZROU
+Ajeno Grande (caótico, extraplanario, maligno, tanarri)
+Iniciativa: +0
+Velocidad: 30' (6 casillas)
+CA: 23 (1 tamaño, +14 natural), toque 9, desprevenido 23
+Ataque base/Presa: +10/+19
+Ataque: mordisco +14 c/c (4d4+5) A
+Ataque completo: mordisco +14 c/c (4d4+5) y 2 garras +9 c/c (1d8+2)
+Espacio/Alcance: 10'/10'
+Ataques especiales: agarrón mejorado, aptitudes sortilegas, convocar
+tanaríri, hedor
+Cualidades especiales: inmunidad a la electricidad y al veneno, RD
+10/buena, RC 19, resistencia al ácido 10, al frío 10 y al fuego 10,
+telepatía hasta 100', visión en la oscuridad hasta 60'
+Salvaciones: Fort +16, Ref +7, Vol +9
+Características: Fue 21, Des 10, Con 29, Int 14, Sab 14, Car 18
+Habilidades: Avistar +23, Buscar +15, Concentración +22, Conocimiento de
+conjuros +15, Escapismo +13, Esconderse +13, Escuchar +23, intimidar
++17, Moverse sigilosamente +13, Supervivencia +2 (+4 a seguir rastros),
+Trepar +18, Uso de cuerdas +0 (+2 con ataduras)
+Dotes: Ataque poderoso, Dureza, Hendedura, Lucha a ciegas
+Entorno: las capas infinitas del Abismo
+Organización: solitario o banda (2-4)
+Valor de desafío: 11
+Tesoro: estándar
+Alineamiento: caótico maligno (Siempre)
+Avance: 1-15 DG (Grande); 16-30 (Enorme)
+Ajuste de nivel: +9
+Esta criatura tiene el aspecto de un norme sapo vagamente humanoide con,
+brazos en lugar de sus ancas delanteras. Su ancha boca tiene hileras de dientes:
+romos, pero fuertes, y unas largas púas le recorren toda la espalda.
+Los hezrou son los sargentos demoníacos, encargados de la supervisión A
+de las formaciones de los ejércitos y de dirigir a las unidades durante la
+batalla. No poseen los instintos para confabular de los demonios más
+poderosos, pero en combate son astutos.
+Pueden caminar en posición erguida o a cuatro patas, pero siempre combaten erguidos. Los hezrou miden unos 8' de estatura y pesan sobre las 750 lb. >
+Combate <
+Los hezrou disfrutan del combate aun más que los vroc. Fuerzan con entusiasmo el combate cuerpo a cuerpo en el medio de las fuerzas enemigas, de
+modo que su hedor pueda surtir efecto lo más rápido posible. Entran a combatir
+la mayoría de veces utilizando blasfemia, y continúan con un azote sacrílego o martillo del caos de tanto en tanto, dependiendo del alineamiento de sus oponentes,
+Las armas naturales de un hezrou, así como cualquier arma que
+esgrima, se consideran como de alineamiento caótico y maligno para los
+efectos de sobreponerse a la RD.
+Agarrón mejorado (Ex): para usar esta aptitud, el hezrou debe acertar
+con ambos ataques de garra. Entonces puede intentar efectuar una presa
+como acción gratuita sin provocar un ataque de oportunidad.
+Aptitudes sortílegas: a voluntad: azote sacrílego (CD 18), martillo del
+caos (CD 18), y teleportar mayor (solamente a sí mismo y hasta 50 lb. de objetos). 3/día: blasfemia (CD21) y forma gaseosa. Estas aptitudes son iguales a
+los conjuros lanzados por un lanzador de 13:* nivel. La CD de la salvación,
+utiliza el bonificador de Carisma. j
+Convocar lanaríri (St): una vez al día, un hezrou puede intentar convocar
+a 4d10 gibados o a otro hezrou con un 35% de posibilidades de éxito. Esta,
+aptitud es equivalente a un conjuro de 4* nivel, |
+Hedor (Ex): cuando lucha, la piel de un hezrou exuda un líquido tóxico!
+y maloliente. Todas las criaturas vivas (a excepción de otros demonios) que se.
+encuentren a 10' deberán tener éxito en una salvación de Fortaleza (CD 24) 0
+quedarán nauseados mientras permanezcan en el área afectada y durante 1d4
+asaltos después. Las criaturas que tengan éxito en su salvación estarán enfermas
+mientras permanezcan en el área. Una criatura que haya tenido éxito en su sal-

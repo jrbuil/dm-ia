@@ -1,0 +1,115 @@
+Subtipo eladrín: los eladrines son una raza de celestiales, o ajenos buenos,
+originarios de los claros boscosos de Arbórea,
+Rasgos: un eladrín posee los rasgos siguientes (salyo que se indique lo contrario en la ficha de una criatura).
+—-Don de lenguas (Sb): todos los eladrines pueden hablar con cualquier
+criatura que tenga un idioma como si usaran el conjuro don de lenguas lanzado
+por un lanzador de 14. nivel, Esta aptitud siempre está activa.
+— Inmunidad a la electricidad y la petrificación.
+— Resistencia al frío 10 y al fuego 10.
+— Visión en la oscuridad hasta a 60 y visión en la penumbra.
+Subtipo extraplanario: éste es un subtipo que se aplica a cualquier criatura cuando esté en un plano diferente del suyo originario. Una criatura que
+viaje por los planos puede ganar o perder este subtipo según vaya de plano
+a plano. Este libro supone que los encuentros con criaturas tienen lugar en
+el plano Material, y que cada criatura cuyo plano originario no sea el plano
+Material posee el subtipo extraplanario (pero no lo poseería si estuviera en su
+plano natal). Cada criatura extraplanaria mencionada en este libro posee un
+plano natal citado en su descripción. Estos planos natales están sacados de la
+cosmología de la Gran rueda del juego del D8zD (consulta el Capítulo 5 de
+la Guía del Dungeon Master). Si tu campaña utiliza una cosmología diferente,
+deberás asignar planos natales distintos a las criaturas extraplanarias.
+Las criaturas no clasificadas como extraplanarias son originarias del plano
+Material, y obtienen el subtipo extraplanario si abandonan el plano Material.
+Ninguna criatura posee el subtipo extraplanario cuando se encuentre en un
+plano Transitivo; los planos Transitivos en la cosmología del D8ZD son el plano
+Astral, el plano Etéreo y el plano de la Sombra.
+Subtipo frío: una criatura con el subtipo frío” posee inmunidad al frío.
+Posee vulnerabilidad al fuego, lo que significa que sufre la mitad más de daño
+(+50%) de lo normal del fuego, independientemente de si se permite un TS, o
+de si la salvación tiene éxito o falla.
+Subtipo fuego: una criatura con el subtipo fuego' posee inmunidad al
+fuego. Posee vulnerabilidad al frío, lo que significa que sufre la mitad más de
+daño (+50%) de lo normal del frío, independientemente de si se permite un TS,
+o de si la salvación tiene éxito o falla.
+Subtipo guardinal: los guardinales son una raza de celestiales, o ajenos
+buenos, originarios de los campos benditos del Elíseo.
+Rasgos: un guardinal posee los rasgos siguientes (salvo que se indique lo contrario en la ficha de una criatura).
+— Bonificador racial +4 a las salvaciones contra venenos.
+— Imposición de manos (Sb): esto funciona como la aptitud de paladín,
+pero el guardinal puede curar tanto daño por día como sus propios puntos de
+golpe totales.
+— Inmunidad a la electricidad y la petrificación.
+— Resistencia al frío 10 y al sonido 10.
+—Telepatía animal (Sb): los guardinales pueden comunicarse mentalmente
+con animales como acción gratuita. Esto funciona como un conjuro de hablar con
+los animales lanzado por un lanzador de 8. nivel (pero no requiere sonido).
+—- Visión en la oscuridad hasta a 60 y visión en la penumbra.
+Subtipo incorporal: las criaturas incorporales carecen de cuerpo físico.
+Sólo pueden infligirles daño otras criaturas incorporales, las armas mágicas o
+criaturas que golpeen como armas mágicas y los conjuros y aptitudes sortílegas o sobrenaturales. Son inmunes a todo tipo de ataques no mágicos. Incluso
+cuando son alcanzadas por conjuros o armas mágicas, tienen un 50% de ignorar todo el daño infligido por esa fuente corporal (exceptuando los efectos de
+fuerza, como el proyectil mágico, la energía positiva o negativa o los ataques
+de las armas con la aptitud fantasmal). Aunque el agua bendita no es un ataque
+mágico, puede afectar a los muertos vivientes incorporales, pero un impacto
+con agua bendita tiene un 50% de que no afecte a una criatura incorporal.
+Las criaturas incorporales carecen de armadura natural, pero poseen un
+bonificador de desvío igual a su modificador de Carisma (siempre con un
+mínimo de +1, aun cuando la puntuación de Carisma de la criatura no conceda normalmente tal bonificador).
+Las criaturas incorporales pueden entrar en objetos sólidos o atrayesarlos
+a voluntad, pero deben permanecer adyacentes al exterior del objeto, y por
+ello no puede atravesar un objeto cuyo espacio sea más voluminoso que ellas.
+mismas. Pueden sentir la presencia de criaturas u objetos en una casilla adya-:
+cente a su localización real, pero los enemigos poseen ocultación total (50% de
+posibilidad de fallo) contra una criatura incorporal que se encuentre dentro de
+un objeto. Para ser capaz de ver más allá del objeto en el que está dentro y atacar
+con normalidad, la criatura incorporal debe emerger. Una criatura incorporal
+dentro de un objeto posee cobertura total, pero cuando ataque a una criatura
+fuera del objeto solamente tendrá cobertura, por lo que una criatura en el exterior con una acción preparada puede golpear mientras la ataca. Una criatura.
+incorporal no puede atravesar efectos de fuerza.
+Sus ataques atraviesan (ignoran) las armaduras, escudos y armaduras
+naturales, aunque los bonificadores de desvío y los efectos de fuerza (como.
+una armadura de mago), funcionan perfectamente contra ellas. Las criaturas
+incorporales pueden atravesar y actuar en el agua con la misma facilidad con
+que lo hacen en el aire y no pueden caer o sufrir daño por caída, No pueden
+derribar o efectuar ataques de presa, ni pueden ser derribadas o sufrir un
+ataque de presa. De hecho, no pueden efectuar cualquier acción física que
+implique mover o manipular un oponente o su equipo, ni tampoco pueden
+verse sujetas a tales acciones. Las criaturas incorporales no tienen peso y no
+activan trampas que se disparen por peso.
+Una criatura incorporal se mueve en silencio y, si no lo quiere, no puede ser
+oída mediante pruebas de Escuchar. Carece de puntuación de Fuerza, por lo
+que su modificador de Destreza se aplica tanto a sus ataques cuerpo a cuerpo
+como a distancia. Los sentidos no visuales, tales como el olfato o vista ciega, no
+son efectivos, o lo son solamente de forma parcial, contra criaturas incorpora-.
+les. Éstas tienen un sentido innato de la dirección y pueden moverse a máxima.
+velocidad incluso cuando no puedan ver.
+Subtipo legal: por lo general este subtipo se aplica solamente a los ajenos
+originarios de los planos Exteriores de alineamiento legal. La mayoría de las.
+criaturas que tienen este subtipo también tienen alineamientos legales; sin,
+embargo, si su alineamiento cambiase a pesar de todo mantendrían el subtipo.
+Cualquier efecto que dependa del alineamiento afectará a una criatura de este
+subtipo como si fuera de alineamiento legal, sin que importe el alineamiento
+que tenga verdaderamente. La criatura también sufrirá los efectos conformea
+su alineamiento verdadero. Una criatura con el subtipo legal' supera la reducción del daño como si sus armas naturales y cualquier arma que utilice tuviera
+alineamiento legal (consulta Reducción del daño, anteriormente).
+Subtipo maligno: por lo general este subtipo se aplica solamente a los
+ajenos originarios de los planos Exteriores de alineamiento maligno. Los ajenos
+malignos también son conocidos como infernales. La mayoría de las criaturas
+que tienen este subtipo también tienen alineamientos malignos; sin embargo,
+si su alineamiento cambiase a pesar de todo mantendrían el subtipo. Cualquier
+efecto que dependa del alineamiento afectará a una criatura de este subtipo
+como si fuera de alineamiento maligno, sin que importe el alineamiento que
+tenga verdaderamente. La criatura también sufrirá los efectos conforme a su
+alineamiento verdadero. Una criatura con el subtipo maligno supera la reducción del daño como si sus armas naturales y cualquier arma que utilice tuviera
+alineamiento maligno (consulta Reducción del daño, anteriormente).
+Subtipo nativo: éste es un subtipo que solamente se aplica a algunos
+ajenos. Estas criaturas tienen antepasados mortales o una fuerte conexión
+con el plano Material, y pueden ser revividas, reencarnadas o resucitadas de
+igual forma que lo puede ser cualquier otra criatura viva. Las criaturas de este
+subtipo son nativas del plano Material (de ahí el nombre del subtipo).
+Al contrario que los auténticos ajenos, los ajenos nativos necesitan comer y
+dormir,
+Subtipo plaga: una plaga es una gran cantidad de criaturas Minúsculas,
+Diminutas o Menudas que actúan como una única criatura. Una plaga posee
+las particularidades de su tipo, excepto en lo que explicamos aquí. Una plaga
+posee una única cantidad total de DG y puntos de golpe, un único modificador de iniciativa, una única velocidad, y una única CA. Una plaga efectúa los
+TS como una única criatura.

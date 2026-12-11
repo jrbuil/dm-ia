@@ -1,0 +1,97 @@
+circundantes. Recuerda también que muchos personajes de
+nivel bajo podrían pertenecer a más de una.
+El líder de la organización
+El líder de una organización habitualmente es el personaje
+de mayor nivel de la clase principal. Tira en la tabla 6-10: el
+líder de la organización, o elige un personaje adecuado para
+dirigir al grupo.
+TasLa 6-10: EL LÍDER DE LA ORGANIZACIÓN
+d% — Líder
+01-70. El personaje de mayor nivel de la clase principal
+71-85 El segundo personaje de mayor nivel de la clase
+principal
+36-95 El personaje de mayor nivel (sin importar la clase)
+96-100 Otro (a elección del DM)
+Demografía racial
+La mayoría de organizaciones reflejan la mezcla racial local,
+si bien las excepciones son frecuentes. Utiliza la tabla 6-11:
+demografía racial o elige una mezcla racial apropiada para
+tu organización.
+Tanta 6-11: DEMOGRAFÍA RACIAL.
+d% Demografía
+01-60. Igual que la de la comunidad"
+61-90 Más aislada que la comunidad?
+91-100 Más integrada que la comunidad*
+1 Ver la tabla de Mezcla racial en las comunidades, pág. 139 de
+la Guía del Dungeon Master
+2 Utiliza la mezcla racial a un nivel más cercano al de aislada. Si
+la comunidad ya usa ésta, trátala como aislada
+3 Utiliza la mezcla racial a un nivel más cercano al de integrada
+Sila comunidad ya usa ésta, trátala como integrada.
+PASO 6: DESARROLLO DE LOS DETALLES
+Llegados a este punto, todo lo que queda por hacer esinsuflar
+vida al armazón que has creado. Dale a la organización un
+nombre, convierte a tus PNJs en personajes hechos y derechos (con personalidades y trasfondo según sea apropiado)
+y vincula al grupo a la historia de tu campaña.
+Ahora es el momento de definir otros detalles cruciales
+sobre el grupo que has creado. ¿Es una organización secreta
+cuya existencia tan sólo conocen sus miembros? Incluso un
+gremio de artesanos podría enorgullecerse de su secretismo y
+misterio. ¿Cómo es de difícil o de fácil unirse al grupo? ¿Qué
+tipo de insignias, palabras en clave o apretones de manos
+secretos utiliza éste? ¿Goza del apoyo (ya sea público o privado)
+de las autoridades locales o es una asamblea disidente? ¿El
+pueblo respeta a la organización o sus miembros son parias
+de la sociedad?
+Estos y otros detalles son los que transformarán a tu organización de una mera colección de números a una parte de
+tu campaña con todas las de la ley.
+APÉNDICE:
+El AVENTURERO ÉPICO
+El Manual del Jugador establece el 20? nivel como el límite
+del poder y la experiencia de un personaje. No obstante, la
+Guía del Dungeon Master proporciona reglas para sobrepasar
+ese límite hasta 21? nivel y superior. A estos personajes se
+les denomina de nivel épico y utilizan reglas ligeramente
+modificadas para guiar sus interacciones.
+Este apartado aborda algunas cuestiones concernientes a
+personajes que utilicen habilidades épicas, desde convertirse
+en un personaje épico, hasta alcanzar esos niveles en clases
+de prestigio, pasando por nuevas dotes épicas.
+CÓMO CONVERTIRS
+AVENTURERO EPICO
+El paso de héroe corriente a uno épico no es un hecho
+E EN UN
+determinado ineludible en todos los juegos. Cada DM tiene
+su propia opinión sobre cómo (o si) incluir personajes de
+nivel épico en la campaña. Suponiendo que la tuya ofrezca
+alos personajes la oportunidad de alcanzar el 21* nivel, este
+apartado proporciona consejos para el jugador y el DM de un
+pícaro, explorador, bardo o personaje similar para utilizarlos
+cuando ese momento se acerque.
+Más que cualquier otro tipo de personaje, a los grandes
+aventureros del saber popular se les identifica con audaces
+actos de astucia, habilidad y puro descaro. Jasón condujo
+a una banda de héroes míticos en una gran búsqueda
+del vellocino de oro. Orfeo hizo frente a los horrores del
+inframundo con sólo su talento musical para rescatar a su
+amada Eurídice. El legendario cazador Orión afirmó que
+podía matar a cualquier animal en el mundo. Loki robó
+todo aquello a lo que pudiera echar mano, incluyendo las
+manzanas doradas de Idún y el collar Brisingamen. Para
+alcanzar el 21 nivel, un aventurero podría tener que llevar
+a cabo una tarea tan audaz que incluso los dioses se fijaran
+en su habilidad.
+Otro signo de un diestro personaje legendario es su talento
+en un tipo de pericia en particular. Si bien cualquiera con 23
+rangos en una habilidad podría afirmar ser el mejor en todo
+el mundo, las contiendas épicas en las que se utilizan tales
+habilidades son la única manera de probar tal pretensión.
+Tanto si una de estas contiendas toma la forma de una serie de
+tareas cada vez más difíciles (como un conjunto de cerraduras
+con trampas diabólicas que deben abrirse sin activarlas) o
+un solo desafío de proporciones titánicas (como cruzar un
+océano a nado), debe ser realmente memorable en su alcance
+y dificultad.
+Puedes, por supuesto, utilizar metas o búsquedas similares
+para personajes no épicos. La realización de una misión
+impresionante o la derrota de un gran adversario en una

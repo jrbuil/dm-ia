@@ -1,0 +1,91 @@
+Seryulin
+Aberración Grande (acuática)
+Iniciativa: +5
+Velocidad: 50' (10 casillas), Nd 50'
+CA: 20 (Destreza +1, natural +10, tamaño 1),
+toque 10, desprevenido 19
+Ataque base/Presa: +7/+16
+Ataque: golpetazo +12 c/c
+(1d8+5 más toxina dolorosa)
+Ataque completo: 2 golpetazos +12 c/c (1d8+5 más toxina
+dolorosa) y mordisco +9 c/c (1d6+2)
+Frente/Alcance: 10/10'
+Ataques especiales: — toxina dolorosa, rociada pegajosa
+Cualidades especiales: anfibio, no puede ser derribado,
+RD 5/cortante o perforante, RE 10 (ácido),
+resbaladizo, sentido ciego 30',
+visión en la oscuridad 60'
+Tiros de salvación: Fort +5, Ref +6, Vol +9
+Características: Fue 20, Des 12, Con 14,
+Habilidades: Avistar +8, Escapismo +9, Escuchar +9,
+Nadar +13
+Dotes: Ataque múltiple, Iniciativa mejorada,
+Reflejos rápidos, Soltura con un arma
+(golpetazo)
+Entorno: acuático
+Organización: solitario o nidada (2-4)
+Valor de desafío: 7
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 11-20 DG (Grande)
+Ajuste de nivel: +4 (allegado)
+Capacidad de carga: para un seryulin, una carga ligera es
+hasta 400 lb.; una carga media, 401-800 lb. y una carga pesada,
+SERYULIN MAYOR
+Especimenes especialmente grandes de seryulin se encuentran
+en áreas costeras remotas repletas de suministros de comida.
+Estos seryulin mayores son capaces de cazar ballenas y tiburones
+terribles si la necesidad les obliga.
+Combate
+La CD de la salvación para la rociada pegajosa de un seryulin
+mayor (CD 24) está ajustada por su mayor número de DG y su
+mayor puntuación de Constitución.
+Rociada pegajosa (Ex): una vez al día, un seryulin mayor
+puede utilizar una acción estándar para expeler una explosión
+de una sustancia pegajosa y viscosa en un radio de 20” Cualquier criatura dentro de la zona queda enmarañada y debe
+realizar un TS de Reflejos CD 24 o quedará pegada al suelo,
+incapaz de moverse. Una criatura voladora no quedará pegada
+al suelo, pero debe tener éxito en el TS o será incapaz de volar
+y caerá al suelo. Los seryulin mayores, así como sus jinetes, no
+son afectados por la rociada pegajosa. La CD de la salvación se
+basa en la Constitución.
+Capacidad de carga: para un seryulin mayor, una carga
+ligera es hasta 2.400 lb.; una carga media, 2.401-4.800 lb. y una
+Seryulin mayor
+Aberración Enorme (acuática)
+22 (tamaño 2, natural +13, Destreza +1),
+toque 9, desprevenido 21
+golpetazo +23 c/c (2d6+9 más toxina dolorosa)
+2 golpetazos +23 c/c (2d6+9 más toxina dolorosa)
+toxina dolorosa, rociada pegajosa
+anfibio, no puede ser derribado, RD 5/cortante
+o perforante, RE 10 (ácido), resbaladizo, sentido ciego 30,
+visión en la oscuridad 60'
+Avistar +14, Escapismo +9, Escuchar +14, Nadar +17
+Arrollar, mejorado, Ataque múltiple, Ataque poderoso,
+Gran fortaleza, Hendedura, Iniciativa mejorada, Reflejos
+rápidos, Soltura con un arma (golpetazo)
+acuático
+solitario o nidada (2-4)
+siempre neutral
++4 (allegado)
+carga pesada, 4.801-7.200 lb. La capacidad de carga de un seryulin mayor está calculada como si fuera un cuadrúpedo.
+LOS SERYULIN EN EBERRON
+Los daelkyr crearon a los primeros seryulin para que les sirvieran como monturas acuáticas. Cuando los druidas Cancerberos
+atraparon a los daelkyr en Khyber, muchas aberraciones creadas
+por los daelkyr, incluyendo a los seryulin, se independizaron y
+se convirtieron en especies capaces de reproducirse. Los tritones
+que habitan los estrechos de Sargon utilizan ocasionalmente a
+los seryulin como monturas y seryulin salvajes merodean por
+las bravas aguas costeras del norte de Xen'drik, asi como por los
+cavernosos mares subterráneos de Khyber. La mayoría de los
+seryulin que se encuentran en Khyber son antiguos allegados
+o servidores de los daelkyr y habitualmente son especímenes
+grandes.
+LOS SERYULIN EN FAERUN
+Los seryulin pueblan el mar Fulgente. Los clérigos kuo-toa
+del Caldero de la Madre bendita los utilizan como monturas, así como también varias razas de la Infraoscuridad que
+viven dentro y alrededor del mar Fulgente. También se han
+encontrado especimenes incluso en el Cáliz del gigante,
+desafiando a los pulpos vampíricos que reclaman para sí el
+lago subterráneo.

@@ -1,0 +1,77 @@
+Dureza sacrílega (Ex): un ahogado gana un bonificador a sus
+puntos de golpe igual a su modificador de Carisma x sus DG.
+Habilidades: un ahogado posee un bonificador racial +8 a
+cualquier prueba de Nadar para realizar alguna acción especial
+o evitar un peligro. Siempre puede elegir 10 en una prueba de
+Nadar, incluso si esta distraído y en peligro. Puede utilizar la
+acción de correr mientras nada, siempre que sea en línea recta.
+LOS AHOGADOS EN EBERRON
+La bahía de Zarash alberga uno de los cementerios de barcos más
+grandes de Khorvaire, y los ahogados a veces surgen de las profundidades para causar problemas a los ciudadanos de Zaraskak,
+la ciudad de los Pilares , en el norte. También se sabe que los
+ahogados frecuentan la fortaleza de la Linterna, una fortaleza en
+ruinas que se encuentra en el fétido pantano al oeste de la bahía.
+Los barcos que se perdieron en los estrechos de Shargon y la
+bahía del Kraken también han ocasionado encuentros problemáticos con los ahogados en el sur de Breland y Darguun. La ciudad
+fronteriza de Linde tormentoso, en el norte de Xerdrik, también
+se ha enfrentado la terrible ira de una tripulación ahogada.
+— e AUS TICA
+Ajeno Grande (legal)
+Iniciativa: +7
+Velocidad: 30 con armadura completa (6 casillas), VÍ 60 (buena) con
+armadura completa; velocidad base 40, velocidad base VÍ 90' (buena)
+CA: 26 (natural +5, Destreza +3, tamaño —1, armadura completa de
+mithril +1 +9), toque 12, desprevenido 23
+Ataque base/Presa: +17/+26
+Ajusticiador
+Frente/Alcance: 10/10'
+Ataques especiales: aptitudes sortílegas, castigar el caos
+Cualidades especiales: inmunidad a la parálisis, rasgos de
+ajeno, RC 24, RD 10/caótico, visión en la oscuridad 60,
+Tiros de salvación: Fort +12, Ref +13, Vol +16
+Características: Fue 21, Des 17, Con 14, Int 13, Sab 18, Car 12
+Habilidades: Averiguar intenciones +24, Avistar +24, Concentración +22, Conocimiento de conjuros +21, Diplomacia +3,
+Escuchar +24, Intimidar +21, Saber (los Planos) +21, Saber(religión) +21, Sanar +24, Supervivencia +4 (+6 en otros planos)
+Dotes: Conjuros penetrantes mayores, Conjuros penetrantes,
+Crítico mejorado (espadón), Iniciativa mejorada, Soltura con
+un arma (espadón), Voluntad de hierro
+Entorno: el Campo de batalla infernal de Aqueronte
+Organización: solitario, pareja o magistrado (3-7)
+Valor de desafío: 13
+Tesoro: estándar más espadón +1 y armadura completa de mithril +1
+Alineamiento: siempre legal neutral
+Avance: 18-23 DG (Grande); 24-34 DG (Enorme)
+Ajuste de nivel: —
+Un hombre imponente, enfundado en una armadura completa
+de mithril con incrustaciones de oro, permanece frente a ti con
+una expresión seria. Unas alas magnificas de color blanco y negro
+brotan de su espalda. Sus ojos brillan con un fulgor dorado bajo su
+frente y lleva un espadón plateado.
+Los ajusticiadores, fuerzas de la ley con una determinación
+inquebrantable, viajan por el multiverso para castigar al caos.
+Al hacerlo, reciben el mismo respeto por parte de los arcontes
+y los diablos y un odio por igual de los demonios y los eladrín.
+Sus objetivos a veces coinciden inevitablemente y a veces las dos
+especies trabajan juntas.
+Un ajusticiador mide % de alto y pesa 500 lb. Sus ojos y sus
+armas poseen todo tipo de matices metálicos, desde el azul eléctrico metálico hasta el cobre antiguo.
+Los ajusticiadores hablan abisal, celestial, común e infernal.
+COMBATE
+Un ajusticiador se concentra en matar a criaturas que sabe que
+son caóticas e intenta evitar dañar a las criaturas que sabe son
+legales, pero lo hará como autodefensa.
+Las armas naturales de un ajusticiador, asi como cualquier
+arma que esgrima, son consideradas de alineamiento legal a
+efectos de superar la RD.
+Castigar el caos (Sb): cuatro veces al día, un ajusticiador
+puede intentar castigar al caos con un ataque normal cuerpo
+a cuerpo. Tiene un bonificador a su tirada de ataque igual a su
+modificador por Carisma y otro al daño igual a sus DG. Gana +1 |
+al ataque y +17 al daño. Si un ajusticiador castiga accidentalmente
+a una criatura que no es caótica, el castigo no tiene efecto, pero la
+aptitud se ha gastado para ese día.
+Aptitudes sortílegas: a voluntad: bendecir, detectar caos; 3/día:
+ancla dimensional, curar heridas graves, purgar la invisibilidad, silencio (CD 13); 1/día: desplazamiento de plano, disipar caos (CD 16),
+orden imperiosa mayor (CD 16). Nivel de lanzador 102.
+TÁCTICAS ASALTO POR ASALTO
+Un ajusticiador normalmente elige un objetivo y tiene su estrategia bien preparada antes del encuentro.

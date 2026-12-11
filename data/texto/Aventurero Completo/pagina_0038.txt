@@ -1,0 +1,91 @@
+TasLa 2-7: EL EJEMPLAR
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+habilidades, maestría en
+habilidades
+(mitad del penalizador)
+habilidades, presencia
+preservadora
+persuasiva
+7945 42 +2 +5 Excelenciaen habilidades
+32 +6 +2 +2 +6 Agilidadintelectual,
+prestar talento (igual al
+penalizador)
+ga +6 +3 +3 +6 Dote adicional
+yo perfecto
+idades,
+Dote adicional: a 3.", 6: y 92 nivel, un ejemplar obtiene
+una dote adicional, que debe elegir de entre la siguiente lista:
+Acrobacias, Afinidad con los animales, Ágil, Alerta, Aplicado,
+Aptitudes mágicas, Atlético, Autosuficiente, Conjurar en combate, Dedos ágiles, Engañoso, Iniciativa mejorada, Intérprete
+versátili; Investigador, Lucha a ciegas, Manos hábiles, Mente
+abiertaj, Natación mejoradaj; Negociador, Pericia en combate,
+Persuasivo, Rastrear, Sigiloso o Soltura con una habilidad. El
+ejemplar debe cumplir con todos los prerrequisitos de la dote
+escogida.
+Nueva dote descrita en el Capítulo 3.
+Presencia preservadora (Sb): comenzando a 4*nivel, un
+ejemplarsabe cómo recurrir su fuerza de personalidad para
+mantenerse con vida en situaciones tensas o peligrosas. Suma
+su bonificador de Carisma (en caso de tener) a sus pruebas de
+Concentración y a las salvaciones de Fortaleza.
+Interpretación persuasiva (Ex): al llegar a 57 nivel, un
+ejemplar puede usar su excelencia en habilidades para mejorar
+las actitudes de los PNJs. Para ello, éstos deben observarle
+mientras utiliza una de las habilidades a las que haya aplicado
+excelencia en habilidades. Trata esto como una prueba de
+Diplomacia realizada para influenciar las actitudes de los
+PN]s (ver pág. 71 del Manual del jugador), pero reemplaza ésta
+con la habilidad escogida.
+La demostración debe ser no amenazadora y realizada con
+el objetivo de entretener y divertir a los espectadores, los
+cuales deben encontrarse a 30' o menos del ejemplar, poder
+verle con claridad y prestar atención voluntariamente a sus
+actos. Para ejecutarla, esta aptitud requiere al menos 1 minuto
+y puede afectar a una criatura en particular solamente una
+vez cada 24 horas.
+Agilidad intelectual (Sb): a partir del 8" nivel, un ejemplar puede canalizar su intelecto hacia necesidades más físicas.
+Suma su bonificador de Inteligencia (de tener) a sus pruebas
+de iniciativa y a las salvaciones de Reflejos.
+Yo perfecto: a 102 nivel, un ejemplar a sintonizado su
+cuerpo con sus habilidades hasta tal punto que se convierteen
+una criatura mágica. Su tipo cambia a ajeno (nativo). Consulta
+el rasgo de clase del monje, pág. 52 del Manual del jugador
+EJEMPLO DE EJEMPLAR
+Brieta Oestrow: gnoma Brd 10/Ejp 4; VD 15; humanoide
+estoque +1) o +11 a distancia (1d6/19-20, ballesta ligera de gran
+a distancia (1d6/19-20, ballesta ligera de gran calidad); AE
+aptitudes sortílegas, conjuros; CE conocimiento de bardo +12;
+maestría en habilidades, música de bardo 10/día (contraoda,
+fascinar, infundir valor, inspirar gran aptitud, inspirar gran
+deza, sugestión), prestar talento, rasgos de gnomo, visión en la
+penumbra; AL CB; TS Fort +9*, Ref +6*; Vol +9*; Fue 8, Des
+Habilidades y dotes: Averiguar intenciones"! +13, Avistar+9
+Concentración'! +49, Diplomacia+23, Engañar'! +23, Equilibrio
++16, Esconderse*!! +5, Escuchar +3, Interpretar (canto! 42%,
+Intimidar +8, Piruetas*" +22, Reunir información +8, Saber
+(local) +8, Saltar +21, Usar objeto mágico +23; Acrobático”, Conjuro camufladoj; Intérprete versátili, Pericia en combate, Soltur.
+con una habilidad (Interpretar [canto)), Sutileza con las armas.
+“Nueva dote descrita en el Capítulo 3.
+Idiomas: común, gnomo; dracónico, enano.
+Aptitudes sortílegas: 1/día: hablar con los animales (sólo
+mamíferos que vivan en madrigueras, duración 1 minuto)
+luces danzantes, prestidigitación, sonido fantasma (CD 16).
+Maestría en habilidades (Ex): Brieta domina las habilidades de Averiguar intenciones, Concentración, Engañar
+Esconderse, Interpretar y Piruetas hasta tal punto que puede
+elegir 10 con ellas incluso bajo presión. Estas habilidades
+tienen la anotación *! en el bloque de estadísticas.
+Música de bardo: Brieta puede utilizar música de bardo
+tres veces al día. Consulta el rasgo de clase bardo, pág. 29 del
+Manual del jugador.
+Contraoda (Sb): usa música o poesía para contrarrestar
+efectos mágicos que dependan del sonido.
+Fascinar (SI): usa música o poesía para hacer que una o más
+criaturas queden fascinadas con ella.
+Infundir valor (Sb): usa música o poesía para fortalecerasus
+aliados fremte al miedo y mejorar sus aptitudes de combate
+Inspirar gran aptitud (Sb): usa música o poesía para ayudar
+a un aliado a tener éxito en una tarea.
+Inspirar grandeza (Sb): usa música o poesía para infundir
+grandeza en sí misma o un aliado, concediéndole una mayor
+capacidad para la lucha.

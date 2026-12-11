@@ -1,0 +1,115 @@
+Constreñir (Ex): un behir inflige 2d8+8 puntos de daño efectuando
+una prueba con éxito de Presa, También puede efectuar 6 ataques de Desgarramiento contra un enemigo apresado.
+Desgarramiento (Ex): 6 garras, bonificador de ataque +15 c/c, daño
+Engullir (Ex): un behir puede intentar engullir a un oponente
+Mediano o más pequeño al que haya agarrado con una prueba con éxito de
+Presa. Cuando una de estas criaturas engulle a un oponente, puede utilizar
+su dote de Hendedura para morder y agarrar a otro enemigo.
+Una vez esté en el interior del monstruo, el oponente sufrirá 2d8+8 puntos
+de daño por aplastamiento y 8 puntos de daño por ácido cada asalto, infligidos por el aparato digestivo del behir. Una criatura engullida puede abrirse
+camino hasta el exterior utilizando un arma ligera cortante o perforante para
+infligir 25 puntos de daño al aparato digestivo del behir (CA 15). Una vez la
+criatura se encuentre en el exterior, la acción muscular cierra el agujero; por
+lo tanto, cualquier otro oponente engullido deberá volver a cortar para salir.
+El estómago de un behir puede dar cabida a 2 oponentes Medianos, 8
+Pequeños, 32 Menudos o 128 Diminutos o más pequeños.
+Habilidades: los behir poseen un bonificador racial de +8 a las pruebas
+de Trepar y siempre pueden elegir 10 en tales pruebas, incluso si están
+apresurados o amenazados.
+Elemental Grande (aire, extraplanario)
+Dados de golpe: 7d8+7 (38 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas), VI 50' (perfecta)
+desprevenido 17
+Ataque base/Presa: +5/+11
+Ataque completo: 2 alas +9 c/c (1d6+2) y
+Espacio/Alcance: 10'/10'
+Ataques especiales: garras de humo
+Cualidades especiales: forma de humo,
+rasgos de elemental, visión en la
+oscuridad hasta 60'
+Salvaciones: Fort +3, Ref +10, Vol +2
+Características: Fue 14, Des 21, Con 13, Int
+Habilidades: Avistar +7, Escuchar +7,
+Moverse sigilosamente +9 A iaz e]
+Dotes: Alerta, Ataque múltiple, Sutileza con las armas 7
+Entorno: plano Elemental del aire
+Organización: solitario, pareja o nidada (2-4)
+Valor de desafío: 6
+Tesoro: ninguno
+Alineamiento: neutral maligno (normalmente)
+Avance: 8-10 DG (Grande); 11-21 DG (Enorme)
+Ajuste de nivel: —
+Un jirón de humo oscuro se mueve en dirección contraria a la brisa, cambiando
+de forma mientras se acerca. Tras tomar apariencia de nube se agita de manera
+turbulenta y, de repente, estalla convirtiéndose en una forma demoníaca de
+humo y viento, con grandes alas de murciélago, zarcillos con garras y unas
+fauces listas para morder.
+Los bélkeros son criaturas del plano Elemental del aire, compuestos principalmente de humo. Aunque indiscutiblemente malignos, son muy solitarios y, por regla general, no suelen interesarse por los asuntos de otros.
+La forma alada de estas criaturas hacen que parezcan claramente demoníacas. Sin embargo, a causa de su naturaleza semigaseosa, su forma es inestable
+y cambia con cada soplo de viento. Mide unos 7 de largo y pesa unas 8 Ib.
+Los bélkeros hablan aurano.
+COMBATE
+En la mayoría de los casos, el bélkero lucha con sus horribles garras y su m
+doloroso mordisco. g
+Forma de humo (Sb): un bélkero es más o menos sólido la mayoría ve
+del tiempo, pero puede adoptar una forma de humo a voluntad. La cria- re
+tura puede cambiar de forma una vez por asalto como acción gratuita y es
+pasar hasta 20 asaltos al día en forma de humo. Un bélkero en forma de pi
+humo puede volar a una velocidad de S0' (maniobrabilidad perfecta). Por pe
+lo demás, la aptitud es similar a un conjuro de forma gaseosa lanzado por un di
+lanzador de conjuros de 7* nivel. ) ya
+Garras de humo (Ex): un bélkero en forma de humo (consulta la aptitud. er
+anterior) puede envolver a sus oponentes colocándose sobre ellos, La criatura
+ocupa el aire en torno a un rival Mediano o menor sin provocar ataque de ha
+oportunidad, El afectado debe tener éxito en una salvación de Fortaleza (CD
+14) o inhalará parte de la criatura. La CD de la salvación utiliza el bonificador, CO
+de Constitución. Dentro de la víctima, el humo se solidifica en forma de garra ¿C
+y comienza a desgarrar los órganos de alrededor, infligiendo 3d4 puntos de pi
+daño por asalto. La criatura afectada puede intentar otra salvación de Forta- ¿ca
+leza cada asalto subsiguiente para escupir la amenaza semivaporosa. fo
+Habilidades: los bélkeros poseen un bonificador racial de +4 a las
+pruebas de Moverse sigilosamente.
+rie
+Ajeno Mediano (caótico, extraplanario) Si
+Dados de golpe: 8d8+8 (44 pg) pa
+Iniciativa: +5 ¿do
+IN Velocidad: 20' (4 casillas) | [ca
+CA: 16 (+1 Des, +5 natural), toque 11, desprevenido 15 | ¿sal
+Ataque base/Presa: +8/+10 | ]
+Ataque: garra +10 c/c (1d3+2 más inestabilidad es
+corporal) | al
+Ataque completo: 2 garras +10 c/c (1d3+2 ]
+más inestabilidad corporal) cal
+Espacio/Alcance: 5'/5' cri
+Ataques especiales: inestabilidad corporal OS
+Cualidades especiales: inmune a los CO
+golpes críticos y a la transformación, RC 15, dir
+visión en la oscuridad hasta 60'
+Salvaciones: Fort +7, Ref +7, Vol +6 ro]
+Características: Fue 14, Des 13, Con 13, Int gra
+Habilidades: Avistar 11, Buscar +11, cie
+Escapismo +12, Esconderse +12, Escuchar +11, bla
+Piruetas +14, Saltar +9, Supervivencia +0 (+2 a cu:
+seguir rastros), Trepar +13, Uso de cuerdas +1 (+3 pu
+con ataduras) act
+2 Dotes: Esquiva, Iniciativa mejorada, Movilidad ¿Qu
+Entorno: el caos cambiante del Limbo dis
+E Organización: solitario Lun
+(YE, valor de desafío: 7 cue
+Tesoro: ninguno
+Alineamiento: caótico neutral (siempre) am
+Avance: 9-12 DG (Mediana); 13-24 (Grande) ac
+Ajuste de nivel: — tim
+poc
+Terrible y nauseabunda, la criatura que tienes delante no posee forma fija. Se inte
+Junde y cambia de aspecto constantemente siendo capaz, por lo visto, de adqui- pru
+rir la forma de cada pesadilla que alguna vez haya aterrorizado a la huma- tua
+nidad. Cambia de una manera caótica pasando por una docena de formas ¿nor
+monstruosas antes de convertirse en una cosa bulbosa, con diez ojos nadando ¡asal
+en una bolsa viscosa en lo alto de su cuerpo, que esté rodeada por un anillo de 1]
+bocas que chasquean sonoramente. lan
+_ rest
+La criatura horrenda conocida como bestia del caos posee una forma pétr
+mutante que no deja de cambiar, y su mortífero toque hace que los opo- suf
+nentes se fundan en una sustancia viscosa e informe. blec

@@ -1,0 +1,104 @@
+Tojanida juvenil Tojanic
+Ajeno Pequeño (agua, extraplanario) Ajeno]
+Iniciativa: +1 +1 +1
+toque 12, desprevenido 21 desprev
+Ataque: mordisco +6 c/c (2d6+2) mordisc
+Ataque completo: mordisco +6 c/c (2d6+2) y mordisc
+¡Espacio/Alcance: s/5 5/5
+| Ataques especiales:  agarrón mejorado, nube de tinta agarrón
+Cualidades especiales: inmunidad al ácido y al frío, resistencia inmuni
+a la electricidad 10 y al fuego 10, visión a la ele
+en la oscuridad hasta 60', visión en la os
+periférica periféri
+Salvaciones: Fort +5, Ref +4, Vol +4 Fort +7,
+Características: Fue 14, Des 13, Con 15, Fue 16,
+Habilidades: Averiguar intenciones +7, Avistar +9, Averigu
+Buscar +6, Diplomacia +1, Escapismo +7, Buscar +
+Esconderse +11, Escuchar +7, Nadar +10, +11, Es:
+Saber (los Planos) +6, Supervivencia +1 Nadar+
+(+3 a seguir rastros y +3 en otros planos),  Supervi
+Uso de cuerdas +1 (+3 con ataduras) y +3 en
+¿Dotes: Esquiva, Lucha a ciegas Ataque ]
+| ciegas
+Entorno: plano Elemental del agua plano El
+Organización: solitaria o nidada (2-4) solitaria
+Valor de desafío: 3 5
+Tesoro: estándar estándar
+Alineamiento: neutral (siempre) neutral (
+Avance: 4-6 DG (Pequeña) 8-14 DG
+Ajuste de nivel: — E
+acertar con su ataque de mordisco o garra. Entonces puede intentar
+efectuar una presa como acción gratuita sin provocar un ataque de
+oportunidad. Bajo el agua, la tojanida puede remolcar a una víctima
+agarrada (de su propio tamaño o inferior) a su velocidad natatoria, pero
+no puede correr. Su táctica favorita es agarrar a un único oponente y
+después retirarse, alejándolo de sus aliados.
+Nube de tinta (Ex): la tojanida puede expulsar una nube esférica
+. de tinta negra con un radio de 30' 1 vez por minuto como acción
+| gratuita. Por lo demás, el efecto es similar al conjuro nube brumosa
+¿lanzado por un individuo de nivel igual a los DG de la tojanida. Fuera
+¿del agua, la tinta emerge en un chorro de 30' de largo, que la criatura
+puede dirigir a los ojos de un oponente. La víctima afectada debe tener
+éxito en una salvación de Reflejos o quedará cegada durante 1 asalto.
+La CD de la salvación es 13 contra una juvenil, 15 contra una adulta y
+19 contra una anciana. La CD de la salvación utiliza el bonificador de
+Constitución.
+Visión periférica (Ex): las múltiples aberturas del caparazón de la
+tojanida le permiten ver en cualquier dirección, lo que le concede un
+bonificador racial de +4 a las pruebas de Avistar y Buscar, Los oponentes
+¿no obtienen bonificadores por flanqueo cuando atacan a la criatura.
+Habilidades: una tojanida posee un bonificador racial de +8 a cual-
+| quier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre puede elegir 10 en una prueba de Nadar, incluso
+¿si está distraída o en peligro.
+Puede utilizar la acción de correr mientras esté nadando, siempre
+que lo haga en línea recta.
+la adulta Tojanida anciana
+Mediano (agua, extraplanario) Ajeno Grande (agua, extraplanario)
+enido 22 toque 10, desprevenido 23
+mejorado, nube de tinta agarrón mejorado, nube de tinta
+dad al ácido y al frío, resistencia inmunidad al ácido y al frío, resistencia
+tricidad 10 y al fuego 10, visión — ala electricidad 10 y al fuego 10, visión
+curidad hasta 60', visión en la oscuridad hasta 60', visión
+a periférica
+ar intenciones +11, Ayistar +15, Averiguar intenciones +17, Avistar +25,
+-14, Diplomacia +1, Escapismo Buscar +22, Escapismo +19, Esconderse
+csonderse +11, Escuchar +11, +15, Escuchar +21, Intimidar +17,
+11, Saber (los Planos) +6, Nadar +14, Saber (los Planos) +18,
+vencia +1 (+3 a seguir rastros Supervivencia +1 (+3 a seguir rastros y
+vtros planos), Uso de cuerdas +1 +3 en otros planos), Uso de cuerdas +1
+ataduras) (+3 con ataduras)
+oderoso, Esquiva, Lucha a Alerta, Ataque poderoso, Esquiva,
+Hendedura, Lucha a ciegas, Romper
+arma mejorado
+emental del agua plano Elemental del agua
+o nidada (2-4) solitaria o nidada (2-4)
+estándar
+siempre) neutral (siempre)
+(Mediana) 12-24 DG (Grande);
+25-32 DG (Gargantuesca)
+OOOO TRACNIDO
+Aberración Mediana
+Dados de golpe: 5d8+5 (27 pg)
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Tr 30'
+CA: 14 (+3 Des, +1 natural), toque 13, desprevenido 11
+Ataque base/Presa: +3/+5
+Ataque: mordisco +5 c/c (1d8+2 más veneno)
+Ataque completo: mordisco +5 c/c (1d8+2 más veneno) y 2 garras
+Espacio/Alcance: 5'/5'
+Ataques especiales: telaraña, veneno
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +4, Ref +4, Vol +6
+Características: Fue 14, Des 17, Con 13, Int 6, Sab 15, Car 8
+Habilidades: Artesanía (construcción de trampas) +4, Avistar +8,
+Esconderse +9, Escuchar +4, Trepar +10
+Dotes: Ataque múltiple, Gran fortaleza
+Entorno: bosques cálidos
+Organización: solitario, pareja o comitiva (1-2 más 2-4 arañas
+monstruosas Medianas)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: neutral maligno (normalmente)
+Avance: 6-7 DG (Mediano); 8-15 DG (Grande)
+Ajuste de nivel: +4

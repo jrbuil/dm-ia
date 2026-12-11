@@ -1,0 +1,113 @@
+Monstruos como razas xl
+Aunque todas las criaturas del Manual de Monstruos tienen los rasgos que un
+jugador pueda necesitar para jugarlas como personajes, muchas no son adecuadas como PJs. La tabla que haya continuación enumera los monstruos que
+son fáciles, difíciles y muy difíciles de incorporar a una campaña como PJs,
+Usa este listado como guía, pero no permitas a los jugadores jugar con criaturas de una puntuación de Inteligencia de 2 0 menor, que sean incapaces de co-
+¿municarse, o que sean tan diferentes de los otros PJs, que desestabilicen la
+¿campaña (por ejemplo, las criaturas de las secciones “Dificil” y “Muy difícil” de
+¿Ja tabla resultan demasiado problemáticas para la mayoría de campañas). Algunas criaturas poseen extrañas aptitudes innatas o un gran poder físico, por
+¿lo que, en el mejor de los casos, son cuestionables como personajes (salvo en
+las campañas de alto nivel). Por ejemplo, un gigante de las colinas reparte grandes cantidades de daño y un PJ interpretando a un contemplador, con su abanico de poderes mágicos, desequilibraría bastante. Incluso algo tan inofensivo
+como unas alas debería considerarse con calma. La capacidad de volar puede
+evitar encuentros interesantes en los niveles inferiores (concretamente en es-
+¿pacios abiertos) y hace que habilidades como Trepar y Saltar carezcan de sen--
+¡tido. No deberías permitir este tipo de criaturas como PJs hasta que los demás '
+¡personajes no alcancen un determinado nivel (alrededor de 5* y 72) en el que |
+los medios mágicos para volar se conviertan en algo usual.
+MONSTRUOS COMO RAZAS
+Fáciles (pocos poderes extraños)
+Raza Ajuste de nivel Raza Ajuste de nivel
+Trasgo +0 Tiflin +1
+¿Kóbold +0 Centauro +2
+¡Orco +0 Githyanki +2
+¿Aasimar +1 Githzerai +2
+¿Osgo +1 Elfo, drow +2
+¡Enano, duergar +1 Ogro z +2
+¿Gnoll +1 Minotauro +2
+Gran trasgo +1 Saurión_ $2
+¿Hombre lagarto +1 Gnomo, cfieblin +3
+Dificiles (poderes extraños o limitaciones)
+Raza Ajuste de nivel Raza Ajuste de nivel
+Licántropo, infectado! +2 Licántropo, natural!2 +3 |
+Sátiro +2 Pixi +41
+Yuan-ti, puracasta +2 Gárgola +]
+Kuo-toa +3 Troll +5 _/
+Muy dificiles
+(tamaño fuera de lo común o poderes que permiten evadir numerosos desafios)
+Raza Ajuste de nivel Raza Ajuste de nivel
+Draña +4 Azotamentes +7
+Gigante de las colinas +4 Ogro hechicero +7
+¿Janmi +5 Vampiro! +8
+¡Yuan-ti, híbrido +5
+¿1 Elige una raza común como raza base de la criatura.
+¿2 Los licántropos naturales tienen un nivel de personaje efectivo (NEP) de 2
++ DG de su forma animal + niveles de clase.
+Nivel inicial de un PJ] monstruo: la tabla anterior señala el ajuste de
+nivel de varios monstruos. Añade el ajuste de nivel de un monstruo a sus
+DG y a sus niveles de clase para calcular el Nivel efectivo de personaje de
+la criatura (NEP). A efectos de juego, los monstruos con 1 ajuste de nivel se
+convierten en personajes multiclase al sumar niveles de clase. Los personajes que tengan más de 1 DG debido a la raza a la que pertenecen, no ob-
+¿tienen una dote por su primer nivel de clase, como sucede con los miem-
+¡bros de las razas comunes, y tampoco multiplican por cuatro los puntos de
+¡habilidad de ese primer nivel de clase. Esto es así porque ya han recibido
+¿una dote en su primer DG, debido a su raza, y ya han multiplicado por cuatro sus puntos de habilidad raciales, también en el primer DG.
+Básate en el NEP en lugar del nivel de personaje cuando te dirijas a 2 la
+tabla 3-2: experiencia y beneficios dependientes del nivel, en el Manual |
+del jugador, a la hora de calcular cuántos puntos de experiencia necesita |
+un personaje monstruo para alcanzar su siguiente nivel. Emplea también ,
+el NEP con la tabla 5-1: riqueza del personaje según el nivel de este libro, |
+para calcular la riqueza inicial de un personaje monstruo. a
+Los personajes monstruo consideran como habilidades de clase aque- |
+¿las que se mencionan como tales en su descripción del Manual de mons- '
+p  -¿truos. e a
++ 4 Comopuedes ver, muchos personajes monstruo resultan inapropiados pa-
+| ralos grupos de aventureros de 1.* nivel. Aún así, cabe la posibilidad de que de-
+L cidas  permitirlos, siendo consciente de que los personajes de mayor nivel con- ,
+penita alos demás miembros ponerse rápidamente a su nivel. Otra posibi: | ]
+lidad es que pidas a los jugadores que esperen hasta que el resto del grupo alcance el NEP del personaje monstruo, antes de comenzar a jugar con él.
+Si un monstruo tiene 1 DG o menos, o dispone de una plantilla (como |
+un vampiro o licántropo; consulta el Manual de monstruos), debe comen: ;
+zar la partida con uno o más niveles de clase, igual que un personaje nor .
+mal. Si un monstruo tiene 2 o más DG, puede comenzar sin niveles de
+- — ¿£lase (aunque puede ganarlos luego). ¿
+.- — —4—Aunque la criatura pertenezca a una especie que generalmente avance ,.
+¿en DG, en lugar de niveles de clase (como las gárgolas), un PJ (al tratarse de
+ñ un individuo excepcional) puede ganar niveles de clase, en lugar de DG. ;
+Puntuaciones de característica de los PJs monstruos: mientras que,
+el Manual de monstruos da las puntuaciones de característica de una criatura |
+aventurero es definitivamente atípica. Por consiguiente, ¡nde un PJ.
+a partir de una criatura del Manual de monstruos, asegúrate de comprobar si.
+en su descripción hay alguna puntuación de característica de 10 o superior. 4
+¿Si es el caso, resta 10 de cada una de las puntuaciones (en caso de qu que sean,
+.pares), u 11 (si son impares), para obtener el modificador de característica de ,
+esa criatura, según su raza o especie. Por ejemplo, un minotauro típico tiene |
+una puntuación de Fuerza de 19, por lo que su modificador racial en esta ca-]
+racterística es +8 (19 - 11 =8), Tira la puntuación de característica del PJ (4d6, yl
+descartando el dado más bajo) y añade el modificador racial de característi- |
+ca para obtener la puntuación de Fuerza del PJ minotauro. j
+Para puntuaciones de característica inferiores a 10, el procedimiento es
+diferente. Primero, tira la puntuación de característica del PJ (4d6, descartando el dado más bajo), y luego compara la tirada con la puntuación media
+de característica del monstruo, utilizando una de las dos tablas que hay a
+. continuación, dependiendo de si se trata de la Inteligencia o de las otras
+cinco puntuaciones de característica. Por ejemplo, un minotauro tiene lis-
+¿tada una puntuación de Inteligencia de 7, por lo que el jugador consulta la
+columna “6-7” de la tabla que corresponde a Inteligencia. Después tira 4d6,
+descarta el dado más bajo, y. saca un 10. Yendo a la columna de la izquierda
+en la tabla, buscando el 10 y volviendo por esa fila a la columna “6-7”, descubre que su PJ minotauro tiene una puntuación en Inteligencia de 7.
+La tabla independiente de Inteligencia asegura que ningún PJ acabe con
+una puntuación por debajo de 3 en esta característica. Esto es importante,
+porque las criaturas con una Inteligencia inferior a 3 son personajes injugables, al igual que tampoco se puede jugar con criaturas con alguna puntuación de característica inferior a 1; además, deberías pensártelo dos veces antes de darle el visto bueno a un P] con alguna característica por debajo de 3. |
+Otras estadísticas de los monstruos: las criaturas con 1 DG o menos tienen DG y rasgos de clase normales según su clase. En el primer nivel de clase consiguen una dote y multiplican por cuatro los puntos de
+habilidad (incluso aunque tengan ajuste de nivel). Los que cuenten con 2
+o más DG, tienen los rasgos basados en sus DG, más los DG que posean |
+debido a niveles de clase (si los hay).
+Por ejemplo, un ogro sin niveles de clase tiene 4d8 DG, un y ataque bas base |
+de +3, dos dotes y 7 puntos de habilidad (o más, si su Inteligencia es su- |
+perior a 9). El primer DG se toma al máximo, dándole 8 + 3d8 + (bonifi- 4
+¡cador de Constitución X 4) puntos de golpe.
+Experiencia de los monstruos: un monstruo que posea 1 DG o me-
+¿hos, sin ajuste de nivel, y que cuente con niveles de clase, empleará la tab
+132; experiencia y beneficios dependientes del nivel, en el Manual del juga- '
+| dor, como haría cualquier otro personaje jugador.
+¡E ' monstruo que posea 1 DG o menos, un ajuste de nivel, y que cuen-
+'te con niveles de clase, sumará sus DG, sus niveles de clase y el ajuste de

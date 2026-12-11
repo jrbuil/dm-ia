@@ -1,0 +1,99 @@
+Las criaturas etéreas pasan a través del agua y se desenvuelven en ella
+tan fácilmente como en el aire. !
+Las criaturas etéreas no están sujetas a caídas ni, por lo tanto, pueden
+sufrir daño por caída.
+| EVASIÓN Y EVASIÓN MEJORADA
+¿Estas aptitudes extraordinarias permiten a alguien que está en la zona ob-
+¡jetivo de un ataque, deslizarse fuera de ella, Los pícaros y los monjes tie-
+¿nen evasión y evasión mejorada como rasgos de clase, pero algunas otras
+¿criaturas también disponen de algo equivalente. l
+Si se somete a una criatura con evasión a un ataque que permite una
+¿salvación de Reflejos para reducir el daño a la mitad, y la criatura la supera, no sufrirá daño alguno.
+| Al igual que cualquier criatura que vaya a realizar una salvación de Reflejos, para poder realizar una evasión, el personaje debe tener espacio suficiente, No se puede usar la evasión si se está atado o atravesando un lu-
+| ¿gar estrecho (por ejemplo, gateando en una grieta de 2 1/2 de ancho).
+¿Como ocurre con todas las salvaciones de Reflejos, la evasión es algo re-
+¡Xlejo. El personaje no necesita saber que el ataque se acerca para emplearla
+¿Los pícaros y los monjes no pueden usar evasión con armaduras pesa-.
+das o intermedias, Algunas criaturas con evasión innata no sufren esta li-
+| mitación.
+La evasión mejorada es como la evasión, excepto que incluso con un
+fallo en el TS, sólo se sufre la mitad del daño.
+FORMA GASEOSA
+| ¿Algunas criaturas tienen la aptitud sobrenatural o sortílega de convertir-
+¡se en una nube de vapor o de gas. ?
+¡Las criaturas en forma gaseosa no pueden correr, pero pueden volar.
+¿Una criatura gaseosa se puede mover y puede hacer lo que se supone que
+¿haría una nube de gas, como filtrarse por el hueco que hay debajo de una
+¿puerta. Sin embargo, no puede atravesar la materia sólida,
+| ¿ —Las criaturas gaseosas no pueden atacar físicamente o lanzar conjuros
+¡con componentes verbales, somáticos, materiales o de foco. Pierden sus
+aptitudes sobrenaturales (excepto la aptitud sobrenatural de asumir forma gaseosa, claro está).
+Las criaturas en forma gaseosa tienen una reducción del daño 10/magia.
+Los conjuros, las aptitudes sortílegas y las sobrenaturales las afectan normalmente. Las criaturas en estado gaseoso pierden cualquier beneficio de
+una posible armadura material (incluyendo la natural), aunque los bonifica- |
+dores de tamaño, Destreza, desvío, así como los de una armadura de fuerza.
+mágica (por ejemplo los del conjuro armadura de mago) siguen funcionando.
+Las criaturas gaseosas no necesitan respirar y, por lo tanto, son inmunes a los ataques que se basan en la respiración (como el hedor de los sauriones, el veneno en forma de gas y similares).
+Las criaturas gaseosas no pueden penetrar en el agua ni en otros líquidos. No son etéreas ni incorporales. Les afectan los vientos o las otras for-
+¿mas de corrientes del aire hasta el punto que el viento las empuja en la di-
+¡rección en la que se mueve. Sin embargo, ni siquiera el más fuerte de los
+¿vientos puede dispersar o dañar a una criatura en forma gaseosa,
+Diferenciar entre una criatura gaseosa y una nube de niebla natural requiere realizar una prueba de Avistar de CD 15. Las criaturas gaseosas que
+! se intenten ocultar en una zona con niebla, humo u otros gases, ganan un
+| bonificador +20,
+HECHIZAR Y COMPULSIÓN
+A medida que la extraña criatura con aspecto de lobo avanzaba hacia él, Tor-
+| dek se percataba de que era amistosa y. que no pretendía hacerles ningún daño. ¿Por qué estaba Mialee lanzándole una bola de fuego? Tenía que impedir
+¿que lo hiciese de muevo. Más adelante, las cosas fueron aún peor cuando Lid-
+¿da ni se dio cuenta de que el noble con quien estaba charlando era en realidad
+¿un yampiro. Después de mirarle a los ojos, oyó.su voz dentro de sí, dándole
+¿órdenes que ella obedecía sin dudar. Se sentía como una simple espectadora,
+¿atrapada detrás de sus propios ojos, viendo cómo “ella” iba a buscara sus com-
+¡pañeros y les invitaba a una fiesta privada en las propiedades del noble.
+Muchas aptitudes y conjuros tienen el poder de ofuscar la mente de |
+los personajes y monstruos, y dejarlos sin poder diferenciar entre amigos,
+y enemigos; o incluso peor, haciéndoles creer que sus antiguos amigos .
+ahora son sus peores enemigos. Existen dos tipos de encantamientos que |
+afectan a los personajes y a las criaturas: hechizos y compulsiones,
+Hechizar a otra criatura proporciona a quien lo hace el poder de apa-
+¿Tecer como amigo ante el hechizado y sugerirle líneas de acción; sin em-
+L bargo, la sumisión no es absoluta ni descerebrada. Los conjuros de este ti-
+¿po incluyen los diversos conjuros de hechizar. Básicamente lo que pasa es
+que un personaje hechizado aún tiene voluntad propia, pero toma las decisiones a partir de un punto de vista del mundo impuesto por otro.
++ Unacriatura hechizada no gana ninguna aptitud mágica que le permi- ,
+ta comprender el idioma de su nuevo amigo. )
++ Un personaje hechizado mantiene intactos su alineamiento y convicciones, con la excepción, en general, de que ahora ve a quien le ha hechizado como alguien muy querido y dará gran importancia a sus su- ,
+gerencias e instrucciones. |
++ Un personaje hechizado sólo luchará contra sus antiguos aliados si éstos amenazan a su nuevo amigo, e incluso entonces utilizará los medios menos dañinos que tenga a su disposición, siempre y cuando vea
+que este curso de acción pueda tener éxito (tal y como haría en una lucha entre amigos reales).
++  Unpersonaje hechizado tiene derecho a una prueba de Carisma enfrentada a la del hechizador para intentar resistir las instrucciones u órdenes que .
+le pueden Jleyar a realizar acciones que no haría ni por un amigo íntimo.
+Si la supera, puede decidir no realizar esa acción, pero seguirá hechizado.
++ Unpersonaje hechizado nunca obedecerá una orden que sea evidentemente suicida o directamente perjudicial para su persona.
++» Si quien hechiza quiere obligar al hechizado a hacer algo con lo que :
+éste está totalmente en desacuerdo, el personaje puede hacer otro TS
+y liberarse completamente de la influencia del otro. |
+» Una criatura hechizada que sea abiertamente atacada por el ser que la |
+hechizó o por los que aparentemente son sus compañeros, quedará li- |
+berada del conjuro o del efecto. |
+La compulsión es completamente diferente; domina de alguna manera la voluntad del sujeto o cambia directamente la forma en la que funciona su mente. Un conjuro hace que el receptor se convierta en amigo
+del lanzador del conjuro, la compulsión lo somete a éste,
+Tanto si es bajo los efectos de un hechizo como de una compulsión, un sujeto no dará información ni estrategias sin que el amo se lo haya preguntado.
+Siun mago de 1:* nivel tiene un bastón de fuego, el vampiro que lo tiene bajo el
+influjo de la compulsión no sabe que el bastón existe y no le puede pedir que
+se lo entregue o lo utilice contra sus antiguos amigos. Sin embargo, el vampiro sí podría decir: “Dame el objeto mágico más poderoso que tengas”.
+INCORPORALIDAD
+Lidda vislumbra en medio de la oscuridad una cara translúcida que aparece desde una pared, pero que desaparece tras avisar a sus compañeros.
+El grupo empieza a abandonar la ajada sala del trono que estaban explorando, pero, de pronto, unas figuras fantasmales salen de las paredes y se
+dirigen hacia ellos. Tordek alza su escudo mágico para protegerse del ataque del incorpóreo, pero la mano incorporal atraviesa el escudo y la armadura de placas mágica. Le toca el corazón, que se enfría rápidamente.
+Los espectros, los incorpóreos y algunas otras criaturas no tienen cuerpo físico, Estas criaturas son insustanciales y no pueden ser tocadas por materia o energía que no sean mágicas. De la misma forma, estas criaturas no
+pueden manipular ni ejercer fuerza física alguna sobre los objetos. Sin embargo, los seres incorporales tienen una presencia tangible que a veces puede parecer un ataque físico (como el toque de un espectro) contra una criatura corporal. Las criaturas incorporales están presentes en el mismo plano |
+que los personajes, y éstos últimos tienen alguna posibilidad de afectarles. |
+Las criaturas incorporales sólo pueden ser dañadas por otras criaturas |
+¿de su mismo tipo, por armas mágicas o por conjuros, efectos sortílegos. o.)
+sobrenaturales. Son inmunes a cualquier forma de ataque no mágico. El |
+fuego normal no las quema, y el frío natural no las afecta, como tampoco |
+¿los ácidos ordinarios.
+Incluso cuando son alcanzados por la magia o por armas mágicas, las
+¿criaturas incorporales tienen una probabilidad de un 50% de ignorar
+cualquier daño que provenga de algo corporal, excepto en lo que se refie-

@@ -1,0 +1,100 @@
+Una criatura enredada puede huir teniendo éxito en una prueba de Escapismo o rompiendo la tela con una prueba con éxito de Fuerza. Las dos son
+acciones estándar cuyas CD se indican en la tabla que figura a continuación.
+La CD de la salvación utiliza el bonificador de Constitución, y la CD de la
+prueba de Fuerza incluye un bonificador racial de +4.
+A menudo, las arañas tejedoras crean capas de tela pegajosa, de entre 5' y 60'
+cuadrados (dependiendo del tamaño de la araña). Suelen colocarlas para atrapar
+a criaturas voladoras, pero también pueden apresar víctimas en el suelo. Las criaturas que se estén acercando deben tener éxito en una prueba de Avistar(CD 20)
+para ver la tela; de lo contrario, caerán en ella y quedarán atrapadas como si se tratara de un ataque con éxito de telaraña, Los intentos de escapar o romper la tela
+obtienen un bonificador +5 si la criatura atrapada tiene algo en lo que apoyarse o
+agarrarse mientras intenta liberarse, Cada sección de 5' posee los puntos de golpe
+indicados en la tabla, y las telas poseen reducción del daño 5/—.
+Una araña monstruosa puede moverse a través de su propia tela a su velocidad trepadora, y puede determinar la situación exacta de cualquier criatura
+que esté tocando la tela.
+Tamaño CD de Escapismo CD para romper Puntos de golpe
+Araña monstruosa Grande
+Sabandija Grande
+Dados de golpe: 4d8+4 (22 pg)
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Tr 20
+CA: 14 (1 tamaño, +3 Des, +2 natural), toque 12, desprew
+Ataque base/presa: +3/4+9
+Ataque: mordisco +4 c/c (1d8+3 más veneno)
+Ataque completo: mordisco +4 c/c (1d8+3 más veneno)
+Espacio/Alcance: 10/5
+Ataques especiales: veneno, telaraña
+Cualidades especiales: visión en la oscuridad hasta a. 60), rasgos de sabandija,
+sentido de la vibración a 60'
+Salvaciones: Fort +5, Ref +4, Vol +1
+Características: Fue 15, Des 17, Con 12, Int—, Sab 10, Car 2
+Habilidades: Ayistar +4*, Esconderse +3*, Saltar +2*, Trepar +11
+Dotes: -.
+Entorno: bosques templados
+Organización: solitaria o colonia (2-5)
+Valor de desafío: 2
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Avance: 5-7 DG (Grande)
+Ajuste de nivel: —
+Araña monstruosa Gargantuesca
+Sabandija Gargantuesca
+Iniciativa: +3
+Velocidad: 30' (6 casillas), Tr 20'
+CA: 19 (4 tamaño, +3 Des, +10 natural), toque 9, desprev
+Ataque base/presa: +12/+31
+Ataque: mordisco +15 c/c (2d8+10 más veneno)
+Ataque completo: mordisco +15 c/c (2d8+10 más veneno)
+Espacio/Alcance: 20/15
+Ataques especiales: veneno, telaraña
+Cualidades especiales: visión en la oscuridad hasta a 60', rasgos de sabandija,
+sentido de la vibración a 60'
+Salvaciones: Fort +12, Ref +8, Vol +5
+Características: Fue 25, Des 17, Con 14, Int, Sab 10, Car 2
+Habilidades: Avistar +4*, Esconderse —5*, Saltar +7*, Trepar +14
+Dotes: —
+Entorno: bosques templados
+Organización: solitaria
+Valor de desafío: 8
+Tesoro: monedas 1/10; bienes 50%; objetos 50%
+Ayance: 17-31 DG (Gargantuesca)
+Ajuste de nivel: —
+Gargantuesca 20 24 16
+Sentido de la vibración (Ex): una araña monstruosa puede detectar
+y localizar a cualquier criatura u objeto dentro de un radio de 60' estando
+en contacto con el suelo, o a cualquier distancia en contacto con sus
+telarañas.
+Habilidades: las arañas monstruosas poseen un bonificador racial
+de +4 a las pruebas de Avistar y un bonificador racial de +8 a las de
+Trepar. Una araña monstruosa siempre puede escoger elegir 10 en las
+pruebas de Trepar, incluso si está apresurada o amenazada, y puede
+utilizar tanto su modificador de Fuerza como el de Destreza en las
+pruebas de Trepar, el que sea más alto.
+*Las arañas cazadoras poseen un bonificador racial de +10 a las pruebas
+de Saltar y un bonificador racial de +8 a las pruebas de Avistar. Las arañas
+tejedoras poseen un bonificador racial de +8 a las pruebas de Esconderse y
+Moverse sigilosamente cuando utilicen sus telarañas.
+Araña monstruosa Enorme
+Sabandija Enorme
+enida 11 16 (2 tamaño, +3 Des, +5 natural), toque 11, desprevenida 13
+mordisco +9 c/c (2d6+6 más veneno)
+mordisco +9 c/c (2d6+6 más veneno)
+veneno, telaraña
+visión en la oscuridad hasta a 60', rasgos de sabandija, sentido de la
+vibración a 60".
+Avistar +4*, Esconderse -1*, Saltar +4*, Trepar +12
+bosques templados
+solitaria o colonia (2-5)
+monedas 1/10; bienes 50%; objetos 50%
+9-15 DG (Enorme)
+Araña monstruosa Colosal
+Sabandija Colosal
+-nida 16 22 (-8 tamaño, +2 Des, +18 natural), toque 4, desprevenida 20
+mordisco +26 c/c (4d6+15 más veneno)
+mordisco +26 c/c (4d6+15 más veneno)
+veneno, telaraña
+visión en la oscuridad hasta a 60”, rasgos de sabandija, sentido de la
+vibración a 60".
+Avistar +7”, Esconderse —10*, Saltar +10*, Trepar +16
+bosques templados
+solitaria
+monedas 1/10; bienes 50%; objetos $0%
+33-60 DG (Colosal)

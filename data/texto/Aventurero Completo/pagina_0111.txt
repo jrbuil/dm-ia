@@ -1,0 +1,88 @@
+Beneficio: ganas inmediatamente 5 puntos de habilidad,
+que debes gastar de la forma habitual. No puedes superar los
+rangos máximos normales para tu nivel en ninguna de ellas.
+Especial: puedes adquirir esta dote varias veces. Cada
+ina de ellas, obtienes inmediatamente otros 5 puntos de
+habilidad.
+IÚSICA ADICIONAL
+Puedes utilizar tu música de bardo con más frecuencia de lo
+e podrías de otra manera.
+Prerrequisitos: música de bardo.
+Beneficio: puedes utilizar tu música de bardo 4 veces
+icionales al día.
+Normal: los bardos sin la dote Música adicional pueden
+tuilizar música de bardo una vez al día por nivel de bardo.
+Especial: puedes adquirir esta dote varias veces. Sus efectos
+TACIÓN MEJORADA
+edes nadar más rápido de lo habitual.
+Prerrequisitos: Nadar 6 rangos.
+Beneficio: puedes nadar a la mitad de tu velocidad como
+inzacción de movimiento o a completa como una de asalto
+completo.
+Normal: puedes nadar a 1/4 de tu velocidad como una
+ción de movimiento o a la mitad como una de asalto com-
+SERVADOR RAPIDO
+des obtener mucha información simplemente con un
+típido vistazo a una zona u objeto.
+Prerrequisitos: Avistar 5 rangos, Escuchar 5 rangos.
+Beneficio: puedes realizar una prueba de Avistar y una de
+Escuchar cada asalto como una acción gratuita.
+También obtienes un bonificador de +2 a las pruebas de
+hiciativa.
+Normal: utilizar Avistar o Escuchar de un modo reactivo es
+Insacción gratuita, pero realizar pruebas de estas habilidades
+Prerrequisitos: Interpretar 10 rangos, música de bardo
+Beneficio: puedes alterar cualquiera de tus aptitudes de
+ica de bardo enajenadoras (o aptitudes similares de otras
+thses basadas en Interpretar) para que influyan sólo en criairas vegetales en vez de en otras de otro tipo. Sin embargo,
+Isasreciben un bonificador de +5 alos TS de Voluntad contra
+mmlquiera de estos efectos.
+'Normal: las criaturas vegetales normalmente son inmunes
+todos los conjuros y aptitudes enajenadoras.
+PICARO ASCETICO
+Has ido más allá de los límites de tu entrenamiento monástico
+para incorporar nuevas modalidades de combate sigiloso.
+Aunque muchos de tus colegas monjes desaprueban tus métodos, ninguno de ellos puede poner en duda que tu variado
+adiestramiento ha mejorado tu capacidad para golpear con
+precisión y derribar a tus enemigos rápidamente.
+Prerrequisitos: Impacto sin arma mejorado, ataque
+furtivo.
+Beneficio: cuando utilices un impacto sin arma con un
+ataque furtivo para infligir un ataque aturdidor, sumas 2 a la
+CD de tu intento de aturdimiento.
+Si tienes niveles de pícaro y de monje, éstos se apilan para
+calcular el daño de tu impacto sin arma. Por ejemplo, un
+humano pícaro de 5* nivel/monje de 1:* nivel infligiría 1d8
+puntos de daño con su impacto sin arma.
+Además, puedes adquirir libremente niveles de las clases de
+monje y de pícaro. Sin embargo, debes continuar siendo legal
+para conservar tus aptitudes de monje y adquirir niveles de
+esta clase. Asimismo, todavía sufres los penalizadores a los PX
+por tener varias clases con dos o más niveles de diferencia.
+PRECISIÓN DE CONJUROS
+EXTRAORDINARIA
+Puedes dar forma al área de un conjuro para excluir de sus
+efectos a una criatura.
+Prerrequisitos: Conocimiento de conjuros 15 rangos.
+Beneficio: siempre que lances un conjuro con un área,
+puedes intentar darle forma para que una criatura que se halle
+dentro de ella no sea afectada por éste. Para lograrlo, debes
+tener éxito en una prueba de Conocimiento de conjuros (CD
+25 + el nivel del conjuro).
+Lanzar un conjuro afectado por la dote Precisión de conjuros extraordinaria requiere una acción de asalto completo
+a menos que el tiempo de lanzamiento habitual de éste sea
+mayor, en cuyo caso no cambia. —
+PROVOCADOR
+Eres hábil induciendo a los oponentes a que te ataquen.
+Prerrequisitos: Car 13, ataque base +1.
+Beneficio: como una acción de movimiento, puedes
+provocar a un adversario que te amenace, te tenga en su
+línea visual, pueda oírte y tenga una Inteligencia de 3 0 más
+(Provocador es una aptitud enajenadora). Cuando el oponente
+provocado inicia su siguiente turno, si te amenaza y te tiene
+en su línea visual, debe realizar un TS de Voluntad (CD 10
++ 1/2 del nivel de tu personaje + tu modificador de Car). Si
+éste falla su salvación, tan sólo puede llevar a cabo ataques
+cuerpo a cuerpo contra ti durante este turno (si te mata,
+te deja inconsciente, deja de verte o es incapaz de atacarte
+cuerpo a cuerpo de cualquier otro modo, puede llevara cabo

@@ -1,0 +1,114 @@
+EJEMPLO DE CRIATURA INFERNAL
+Rata terrible infernal
+Bestia mágica Pequeña (animal agrandado, extraplanario)
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +3
+Velocidad: 40' (8 casillas), Tr 20'
+¿15 (+1 tamaño, +3 Des, +1 natural), toque 14, desprevenida 11
+que base/Presa: +0/-4
+que: mordisco +4 c/c (1d4 más enfermedad)
+que completo: mordisco +4 c/c (1d4 más enfermedad)
+acio/Alcance: 5'/5'
+taques especiales: castigar al bien, enfermedad
+Cualidades especiales: olfato, RC 6, resistencia al frío 5 y el fuego 5,
+visión en la oscuridad hasta 60' =
+Salvaciones: Fort +3, Ref +5, Vol +3
+Características: Fue 10, Des 17, Con 12, Int 3, Sab 12, Car 4
+bilidades: Avistar +4, Esconderse +8, Moverse sigilosamente +4, Nd
+otes: Alerta, Sutileza con las armas
+'Entorno: las capas infinitas del Abismo
+Organización: solitario o manada (11-20)
+Valor de desafío: 1/2
+Tesoro: ninguno
+Alineamiento: maligno (siempre; cualquiera)
+Avance: 2-3 DG (Pequeña); 4-6 DG (Mediana)
+¡Ajuste de nivel: —
+Enfermedad (Ex): fiebre de la mugre; mordisco, salvación Fortaleza
+CD 11), periodo de incubación 1d3 días; daño: 1d3 Destreza y 1d3 Constitución. . La CD de la salvación utiliza el bonificador de Constitución.
+Habilidades: las ratas terribles infernales poseen un bonificador racial
++8 alas pruebas de Nadar. Una rata terrible infernal posee un bonificador racial de +8 a las pruebas de Trepar y siempre puede elegir 10 en tales
+ruebas, incluso si está apresurada o amenazada. Utilizan su modificador
+de Destreza en vez del de Fuerza en las pruebas de Nadar y Trepar.
+CÓMO CREAR UNA CRIATURA INFERNAL
+“Infernal” es una plantilla heredada que puede añadirse a cualquier cria- [
+tura corporal de los tipos siguientes: aberración, animal, bestia mágica,
+cieno, dragón, fata, gigante, humanoide, humanoide monstruoso, planta o
+sabandija que no sea de alineamiento bueno (a la que llamaremos “criatura
+base” a partir de ahora). Una criatura infernal utiliza todas las estadísticas
+básicas y aptitudes especiales de la criatura base, a excepción de lo indicado aquí.
+Tipo y tamaño: los animales y sabandijas que tengan esta plantilla
+se convierten en bestias mágicas, pero por lo demás el tipo de la criatura
+no varía, El tamaño no cambia. Las criaturas infernales encontradas en el
+lano Material poseen el subtipo extraplanario.
+Ataques especiales: una criatura infernal conserva todos los ataques
+peciales de la criatura base y también obtiene el ataque siguiente.
+Castigar al bien (Sb): una vez al día una criatura infernal puede efectuar
+“unataque normal cuerpo a cuerpo que inflija un daño adicional igual a sus
+DG (máximo de +20) contra un enemigo bueno.
+Cualidades especiales: una criatura infernal conserva todos las
+cualidades especiales de la criatura base y también obtiene las cualidades
+siguientes.
+— Reducción del daño (consulta la tabla siguiente).
+— Resistencia a conjuros igual a sus DG + 5 (máximo 25).
+— Resistencia al frío y fuego (consulta la tabla siguiente).
+—Visión en la oscuridad hasta 60”.
+Dados de golpe Resistencia al frío y fuego Reducción del daño
+Si la criatura base ya posee una o más de estas cualidades especiales, utiliza
+la mejor cantidad.
+Si una criatura infernal obtiene RD, sus armas naturales se considerarán armas mágicas para los efectos de sobreponerse a la RD.
+Habilidades: las mismas de la criatura base, pero su Inteligencia es al
+menos 3.
+Entorno: cualquier plano de alineamiento maligno.
+Valor de desafío: DG 3 o menos, como la criatura base; DG 4 a 7, como
+la criatura base +1; DG 8 o más, como la criatura base +2.
+Alineamiento: maligno (siempre; cualquiera).
+Ajuste de nivel: el mismo de la criatura base +2,
+O DEMONIO
+Los demonios son una raza de criaturas naturales del Abismo, un plano de
+maldad absoluta. Son la fiereza personificada y atacarán a cualquier criatura,
+incluso a otros demonios, por el puro placer de hacerlo. Les encanta aterrorizar a sus víctimas antes de matarlas, y a menudo devoran los cadáveres. No
+satisfechos con su propia iniquidad, muchos demonios obtienen placer tentando a los mortales para que se vuelvan tan depravados como ellos mismos.
+Una gran cantidad de demonios pertenece a la raza (y subtipo) de los
+tanarri, Los tanarri forman el grupo más grande y diverso de demonios y
+son los amos incuestionables del Abismo.
+Rasgos de tanarri: un tanarri posee los rasgos siguientes (salvo que se
+indique lo contrario en la ficha de una criatura).
+— Convocar (St): los tanarri poseen la aptitud de convocar a otros de
+su raza (la posibilidad de éxito y tipo de los tanarri convocados figuran en
+la descripción de cada monstruo). Sin embargo, entre su arrogancia y su
+desprecio por deberse favores unos a otros, con frecuencia estas criaturas
+son reacias a utilizar este poder salvo que estén en un peligro evidente o en
+circunstancias extremas.
+— Inmunidad a la electricidad y al veneno.
+— Resistencia al ácido 10, al frío 10 y al fuego 10.
+—Telepatía.
+Excepto cuando se indique lo contrario, los demonios hablarán abisal,
+celestial y dracónico.
+JABAU
+Ajeno Mediano (caótico, extraplanario, maligno, tanarri)
+Dados de golpe: 7d8+35 (66 pg)
+Iniciativa: +1
+Velocidad: 30 (6 casillas)
+CA: 19 (+1 Des, +8 natural), toque 11, desprevenido 18
+Ataque base/Presa: +7/+12
+Ataque completo: 2 garras +12 c/c (1d6+5) y mordisco +7 c/c (1d6+2)
+Espacio/Alcance: 5/5'
+Ataques especiales: ataque furtivo +2d6, aptitudes sortílegas, convocar
+tanaríri
+Cualidades especiales: inmunidad a la electricidad y al veneno, limo
+protector, RD 10/buena o hierro frío, RC 14, resistencia al ácido 10, al
+frío 10 y al fuego 10, telepatía hasta 100, visión en la oscuridad hasta 60'
+Salvaciones: Fort +10, Ref +6, Vol +6
+Características: Fue 21, Des 12, Con 20, Int 14, Sab 13, Car 16
+Habilidades: Abrir cerraduras +11, Buscar +20, Disfrazarse +13,
+Escapismo +11, Esconderse +19, Escuchar +19, Inutilizar mecanismo
++12, Juego de manos +11, Moverse sigilosamente +19, Supervivencia
++1 (+3 a seguir rastros), Trepar +15, Usar cuerdas +1 (+3 con ataduras)
+Dotes: Ataque múltiple, Ataque poderoso, Hendedura
+Entorno: las capas infinitas del Abismo
+Organización: solitario o banda (3-6)
+Valor de desafío: 6
+Tesoro: estándar
+Alineamiento: caótico maligno (siempre)
+Avance: 8-14 DG (Grande); 15-21 DG (Enorme)
+Ajuste de nivel: —

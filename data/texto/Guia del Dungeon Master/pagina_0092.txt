@@ -1,0 +1,98 @@
+CARACTERÍSTICAS DEL TERRENO DE. DESIERTO
+—————ategoría de desierto—————
+Tundra —Rocoso ..— Dearena
+Capa de hielo 25% . SS — +
+Escombros densos == 30% 5% 4
+'JABLA DE ENCUENTROS DE EJEMPLO EN UN DESIERTO
+cALIDO (NE 7) Sn ¿
+Encuentro a AN NE medio
+l androesfinge 9
+08-15 1 ginoesfinge a 8
+24-31 1d3 basiliscos 7
+¿3241 1 crioesfinge 7
+42-49  PN] humano, monje de 5.* nivel y PN) humano, bardo de 5.” nivel 7
+58-69  1d3 hieraconesfinge 21
+70-80. 1 escorpión monstruoso Enorme (sabandija) ¿8
+39-96  1d4+2 escorpiones monstruosos Grandes (sabandija) 6
+¡La tundra difiere de las otras dos categorías de desierto en dos puntos importantes. Como la nieve y el hielo cubren la mayor parte del paisaje, es
+[fácil encontrar agua; y durante el apogeo del verano, las nieves eternas se
+¡deshielan hasta una profundidad de 1' 6.2, convirtiendo el paisaje en un
+Diseno barrizal, La tundra de barro afecta al movimiento y-al uso de ha-
+¡bilidades igual que las ciénagas superficiales. descritas.en.el terreno de
+e aunque hay poca agua estancada. : =
+—La tabla anterior describe los elementos de terreno que.se encuentran
+m cada una de las tres categorías de desierto. Los porcentajes están pen-
+Isados como guía para que dibujes tus mapas, no para que tires por cada casilla. Los elementos de terreno de esta tabla son mutuamente excluyen-.
+tes; por ejemplo, una casilla de tundra puede contener tanto maleza rala..
+como una capa de hielo, pero no ambas. ; +
+Maleza rala: consta de arbustos duros, matorrales y cactus, y. y funcioha y
+como se describe para otros tipos de terreno. AE
+Capa de hielo: el suelo está cubierto de hielo resbaladizo. Cuesta 2 casi- 4
+llas de movimiento entrar en una casilla cubierta por una capa de hielo, y
+allíla CD de las pruebas de Equilibrio y Piruetas aumenta S. Se requiere una
+prueba de Equilibrio (CD 10) para cargar o correr sobre una capa de hielo.
+Escombros leves: hay pequeñas rocas desperdigadas por el suelo, haciendo el movimiento ligero más difícil, La CD de las pruebas de Equilibrio y Piruetas aumenta 2.
+_Escombros densos: esta característica del terreno consta de más piearas y más grandes. Cuesta 2 casillas de movimiento entrar en una casilla
+¡con-escombros densos. La CD de las pruebas de Equilibrio y Piruetas au-
+¿menta 5, y la de las pruebas. de Moverse sigilosamente 2.
+Dunas: creadas por la acción del viento en la arena, las dunas funcionan como colinas que se mueven, Si el viento es fuerte y consistente, una
+duna puede moyerse yarios cientos de' en el transcurso de una semana.
+Las dunas pueden cubrir cientos de casillas. Siempre tienen una pendiente suave apuntando en la dirección del viento predominante, y una
+pendiente empinada a sotavento,
+Otros elementos del terreno de desierto: la tundra a veces. está rodeada de bosques, y un árbol de vez en. cuando no está fuera de lugar en
+¿Jos eriales fríos. Los desiertos rocosos tienen picachos y mesetas de terreino llano rodeado por todas partes de riscos y pendientes empinadas (desitas en Terreno de montaña, anteriormente). Los desiertos de arena a.
+Jyeces tienen arenas movedizas, que funcionan como se describe en Te-
+Freno de marjal, ya descritas, aunque las arenas movedizas del desierto |.
+¡sonuna mezcla sin agua de arena fina y polvo. Todo el terreno de desier- |
+to. está cubierto de cuencas secas (considéralas zanjas de 5' a 15' de an-1.
+chura) que están llenas de agua en las pocas ocasiones en las que llueve, |
+Sigilo y detección en un desierto: por lo general, la distancia máxi- ,
+ma a la que una prueba de Avistar para detectar la presencia cercana de |
+otras criaturas puede tener éxito en un terreno de desierto es 6d6X20';.|
+más allá de esta distancia, los cambios de altura y la distorsión por el calor :
+¿en los desiertos cálidos hacen imposible el avistamiento. La presencia de
+¿dunas en desiertos de arena reduce la distancia de avistamiento a
+¡6d6x10'. El desierto no impone bonificadores ni penalizadores a las
+pruebas de Escuchar o.Ayistar. La escasez de maleza o de otros elementos
+que ofrezcan ocultación o cobertura hace que esconderse sea más difícil. |
+Tormentas de arena !
+Una tormenta de arena reduce la visibilidad a 1d10x5' e impone un penalizador -4 a las pruebas de Escuchar, Buscar y Avistar, Una. tormenta de
+arena causa 1d3 puntos de daño no letal cada hora a. cualquiera sorpren- .
+dido sin.refugio, dejando una fina capa de arena a.su.paso, La arena en:
+movimiento se filtra por todos sitios excepto por los precintos y costuras
+¿más seguras, irritando la piel y contaminando el equipo que se lleva.
+TERRENO DE LLANURAS
+¿En las llanuras es donde florecen la mayoría de las civilizaciones, por lo
+que suelen estar habitadas, Las llanuras se dividen en tres categorías: tierras de cultivo, praderas y campos de batalla, Las tierras de cultivo son co-,
+munes en las zonas habitadas, por supuesto, mientras que las praderas representan llanuras silvestres, Los campos de batalla donde lucharon
+ejércitos grandes son lugares temporales, generalmente. reclamados por
+la vegetación natural o el arado de un granjero, Los campos de batalla representan una tercera categoría de terreno porque los aventureros pasan.
+¿mucho tiempo allí, no porque prevalezcan de forma especial,
+La siguiente tabla muestra las proporciones de elementos de terreno.
+en las diferentes categorías de llanuras. En una tierra de cultivo, la male- .
+za rala representa los.cultivos maduros de grano, por lo que las tierras de ,
+cultivo en las que crezcan vegetales tendrán menos maleza rala, así como.
+todas las tierras de cultivo en el periodo que va desde la cosecha hasta ya- ;
+rios meses después de plantarse.
+Los elementos de terreno de la siguiente tabla son mutuamente excluyentes.
+CARACTERÍSTICAS DE TERRENO DE LLANURAS
+———————ategoría de llanuras
+Tierra de cultivo Pradera Campo de batalla
+Maleza espesa a 1076 2%
+Escombros leves —= — 10%
+Zanja e a 5%
+Maleza; sean cultivos o vegetación natural, las hierbas altas de las llanuras funcionan igual que la maleza rala en un bosque. Los arbustos particularmente tupidos forman terrenos de maleza espesa que están esparcidos por el paisaje de las praderas.
+Escombros leves: en un campo de batalla, los escombros leves suelen
+representar algo que fue destruido: las ruinas de un edificio o los restos
+esparcidos de un.muro de piedra, por ejemplo. Funciona como se describe en la anterior sección de terreno de desierto.
+Zanja: a menudo excavada antes de una batalla para proteger a los soldados, una zanja funciona como una pared baja, excepto que no proporciona cobertura contra enemigos adyacentes. Cuesta 2 casillas de movimiento dejar una zanja, pero no cuesta nada adicional entrar en una, Las .
+criaturas que estén fuera de una zanja y realicen un ataque cuerpo a cuer- |
+po contra una criatura que esté en el interior obtienen un bonificador +1 |
+en los ataques cuerpo a cuerpo por estar en terreno eleyado, J
+En terreno de cultivo, las zanjas suelen ser fosos de irrigación. y
+Berma: una berma es una estructura defensiva común, una pared baja |
+de tierra que ralentiza el movimiento y proporciona algo de cobertura. Co- |
+¿loca una berma en el mapa dibujando dos líneas adyacentes de pendiente
+L empinada (descrita en Terreno de colina', anteriormente) cuyos lados des-
+¡cendentes sean los extremos de la berma. Así, un personaje que cruce una
+berma de dos casillas caminará colina arriba durante 1 casilla, y después co-

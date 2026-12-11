@@ -1,0 +1,84 @@
+EQUIPO DEL THRI-KREEN
+Los guerreros thriereen han creado dos armas exóticas que sólo exis:
+ten en su raza: la gytka y la chatkca. Ambas se describen a continuación.
+Gytka: se trata de un arma doble exótica y grande, de cuerpo a
+cuerpo, compuesta por una pértiga con una cuchilla en cada extre
+mo. Su portador puede luchar con ella como si lo hiciera con dos
+armas, pero si hace esto, incurre en todos los penalizadores asociados a la lucha con dos armas, como si el combatiente tuviera un arma de a una mano y un arma ligera (Ver Atacar con dos armas en el
+Capitulo 8 del Manual del jugador). Un thri-kreen que posea la dote
+Combate con múltiples armas puede utilizar dos gyrkas a la vez, como si se tratara de armas dobles, ya que cuenta con cuatro brazos.
+Cada extremo de la gytka inflige 2d6 puntos de daño. Cada ex
+trerno consiste en un arma cortante que inflige daño doble en un
+e crítico, amenazando con un golpe ecnitico en una tirada de
+ataque de 20
+Chatkeca: se trata de un arma a distancia exótica y mediana,
+compuesta por una cuna arrojadiza, cristalina. Su poco peso hace
+que 1 sulte imposible de utilizar para aque
+los que no saben Como.
+Una chatkca inflige 1dé puntos de daño perforante y tiene un incremento de distancia de 20”, Inflige doble daño en un golpe Crítico,
+amenazando con un golpe crítico en una tirada de ataque de 20.
+Coste: 1po; Peso: 3 lb
+Constructo Mediano
+Dados de golpe: 10d10(55pg)
+Iniciativa: +7
+Velocidad: 40
+CA: 24 (+7 Des, +7 natural), toque 17, desprevenido 17
+Ataques: 2 manos-estoque +11 c/c
+Daño: mano-estoque 2d644/12-20
+Frente/Alcance: 5 Xx 5/5
+Ataques especiales: aptitudes sortilegas, impulso derribador
+Cualidades especiales: crítico aumentado, rasgos de
+constructo, RC 27, vulnerabilidades
+Salvaciones: Fort +3, Ref +10, Vol +6
+Características: Fue 19, Des 24, Con-, Int 10, Sab 17, Car 19
+Dotes: Ataque elástico (A), Desarme mejorado, Esquiva (A),
+Movilidad (A), Pericia (A), Reflejos de combate (A)
+Terreno/Clima: terrestre o subterráneo/cualguiera
+Organización: solitario
+Valor de desafío: 7
+Tesoro: estándar
+Alineamiento: caótico (siempre)
+Avance: 11-15 DG (Mediano); 16-30 DG (Grande)
+Los trabágil son constructos que blanden estoques y se visten comos
+fueran humanoides vivientes. A menudo, sirven como guardaespaldes
+pero muchos son empleados para infiltrarse en organizaciones y socie
+dades secretas, o para espiar a los individuos. Al contrario que la mayo
+ría de los constructos, un trabágil es creado con una inteligencia y per
+sonalidad bien distintiva, que le permite un razonamiento intuitivo y
+sensibilidad, Al igual que el gólem, un trabágil es una poderosa creación
+que combina una magia increíble con fuerzas elementales. Su fuerza
+motora es un espiritu del plano Elemental del agua. El proceso de crear
+un trabágil une al espiritu forzado al cuerpo artificial y le sometea lavo
+luntad del creador. Un trabágil sin disfraz, parece un humano mecáni
+co indescriptible de color metálico. Cuando se disfraza, lleva ropa y ut:
+liza conjuros para ocultar su auténtica naturaleza. De esta forma, puede
+parecerse a cualquier humanoide Mediano que desee,
+Los trabágil hablan común, elfico y enano.
+COMBATE
+= Un trabágil es un luchador enormemente ducho. En la batalla,
+¿o utiliza todas sus habilidades de lucha para privar a los opo
+nentes de sus armas, para después atravesarlos. Siun trabágil
+Y ve claros indicios de lucha, potencia sus habilidades de combate
+con gracia felina y acelerar, antes de entrar en el cuerpo a cuerpo. El
+monstruo lucha con dos estoques que son en realidad partes de su
+cuerpo. Estos estoques se tratan como armas naturales. Cuando no
+¡ losutiliza, las armas se repliegan en su antebrazo. Un trabágil puede
+sacar ambos estoques como acción gratuita.
+Aptitudes sortilegas: a voluntad —acelerar, alterar el propio aspee
+to, caída de pluma, escudo de entropía, gracia felina. Nivel de lanzador
+107, Salvación CD 14+ nivel del conjuro.
+Impulso derribador (Ex): los ataques de la mano-estoque de un
+trabágil son lo suficientemente fuertes cómo para arrojar al suelo a cris
+“turas de su mismo tamaño o menor Un oponente que es el objetivo de
+un golpe crítico con éxito de un trabágil, debe conseguir una salvación
+de Reflejos (CD19) o resultará abatido como si le hubieran derribado
+Crítico aumentado (Ex): un trabágil amenaza con una tirada de
+ataque de golpe crítico de 12-20. Si consigue un golpe crítico, su ene
+migo está sometido a un ataque derribador (ver arriba),
+Rasgos de constructo: un trabágil es inmunea los efectos enajena
+dores, el veneno, el sueño, la parálisis, el aurdimiento, la enfermedad, los
+efectos mortales, los efectos nigrománticos y cualquier efecto que ne
+cesite de una salvación de Fortaleza, excepto si también funciona sobre
+objetos. La criatura no está sujeta a golpes críticos, daño atenuado, daño
+de característica, consunción de característica, consunción de e nergiao
+muerte por daño masivo. No puede curarse a sí mismo, pero puede ser

@@ -1,0 +1,74 @@
+TABLA 7-13: ARMAS A DISTANCIA COMUNES HE
+d% Arma A Coste del 'armal
+01-10 Munición
+¿1115 Hacha arrojadiza +308 po
+[16-25 Ballesta pesada AAA +350.po..,
+¿26-35 Ballesta ligera +335 po 4
+¿47-51 Arco corto compuesto (bonificador Fue +0) +375 po
+52:56 Arco corto compuesto (bonificador Fue +1) +450 po
+57-61 Arco corto compuesto (bonificador Fue +2) +525 po
+176-80 Arco largo compuesto +400 po y,
+¡81-85 Arco largo compuesto (bonificador Fue +1) +500 po |
+(86-90 Arco largo compuesto (bonificador Fue +2) +600 po.
+91-95 Arco largo compuesto (bonificador Fue +3) +700 po |
+96-100 Arco largo compuesto (bonificador Fue +4) +800 po
+1 Añádelo al precio base según el bonificador de mejora de la tabla 7-9:
+armas, para determinar el precio total de mercado.
+Todas las armas mágicas son también de gran calidad.
+TABLA 7—14: APTITUDES ESPECIALES DE LAS. ARMAS CUERPO A CUERPO
+EEE fo A Modif. al
+¡Menor Intermedia Mayor Aptitud especial_ precio de mercado?
+o 82-84 55-59 Explosiva gélida Bonif. +2
+Lo 88-90 65-69 Explosiva eléctrica Bonif. +2
+= A MEÍOZ -Bonif. +3
+1 Añádelo al precio base según el bonificador.de mejora-de la tabla 7-9: armas,
+para determinar el precio total de mercado...
+¿2 Sólo para armas cortantes. Vuelve a tirar si ha sido generado aleatoriamente
+¡ para. un arma no adecuada.
+Sólo. paraarmas.contuodentes. Vuelve atirarsi ha sido generado aleatoriamente
+—para.un arma.cortante.o perforante.
+14 Vuelve a tirar si obtienes de nuevo la misma aptitud especial, si obtienes una...
+| aptitud incompatible con una que ya hayas obtenido o si la aptitud adicional
+sitúa el bonif. por encima del límite de +10. El bonif. de mejora del arma más]
+otros bonif. equivalentes por aptitud especial no pueden sumar más de +10. 4
+TABLA 7-15; APTITUDES ESPECIALES DE LAS ARMAS A DISTANCIA...
+Modif. al |
+Menor... Intermedia. Mayor Aptitud especial precio de mercado! |
+A —Á 83-87 55-64 Explosiva gélida Bonif, +2
+ho 88-92 65-74 Explosiva eléctrica Bonif. +2
+1 Añádelo al precio base según-el bonificador de mejora de la tabla 7-9:
+armas, para determinar el precio total de mercado,
+2 Vuelve a tirar. si obtienes de nuevo la misma aptitud especial, si sacas una
+aptitud incompatible con una ya obtenida o si la aptitud adicional sitúa el
+bonif. por encima del límite de +10. El bonif..de mejora del arma más /
+otros equivalentes por aptitud especial no pueden sumar más de +10,
+Generación aleatoria: para generar un arma aleatoriamente, primero ti-;
+ra en la tabla 7-9; armas, y luego en la tabla 7-10: determinación del tipo. de]
+arma. Usa la tabla 7-14: aptitudes especiales de las armas cuerpo a cuerpo, la |
+tabla 7-15: aptitudes especiales de las armas a distancia, o la tabla 7-16: a1-1
+mas específicas, según lo indicado por la tirada en la tabla 7-9; armas.
+Cualidades especiales: tira un d%. Si el objeto es un arma de cuerpo a
+cuerpo, un resultado de 01-20 indica que el objeto irradia luz, un resultado
+de 21-25 indica que es inteligente, 26-35 indica que irradia luz y ala yez es
+inteligente, 36-50 indica que algo (un diseño, inscripción, etc.) da una pista de su función y 51-100 indica que no tiene ninguna cualidad especial.
+Si el objeto es un arma de ataque a distancia, un resultado de 01-05 indica que el arma es inteligente,.06-25 indica que algo (un diseño, inscripción, etc.) da una pista de su función y 26-100 indica que no tiene ninguna cualidad especial. Las armas inteligentes tienen aptitudes adicionales
+y, algunas veces, también poderes extraordinarios y finalidades especiales. Usa la tabla 7-30: Inteligencia, Sabiduría, Carisma y capacidades de
+un objeto, tal como se indica, si la armadura o el escudo son inteligentes.
+Descripciones de las aptitudes especiales de las armas
+mágicas
+La mayoría de las armas mágicas sólo tienen bonificadores de mejora.
+También pueden tener una o más de las aptitudes especiales detalladas
+aquí. Un arma con una aptitud especial debe tener, al menos, un bonificador +1 de mejora. Z
+Afilada: este encantamiento o dobla el rango de amenaza de un arma.
+Por ejemplo, si estuviera sobre una.espada larga (que tiene un rango de
+amenaza normal de 19-20), la espada larga afilada establecería una amenaza en un 17-20. Sólo las armas cortantes y perforantes pueden ser en-.
+cantadas para ser afiladas. Si obtienes esta propiedad de manera aleatoria, |
+y el arma en cuestión no es de estos tipos, vuelve a tirar. Este beneficio no |
+se apila con ningún otro efecto mágico que amplíe el rango de amenaza,
+¡de un arma (como el conjuro afiladura o la dote Crítico mejorado)...
+Transmutación moderada, NL 10. Fabricar armas y armaduras mági-]
+cas, afiladura, Precio; bonificador +1. |
+_Almacenaconjuros: un arma almacenaconjuros permite: aun lanzador
+[de conjuros almacenar en el arma un solo conjuro de hasta 3." nivel que
+) precise de un objetivo (el conjuro debe tener un tiempo de lanzamiento de
+1 acción estándar). En cualquier momento en que el arma impacte a una

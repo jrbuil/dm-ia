@@ -1,0 +1,120 @@
+Las piedras y paredes móviles suelen estar construidas :
+(ver pág. 67), con disparadores y CD de Buscar e Inutiliz:
+No obstante no tienen VD porque son sólo inconveniente
+tales por sí mismas.
+Teletransportadores: las áreas de un dungeon afectada
+de teleportar (como el conjuro círculo de teletransporte) llevan
+¿jes a otro lugar del dungeon oa algún lugar alejado. Los tel
+| res pueden ser trampas que trasladan a los incautos a algun
+|ligrosa, o una manera fácil y rápida de viajar para los que
+.dungeon, evitando trampas y obstáculos o permitiendo ur
+¡a otros lugares. Los diseñadores de dungeons más
+retorcidos son capaces de colocar un teletransportador en una sala de manera que conduzca a los
+personajes a otra sala igual sin que éstos se hayan
+dado cuenta de nada. Un conjuro de detectar magia proporcionará una pista sobre la presencia
+¿de un teletransportador, pero la única manera
+¡de descubrir dónde lleva es la experimenta-
+| ción directa u otras investigaciones.
+| Altares: bajo tierra hay templos, en especial dedicados a dioses oscuros. Muchos no
+son más que un simple bloque de piedra y
+son lo más importante del mobiliario de un f
+templo y el foco central del mismo. Muchas veces los símbolos y demás parafernalia ya hace tiempo que han desaparecido: el
+l expolio, el envejecimiento o la podredum-
+¡bre han dado cuenta de ellos, pero el altar
+sigue ahí. Algunos altares tienen trampas o
+' magia poderosa en su interior. La mayoría ocupan una o d
+| cuadrícula y proporcionan cobertura a las criaturas que
+TABLA 3-12: RASGOS Y MOBILIARIO 32
+SECUNDARIOS i 33
+01 Aceite (combustible) d 35
+02 Aceite (perfumado)... NE | 36.
+03 Agua goteante 37
+05 Antorcha (resto apagado) 39
+06 .Armas abandonadas a 40
+07 Bala de paja 41
+109 Barrilete 43
+1 Botas 45
+12 Botella 46
+13 Cadáver de aventurero 47
+14 Cadáver de monstruo 48
+15 Cadenas 49
+17 Calavera 51
+18 Candelabro A 52
+19 Cántaro 93
+120. Cartas (naipes) a 54
+21 Ceniza 55
+122 Charco de agua 56
+28 Cinturón 57
+24 Cojines. ES 58
+25 Cordel 59
+27 Cuchillo tajador 61
+28 Cuerdas 62
+29 Cuerno 63
+31 Dientes 65
+omoampas HUNDIMIENTOS Y DESPLOMES (VD 8),
+1 mecanismo. Los hundimientos y los túneles que se desploman son muy peligrosos. Los que
+$, nO son mor- exploran un dungeon no se enfrentan sólo al peligro de ser aplastados porto-!
+1, neladas de rocas sino que, si sobreviven, pueden quedar aprisionados y sujetos,
+5 por un efecto |. ¿bajo un montón de escombros, o encontrarse con que la única salida conocida!
+alos persona, haya quedado cortada. Un hundimiento sepulta a quien se encuentre en me:
+etransportado-] ¿dio de una zona que se está desplomando; y luego los escombros que se deslt
+asituación pe-|  zandañanatodo aquel que esté en su periferia. Un corredor típico que se con,
+: residan en el! vierte en una zona de derrumbamiento tiene una parte de 15' de longitud,
+.acceso rápido!  ¿dondetodo quedará sepultado y una zona de desprendimientos de 10' alos dos,
+| l extremos de la mencionada zona de derrumbamiento. Se puede detectar un)
+techo frágil si se pasa una prueba de Saber (arquitectura e ingeniería) o de Ante,
+(mampostería) (CD 20). Recuerda que las pruebas de Arte se pueden hacer co
+mo habilidad no entrenada, como pruebas de Inteligencia. Un enano puedere:,
+Un altar
+dedicado a alizar esta prueba si simplemente pasa a menos de 10' de un techo debilitado,
+Un techo frágil o debilitado puede desplomarse a causa del impacto de un,
+gran golpe. Un personaje puede provocar un hundimiento si destruye lame
+tad de los pilares que sostienen el techo. Si quieres crear una habitación;
+donde un derrumbamiento sea posible, incluye unos cuantos pilares que.
+e Mya estuvieran derribados antes de que llegaran los PJs (la presencia de pila:
+( PEA res rotos es una pista obvia de un techo debilitado, incluso para personajes,
+sin conocimientos concretos). Los personajes que estén en la zona de de.
+rrumbamiento sufren 8dó puntos de daño, o la mitad si superan un TS de!
+Destreza (CD 15). Además, posteriormente quedan sepultados. Los persons,
+jes que están en la zona de desprendimiento sufren 3d6 puntos de dañoo nin
+gún daño si superan un TS de Destreza ( CD 15). Los personajes en la zon,
+E mencionada que fallen la tirada también quedan sepultados, ]
+j JS Los personajes sepultados sufren 1d6 de puntos de daño no letal por cad
+"minuto que están en esas condiciones. Si el personaje queda inconsciente,
+os casillas de la debe superar con éxito una prueba de Constitución (CD 15); si falla, sufe 1d6,
+hay tras ellos. de puntos de daño letal cada minuto hasta que sea liberado o muera...
+Equipo (roto) E! 166 Navaja de afeitar
+Equipo (aprovechable) | 167. Nido (de animal)
+Especias do a 163 Palabras (garabateadas en la pared)
+Estacas ] 69 Papel
+Estuche para rollos de pergamino (vacío). 70. Pelo (animal)
+Fango n Piedra de afilar
+Fisuras A 72 Piedras sueltas
+Fragmento de cerámica 23 Pinturas
+Frasco 2 174 Pipa (de fumar)
+Fuelle ¡ 175 Platos
+Gancho ___ H 176 Polvo
+Grabado | 77 Poste
+Hedor (inidentificable ) 78 Provisiones (aún comestibles)
+Herramientas 79 Provisiones (pasadas)
+Hierro de marcar 380 Rastro de sangre
+Hongos , 81  Relojde arena
+Huesos (de humanoide) 182 Riachuelo
+Huesos (de no humanoide) 183 Rollo de pergamino (no mágico)
+Insectos 34 Ropa
+Instrumento musical 85 Runas
+Jarra 86 Saco.
+Lámpara 87 Símbolos
+Libros 88 Sonido (sin explicación lógica)
+Limo 89 Tambor
+Linterna 90 Tarro >
+Llave 91 Telaraña
+Lugar frío 92  Tenazas__
+Mancha misteriosa 93 Trofeo
+Manta 94 Urna
+Marcas de garras 95 Utensilios
+Marcas de quemaduras 96 Vela
+Mochila 97 Vidrios rotos
+Moho 98  Virutas de madera
+Molinillo 99  Yesca y pedernal
+100 Yunque

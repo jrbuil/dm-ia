@@ -1,0 +1,118 @@
+Espacio/Alcance: 10'/5'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +9, Ref +6, Vol +3
+Características: Fue 27, Des 13, Con 19, Int 2, Sab 12, Car 6
+Habilidades: Avistar +7, Escuchar +4, Nadar +12
+Dotes: Aguante, Correr, Rastrear
+Entorno: bosques fríos
+Organización: solitario o pareja
+Valor de desafío: 4
+Avance: 7-10 DG (Grande)
+Ajuste de nivel: —
+Estos carnívoros enormes pesan más de 1.800 Ib y miden casi 9 de alto
+cuando se levantan sobre sus patas traseras. Tienen mal carácter y son
+territoriales. Las estadísticas del oso pardo pueden utilizarse para casi cualquier oso grande, incluida la variedad conocida como grizzly.
+Combate
+En la mayoría de los casos, un oso pardo ataca desgarrando a sus oponentes
+COn SUS garras.
+Agarrón mejorado (Ex): para utilizar esta aptitud, un oso pardo debe
+impactar con un ataque de garra. Entonces puede intentar efectuar una presa
+como acción gratuita sin provocar un ataque de oportunidad.
+Habilidades: un oso pardo posee un bonif racial de +4alas pruebas de Nadar.
+OSO POLAR
+Animal Grande
+Dados de golpe: 8d8+32 (68 pg)
+Iniciativa: +1
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +1 Des, +5 natural), toque 10, desprevenido 14
+Ataque base/presa: +6/+18
+Ataque completo: 2 garras +13 c/c (1d8+8) y mordisco +8 c/c (2d6+4)
+Espacio/Alcance: 10'/5'
+Ataques especiales: agarrón mejorado
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +10, Ref +7, Vol +3
+Características: Fue 27, Des 13, Con 19, Int 2, Sab 12, Car 6
+Habilidades: Avistar +7, Esconderse —2*, Escuchar +5, Nadar +16
+Dotes: Aguante, Correr, Rastrear
+Entorno: llanuras frías
+Organización: solitario o pareja
+Valor de desafío: 4
+Avance: 9-12 DG (Grande)
+Ajuste de nivel: —
+Estos grandes carnívoros delgados son algo más pequeños que los osos pardos.
+Combate
+Los osos polares luchan igual que los osos pardos.
+Habilidades: un oso polar posee un bonif. racial de +8 a cualquier
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro.
+Siempre puede elegir 10.en una prueba de Nadar, incluso si está distraído o
+en peligro. Puede utilizar la acción de correr mientras esté nadando, siempre
+que lo haga en línea recta.
+*El pelaje blanco de este animal le concede un bonificador racial de +12 a las
+pruebas de Esconderse en zonas nevadas.
+PERRO
+Animal Pequeño
+Dados de golpe: 1d8+2 (6 pg)
+Iniciativa: +3
+Velocidad: 40' (8 casillas)
+CA: 15 (+1 tamaño, +3 Des, +1 natural), toque 14, desprevenido 12
+Ataque base/presa: +0/-3
+Ataque: mordisco +2 c/c (1d4+1) !
+Ataque completo: mordisco +2 c/c (1d4+1) |
+Espacio/Alcance: 5'/5' a!
+Ataques especiales: — |
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +4, Ref +5, Vol +1
+Características: Fue 13, Des 17, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +5, Escuchar +5, Saltar +7, Supervivencia +1*
+Dotes: Alerta, Rastrear *
+Entorno: llanuras templadas y
+Organización: solitario o jauría (5-12) ]
+Valor de desafío: 1/3 '
+Avance: —
+Ajuste de nivel: — ,
+Las estadísticas que te presentamos aquí describen a un perro bastante, |
+pequeño de 20 a 50 Ib. de peso. También pueden utilizarse para caninos
+salvajes pequeños, como coyotes, chacales y perros salvajes africanos.
+Combate
+Por regla general, los perros cazan en grupo, acosando y cansando asu
+presa hasta que pueden acabar con ella,
+Habilidades: los perros poseen un bonificador racial de +4 a las E
+bas de Saltar, *Poseen un bonificador de +4 a las pruebas de Supervivencia
+cuando rastrean mediante el olfato. ¡
+PERRO DE MONTA |
+Animal Mediano A
+Iniciativa: +2 3
+Velocidad: 40' (8 casillas) |
+CA: 16 (+2 Des, +4 natural), toque 12, desprevenido 14 y
+Ataque base/presa: +1/+3 al
+Ataque: mordisco +3 c/c (1d6+3) |
+Ataque completo: mordisco +3 c/c (1d6+3)
+Espacio/Alcance: 5'/5'
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +5, Vol +1
+Características: Fue 15, Des 15, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +5, Escuchar +5, Nadar +3, Saltar +8, Supervivencia +1*
+Dotes: Alerta, Rastrear*
+Entorno: llanuras templadas '
+Organización: solitario o jauría (5-12)
+Valor de desafío: 1
+Avance: —
+Ajuste de nivel: —
+Esta categoría incluye las razas de trabajo, como el collie (perro pastor escocés), el husky (perro esquimal) y el San Bernardo.
+Carga transportable: para un perro de monta, la carga ligera llega
+hasta las 100 Ib.; la media va de 101 a 200; y la pesada, de 201 a 300. El perro '
+de monta puede arrastrar 1.500 lb.
+Combate
+Si se les entrena para la guerra, estos animales pueden realizar ataques
+de derribo igual que los lobos (consulta su ficha al respecto). El perro.
+de monta puede combatir cuando lleva jinete, pero éste último no podrá.
+atacar a la vez si no tiene éxito en una prueba de Montar.
+Habilidades: los perros de monta poseen un bonificador racial de :4a]
+las pruebas de Saltar. “Poseen un bonificador de +4 a las pruebas de Super) *
+vivencia cuando rastrean mediante el olfato, Me
+PONI
+Animal Mediano
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: +1

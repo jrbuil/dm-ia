@@ -1,0 +1,50 @@
+Materia
+falifica
+de cuchara larga añaden 2 asaltos al tiempo necesario para
+realizar una prueba de Abrir cerraduras o Inutilizar mecanismo e imponen un penalizador de -2 a cualquiera de estas
+pruebas en las que se utilicen.
+Las herramientas de ladrón de cuchara larga están disponibles en su versión normal o en la de gran calidad. Esta
+última proporciona un bonificador de +2 a las pruebas de
+Abrir cerraduras e Inutilizar mecanismo, pero el tiempo
+precisado para realizar la prueba no se reduce.
+Material de adiestramiento de animales: este material
+incluye silbatos de señales, una vara corta y hueca con una
+lazada de cuerda pasada por su interior, sabrosos premios y
+otros objetos de buena confección adecuados para el adiestramiento de animales, Este material confiere un bonificador
+de circunstancia de +2 a las pruebas de Trato con animales
+realizadas para enseñar trucos, entrenar para un fin a un
+animal o criar uno salvaje. Este bonificador no se aplica a
+otros usos de Trato con animales.
+Material de falsificación: esta pequeña caja contiene una
+amplia selección de tipos de papel, plumas y tintas de diversos
+colores. Además, incluye ejemplos de blasones de naciones y
+familias prominentes. Este equipo es la herramienta perfecta
+para realizar una falsificación y confiere un bonificador de
+circunstancia de +2 a las pruebas de Falsificar. Se gasta tras
+10 usos.
+TaBLa 4-5: HERRAMIENTAS Y EQUIPO PARA HABILIDADES
+Objeto Precio Peso
+Cono auditivo 20po  11b
+Equipo de camuflaje 40po  5ib
+Herramientas de ladrón de cuchara larga 80po 31b
+Herramientas de ladrón de cuchara larga
+de gran calidad 150po  3lb
+Material de adiestramiento de animales 75po 15lb
+Material de falsificación 40po  5lb
+Pértiga de equilibrios 5po 5ib
+Silla de montar de gran calidad
+Militar 210po — 40lb
+De monta 180po  30lb
+Pértiga de equilibrios: esta pértiga larga y flexible es la
+herramienta perfecta para mantener el equilibrio. Su longitud
+es de 10, por lo que no puede utilizarse en ningún espacio
+con un margen de anchura inferior a 5' a cada lado. Siempre
+y cuando el portador tenga espacio para utilizarla de manera
+adecuada, proporciona un bonificador de circunstancia de +2
+alas pruebas de Equilibrio.
+Silla de montar de gran calidad: este equipo de buena factura, que puede ser una silla de montar tanto normal como una
+militar, es más cómoda y responde mejor que una de no tanta
+calidad. Debido a su excelente artesanía, una silla de montar de
+gran calidad confiere un bonificador de circunstancia de +1 a
+las pruebas de Montar. Si también es militar, este bonificador
+se acumula con el de +2 que una silla de este tipo proporciona

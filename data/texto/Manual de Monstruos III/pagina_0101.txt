@@ -1,0 +1,109 @@
+GÓLEM DE BARRO
+Constructo Grande
+Iniciativa: —1
+Velocidad: 20' (4 casillas) (no puede correr), Nd 2
+CA: 21 (natural +13, Destreza —1, tamaño —1), toquí
+desprevenido 21
+Ataque base/Presa: +11/+22
+Ataque: golpetazo +17 c/c (2d10+7)
+Ataque completo: 2 golpetazos +17 c/c (2d10+7)
+Frente/Alcance: 10/10'
+Ataques especiales: arma de aliento, envolver
+Cualidades especiales: inmunidad a la magia, ra
+constructo, RD 10/adamantita y contundente, v:
+oscuridad 60' visión en la penumbra
+Tiros de salvación: Fort +5, Ref +4, Vol +5
+Características: Fue 24, Des 9, Con-, Int -, Sab 11,
+Habilidades: Esconderse -5*, Nadar +15
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o banda (2-4)
+Valor de desafío: 11
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: 16-22 DG (Grande); 23-30 DG (Enorme)
+Ajuste de nivel: —
+Esta masa humanoide de barro se yergue hasta alc
+doble de la altura de un humano normal.
+Los gólem de barro son criaturas antropomórficas enormes compuestas en su totalidad de
+barro. Son figuras gigantescas con miembros esculpidos de manera rudimentaria
+pero muy fuertes. Sus rostros también
+son toscos, con una boca y dos agujeros para los ojos que sólo son dos
+oquedades con un pequeño fulgor
+rojo ardiendo en su interior.
+Un gólem de barro mide unos
+10' de altura y pesa 600 lb. Los
+gólem de barro no pueden hablar,
+excepto emitir rugidos guturales.
+Combate
+Un gólem de barro lucha mejor desde la
+orilla de unrío, lago, estanque o cisterna,
+donde él mismo se entierra en el lodo.
+Una vez que un oponente se acerca, salta
+e intenta envolver a la criatura.
+Arma de aliento (Sb): rociada
+de barro resbaladizo; cono de 15,
+una vez cada 1d3 asaltos. Esta
+rociada no inflige daño, pero
+tod acriatura en la zona debe
+realizar un TS de Reflejos CD o
+quedará cegada durante 1d3 asaltos.
+Además, el arma de aliento deja un residuo de barro
+resbaladizo, equivalente al conjuro de grasa (Reflejos
+CD 17). El barro permanece resbaladizo durante un:
+de secarse. La CD de la salvación se basa en la Consti
+Envolver (Ex): un gólem de barro puede intentar envolver con su cuerpo a una criatura de tamaño Mediano o más
+pequeña como una acción estándar. El gólem de barro intenta
+realizar una presa que no provoca ataques de oportunidad.
+y Si gana la prueba de presa, establece un agarre y realiza ún
+2 8, golpetazo contra la víctima envuelta con un bonificador +4 al
+ataque. .
+Los ataques que impacten a un gólem de barro que esté envolviendo a una víctima infligen la mitad de daño al gólem y la otra
+mitad de daño a la víctima.
+Mientras está envuelta, una víctima no puede hacer nada
+excepto intentar liberarse, necesitando realizar con éxito, una
+gos de prueba opuesta de presa. Un gólem de barro puede envolver a la
+sión en la vez a 1 oponente de tamaño Mediano, 2 Pequeños, 8 Menudos,
+32 Diminutos o 128 Minúsculos a la vez.
+Una criatura envuelta no puede respirar y puede comenzar a
+Carl ahogarse (consulta las reglas de Ahogarse, en la Guía del Dungeon
+Master).
+Inmunidad a la magia (Ex): un gólem de barro es inmune a
+todos los conjuros, aptitudes sortílegas y efectos sobrenaturales
+que permitan RC, excepto a los siguientes.
+— Un conjuro de transmutar barro en roca ralentiza al gólem
+(igual que el conjuro ralentizar) durante 2d6 asaltos sin salvación
+ninguna.
+— Un conjuro de transmutar roca en barro cura todos los puntos
+de golpe que haya perdido el gólem.
+— Un conjuro de la piedra la carne no cambia la estructura del
+anzar el gólem, pero anula la RD del gólem durante un asalto.
+; Habilidades: un gólem de barro posee un bonificador
+* — racial+8a cualquier prueba de Nadar para realizar cualquier
+acción especial o evitar un peligro. Siempre
+puede elegir 10 en una prueba de Nadar,
+incluso si está distraído o amenazado.
+Puede utilizar la acción de correr
+mientras nada, siempre que sea
+en línea recta. *El cuerpo de un
+gólem de barro se mezcla muy
+bien cuando está sumergido en
+barro, concediéndole un bonificador de circunstancia +15 a
+las pruebas de Esconderse en
+esas situaciones.
+Construcción
+El cuerpo de un gólem de barro
+esta hecho de un barro especial
+5 que se encuentra en zonas carga-
+E Ñ das de magia o creado a través de
+y medios mágicos.
+Na El coste del gólem incluye
+id 1.000 po por la construcción del
+cuerpo. Crear el cuerpo es una
+tarea compleja que requiere
+una prueba de Artesanía (alfarería) CD 15 o una prueba de
+Artesanía (esculpir) CD 15.
+Aya NL 14,5 Fabricar constructo (consulta
+la página 207), deseo limitado, geas/empeño, polimorfar
+cualquier objeto y transmutar roca en barro, el lanzador
+1 hora antes debe tener al menos 14? nivel. Precio 65 .000 po. Coste 33.000

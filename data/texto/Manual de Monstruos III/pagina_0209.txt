@@ -1,0 +1,103 @@
+Glosario
+Esta sección del Manual de monstruos 11I proporciona definiciones
+y descripciones de las características de los monstruos. Si anteriormente en este libro has encontrado un término con el que no estás
+familiarizado, este es el lugar donde encontrarás más información.
+Abalanzarse (Ex): cuando una criatura con este ataque especial
+efectúe una carga, puede continuar con un ataque completo, incluyendo
+ataques de desgarramiento si la criatura también tiene esa actitud.
+Agarrón mejorado (Ex): si una criatura con este ataque especial
+logra golpear con un arma de cuerpo a cuerpo (normalmente, un
+ataque de garra o mordisco), infligirá daño normal e intentará iniciar una presa como acción gratuita sin provocar por ello un ataque
+de oportunidad (consulta Presa, en el Manual del jugador). No será
+necesario un ataque de toque inicial.
+Si no se indica lo contrario, el agarrón mejorado funcionará solamente contra oponentes que sean de una o más categorías de tamaño
+por debajo de la criatura. Esta tendrá la opción de llevar a cabo la presa
+con normalidad o limitarse a inmovilizar a su oponente usando la
+parte de su cuerpo empleada en el agarrón mejorado. Si elige hacer esto
+último, la criatura sufrirá un penalizador 20 en sus pruebas de Presa,
+pero no se considerará que esté participando en la misma; no perderá
+su bonificador de Destreza ala CA, seguirá amenazando suárea y podrá
+dirigir sus demás ataques contra otros oponentes.
+Una inmovilización lograda con éxito no infligirá ningún daño
+adicional, a no ser que la criatura posea también el ataque especial de
+constreñir. Si la criatura no constriñe, toda prueba de presa realizado
+con éxito que realice en asaltos sucesivos infligirá automáticamente
+el daño indicado para el ataque que iniciara la inmovilización puntos
+de lo contrario, también infligirá daño por constricción (la cantidad
+aparecerá indicará en el texto descriptivo de la criatura).
+Cuando una criatura consigue inmovilizar tras un ataque de
+agarrón mejorado, arrastra al oponente hasta su espacio. Este acto
+no provoca ataques de oportunidad. Incluso podrá moverse (posiblemente, llevándose a su presa), siempre y cuando pueda arrastrar
+el peso de su oponente.
+Ajuste de nivel: algunos monstruos pueden ser utilizados como
+base para personajes jugadores interesantes y viables. Estas criaturas
+tienen una línea de 'Ajuste de nivel, que es una cantidad que se añade
+al total de sus DG para obtener su Nivel efectivo de personaje (NEP).
+Una criatura con varias aptitudes especiales es más poderosa que un
+personaje jugador más allá de lo que sus DG solamente podrían indicar. Por ejemplo, un drow posee resistencia a conjuros, bonificadores
+a sus puntuaciones de característica y aptitudes sortílegas. Su ajuste
+de nivel +2 indica que un mago drow de 1:* nivel es equivalente un
+personaje de 3.** nivel.
+La línea de ajuste de nivel de algunas criaturas incluye la palabra
+“(allegado)”. Aunque estas criaturas pueden resultar problemáticas
+como PJs, son buenos compañeros para un personaje que haya
+adquirido la dote de Liderazgo. Algunas otras criaturas no han sido
+pensadas para que se conviertan en PJs o en allegados, pero pueden
+convertirse en compañeros mediante la utilización de la dote de
+Familiar mejorado. En estos casos, la línea de ajuste de nivel incluye
+una barra separadora seguida de las palabras “(Familiar mejorado)”.
+El ajuste de nivel de una criatura no es lo mismo que un ajuste al VD
+debido a algunas cualidades especiales que ella posea. El VD refleja lo
+difícil que será combatir contra un oponente en una cantidad limitada
+de encuentros. El ajuste de nivel muestra lo poderosa que es una criatura como personaje jugador o allegado en una campaña. Por ejemplo,
+un drow obtiene un +1 a su VD debido a sus aptitudes especiales,
+indicando que es más duro en un combate de lo que podrían sugerir
+sus DG, pero su ajuste de nivel es de +2 para equilibrar sus aptitudes
+cuando se juegue a largo plazo.
+Alineamiento: esta línea indica el alineamiento que la criatura”
+poseerá con mayor probabilidad. Cada línea incluye un calificativo que
+indica cómo de aplicable es ese alineamiento a la especie en su conjunto.
+Siempre: la criatura nace con el alineamiento indicado. Puede que
+tenga una predisposición hereditaria hacia él o que proceda de un
+plano que lo predetermine. Nada impide que un espécimen cambie
+de alineamiento, pero tales individuos suelen ser únicos o excepcionales (“uno entre un millón”).
+Normalmente: la mayoría (más del 50%) de estas criatwras poseen el
+alineamiento indicado. Esto puede deberse a unas fuertes inflúencias
+culturales o al legado del origen de la criatura. Por ejemplo, la mayoría
+de los elfos han heredado el alineamiento caótico bueno de su creador:
+una deidad llamada Corellon Larethian.
+A menudo: ya sea por naturaleza o por crianza, la criatura tiene tendencia a ser del alineamiento indicado, aunque tal inclinación no es
+muy fuerte. Una mayoría relativa (40-50%) de los individuos poseen el
+alineamiento indicado, pero las excepciones son comunes.
+Aptitudes extraordinarias (Ex): las aptitudes extraordinarias
+no son mágicas, no desaparecen en un campo antimagia y no resultan afectadas por ningún efecto que interrumpa la magia. Salvo
+que se indique lo contrario, utilizar una actitud extraordinaria se
+considerará una acción gratuita.
+Aptitudes sobrenaturales (Sb): las aptitudes sobrenaturales
+son mágicas y desaparecen en un campo antimagia, pero no resultan
+afectadas por la RC. Salvo que se indique lo contrario, utilizar una aptitud sobrenatural se considerará una acción estándar. Al igual que las
+sortílegas, estas aptitudes pueden poseer un límite de uso o pueden ser
+empleadas a voluntad. Sin embargo, en las aptitudes sobrenaturales no
+provocan ataques de oportunidad y jamás requieren pruebas de Concentración. Salvo que se indique lo contrario, todo aptitud sobrenatural
+tendrá un nivel de lanzador efectivo igual a los DG de la criatura.
+El TS (si lo hay) contra una aptitud sobrenatural será de 10 + 1/2
+de los DG de la criatura + el modificador de Carisma de la criatura.
+Aptitudes sortílegas (St): estas aptitudes son mágicas y funcionan igual que los conjuros (pero no lo son y, por tanto, carecen de
+componentes verbales) y resultan afectados por la resistencia a conjuros (RC) si el conjuro que la actitud reproduce o al que se asemeja
+puede resultar afectado por la resistencia a conjuros.
+Por regla general, las aptitudes sortílegas poseen un límite de
+veces que pueden ser utilizadas. Una aptitud sortílega que pueda ser
+utilizada “a voluntad” carece de límite de uso. Salvo que se indique lo
+contrario, utilizar una de estas aptitudes se considerará una acción
+estándar, y emplearla mientras se está amenazado provocará ataques
+de oportunidad. Es posible efectuar una prueba de Concentración
+para utilizar una aptitud sortílega de forma defensiva y evitar provocar
+un ataque de oportunidad, al igual que cuando se lanzó un conjuro.
+Las aptitudes sortílegas pueden ser interrumpidas igual que los conjuros. Sin embargo, no pueden ser empleadas a modo de contraconjuro
+ni ser contrarrestadas.
+En las criaturas dotadas de estas aptitudes, el nivel de lanzador que
+se designe servirá para definir lo difícil que resulta disipar sus efectos
+sortílegos y concretar cualquier variable dependiente del nivel (tales
+como el alcance y la duración) que puedan tener tales aptitudes. El
+nivel de lanzador de las criaturas nunca afectará qué aptitudes sortílegas posee la criatura; a veces, el nivel de lanzador dado es inferior al
+nivel que un personaje lanzador de conjuros necesitaría para ejecutar

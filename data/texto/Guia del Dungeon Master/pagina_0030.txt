@@ -1,0 +1,104 @@
+centro, cada casilla que en su mayor parte forme. parte. del círculo, far:
+mará también parte del área de efecto del conjuro...
+Conos: determinar el área de efecto de un conjuro de área cónica requiere que el lanzador declare una dirección y una intersección en que
+se genera el cono. Desde allí, el cono se expande un cuarto de círculo, +.
+Otros: aplica las áreas al tablero tan bien como puedas, usando las y
+¡reglas proporcionadas antes, y acuérdate de afectar las casillas siempre 4
+n.el mismo criterio en zonas que difieran en diagonal. pd
+CRIATURAS GRANDES Y PEQUEÑAS.
+ENCOMBATE.
+¿Las criaturas de tamaño inferior a Pequeño.o superior a Mediano tie-
+_nen reglas especiales con respecto a su posición. Estas reglas se refieren alos “frentes” o lados, y. a. sualcance.
+La tabla 2-4: tamaños de criaturas, resume las características de cada una de las nueve categorías de tamaño. Las columnas “Altura máxima" y “Peso máximo” son sugerencias, no límites inamovibles; por
+peiemplo, casi todas las criaturas Medianas pesan entre 50 y 500 lb,, pe- y
+[ro existen excepciones. Las cifras de las columnas “Espacio” y “Alcance l
+¿natural” se explican a continuación. y
+Espacio: el espacio es el ancho de la casilla que necesita una criatu-,
+ra para luchar sin penalizadores (ver 'Atravesar sitios estrechos', más
+adelante). Esta anchura determina cuántas criaturas pueden luchar
+hombro con hombro en un corredor de 10' de ancho, y cuántos oponentes pueden atacar a una criatura a la vez. El espacio de una criatura
+no tiene lado frontal, trasero, izquierdo ni derecho, pues los comba-
+[tientes se mueven constantemente y dan vueltas durante la batalla. A
+[no.ser que una criatura permanezca inmóvil, en realidad no tiene un
+llado frontal ni izquierdo que puedas localizar en el tablero.
+¡Alcance natural: el alcance natural es lo lejos. que puede llegar una
+[criatura cuando lucha. La criatura amenaza el área que está dentro de
+lesa distancia. Recuerda que cuando mides en diagonal, cada segunda
+¿casilla cuenta como dos casillas. La excepción.es-una criatura que ten-
+[ga alcance de 10', que amenaza a objetivos que se encuentren a 2 casillas de la suya (esto es una excepción a la regla de que 2 casillas.en diagonal miden 15”).
+Como regla general, considera que las criaturas son tan altas. como |
+su espacio, lo cual quiere decir que una criatura puede alcanzar una.
+distancia equivalente a su espacio más su alcance. IT
+Criaturas grandes __ Ps!
+Las criaturas de tamaño Grande o superior con armas ¡de alcance pue-.
+den golpear hasta el doble de su alcance natural pero no pueden usar
+sus armas a menos de su alcance natural.
+Una criatura puede moverse a través de una casilla ocupada si tiene
+como mínimo tres categorías de tamaño más que su ocupante.
+TABLA 2-4: TAMAÑOS DE CRIATURAS.
+b = Altura Peso. . = Alcance natural
+¿Tamaño máxima! máximo? Espacio (alto) (largo)
+o menos
+Diminuto PA EN 0 0
+p omás  omás o más omás  omás
+Al La altura en un bípedo, y la longitud (desde el hocico hasta la base de la
+| cola) de un cuadrúpedo. —— mL CE
+? Suponiendo que la criatura sea igual de densa que un animal l
+corriente. Una criatura de piedra pesará mucho más, y una gaseosa, o
+mucho menos, +
+Criaturas muy pequeñas pa
+Las criaturas Diminutas, Menudas o Pequeñas no tienen alcance natu-¿
+ral. Deben entrar en la casilla del oponente (y se ven sujetas por tanto;
+a un ataque de oportunidad) para atacar a un oponente cuerpo.a cuer-,
+¿po, a no ser que lleven armas que les proporcionen al menos 5' de al-
+[cance. -
+Como las criaturas Disinutas, Menudas o Pequeñas no tienen alcance natural, no suelen.conseguir ataques de oportunidad. Algunas
+criaturas específicas pueden ser la excepción, o pueden llevar armas de,
+salcance que amenacen las casillas adyacentes. —— ¿
+Mezclarlo todo
+Dos criaturas cuya diferencia de categorías de tamaño sea 22 inferior a
+dos no pueden ocupar los mismos espacios en el combate excepto en;
+circunstancias especiales (por ejemplo, al haceruna presa, cabalgar so-1
+bre una montura, o encontrarse inconscientes o muertas).
+Las criaturas cuya diferencia de categorías de tamaño.sea. dos po-
+¿drán ocupar el mismo espacio sin que sucedan circunstancias especia- ;
+jles. Divide por dos.el número normal de criaturas que generalmente,
+podrían ocupar el espacio (no se permiten fracciones).
+Las criaturas pueden ocupar la. misma casilla si su diferencia de ca-;
+tegorías de tamaño es de tres o más. Por ejemplo, un humano podría,
+ocupar una de las casillas que ocupa un gusano púrpura.
+Ejemplo: un humano (Mediano) lucha contra un gigante de las nubes (Enorme). El humano ocupa un espacio. El gigante de las nubes
+ocupa aproximadamente nueve espacios. Si el humano tratara de ocu-,
+par uno de los espacios del gigante, cabrían la mitad del número nor-/
+¿mal de humanos, puesto que las criaturas tienen una diferencia de dos,
+categorías de tamaño, Como esto sólo permite que quepa medio hu-,
+mano, éste no puede ocupar uno de los espacios del gigante si no está,
+haciéndole una presa. +
+Ejemplo: un mediano (Pequeño) lucha contra el mismo gigante de:
+las nubes. El mediano, al igual que el humano, ocupa un espacio. Si el,
+mediano trata de ocupar uno de los espacios del gigante, el número
+normal de medianos (uno) cabría, ya que las criaturas tienen una diferencia de tres categorías de tamaño entre sí.
+Si una criatura se encuentra al menos en uno de los espacios. ocupa:
+dos por una criatura mayor cuando la segunda sale de ese espacio sin
+usar el ajuste de 5' o una acción de retirada, la criatura más pequeña
+consigue ataques de oportunidad contra la criatura que se marcha.
+Puesto que una criatura puede atacar dentro de su propio espacio (a
+no ser.que esté armada con un.-arma de alcance), una criatura de tamaño inferior en uno de los espacios ocupados por otra criatura no puede
+usar la acción de retirada... MIA E
+En cualquier momento en el que una criatura aliada ocupe el espacio de un oponente (sea en la misma casilla de el tablero o en casillas
+separadas), las criaturas aliadas se proporcionan la una a la otra el beneficio del flanqueo. Si una criatura. ocupa parte del espacio de un
+oponente, proporciona flanqueo a. todas las criaturas aliadas que estén
+fuera del espacio del oponente.
+Ejemplo: una escuadra de medianos (Pequeños) atacan a un terrarón
+(Enorme). .El terrarón ocupa un espacio de tres casillas en diagonal.
+Puesto que los medianos tienen una diferencia de tres o más categorías de tamaño con respecto al terrarón, pueden entrar en el espacio que
+éste ocupa. Cada mediano sólo puede ocupar un espacio, pero el terrarón ocupa nueve casillas, así que un máximo de nueve medianos pueden ocupar el mismo espacio que el terrarón. Los medianos. se propor-+
+cionan flanqueo unos a otros. a
+Atravesar sitios estrechos SS J
+¿Una criatura puede pasara través de un espacio tan estrecho como. ola mi.
+tad de su espacio. Al hacerlo, se mueve a la mitad de su velocidad nor-¿
+¿mal. Sufre un penalizador —4 en las tiradas de ataque y.un penalizador 4.4
+¿ala CA. Mientras una criatura pasa a través de un espacio estrecho, no es
+¡posible que otras criaturas más pequeñas ocupen también ese espacio.
+| Una criatura puede moverse a través de un espacio con el techo a la
+mitad de su altura con los mismos penalizadores (en espacios que sean

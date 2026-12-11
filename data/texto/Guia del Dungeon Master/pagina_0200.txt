@@ -1,0 +1,113 @@
+CÓMO- CREAR P. s
+En ocasiones desearás crear personajes que no sean de 1:* nivel. Quizás
+hayas comprado una aventura que tengas muchas ganas de jugar y nin:
+guno de los personajes tiene un nivel adecuado para ella; o quizá quieras
+¡empezar tu campaña con PJs de 5* nivel. Sea cual sea la razón, crear nue-
+¡vos personajes de un nivel concreto no es difícil (de hecho, o
+¡gadores lo encuentran divertido).
+¿Siles dices que creen personajes partir de. 1: nivel, asígnales sa]
+¡de puntos de experiencia para utilizar. Hacerlo esto es mejor que asignar |
+¡simplemente un nivel porque equipara a los personajes que reciben pe-
+¡nalizaciones por hacerse multiclase con los que no. Después, los jugadores deberían seguir estos pasos;
+1. Determina las puntuaciones de característica de forma habitual.
+2. Determina la raza y la clase. Si el personaje es multiclase, determina
+¡cuántos niveles posee en cada clase y en qué orden los gana (el orden es
+relevante para el punto 3).
+Determina las estadísticas del personaje. Esto incluye el Mr
+ly las salvaciones base, conjuros, aptitudes, dotes, puntos de golpe (pg má- 1
+ximos a 1: nivel y los siguientes con tiradas). Si los personajes son de 4,1
+nivel o superior, permite que cada uno sume 1 punto a una característica
+en 4 nivel y cada cuatro niveles a partir de éste (consulta la tabla 3-2: experiencia y beneficios dependientes del nivel, en el Manual del jugador).
+Es importante ver si la Inteligencia se ha modificado, porque el aumento
+¿de la puntuación de Inteligencia haría ganar al personaje más puntos de
+¡habilidad, aunque sólo en ese nivel y los posteriores (es decir, los puntos
+lde habilidad adicionales no son retroactivos)...
+| 4, Determinalas habilidades. La mejor manera de hacerlo es comprarlas ni-
+|vela nivel. Esto permite al jugador llevar la cuenta del aumento de puntos de
+¡habilidad por Inteligencia (si lo hay) y los cambios al hacerse multiclase. No
+lobstante, si los puntos de habilidad de un personaje no vana cambiar (como
+¿cuando el incremento de característica no lo utiliza en la Inteligencia) y no va
+la hacerse multiclase, el jugador puede comprar todas las habilidades del per-
+Isonaje ala vez. En cualquier caso, recuerda que el rango máximo es el nivel +
+3 para las habilidades de clase (o cláseas), y (nivel + 3) /2 para las transcláseas.
+Equipa al personaje. Cuando creas un personaje de 1: nivel, éste se compra equipo corriente. Pero a niveles altos implica decidir cuántos y qué obje- +
+tos mágicos ha adquirido un personaje. Consulta el capítulo 7; objetos má- |
+gicos, donde están listados todos los objetos mágicos y su precio. del
+mercado. La tabla 5-1: riqueza del personaje según el nivel (página 135)
+muestra el valor total del equipo que posee el personaje de un jugador en un |
+nivel determinado. Esta cantidad incluye los objetos mundanos descritos
+en el capítulo 7 del Manual del jugador, pero Jo principal son objetos mágicos
+(sobre todo en niveles altos). Consulta 'Objeros mágicos como equipo, a
+continuación, para ver consejos sobre cómo regular qué tipo de objetos mágicos puede comprar un PJ con su riqueza. Observa que estas cantidades son
+¿sólo para personajes jugadores. Los PNJs usan la tabla 4-23: valor del equipo
+¡de un PNJ (página 127), para saber cuál es el precio total de su equipo.
+| Cuida los detalles. un paladín necesita un caballo de guerra, un druida
+¡o explorador veterano necesitarán compañeros animales, al mago le gustaría un familiar, o a tal o cual personaje le gustaría pertenecer a un gremio o tener allegados, etc. -—
+Objetos mágicos como equipo EE
+Eres libre de limitar qué tipo de objetos mágicos pueden escoger los jugadores cuando crean personajes de un nivel superior, como cuando los pones en
+los tesoros de las partidas. Puedes vetar los. objetos individualmente, pero es
+más sencillo limitarlos a un coste máximo para un único objeto, Por ejemplo,
+¡aunque un personaje de 8? nivel tenga 27.000 po para gastar, puedes marcar
+¡un límite para que no posea ningún objeto cuyo valor exceda una cuarta parte de la cantidad dada, o 5.500 po. Ésta es una buena forma de prevenir desequilibrios de poder como el de un guerrero de 8? nivel con apenas.una pieza
+de cobre en su haber, armado con una robadora de nueve vidas. > |
+También puedes limitar a los personajes a un tipo de objeto mágico. Por
+ejemplo, un jugador que cree un personaje de 3" nivel, tiene 2.700 po para gastar, pero puedes decidir que sólo le permites equipara su personaje con un ob-,
+jeto mágico menor (uno de los que se pueden conseguir tirando en la colum-,
+na Menores' de una de las tablas de generación aleatoria del capítulo 7)../
+Objetos mágicos creados por personajes: un PJ lanzador de conjuros |
+que se cree con un nivel superior a 1? puede gastar cualquier cantidad de los |
+¿PX y po que le hayas otorgado para crear objetos mágicos, suponiendo que
+L tenga las dotes de creación de objetos adecuadas y cumpla los prerrequisitos.
+| Objetos mágicos con cargas: un jugador puede optar por tener un
+objeto mágico parcialmente usado como parte del equipo inicial de su
+personaje. El valor de un objeto de estas características es proporcional a,
+¿las cargas que le queden, comparado con las que tiene un objeto mágico,
+l recién creado (la mitad de precio por una varita con 25. cargas, 20% del ]
+precio total para una a la que le queden 10 cargas, etc.).————
+Objetos de usos limitados: si estás jugando un dungeon autoconclusivo aleatorio, los objetos de un solo uso costarán. 5 veces su precio ha- |
+bitual y los que funcionen mediante cargas contendrán 1/5 de éstas. En |
+una aventura independiente, en la que carece de importancia si agotas tus
+¿ artilugios, los objetos de un único uso y los que utilizan cargas son mu-
+¿cho más ventajosos que en las campañas normales,
+| —Enun dungeon autoconclusivo, un objeto de un solo uso es tan bueno co-,.
+mo uno que puede emplearse una vez al día, porque ambos podrán utilizarse
+en una sola ocasión. Esta regla de <5” equilibra alos objetos de un uso y los que ;
+emplean cargas, para que no sean los que prevalezcan en el dungeon aleatorio...
+Si haces que un personaje existente tome parte.en un dungeon autoconclusivo, “intercambia” sus. objetos de un solo uso por otros, mante-.
+niendo un precio 5 veces superior al normal. En el caso de los objetos con
+cargas, haz que tengan 1/5. de las habituales. ________
+Con el permiso del DM, un líder puede buscar un allegado especial que nosea ;
+miembro de una de las razas estándar de PJ (las razas comunes). Para las cria- |
+turas que tengan clases, como los hombres lagarto, calcula su nivel de acuerdo |
+con las reglas para PJs de esa especie de monstruo (consulta Monstruos como;
+razas, en la página 172). Por ejemplo, un líder con una puntuación de Liderazgo de 8, puede tener a un humano guerrero de 5 nivel como allegado, o.a
+un hombre lagarto con dos niveles de guerrero, o a un osgo con. un nivel de
+guerrero. Para las criaturas más inusuales, súmale al menos un +3 al VD de la
+criatura para determinar su nivel efectivo. Cuantas más aptitudes especiales,
+mayor será el número que deberás añadir. Consulta la que hay a continuación
+para tener algunos ejemplos de allegados especiales. Ten en cuenta que los
+allegados especiales malignos pueden tener sus propios objetivos.
+Criatura Alineamiento Equivalencia de nivel
+Hombre-oso (licántropo) Legal bueno 102
+Lamasu Legal bueno 122
+Perro intermitente Legal bueno 6:
+Avoral (guardinal) Neutral bueno 152
+Bralani (eladrín) Caótico bueno mo
+Pegaso Caótico bueno 62
+Unicornio! Caótico bueno 82
+Grifo Neutral. 102
+Dregón? Neutral 102
+Sátira__—— La Caótico neutral 72
+Bestia trémula Legal maligno 102
+Can del infierno Legal maligno Ze
+Diablillo (diablo) Legal maligno e
+Dragón verde joven? Legal maligno 16:
+Erinia (diablo) Legal maligno 16:
+Quásit (demonio) Caótico maligno 8, TA
+Ettin Caótico maligno 152 )
+¿1 El líder tiene que. ser una doncella de raza humana, élfica o semiélfica y
+(NaC: y,.si hemos.de hacer caso.a la leyenda, que no haya conocido varón) 1
+2 El líder es inmune al rugido del dregón. 4
+13 El dragón envejece pero no.gana PX.
+¿El nivel efectivo de personaje (NEP) poseído por una criatura determina
+lo poderosa que es. como personaje o allegado. El Manual de monstruos

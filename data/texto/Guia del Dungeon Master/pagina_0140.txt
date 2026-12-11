@@ -1,0 +1,114 @@
+guerrero de mayor nivel es 5;, en la comunidad habrá dos guerreros de 2*
+nivel y cuatro guerreros de 1* nivel.
+Haz lo mismo para las clases de PNJs,. peros sin realizar l parte final
+que generaría los personajes de 1* nivel, En su lugar, toma la cantidad de
+población restante, después de haber generado todos los demás persona-;
+jes, y divídela de manera que el 91% sean plebeyos, el 5% combatientes, el |
+13% expertos y el 1% restante (en partes iguales) aristócratas y adeptos.)
+1(0,5% para cada uno). Todos estos personajes son de nivel 1.
+Usando lo mencionado y las tablas de la sección anterior, la división) y!
+,en.clases y niveles de la población de un villorrio típico de unas doscien- |
+¡tas personas quedaría así.
+¡+ Unaristócrata de 1: nivel (alcalde).
++ Un combatiente de 3." nivel (condestable)
++ Nueve combatientes de 1: nivel (dos guardias, siete miembros de la
+milicia)
++ Un+bherrero, experto de 35 nivel (miembro de la milicia)
+¡»Siete profesionales y artesanos, expertos de 1" nivel en varias disciplinas
+¡* Unadepto de 1. nivel l
+|: Un tabernero, plebeyo de 3." nivel (miembro de la milicia) L
+¡+ 166 plebeyos de 1." nivel (uno es miembro de la milicia) 4
++ Un guerrero de 3."nivel
++ Dos guerreros de 1." nivel
++ Unmago de 1" nivel
++ Un clérigo de 3. nivel
++ Dos clérigos de 1.* nivel
++ Un druida de 1." nivel
+¡+ Un pícaro de 3. nivel
+|» Dos pícaros de 1." nivel
++ Unbardo de 1. nivel
+*_ Un monje de 1.” nivel
+MODIFICADORES DE COMUNIDAD ó ú
+¿Tamaño de la comunidad Modificador de comunidad
+¡Aldehuela 3
+Villorrio 2 CAR
+Pueblo -1
+Villa pequeña. +0 == 1 CL
+Villa grande +3 ¿
+Ciudad pequeña +6 (tira dos veces)? 1 |
+Ciudad grande +9 (tira tres veces)? )
+Metrópolis +12 (tira cuatro veces)? )
+1 Con una tirada de 96-100, una aldehuela o villorrio añade +10 al
+modificador a la hora de determinar el nivel de un explorador
+o druida,
+2 Las comunidades tan grandes pueden tener más de una posibilidad de
+tener más de un PNJ por. clase y cada.uno.de ellos genera personajes de
+nivel menor tal y como se ha descrito con anterioridad,
+HABITANTES DE MAYOR NIVEL
+¿Clases Nivel del personaje
+¡Adepto 1d6 + modificador de comunidad
+Aristócrata 1d4 + modificador de comunidad
+Bárbaro! 1d4 + modificador de comunidad
+Bardo 1d6 + modificador de comunidad
+Clérigo 1d6 + modificador de comunidad
+Combatiente 2d4 + modificador de comunidad
+Druida 1d6 + modificador de comunidad
+Experto 3d4 + modificador de comunidad
+Explorador 1d3 + modificador de comunidad
+¿Guerrero 1d3 + modificador de comunidad
+¿Hechicero 1d4 + modificador de comunidad
+¡Mago a 144 + modificador de comunidad
+¡Monje! 1d4 + modificador de comunidad
+JPaladín -—1d3 + modificador de comunidad
+¿Pícaro 1d8 + modificador de comunidad
+Plebeyo 4d4 + modificador de comunidad dl
+1 Allí donde estas clases son más comunes, el nivel es 1d8 + modificador.
+Aparte de los habitantes generados usando el sistema anterior, puedes
+decidir que en la comunidad exista algún tipo de residente especial, como |
+sería un hechicero de 15 nivel solitario y algo fuera de lugar, que vive a las
+afueras de una aldehuela de 50 personas, o un gremio de asesinos secreto
+¿repleto de personajes de alto nivel, que se esconde en una villa pequeña.
+¿Los habitantes creados “sobre la marcha” no cuentan en lo que se refiere a
+¡los personajes de mayor nivel que forman parte de una comunidad.
+Demografía racial |
+¿La mezcla racial de una comunidad depende de si está aislada (poco tráfi-,
+ico e interacción con otras razas y lugares), mezclada (tráfico moderado e |
+interacción con otros lugares y razas) o integrada (con mucha interacción
+con otras razas y lugares),
+MEZCLA RACIAL EN LAS COMUNIDADES
+Aislada Mezclada Integrada
+¿26% humanos 79% humanos 37% humanos
+¿2% medianos 9% medianos 20% medianos
+11% elfos 5% elfos 18% elfos
+11% otras razas 3% enanos 10% enanos
+2% gnomos 1% gnomos
+1% semielfos 5% semielfos
+1% semiorcos 3% semiorcos
+Si la raza dominante de la zona es otra distinta a la humana, sitúa esta raza en la parte superior de la tabla, pon a los humanos en segundo lugar y
+desplaza hacia abajo una posición el resto de razas. Por ejemplo, en una villa de la raza enana la población es: 96% enanos, 2% humanos, 1% medianos y 1% otras razas (todas las comunidades enanas se consideran aisladas). También puedes. cambiar las cifras para reflejar las preferencias
+raciales. Por ejemplo, un pueblo mezclado de elfos sería: 79% elfos, 92% humanos, 5% medianos, 3% enanos, 2% gnomos y 2% semielfos (y. no hay.semiorcos). En una comunidad élfica podrías incluso intercambiar los porcentajes entre gnomos y enanos.
+ECONOMÍA
+Aunque el tesoro sea lo importante para los PJs, deberías tener una idea
+clara del sistema económico que sustenta el tesoro que ganan, así como
+de los precios que se cobran por servicios, equipo y objetos mágicos. La
+economía de tu campaña no tiene por qué ser complicada o tediosa, pero
+debería ser, al menos, internamente consistente. Si en Thorris el precio
+de una espada ancha es de 20 po,.no debería dispararse de improvisto hasta 200 po sin explicación alguna, como la interrupción repentina del Mujo.de metales o. minerales, que los únicos armeros en 100 millas hayan
+muerto debido a un terrible accidente, o algo igualmente peculiar.
+Monedas
+El sistema económico del juego del D8zD está basado en la pieza de plata
+(pp). Un trabajador común gana 1 pp al día. Es lo mínimo indispensable
+para permitir que su familia sobreyiva, suponiendo que este ingreso se
+complementa con comida que la familia cultiva para comer, ropas hechas
+en casa y una supuesta autosuficiencia para la mayoría de las tareas comunes (cuidados personales, salud, cuidar alos animales y cosas por el estilo).
+En tus campañas, sin embargo, los PJs manejan principalmente piezas
+de oro, La pieza de oro (po) es una unidad de moneda más grande y sustanciosa. La razón principal por la que los PJs suelen recibir y gastar piezas de
+oro es que, como aventureros, corren riesgos mucho mayores que la gente
+común y logran unas recompensas mucho más elevadas... si sobreviven.
+Casi todas. las personas con las que se relacionan los aventureros también tratan principalmente en oro. Los armeros, forjadores de armaduras
+y lanzadores de conjuros ganan mucho más dinero (a veces muchísimo,
+más) que la gente corriente. Los lanzadores de conjuros deseosos de crear objetos mágicos o lanzar conjuros por dinero pueden conseguirlo en.
+¡grandes cantidades, aunque esto. suele conllevar un desgaste del poder
+| personal (PX), y la demanda de objetos tan caros es, en el mejor de los ca-
+¡sos, inestable y sólo pueden depender de ella en las grandes ciudades. Los
+nobles con los que los PJs podrían relacionarse también suelen tratar ma-

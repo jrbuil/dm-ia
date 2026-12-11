@@ -1,0 +1,91 @@
+EL CAMBIANTE DAGACONJURO
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+forma salvaje (+1/día)
+2 +l +0 +3 +3  Formasalvaje (Menuda),
+garras como dagas
+de +1 +3 +3 Ataquefurtivo +1d6
+40 +1 +4 +4  Formasalvaje (Grande)
+EN +1 +4 +4  Formasalvaje (+2/día)
+M3 +2 +5 +5 Formasalvaje rápida
+$e +2 +6 +6  Formasalvaje mejorada
+ráfaga de dagaconjuros
+ylesencia sagrada de la Naturaleza, pero allí donde un mago
+digaconjuro es desenfrenado e impulsivo, un cambiante es
+tranquilo y calculador. Las dos mitades de la organización
+delos Guardianes dagaconjuro (ver pág. 170) trabajan juntas
+de manera amistosa, si bien tienen planteamientos decididamente distintos en lo que respecta a la mayoría de los
+problemas.
+Casi todos ellos comienzan sus carreras como druidas,
+adoptando uno o dos niveles de pícaro o batidor tras algunas
+aventuras con éxito. Estos individuos se sienten atraídos
+porel exótico estilo de combate y las equilibradas ideas de
+la cofradía. Aunque los miembros de ésta son sobre todo
+lanzadores de conjuros, algunos siguen caminos multiclase
+máscomplejos que incluyen niveles de explorador o bárbaro
+ysi bien éstos siguen todos los preceptos de la cofradía, es
+másprobable que defiendan la naturaleza con el acero de sus
+dagas que con sus conjuros.
+Adaptación: los cambiantes dagaconjuro y sus colegas, los
+magos dagaconjuro, forman las dos mitades de la organización
+conocida como los Guardianes dagaconjuro. Si bien normalmente están unidos por la organización, no es necesario que
+stos grupos se utilicen juntos en todas las campañas. Los
+cambiantes, apropiados para druidas/pícaros de cualquier
+alineamiento, podrían convertirse en un grupo radicalmente
+distinto con sólo unos pocos cambios. Añadir neutral maligno
+como prerrequisito de alineamiento podría transformar la
+dlase en un grupo de fanáticos esgrimidores de dagas consigrados a la protección de la inviolabilidad de la Naturaleza
+mediante el asesinato de todo aquel que la invada.
+Dado de golpe: d6.
+PRERREQUISITOS
+larapoder convertirse en cambiante dagaconjuro, un persoje ha de reunir las siguientes características:
+Alineamiento: cualquiera no maligno.
+Habilidades: Concentración 8 rangos.
+Dotes: Combate con dos armas, Soltura con un arma
+(daga).
+Conjuros diarios/conocidos
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++] nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
++1 nivel en una clase lanzadora de conjuros divinos existente
+Especial: rasgo de clase forma salvaje.
+Especial: ataque furtivo +1d6 u hostigar +1d6.
+HABILIDADES DE CLASE
+Las habilidades de clase del cambiante dagaconjuro (y la
+característica clave de cada una) son Artesanía (Int), Avistar
+(Sab), Concentración (Con), Conocimiento de conjuros (Int),
+Equilibrio (Des), Esconderse (Des), Escuchar (Sab), Montar
+(Des), Moverse sigilosamente (Des), Nadar (Fue), Oficio
+(Sab), Piruetas (Des), Saber (Naturaleza) (Int) Saltar (Fue),
+Sanar (Sab), Supervivencia (Sab), Trato con animales (Car)
+y Trepar (Fue).
+Puntos de habilidad en cada nivel: 6 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio cambiante
+dagaconjuro:
+Competencia con armas y armaduras: los cambiantes
+dagaconjuro no adquieren ninguna competencia con armas
+ni armaduras.
+Dagaconjurar (Ex): los cambiantes dagaconjuro combinan
+de manera perfecta el uso de sus dagas gemelas con poderosas
+aptitudes de lanzamiento de conjuros. Uno de ellos puede
+lanzar un conjuro con componentes somáticos y materiales
+incluso cuando empuña una daga en cada mano. Si sostiene
+cualquier otra cosa que no sea una daga, debe tener al menos
+una mano libre para lanzar un conjuro que requiera alguno de
+estos componentes. Conjurar de esta forma provoca ataques
+de oportunidad de la forma habitual.
+Además, un cambiante puede transmitir un conjuro de
+toque con un ataque de daga (ya sea uno de toque cuerpo a
+cuerpo o uno normal, pero no si la arroja).
+Forma salvaje (Sb): un cambiante dagaconjuro puede
+transformarse en un animal Pequeño o Mediano y revertir
+después a su forma original con más frecuencia que otros
+personajes con la aptitud forma salvaje. Consulta el rasgo de
+clase del druida, pág. 37 del Manual del jugador. Esta aptitud

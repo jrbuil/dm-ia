@@ -1,0 +1,116 @@
+REGENERACIÓN
+Las criaturas con esta aptitud extraordinaria se recuperan de sus heridas
+rápidamente e incluso pueden regenerar o yolver a unir partes del cuerpo que han quedado separadas por causa de una mutilación.
+El daño que sufre la criatura funciona como el daño no letal, y ésta se
+cura automáticamente de ese tipo de daño a un ritmo constante (por
+ejemplo, 5 puntos por asalto para los trolls).
+Algunos tipos de ataque, por ejemplo con fuego o con ácido, infligen da-
+¿ño normal; ese tipo de daño no se convierte en daño no letal y, por lo tanto,.
+¿no desaparece, La descripción de las criaturas incluye estos pormenores..
+Los seres que poseen esta aptitud pueden regenerar partes de su cuer-
+¿po perdidas y volver a unir miembros o partes del cuerpo mutilados. Las
+partes cercenadas mueren si no son reenganchadas.
+La regeneración no permite recuperar puntos perdidos por hambre,
+sed o asfixia.
+Las formas de ataque que no provocan pérdida de puntos de golpe (por
+ejemplo la implosión y gran parte de los venenos) no se ven afectadas por
+¿la regeneración,
+¡Un ataque que pueda causar la muerte instantánea, como un golpe de
+¿gracia, el daño masivo o el ataque mortal de un asesino, sólo es un peligro pa-.
+ra la vida de la criatura si se lleva a cabo con armas que le inflijan daño letal.
+RESISTENCIA A CONJUROS (RC)
+La RC es una aptitud extraordinaria que permite a los personajes no ser afectados por los conjuros (algunos conjuros también conceden esta resistencia).
+Para conseguir que un conjuro tenga efecto sobre una criatura con RC,
+el que lo lanza debe hacer una prueba de nivel de lanzador (1d20 + nivel
+¡del lanzador) que como mínimo iguale la cifra de RC de la criatura (la RC
+¿del defensor es como una CA contra los ataques mágicos). Si el lanzador
+¿falla la prueba, el conjuro no afecta a la criatura, La criatura no tiene que
+¡hacer nada especial para utilizar la RC; ni siquiera necesita ser conscien-
+¿te de la amenaza que se cierne sobre ella para que funcione esta aptitud.
+Tan sólo los conjuros y las aptitudes sortílegas están sujetas a la RO; las
+¡aptitudes extraordinarias y sobrenaturales (incluso los bonificadores de
+las armas mágicas) no lo están. Por ejemplo, el efecto de miedo que causa
+un cetro de poder señorial sí que está sujeto a la RC porque es un efecto sortílego. Sin embargo, los bonificadores que recibe cuando se usa. como arma (como el +2 del cetro en su forma de maza) no lo están. Una criatura.
+puede tener algunas aptitudes sobre las que tenga efecto la RC y otras que.
+no. Por ejemplo, a los conjuros divinos de un androesfinge les afecta la.
+RC, pero no a su rugido (el rugido es una aptitud sobrenatural). Los con-.
+juros de un clérigo están sujetos a la RC, pero su manera de utilizar la
+energía positiva y negativa no lo está, Incluso hay algunos conjuros que
+ignoran la RC; consulta '¿Cuándo se aplica la RC?, más adelante.
+Una criatura puede desactivar voluntariamente su RC. Se trata de una
+acción estándar que no provoca un ataque de oportunidad.
+Una vez que una criatura ha desactivado su RC, se mantiene desactivada
+¿hasta el próximo turno de la criatura. Al principio. de su siguiente turno, la
+¿criatura vuelve a tener su RC, a menos que decida mantenerla desactivada (es-
+¿to también es una acción estándar que no proyoca ataques de oportunidad).
+La RC de una criatura nunca crea interferencias con sus propios conjuros, objetos o aptitudes,
+Una criatura con RC no puede proyectar este poder a otros por el toque o por colocarse en medio. Sólo algunas criaturas rarísimas y unos pocos objetos mágicos son capaces de conferir la RC a otros seres.
+La RC no se apila; se solapa. Si un clérigo que lleva una cota de mallas +1
+que proporciona una RC de 15. lanza una aura sagrada que proporciona
+una RC de 25 contra conjuros malignos o lanzados por criaturas malignas, tendrá una resistencia de conjuros de 25 contra los conjuros antes
+¿mencionados y otra de 15 contra otros conjuros y aptitudes sortílegas.
+¿Cuándo se aplica la RC?
+¡En la descripción de cada conjuro que aparece en el Manual del jugador se
+| especifica si la resistencia a los conjuros tiene algún efecto sobre él o no.
+En general, si se puede aplicar o no depende de lo que haga el conjuro.
+Conjuros con objetivo: la RC se aplica si el conjuro está dirigido a un .
+objetivo, Algunos conjuros que se dirigen a un solo objetivo, como pro-.
+yectil mágico, cuando los ejecuta un lanzador de 3" nivel pueden ser diri- |
+gidos a más de una criatura simultáneamente. En estos casos, la RC de |
+una criatura se aplica sólo a la parte del conjuro dirigida a esa criatura. Si |
+hay más de una criatura con RC, cada una de ellas realiza sus pruebas con- |
+¿tra el conjuro de forma separada,
+Conjuros de área: la RC se aplica si la criatura está dentro del área del con-
+! ¿juro. Protege a la criatura pero no afecta en nada al conjuro.
+Conjuros de efecto: la mayoría de estos conjuros convocan o crean
+! algo, así que no están sujetos a la RC. Por ejemplo, convocar monstruo Icon-
+¿Yoca un monstruo que puede atacar normalmente a una criatura que ten-,
+ga RC. Sin embargo, a veces esta resistencia sí se aplica al efecto de los
+conjuros, normalmente a los que afectan a una criatura de forma más o
+menos directa, como telaraña.
+La RC puede proteger a una criatura de un conjuro que ya ha sido lan- ,
+zado. Haz la tirada de resistencia cuando el conjuro empiece a causarle :
+efecto a la criatura. Por ejemplo, si un ogro hechicero vuela hasta unos 10'
+¿de un muro de fuego, el lanzador deberá hacer una prueba de nivel de lan-
+¿zador contra la RC del ogro que es de 18. Si el lanzador falla, el muro no
+¿le hace ni un solo rasguño. !
+Haz sólo una prueba de RC por cada ejecución de un conjuro o uso de una
+aptitud sortílega en particular. Si la RC falla la primera vez, fallará siempre que
+la criatura se encuentre con ese mismo conjuro (el que se ha lanzado en esa
+ocasión). De la misma forma, si la resistencia se supera la primera vez, siempre
+se tendrá. Por ejemplo, un súcubo se encuentra con el conjuro barrer de cuchillas lanzado por Jozan. Si el clérigo realiza una buena tirada que supere la RE
+del súcubo, éste sufrirá el daño. Si la.criatura sobrevive y vuelve a entrar en
+contacto con esa misma barrera de cuchillas, volverá a sufrir el daño, No es ne- :
+cesaria una segunda tirada. Si la criatura ha desactivado voluntariamente su
+RC y es víctima de un sortilegio, si vuelve a activar su resistencia y es víctima .
+de éste de nuevo tendrá una oportunidad, y sólo una, de resistira ese conjuro. ,
+La RC no tiene efecto a no ser que la energía creada o desprendida por ;
+el conjuro vaya dirigida realmente a la mente o al cuerpo de la criatura. Si,
+el conjuro actúa con alguna otra cosa (el aire, el suelo, la luz de la estancia...)
+y tiene un efecto indirecto sobre la criatura, no hace falta tirar los dados.
+Una criatura puede sufrir heridas de a causa de un conjuro sin haber sido |
+directamente afectada por él. Por ejemplo, un sortilegio de luz del día, perjudicará gravemente a un elfo oscuro porque los drow tienen ceguera ante
+la luz. Luz del día generalmente se lanzará sobre un área en donde se encuentre el drow, no sobre el mismo drow, así que se iluminará esa zona y el
+efecto será indirecto. La RC sólo se aplicaría si alguien intentara lanzar luz
+del día sobre un objeto que el drow estuviera sosteniendo con sus manos.
+La RC no se aplica si el efecto del conjuro engaña a los sentidos de la
+criatura o revela algo de ésta, como ilusión menor y detectar pensamientos.
+La magia tiene que estar en funcionamiento realmente para que la RC sea
+aplicable, Los conjuros que tienen duración instantánea, pero resultados duraderos, no están sujetos a la RC, a no ser que la criatura que la utiliza esté expuesta al conjuro en el mismo momento en el que se lanza. Por ejemplo, una
+criatura con RC no puede anular un muro de piedra una vez que se ha lanzado.
+Cuando dudes si el efecto de un conjuro es directo o indirecto, piensa
+a qué escuela pertenece:
+Abjuración: la criatura objetivo tiene que ser herida, cambiada o afectada de alguna manera para que la RC. sea aplicable. Los cambios en la
+percepción, como indetectabilidad, no están sujetos a la RC. Las abjuraciones que detienen o niegan un ataque no están sujetas a la RC del atacante (sobre la criatura protegida es sobre quien recae el efecto del conjuro,
+convirtiéndose en inmune o resistente al ataque).
+Conjuración: estos conjuros no acostumbran a estar sujetos a la RC, a
+no ser que conjuren alguna forma de energía, como flecha ácida de Melfo
+palabra de poder aturdidor. Los conjuros que convocan criaturas o produ- |
+cen efectos que funcionan como criaturas no están sujetos a la RC.
+Adivinación: estos conjuros no afectan directamente a las criaturas y
+por eso no están sujetos a la RC, aunque lo que revelen de una criatura
+pueda ser muy dañino. j
+Encantamiento: puesto que los conjuros de encantamiento afectan a
+¿las mentes de las criaturas, están sujetos a la RC por regla general.
+Eyocación: si un conjuro de evocación le inflige daño a una criatura, tiene
+un efecto directo, Si el conjuro daña cualquier otra cosa, tiene un efecto indi-

@@ -1,0 +1,75 @@
+0 Pisada sin rastro (Ex): este druida no sde leja huella alguna en entornos na-
+¿turales y es imposible rastrearlo.
+Resistir la atracción de la naturaleza (Ex): este druida ga gana un 1 bonificador
+de +4 en los TS contra las aptitudes sortílegas de las fatas.
+Sentido de la naturaleza (Ex): este druida gana un bonificador de +2 en]
+¿las pruebas de Saber (naturaleza) y Supervivencia (los bonificadores es- |
+tán incluidos en las puntuaciones que se han dado). +
+Vínculo con el compañero (Ex): este druida puede manejar a su compa-|
+ñero animal como acción gratuita, o forzarlo como acción de movimien- 4
+¡1o.con un bonificador de +4 en las pruebas de empatía salvaje y Trato con, Lp
+animales realizadas con dicho animal,
+Zancada forestal (Ex): este druida « es capaz de moverse entre espinos, zarzas,
+nas de maleza y terreno similar a velocidad normal y sin daño o impedimento alguno. No obstante, los espinos, zarzas y zonas de maleza manipuladas
+mágicamente para obstaculizar el movimiento, siguen afectando al druida.
+Aguantar la respiración (Ex): los hombres lagarto pueden aguantar la res-
+¡piración durante 60 asaltos, antes de sufrir riesgo de ahogarse.
+ABLA 4-16: PN] EXPLORADOR
+Nivel pg CA Cuerpo a cuerpo! A distancia? F/R/V F
+'Si el estilo de lucha del explorador es de dos armas, como acción de ataque comp
+concede un ataque adicional con dicha arma, con la puntuación de ataque más al
+si opta por utilizarla, podrá realizar dos ataques adicionales con la segunda arma:
+aplicándose un penalizador de 2 en todos los ataques). A partir de 112 nivel, utili:
+puntuación de ataque más alta, otro con un penalizador de =5, y un último con ur
+¿Si el estilo de lucha del explorador es de tiro con arco, como acción de ataque
+ataque más alta, pero ese asalto todos los ataques tendrán un penalizador de
+mismo ataque (y puede disparar una vez más por cada 5 puntos de ataque ba
+A, que empeorará en —2 por cada flecha adicional más allá de la segunda. :
+Conjuros de druida preparados (5/4/3/2; salvación CD 13 + nivel del con- |
+juro): 0: detectar magia, detectar veneno, luz, orientación divina, purificar comi- |
+da y bebida; 1;: colmillo mágico (2), enmarañar, niebla de obscurecimiento; 2: filo flamígero, piel robliza, resistir energía; 3.: llamar al relámpago, protección
+¿contra la energía.
+L_. Pertenencias: escudo pesado de madera, cimitarra de gran calidad, hon-
+¿da de gran calidad, 10 proyectiles, 2 rollos de pergamino de curar heridas
+moderadas, 2 rollos de pergamino de neutralizar veneno, 2 rollos de pergamino de hablar con las plantas, filacteria de fidelidad, fetiche de plumas de Qua- |
+¿Al (tres), varita de curar heridas leves.
+PNJ EXPLORADOR
+Puntuaciones de característica iniciales: Fue 14, Des 15, Con 13,
+Puntuaciones de característica incrementadas: 4;, Des 16;8;, Des]
+ts. habilidad/Dotes Conjuros por día Equipo
+24/1 + Rastrear  — cuero tachonado, cuerpo a cuerpo normal, a
+distancia dgc, 550 po
+30/1 — cuero tachonado dgc, cuerpo a cuerpo dec, a
+distancia dgc, 1.200 po
+36/2 + Aguante — como en 2; nivel, excepto 1.700 po
+42/2 1 cuero tachonado +1, cuerpo a cuerpo dgc, a
+distancia dgc, 1,500 po
+54/3 2 cuero tachonado +1, cuerpo a cuerpo +1, a
+distancia dgc, 2.800 po
+60/3 2 cuero tachonado +1, cuerpo a cuerpo +1, a
+distancia +1, 1.400 po
+78/4 2/1 cuero tachonado +1, cuerpo a cuerpo +1,a
+distancia +1, guantes de destreza +2, 6,200 po
+34/4 2/1 cuero tachonado +2, cuerpo a cuerpo +1, a
+distancia +1, guantes +2, 8.200 po
+96/5 2/1 cuero tachonado +2, amuleto de armadura natural
++1, anillo de protección +1, cuerpo a cuerpo +1, a
+distancia +2, guantes +2, 12.000 po
+102/5 3/2/11 cuero tachonado +2, amuleto +1, anillo +1, cuerpo
+a cuerpo +2, a distancia +2, guantes +2, presea de
+108/6 3/2/1/1.  comoen 14? nivel, excepto cuero tachonado
+114/6 3BN/N cuero tachonado +3, amuleto +1, anillo +1, cuerpo |
+a cuerpo +2, a distancia +2, cinturón de fuerza de
+gigante +4, guantes +2, presea +2, 19.000 po
+126/7_ 4/3/2/1. cuero tachonado +4, amuleto +1, anillo +1, cuerpo
+a cuerpo +3, a distancia +3, cinturón +4, guantes
+138/7 4/43/3 cuero tachonado +4, amuleto +1, anillo +1, cuerpo
+a.cuerpo +4, a distancia +4, cinturón +4, guantes
+leto puede utilizar una segunda arma ligera de cuerpo a cuerpo al combatir. Esto le
+a, pero ese asalto todos los ataques tendrán un penalizador de -2, De 6 a 11. nivel,
+uno con la puntuación de ataque más alta y otro con un penalizador de -5 (sigue
+ar una segunda arma le permite realizar tres ataques adicionales con ella: uno con la
+; penalizador de —10 (sigue aplicándose un penalizador de -2 en todos los ataques),
+completo, puede realizar un ataque adicional a distancia con la puntuación de
+-2. De 62 a 112 nivel, el explorador puede disparar una flecha adicional en el
+se por encima de +6). Todos los ataques de ese asalto tendrán un penalizador de

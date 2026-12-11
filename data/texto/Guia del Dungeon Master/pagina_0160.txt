@@ -1,0 +1,106 @@
+zos del plano Material que fueran a la deriva: pedazos.de un bosque, prados, castillos en ruinas y pequeñas islas. A pesar del entorno inhóspito de
+este po los githzerai y los slaad lo consideran su hogar...
+El Limbo no tiene capas, o si las tiene se fusionan y se dividen de for
+ma continua de manera que cada una, comparada con las demás, es igual,
+mente tan caótica que incluso. los sabios se verían en apuros si tuvieran.) +
+¡que distinguir unas de las otras. +
+F El Limbo tiene los siguientes rasgos... iS:
+|+ Gravedad direccional subjetiva. +
+¡+ Altamente mórfico: el Limbo es un lugar que cambia continuamente y
+¡es muy difícil que un lugar se mantenga estable mucho tiempo. Un área |
+¡del Limbo en concreto puede reaccionar ante la magia, el pensamiento
+consciente o la fuerza de voluntad a no.ser que se estabilice mágicamente. Para obtener más información lee más adelante el apartado
+“Limbo en estado puro! en Terreno del Limbo) a continuación.
++ Predominio esporádico de un elemento: en el Limbo no hay ningún
+¿- elemento que predomine constantemente. Cada elemento (tierra, agua,
+¡ aire o fuego) predomina de vez en cuando, de manera que cualquier nd
+|—naes un hervidero caótico y peligroso de elementos. El predominio de |
+¡Jos elementos puede cambiar sin previo aviso. -+
+* Alineamiento fuertemente caótico: las criaturas que no sean caóticas su- |
+fren un 2 en todas las pruebas basadas en Sabiduría, Carisma e Inteligencia. Sin embargo el rasgo de alineamiento caótico desaparece dentro de los
+muros de los monasterios githzerai (aunque no dentro de sus ciudades).
++ Magia salvaje: en el Limbo, los conjuros y las aptitudes sortílegas funcionarán de forma normal cerca de estructuras permanentes o en paisajes es-
+| nabilizados de forma permanente. Sin embargo, cualquier conjuro que se
+| —haga en un área incontrolada del Limbo o. enun área controlada de forma
+| temporal tiene una posibilidad de salirmal. El lanzador de conjuros debe
+| — superar una prueba de nivel (1d20 + nivel de conjurador) contra una CD
+| de 20+nivel de conjuro que se intenta usar. Si se falla la prueba, se deberá
+| tirar en la tabla de la pág. 150 para determinar el efecto.exacto.
+_Encuentros aleatorios: alterna entre la tabla de encuentros beatíficos y la
+lde encuentros abismales (pág. 167) para encuentros aleatorios en el Limbo.
+Terreno del limbo
+En el Limbo hay dos tipos de terreno. La mayor parte del plano. es Limbo.
+en estado puro, pero de vez en cuando hay islas de terreno más estable, .
+generalmente tierra, aunque aveces es. otro material. az ——+
+Limbo en estado puro: para dibujar un mapa de encuentro en el Lim- |
+bo en estado puro, esparce áreas irregulares de fuego, agua, y vientos fuer-¿
+tes por todo el tablero. Como regla general, haz que cada área ocupe un cua- |
+dro de unos 40' y pon huecos de 15' entre las áreas; aunque, como este es el
+plano del caos total, puedes cambiar completamente esta regla general.
+Más.o menos una cuarta parte de las áreas tienen predominio de fuego
+(infligen 3d10 puntos de daño cada asalto y exponen.alos personajes al fuego), una cuarta parte tienen predominio de agua (básicamente burbujas flo-
+¡tantes de agua), otra cuarta parte son tornados con predominio de aire (como se describe en el Capítulo 3) y el resto noes más que tierra.
+¡Cada asalto, en el momento de iniciativa. 0, las áreas de Limbo en estado
+¡puro cambian. Por cadaárea, tira 1d8. Esto determina la dirección hacia la que
+se moverá un área determinada; un 1 significa que se dirige hacia la parte superior del mapa, y. desde el 2 al 8 son incrementos de 45% en el sentido de las
+agujas del reloj, Después mueve todo el área 1d4 casillas en esa dirección.
+Si dos áreas con dominio de fuego y. agua se superponen después del
+cambio, se cancelan entre sí en el área donde se solapan, cambiando la
+forma de ambas áreas y dejando el área de intersección fuera de ellas.
+Otro tipo de solapamientos (fuego y tierra, por ejemplo).hacen que el
+área de intersección tenga todos los efectos de ambos elementos.
++ Áreas estables: la mayoría de los habitantes vivos del Limbo se quedan en
+¡las áreas estables a salvo de los elementos cambiantes del plano, Amenudo es .
+áreas estables. son pedazos de tierra y piedra de hasta una milla de largo, A
+veces aparece un lago de agua estable, o una inmensa tormenta de fuego. .
+Ejemplo de] lugar e en el Limbo: el monasterio de Zerth'Ad'lun .
+Uno de los muchos monasterios que hay en el plano es el de ZertH'Adlun
+donde imparte sus enseñanzas el sensei Belthomias: un monje de 162 ni,
+vel. Belthomais enseña unas artes marciales especializadas (igual que muchos monasterios) y los alumnos que abrazan sus enseñanzas sufren el |
+nombre de cenobitas zerth. Todos los que practican el zerthi (las. ense- |
+ñanzas de Zerth” en la lengua githzerai) afirman poder atisbar un instan-
+¿te en el futuro, lo que les ayuda en su pericia marcial.
+¡Desde el exterior, el monasterio parece un conjunto disperso de espirales
+¡de piedras y torres, alrededor de una esfera de un cuarto de milla de diámetro. El templo usa todo. el potencial de la gravedad subjetiva del Limbo, En su
+interior hay una gran cantidad de escaleras serpenteantes que conectan los ,
+¿suelos con las paredes. o los techos. Para todos los que. no quieren reajustar su.,
+propia orientación subjetiva, todas las superficies cuentan como suelo. |
+Unas salas muy grandes sirven para el entrenamiento en artes marciales, y
+por otro lado hay un centenar de pequeñas habitaciones, débilmente iluminadas por velas, que proporcionan la tranquilidad adecuada para la meditación
+individual. El horario de un monje Zerth'Adlun es estricto y duro, pero las re- |
+compensas del espíritu se consideran como una compensación suficiente.
+1 Hacer un mapa del monasterio, aunque sólo sea lo mínimo para llevar a ca-
+¿boun encuentro, esalgo difícil ya que el mejor marco de referencia parece cam-
+Ibiar de casilla en casilla. Simplemente tira tantos elementos de dungeon como,
+¿puedas, asegurándote de girar algunos y poner otros boca arriba. Si los personajes luchan contra los monjes del monasterio, haz que éstos salten por el techo y la pared, usando la gravedad subjetiva para enderezarse cuando aterricen. ,
+El monasterio acoge a los visitantes y puede mantenerlos durante una semana en una residencia para invitados. Aquellos que no sean githzerai y. que
+estén interesados en el estudio en el monasterio podrán hacerlo (a Belthomias le impresiona cualquier no githzerai que logre sobrevivir en el Limbo
+el tiempo necesario para encontrar el monasterio). El suplicante deberá pa- |
+¡sar algunos meses aprendiendo lo básico y acatando los horarios de los ce- ,
+nobitas. A continuación Belthomias impondrá tres pruebas consecutivas, ..
+una de las cuales implica luchar contra slaad, otra se trata de controlar el.
+Limbo, y la tercera esun misión en el plano Material (a menudo en las gua- ;
+ridas subterráneas de los azotamentes).
+LAS PROFUNDIDADES AZOTADAS
+POR EL VIENTO DEL PANDEMONIUM _
+El Pandemónium es una gran masa de materia perforada por un sinnúmero de túneles excavados por los vientos aullantes del plano..Es un lugar azotado por el viento, ruidoso y oscuro, en el que no hay ninguna
+fuente de luz natural. El viento apaga con rapidez cualquier fuego normal
+y las luces que duran lo suficiente atraen la atención de todos quienes
+han perdido la razón por culpa de los aullidos constantes del viento.
+Cada palabra, grito o aullido lo atrapa el viento y lo lanza a través de todas las capas del plano. Para poder entablar una conversación hay que chillar y aun así, más allá de una distancia de 10, el viento se lleva las palabras.
+El rancio viento del Pandemónium es frío y roba el calor de los viajeros que no vayan convenientemente protegidos. Un vendaval sin fin azota a cada habitante del plano llenándole los ojos de tierra y suciedad, apagando las antorchas y llevándose los. objetos sueltos. En algunos puntos
+el viento sopla tan fuerte que puede elevar a las criaturas por los aires y
+transportarlas durante millas antes de lanzar sus cuerpos (convertidos en
+carne macerada y sin yida) por algún acantilado oscuro y desconocido.
+En los pocos lugares donde se puede obtener refugio, el viento se abate hasta convertirse en una brisa que trae consigo los ecos perturbadores
+de las partes más lejanas del plano. En estos refugios, el viento está demasiado distorsionado como para que su sonido sea un tormento,
+El Pandemónium tiene cuatro capas: Pandesmos, Cocytus, Phlegethon, y
+Agathion. Pandesmos, la capa superior, tiene grandes cavernas y pasadizos...
+mientras que Cocytus y Phlegethon tienen cavernas cada vez más pequeñas y
+accidentadas. Agathion sólo tiene cavernas aisladas, sin EATIIAS |
+El Pandemónium tiene los siguientes rasgos.
+¡+ Gravedad direccional objetiva: en los túneles cavernosos AE |
+nium la gravedad se orienta hacia la pared más cercana a la criatura de tal /
+manera que no existen los conceptos de suelo, pared y. techo (cualquier
+> superficie. es el suelo si estás lo suficientemente cerca de ella). Algunos
+| túneles raros cancelan completamente la gravedad, de manera que el viade jero puede. salir disparado a una velocidad increíble. La capa de Phlegethon es una excepción ya que tiene el rasgo de gravedad normal.

@@ -1,0 +1,121 @@
+TABLA ¿2 HABILIDADES
+Habiidad Elbe Brdl Cir Ded Exp
+Abcir cerraduras te tc te te te
+Arte £ E E E £
+Jnsrpuar intenciones te E te le te
+¿is bar te te L E E
+Blacar tc te te te E
+Coricemtración te É £ E E
+Conocimiento de conjuros te E E E te
+Descitrarescrtura te € te tc tc
+¡Diplomacia te E E E te
+Disfrararze - Le E Ec E te
+Engañur te E te te te
+Equilibrio tc £ te He te
+Eicapeemo te E to te te
+Excondersa te £ te te É
+Escuchar E € te E E
+Fatificar tc te te tc tc
+Hablar un idicrma te E te te 1c
+Interpretar le E te tc te
+Intirridar £ te te tc te
+Inutilizar mecanismo: tc he te te te
+Jlego de manos le E tE te tc
+Montar E be te E E
+Moverse-ciglosámernte te E te te E
+¡iadlkr— £ E te E £
+¡Dicia te E E E E
+[Pisussdas te E te te te
+¡Reurir información tc E to te to
+Saber farcano] to E E te tc
+Saber Jarguitectura te E te te te
+cingenierla)
+Saber [dungeons) le É be 1 £
+Saber [gcografa) te E te te É
+Saber historia) te E L lc be
+Saber local) te E te te KE
+Saber [los Planos] te £ E tc Le
+Saber (naturaleza) te £ te £ E
+Saber nobleza y reabeza) tc £ tc te te
+saber [religión te E la te te
+Saltar L £ Le te É£
+Sanar te te É E E
+Superiivencia E te te E £
+Tasación E E te +e te:
+Trato con anionales ¡a te te E E
+Trepar E E te He E
+Usar objeto mágico tc E te te de
+Liso de cuerdos tc te to te Cc
+Encaso de haberlo, se aplicará tu penalizador de armaduras las pruebas
+¿Aestas pruebas se aplica el doble del penalizador de armadura normal,
+PRUEBAS DE HABILIDAD
+Las pruebas de habilidad tienen en cuenta el entrenamiento del persona
+le [su rango de habilidad), sutalerico natural (54 modificador de caracte.
+sstica) y su suerte (la tirada dedado). También puedes influir lá capaci
+did de su ns para levar a cabo ciertas acciones (bonificador ractal) e la
+aomaidura que leve puesta penalizados de armadura) entre óleos 0055
+¿por ejemplo, un personaje que poseyerala dote Solrura con una babiliidad obrendria combién un bonificador +3.en todas les pruebas relaciona:
+dscon ella consulta la pág. 10%.
+Bara realizar una prueba, lenza 1d20 y añade al resulrado cu cados
+¿dorparada hebilidad en cuestión. Tu modificador de habilidad incluir el |
+[mogo que poseas en ella, el modificador de su coracreristica cloye y. otros |
+modificadores posibles, incluyendo los bonificadores raciales y los pena-1
+liadores de armadura. Cuanto mayorsea el resultado, mejor para el pro
+Caract,
+Cue Her Mag Mnj. Pld Pic Noentrenada — clave
+te te te te te E Ho Des
+E E E E Cc E 5 Int
+Ec te te E E E sl Sab
+Ec te te E tc E si Sub
+te te te te te E si Int
+Le £ E E E te 5 Con
+he E E Ec hc te No Int
+tc he E Ec tc £ Na Int
+he le te E E É 5 ¡Car
+ho te hc te te E 5l Car
+te É DE le Le pus | Car
+tc te tc É pi £ 5 Des
+te te e E te E 5 Des
+tc bc te E be E 5 Des
+te te te E he E E] Sab
+tc be be te te E Sl Ine
+le te te te te te Na Ning.
+te Le te E te É 5 Car
+E be be te te É 5 Car
+te be te te be E No Emi
+te te te te te La Ko Des!
+E te e te £ te Si Des
+to te tr € be E si Des!
+E tr tc a te E si Eje?
+te te te E te E No Des
+te te te te te E El] Car
+te £ L £ te te No Int
+tc te E te te te No Let
+te be E tc tc te No Int
+te ta E te te te Ko Int
+te te € te 103 te No Int
+tE EE E te te E Mo Int
+tc te (3 te le te Na Im
+tre le E le te te Na Int
+le Li £ k E ke No Ir
+te he E te E he No lr
+te he te te c te 51 Sab
+bc * 1 te ic te 5 Sab
+te te we te tc E El] Int
+E te te te £ he Ma Car
+€ te te £ te E 5l Fiel
+te te te lc te E No Car.
+te te te le to E | Des
+sonaje, Al contrario de lo que sucede con las tiradas de 4taque y tiros de
+salvación, aquí un 20 natural en la ticida no implica un éxito automático,
+y und natural tampoco es un fallo directo
+Clase de.dificultad |
+Algunos prucbas se efectúsn contra una Clase de dificultad (CD). La CD)
+esel número, decidido porel DM (guiado por la deseripción de las habi]
+lidades) que debes ¡gualar con tu prueba de habilidad para tener éxito.
+Por ejemplo, escalera muralla exterior de una tone en ruinas podela te)
+¿ner tna CD 15; si quisieras subir por.ella, tendrías que obtener 15:04)
+Lesccu prueba de Trepar Las pruebas de Treparserealizan lanzando 1020
+más los rangos quese posea en Teepar ¿si los hay), más el modificador de
+VEnetza, másotros posibles modificadores. La tabla 4 ejemplos de Cin
+ses de dificultad muestra algunas CD para pruebas de hubilidad

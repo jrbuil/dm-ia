@@ -1,0 +1,109 @@
+(todos los blancos en una zona de 10'10”); Buscar (CD 14); Inutilizar mecanismo (CD 16). Precio de mercado: 15.000 po.
+Trampa de descarga flamígera: VD 6; dispositivo mágico; disparador de
+proximidad (detectar magia); rearme automático; efecto de conjuro (descarga
+flamígera, clérigo de 9: nivel, TS Reflejos [CD 17] mitad de daño, 9d6 fuego);.
+Buscar (CD 30); Inutilizar mecanismo (CD 30). Coste: 22.750 po, 1.820 PX.)
+¡- Trampa de flecha de draco: VD 6; mecánica; disparador de proximi-|
+d; rearme manual; Atq +14 a distancia (1d8 más veneno, flecha); veneno |
+l(veneno de draco, TS Fortaleza [CD 17] resiste, 2d6 Con/2d6 Con); Buscar |
+¡(CD 20); Inutilizar mecanismo (CD 16), Precio. de mercado: 17.400 pzas B!
+| Trampa de foso con estacas (100' de profundidad): VD 6; mecánica; |
+¡disparador de localización; rearme manual; TS Reflejos (CD 20) evita; 100'
+de profundidad (10d6, caída); estacas de foso (Atq +10 cuerpo a cuerpo, 1d4
+estacas por blanco para 1d4+5 cada una); Buscar (CD 20); Inutilizar mecanismo (CD 20). Precio. de mercado: 6.000 po.
+Trampa de foso de boca ancha: VD 6; mecánica; disparador de locali-
+¿zación; rearme manual; TS Reflejos (CD 25) evita; 40' de profundidad (4d6,
+¡caida); blancos múltiples (todos los blancos en una zona de 10X10'); Buscar
+(CD 26); Inutilizar mecanismo (CD 25). Precio de mercado: 28.200 po.
+¡Trampa de rayo relampagueante: VD 6; dispositivo mágico; disparador de j
+proximidad (alarma); rearme automático; efecto de conjuro (rayo relampague- |.
+ante, mago de 10* nivel, TS Reflejos [CD 14] mitad de daño, 10d por electricidad); Buscar (CD 28); Inurilizar mecanismo (CD 28). Coste: 15.000 po, 1.200 PX.
+Trampas de VD 7
+,- Cerradura cubierta con bilis de dragón; VD 7; mecánica; disparador
+¡de contacto (unido); sin rearme; veneno (bilis de dragón, TS Fortaleza [CD
+26] resiste, 3d6 Fue/0); Buscar (CD 27); Inutilizar mecanismo (CD 16). Precio de mercado: 11.300 po. a
+¡Descarga de dardos de sangreverde: VD 7; mecánica; disparador de lo-
+¡calización; rearme manual; Atq +18 a distancia (1d4+1 más veneno, dardo);
+¡veneno (aceite de sangreverde, TS Fortaleza [CD 13] resiste, 1 Con/1d2
+Con); blancos múltiples (1d8 dardos por blanco enunazona de 1010”); Buslar (CD 25); Inutilizar mecanismo (CD 25). Precio de mercado: 33.000 po.
+¡Habitación llena de agua: VD 7; mecánica; disparador de localización;
+rearme manual; blancos múltiples (todos los blancos en una habitación de |
+10x10); inevitable; activación retardada (3 asaltos); agua; Buscar (CD 20);
+Inutilizar mecanismo (CD 25). Precio.de mercado: 21.000 po. E!
+Trampa de barrera de cuchillas: VD 7; dispositivo mágico; disparado:
+proximidad (alarma); rearme automático; efecto conjuro (barrera de Pr
+clérigo de 11” nivel, TS Reflejos [CD 19] mitad de daño, 11d cortante); Bus- |
+car(CD 31); Inutilizar mecanismo (CD 31). Coste: 33.000 po, 2.640 PX.
+Trampa de bruma ácida: VD 7; dispositivo mágico; disparador de proximidad (alarma); rearme automático; efecto de conjuro (bruma ácida, mago
+de 11? nivel, 2d6/asalto por ácido durante 11 asaltos); Buscar (CD 31); Inu-
+Trampa de convocar monstruo VI: VD 7; dispositivo mágico; disparador de pro-
+¡ximidad (alarma); sin rearme; efecto de conjuro (convocar monstruo VI, mago de
+-.M1nivel); Buscar (CD 31) Inutilizar mecanismo (CD 31). Coste: 3.300 po, 264 PX.
+¡Trampa de efluvios somarreros: VD 7; mecánica; disparador de localiza-
+¡ción; rearme por reparación; gas; blancos múltiples (todos los blancos en un habitación de 1010) inevitable; activación retardada (3 asaltos); veneno (efluvios
+somarreros, TS Fortaleza [CD 18] resiste, 1 Con [consunción permanente]/3d6
+Con) Buscar(CD 21); Inutilizar mecanismo (CD 21). Precio de mercado: 17.500 po.
+Trampa de foso muy oculto: VD 7; mecánica; disparador de localización; rearme por reparación; TS Reflejos (CD 25) evita; 70' de profundidad (7d6, caída);
+blancos múltiples (el primer blanco en cada una de dos casillas de S adyacentes
+h Buscar (CD 27); Inurilizar mecanismo (CD 18). Precio de mercado: 24.500 po.
+Trampa de relámpago zigzagueante: VD 7; dispositivo mágico; disparador
+¿de proximidad (alarma); rearme automático; efecto de conjuro (relámpago
+ugzagueante, mago de 11; nivel, TS Reflejos [CD 19] mitad de daño, 11d6 .
+[porelectricidad al blanco máscercanoal centro de la zona disparadora más |
+5d6 por electricidad a cada uno de hasta 11 blancos secundarios); Buscar |
+Trampa de tentáculos negros de Evard: VD 7; dispositivo mágico; disparador de |
+proximidad (alarma); sin rearme; efecto de conjuro (tentáculos negros de Evard, ma-|
+gode7'nivel, 1d4+7 tentáculos, Atq +7 cuerpo a cuerpo [1d6+4, tentáculo)); blan: |
+cos múltiples (hasta seis tentáculos por blanco en cada una de dos casillas de S'adyacentes); Buscar (CD 29); Inutilizar mecanismo (CD 29). Coste: 1.400 po, 112 PX. |
+Trampas de VD 8 |
++ Muro con guadañas con hoja mortal: VD 8; mecánica; disparador de
+¿contacto; rearme manual; Atq +16 cuerpo a cuerpo (2d4+8 más veneno, gua-
+¡daña); veneno (hoja mortal, TS Fortaleza [CD 20] resiste, 1d6 Con/2dé6 Con);
+Buscar (CD 24); Inutilizar mecanismo (CD 19), Precio de mercado: 31.400 po.
+Trampa de destrucción: VD 8; dispositivo mágico; disparador de contac-
+¡to (alarma); rearme automático; efecto de conjuro (destrucción, clérigo 132,
+nivel, TS Fortaleza [CD 20] para 10d6 de daño); Buscar (CD 32); Inutilizar |
+Trampa de flecha ácida de Melf. VD 8; dispositivo mágico; disparador visual (visión verdadera); rearme automático; trampas múltiples (dos trampas de flecha ácida de Melfsimultáneas); Atq +9 de toque a distancia y Atq +9 de toque a distancia; |
+efecto de conjuro (flecha ácida de Melf, mago 18* nivel, 2d4 daño porácido duran-
+¿te 7 asaltos); Buscar (CD 27); Inutilizar mecanismo (CD 27). Coste: 83.500 po,
+¿—Nota: esta trampa son en realidad dos trampas de flecha ácida de Melfde VD |
+46 que disparan simultáneamente, utilizando el mismo disparador y rearme,
+Trampa de foso muy oculto: VD 8; mecánica; disparador de localización; rearme por reparación; TS Reflejos (CD-20) evita; 100' de profundidad .
+(Lod6, caída); Buscar (CD 27); Inutilizar mecanismo (CD 18). Precio de merca-
+Trampa de invertir gravedad; VD 8; dispositivo mágico; disparador de
+proximidad (alarma, zona de 10”); rearme automático; efecto de conjuro
+(invertir gravedad, mago 13. nivel, TS Reflejos [CD 20] evita el daño, 6dé ca-:
+lída [por golpear el techo de una habitación de 60' de altura] y 6d6 caída |
+[por caer 60' hasta el suelo cuando el conjuro termina]); Buscar (CD 32); ]
+Inutilizar mecanismo (CD 32), Coste: 45.500 po, 3.640 PX. —A E
+Trampa de palabra del caos: VD 8; dispositivo mágico; disparador de;
+proximidad (detectay.la ley); rearme automático; efecto de conjuro (palabra |
+del caos, clérigo 13; nivel); Buscar (CD 32); Inutilizar mecanismo (CD 32)...
+Trampa de palabra de poder aturdidor. VD 8; dispositivo mágico; disparador de
+contacto; sin rearme; efecto de conjuro (palabra de poder atundidor, mago 13. nivel); Buscar (CD 32); Inutilizar mecanismo (CD 32). Coste: 4,550 po, 364 PX.
+Trampa de rociada prismática: VD 8; dispositivo mágico; disparador de proximidad (alarma); rearme automático; efecto de conjuro (rociada prismática, mago 13-nivel, TS Reflejos, Fortaleza o Voluntad [CD 20] dependiendo del efecto);
+Buscar (CD 32); Inutilizar mecanismo (CD 32). Coste: 45.500 po, 3.640 PX,
+Trampa de terremoto: VD 8; dispositivo mágico; disparador de proximidad
+(alarma); rearme automático; efecto de conjuro (terremoto, clérigo 13? nivel, TS
+Reflejos [CD 15.020, dependiendo del terreno), radio 65 Buscar (CD 32);
+Inutilizar mecanismo (CD 32). Coste: 45,500 po, 3.640 PX.
+Trampa de vapor de bruma de la demencia: VD 8; mecánica; disparador
+de localización; rearme por reparación; gas; inevitable; activación retardada (1
+asaltos); veneno (bruma de la demencia, TS Fortaleza [CD 15] resiste, 1d4
+Sab/2d6 Sab); blancos múltiples (todos los blancos en un habitación de 10x1 0
+Buscar (CD 25); Inutilizar mecanismo (CD 20). Precio de mercado: 23.900 po.
+Trampas de VD9 A
+Techo aplastante: VD 9; mecánico; disparador de localización; rearme por
+reparación; el techo desciende (12d6, aplastamiento; blancos múltiples (todos los
+blancos en una habitación de 1010); inevitable; activación retardada (12 asalto);
+Buscar (CD 20); Inutilizar mecanismo (CD 16). Precio de mercado: 12.600 po.
+Tirador untado con veneno de contacto: VD 9; mecánico; dispara- |
+dor de contacto (unido); rearme manual; veneno (extracto de loto negro, |
+TS Fortaleza [CD 20] resiste, 3d6 Con/3d6 Con); Buscar (CD 18); Inutilizar |
+mecanismo (CD 26). Precio de mercado: 21.600 po.
++ Trampa de foso de boca ancha: VD 9; mecánica; disparador de localiza- |
+ción; rearme manual; TS Reflejos (CD 25) evita; 100 de profundidad (1ods,./
+¿caída); blancos múltiples (todos los blancos en una zona de 10X10'); Buscar |
+¿(CD 25); Inutilizar mecanismo (CD 25). Precio de mercado: 40.500 po.
+¡ Trampa de foso de boca ancha con estacas envenenadas: VD 9; me-
+¿cánica; disparador de localización; rearme manual; desactivación por cerradura oculta (Buscar [CD 25], Abrir cerradura [CD 30]); TS Reflejos (CD

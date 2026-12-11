@@ -1,0 +1,107 @@
+para una lista de conjuros de nueva factura ayada a equilibrada (especialmente un guión que tenga puntos fuertes y débiles a la vez). La nueva lista podría
+ser fuerte en conjuros ofensivos pero carente de magia defensiva, o buena en
+magia de curación y adivinación pero sin conjuros de alteración y basados en
+el movimiento. Lanzadores con acceso a conjuros tomados de clases diferen-..
+tes deberían, generalmente, tener menos conjuros disponibles que A
+¡de las clases originales. La versatilidad tiene un precio.
+¡Las clases para las que lanzar conjuros es secundario (como el «tal
+¡paladín y bardo) ofrecen inclusive una mayor oportunidad de manipulación, 4.
+¡ya quesus listas.son más pequeñas y. se. cambian más fácilmente. Cambios súe ,.
+¡bitos, como un paladín de una deidad con todos los conjuros de curación, o |
+¡un. explorador maestro de las bestias con sólo conjuros relacionados con la
+fauna, son fáciles de crear. Los cambios radicales son también posibles, como
+el del bardo religioso (el chantre), cuyos conjuros están tomados de las listas
+de clérigo. 5
+Ejemplo de nueva lista de conjuros: la bruja
+¡Acontinuación te ofrecemos una nueva lista de conjuros que pertenece al.
+¿una clase lanzadora de conjuros variante: la bruja (o brujo, si se trata de un.
+¡yarón). Una figura habitual de la literatura fantástica y de los cuentos de ha- 1.
+das, este personaje trata con varios tipos de magia: ilusiones menores, con- |.
+juros relacionados con la salud y la vida, magia basada en la naturaleza, adivinaciones sencillas y conjuros que alteran la apariencia de las cosas; pero
+sobresale sólo en unos pocos. Su lista es algo limitada, pero incluye conjuros
+de mago, clérigo y druida. Lanza conjuros igual que un hechicero y utiliza su
+¿misma tabla de conjuros diarios (consulta el Manual del jugador), además, sus
+¡conjuros también se basan en el Carisma. Al diseñar la lista de conjuros de
+¡la bruja, se han tenido en mente las siguientes consideraciones:
+| Conjuros de curar: sólo los más débiles, además. no tiene la aptitud del
+¡clérigo de lanzar espontáneamente conjuros de curar. La bruja no está:
+¡bendecida con la plétora de conjuros de curación del clérigo (o del drui-
+¡da), pero puede ofrecer una pequeña ayuda a aquellos que tienen su favor.
+_Musiones: sólo en los niveles intermedios. La bruja puede engañar a
+¡sus enemigos, pero no con la misma habilidad que un mago.
+Adivinaciones: solamente las propiamente dichas, como clariaudiencia/clarividencia o escudriñamiento y aún así, no todas. ;
+Hechizos: numerosos. Uno de los puntos fuertes de esteripo de lanzador. L
+Cambios de forma: otra de las piedras angulares de la bruja. Desde al-/
+terar el propio aspecto. a cambiar de forma, tiene la mayoría de conj; aL
+cionados con cambiar su forma (o la de los demás). 2...
+Naturaleza: desde hablar.con animalesa controlar el clima, la brujas es eL
+pertas en este tipo de magia, y.no por otra razón que la de que, por regla!
+general, vive apartada en parajes naturales.
+Nada de conjuros espectaculares: cualquier cosa similar a nyos relampagueantes, muros de fuego, o las manos de Bigby no cuadra con esta clase. Este arquetipo no sugiere conjuros de ataque o.sortilegios que creen enormes constructos mágicos, o cosas muy espectaculares, No conyoca monstruos, ni coloca
+¿protecciones, ni se teleporta de un sitio a otro. La sya es una magia sutil.
+TRAS EL TELON: ¿POR QUE COMPLICARSE LA
+VIDA CON LAS CLASES DE PERSONAJE?
+Las clases de personaje estándar encajan en casi cualquier campaña. Son
+flexibles, y la selección de habilidades y dotes les permiten ser de verdad
+modificables. Muchos conceptos de un personaje están cubiertos usando las
+clases tal y como están diseñadas. La modificación de clases es principalmente una herramienta que puedes usar para perfilar cosas concretas y que
+éstas encajen mejor en tu campaña. No debería pasar a menudo, ya que rara
+vez es necesario.
+Los DMs que crean sus propios mundos pueden encontrar que las clases
+necesitan un enfoque para hacerlas propias de una campaña en particular, Si,
+en el desarrollo de tu propio mundo, diseñas una cultura estancada en un
+odio perpetuo a la magia, podrías alterar al guerrero para que fuera un aniquilador de infernales dándole una selección limitada de armas y de dotes que
+funcionen mejor contra los ajenos. El explorador podría llegar a ser un cazamagos, el clérigo sería un protector con acceso temprano a conjuros defen-
+Miscelánea: conjuros como viento susurrante, cubículo de Leomund, lan-,
+zar maldición (y algunos conjuros similares a éste) y unos pocos conjuros,
+de comunicación completan la lista.
+Lista de conjuros de la bruja
+| Nivel O: aturdir, curar heridas menores, detectar magia, detectar veneno, lla-
+¡marada, leer magia, luces danzantes, luz, marca arcana, remendar, resistencia,
+¡sonido fantasma, virtud, ——
+15 nivel: cambio de aspecto, causar miedo, comprensión idiomática, curar heri-,
+¿das leves, dormir, fatalidad, hablar con los animales, hechizar persona, hipnotismo,.,
+identificar, imagen silenciosa, orden imperiosa, soportar los elementos, ventriloquia...
+2: nivel: alterar el propio aspecto, calmar emociones, cautivar, ceguera /sordera, curar heridas moderadas, detectar pensamientos, espantar, imagen menor, invisibilidad, lentificar veneno, localizar objeto, viento susurrante, /
+35 nivel: círculo mágico contra el caos/la ley/el mal/el bien, clariaudencia/clari-!
+videncia, contagio, crear comida y bebida, cubículo de Leomund, disipar magia, don de
+¿ lenguas, imagen mayor, lanzar maldición, quitar ceguera/sordera, rabia, sugestión.
+| 42nivel: adivinación, creación menor, desesperación aplastante, discernir men-
+¿tivas, escudriñamiento, esperanza alentadora, hechizar monstruo, localizar criatu-.
+¿xa, miedo, neutralizar veneno, polimorfar, quitar maldición, sabandijas gigantes.
+S'nivel creación mayor, debilidad mental, espejismo arcano, mensaje onírico, ofuscar videncia, orden imperiosa mayor, pesadilla, polimorfar funesto, recado, .,
+similitud, transmigración.
+6* nivel: animarlos objetos, controlar el clima, conocimiento de leyendas, doble engañoso, encontrar la senda, escudriñamiento mayor, festín de los héroes, geas/empeño, imagen sombría, mirada penetrante, rechazo, sugestión en grupo,
+transformación de Tenser, visión verdadera. E
+7? nivel: dedo de la muerte, locura, marabunta, repeler. madera, roble guar-
+¿dián, viajar mediante plantas.
+8 nivel: antipatía,.atrapar el alma, discernir ubicación, exigencia, horrible |
+marchitamiento, polimorfar.cualquier cosa, simpatía. J
+9.2 nivel: cambiar de forma, lamento de la banshee, némesis inexorable...
+presciencia, refugio, terremoto,
+* Cuando consigue lanzar conjuros de 3 nivel, la bruja elige uno de los
+cuatro conjuros de círculo mágico de su lista. Independientemente del que escoja, no podrá lanzar un conjuro de un alineamiento opuesto al que posea.
+CREACIÓN DE NUEVAS CLASES
+Por supuesto, es posible crear clases completamente nuevas, o más bien,
+alterar las clases existentes tan drásticamente que sean irreconocibles.
+¿Por ejemplo, puedes hacer los siguientes ajustes al explorador.
++» Limitar su selección de armas para que se asemeje a la lista de competencias con armas del pícaro.
+» Cambiar su aptitud de enemigo predilecto para que sólo se aplique a
+muertos vivientes, y que los bonificadores mejoren en 2 cada cinco nivele_—
++  Otorgarle el ataque furtivo del pícaro y modificárselo para que sólo
+pueda emplearse contra muertos vivientes.
+sivos y al disipar magia; y todas las clases de P]s podrían estar imbuidas con
+la aptitud de usar un detectar magia una vez al día.
+Sin embargo, algunas veces llegarán jugadores que te digan que les gusta una
+clase concreta, pero que le quieren cambiar una única particularidad o dos. Michelle
+(una jugadora), quiere jugar con un explorador y no quiere tener más de un enemigo
+predilecto. Ella quiere interpretar un aniquilador de bestias y su personaje odia a los
+lobos terribles. También está interesada en la montura de guerra del paladín. Así que,
+como DM, puedes decidir que es aceptable ese intercambio entre las aptitudes del
+explorador y la de obtener la montura del paladín. De hecho, puedes pensar que el
+cambio no ha sido beneficioso y podrías por eso darle al P] de Michelle la aptitud de
+detectar el mal (después de todo, está cambiando una aptitud de 1." nivel, y otra
+que obtendrá posteriormente, por otra que no ganará hasta 5; nivel).
+Permitir jugar a un jugador con el personaje que desea es una meta loable,
+pero muchas veces no se puede lograr, ya que el jugador pide demasiado o
+lo que desea no encaja en tu campaña. No obstante, el esfuerzo de acomodar modificaciones razonables siempre merece la pena.

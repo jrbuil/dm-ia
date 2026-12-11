@@ -1,0 +1,110 @@
+ocupación. Por regla general, subsisten cazando y saqueando durante sus
+incursiones, quitando cuanto quieren a las criaturas más débiles que ellos.
+Todas estas criaturas hablan gigante. Aquellos con 10.0 más en su puntuación de Inteligencia también hablan común.
+COMBATE
+¿A los gigantes les gusta el combate cuerpo a cuerpo. Sus armas favoritas
+son enormes versiones de las armas a dos manos, y las blanden con una
+'habilidad impresionante. Poseen astucia suficiente como para debilitar a
+¡sus oponentes empleando ataques a distancia en primer lugar, siempre
+¿que sea posible. Sus armas arrojadizas favoritas son las rocas grandes.
+| Atraparrocas (Ex): todo gigante Grande, como mínimo, puede atrapar
+al vuelo rocas Pequeñas, Medianas o Grandes (u otros proyectiles similares). Una vez por asalto, un gigante que normalmente fuera a ser alcanzado
+por una roca puede realizar una salvación de Reflejos para atraparla como
+acción gratuita. La CD es 15 para una roca Pequeña, 20 para una Mediana y
+25 para una Grande (si el proyectil tuviera un bonificador mágico al ataque,
+¡la CD aumentaría en igual cantidad). El gigante debe estar preparado y ser
+[consciente del ataque para poder intentar atrapar la roca.
+Lanzamiento de rocas (Ex): los gigantes adultos son consumados
+lanzadores de rocas, y reciben un bonificador racial de +1 a las tiradas de
+ataque cuando las arrojan. Todo gigante de tamaño Grande, como mínimo,
+puede lanzar rocas que pesen entre 40 y 50 Ib. cada una (objetos Pequeños)
+hasta 5 incrementos de distancia. La longitud del incremento de distancia
+depende de la variedad de gigante. Un gigante Enorme puede lanzar rocas
+de entre 60 y 80 1b. (objetos Medianos).
+ILASOCIEDAD DE LOS GIGANTES
+¡A menudo, los gigantes solitarios son jóvenes adultos que salen por su cuenta.
+¡Las bandas suelen estar formadas por jóvenes adultos que colaboran para cazar,
+¡saquear o hacer ambas cosas. Por regla general, las partidas de gigantes están for-
+¡madas por familias numerosas. A-veces, una partida incluye a jóvenes adultos
+¡sin parentesco que el grupo ha adoptado como parejas, sirvientes o guardianes.
+Los clanes y tribus de gigantes son muy parecidos a las partidas, pero
+constan de más miembros, además de poseer contingentes de guardianes
+animales y servidores no gigantes. Las expediciones de caza y saqueo
+incluyen guardianes animales y pueden estar compuestas por colaboradores gigantes de alguna tribu cercana, o procedentes de varias partidas.
+Aproximadamente una tercera parte de los gigantes de una partida o tribu.
+son niños, aunque éstos pueden ser criaturas formidables por derecho propio.
+Cuando un grupo de gigantes incluya niños, lanza 1d% por cada uno para
+LAS BOLSAS DE LOS GIGANTES
+La mayoría de los gigantes llevan al hombro grandes sacos de cuero en los
+que guardan sus posesiones. Es muy común el mito de que las bolsas de los
+gigantes están llenas de oro (siempre un mínimo de 1.000 po, según dicen).
+En realidad, suelen contener unos cuantos objetos personales estropeados
+y malolientes, algunas rocas arrojadizas, unas raciones algo pasadas y unas
+cuantas baratijas. Sin embargo, a veces los gigantes llevan consigo tesoros
+mágicos demasiado pequeños como para poder utilizarlos personalmente, y
+muchos aventureros sacan buen provecho del saqueo de una de sus bolsas.
+La tabla siguiente muestra los objetos mundanos típicos; lanza 14% o elige
+de la lista. La cantidad exacta de objetos depende de la variedad de gigante
+(consulta cada descripción).
+1d% Objeto
+01-02 Bayas o fruta
+03-03 Cuenco y cuchara
+11-14 Hachuela
+15-16  Tizas o carboncillos (1d6) o tinta y plumas de escribir
+17-18  Trozo de queso
+19-20  Trozo de madera, afilado o tallado
+21-23 — Tazao jarra
+determinar su madurez; 01-25 = bebé (sin capacidad para combatir) 26-50 =
+juvenil (dos tamaños menor que un adulto, 8 DG menos, -S en sus puntuaciones
+de Fuerza y Constitución y 1 rango en cada habilidad poseída por un adulto)
+y 51-100 = adolescente (un tamaño menor que un adulto, + DG menos, 4 en
+las puntuaciones de Fuerza y Constitución y 2, 3 ó 4 rangos en cada habilidad
+poseída por un adulto). Los niños gigantes pueden lanzar rocas siempre y
+cuando cumplan con el tamaño mínimo (consulta anteriormente). Excepto en
+loindicado, los niños gigantes son iguales que los adultos de su misma variedad.
+GIGANTE DE LA ESCARCHA
+Este gigante se asemeja a un humano fornido y musculoso, con la piel blanca
+como la nieve, y cabello y ojos azul claro.
+Los gigantes de la escarcha son considerados, con razón, saqueadores que
+destruyen brutalmente y sin motivo.
+El cabello de estas criaturas es azul claro o amarillo sucio, con los ojos
+del mismo color. Visten pieles y pellejos, además de cualquier joya que
+posean. Los combatientes se ponen camisotes de mallas y cascos de metal
+decorados con cuernos y plumas.
+Un varón adulto tiene unos 15' de estatura y pesa en torno a 2.800 lb. Las
+mujeres son algo más bajas y delgadas, pero, por lo demás, son idénticas a los
+varones. Los gigantes de la escarcha pueden vivir hasta los 250 años.
+La bolsa de uno de ellos suele contener 1d4+1 rocas arrojadizas, 3d4
+objetos mundanos y la riqueza personal del gigante. Todo el contenido de
+estos sacos está viejo, gastado, sucio y maloliente, dificultando la identificación de cualquier objeto de valor.
+Combate
+Los gigantes de la escarcha suelen empezar el combate a distancia, lanzando rocas hasta que se quedan sin munición o el oponente se acerca,
+momento en que empiezan a blandir sus enormes hachas de batalla.
+Su estrategia favorita es tender emboscadas enterrándose en la nieve de
+la cima de una pendiente nevada para que sus oponentes tengan dificultades si quieren llegar hasta ellos.
+Lanzar rocas (Ex): el incremento de distancia para las rocas lanzadas
+por un gigante de la escarcha es de 120",
+La sociedad de los gigantes de la escarcha
+Estos gigantes viven en gélidas tierras árticas de glaciares y nevadas
+abundantes. Se guarecen en toscos castillos o cavernas heladas. Los líderes
+A A A A AS
+1d% Objeto
+23-29 Peine o cepillo
+30-31 Olla de cocina
+32-33 Recipiente con grasa o unto de grasa
+34-35 Cuerno para beber
+26-37 Bolsa de harina o comida (5 lb.)
+38-39 Fragmentos de piel o pelaje
+40-41 Horquillas para el pelo
+42-47 Cuchillo
+48-53  Tabas o dados
+54-57 Pierna de animal (pernil)
+58-59 Incienso o estiércol de animal seco
+60-65  De100' a 200' de cuerda resistente
+68-73 Zapatos, sandalias o botas
+74-76 Aguja de costura
+77-81 Cordel o hilo
+82-86 Cuentas, piedras, dientes o colmillos
+87-93  Yesquero (pedernal, acero y yesca)
+94-96  Trozo de cera
+97-00 Piedra de afilar

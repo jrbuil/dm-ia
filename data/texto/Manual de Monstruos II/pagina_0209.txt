@@ -1,0 +1,87 @@
+azules, verdes, rogón de una criatura quimérica, pueden ser negr;
+liso blancas. La cabeza central de la criatura quimérica es la tercera.
+| Una criatura quimérica tiene la parte trasera de una cabra negra, las
+alas de un dragón y la parte delantera de la tercera criatura. El Mamal de monstruos describe una criatura quimérica, la quimera,
+Las criaturas quiméricas hablan dracónico.
+'REAR UNA CRIATURA QUIMÉRICA
+Una criatura "quimérica” es una planti
+la que se puede unir a cualquier animal, bestia o sabandija Mediana, Grande o Enorme (lo que
+se llamará "criatura base” en adelante). El tipo de la criatura cambia
+rbestia mágica. Utiliza todas las estadísticas y caracteristicas espe
+ciales de la criatura base, salvo las que aquí se indican. Unir esta
+plantilla a un león, trae como resultado la quimera descrita en el
+Manual de monstruos. (Se considera que dicho monstruo ya posea
+esta planrilla.)
+Dados de golpe: suben a d10. Se utilizan los DG de la criatura,
+09 DG, dependiendo de cual sea mayor.
+Velocidad: idéntica a la de la criatura base, pero las criaturas quiméricas tienen alas y pueden volar a una velocidad de 50' (mala).
+AC: el bonificador de armadura natural de la criatura base me
+jora en +6
+ta Ataques y daño: una criatura quimérica conserva todos los ataques de la criatura base, ganando además un ataque de mordisco de
+¿dé puntos de daño (por su cabeza de dragón) y un ataque de topetzo de 1d8 puntos por su cabeza de cabra. El arma natural que tengael mayor daño base, se convierte en el ataque primario. Si dos armas naturales tienen el mismo daño base, la que inflija un ataque
+especial (por ejemplo, veneno) será la primaria. Si existiendo igual
+dad, se elige uno de los araques asociados, para convertirlo en el pri-
+5 mario de dicha criatura.
+E Ataques especiales: una criatura
+) quimérica conserva todos los ara-
+1 ques especiales de la criatura ba-
+E se y también posee un arma de
+- aliento, dependiendo de la variedad de
+) dragón del que se trate.
+; Arma de aliento (Sb): cada 1d4
+. asaltos, la cabeza de dragón de
+una criatura quimérica, puede
+hacer uso de su arma de aliento,
+infligiendo 3d8 puntos de daño. Todo el que se encuentre
+en esa zona puede hacer una salvación de Reflejos para mitad (CD 10+1/2
+DG de la criatura quimérica + modificador
+de Constirución de la criatura quimérica.) Se siguen las normas para
+el aliento de dragón (consulta el
+epigrafe del dragón en este libro),
+salvo las que se especifican en la tabla siguiente, :
+Para determinar el color de la cabeza y el arma de aliento al azar, se
+saca 1d10 y se consulta la tabla,
+1410 Color de la cabeza Arma de aliento
+1-2 Negro Línea de ácido
+3-4 Azul Línea de relámpago
+5-6 Verde Cono de gas
+7-8 Rojo Cono de fuego
+9-10 Blanco Cono de frio
+*La linea siempre mide 5' de alto, 5 de ancho y 40 de la
+El co iempre mide 20' de largo.
+Cualidades especiales: idénticas a las de la criatura base, más
+oltato
+Salvaciones: idénticas a las de la criatura de base.
+Características: las de la criatura base aumentadas como se
+Habilidades: las tres cabezas de una criatura quimérnica le proporcionan un bonificador racial +2 en las pruebas de Escuchar y Avistar.
+Dotes: una criatura quimérica gana Ataque múltiple como dote adicional,
+Terreno/Clima: terrestre o subterráneo/cualquiera
+Organización: idéntica a la criatura base.
+Valor de desafío: 9 o idéntico al de la criarura base +1, dependiendo del mayor.
+Tesoro: estindar.
+Alineamiento: idéntico al dragón del mismo tipo
+Avance: idéntico al de la criatura base si originalmente tenia 9
+o más DG; si no es ast 10-18 (misma categoría de tamaño); 19-27
+(una categoría de tamaño mayor
+Ejemplo de criatura quimérica
+ica, utilizando un ank-
+He aquí un ejemplo de una criatura quimé
+heg como criatura base con la cabeza de un dragón blanco,
+Bestia mágica Grande
+CA: 24 (1 tamaño, +15 natural ), toque
+9, desprevenido 24
+Ataques: mordisco +12 c/c y mordisco
+Daño: mordisco 2d6+7 (ankheg),
+mordisco 2d64+3(dragón),
+topetazo 1 d8+3
+Frente/Alcance: $ x 10/5'
+Ataques especiales: ácido,
+arma de aliento, agarrón
+mejorado, escupir ácido
+Cualidades especiales: visión en la
+oscuridad 60, visión en la penumbra,
+olfato, sentido de la vibración
+Salvaciones: Fort+11, Ref+6, Vol +4
+Caracteristicas: Fue 25, Des 11,
+Con 21, Int3, Sab 13, Caró
+Habilidades: Avistar +3, Escuchar

@@ -1,0 +1,17 @@
+Mediano
+Espacio: 1 casilla [5] Grande [lar: O
+Alcance: 1 casilla [5] Espacio: 2 casillas [10]
+Con arma de alcance: 2 casillas Alcance: x casilla [57
+[10] Con arma de alcance: 2 casill.
+Enorme [largo]
+Espacio: 3 casillas [157
+Alcance: 2 casillas [1o”]
+Con arma de alcance: 4 casillas
+Espacio: 2 casillas [107]
+Alcance: 2 casillas [10]
+Con arma de alcance: 4 casillas
+Enorme [alto]
+Espacio: 3 casillas [157]
+Alcance: 3 casillas [157]
+Con arma de alcance: 6 casillas
+Espacio y alcance

@@ -1,0 +1,120 @@
+Ataque completo: mordisco +5 c/c (1d8+4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: —
+Cualidades especiales: visión en la penumbra
+Salvaciones: Fort +8, Ref +5, Vol +2
+Características: Fue 17, Des 15, Con 17, Int 1, Sab 12, Car 2
+Habilidades: Avistar +4, Esconderse +6*, Escuchar +4, Moverse
+sigilosamente +6, Nadar +11, Trepar +7
+¿Dotes: Alerta, Gran fortaleza
+Entorno: bosques cálidos
+Organización: solitario
+¡Valor de desafío: 2
+Ayance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Esta categoría incluye a los lagartos carnívoros, bastante grandes, de 3 a 5'
+de largo, tales como el lagarto monitor.
+Combate
+Los lagartos gigantes pueden ser agresivos, utilizando sus poderosas mandíbulas para despedazar a sus presas o enemigos.
+Habilidades: los lagartos gigantes poseen un bonificador racial de +8 a
+cualquier prueba de Nadar para efectuar cualquier acción especial o evitar
+un peligro. Siempre pueden elegir 10 en una prueba de Nadar, incluso si
+están distraídos o en peligro. Pueden utilizar la acción de correr mientras
+estén nadando, siempre que lo hagan en línea recta,
+Los lagartos gigantes poseen un bonificador racial de +4 a las pruebas
+de Esconderse y Moverse sigilosamente. *En zonas boscosas o cubiertas
+de maleza, el bonificador de Esconderse aumenta a+8.
+LEON
+Animal Grande
+Dados de golpe: 5d8+10 (32 pg)
+Iniciativa: +3
+Velocidad: 40' (8 casillas)
+CA: 15 (1 tamaño, +3 Des, +3 natural), toque 12, desprevenido 12
+Ataque base/presa: +3/+12
+Ataque: garra +7 c/c (1d4+5)
+Ataque completo: 2 garras +7 c/c (1d4+5) y mordisco +2 c/c (1d8+2)
+Espacio/Alcance: 10'/S'
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +6, Ref+7, Vol +2
+Características: Fue 21, Des 17, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Ayistar +5, Equilibrio +7, Esconderse +3*, Escuchar +5,
+Moverse sigilosamente +11
+Dotes: Alerta, Correr
+Entorno: llanuras cálidas
+Organización: solitario, pareja o manada sedentaria (6-10)
+Valor de desafío: 3
+Avance: 6-8 DG (Grande)
+Ajuste de nivel: —
+Las estadísticas que presentamos aquí describen a un león macho africano,
+que mide entre 5 y 8' de largo y pesa entre 330 y 550 lb. Las hembras son
+algo más pequeñas, pero utilizan las mismas estadísticas.
+Combate
+Abalanzarse (Ex): si un león carga contra un enemigo, puede efectuar
+un ataque completo, incluyendo dos ataques de desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el león debe acertar
+con su ataque de mordisco. Entonces puede intentar efectuar una presa
+como acción gratuita sin proyocar un ataque de oportunidad. Si tiene
+éxito en la prueba de presa resultante, inmoviliza a su oponente y puede
+efectuar un ataque de desgarramiento.
+Desgarramiento (Ex): bonificador de ataque +7 c/c, daño 1d4+2.
+Habilidades: los leones poseen un bonificador racial de +4 a las
+pruebas de Equilibrio, Esconderse y Moverse sigilosamente. *En zonas de
+hierba alta o maleza, el bonificador a Esconderse aumenta a +12.
+LEOPARDO
+Animal Mediano
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +4
+Velocidad: 40' (8 casillas), Tr 20'
+CA: 15 (+4 Des, +1 natural), toque 14, desprevenido 11
+Ataque base/presa: +2/+5
+Ataque: mordisco +6 c/c (1d6+3)
+Ataque completo: mordisco +6 c/c (1d6+3) y 2 garras +1 c/c (1d3+1)
+Espacio/Alcance: 5'/5
+Ataques especiales: abalanzarse, agarrón mejorado, desgarramiento 1d3+1
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +7, Vol +2
+Características: Fue 16, Des 19, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +6, Equilibrio +12, Esconderse +8*, Escuchar +6,
+Moverse sigilosamente +8, Saltar +11, Trepar +11
+Dotes: Alerta, Sutileza con las armas
+Entorno: bosques templados
+Organización: solitario o pareja
+Valor de desafío: 2
+Avance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Estos gatos de la jungla miden unos 4' de largo y pesan aproximadamente 120
+lb; suelen cazar de noche. Las estadísticas que te presentamos aquí pueden describir a cualquier felino de tamaño parecido, como jaguares, panteras y pumas.
+Combate
+Abalanzarse (Ex): si un leopardo carga contra un enemigo, puede
+efectuar un ataque completo, incluyendo dos ataques de desgarramiento.
+Agarrón mejorado (Ex): para utilizar esta aptitud, el leopardo debe acertar
+con su ataque de mordisco. Entonces puede intentar una presa como acción gratuita sin provocar un ataque de oportunidad. Si tiene éxito en la prueba de presa
+inmoviliza a su oponente y puede efectuar un ataque de desgarramiento.
+Desgarramiento (Ex): bonificador de ataque +6 c/c, daño 1d3+1.
+Habilidades: los leopardos poseen un bonif. racial de +8 a las pruebas de
+Saltar y un bonif. racial de +4 a las pruebas de Esconderse y Moverse sigilosamente.
+También poseen un bonif. racial de +8 a las pruebas de Equilibrio y de
+Trepar. Un leopardo siempre puede elegir 10 en una prueba de Trepar,
+incluso si está apresurado o amenazado. *En zonas de hierba alta o maleza, el
+bonif. a Esconderse aumenta a +8,
+LOBO
+Animal Mediano
+Dados de golpe: 2d8+4 (13 pg)
+Iniciativa: +2
+Velocidad: 50' (10 casillas)
+CA; 14 (+2 Des, +2 natural), toque 12, desprevenido 12
+Ataque base/presa: +1/+2
+Ataque: mordisco +3 c/c (1d6+1)
+Ataque completo: mordisco +3 c/c (1d6+1)
+Espacio/Alcance: 5'/5'
+Ataques especiales: derribar
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +5, Vol +1
+Características: Fue 13, Des 15, Con 15, Int 2, Sab 12, Car 6
+Habilidades: Avistar +3, Esconderse +2, Escuchar +3, Moverse
+sigilosamente +3, Supervivencia +1%
+Dotes: Rastrear?, Soltura con un arma (mordisco)
+Entorno: bosques templados
+Organización: solitario, pareja o manada (7-16)
+Valor de desafío: 1

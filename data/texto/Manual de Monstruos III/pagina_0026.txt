@@ -1,0 +1,105 @@
+A CAMBIAP!
+Humanoide monstruoso Grande
+Iniciativa: +7
+z Velocidad: 40' (8 casillas)
+CA: 25 (Destreza +3, tamaño —1, natural +7, desvío +6), toq
+desprevenido 22
+Ataque base/Presa: +15/+25
+Ataque: golpetazo +20 c/c (2d6+6)
+Ataque completo: 2 golpetazos +20 c/c (2d6+6)
+Frente/Alcance: 10/10'
+Ataques especiales: derribo
+Cualidades especiales: olfato, piel reactiva, resistencia a l:
+gía adaptable, RD 15/especial (ver texto), visión en
+la oscuridad 90' visión en la penumbra E
+Tiros de salvación: Fort +14, Ref +12, lo
+Vol +14 qa
+Características: Fue 22, Des 17, Con 29
+Habilidades: Avistar +14, escuchar +14
+Dotes: Alerta, Ataque natural mejorado
+(golpetazo), Ataque poderoso, Iniciativa
+mejorada, Reflejos de combate, Voluntad de hierro
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: 11
+Tesoro: estándar
+Alineamiento: normalmente neutral maligno
+Avance: 16-27 DG
+(Grande)
+Ajuste de nivel: —
+Este poderoso humanoide se alza casi 9'
+de alto y posee un rostro
+bestial con vagas reminiscencias al de un lagarto.
+Su piel está cubierta con trozos de un
+extraño caparazón mórfico, un caparazón que se mueve constantemente y es
+levemente iridiscente. Este caparazón
+le cubre los hombros, el torso y
+la parte superior de los muslos.
+La criatura tiene unos gruesos
+miembros anteriores que se curvan
+ligeramente hacia fuera de su cuerpo. Esta
+criatura parece un cruce entre un gigante, un
+lagarto y un simio.
+Nacido a partir de experimentos arcanos realizados con la mutable naturaleza de la vida, el cambiapie
+petúa una perversión de la magia sobrenatural. Esta exi
+criatura goza de unas capacidades defensivas extraordin
+y muchos tienen la teoría de que los cambiapiel fueron
+dos para servir como guardianes de lanzadores de con,
+arcanos.
+Aunque no es un cambiaformas, la piel del cambiapiel es
+mente reactiva frente a los ataques de armas y conjuros. Las gr
+protuberancias que cubren la parte superior del cuerpo d
+cambiapiel parecen un caparazón rígido, pero en realidad can
+EL de forma y consistencia para resistir mejor a cualquier ataque que
+hayan sufrido. Un cambiapiel mide entre 9 y 10' de altura y pesa
+Los cambiapiel hablan común.
+ue 18, COM BATE
+Un cambiapiel entra sin miedo al combate, confiando en que
+su piel mágica que cambia constantemente le protegerá contra
+cualquier arma que tengan sus oponentes.
+Derribo (Ex): un cambiapiel que impacta con su ataque de
+golpetazo puede intentar derribar a su oponente (modificador
++10 a la prueba) como acción gratuita sin provocar ataques de
+'ener- oportunidad. Si el intento falla, el oponente no puede reaccionar
+al derribo del cambiapiel.
+Resistencia a la energía adaptable (Sb): un cambiapiel
+gana RE basada en el último tipo de energía
+que le infligió daño. Si el último
+tipo de energía fue ácido, gana
+RE (ácido) 20. Si el último tipo
+de energía fue fuego, obtiene
+RE (fuego) 20, y asi sucesivamente. Esta resistencia a la
+energía dura 1 minuto o hasta que
+otro tipo de energía dañe al cambiapiel.
+En la mayoría de los casos, los cambiapiel no tienen ningún tipo
+de resistencia a la energía al
+comienzo del combate.
+Reducción del daño
+(Sb): un cambiapiel gana RD
+basado en el tipo de daño
+que le infligió la última arma
+que le hirió. Si la última arma
+era perforante, gana RD 15/
+contundente o cortante. Si la
+última arma que le pidió era
+un arma cortante, obtiene
+RD 15/contundente o perforante.
+Si la última arma que le
+hirió era un arma contundente, obtiene RD 15/cortante o perforante. Esta RD dura 1 minuto o hasta que otro
+tipo de arma dañe al cambiapiel.
+En la mayoría de los casos, los cambiapiel no tienen
+ningún tipo de RD al comienzo del combate.
+Piel reactiva (Sb): la energía mágica que envuelve a un
+cambiapiel puede devolver ataques incluso antes de que toquen
+ala criatura.
+Esta energía otorga al cambiapiel un bonificador de desvío +6
+per asuCA.
+Cambiapiel
+raña
+arias LOS CAMBIAPIEL EN EBERRON
+crea-  Loscambiapiel habitan en cavernas por todo Khorvaire, aunque
+juros son especialmente un azote para los enanos de los baluartes de
+Mror. Un enorme cambiapiel conocido solamente como Glaalta- merskin amenaza al enclave enano de Eigendor y hasta ahora,
+uesas ningún campeón o asalto preparado ha tenido éxito en acabar
+e un con la criatura.
+bian

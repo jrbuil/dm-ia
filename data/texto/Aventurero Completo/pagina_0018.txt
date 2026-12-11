@@ -1,0 +1,76 @@
+Tanta 1-3: EL ROBACONJUROS
+Ataque S.de S.de S.de
+Nivel base Fort Ref Vol Especial
+12 +0 +0 +0 +2  Ataquefurtivo+Id6,encor
+22 +1 +0 +0 +3 Bendición contra conjuros
+robar efecto de conjuro
+73 +5 42 42 +5 Absorbercomjuro
+no +8/43 +3 +3 +7 Bendición contra conjuros
+bendición contra conjuros
+Robar efecto de conjuro (Sb): comenzando en el 2"nivel,
+unrobaconjuros puede absorber el efecto de un conjuro activo
+de otra criatura. Cuando impacte un oponente con un ataque
+furtivo puede escoger no infligir 1d6 puntos de daño de éste y
+ganar a cambio el efecto de un solo conjuro que esté afectando
+objetivo. Si éste es voluntario, puede hacer esto con un toque
+como una acción estándar.
+El robaconjuros puede elegir qué efecto hurtar; en caso
+contrario, el DM determina al azar el robado. Si intenta
+hacerse con uno que no está disponible, el efecto robado se
+determina de manera aleatoria entre los que actualmente
+afecten al objetivo. No puede robar ninguno cuyo nivel de
+lanzador supere a su nivel de lanzador + su modificador de
+Carisma.
+Después de apropiarse un efecto de conjuro, un robaconjuros gana éste (y la criatura original lo pierde) durante 1
+minuto por nivel de clase (o hasta que la durac
+termina, lo que suceda primero). Si la duración del efecto
+'n del efecto
+de conjuro no ha terminado para entonces, éste regresa a la
+criatura que disfrutaba originalmente de sus beneficios.
+Un robaconjuros puede robar el efecto de un conjuro
+únicamente si el lanzador original podía lanzarlo sobre él. Por
+ejemplo, no podría robar el efecto de un conjuro de crecimiento
+animal (a menos que sea del tipo animal) o el de un escudo (ya
+que el alcance del conjuro es personal). Siintenta hacerse con
+uno que él no tenga permitido, el efecto queda suprimido en
+el objetivo original durante 1 minuto por nivel de clase de
+robaconjuros.
+Esta aptitud no funciona con efectos de conjuros que sean
+inmunes a disipar magia (como lanzar maldición).
+Conjuros diarios—
+e 28 EJE
+trar trampas, robar conjuro (00 1;
++1, detectar magia, = =- = a
+aptitud sortílega 0 A
+1 o AN
+brir conjuros 1 1 1 ento inmediato), 3 3 3 3
+Robar resistencia a la energía (Sb): a partir del 35 nivel,
+un robaconjuros puede extraer parte o toda la resistencia a un
+tipo de energía (ácido, frío, electricidad, fuego o sónica) de un
+objetivo. Cuando impacte a un oponente con un ataque furtivo:
+con éxito puede renunciar a infligir 1d6 puntos de daño de
+éste y, en vez de ello, ganar temporalmente RE 10 aun tipo de
+energía al que el objetivo sea resistente (o inmune). Si éste es
+voluntario, puede hacer esto con un toque como una acción
+estándar.
+Simultáneamente, la resistencia a ese tipo de energía de
+la criatura objetivo se reduce en 10 (hasta un mínimo de 0),
+Sin embargo, una que disponga de inmunidad a un tipo de
+energía, la conserva.
+Si su objetivo tiene más de un tipo de RE, un robaconjuros
+puede elegir cuál de ellos robar; en caso contrario, el DM lo
+determina al azar entre los que ése posee. Si intenta apropiarse
+de uno que el objetivo no tiene, el tipo de resistencia robado!
+se determina de manera aleatoria entre los que sí tenga.
+La resistencia que un robaconjuros gana utilizando esta.
+aptitud tiene una duración de 1 minuto. Si ésta proviene de
+un efecto temporal (como un conjuro), la resistencia robada:
+desaparece cuando el efecto termina.
+Un robaconjuros puede utilizar esta aptitud varias
+veces, pero sus efectos no se apilan a menos que se aplique
+a distintos tipos de energía. Por ejemplo, a lo largo de un
+combate prolongado, podría utilizarla para ganar resistencia
+al fuego y al frío, pero no dos veces con una criatura que
+sea resistente al fuego para obtener el doble de resistencia
+a éste (ni tampoco reducir el doble la resistencia al fuego
+de la criatura).

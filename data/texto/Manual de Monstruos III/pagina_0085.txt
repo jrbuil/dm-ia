@@ -1,0 +1,104 @@
+o MAA OS
+Muerto viviente Grande
+Iniciativa: +8
+Velocidad: 40' (8 casillas)
+CA: 16 (natural +3, Destreza +4, tamaño —1), toque 13,
+desprevenido 12
+Ataque base/Presa: +5/+14
+Ataque: garra perforante +7 c/c (2d6+7)*
+Ataque completo: 2 garras
+perforantes +7 c/c (2d6+7)*
+Frente/Alcance: 10/20'
+Ataques especiales: garras
+con alcance
+Cualidades especiales:
+dureza sacrílega,
+inmunidad al frío, rasgos
+de muerto viviente, RD
+5/contundente, resistencia
+a la expulsión +2, visión en
+la oscuridad 60'
+Salvaciones: Fort +3, Ref +7,
+Vol +9
+Características: Fue 21, Des
+Car 19
+Habilidades: Avistar +15,
+Buscar +15, Esconderse +13,
+Escuchar +15, Intimidar +17,
+Moverse sigilosamente +17
+Dotes: Ataque natural
+mejorado (garra), Ataque
+poderoso, Iniciativa
+mejorada, Reflejos de
+combate
+Entorno: cualquiera
+Organización: solitario,
+Valor de desafío: 5
+Tesoro: no
+Alineamiento: siempre
+caótico maligno
+Avance: 11-22 (Grande)
+Ajuste de nivel: -
+*Incluye ajustes por la dote
+Ataque poderoso.
+Los dedos terminados en garras
+de este humanoide esquelético
+alto tienen al menos 2' de
+largo. Peor aún, las delgadas
+garras, afiladas como cuchillos, contraen y extienden su longitu
+de un momento a otro, a veces alcanzando instantáneamente ur
+longitud de 10' o más antes de volver a contraerse lentamente.
+Las garras óseas son muertos vivientes sedientos de sangre qu
+disfrutan utilizando sus garras extensibles para traer la muer
+sobre las criaturas vivas. El conocimiento de los muertos n
+revela de qué laboratorio de un oscuro nigromante o desde qu
+plano infernal entraron al mundo las garras óseas. Quizá simpli
+mente “evolucionaron” desde formas menores.
+A La garra ósea es un muerto viviente esquelético inteligente
+que posee un control excepcional sobre la longitud de sus garras.
+Una garra ósea puede a voluntad extender uno o dos de sus dedos
+acabados en garras hasta una distancia de 20, ensartando a la
+criaturas que se encuentre en su trayectoria. di
+Una garra ósea mide 8' de alto y pesa 300 lb.
+Las garras óseas hablan común y abisal.
+COMBATE
+A una garra ósea le gusta pillar desprevenidás a
+sus enemigos, especialmente cuando estos
+se encuentran todavía a distancia, sorprendiéndoles con un
+ataque de oportunidad extendiendo sus garras mientras sus adversarios se acercan al cuerpo a cuerpo.
+Con sus Reflejos de combate
+esto puede suceder a menudo
+durante el mismo combate.
+Una garra ósea ataca normalmente utilizando su dote Ataque poderoso, recibiendo una penalización
+de 2 a su ataque y obteniendo un
+bonificador +2 al daño.
+Garras con alcance (Ex):
+una garra ósea puede hacer ataques cuerpo a cuerpo con sus
+garras de hueso, extendiéndolas
+instantáneamente como parte del
+ataque hasta una distancia de 20' (y por
+tanto, permitiendo que la garra ósea amenace más casillas de las que su tamaño
+Grande permitiría).
+Dureza sacrílega (Ex): una garra
+Caras ósea gana un bonificador a sus puntos de
+golpe igual a su modificador de Carisma
+x sus DG.
+LAS GARRAS ÓSEAS
+EN EBERRON
+Los nigromantes droaamitas que trabajan
+para las hijas de Sora Kell han aprendido
+cómo transformar los esqueletos de ogros
+mago en garras óseas. Durante la Última
+guerra, espías de Karrnath fallaron al
+robar los secretos de la construcción de
+garras óseas de una cábala de nigromantes
+que actuaban dentro del Gran risco (la capital de Droaam). Sin embargo, por medio de
+delicadas negociaciones, agentes de la Garra
+esmeralda tuvieron éxito donde los karrn fallaron y han comen-
+> zado a crear sus propios asesinos garras óseas.
+LAS GARRAS OSEAS EN FAERUN
+Los rumores iisten en que Szass Tam, el zulkir de la nigroe mancia en Zhay, creó las primeras garras óseas para proteger los
+e enclaves zhayanos. Sin embargo, se han encontrado garras óseas
+o al servicio de varios liches y nigromantes por todo Faerún. Algué nos nigromantes hablan de una saga nocturna que les visita en
+>- sueños oscuros, y les cambia los secretos de la creación de garras
+óseas por algún “regalo” que será nombrado más adelante.

@@ -1,0 +1,94 @@
+Bestia mágica Colosal
+Iniciativa: +7
+Velocidad: 20' (4 casillas)
+pea: 35 (-8 tamaño, +3 Des, +30 natural), toque 5, desprevenido 32
+que base/Presa: +48/+81
+¿Ataque completo: mordisco +57 c/c (4d8+17/18-20/x3) y 2 cuernos
+Espacio/Alcance: 30'/20'
+Ataques especiales: agarrón mejorado, avance impetuoso, crítico
+aumentado, engullir, presencia pavorosa
+Cualidades especiales: carapacho, inmunidad a consunción de
+energía, daño a característica, enfermedades, fuego y veneno,
+olfato, reducción del daño 15/épico, regeneración 40, RC 32
+alvaciones: Fort +38, Ref +29, Vol +20
+¡Características: Fue 45, Des 16, Con 35, Int 3, Sab 14, Car 14
+Habilidades: Avistar +17, Buscar +9, Escuchar +17, Supervivencia
++14 (+16 a seguir rastros)
+Dotes: Alerta, Ataque poderoso, Dureza (6), Embestida mejorada,
+Esquiva, Golpe demoledor, Gran hendedura, Hendedura,
+Iniciativa mejorada, Lucha a ciegas, Reflejos de combate, Voluntad
+de hierro
+torno: cualquiera
+aa solitario
+palor de desafío: 20
+¡Tesoro: ninguno
+ineamiento: neutral (siempre)
+¡Ayance: 49+ DG (Colosal)
+¡Ajuste de nivel: -
+¿Este bípedo escamoso parece ser tan alto como un edificio de cinco
+plantas. Se comporta como un ave de presa, lanzándose hacia delante y
+utilizando su poderosa cola fustigadora para mantener el equilibrio, Tiene
+dos cuernos en su cabeza y un grueso caparazón con gran capacidad de
+desvío sobre su espalda.
+Posiblemente, la legendaria tarasca (por suerte, solamente existe
+una) sea el monstruo más aterrador de todos, exceptuando a los
+dragones más grandes. Nadie puede >
+predecir dónde y cuándo golpeará
+la próxima vez.
+La ubicación de la madriguera de la
+tarasca es un misterio, y la bestia perma-
+¡nece aletargada la mayor parte del tiempo. *
+¡Susueño aletargado suele durar 6d4 meses antes
+¡de que abandone su guarida para llevar a cabo
+¡una breve incursión de caza que durará 1d3 '
+días. Una vez cada década o periodo similar, ,
+el monstruo se muestra especialmente
+activo, quedándose despierto durante 1d2
+semanas. Después, duerme durante 4d6
+años, como mínimo, siempre que no la
+molesten.
+Cuando está activa, la tarasca es una máquina perfecta
+de destrucción. Va por ahí comportándose violentamente,
+,Zampándose todo lo que se cruza en su camino, incluyendo
+¿plantas, animales, humanoides e incluso pueblos y villas.
+¿Nada está a salvo, y comunidades enteras prefieren huir de la voraz tarasca a
+enfrentarse a su poder,
+Muchas leyendas rodean los orígenes e intenciones de la tarasca.
+Algunas consideran que es una abominación liberada por antiguos dioses olvidados para castigar a toda
+la naturaleza, mientras que otros hablan de una conspiración entre
+magos malignos o despiadados poderes elementales. Sin embargo,
+estas historias son meras especulaciones, y la verdadera naturaleza de
+la criatura probablemente continuará siendo un misterio. La bestia no
+tiene costumbre de explicarse, y rara vez deja algún testigo tras de sí,
+La tarasca mide 70' de largo y 50' de alto y pesa unas 130 toneladas.
+La tarasca no puede hablar,
+COMBATE
+La tarasca ataca con sus garras, dientes, cuernos y cola.
+Las armas naturales de una tarasca se consideran como arma épicas
+para los efectos de sobreponerse a la reducción del daño.
+Agarrón mejorado (Ex): para utilizar esta aptitud, la tarasca debe
+acertar con su ataque de mordisco a un oponente de tamaño Enorme
+o inferior. Entonces puede intentar efectuar una presa como acción
+gratuita sin provocar un ataque de oportunidad. Si tiene éxito en la
+prueba de presa resultante la tarasca conseguirá inmovilizar a su oponente con la boca y podrá intentar engullir a su oponente en el asalto
+siguiente.
+Avance impetuoso (Ex): 1 vez por minuto, la (normalmente) lenta
+tarasca puede moverse a una velocidad de 150".
+Carapacho (Ex): el carapacho o caparazón de la tarasca, similar a
+una armadura, es excepcionalmente duro y posee gran capacidad de
+desvío, desviando todos los rayos, líneas, conos e incluso conjuros de
+proyectil mágico. Existe un 30% de posibilidades de que cualquiera de
+estos efectos sea desviado hacia su lanzador; por lo demás, serán negados sin más. Realiza la prueba de desvío antes de tirar para vencer la
+resistencia a conjuros de la criatura.
+Crítico aumentado (Ex): el mordisco de la tarasca provoca
+amenaza de crítico con un resultado natural de 18-20 en su tirada de
+ataque, infligiendo triple daño con cada golpe crítico con éxito.
+Engullir (Ex): la tarasca puede intentar en gullir a un oponente, de
+tamaño Enorme o menor, al que haya agarrado con una prueba con
+éxito de Presa. Una vez esté en el interior del monstruo, el oponente
+sufrirá 2d8+8 puntos de daño por aplastamiento y 2d8+6 puntos de
+daño por ácido cada asalto, infligidos por los jugos gástricos de la
+tarasca. La criatura engullida puede abrirse camino hasta el exterior
+utilizando un arma ligera cortante o perforante para infligir 50 puntos
+de daño al tracto digestivo de la tarasca (CA 25). Una
+Tarasca

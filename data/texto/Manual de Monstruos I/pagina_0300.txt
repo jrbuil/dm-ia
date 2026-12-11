@@ -1,0 +1,118 @@
+ATAQUE
+Decide qué formas de ataque utiliza la criatura en combate cuerpo a cuerpo y
+a distancia, y determina el bonificador de ataque del monstruo para cada una
+de ellas. Los ataques que puedes proporcionar a una criatura incluyen.
+—- Arma cuerpo a cuerpo (posiblemente múltiples armas cuerpo a cuerpo)
+— Armaa distancia
+— Mordisco
+— Garra o tentáculo
+— Golpetazo
+— Cornada
+— Ataque de toque
+Bonificador de ataque: el bonificador de ataque de una criatura consta
+de los siguientes componentes: su ataque base (determinado por el tipo y DG
+de la criatura), el modificador de tamaño, y el modificador de Fuerza para los
+ataques cuerpo a cuerpo o el modificador de Destreza para los ataques a distancia. Puedes escoger dotes o equipo para el monstruo que alteren el bonificador de ataque para un arma determinada; por ejemplo, si proporcionas a un
+monstruo una espada larga +2, incrementarás su bonificador de ataque con ese
+arma en 2 puntos. De manera parecida, Soltura con un arma o Sutileza con las
+armas podrían alterar el bonificador de ataque de la criatura.
+Elapartado de ataque en el bloque de estadísticas proporciona el bonificador
+de ataque y de daño para cada uno de los ataques del monstruo, si el monstruo
+decide utilizar una acción estándar para realizar un único ataque. No necesitas
+llevar la cuenta de armas secundarias o ataques múltiples con la misma arma
+cuando describes las opciones individuales de ataque del monstruo, cualquier
+arma que utilice el monstruo para hacer un único ataque obtiene el bonificador de ataque y bonificador al daño por Fuerza al completo.
+Daño: asigna valores de daño para cada uno de los ataques naturales de
+la criatura. El valor base del daño depende del tamaño de la criatura y del
+tipo de ataque, como te explicamos en la tabla 5-1,
+Las criaturas especialmente duras o débiles podrían tener valores de
+daño mayores o menores. Por regla general, puedes variar el poder de los
+ataques de un monstruo moviéndote arriba o abajo una o dos líneas en la
+tabla. Por ejemplo, normalmente el mordisco de un monstruo Mediano
+tiene un valor de daño de 1d6, pero podría ser tan poco como 1d3 o tan
+alto como 2d6. Utiliza el valor de 1d3 para una criatura con una boca
+pequeña o débil, o el valor de 2d6 para representar a una criatura con una
+boca grande o muy poderosa.
+Armas naturales: el ataque de una criatura recibe el bonificador de daño
+por Fuerza completo, o 1 1/2 veces el bonificador de Fuerza si se trata de la
+única arma natural de la criatura.
+Si cualquiera de los ataques de la criatura también tiene efectos especiales además del daño (veneno, enfermedad, consunción de energía,
+parálisis o similares), anótalo detrás de los puntos de daño del ataque; por
+ejemplo, aguijón (1d6 más veneno).
+Golpes críticos: salvo que decidas lo contrario, el ataque natural de una
+criatura puede asestar un golpe crítico con una tirada natural de 20 y si se
+confirma el golpe crítico inflige doble daño. Muy pocas criaturas tienen
+un rango de amenaza mayor de lo normal o multiplicadores al daño con
+sus armas naturales.
+Criaturas que usan armas manufacturadas: las criaturas que utilizan tales
+armas siguen todas las reglas que siguen los personajes; las armas a dos
+manos obtienen 1 1/2 veces el bonificador de Fuerza de la criatura en las
+tiradas de daño.
+Bonificador de ataque y VD objetivo: de manera parecida a la CA, el
+bonificador de ataque de un monstruo puede hacerlo injugable al nivel de
+VD que pretendas. Un monstruo sin un bonificador de ataque lo bastante
+alto no representará una amenaza para los Ps, y un monstruo con un bonificador de ataque demasiado alto no fallará nunca.
+Como orientación, planifica los componentes del bonificador de ataque
+de un monstruo para que su bonificador de ataque con su arma principal sea
+igual a (VD objetivo x 1'5) +2, Por ejemplo, si estás diseñando un monstruo
+de VD 5, un bonificador de ataque apropiado sería (5 x 15) + 2, 0 95, lo
+que daría como resultado un bonificador de ataque de +9 o +10. Esta línea
+orientativa funciona mejor para monstruos con pocos ataques especiales; si
+esperas que tu monstruo se base en los ataques especiales más que en el puro
+combate cuerpo a cuerpo, una orientación más adecuada para esto sería un
+bonificador de ataque igual a (VD objetivo x 1'5)- 1. Un monstruo de VD 5 de
+esta clase tendría un bonificador de ataque de +6 Ó +7.
+Al manipular el bonificador de ataque de tu monstruo, ten en cuenta que
+no es tan fácil de afinar como la CA. Puedes cambiar el DG de la criatura, ya
+que el bonificador de ataque se deriva del DG, pero al hacer esto cambiarás
+otros datos. La mejor manera de ajustar tu monstruo en este paso es cambiar
+su puntuación de Fuerza (o Destreza, para los ataques a distancia), pero ten
+cuidado con crear puntuaciones de característica que parezcan extraordinariamente bajas o altas para una criatura de un tamaño y tipo concreto.
+ATAQUE COMPLETO
+En este paso, determinarás la rutina de ataque del monstruo cuando utilice una acción de asalto completo para efectuar un ataque completo. Éste
+está basado en los ataques individuales que el monstruo tenga disponibles
+(consulta Ataque anteriormente), pero necesitarás tener en cuenta la diferencia entre ataques principales y secundarios.
+Armas naturales: por regla general, una criatura ataca una yez con
+cada arma natural que posee. Para la mayoría de monstruos, serán dos
+garras y un mordisco (o en un orden inverso). Decide cuál de las armas
+naturales de un monstruo será su arma principal. Un monstruo puede
+tener dos o más armas principales si posee dos o más ataques naturales del
+mismo tipo, por ejemplo, un ent ataca con dos golpetazos, uno por cada
+rama, y ambas son armas naturales principales.
+Las armas principales utilizan el bonificador de ataque completo, sin que
+importe cuántas armas principales se tengan. El monstruo aplica su bonificador de Fuerza al completo alas tiradas de daño con sus armas naturales principales, o 1 1/2 veces su bonificador de Fuerza si el monstruo solamente dispone
+de una arma natural principal (por ejemplo, el mordisco de un lobo).
+"Todas las demás armas naturales son ataques secundarios. Reduce el bonificador de ataque de la criatura en 5 para tales ataques, sin que importe cuántos
+sean. Las criaturas con la dote de Ataque múltiple solamente reciben un penalizador de 2 en los ataques secundarios. Un monstruo aplica 1/2 de su bonificador de Fuerza a las tiradas de daño con sus armas naturales secundarias.
+Armas manufacturadas: las criaturas que utilizan tales armas siguen todas
+las reglas que siguen los personajes, incluyendo los ataques múltiples con la
+misma arma y los penalizadores por utilizar dos armas al mismo tiempo.
+Armas naturales y manufacturadas: si una criatura posee a la vez
+armas naturales y un arma manufacturada, habitualmente utilizará su arma
+manufacturada como ataque principal (y obtendrá ataques múltiples con ese
+arma, si su ataque base es +6 o mayor), y utilizará sus armas naturales como
+ataques secundarios (penalizador de =5 y 1/2 del bonificador de Fuerza a
+las tiradas de daño). Mientras que un humanoide que luche con dos armas
+recibe un penalizador de 2 (o peor) a su ataque principal, un monstruo
+luchando con un arma en la mano y un arma natural a la vez no recibe este
+penalizador, sino que el arma natural es un ataque secundario, eso es todo,
+ATAQUES ESPECIALES
+Decide qué ataques especiales tendrá tu monstruo (si va a tener alguno).
+Un ataque especial es cualquier cosa que la criatura pueda utilizar de
+forma ofensiva para dañar o imposibilitar a otra criatura. Los ataques especiales más habituales incluyen.
+— Abalanzarse
+— Agarrón mejorado
+— Aptitudes sortíilegas
+— Arma de aliento
+— Ataque sónico
+— Cambio de forma
+— Carga poderosa
+— Conjuros
+— Constreñir
+— Consunción de característica (permanente)
+— Consunción de energía (niveles negativos)
+— Convocar
+— Daño a característica (temporal)
+Enfermedad
+— Engullir
+— Herida maldita

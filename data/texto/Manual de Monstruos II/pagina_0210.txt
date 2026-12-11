@@ -1,0 +1,110 @@
+Dotes: Ataque múltiple (A)
+Terreno/Clima: bosques templados y cálidos, llano
+Organización: solitario, pareja, o agrupamiento
+falor de desafío: 9
+lesoro: ninguno
+Alineamiento: caótico maligno (siempre)
+Enorme
+Ácido (Ex0): la boca de la cabeza del ankheg re
+mas ácidas, en cada asalto en el que agarra acun:
+da. Este ácido inflige 1d4 puntos de daño ácido y
+Arma de aliento (Sb): la cabeza de dragón dela
+de frio que inflige 3d
+puede espirar un cono de 2
+frio (Reflejos mitad CD 19)
+Agarrón mejorado (Ex): si un ankbheg
+quimérico ataca a un oponente, que sea al
+menos una categoría de tamaño inferiol
+con su ataque de mordisco, in
+e daño normal e mienta Iniciar una
+s4 como acción gratuita, sin
+Ovocar un ataque de opor
+tunidad (bonificador de
+presa +17). Si consigue inmovilizar, tiene la posibili
+dad de realizarla presa con
+normalidad, o simplemente puede utili
+zar sus mandíbulas para sujerar al oponente
+penalizador—20 en la prueba de presa, pero
+el ankheg quimérico no se considera apre
+sado), En cualquier caso, cada prueba de
+presa que logre en asaltos sucesivos, au
+daño de mor
+toman
+amente, inPlig
+do. Si el ankch
+disco y daño ác
+g químérico resulta herido tras apresar a
+su presa, se retira a su túnel a su velocidad de excavar, arrastrando a la
+víctima con él
+Olfato (Ex): un ankheg quimé
+rico puede detectar a los enemigos
+que se aproximan o se esconden,
+rastreándolos con el olfato.
+Escupir ácido (Ex): un ankheg quimérico puede escupir una línea de ácido de $' de.
+tos de daño ácido ( CD 19, Reflejos mitad). Es
+rgo. Toda criatura alcanzada por este ataque
+serva de ácido del ankheg durante 6 horas. No po:
+niinfligir daño ácido con su mordisco durante tod
+ankheg quiméricos no hacen uso de esta caracterís
+se sientan frustrados o desesperados. Suelen escup
+mente, cuando ven reducidos sus puntos de golpe
+¿0 cuando 18] han conseguido asir a un opo
+Sentido de la vibración (Ex): un ankheg e
+percibir automáticamente la posición de cuala
+encuentre en contacto con el suelo, en un radio
+MONSTRUO DE LEYEND/
+——— = Un monstruo de leyenda es una criatura elegida porun dios para rea
+Tas y subterráneo liz puna tarea determinada. La criatura esta imbuida de mas aptiu
+(34) des divinas y de una enorme fuerza para poder cumplir mejor su ob:
+jetivo. Un monstruo de leyenda es una criatura única que es
+considerada Como el arquetipo de las criaturas de ia misma especl
+Estas criaturas fortalecidas por los dioses, con frecuencia, se dedic
+custodiar objetos o portales planarios.
+Los monstruos de leyenda son unas Cola buras enormemente peli-
+Zuma unas enzi grosas. Son más fuertes, duros y fieros que los ejemplares de su es
+1 Criatura apresa- pecie, con los que se pueda topar. La mayoría de ellos poseen formas
+Jr asalto, de ataque muy potentes y unas cualidades especiales que ponen de
+nkheg quimérico relieve, que han sido tocados por la gracia divina. Sólo salen de sus
+$ puntos de daño guaridas por una misión divina, o cuando buscan vengarse de quie:
+nes ponen en peligro $us MIstones divinas,
+CREAR UN
+MONSTRUO DE
+LEYENDA
+Un “monstruo de leyenda Le]
+una plantilla que se puede
+unira cualquier animal, bestia,
+bestia mágica o humanoide
+o que se lla
+ante). El apo de la criatura
+monstruoso
+mará criatura base en a
+cambi
+ajeno, aunque el ho
+y gar planario del monstruo de le
+venda sex el plano Material. Posee
+todos los atributos de la criatura base
+excepto los que se indican.
+Dados de golpe: todos los DG de
+la criatura base pasan a d8 (si soninferiores a d8, en caso contrario son
+idénticos a los de la criatura base
+Velocidad: idéntica a la de la
+Ccoabura base,
+Na CA: el bonificador de ar
+BO madura natural de la criatues
+" base mejora en +5.
+Ataques: idénticos a los de
+la criatura base.
+Daño: idéntico al de la criatura
+ilto, $ de ancho y base, o según se indica en la tabla de abajo, dependiendo de cual sea
+se lleva 4d4 pun- el mayor.
+taque vacia la re- .
+: - ; Tamaño Golpetazo Mordisco Garra Cornada
+lrá escupir ácido, bie ñ
+Minúsculo 1 1 = =
+oese tiempo. Los Diminuto 1d2 142 1
+tica, a menos que Menudo 1d3 1d3 142 1
+irácido, especial Pequeño 104 144 1d3 142
+a menos de la mi- Mediano 106 1d6 144 NS
+La pcia decos Grande 1d8 1d8 1d6 1d4
+uimérico puede Gargantuesco  2d8 2d8 2d6 1d8
+uler cosa que se Colosal 4d6 4d6 2d8 2d6

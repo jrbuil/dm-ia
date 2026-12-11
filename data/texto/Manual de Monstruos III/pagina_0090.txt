@@ -1,0 +1,106 @@
+Gigante Enorme
+Iniciativa: +8
+Velocidad: 35” con cota de bandas (7 casillas); velocidad táctica
+terrestre 50'
+CA: 29 (Destreza +1, natural +14, tamaño —2, cota de bandas +6),
+toque 9, desprevenido 28
+Ataque base/Presa: +17/+37
+Ataque: gran hacha +27 c/c (4d6+18/x3) o golpetazo +27 c/c
+Frente/Alcance: 15/15
+Ataques especiales: aptitudes sortílegas, lamento pavoroso,
+lanzamiento de rocas, robar alma
+Cualidades especiales: alma sanadora, alma vendida, almas
+guardianas, inmunidad al miedo y a la consunción de
+energía, visión en la oscuridad 60, visión en la penumbra
+Tiros de salvación: Fort +25, Ref +17, Vol +21
+Características: Fue 34, Des 13, Con 21, Int 12, Sab 20, Car 25
+Habilidades: Avistar +12, Concentración +19, Conocimiento de
+conjuros +16, Escuchar +12, Intimidar +15, Saber (arcano) +14,
+Saber (historia) +12, Saber (religión) +19, Supervivencia +6
+Dotes: Ataque poderoso, Disparo a bocajarro, Disparo preciso,
+Hendedura, Reflejos rápidos, Soltura con una habilidad (lamento
+pavoroso), Soltura con una habilidad (robar alma), Voluntad de hierro
+Entorno: desiertos templados
+Organización: solitario, pareja o banda (3-8)
+Valor de desafío: 16
+Tesoro: estándar
+Alineamiento: siempre neutral maligno
+Avance: según clase de personaje
+Ajuste de nivel: —
+Este gigante delgado, embutido en una robusta armadura, posee
+unas orejas puntiagudas y una piel de color gris oscuro. Sus manos
+terminan en unas largas garras amarillentas y su mandíbula muestra unos colmillos afilados. Está rodeado por un delgado remolino de
+vapor neblinoso y mientras lo contemplas, la nube de vapor adquiere
+la forma de rostros atormentados que gritan de terror y de dolor.
+Los gigantes de la muerte son una raza de terribles gigantes malignos, que para preservar su imperio de la destrucción, intercambiaron las almas inmortales de todos y cada uno de ellos por un
+poder sacrílego. Fue un mal trato y ahora los gigantes de la muerte
+viven con el error que sus antepasados cometieron. Las almas de
+los gigantes de la muerte están atadas para ser destruidas en el plano
+de Energía negativa y su vínculo con ese dominio profano les otorga
+aptitudes sortílegas y grandes poderes sobre las almas de los demás.
+Los gigantes de la muerte poseen una tonalidad de piel que abarca
+del gris al negro y sus ojos son de color amarillo. Al igual que los
+gigantes de piedra, carecen de pelo; pero al contrario que la mayoría
+de los más gigantes sus orejas son de punta. Sus uñas descuidadas
+conforman unas garras duras y sus dientes son afilados. Un gigante
+de la muerte mide unos 15' de altura y pesa alrededor de 2.000 1b.
+Los gigantes de la muerte hablan gigante y común.
+COMBATE
+Los gigantes de la muerte son oponentes temibles en combate
+cuerpo a cuerpo y poderosos lanzadores de conjuros. Prefieren
+lanzar conjuros en situaciones de combate pero se reservan
+alguno para tácticas oportunas o curarse.
+Lamento pavoroso (Sb): como una acción estándar, un gigante
+de la muerte puede activar a las almas guardianas que vuelan alrededor de su cuerpo para que emitan un lamento de una angustia
+aterradora. Las criaturas vivientes a menos de 100' que escuchen
+este lamento deben realizar un TS de Voluntad. Un éxito indica que
+la criatura queda estremecida hasta que ya no pueda oír el lamento o
+se mueva fuera del alcance. Un fallo significa que la criatura queda
+despavorida mientras continúe oyendo el lamento y permanezca
+dentro del alcance y estremecida durante las 24 horas posteriores.
+Desactivar el lamento pavoroso es una acción estándar. Este es una
+actitud sónica enajenadora. La CD de la salvación se basa en el Carisma.
+Lanzamiento de rocas (Ex): los gigantes de la muerte son
+unos hábiles lanzadores de rocas y tienen un bonificador racial
++1 a sus ataques cuando lanzan rocas. Un gigante de la muerte
+puede lanzar rocas de 60 a 80 lb. (objeto Mediano) hasta cinco
+incrementos de distancia.
+El incremento de alcance es 120' para las rocas de un gigante de la
+muerte.
+Aptitudes sortílegas: 3/día: azote sacrílego (CD 21), disipar
+magia mayor, infringir heridas críticas (+27 toque cuerpo a cuerpo,
+CD 21); 1/día: descarga flamígera (CD 22). Nivel de lanzador 16:.
+Robar alma (Sb): cualquier criatura viviente que tenga 10
+o menos puntos de golpe y se encuentre a menos de 15' de un
+gigante de la muerte, debe realizar con éxito un TS de Fortaleza
+CD 30 cada asalto o morirá instantáneamente. Este es un efecto
+de muerte. La CD de la salvación se basa en el Carisma.
+Cualquier criatura que muera y se encuentre a menos de 15 de
+un gigante de la muerte verá como su espíritu queda absorbido
+en el remolino neblinoso de las almas guardianas que protegen
+al gigante de la muerte. Esas criaturas no pueden ser resucitadas,
+revividas o reencarnadas mientras el gigante de la muerte siga
+vivo. Matar al gigante de la muerte libera las almas.
+Si un gigante de la muerte vivo se encuentra a menos de 15' de
+otro que muere, las almas no son liberadas y son instantáneamente
+transferidas al vivo. Esto es debido al aptitud de robar alma.
+Bajo circunstancias extraordinarias, un gigante de la muerte
+vivo puede liberar un alma que haya capturado.
+Almas guardianas (Sb): las víctimas de un gigante de la
+muerte se convierten en sus guardianas cuando mueren. Cada
+gigante de la muerte está rodeado por una nube que ondea constantemente formada por espíritus intangibles.
+Estos espíritus proporcionan al gigante de la muerte protección y advertencia otorgando la criatura un bonificador a la
+iniciativa, salvaciones, pruebas de Escuchar y Avistar igual a su
+modificador de Carisma.
+Un gigante de la muerte ata sus almas guardianas a él. No son
+fantasmas o muertos vivientes en el sentido habitual y no pueden
+ser dañadas, disipadas o separadas del gigante de la muerte. Sólo
+un intento de expulsión con éxito puede detener a estos espíritus
+durante un tiempo. Si el intento de expulsión consiguiera expulsar o reprender a un muerto viviente con DG igual a los DG del
+gigante, las almas guardianas se desvanecerían durante 1d10 asaltos y el gigante de la muerte perdería los beneficios que le otorgan
+sus almas guardianas, las aptitudes de lamento pavoroso, alma
+sanadora y robar alma hasta que sus almas guardianas regresaran.
+Atraparocas (Ex): una vez por asalto, un gigante de la muerte
+que normalmente sería impactado por una roca (o un proyectil
+de tamaño similar) Puede hacer un TS de Reflejos para coger la
+roca como una acción gratuita.

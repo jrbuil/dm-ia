@@ -1,0 +1,110 @@
+Valor de desafío: igual que la criatura base +1.
+Alineamiento: el alineamiento de la criatura cambia a caótico
+maligno.
+Características: aumenta las de la criatura base como seindica
+a continuación: Fue +6, Con +6.
+Habilidades: una criatura tocada por Lolth obtiene un
+bonificador +4 racial a sus pruebas de Esconderse y Moverse
+sigilosamente.
+Cualidades especiales: una criatura tocada por Lolth dispone de todas las cualidades especiales de la criatura base, más la
+siguiente:
+Impávida (Ex): las criaturas tocadas por Lolth poseeninmunidad
+a todos los efectos de miedo.
+Ajuste de nivel: igual que la criatura base +1.
+ENCUENTROS DE EJEMPLO
+Las criaturas tocadas por Lolth son un grupo selecto, que suelen
+liderar o apoyar a otras de su especie. Acompañan a las sacerdotisas
+de Lolth, vigilan los templos de la diosa y actúan como monturas
+o bestias de guerra mejoradas en los ejércitos drow. Á veces, un
+sirviente predilecto de Lolth puede recibir esta bendición.
+Individuo (NE 1-12): una criatura tocada por Lolth solitaria
+suele ser un guardián o agente de élite.
+NE 3: una araña monstruosa tocada por Lolth acecha entre los
+bajorrelieves arácnidos de un templo menor a la diosa. Su gran
+habilidad en Esconderse hace difícil distinguirla de su entorno,
+y esperará a que la presa potencial se haya acercado lo suficiente
+para atacar. Un cuidador de sabandijas drow (La Infraoscuridad,
+pag. 35) ha entrenado a su araña para que no ataque a nadie que
+lleve el símbolo sagrado de Lolth.
+NE 11: un bébilith tocada por Lolth merodea por las paredes de
+una sima subterránea, cazando a las drañas que habitan en las cuevas
+de su interior. A veces se lleva consigo a alguna presa atrapada en
+su telaraña de vuelta al Abismo, ya sea para devorarla a placer o por
+petición de la reina de los Fosos de la telaraña demoníaca.
+Patrulla (NE 3-15): lostocados por Loltha menudo ascienden a posiciones de poder dentro de los drow, teniendo el mando de escuadrones
+de élite que patrullan el territorio cercano a las ciudades drow.
+NE 9: Inzadila, una exploradora drow tocada por Lolth como la
+descrita antes, tiene órdenes de cazar alos khóldrizh (Monstruos de
+Faerún, página 57) que lideran a sus quitinosos en asaltos contra
+su ciudad natal. Aunque a menudo trabaja sola cuando espía sus
+NSERIES ZEN ERIN EEE
+CONOCIMIENTO SOBRE LAS CRIATURAS
+TOCADAS POR LOLTH
+Los personajes con rangos en Saber (religión) pueden aprender más
+cosas sobre las criaturas tocadas por Lolth. Cuando un personaje
+realice una prueba con éxito descubrirá estos datos, incluyendo los
+de las CD inferiores.
+La criatura base y sus características deben ser identificadas por
+separado, de acuerdo con el tipo de criatura correspondiente.
+Saber (religión)
+(ep) Resultado
+15 Esta es una criatura tocada por Lolth, un espécimen
+superior. Lolth es la diosa araña de los drow y Reina
+de los Fosos de la telaraña demoníaca.
+15+VD Las criaturas tocadas por Lolth pueden ser de casi
+cualquier tipo, y sufren un gran aumento de su
+Fuerza y Constitución. También carecen de miedo
+por completo.
+movimientos, cuando debe entrar en acción cuenta con un escuadrón de cuatro exploradores drow de nivel 4.
+ECOLOGIA
+Las criaturas tocadas por Lolth existenjunto a los drow y sus aliados.
+Aveces sirven directamente a Lolth en los Fosos de la telaraña demoníaca, o son enviadas a misiones concretas por la reina araña.
+Entorno: las criaturas tocadas por Lolth suelen ser halladas
+bajo tierra, sin importar el hábitat natural de la criatura base, si
+bien es cierto que muchas de ellas ya eran de por sí habitantes de
+los reinos subterráneos.
+Aquellas que sirven directamente a la reina araña moran en la
+Telaraña demoníaca, la capa 66 del Abismo.
+Características físicas típicas: una criatura tocada por Lolth
+es mucho más musculosa y voluminosa que las criaturas normales
+de su tipo. Será más alta si es bípeda, y su coloración más oscura que
+la de la criatura base. Esta coloración también permite a la criatura
+fundirse mejor con las sombras. A veces mostrará algún emblema
+sutil, que demuestre su estatus como favorita de la diosa.
+Alineamiento: una criatura tocada por Lolth cambia su alineamiento a caótico maligno, para adecuarse al de la diosa de las
+arañas.
+TESORO TÍPICO
+Sila criatura base poseía algún tesoro, la criatura tocada por Lolth lo
+conservará, de acuerdo con su VD. Seguirá prefiriendo los mismos
+tipos de objeto que los especímenes normales de su tipo.
+LAS CRIATURAS TOCADAS
+POR LOLTH EN EBERRON
+Lolth no está presente en los panteones principales de Eberron,
+ni se la adora entre las sectas menores. La mayoría de drow de
+Eberron adora a la Furia, y esta siniestra diosa de la pasión cumple
+el papel de Lolth en muchos aspectos. La plantilla de tocado por
+Lolth podría emplearse en una campaña en Eberron, alterando
+sólo su nombre para crear criaturas “tocadas por la Furia”. Los drow
+de Xen'drik adoran a Vulkoor, una deidad escorpión que podría
+bendecir a sus seguidores de la misma forma.
+Las sectas del Dragón inferior son numerosas y variopintas. Los
+objetos de su adoración podrían serantiguos infernales o espíritus
+olvidados en las tierras civilizadas, por lo que introducira Lolth en
+Eberron es tan sencillo como inventar una secta que adore a una
+demonio arácnida. Lolth podría ser incuso un rajá rakshasa, un
+poderoso señor supremo infernal atrapado en las profundidades
+de Khyber.
+LAS CRIATURAS TOCADAS
+POR LOLTH EN FAERUN
+Los magistrados drow (La Infraoscuridad, página 42) son caballeros
+temidos que adoran a Selvetarm, el campeón de Lolt. Su servicio
+les concede algunos poderes temibles y pueden tener monturas
+arácnidas como sirvientes. Estos temibles campeones suelen
+recibir la bendición de ser tocados por Lolt, lo cual los hace aún
+más peligrosos en combate y potencia su veneno mientras están
+en forma de araña. Un magistrado con una bendición especial
+podría tener también un ayudante tocado por Lolt.
+En la metrópolis drow de Menzoberranzan, los guardianes
+tocados por Lolt protegen las academias de entrenamiento de
+Tier Breche. Guardaespaldas tocados por Lolt también vigilan a
+los nobles de mayor rango, cuando se aventuran fuera de la cuestionable seguridad de sus haciendas.

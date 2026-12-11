@@ -1,0 +1,121 @@
+¿y hasta 50 Ib. de objetos); 3 al día: bola de fuego (CD 19) y rayo relampagueanle
+(CD19). Estas aptitudes son como los conjuros lanzados por un lanzador de
+15'nivel. La CD de la salvación utiliza el bonificador de Carisma,
+Aturdimiento (Sb): cuando un diablo astado alcanza a un enemigo
+consu ataque de cadena armada, el oponente debe tener éxito en una sal-
+“vación de Fortaleza (CD 27) o quedará aturdido durante 1d4 asaltos. La CD:
+dela salvación utiliza el bonificador de Fuerza. Esta aptitud es un efecto |
+del diablo astado, no de la cadena armada.
+| Aura de miedo (Sb): como acción gratuita, un diablo astado puede |
+Torar un aura de miedo de 5' de radio. Toda criatura en el área debe tener
+éxito en una salvación de Voluntad (CD 23) o será afectada como si lo fuera
+Iporun conjuro de miedo lanzado por un lanzador de 15 nivel. La criatura
+| que tenga éxito en su salvación no podrá ser afectada durante 24 horas por
+“laura de ese mismo diablo astado. Los demás baatezu son inmunes a esta
+aura. La CD de la salvación utiliza el bonificador de Carisma.
+Convocar baatezu (St): una vez al día, un diablo astado puede intentar convocara 210 lémures o 1d6 diablos barbados con un 50% de posibilidades de
+E éxito, a 1d6 diablos punzantes con un 35% de posibilidades o bien a otro diablo |
+astado.con un 20%. Esta aptitud es equivalente a un conjuro de 6" nivel. j
+| Herida infernal (Sb): el daño que un diablo astado inflige con su cola,
+"provoca una herida sangrante. Una criatura herida perderá 2 puntos de golpe
+adicionales por asalto. La herida no se cura de forma natural y es resistente a los
+conjuros de curación. La pérdida continua de puntos de golpe puede pararse
+mediante una prueba de Sanar (CD 24), un conjuro de cunay, o uno de sanar.
+Sin embargo, un personaje que intente lanzar un conjuro de curar o de sanar
+bre una criatura herida por la cola de un diablo astado deberá tener éxito en
+aprueba de nivel de lanzador (CD 24), o el conjuro no tendrá efecto alguno
+Ispbre el personaje herido. Una prueba de Sanar con éxito parará de forma auto-
+Iimática la pérdida de puntos de golpe así como permitirá la recuperación de
+puntos de golpe. La CD de la salvación utiliza el bonificador de Constitución.
+| Regeneración (Ex): un diablo astado sufre el daño normal infligido
+por las armas plateadas de alineamiento bueno, y por conjuros y efectos
+Iconel descriptor bueno,
+DIABLO BARBADO (BARBAZU)
+Ajeno Mediano (baatezu, extraplanario, legal, maligno)
+Dados de golpe: 6d8+18 (45 pg)
+Iniciativa; +6
+Velocidad: 40' (8 casillas)
+CA: 19 (+2 Des, +7 natural), toque 12, desprevenido 17
+Ataque base/Presa: +6/+8
+Ataque: guja +9 c/c (1d10+3 más herida infernal) o garra +8 c/c (1d6+2) |
+“Ataque completo: guja +9/+4 c/c (1d10+3 más herida infernal) o 2
+Espacio/Alcance: 5/5 (10' con guja)
+Ataques especiales: barba, convocar baatezu, frenesí de batalla, herida
+infernal
+¡Cualidades especiales: inmunidad al fuego y al veneno, RD 5/buena
+Lo plateada, RC 17, resistencia al ácido 10 y al frío 10, telepatía hasta
+00, ver en la oscuridad, visión en la oscuridad hasta 100'
+ISalvaciones: Fort +8, Re£+7, Vol +5
+"Características: Fue 15, Des 15, Con 17, Int 6, Sab 10, Car 10
+“Habilidades: Averiguar intenciones +9, Avistar +9, Diplomacia +2,
+Esconderse +11, Escuchar +9, Moverse sigilosamente +9, Trepar +11
+Dotes: Ataque poderoso, Iniciativa mejorada, Soltura con un arma (guja)
+“Entorno: los nueve infiernos de Baator
+Organización: solitario, pareja, equipo (3-5) o escuadra (6-10)
+"Valor de desafío: 5
+Tesoro: estándar
+¡Alineamiento: legal maligno (siempre)
+lAvance; 7-9 DG (Mediano); 10-18 DG (Grande)
+lAjuste de nivel: +6
+a primera cosa que destaca de esta criatura es la enorme guja con dientes. de
+slera que porta. Las orejas puntiagudas del monstruo y su piel húmeda y escamosa lo señalan como un ajeno. Posee una larga cola, pies y manos terminados |
+en garras y una barba desagradable que cuelga formando mechones.
+Los diablos barbados, también llamados barbazu, sirven como tropas de
+choque en los ejércitos infernales, encabezando la vanguardia de los ataques en que participan las masas de lémures. Entre guerras, encuentran
+empleo como guardias y centinelas de los diablos más poderosos. Cada
+diablo barbado empuña una guja con dientes de sierra.
+Un diablo barbado mide 6' de alto y pesa unas 325 lb.
+Combate
+Los diablos barbados son agresivos y adoran combatir. Se deleitan en su
+frenesí de batalla, sembrando el caos total entre sus enemigos.
+Las armas naturales de un diablo barbado, así como cualquier arma que
+esgrima, se consideran como de alineamiento legal y maligno para los
+efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: teleportar mayor (solamente a sí
+mismo y hasta 50 lb. de objetos). Esta aptitud es como un conjuro lanzado
+por un lanzador de 12? nivel.
+Barba (Ex): cuando un diablo barbado alcanza a un mismo oponente con
+ambos ataques de garra, también le golpea automáticamente con su barba. La
+criatura golpeada deberá tener éxito en una salvación de Fortaleza (CD 16)
+o se contagiará de una espantosa enfermedad llamada escalofríos diabólicos
+(periodo de incubación: 1d4 días; daño: 1d4 Fuerza). Este daño será infligido
+cada día hasta que la criatura afectada logre tener éxito en tres salvaciones
+consecutivas de Fortaleza, la enfermedad sea curada mágicamente o la criatura muera. La CD de la salvación utiliza el bonificador de Constitución.
+Convocar baatezu (St): una vez al día, un diablo barbado puede intentar
+convocar a 2410 lémures con un 50% de posibilidades de éxito, o bien a
+otro diablo barbado con un 35% de posibilidades. Esta aptitud es equivalente a un conjuro de 3.:" nivel.
+Frenesí de batalla (Ex): dos veces al día, un diablo barbado puede
+dejarse llevar por un frenesí de batalla similar a la aptitud de furia bárbara
+(+4 a Fuerza, +4 a Constitución, bonificador de moral +2 a l:
+Voluntad, penalizador 2 a la CA), para obtener un bonificador +2 de moral
+en el ataque y daño y 12 puntos de golpe adicionales. Este frenesí dura 6
+s salvaciones de
+asaltos, y el diablo barbado no sufre ningún efecto adverso cuando finaliza.
+Herida infernal (Sb): el daño que un diablo barbado inflige con su
+guja proyoca una herida sangrante. Una criatura herida perderá 2 puntos
+de golpe adicionales por asalto. La herida no se cura de forma natural y es
+resistente a los conjuros de curación. La pérdida continua de puntos de
+golpe puede pararse mediante una prueba de Sanar (CD 16), un conjuro
+de curar, o uno de sanar. Sin embargo, un personaje que intente lanzar un
+conjuro de curar o de sanar sobre una criatura herida por la guja de un
+diablo barbado deberá tener éxito en una prueba de nivel de lanzador
+(CD 16), o el conjuro no tendrá efecto alguno sobre el personaje herido.
+Una prueba de Sanar con éxito parará de forma automática la pérdida de
+puntos de golpe así como permitirá la recuperación de puntos de golpe.
+La herida infernal es una aptitud sobrenatural del diablo barbado, no de su
+arma. La CD de la salvación utiliza el bonificador de Constitución.
+DIABLO DE LA SIMA
+Ajeno Grande (baatezu, extraplanario, legal, maligno)
+Iniciativa: +12
+Velocidad: 40' (8 casillas), VÍ 60 (regular)
+CA: 40 (1 tamaño, +8 Des, +23 natural), toque 17, desprevenido 32
+Ataque base/Presa: +18/+35
+y mordisco +28 c/c (4d6+6 más veneno más enfermedad) y coletazo
+Espacio/Alcance: 10/10'
+Ataques especiales: agarrón mejorado, aptitudes sortilegas, aura de
+miedo, constreñir 2d8+26, convocar baatezu
+Cualidades especiales: inmunidad al fuego y al veneno, RD 15/buena
+y plateada, regeneración 5, RC 32, resistencia al ácido 10 y al frio 10,
+telepatía hasta 100, ver en la oscuridad, visión en la oscuridad hasta 100
+Salvaciones: Fort +19, Ref +19, Vol +21
+Características: Fue 37, Des 27, Con 27, Int 26, Sab 26, Car 26

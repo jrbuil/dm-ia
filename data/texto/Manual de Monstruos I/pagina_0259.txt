@@ -1,0 +1,122 @@
+Forma gaseosa (Sb): como acción estándar, el vampiro puede adoptar
+forma gaseosa a voluntad (igual que el conjuro, lanzado por un lanzador
+de 5.* nivel), pero puede continuar con ella indefinidamente y tiene una
+velocidad voladora de 20', con maniobrabilidad perfecta.
+Reducción del daño (Sb): el cuerpo de un vampiro es muy resistente, lo
+que le concede reducción del daño 10/plateada y mágica. Las armas naturales de un vampiro se consideran como un arma mágica para los efectos.
+de sobreponerse a la reducción del daño. |
+Resistencia a la expulsión (Ex): un vampiro posee un +4 de resistencia a la
+expulsión.
+Resistencias (Ex): esta criatura posee resistencia a la electricidad 10 y al
+frío 10.
+Trepar cual arácnido (Ex): el vampiro puede escalar superficies verticales
+igual que con el conjuro trepar cual arácnido.
+Características: incrementa de este modo las poseídas por la criatura
+base: Fue +6, Des +4, Int +2, Sab +2, Car +4. Como criaturas muertas vivientes, los vampiros carecen de puntuación en Constitución.
+Habilidades: los vampiros poseen un bonificador racial de +8 a sus
+pruebas de Averiguar intenciones, Avistar, Buscar, Engañar, Esconderse,
+Escuchar y Moverse sigilosamente. Por lo demás, igual que la criatura
+base.
+Dotes: los vampiros obtienen las dotes de Alerta, Esquiva, Iniciativa
+mejorada, Reflejos de combate y Reflejos rápidos, siempre y cuando cumplan los prerrequisitos y no las posean de antemano.
+Entorno: cualquiera, por regla general el mismo de la criatura base.
+Organización: solitario, pareja, banda (3-5) o comitiva (1-2 más 2-5
+engendros vampíricos)
+Valor de desafío: el mismo de la criatura base +2.
+Tesoro: doble estándar
+Alineamiento: cualquiera maligno (siempre)
+Avance: según clase de personaje
+Ajuste de nivel: el mismo de la criatura base +8,
+Debilidades de los vampiros
+A pesar de su poder, los vampiros también poseen una serie de debilidades.
+Cómo repeler a un vampiro: los vampiros no pueden soportar el
+fuerte olor del ajo y no entrarán en ningún lugar que se haya rodeado
+con éste. Asimismo, se apartan de los espejos o de los símbolos
+sagrados que se les muestren con firmeza. Estas cosas no hacen daño
+alguno al vampiro; simplemente, lo mantienen a raya. Un vampiro
+que retroceda debe mantenerse al menos alejado 5' de una criatura
+que sostenga el espejo o el símbolo sagrado, y no puede tocarla ni
+efectuar ataques contra la criatura que sostenga el objeto durante el
+resto del encuentro. Mantener a un vampiro acorralado es una acción
+estándar.
+Los vampiros también son incapaces de cruzar el agua corriente,
+aunque pueden ser llevados sobre ella mientras descansan en sus
+ataúdes o viajan a bordo de un barco. Son totalmente incapaces de
+entrar en una casa (o cualquier otro edificio) a cuyo interior no les
+haya invitado alguien con autoridad para hacerlo. Pueden entrar
+libremente en lugares públicos, pues, por definición, están abiertos a
+todo el mundo.
+Cómo matar a un vampiro: reducir a 0 o menos los puntos de
+golpe de un vampiro lo deja imposibilitado, pero no lo destruye. Sin
+embargo, ciertos ataques pueden acabar con él.
+Todo vampiro que sea expuesto directamente a la luz del sol quedará desorientado: sólo podrá llevar a cabo.una acción de ataque o
+movimiento y quedará destruido por completo al siguiente asalto si no
+logra escapar. Asimismo, sumergirlo en agua corriente le robará una
+tercera parte de sus puntos de golpe cada asalto, hasta destruirlo por
+completo al final del tercer asalto de inmersión.
+Atravesar el corazón de la criatura con una estaca de madera acabará
+con ella instantáneamente. Sin embargo, el vampiro volverá a la vida
+si se le quita la estaca, a no ser que su cuerpo sea destruido. Una táctica
+popular es cortar la cabeza de la criatura y llenarle la boca con hostias
+consagradas (o su equivalente).
+PERSONAJES VAMPIROS 7
+Los vampiros son siempre caóticos malignos, lo que hace que ciertos!
+personajes pierdan sus aptitudes de clase (tal y como se indica en/
+el Capítulo 3: clases, del Manual del jugador). Además, ciertas clases!
+sufren penalizaciones adicionales, |
+Clérigos: los clérigos pierden su capacidad de expulsar muertos
+vivientes, pero obtienen la de reprenderlos. Esto no afecta a quien esté
+controlando al propio vampiro ni a ningún otro vampiro a las órdenes.
+de su amo. 4
+Los clérigos vampiros tienen acceso a los dominios de Caos, Des.
+trucción, Mal y Superchería. Y
+Hechiceros y magos: estos personajes conservan sus aptitudes de
+clase; no obstante, si el personaje posee un familiar (distinto de una
+rata o un murciélago), el vínculo entre ambos se romperá, y el familiar:
+rehuirá a su antiguo compañero. 3
+El personaje podrá convocar a un familiar distinto, pero éste deberá
+¿ser una rata o un murciélago.
+== VARGOUILIE
+Ajeno Pequeño (extraplanario, maligno) /
+Dados de golpe: 1d8+1 (5 pg)
+Iniciativa: +1 ]
+Velocidad: Vl 30' (6 casillas) (buena) j
+CA: 12 (+1 tamaño, +1 Des), toque 11, desprevenido 11 |
+Ataque base/Presa: +1/-3 Y
+Ataque: mordisco +3 (1d4 más veneno) |
+Ataque completo; mordisco +3 (1d4 más veneno) —
+Espacio/Alcance: 5'/5' 8
+Ataques especiales: beso, chillido, veneno 8
+Cualidades especiales: visión en la oscuridad hasta 60'
+Salvaciones: Fort +3, Ref+3, Vol +3 J
+Características: Fue 10, Des 13, Con 12, Int 5, Sab 12, Car 8 — |
+Habilidades: Avistar +5, Esconderse +9, Escuchar +5, Intimidar+3,
+Moverse sigilosamente +5 —Y
+Dotes: Sutileza con las armas
+Entorno: las profundidades tarterianas de Cárceri
+Organización: agrupamiento (2-5) o turba (6-11)
+Valor de desafío: 2
+Tesoro: ninguno
+Alineamiento: neutral maligno (siempre)
+Avance: 2-3 DG (Pequeño)
+Ajuste de nivel: —
+Esta criatura tiene la apariencia de una cabeza humana horrible y deformada, sus
+pendida en el aire mediante alas correosas. En lugar de pelo, está coronado porno z
+zarcillos retorcidos, y sus ojos brillan con una amenazadora llama vende.
+Estas criaturas repugnantes entran en el mundo desde las simas mís
+profundas del plano de Cárceri, y merodean por los cementerios, ruin, j
+y demás lugares de muerte y decadencia. | y
+El vargouille es ligeramente más grande que una cabeza humana, cer
+de 18” de alto, con una envergadura de alas de 4 y un peso que rondalas10 (
+Los vargouilles hablan infernal. F
+COMBATE —Y
+El vargouille ataca mordiendo con sus afilados dientes, pero su ataque: J
+especial lo hace aún más peligroso. Las armas naturales de un vargouil
+así como cualquier arma que esgrima, se consideran como de alinez:
+miento maligno para los efectos de sobreponerse a la reducción del das
+Beso (Sb): con un ataque de toque con éxito, el vargouille puede
+una víctima paralizada, dando lugar a una terrible transformación, Elopo:
+nente afectado debe tener éxito en una salvación de Fortaleza (CD 15)0!
+se transformará en un vargouille en 24 horas, y a veces mucho más rápide C
+mente, Tira 1d6 de forma separada para cada fase de la transformación. Pi V
+mero, en un periodo de 1d6 horas, la víctima pierde todo el pelo. Después dl

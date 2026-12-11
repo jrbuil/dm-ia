@@ -1,0 +1,86 @@
+Armand
+Humanoide monstruoso Pequer
+Iniciativa: +3
+Velocidad: 20' (4 casillas), Ec 10'
+Clase de armadura: 18 (tamaño +1, Destreza +3, natural toque 14, desprevenido 15
+Ataque base/Presa: +5/+1
+Ataque: garra +10 c/c (1d4)
+Ataque completo: 2 garras +10 c/c (1d4)
+Espacio/Alcance: 5/5
+Ataques especiales: —
+Cualidades especiales: estabilidad, posición defensiva,
+visión en la oscuridad 60'
+Salvaciones: Fort +4, Ref +7, Vol +4
+Características: Fue 11, Des 17, Con 17,
+Habilidades: Avistar +8, Escuchar +8, Supervivenc
+Dotes: Soltura con un arma (garra),
+Sutileza con un arma
+Entorno: desiertos templados
+Organización: solitario, pareja o grupo
+(2-9 más 1 guardián de 4? nivel)
+Valor de desafío: 3
+Tesoro: estándar
+Alineamiento: normalmente legal neutral
+Avance: según clase de personaje
+Ajuste de nivel: +3
+— La velocidad táctica terrestre de un armand es 20' y tiene una
+velocidad cavando de 10,
+— Visión en la oscuridad 60".
+— Dados de golpe raciales: un armand comienza con cinco niveles
+de humanoide monstruoso, lo cual le proporciona 5d8 DG, un
+ataque base de +5 y un bonificador a los TS de Fort +1, Ref +4 y
+— Habilidades raciales: los niveles de humanoide monstruoso
+de un armand le proporcionan unos puntos de habilidad
+igual a 8 x (2+modificador de Int, mínimo 1). Sus habilidades
+cláseas son Avistar, Escuchar, Saltar y Supervivencia. Tienen
+un bonificador racial +4 a las pruebas de Supervivencia.
+— Dotes raciales: los niveles de humanoide monstruoso de un
+armand le proporcionan dos dotes.
+— Bonificador de armadura natural +4.
+— Armas naturales: garra (1d4).
+— Cualidades especiales (ver anteriormente): Estabilidad, Posición defensiva.
+— Idiomas automáticos: común y armándico. Idiomas adicionales: élfico, gigante, gnomo, trasgo, silvano.
+— Clase predilecta: monje.
+— Ajuste de nivel +3.
+Armand guardián, Mnj 4 nivel
+10 Humanoide monstruoso Pequeño
+4), 24 (tamaño +1, Destreza +4, natural +4, Sab +3, brazales de
+armadura +2), toque 18, desprevenido 20
+ráfaga de golpes, impacto ki (mágico) 4
+caída ralentizada 20, estabilidad, evasión,
+mente en calma, movimiento rápido,
+posición defensiva,
+visión en la oscuridad 60
++13 contra encantamientos)
+la +4 Averiguar intenciones +7, Avistar +15, Escuchar +15,
+Saltar +6, Supervivencia +7
+Desviar flechas*, Esquiva, Impacto sin arma
+mejorado*,, Movilidad, Presa mejorada”,
+Soltura con un arma (impacto sin arma),
+Sutileza con un arma
+desiertos templados
+solitario o grupo (1 más 2-9 armand)
+estándar más las posesiones que aparecen abajo
+normalmente legal neutral
+según clase de personaje
+LOS ARMAND EN EBERRON
+Los armand habitan el desierto de Menechtarun, en el continente
+de Xendrik. Disfrutan de relaciones cordiales con los gigantes
+de arena del Sargazo dorado y comercian a menudo con ellos.
+También realizan negocios con varios pueblos caprinos y tribus
+orcas en los Colmillos de Angarak, una cadena montañosa al este
+del desierto. Una tribu de armand normalmente construye un
+puesto de caravanas alrededor o cerca de un oasis del desierto y
+abre sus puertas a los mercaderes, aventureros y a otros visitantes
+pacíficos.
+LOS ARMAND EN FAERÚN
+Hace milenios, los armand vagaban libremente por el desierto de
+Anaurokh, manteniendo un gran monasterio y puesto comercial
+en las estribaciones de Azrhat. Sin embargo, el Imperio de las
+sombras destruyó el monasterio y las escasas tribus armand
+que sobrevivieron fueron conducidas al sur hacia las agujas de
+la Cimitarra, en Saiyaddar. Aquí, un hambriento dragón azul
+llamado Jyrrazhazur esclavizó a los armand, devorando a clanes
+enteros que rehusaron rendirle obediencia. Un día, el dragón
+desapareció de Anaurokh, y desde entonces los nómadas armand
+han deambulado por Saiyaddar como un pueblo libre.

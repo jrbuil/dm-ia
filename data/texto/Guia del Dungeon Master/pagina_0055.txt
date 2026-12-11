@@ -1,0 +1,92 @@
+de encontrar monedas de platino, un 5% de posibilidades de conseguir
+una gema, otro 5% de conseguir un objeto de arte, un 24% de encontrar
+un objeto mundano, y un 5% de posibilidades de conseguir un objeto
+menor.
+Puedes usar la tabla 3-5: tesoro, primero para las gemas, los objetos de
+arte y los objetos. Suma el valor de los objetos generados por la tabla y
+¡después resta ese total del nivel de tesoro correspondiente de la tabla 3-3:
+I valores de tesoro por encuentro, Lo que queda es el valor de las monedas.
+| Elige tipos y cantidades de monedas para com-
+¿pletarlo,
+También puedes saltarte la tabla y basar los
+| tesoros en lo que debería ser su valor global.
+¿Por ejemplo, puesto que cada tesoro de nivel 5 vale 1.600 po (de media),
+siete de ellos deberían valer
+dia). Puedes tirar di-
+¡rectamente en
+¿las otras ta-
+¡blas (Tabla 3-6: gemas, Tabla 3-7:
+objetos de «a
+arte, etc.). Pa- >
+las tiradas,
+necesitas saber el valor medio de cada tabla; consulta la tabla 3-4:
+¡valores medios de los tesoros. Por un tesoro valorado en 11.200 po
+¡puedes tirar por un objeto mágico intermedio (10.000 po) y un objeto
+¡de arte (1,100 po) o tirar por cuatro objetos mágicos menores (1.000
+| po cada uno) y cinco gemas (275 po cada una), dejando el remanente
+¡como monedas del valor adecuado. Dependiendo de tus tiradas, pue-
+¡des valorar el tesoro por debajo de la media, o muy por encima, pero a
+¡lo largo de una campaña debería quedar, en conjunto, cerca del valor
+medio.
+TRAS EL TELÓN:
+VALORES DE TESORO
+Existe una relación entre las tablas 5-1: riqueza del personaje según el nivel,
+3-5: tesoro, y tabla 3-2: dificultad de los encuentros. Escribir aventuras que
+sigan las reglas de este capítulo y que usen la tabla 3-2: dificultad de los
+encuentros, podría generar suficiente tesoro usando la tabla 3-5: tesoro,
+como para que los personajes siempre tuvieran las cantidades de riqueza
+descritas en la tabla 5-1. De hecho, dichas aventuras proporcionarían más
+riqueza, porque los personajes gastarán parte de su dinero en rollos de
+pergamino, pociones, munición y alimentos, los cuales pueden usarse en
+el transcurso de las aventuras.
+Como puedes ver, las recompensas que usan estas tablas generan más
+riqueza de la indicada. Suponemos que los personajes usan ese dinero
+adicional en gastos como revivir a los muertos, las pociones, los rollos de
+pergamino, la munición, los alimentos, etc.
+Tu trabajo consiste en comparar el dinero obtenido en los encuentros
+con la ganancia de riqueza prevista mostrada en la siguiente tabla. Si tu
+aventura tiene más tesoro, redúcelo. Si tu aventura tiene menos tesoro,
+coloca suficiente tesoro no relacionado con encuentros para que el valor
+encaje (ver 'Otros tesoros', más adelante).
+Tu trabajo también consiste en asegurarte de que las ganancias se distribuyan equitativamente. La tercera columna de la tabla muestra que cada
+personaje debería conseguir una parte equivalente de tesoro en una aventura. Si un sólo objeto, como un bastón mágico, ocupa la mayor parte del
+tesoro, entonces la mayor parte del grupo no obtiene recompensa por sus
+esfuerzos. Aunque eso puede arreglarse en aventuras posteriores, es mejor
+usar los métodos descritos en este capítulo para asegurarse una distribución equitativa de la riqueza.
+valorados en 11.200 po, puedes escoger vola y gemas con un valor del
+5.000 a 6.000 po y objetos mágicos del Capítulo 7: objetos mágicos, para;
+llegar al valor total. - y
+Los magos y el tesoro.
+¡Si estás diseñando un encuentro con un mago, resta el valor del libro
+de conjuros y los componentes materiales (ver 'Cómo vender un libro,
+de conjuros”, en el Capítulo. 10 del Manual del jugador),
+para t tesoro. Como alternativa, puedes sumar el]
+valor de todos los componentes y del libro de,
+conjuros y comparar el total con la tabla 3-3: valores de tesoro!
+a Por encuentro. Busca/
+Bb el nivel que se
+_ 2Aproxime
+2 más a ese total,
+y réstalo del.
+“nivel del encuentro. Usa ese
+nivel nuevo para generar el resto del;
+Tesoros personalizados
+Puede que desees construir un tesoro.
+ES personalizado para. un monstruo más,
+eS e difícil, el cabecilla de la conspiración,
+el líder del ejército mercenario, u otr
+» Encuentro especial, El valor del tesoro se sigue determinando con la tabla 3-3: valores de te-,
+soro por encuentro, pero en vez de tirar en la tabla 3-5: tesoro, a
+los objetos. —
+Cuando hagas eso, no dediques más de la mitad del valor del tesoro pa
+ra el encuentro a objetos que puedan usarse durante éste. Si todos los ob-'
+COMPARACIONES DE RIQUEZA
+Nivel Incremento de Tesoro por Tesoro por
+del grupo riqueza previsto encuentros personaje
+Incremento de riqueza previsto: es lo que indica la tabla 5-1 que un
+personaje debería ganar mientras llega hasta el siguiente nivel.
+Tesoro por encuentros: es el valor de tesoro medio de la tabla 3-3: valores
+de tesoro por encuentro, multiplicado por 13'33 encuentros.
+Tesoro por personaje: es el tesoro por encuentros dividido por cuatro, el
+grupo previsto. Las cantidades están redondeadas a la pieza de oro más
+cercana.

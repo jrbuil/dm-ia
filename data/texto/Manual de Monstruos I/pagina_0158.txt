@@ -1,0 +1,80 @@
+Esta criatura posee una forma vagamente humanoide. Mide cerca de 18” de
+alto y tiene unas alas que abiertas abarcan 2' de largo. Su piel parece áspera y
+verrugosa, y tiene una boca cuajada de dientes como agujas.
+Un homúnculo es un sirviente diminuto, creado por un mago. Aunque
+débiles como combatientes, estas criaturas son muy eficaces como espías,
+mensajeros y exploradores.
+El creador de un homúnculo determina sus rasgos.
+Un homúnculo es poco más que una herramienta diseñada para realizar
+“encargos; una extensión de su creador, con el que comparte el mismo alinea-
+'miento y naturaleza. Aunque no puede hablar, el proceso de creación lo une
+telepáticamente con su creador. Sabe lo que su amo sabe y puede transmictitletodo lo que vea y oiga hasta una distancia de 1.500. Un homúnculo
+nunca viajará más allá de esta distancia voluntariamente, aunque sí
+podría ser llevado por la fuerza. Si esto ocurriera, la criatura haría
+todo lo que estuviera en su mano para recuperar el contacto con
+¡suamo. Un ataque que destruya a este ser infligirá 2d10 puntos de
+daño a su amo. Si éste fuera asesinadomuriera, el homúnculo tam-
+¡bién moriría, y su cuerpo se desharía rápidamente en un charco de icor.
+COMBATE
+venenosos.
+Veneno (Ex): herida, salvación Fortaleza (CD 13); daño
+inicial dormir durante 1 minuto, daño secundario dormir
+durante 5d6 minutos. La CD de la salvación utiliza el bonifi-
+¡cador de Constitución e incluye un bonificador racial de +2.
+CONSTRUCCIÓN
+¿Un homúnculo se forma a partir de una mezcla de arcilla, ceniza, mízde Y
+¿mandrágora, agua de manantial y una pinta de la sangre del propio creador
+(unajarra o frasco). Los materiales cuestan 50 po. El amo de la criatura puede
+dar forma al cuerpo él mismo o contratar a otros para que lo hagan. Crear el
+' cuerpo requiere una prueba de Artesanía (escultura o alfarería) de CD 12.
+i Una vez esculpido, el cuerpo debe ser animado mediante un prolongado
+ritual mágico que necesita un laboratorio o taller preparado especialmente,
+parecido al laboratorio de un alquimista y cuyo montaje cuesta 500 po. Si el
+creador está construyendo personalmente el cuerpo de la criatura,
+la construcción y el ritual pueden llevarse a cabo al mismo tiempo. añ
+Pueden crearse homúnculos que tengan más de 2 DG, pero cada DG
+adicional añade +2.000 po al coste de creación.
+Fabricar constructo (consulta la página 304 al respecto), imagen múltiple, ojo arcano, remendar, el lanzador debe ser al menos de 4*nivel. Precio -o:
+(nose vende nunca). Coste 1.050 po +78 PX.
+Chillón
+Planta Mediana
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: 5
+Velocidad: 10)
+CA: 8 (=5 Des, +3 natural), toque 5, desprevenido
+Ataque base/Presa: +1/4
+Ataque: —=
+Ataque completo: —
+Espacio/Alcance: s'/0
+Ataques especiales: chillido
+Cualidades especiales: — rasgos de planta, visión en la penumbra
+Salvaciones: Fort +4, Ref—, Vol —+
+Características: Fue —, Des —, Con 13, Int -, Sab 2, Car 1
+Entorno: subterráneo
+Organización: solitario o recubrimiento (3-5)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 3 DG (Mediano)
+Ajuste de nivel: —
+AO HONGO
+A diferencia de los hongos normales, que son inofensivos para los seres
+vivos, las dos especies que te describimos aquí (el chillón y el hongo violáceo) pueden resultar peligrosas para los aventureros incautos.
+Un hongo carece de clorofila y verdaderas raíces, hojas o tallos verdaderos. Incapaces de llevar a cabo la fotosíntesis, existen como
+parásitos, deshaciendo lentamente la materia orgánica,
+Aunque los dos tipos de criaturas que te describimos aquí existen por separado, a menudo
+conviven en el mismo entorno. 4
+Hongo violáceo
+Planta Mediana
+10' (2 casillas)
+8 13 (1 Des, +4 natural), toque 9, desprevenido 13
+tentáculo +3 c/c (1d6+2 más veneno)
+4 tentáculos +3 c/c (1d6+2 más veneno)
+veneno
+rasgos de planta, visión en la penumbra
+subterráneo
+solitario, recubrimiento (2-4) o recubrimiento mixto (2-4
+hongos violáceos y 3-5 chillones)
+ninguno
+neutral (siempre)
+3-6 DG (Mediano)

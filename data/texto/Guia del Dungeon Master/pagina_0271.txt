@@ -1,0 +1,119 @@
+PODERES MAYORES DE LOS OBJETOS INTELIGENTES
+d% Poder mayor Modificador al precio base
+01-06 El objeto puede detectar un alineamiento opuesto a voluntad +7.200 po
+07-10 Elobjeto puede detectar muertos vivientes a voluntad +7.200 po
+11-13 — El objeto puede causar miedo a un enemigo a voluntad +7.200 po
+14-183 Elobjeto puede usar ancla dimensional +10.000 po...
+sobre un enemigo 1/día :
+19-23 — El objeto puede usar exorcismo sobre un enemigo 1/día +10.000 po...
+24-28 El objeto puede usar globo menor. +10.000 po 4
+o de invulnerabilidad 1/día
+29-33 El objeto puede usar ojo arcano 1/día +10.000 po
+34-37. El objeto tiene continuamente activo. un efecto +10,000 po
+de detectar escudriñamiento
+38-41 El objeto puede crear un muro de fuego en un aro +10.000 po
+centrado en el portador 1/día
+42-45... El objeto puede usar apagar sobre fuegos 1/día +16.000 po
+46-50 El objeto tiene un efecto de situación, utilizable a voluntad +11.000 po
+51:54. El objeto puede usar ráfaga de viento 3 [día +11.000 po. 4
+55-59 El objeto puede usar clarividencia 3/día +16.000 po
+60-64 El objeto puede crear a voluntad un círculo +16.000 po...
+mágico.contra el alineamiento
+65-68. El objeto puede usar acelerar sobre su poseedor 3/día  +16.000 po
+69-73 El objeto puede crear luz del día 3/día +16.000 po
+74-76 — El objeto puede crear oscuridad profunda 3 [día +16.000 po
+77-30 El objeto puede usar purgar +16.000 po
+la invisibilidad (alcance 30') 3/día
+| 81-85 El objeto puede usar ralentizar sobre sus enemigos 3/día+16:000 po
+86-91. El objeto puede localizar criatura. 3/día AS +30.000 po
+| 92:97 El objeto puede usar miedo contra enemigos 3/día +30.000 po
+| 93-100. El objeto puede usar detectar pensamientos a voluntad +44.000 po
+¡Sise obtiene dos veces el mismo poder, vuelve a tirar.
+OBJETOS CON UNA FINALIDAD ESPECIAL
+Los objetos. con una finalidad especial son difíciles de llevarenlas partidas. Sin
+embargo, el esfuerzo vale la pena, porque enriquecen mucho una campaña.
+FINALIDAD DE UN OBJETO INTELIGENTE
+d% Finalidad ¿
+01-20 Vencer/matar a aquellos de alineamiento diametralmente A j
+21-30  Vencer/matar a lanzadores de conjuros arcanos (incluyendo los ¿
+monstruos lanzadores de conjuros y los que usan aptitudes sortilegas)
+31-40 Vencer/matar a lanzadores de conjuros divinos (incluyendo
+deidades y sus servidores)
+41-50. Vencer/matar.a todos los.que no sean lanzadores de conjuros
+51-55  Vencer/matar a un tipo particular de criatura (consulta la aptitud
+especial azote, pág. 224, para las posibles elecciones)
+56-60. Vencer/matar a una raza o clase de criatura.en particular
+61-70. Defender a una raza o clase de criatura en particular
+71-80. Vencer/matar a los servidores de una deidad específica
+81-90 Defender a los servidores e intereses de una deidad específica
+91-95 Vencer/matar.atodo.el mundo. (que.no sea el objeto o el portador)
+96-100 A elección del DM o del personaje
+* La versión neutral (N).de este objeto.es preservar el equilibrio mediante la
+derrota o muerte de seres poderosos con alineamientos extremos (LB, LM,
+CB, CM).
+Finalidad
+La finalidad de un objeto debe adecuarse ala clase y alineamiento del mismo, y
+¡siempre debería razonarse, Una finalidad como “vencer/marar a lanzadores de
+¡conjuros arcanos” no implica que la espada obligue al portador a dar muerte a
+| cualquier mago que vea. Tampoco supone que la espada crea que es posible ma-
+| tara odo mago, hechicero y bardo del mundo: es más bien que el objeto odia a
+llos lanzadores de conjuros.arcanos y quisiera atraer la ruina sobre el grupo de.
+¡magos locales, así como acabar con el gobierno de una reina hechicera de algu- :
+natierra vecina. De la misma forma, una finalidad del tipo “defender alos elfos” |
+no implica que si el portador es un elfo, sólo quiera ayudarse a sí mismo: el ob-,
+jeto quiere ser usado para apoyar la causa de los elfos, aplastando a sus.enemi-,
+gos y ayudando a sus líderes. Por contra, una finalidad que sea “vencer/matara ,
+todo.el mundo” no sólo es autopreservación, implica que el objeto no descan-!
+sará (ni dejará descansar. a su portador) hasta situarse a sí mismo por encima de
+L todos los demás. Un objetivo algo arrogante (y seguramente irreal).
+PODER DEDICADO.
+Un poder dedicado funciona sólo cuando el objeto persigue su finalidad
+especial. Esto siempre se determina bajo el punto de vista del objeto, De-,
+¿bería ser siempre fácil y. directo saber si el fin justifica los medios. Esto.es.,
+| lo. mismo que decir que, si el razonamiento de un jugador sobre si una acción en particular sirve a la finalidad del objeto.o.no,-no parece creíble,
+entonces el objeto no la permitirá. A diferencia de otros poderes, un objeto inteligente puede negarse a usar su poder dedicado incluso si el due-;
+ño le domina (ver “Objetos contra personajes, más.adelante)..
+PODERES DEDICADOS DE UN OBJETO INTELIGENTE
+¿d%Poder dedicado Modificador al precio base .
+) 01-06 El objeto puede usar tormenta de hielo +50.000 po ...
+07-12 El objeto puede usar confusión +50.000 po
+13-17 — El objeto puede usar asesino fantasmal +50.000 po
+18-24 El objeto puede usar desesperación aplastante .. +50.000 po
+25-31 El objeto puede usar puerta dimensional +50.000 po
+sobre sí mismo y el portador
+32-36. El objeto puede usar contagio (intensificado.....——--+56.000 po
+37-43 El objeto puede usar veneno (intensificado +56.000 po /
+a 4? nivel) como ataque de toque >
+44-50 El objeto puede usar contacto herrumbroso ——+56.000 po
+como ataque de toque 2 AL
+51:56 El objeto puede lanzar 10d6 rayos relampagueantes  +60.000 po
+57-62 El objeto puede lanzar 10d6 bolas de fuego +60.000 po...
+63-68 El portador obtiene un bonificador de +80.000 po .,
+suerte +2 a los ataques, salvaciones y pruebas
+69-74 El objeto puede infligir heridas leves en grupo +81,000 po
+75-81 El objeto puede usar canción de discordia +81.000 po
+82-87 El objeto puede usar ojos fisgones ——+81.000 po
+88-92 El objeto puede lanzar 15d6 alaridos mayores 3/día  +130.000 po
+93-98 El objeto puede usar olas de agotamiento. +164.000 po
+99-100 El objeto puede usar resurrección verdadera +200.000 po
+sobre el portador, una vez al mes
+EGO DE UN OBJETO. _
+El Ego representa una medida del poder total y de la fuerza de personalidad un objeto que posee. Sólo después de que todos los demás aspectos
+de un objeto hayan sido generados y anotados se podrá determinar su
+puntuación de Ego. El Ego es un factor importante para determinar el dominio del objeto sobre el personaje, tal como se detalla a continuación:
+EGO DE UN OBJETO PS
+Atributo del objeto Mir= E Puntos de Ego .
+Cada +1 de bonificador de mejora del objeto 1
+Cada bonificador de +1.en las aptitudes especiales 1
+Cada poder menor 1
+Cada poder mayor Fo 2
+Finalidad especial (y poder dedicado) 4
+Aptitud telepática A!
+Aptitud de leer idiomas 1
+Aptitud de leer magia —..—- PAS MP!
+Cada bonificador de +1 a la Inteligencia 1 j
+¡Cada bonificador de +] a la Sabiduría A AA
+Cada bonificador de +1 al Carisma 1 4
+| De esta manera, una espada corta +2.(2 puntos de Ego).con una puntuación
+¡de Inteligencia de 10 (sin puntos), puntuación de Sabiduría de 12 (1 pun-
+|1o de Ego) y una puntuación de Carisma de 12 (1 punto), más el poder menor de detectar magia (1 punto) posee una puntuación de Ego de 5.

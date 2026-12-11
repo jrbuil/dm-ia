@@ -1,0 +1,104 @@
+Por razones desconocidas, en la gran conflagración mágica
+de la Última guerra, ocasionalmente los efectos de conjuros
+adquirieron conciencia y se negaron a disiparse. Estos conjuros
+vivientes todavía acechan en los lugares azotados por la magia,
+subsistiendo aparentemente de la energía mágica ambiental.
+Parece que matan sólo por placer, no porque tengan ninguna
+necesidad de alimento.
+Un conjuro viviente parece similar a un efecto de un conjuro
+normal, excepto en que la energía mágica persiste, incluso en el
+caso de conjuros instantáneos como la bola de fuego, retorciéndose
+y moviéndose con un propósito definido.
+CÓMO CREAR UN CONJURO
+VIVIENTE
+“Conjuro viviente” es una plantilla poco usual, que se aplica a un
+efecto de conjuro arcano o divino (en algunos casos, a un grupo
+de efectos de conjuros) y no a una criatura. Las características
+de un conjuro viviente son determinadas por la naturaleza del
+conjuro(s), incluyendo el nivel de lanzador de los conjuros. La
+plantilla puede ser aplicada a cualquier conjuro que origine un
+área o un efecto (no a conjuros dirigidos), excepto aquellos conjuros cuyo efecto sea una criatura (como un conjuro de convocar
+monstruo).
+Un conjuro viviente compuesto por más de un conjuro utiliza
+nivel de lanzador del conjuro de mayor nivel para todos sus efectos de conjuro.
+Tamaño y tipo: el tamaño de un conjuro viviente depende
+de su nivel de lanzador: 19-62es Mediano, 72-12? es Grande, 1320
+mayor es Enorme. Su tipo es cieno.
+Dado de golpe: un conjuro viviente tiene DG igual al nivel de
+su lanzador. Su DG es un d10.
+Velocidad: la velocidad de un conjuro viviente depende del
+alcance del conjuro: un conjuro con un alcance corto tiene una
+velocidad de 20” un conjuro con un alcance intermedio tiene
+una velocidad de 40' y un conjuro con un alcance largo tiene una
+velocidad de 60. Un conjuro con cualquier otro alcance posee
+una velocidad de 20'. Si dos conjuros con diferentes alcances se
+combinan para hacer un conjuro viviente, la velocidad del conjuro viviente se basa en el alcance del conjuro más lento.
+CA: un conjuro viviente tiene un bonificador por desvío a su
+CA igual a su nivel de conjuro.
+Ataque: un conjuro viviente gana un ataque de golpetazo que
+puede utilizar una vez por asalto. El ataque de golpetazo inflige
+daño basado en el tamaño del conjuro viviente (consulta la tabla
+inferior), más su bonificador de Fuerza x1 1/2. Un ataque de
+golpetazo con éxito también afecta al objetivo como si estuviera
+dentro del área o del efecto de dicho conjuro (consulta Ataques
+especiales, a continuación).
+Tamaño del conjuro viviente Daño de golpetazo
+Minúsculo 1
+Diminuto 1
+Menudo 1d2
+Pequeño 1d3
+Mediano 1d4
+Grande 1d6
+Enorme 1d8
+Gargantuesco 2d6
+Colosal 2d8
+Ataques especiales: un conjuro viviente tiene dos ataques
+especiales.
+Efecto de conjuro (Sb): una criatura impactada por el ataque de
+golpetazo de un conjuro viviente está sujeta al efecto normal del
+conjuro o conjuros que componen la criatura, como si estuviese
+dentro del área o bajo el efecto del propio conjuro. Los TS se
+aplican normalmente contra el conjuro; la CD es 10 +nivel del
+conjuro +modificador de Carisma.
+Envolver (Ex): un conjuro viviente puede fluir alrededor de
+criaturas que se encuentren en su espacio como una acción
+estándar. No puede realizar un ataque de golpetazo en el mismo
+asalto en el cual envuelve. El conjuro viviente simplemente
+tiene que moverse sobre los oponentes, afectando a todos los que
+pueda cubrir. Los oponentes pueden realizar ataques de oportunidad contra el conjuro viviente, pero si lo hacen no tienen
+derecho a TS. Aquellos que no realicen ataques de oportunidad
+deben tener éxito en un TS de Reflejos (CD 10 +nivel del conjuro
++modificador de Car) o serán envueltos; si obtienen un éxito, son
+empujados hacia atrás o hacia un lado (a elección del oponente)
+mientras el conjuro viviente se mueve hacia delante. Las criaturas envueltas están sujetas al efecto normal del conjuro(s) cada
+asalto en el turno del conjuro viviente y se considera que están
+apresadas.
+Cualidades especiales: un conjuro viviente posee rasgos de
+cieno, RD 10/magia y RC igual a 10 +nivel de lanzador.
+Salvaciones: un conjuro viviente tiene las mismas salvaciones
+que una criatura del tipo cieno (sin salvaciones buenas). Obtiene
+un bonificador de resistencia a todas las salvaciones igual al nivel
+del conjuro de mayor nivel en el cual se basa.
+Características: un conjuro viviente tiene puntuaciones en
+Fuerza, Constitución y Carisma igual a 10 + su nivel de conjuro.
+Las puntuaciones de su Destreza y Sabiduría son iguales a 7 + su
+nivel de conjuro. Carece de mente, por lo que no posee Inteligencia.
+Habilidades y dotes: los conjuros vivientes, al no tener
+mente, no poseen habilidades o dotes.
+Entorno: cualquier terreno. Los conjuros vivientes se encuentran en las tierras Enlutadas y en otras áreas azotadas por la
+magia.
+Organización: solitario.
+Valor de desafío: el VD de un conjuro viviente es igual al
+nivel del conjuro de mayor nivel en el que este basado, mas la
+mitad del nivel de su lanzador, redondeando hacia abajo (mínimo
+VD 1). Si el conjuro viviente está basado en varios conjuros,
+incrementa el VD en la mitad de la suma de los niveles de conjuro
+adicionales (incremento mínimo +1).
+Tesoro: no.
+Alineamiento: siempre neutral. Si el conjuro original tenía
+un alineamiento, el conjuro viviente añade ese alineamiento a su
+propio alineamiento neutral, por ejemplo, un conjuro maligno
+daría lugar a un conjuro viviente neutral maligno, un conjuro
+caótico a un conjuro viviente caótico neutral y así sucesivamente.
+Avance: —
+Ajuste de nivel: —

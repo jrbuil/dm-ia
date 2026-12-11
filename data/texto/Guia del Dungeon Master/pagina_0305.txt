@@ -1,0 +1,100 @@
+cada prueba realizada) o sufrir 1d4 puntos de daño no letal. Los personajes con ropa gruesa o armadura de cualquier tipo.sufrirán un penalizador
+de 4 a sus salvaciones. Un personaje con la habilidad de Supervivencia
+puede obtener un bonificador en este TS, que también puede aplicar al tiro de otros personajes (consulta la descripción de la habilidad en el Manual del jugador). Los personajes que queden inconscientes comienzan a
+sufrir daño letal (1d4 puntos por hora).
+Bajo un calor extremo (por encima de los 110" E [42* C]), un persona-
+¡je debe superar una salvación de Fortaleza cada 10 minutos (CD 15, +1
+por cada prueba realizada) o sufrir 1d4 puntos de daño no letal. Los per-
+|sonajes con ropa gruesa o armadura de cualquier tipo sufrirán un penali-
+¿zador de —4 a sus salvaciones. Un personaje con la habilidad de Superviyencia puede obtener un bonificador en este TS, que también puede
+aplicar al tiro de otros personajes. Los personajes que queden inconscientes comienzan a sufrir daño letal (1d4 por cada 10 minutos).
+Un personaje que haya acumulado cualquier cantidad de daño no letal
+¿debido a su exposición al calor, padece una insolación y se encuentra fa-
+,tigado (consulta la página 301). Estas penalizaciones acaban cuando el
+¿personaje recobra el daño no letal que perdió por culpa del calor.
+Un calor abismal (temperatura del aire por encima de los 140” E [60*
+C], fuego, agua hirviendo, lava) causa daño letal. Respirar aire a esas temperaturas causa 1d6 puntos de daño por minuto (sin salvación). Además,
+un personaje debe superar una salvación de Fortaleza cada 5 minutos
+(CD 15 +1, por cada prueba realizada) o sufrir 1d4 puntos de daño no letal. Los que vistan ropa gruesa o cualquier tipo de armadura sufren un penalizador de —4 en sus salvaciones. Además, quienes lleven una armadura metálica o entren en contacto con metales muy calientes se verán
+afectados como si estuvieran bajo un conjuro de calentar metal.
+El agua hirviendo produce 1dé6 puntos de daño a causa del escaldamiento, a no ser que el personaje se sumerja por completo, lo que le cau-
+¿saría 10d6 puntos por asalto.
+Comenzar a arder
+¡Los personajes que se ven expuestos a aceite hirviendo, hogueras y fuegos mágicos no instantáneos (como un muro de fuego), pueden encontrarse con que sus ropas, cabello o equipo comienzan a arder. Los conjuros
+como bola. de fuego o descarga flamígera no. suelen prender fuego a los personajes, ya que las llamas y el calor vienen y van de forma súbita.
+Los personajes con riesgo de arder pueden realizar una salvación de
+Reflejos de CD 15 para evitarlo. Si las ropas o el pelo de un personaje se
+prenden, éste sufre 1d6 puntos de daño inmediatamente. Cada asalto
+posterior, el personaje debe llevar a cabo otro TS de Reflejos. Si falla significa que sufre otros 1dé6 puntos de daño ese asalto. Si tiene éxito significa que el fuego se ha extinguido, es decir: deja de arder cuando supera
+suTS,
+Un personaje ardiendo puede apagarse automáticamente saltando a
+una cantidad de agua lo suficientemente grande como para sumergirse
+por completo, Si no hay agua a mano, rodar por el suelo o intentar sofo-
+¡car el fuego con una capa o algo parecido le proporciona al personaje otro
+¿TS.con un bonificador de +4,
+Desgraciadamente, si las llamas prenden en las ropas o el equipo de alguien, el personaje tendrá que realizar una salvación de Reflejos (CD 15)
+para cada objeto. Los objetos en los que falle sufren la misma cantidad de
+daño que el personaje.
+Efectos de la lava
+La lava o magma causa 2d6 puntos de daño por cada asalto de exposición,
+salvo en el caso de inmersión total (como cuando un personaje cae en el
+cráter de un volcán activo), que produce 20d6 puntos de daño por asalto.
+¿El daño causado por el magma continúa 1d3 asaltos después haberse producido la exposición, pero este daño es la mitad del producido durante el
+¿contacto real (es decir, 1d6 o 10d6 puntos por asalto).
+Una inmunidad o resistencia al fuego sirven como inmunidad al mag-
+¿mao ala lava. No obstante, una criatura inmune al calor sigue corriendo
+riesgo de ahogarse si está sumergida totalmente en lava (consulta 'Ahogarse, en esta misma sección).
+PELIGROS DEL FRÍO
+Los afilados dedos de la gélida muerte han arrebatado la vida a más de un :
+aventurero. La exposición prolongada a temperaturas frías y un tiempo,
+crudo suelen acabar con personajes no protegidos contra el clima. La hi-:
+-  ¿potermia, la congelación y el agotamiento pueden matar con celeridad
+¿en un clima adverso. La mejor defensa contra el frío y la exposición es
+¿permanecer a cubierto y mantenerse caliente.
+El frío y la exposición alos elementos causan daño no letal a la víctima.
+Este daño no puede recuperarse hasta que el personaje deje de pasar frío. Ñ
+¿y se caliente de nuevo. Una yez que un personaje queda inconsciente por,
+¿la acumulación de daño no letal, el frío y la exposición comienzan a causar daño letal a ese mismo ritmo.
+Un personaje desprotegido en un clima frío (por debajo de los 40" F[4”
+C]) debe superar una salvación de Fortaleza cada hora (CD 15, +1 por cada prueba realizada) o sufrir 1d6 puntos de daño no letal. Un personaje :
+con la habilidad de Supervivencia puede recibir un bonificador en este
+¿TS y también podrá aplicarlo al de los demás personajes (consulta la des-
+¿-  ¿cripción de la habilidad en el Manual del jugador). '
+1 ) —En condiciones de frío o exposición severos (por debajo 0” F [-15* C])),..
+¿un personaje desprotegido debe superar una salvación de Fortaleza cada
+10 minutos (CD 15, +1 por cada prueba realizada) o recibir 1dé puntos de
+daño no letal por cada una que se falle. Un personaje con la habilidad de .
+Supervivencia puede recibe un bonificador en este TS y puede aplicarlo
+también al de los demás personajes (consulta la descripción de la habilidad en el Manual del jugador). Los personajes que lleven ropas de invierno
+únicamente tienen que realizar pruebas cada hora, para determinar el daño causado por el frío y la exposición a los elementos.. 4
+Un personaje que haya acumulado cualquier cantidad de daño no. letal
+a causa del frío o la exposición, sufre congelación e hipotermia (se le con-.
+sidera fatigado; consulta la página 301). Estas penalizaciones terminan.
+cuando el personaje se recupera del daño no letal sufrido a causa del frío,
+o la exposición.
+El frío extremo (por debajo de -20” F [-34” C] causa 1d6 puntos de de]
+ño letal cada minuto (sin salvación). Además, un personaje debe llevar a
+cabo una salvación de Fortaleza (CD 15 +1 por cada prueba realizada) o
+sufrir 1d4 puntos de daño no letal. Quienes lleven una armadura metálica o entren en contacto con metal muy frío se verán afectados como si estuvieran bajo un conjuro de helar metal.
+. Efectos del hielo
+Los personajes que vayan caminando sobre el hielo deben emplear 2 casillas de movimiento para avanzar hasta una casilla cubierta de hielo, y la
+CD de las pruebas de Equilibrio y Piruetas aumenta en +5. Los personajes
+que permanezcan en contacto.con el hielo durante mucho tiempo pueden correr el riesgo de sufrir daño por frío (ver más arriba). 4
+SED E INANICIÓN
+Los personajes pueden encontrarse sin comida o agua y no tener medios
+de conseguirlas. En climas normales, los personajes Medianos necesitan
+diariamente un galón de líquido y una libra de buena comida como mínimo, para evitar la inanición (los personajes Pequeños, la mitad). En cli-.
+mas muy cálidos, los personajes necesitan el doble o el triple de agua si
+quieren evitar la deshidratación.
+Un personaje puede estar sin agua durante un día más un número de
+horas igual a su puntuación de Constitución. Tras este tiempo, el personaje debe superar una prueba de Constitución cada hora (CD 10 +1 por
+cada prueba realizada) o sufrir 1dé puntos de daño no letal. |
+Un personaje puede pasar tres días sin comer, sintiendo un malestar | Í
+creciente, Pasado ese tiempo, el personaje debe llevar a cabo una prueba :
+de Constitución cada día (CD 10, +1 por cada prueba realizada) o sufrir.
+¿1d6 puntos de daño no letal.
+Los personajes que sufren daño no letal a causa del hambre: o slased pa)
+san a estar fatigados (consultar la página 301). El daño no letal producido .
+¿porel hambre o la sed no puede recuperarse hasta que el personaje con-
+| siga comida y agua; ni siquiera la magia que hace recuperar puntos de gol-
+¿pe(como curar heridas leves) curará este daño.

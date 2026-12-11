@@ -1,0 +1,97 @@
+preparar varias rutas de escape y para ello buscar objetos mágicos
+que le permitan marcharse velozmente si es necesario.
+Es poco frecuente, pero a veces un nigrocampeón realiza un
+pacto sacrílego con un nigromante o una cábala de sacerdotes
+malignos. Estos lanzadores de conjuros proporcionan al nigrocampeón equipo mágico y víctimas vivas. A cambio de esto, el nigrocampeón proporciona a estos lanzadores de conjuros una manera
+rápida de crear y mantener un ejército de seguidores zombis.
+Combate
+Un nigrocampeón lucha de manera similar a un saqueador putrefacto ordinario, pero su capacidad de comandar un mayor número
+de muertos vivientes le permite emplear tácticas más sofisticadas.
+Habitualmente un nigrocampeón permanece escondido en algún
+lugar secreto, comandando a sus seguidores muertos vivientes para
+que le entreguen criaturas vivas a las que reanimar y devorar.
+Maestría con la cuchilla (Ex): las cuchillas de un nigrocampeón
+son idénticas en apariencia a unas hachas de mano+1; excepto que manos
+de un nigrocampeón, estas cuchillas infligen daño cuádruple con un
+impacto crítico (en lugar del daño triple de un hacha de mano).
+Reprender muertos vivientes (Sb): un nigrocampeón
+puede reprender muertos vivientes como si fuera un clérigo
+maligno de 202 nivel. La criatura puede controlar cualquier
+muerto viviente de 10 DG o menos cuando afecta a muertos
+vivientes con su actitud de reprender. También puede comandar
+hasta 20 DG de muertos vivientes en cualquier momento.
+Pudrir herida (Sb): siempre que un nigrocampeón hiera a una
+criatura viviente con una de sus cuchillas, puede realizar inmediatamente un ataque de toque con una de sus lenguas cancerosas
+negras (bonificador de ataque +18). Si el ataque de toque tiene
+éxito, la criatura sufre 1 punto de daño a la Constitución y es vulnerable a la aptitud de reanimar a los muertos del nigrocampeón.
+Las criaturas inmunes al daño de características son inmunes
+a este ataque especial.
+Reanimar a los muertos (Sb): como una acción estándar, un
+nigrocampeón puede reanimar a cualquier criatura muerta que
+se encuentre a menos de 60' y que también haya sido afectada por
+su actitud de pudrir heridas hace menos de 24 horas. Las criaturas animadas por un nigrocampeón se alzan como zombis.
+Un nigrocampeón puede reanimar un número de DG de
+criaturas igual a sus propios DG. Cualquier intento de reanimar
+SEQUITOS ALTERNATIVOS DE LOS
+SAQUEADORES PUTREFACTOS
+Para añadir variedad a los encuentros con tus saqueadores putrefactos o nigrocampeones, tira en la tabla siguiente para determinar el
+séquito de muertos vivientes que acompaña a la criatura.
+d6 Séquito saqueador putrefacto  Séquito nigrocampeón
+1 1d4 zombis kóbold 1d3 zombis osgo
+2  1d2 zombis trogloditas 1d2 zombis ogro
+3 1 zombiosgo 1 zombi draco
+4 1zombi ogro 1 zombi desgarrador gris
+5 4d4 zombis humanos plebeyos* 4d4 zombis trogloditas*
+6 1d3+1 zombis trogloditas* 1d4+1 zombis ogro*
+*Un saqueador putrefacto o un nigrocampeón pueden comandar
+un número máximo de DG de muertos vivientes reanimados ¡igual
+a sus propios DG (10 para un saqueador putrefacto y 20 para un
+nigrocampeón). Los muertos vivientes adicionales que se proporcionan en la tabla son controlados mediante la aptitud de reprender
+muertos vivientes.
+AAA REA CTIANNA
+a una criatura cuyos DG superen este límite falla automáticamente. Estos muertos vivientes reanimados están bajo el control
+del nigrocampeón y no cuentan contra el número total de DG
+de muertos vivientes que el nigrocampeón puede controlar utilizando su actitud de reprender muertos vivientes.
+Consunción de muerte en vida (Sb): siempre que un nigrocampeón inflija daño a una criatura muerta viviente con una de
+sus cuchillas, se curará a sí mismo un número de puntos de golpe
+igual al daño infligido.
+Inmunidad a la consunción de energía (Sb): los nigrocampeones son inmunes a los ataques de consunción de energía.
+Habilidades: un nigrocampeón tiene un bonificador racial
++8 a las pruebas de Trepar y siempre puede elegir 10 en uha
+prueba de Trepar, incluso si está apresurado o amenazado.
+LOS SAQUEADORES PUTREFACTOS
+Y LA RELIGION
+Los saqueadores putrefactos ocupan un extraño lugar en las creencias
+religiosas de muchas culturas. Los seguidores de deidades relacionadas
+con la muerte o los muertos vivientes, como Wee Jas, el Guardián, la
+Corte eterna (Eberron) o Kélemvor (Reinos Olvidados), creen que los
+saqueadores putrefactos fueron creados como un castigo y una plaga
+contra los muertos vivientes malignos. Aquellas religiones que creen
+en la creación de muertos vivientes a veces luchan contra lossaqueadores putrefactos pero es más habitual que utilicen a estas bominables
+criaturas como amenaza para mantener a raya a sus creaciones.
+Algunos creen que los saqueadores putrefactos tienen su propia
+religión dedicada a la muerte, a la oscuridad y la energía negativa. Si
+esto es así, las capacidades de sus clérigos ciertamente se suman con
+sus propias actitudes naturales para reprender muertos vivientes, convirtiendo a estos clérigos saqueadores putrefactos en algo temible.
+LOS SAQUEADORES PUTREFACTOS
+EN EBERRON
+Los saqueadores putrefactos son terribles creaciones de los
+daelkyr. Abundan las especulaciones acerca de las razones de su
+creación. Los daelkyr pueden haber creado saqueadores putrefactos para combatir contra alguna creciente amenaza de muertos
+vivientes o para tratar con una cábala de vampiros y liches decidida a aprender los secretos de los daelkyr, o pueden que hayan
+experimentado con energías negativas que se hayan filtrado a
+Eberron procedentes de Mabar, la Noche interminable.
+Los saqueadores putrefactos merodean las cavernas y pasadizos
+de Khyber, abriendose camino de vez en cuando hacía mazmorras
+y laberintos situados bajo las ruinas de fortalezas que salpican Khorvaire. También son atraídos a lugares donde Mabar coexiste con Eberron, a través de portales y puertas que supuran energía negativa.
+LOS SAQUEADORES PUTREFACTOS
+EN FAERUN
+Una cábala secreta de muertos vivientes lanzadores de conjuros
+llamada la Runa retorcida, creó los primeros saqueadores putrefactos. Exactamente, los saqueadores putrefactos son el trabajo de
+tres grabadores de runas aliados; los líderes de la cábala. El grabador de runas Rhangaun, un liche humano de miles de años que
+vive en Calimshan, tiene más de un nigrocampeón protegiendo
+su filacteria. Sapphiraktar el Azul, el único dracoliche grabador
+de runas, utiliza a los saqueadores putrefactos para repoblar a
+los guardianes muertos vivientes de su guarida subterránea y
+limpiar las áreas cercanas a la infraoscuridad. La identidad del
+tercer grabador de runas permanece oculta.

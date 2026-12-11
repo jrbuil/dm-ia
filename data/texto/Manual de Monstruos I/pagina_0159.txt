@@ -1,0 +1,117 @@
+COMBATE
+Con frecuencia, los chillones y los hongos violác
+de atacar y matar a sus presas. Cuando el ruido inf
+una criatura curiosa, el hongo violáceo intenta acab
+ambos de los frutos de una cacería que haya tenido
+CHILLÓN
+Esta criatura tiene el aspecto de un hongo tan grande
+El chillón es un hongo inmóvil que emite un fu
+molestado o quiere atraer a su presa. Vive en lugares o
+menudo en compañía de hongos violáceos, a cuyo ver
+cen champiñones del tamaño de un humano, con var
+Combate
+El chillón no tiene forma alguna de ataque. En sul
+emitiendo un sonido alto y penetrante (de ahí su n
+Chillido (Ex): todo movimiento o fuente de luz
+chillón hace que éste emita un sonido  .9
+de 1d3 asaltos de duración. El sonido Ñ
+atrae a las criaturas cercanas que estén
+dispuestas a investigarlo. Algunas criaturas que viven cerca de los chillones aprenden qu
+sonido del hongo anuncia la presencia de comida.
+HONGO VIOLÁCEO
+Este hongo tan grande como un humano posee
+cuatro tentáculos, parecidos a zarcillos, y una
+masa de pequeñas antenas en su base,
+similares a raíces que le permiten moverse
+lentamente.
+Los hongos violáceos se parecen a los
+chillones y, a menudo, crecen nt y
+a ellos. E fa
+Su coloración va del púrpura
+total al gris pálido o violeta .
+cubierto con manchas púrpuras.
+Combate
+El hongo violáceo agita sus tentáculos para golpear a las criaturas que se
+pongan a su alcance.
+Veneno (Ex): herida, salvación Fortaleza (CD
+14); daño inicial y secundario 1d4 Fuerza y 1d4 Cons
+titución. La CD de la salvación utiliza el bonificado
+de Constitución.
+Planta Mediana
+Dados de golpe: 2d8+6 (15 pg)
+Iniciativa: +0
+Velocidad: 20 (4 casillas)
+CA: 14 (+4 natural), toque 10, desprevenido14
+Ataque base/Presa: +1 / /+3
+Ataque: mordisco +3 c/c (1d6+3)
+Ataque completo: mordisco +3 c/c (1d6+3)
+Espacio /Alcance: 5/5
+Ataques especiales: -
+Cualidades especiales: invisibilidad mayor, rasgos
+la penumbra
+Salvaciones: Fort +6, Ref +0, Vol +0
+Características: Fue 14, Des 10, Con 16, Int 2, Sab 1
+Habilidades: Avistar +4, Escuchar +4, Moverse sigil
+Dotes: Alerta
+Entorno: subterráneo
+Organización: solitario
+os colaboran a la hora Valor de desafío: 3 7
+nal del chillón atrae a Tesoro: ninguno 1
+ar con ella, disfrutando Alineamiento: neutral (siempre)
+éxito. Avance: 3-4 DG (Mediano); 5-6 DG (Grande)
+Ajuste de nivel: —
+como un humano. Un ruido de pasos quedos, como de chapoteo, y un extraño olor mohoso indican.
+que alguna criatura está cerca, pero no se puede ver alguna cosa. H
+erte sonido cuando es
+scuros y subterráneos, a Esta criatura tiene el aspecto de una masa marrón y marrón vi
+eno son inmunes. Pare- un racimo de nódulos encima de la masa principal, aunque sólo esisible.
+ios tonos de púrpura. cuando muere. Un grupo de nódulos en lo alto de la masa principal sirven:
+como órganos sensoriales. La criatura se alimenta y ataca con unas enor:
+mes fauces, que contienen hileras de dientes. Cuatro paras rechonchas
+1gar, atrae a su víctima aguantan a la criatura y le permiten moverse. ]
+ombre). Este hongo ambulante es invisible por naturaleza, lo que lo convierte
+en un radio de 10' del en un depredador temido entre los habitantes subterráneos. k
+penetrante,
+¿Sej. COMBATE 7
+( > yy. Los hongos fantasmales suelen vagar en silencio, bus
+cando a su presa. Atacan a los individuos solitarios.
+1) casien cualquier sitio, pero cuando se enfrentana.
+ió, grupos, prefieren los espacios abiertos donde tienen.
+y mejores oportunidades. |
+Invisibilidad mayor (Sb): esta aptitud es cons
+tante, permitiendo al hongo fantasmal permanecer
+invisible incluso cuando ataca. Esto funcio
+Á comoel conjuro invisibilidad mayor lanzado por
+un lanzador de 122 nivel, y dura mientras
+criatura permanezca con vida. Esta aptitud ni
+se ve afectada por el conjuro purgar invisibil
+Una vez muerto, el hongo fantasmal.
+) se vuelve visible al cabo de 1:
+¿ Habilidades: un hongo
++ fantasmal posee un bonifica-
+27 dor racial de +5 a las pruebas
+de Moverse sigilosamente.
+Bestia mágica Mediana
+E Hongo fantasmal Dados de golpe: 4d10+8 (30 pg)
+r Iniciativa: +2
+Velocidad: 50' (10 casillas)
+CA: 14 (+2 Des, +2 natural), toque 12, desprevenido12
+Ataque base/Presa: +4 / +7
+TASMAL Ataque: mordisco +7 c/c (1d6+4)
+Ataque completo: mordisco +7 c/c (1d6+4)
+Espacio/Alcance: 5'/5
+Ataques especiales: derribar
+Cualidades especiales: olfato, visión en la oscuridad hasta ahasta 60;
+visión en la penumbra
+Salvaciones: Fort +6, Ref +6, Vol +3
+Características: Fue 17, Des 15, Con 15, Int 6, Sab 14, Car 10
+Habilidades: Avistar +6, Esconderse +4, Escuchar +6, Moverse
+sigilosamente +6, Supervivencia +2* |
+Dotes: Alerta, Rastrear h
+de planta, visión en Entorno: llanuras templadas :
+Organización: solitario, pareja o manada (6-11) +
+Valor de desafío: 2 Jl
+1, Car 9 Tesoro: monedas 1/10; bienes 50%; objetos 50%
+osamente +6 Alineamiento: neutral maligno (normalmente)
+Avance: 5-6 DG (Mediano); 7-12 DG (Grande)
+Ajuste de nivel: +1 (allegado)

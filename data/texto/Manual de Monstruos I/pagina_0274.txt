@@ -1,0 +1,116 @@
+Ataques especiales: pisotear 2d8+15
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +12, Ref +7, Vol +6
+Características: Fue 30, Des 10, Con 21, Int 2, Sab 13, Car 7
+Habilidades: Avistar +10, Escuchar +12
+Dotes: Aguante, Alerta, Soltura con una habilidad (Escuchar), Voluntad de hierro
+Entorno: llanuras cálidas
+¡Organización: solitario o rebaño (6-30)
+Valor de desafío: 7
+¡Avance: 12-22 DG (Enorme)
+¡Ajuste de nivel: —
+Los elefantes, enormes herbívoros de las tierras tropicales, son criaturas
+impredecibles, pero a pesar de todo algunas veces se utilizan como monturas
+o bestias de carga. Esta ficha describe a un elefante africano. Los elefantes
+¡indios o asiáticos son ligeramente más pequeños y débiles (Fuerza 28), pero
+¡se les entrena con más facilidad (Sabiduría 15). Estas estadísticas también
+¡pueden representar a criaturas prehistóricas tales como el mamut y el mas-
+¡todonte.
+- Combate
+Los elefantes tienen inclinación a cargar contra las criaturas que les amenazan.
+Pisotear (Ex): CD de Reflejos 25 reduce el daño a la mitad. La CD de la
+salvación utiliza el bonificador de Fuerza.
+E-GATO
+¡Animal Menudo
+¡Dados de golpe: 1/2 de (2 pg)
+¡Iniciativa: +2
+¡Velocidad: 30' (6 casillas)
+¡CA: 14 (+2 tamaño, +2 Des), toque 14, desprevenido 12
+¡Ataque base/presa: +0/-12
+Ataque completo: 2 garras +4 c/c (1d2-4) y mordisco -1 c/c (1d3-4)
+Espacio/Alcance: 2 1/2/0
+Ataques especiales: -
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +2, Ref +4, Vol +1
+Características: Fue 3, Des 15, Con 10, Int 2, Sab 12, Car 7
+Habilidades: Avistar +3, Equilibrio +10, Esconderse +14*, Escuchar +3,
+Moverse sigilosamente +6, Saltar +10, Trepar +6
+Dotes: Sutileza con las armas
+Entorno: llanuras templadas
+Organización: domesticado o solitario
+Valor de desafío: 1/4
+Avance: —
+Ajuste de nivel: —
+Las estadísticas que te presentamos aquí describen a un gato doméstico común.
+Combate
+Los gatos prefieren acechar furtivamente a sus presas.
+Habilidades: los gatos reciben un bonif. racial de +4 a las pruebas de
+Esconderse, Mov. sigilos. y Trepar, y un bonif. racial de +8 a las de Equilibrio.
+Utilizan su modificador de Destreza en vez del de Fuerza para las pruebas de
+Saltar y Trepar. “En zonas de hierba alta o maleza densa, el bonifde Esconderse aumenta a +8.
+GLOTON
+¡Animal Mediano
+Dados de golpe: 3d8+15 (28 pg)
+¡Iniciativa: +2
+¡CA: 14( +2 Des, +2 natural), toque 12, desprevenido 13
+Ataque base/presa: +2/+4
+Ataque: garra +4 c/c (1d4+2)
+Ataque completo: 2 garras +4 c/c (1d4+2) y mordisco —1 c/c (1d6+1)
+Espacio/Alcance: 5/5
+Ataques especiales: furia
+Cualidades especiales: olfato, visión en la penumbra
+Salvaciones: Fort +7, Ref +5, Vol +2
+Características: Fue 14, Des 15, Con 19, Int 2, Sab 12, Car 10
+Habilidades: Avistar +6, Escuchar +6, Trepar +10
+¿Dotes: Alerta, Dureza, Rastrear*
+Entorno: bosques fríos
+Organización: solitario
+Valor de desafío: 2
+Avance: 4-5 DG (Grande)
+Ajuste de nivel: —
+Estas criaturas son parecidas a los tejones pero son más grandes, fuertes e
+incluso más feroces.
+Combate
+Furia (Ex): un glotón que sufra daño en combate entra en una furia bersérker en el siguiente turno, arañando y mordiendo como un loco hasta que él o
+¿su oponente estén muertos. El animal adquiere +4 a Fuerza, +4a Constitución y
+2 ala CA. La criatura no puede poner fin a su furia voluntariamente.
+Habilidades: un glotón posee un bonif racial de +8 a las pruebas de Trepar y
+siempre puede elegir 10 en tales pruebas, incluso si está apresurado o amenazado.
+GUEPARDO
+Animal Mediano
+Dados de golpe: 3d8+6 (19 pg)
+Iniciativa: +4
+Velocidad: 50' (10 casillas)
+CA: 15 (+4 Des, +1 natural), toque 14, desprevenido 11
+Ataque base/presa: +2/+5
+Ataque: mordisco +6 c/c (1d6+3)
+Ataque completo: mordisco +6 c/c (1d6+3) y 2 garras +1 c/c (1d2+1)
+Espacio/Alcance: 5'/5'
+Ataques especiales: derribar
+Cualidades especiales: esprintar, olfato, visión en la penumbra
+Salvaciones: Fort +5, Ref +7, Vol +2
+Características: Fue 16, Des 19, Con 15, Int 2, Sab 12, Car 6
+Babilidades: Avistar +4, Esconderse +6, Escuchar +4, Mov. sigilos. +6
+Dotes: Alerta, Sutileza con las armas
+Entorno: llanuras templadas
+Organización: solitario, pareja o familia (3-5)
+Valor de desafío: 2
+Ayance: 4-5 DG (Mediano)
+Ajuste de nivel: —
+Los guepardos son veloces depredadores felinos de las llanuras. Miden de
+3 a 5' de largo y pesan entre 110 y 130 lb.
+Combate
+Los guepardos saltan de repente para derribar a su presa.
+Derribar (Ex): cuando el guepardo acierta con su ataque de garra o motdisco puede intentar derribar a su oponente como acción gratuita (modificador de +3 a la prueba) sin realizar ataque de toque ni provocar ataque de
+oportunidad. Si falla, el oponente no podrá reaccionar intentando derribar
+al animal.
+Esprintar (Ex): una vez cada hora, un guepardo puede moverse a diez
+veces su velocidad normal (500') cuando efectúe una acción de carga.
+HALCON
+Animal Menudo
+Dados de golpe: 1d8 (4 pg)
+Iniciativa: +3
+Velocidad: 10' (2 casillas), Vl 60" (regular)
+CA: 17 (+2 tamaño, +3 Des, +2 natural), toque 15, desprevenido 14
+Ataque base/presa: +0/-10
+Ataque: garra +5 c/c (1d4-2)

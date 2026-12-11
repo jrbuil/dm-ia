@@ -1,0 +1,120 @@
+Constreñir (Ex): un kraken inflige daño automático de brazo o tentáculo con una prueba con éxito de presa.
+Nube de tinta (Ex): un kraken puede emitir una nube de tinta negra
+en una expansión de 80', una vez por minuto como acción gratuita. La
+nube le concede ocultación total, que el monstruo utilizará normalmente
+para escapar de un combate que esté perdiendo. Las criaturas que se
+encuentren dentro de la nube sufrirán los efectos de la oscuridad total,
+Propulsión (Ex): un kraken puede propulsarse hacia atrás una vez por asalto
+como unaacción de asalto completo, a una velocidad de 280, Debe moverse en línea
+recta, pero hacer esto no provoca ataques de oportunidad mientras se propulsa.
+Habilidades: un kraken posee un bonificador racial de +8 a cualquier
+prueba de Nadar para efectuar cualquier acción especial o evitar un peligro.
+Siempre puede elegir 10 en una prueba de Nadar, incluso si está distraído o en
+peligro. Puede utilizar la acción de correr mientras esté nadando, siempre que
+lo haga en una línea recta.
+OOOO KRENSHAR
+Bestia mágica Mediana
+Dados de golpe: 2d10 (11 pg)
+Iniciativa: +2
+Velocidad: 40' (8 casillas)
+CA: 15 (+2 Des, +3 natural), toque 12, desprevenido 13
+Ataque base/Presa: +2/+2
+Ataque: mordisco +2 c/c (1d6)
+Ataque completo: mordisco +2 c/c (1d6) y 2 garras +0 c/c (1d4)
+Espacio/Alcance: 5'/5'
+Ataques especiales: espantar
+Cualidades especiales: olfato, visión en la oscuridad hasta 60', visión
+en la penumbra
+Salvaciones: Fort +3, Ref +5, Vol +1
+Características: Fue 11, Des 14, Con 11, Int 6, Sab 12, Car 13
+Habilidades: Esconderse +4, Escuchar +3, Mov. sigilos. +6, Saltar +9
+Dotes: Ataque múltiple, Rastrear*
+Entorno: bosques templados
+Organización: solitario, pareja o manada sedentaria (6-10)
+Valor de desafío: 1
+Tesoro: ninguno
+Alineamiento: neutral (siempre)
+Avance: 3-4 DG (Mediano); 5-8 DG (Grande)
+Ajuste de nivel: +2
+Esta criatura parece combinar los peores rasgos de un lobo y una hiena. Tiene un
+pelaje hirsuto, con manchas, una crin erizada a lo largo de su columna vertebral y
+una cola larga y peluda.
+El krénshar es un extraño felino carnívoro, con una piel extremadamente flexible en su cabeza.
+El individuo típico mide 4' ó 5' de Í
+longitud y tiene una larga y estrecha >
+cabeza, y pesa cerca de 175 ]b. DN
+Los machos y hembras cazan LS lá
+juntos en manadas, prefiriendo comer animales de
+rebaño pero no dudan
+en atacar a humanoides
+cuando la caza escasea.
+Los krénshar son muy
+sociables entre los de su
+especie, y los intentos esporádicos de domesticar cachorros : ae
+han dado lugar a compañe- y 7
+ros feroces y leales. Por Él > Ñ
+lo demás, su comporta- Ya
+miento es muy parecido : ae
+al de los demás gatos
+grandes normales. Toda guarida contiene la mitad de cachorros que de adultos,
+COMBATE
+Los krénshar emplean exploradores solitarios para llevar a las presas ad)
+las garras de la manada que aguarda expectante. El explorador aparece. |
+desde su escondite, utiliza su aptitud de espantar y, continuación, persigue,
+a la víctima y acaba uniéndose a los demás en el ataque.
+Espantar (Ex o Sb): como acción estándar, un krénshar puede replegar la piel de su cabeza, revelando las estructuras ósea y muscular de su
+cráneo. Esto le basta para espantar a los enemigos (trátalo como una.
+prueba de Engañar con un bonificador +3).
+La combinación esta aptitud de espantar con un fuerte chillido produce,
+un efecto inquietante que funciona como un conjuro de espantar lanzado,
+por un lanzador de 3.:* nivel (CD de Voluntad 12 parcial). Si la salvación,
+tiene éxito, el oponente no podrá volver a resultar afectado durante 24
+horas por la aptitud de ese mismo krénshar. Este chillido no afecta a 01105,
+krénshar. Éste es un efecto de miedo, enajenador, sobrenatural y sónico,.
+La CD de la salvación utiliza el bonificador de Carisma.
+Habilidades: un krénshar posee un bonificador racial de +4 a las prue
+bas de Moverse sigilosamente y Saltar.
+Humanoide monstruoso Mediano (acuático) ]
+Dados de golpe: 2d8+2 (11 pg)
+Iniciativa: +0
+Velocidad: 20' (4 casillas), Nd 50'
+CA: 16 (+6 natural) o 18 (+6 natural, +2 escudo pesado de madera),
+toque 10, desprevenido 16 o 18 ]
+Ataque base/Presa: +2/+3 |
+Ataque: lanza corta +3 c/c (1d6+1) o mordisco +3 c/c (1d4+1)
+Ataque completo; lanza corta +3 c/c (1d6+1) y mordisco:2 c/c (1d4)
+Espacio/Alcance: 5'/5' 18
+Ataques especiales: bastón pinzado, rayo relampagueante J
+Cualidades especiales: adhesivo, anfibio, ceguera ante la luz, y
+inmunidad a la parálisis y al veneno, resbaladizo, resistencia a la
+electricidad 10, vista aguda. y
+Salvaciones: Fort +3, Ref +3, Vol +5
+Características: Fue 13, Des 10, Con 13, Int 13, Sab 14, Car 8
+Habilidades: Artesanía o Saber (uno cualquiera) +4, Avistar +11, Buscar
++8, Escapismo +8, Escuchar +7, Moverse sigilosamente +3, Nadar +9
+Dotes: Alerta?, Gran fortaleza
+Entorno: acuático templado
+Organización: patrulla (2-4 más 1 látigo de 3:" nivel), escuadra (6-
+11 más 1 ó 2 látigos de 3" nivel, 1 ó 2 monitores de 4* nivel y un
+guerrero de 8* nivel), partida (20-50 más 100% de no combatientes,
+más 2 látigos de 3.* nivel, 2 guerreros de 8” nivel y
+>» 1 guerrero de 107 nivel) o tribu (40-400 más 1 látigo
+de 3** nivel por cada 20 adultos, 1 monitor de 4*
+nivel, 4 guerreros de 8? nivel, 1 látigo de 10% nively2
+guerreros de 102 nivel)
+Krénshar Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: neutral maligno (a
+menudo)
+Avance: según
+clase de
+personaje
+Ajuste de
+Este horari
+es un poco .m
+bajo que uni
+humano. Su o
+cuerpo redon l
+deado está:
+cubierto definas
+escamas que le dan la apariencia de estar gordo o hinchado. Sus brazos y piemas

@@ -1,0 +1,47 @@
+gadores. No obstante, si el DM lo prefiriese de ese modo, podría realizar una prueba de iniciativa para cada grupo de monstruos, o incluso para cada criatura. Por ejemplo, el DM podría realizar una prueba de iniciativa para un clérigo maligno de Nerull y otra para sus siete guardias zombis.
+
+Desprevenido: al principio de un combate, antes de haber tenido opción de actuar (concretamente, antes de tu primer turno normal en el orden de iniciativa), estás desprevenido. Mientras estés así no podrás aplicar tu bonificador de Destreza a tu CA (en caso de tenerlo), detalle que puede resultar muy perjudicial para ti si tus atacantes son pícaros. La aptitud extraordinaria de esquiva asombrosa poseída por bárbaros y pícaros les permite conservar su bonificador de Destreza a la CA a pesar de estar desprevenidos. Un personaje desprevenido no puede efectuar ataques de oportunidad.
+
+Inacción: incluso si no puedes realizar ninguna acción (por ejemplo, si estás paralizado o inconsciente), sigues conservando tu puntuación normal de iniciativa durante la duración del encuentro. Por ejemplo, al ser paralizado por un necrófago puedes perder una o más acciones, pero una vez que el clérigo lance quitar parálisis sobre ti podrás actuar de nuevo en tu siguiente turno.
+
+SORPRESA
+
+Al dar comienzo a un combate, se considerará que has sido sorprendido si no eres consciente de la presencia de tus oponentes y ellos sí lo son de la tuya.
+
+Determinar quién es consciente
+
+Algunas veces todos los contendientes de un bando son conscientes de la presencia enemiga; otras, ninguno lo es; y hay veces en que sólo lo son algunos. En otras ocasiones, algunos contendientes de cada bando son conscientes de la presencia de oponentes y los demás no advierten la presencia del enemigo.
+
+Al principio de la batalla, el DM determina quién es consciente de la presencia enemiga. Para ello, podrá pedir a los jugadores que realicen pruebas de Avistar, Escuchar, etc. para ver lo conscientes que son los aventureros de sus oponentes. A continuación, damos algunos ejemplos:
+
+- El grupo (incluyendo a Tordek y Jozan, un guerrero y un clérigo que van embutidos en armaduras metálicas) se acerca a una puerta en un dungeon. El DM sabe que la bestia trémula que hay al otro lado ha oído a los PJs. Lidda pega la oreja a la puerta y logra oír un gruñido gutural, comunicándoselo inmediatamente a sus compañeros. Tordek echa la puerta abajo de un golpe. Ambos bandos son conscientes de la presencia enemiga; ninguno de los dos está sorprendido. Los personajes y la bestia trémula realizan sus pruebas de iniciativa y la batalla da comienzo.
+- El grupo está explorando un arsenal en ruinas, registrando las armas herrumbrosas en busca de algo de valor. Varios kóbolds aguardan en su escondrijo a que llegue el mejor momento para el ataque. Jozan consigue ver a uno de los emboscados y éstos se lanzan a la carga con un grito de guerra. Tanto el clérigo como los kóbolds podrán realizar una acción estándar durante el asalto de sorpresa. Los kóbolds situados lo bastante cerca de los PJs pueden cargar y atacarles. Los demás pueden intentar colocarse en posiciones ventajosas o disparar sus flechas contra los miembros desprevenidos del grupo. Jozan puede lanzar un conjuro, atacar o llevar a cabo alguna otra acción. Tras el asalto de sorpresa, comenzará el primer asalto normal.
+- El grupo avanza por un oscuro pasillo, usando conjuros de luz para iluminarlo. Al final del corredor hay una hechicera kóbold que no quiere ser molestada y que les lanza un rayo relampagueante. Ese es el asalto de sorpresa; tras surtir efecto el sortilegio, dará comienzo el primer asalto normal y el grupo se encontrará en un serio apriete, pues aún ignora quién les ha atacado.
+
+El asalto de sorpresa: si algunos de los contendientes (pero no todos) son conscientes de la presencia de sus oponentes, tendrá lugar un asalto de sorpresa antes de dar comienzo la sucesión de asaltos normales. Los contendientes que sepan de la presencia de sus enemigos podrán actuar durante el asalto de sorpresa, por lo que tirarán iniciativa. Por orden de iniciativa (de mayor a menor), cada contendiente que empezara el combate siendo consciente de la presencia enemiga tendrá derecho a realizar una acción estándar durante el asalto de sorpresa (consulta 'Acciones estándar', pág. 139). A discreción del DM, también puedes realizar acciones gratuitas durante el asalto de sorpresa. Si nadie (o todo el mundo) supiera de la presencia enemiga al empezar la batalla, el asalto de sorpresa no tendría lugar.
+
+Contendientes no conscientes de la presencia enemiga: los contendientes que no sean conscientes de la presencia enemiga al principio de la batalla no podrán actuar durante el asalto de sorpresa. Además, estarán desprevenidos, pues aún no habrán tenido opción de actuar (por lo que perderán sus bonificadores de Destreza a la CA).
+
+ATAQUES DE OPORTUNIDAD
+
+Las reglas de combate cuerpo a cuerpo suponen que los contendientes hacen esfuerzos activos para evitar los ataques. Un jugador no tiene que declarar nada especial para que su personaje actúe a la defensiva. Aunque la miniatura de un personaje esté inmóvil en el tablero de batalla, puedes dar por seguro que si un orco con un hacha de batalla ataca al personaje, éste se moverá, esquivará e incluso amenazará al orco con un arma para hacer que se preocupe un poco por su propio pellejo.
+
+No obstante, a veces un contendiente en un combate cuerpo a cuerpo baja la guardia y deja de mantener su postura defensiva habitual. En este caso, los combatientes cercanos a él pueden sacar provecho de ese hueco en su defensa y atacarle de forma gratuita. Estos ataques gratuitos son denominados ataques de oportunidad (consulta el diagrama de la página siguiente).
+
+Casillas amenazadas: amenazas todas las casillas en las cuales puedes realizar un ataque de cuerpo a cuerpo, aunque esa no sea tu acción. En general esto quiere decir todas las casillas adyacentes a tu espacio (incluidas las diagonales). Un enemigo que realice ciertas acciones mientras esté en una casilla amenazada te permite realizar un ataque de oportunidad contra él. Si no tienes armas, normalmente no amenazas ninguna casilla, y por lo tanto no puedes realizar ataques de oportunidad (pero consulta Ataques sin arma, en la pág. 139).
+
+Armas de alcance: la mayoría de las criaturas de tamaño Mediano o menor tienen un alcance de sólo 5' (1 casilla) de distancia. Esto quiere decir que sólo pueden realizar ataques cuerpo a cuerpo contra criaturas a un máximo de 5' (1 casilla) de distancia. No obstante, las criaturas Medianas y Pequeñas que esgriman armas de alcance (como una lanza larga) amenazan más casillas que una criatura normal. Por ejemplo, un humano con una lanza larga amenaza todas las casillas a 10' (2 casillas) de distancia, incluso en diagonal (esto es una excepción a la regla que dice que 2 casillas medidas en diagonal equivalen a 15'). Además, la mayoría de las criaturas de un tamaño superior al Mediano tienen un alcance natural de 10' o más; consulta 'Criaturas grandes y pequeñas en combate', pág. 149).
+
+Cómo provocar un ataque de oportunidad: dos tipos de acciones pueden provocar ataques de oportunidad: salir de una casilla amenazada y realizar una acción dentro de una casilla amenazada.
+
+Movimiento: moverse hacia fuera de una casilla amenazada normalmente provoca un ataque de oportunidad por parte del oponente que la amenaza. Hay dos métodos comunes de evitar este ataque: el paso de 5' (ver pág 144) y la acción de retirarse (ver pág. 143).
+
+Realizar una acción que distrae: algunas acciones, cuando son realizadas en una casilla amenazada, provocan ataques de oportunidad porque apartas tu atención de la batalla. Lanzar un conjuro o atacar con un arma a distancia son ejemplos de acciones que distraen. La tabla 8–2: acciones en combate, lista muchas de las acciones que provocan ataques de oportunidad.
+
+Recuerda que incluso las acciones que normalmente provocan ataques de oportunidad pueden tener excepciones a esta regla. Por ejemplo, un personaje con la dote Impacto sin arma mejorado no provoca un ataque de oportunidad al realizar un ataque sin arma.
+
+Cómo realizar un ataque de oportunidad: un ataque de oportunidad es un único ataque cuerpo a cuerpo, y sólo puedes realizar uno por asalto. No tienes por qué realizar un ataque de oportunidad si no quieres. Un personaje experimentado obtiene ataques normales adicionales cuerpo a cuerpo (utilizando la acción de ataque completo), aunque con un bonificador de ataque menor. Sin embargo, realizas tu ataque de oportunidad con tu bonificador de ataque normal (incluso si ya has atacado en ese asalto).
+
+Un ataque de oportunidad "interrumpe" el curso normal de las acciones del asalto. Si se provoca un ataque de oportunidad, éste se resuelve inmediatamente, y después continúa el turno del siguiente personaje (o se completa el turno actual, si el ataque fue provocado en medio del turno de un personaje).
+
+Reflejos de combate y ataques de oportunidad adicionales: si tienes la dote Reflejos de combate (pág. 101) puedes sumar tu modificador de Destreza al número de ataques de oportunidad que puedes realizar en un asalto. Esta dote no te permite realizar más de un ataque en cada oportunidad, pero si el mismo oponente provoca dos ataques de oportunidad (como al salir de una casilla amenazada

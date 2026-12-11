@@ -1,0 +1,111 @@
+Una criatura con la dote Lucha a ciegas tiene mayor probabilidad de
+acertar a una criatura invisible. Tirará dos veces para la posibilidad de fallo, y sólo se considerará que no la ha golpeado si falla ambas tiradas (también puedes hacer una sola tirada de 25%. en lugar de dos de 50%).
+Una criatura con vista ciega puede atacar a una criatura invisible (e interactuar con ella de cualquier otra forma) sin importar la invisibilidad de ésta, )
+Una antorcha invisible encendida desprenderá luz, como también lo ha- |
+¿rá un objeto invisible con un conjuro de luz (o similar) lanzado sobre él...
+| Las criaturas etéreas son invisibles. Como las criaturas etéreas no están |
+¿presentes materialmente, las pruebas de Ayistar, Escuchar y la aptitud de |
+olfato y vista ciega, y Lucha a ciegas no ayudan a localizarlas. Las criaturas
+¡incorporales a menudo son invisibles, Olfato, Lucha a ciegas y vista ciega
+¿no contribuyen a detectar o a atacar las criaturas invisibles incorporales, pero las pruebas de Avistar y posiblemente las de Escuchar, pueden ayudar.
+Las criaturas invisibles no pueden emplear ataques de mirada.
+La invisibilidad no entorpece los conjuros de detectar.
+Hayalgunas criaturas que pueden detectar oincluso vera las criaturas in-
+¿visibles, así que sigue siendo útil poder esconderse aunque se sea invisible, |
+MIEDO ]
+Un dragón verde joven adulto carga contra los aventureros. Tordek sien- |
+te un arrebato de miedo, pero aprieta los dientes y lo ignora. Lidda no lo
+afronta tan bien. Se mantiene firme, pero el miedo le arrebata gran parte
+de su prestanza. El allegado que se les ha unido recientemente, sin embargo, tira su espada y huye de forma imprudente, sus gritos se pierden
+en la oscuridad de la caverna. s
+Los conjuros, objetos mágicos y algunos monstruos pueden afectar
+¡mediante el miedo a los personajes. En la mayoría de los casos, el perso-
+¿naje tiene que hacer un TS de Voluntad para resistir el efecto; un fallo im-
+¡plica que el personaje acaba estremecido, asustado o despavorido.
+¡ Estremecido: los personajes estremecidos sufren un penalizador de 2
+¡en las tiradas de ataque, los TS y las pruebas de habilidad y característica.
+, —Asustado: los personajes asustados sufren los mismos efectos que los
+¡estremecidos, pero además huyen de lo que les provoca miedo tan rápido
+como pueden, siendo capaces de decidir el camino de huida, Aparte de
+esto, una yez fuera del alcance visual (o auditivo) de lo.que les ha causado
+el miedo, pueden actuar como quieran. Sin embargo, si el miedo persiste, .
+los personajes pueden verse obligados a huir otra vez si vuelve a aparecer.
+lo que lo provoca. Los personajes que no puedan huir, pueden Luchar
+aunque mantienen las penalizaciones de los estremecidos. 1
+Despavorido: los personajes despavoridos sufren los mismos efectos.
+que los estremecidos, pero además huyen de lo que les provoca miedo tan |
+rápido como pueden. Aparte de huir del origen de su temor, la dirección
+que toman es aleatoria y también huyen de cualquier otro peligro con el
+que se puedan llegar a topar, en lugar de enfrentarse a él. Si no son capaces de huir, las criaturas despavoridas quedarán aterradas.
+Sentir cada vez más miedo: los efectos del miedo son acumulativos.
+¿Un personaje estremecido que vuelve a quedar estremecido pasa a estar
+lasustado, y un personaje estremecido que. sufre un resultado de asustado
+¡pasa a estar despavorido, Un personaje asustado que sufra un resultado de
+Lestremecido o asustado acabará despavorido,
+| OLFATO Pe
+Esta aptitud extraordinaria permite que: una criatura detecte enemigos que se
+acercan, que localice enemigos escondidos y que siga rastros con el olfato.
+Una criatura con la aptitud de olfato es capaz de detectar oponentes con
+el sentido del olfato, normalmente hasta una distancia de 30. Si el oponen-
+| te está en la dirección contraria al viento, el alcance es de 15”. Si está en la dirección del viento, el alcance es de 60”. Los olores fuertes, como el humo o
+¿los detritus, pueden ser detectados hasta el doble de dichas distancias. Los
+| ¡olores extremadamente fuertes como los de las mofetas o.el hedor de los
+| ¡sauriones, pueden ser detectados hasta el triple de dichas distancias.
+3 La criatura detecta la presencia de otra criatura, pero no su situación exac-
+| ta, Detectar la dirección del olor es una acción de movimiento. Si la criatura
+1 ¡se desplaza hasta un radio de 5' del objetivo, puede detectar el origen exacto. :
+| Una criatura con la dote Rastrear y la aptitud de olfato es capaz de seguir |
+! rastros mediante el olfato, realizando una prueba de Sabiduría a fin de encon:4
+trar o para seguir un rastro. La CD normal para un rastro que hace poco que se ,
+ha dejado es 10. La CD disminuye o incrementa dependiendo de lo fuerte que |
+sea el olor de la presa, del número de criaturas y del rato que hace quese hade- |
+jado el rastro, Por cada hora que pase desde que se ha dejado el rastro, la CD au- :
+¿menta en 2. En todo lo demás, la aptitud sigue las reglas de la dote Rastrear
+L (consulta el Manual del jugador). A las criaturas que siguen rastros con el olfato
+¿no les afectan las condiciones del terreno ni la falta de visibilidad.
+Las criaturas con la aptitud de olfato pueden identificar los olores que
+les son familiares, tal como los humanos se identifican por la vista.
+El agua, sobre todo la corriente, hace perder el rastro a las criaturas que .
+respiran fuera del agua. Sin embargo, hay criaturas que respiran bajo el
+agua como los tiburones, que disponen de la aptitud de olfato y la utilizan
+dentro de ese medio fácilmente.
+Los olores penetrantes pueden enmascarar los otros olores con gran
+facilidad, La presencia de un olor tal arruina completamente la posibili- :
+dad de detectar o identificar criaturas y la CD base de Supervivencia para
+¿seguir rastros pasa a ser 20, en lugar de 10.
+PARALISIS |
+¿Un clérigo de Hextor blande su símbolo sacrílego hacia Tordek; gesticula y pronuncia unas palabras incomprensibles, De repente, Tordek siente
+que su cuerpo se congela y no consigue que sus miembros le obedezcan. .
+Se queda de pie, rígido e indefenso. Oye una lucha a su alrededor y ve todo lo que pasa delante de él, pero no puede volverse para ver cómo les va
+a sus amigos. El sonido de su respiración y los latidos de su corazón llenan sus oídos. Luego oye que hay alguien detrás de él y todo lo que puede hacer es confiar en que sea un amigo... /
+Algunos monstruos y conjuros tienen la aptitud sobrenatural osortilega
+de paralizar a sus víctimas, haciendo que no se puedan mover pormedio de .
+la magia (la parálisis provocada por toxinas se trata en la sección de Veneno)...
+Un personaje paralizado no es capaz de moverse, hablar o realizar ningún tipo de acción física. Se queda anclado en el sitio, inmóvil e indefenso. Nisiquie- |
+ra sus amigos son capaces de moverle los miembros. Puede realizar acciones..
+puramente mentales, como lanzar conjuros sin componentes de ningún tipo.
+Una criatura alada, que esté en el aire al quedarse paralizada, no podrá
+mover sus alas y caerá al suelo. Alguien que esté nadando no podrá seguir
+haciéndolo y es posible que acabe ahogándose.
+PÉRDIDA DE NIVEL
+Un personaje que pierde un nivel, también pierde de inmediato un DG.
+El ataque base del personaje, asícomo sus salvaciones base y las aptitudes
+especiales de su clase se ven reducidas de acuerdo con el nuevo nivel. Por
+ejemplo, es normal que un pícaro de 2; nivel posea la aptitud de evasión,
+pero la pierde cuando se ve reducido a 1*nivel, Del mismo modo, el personaje pierde cualquier incremento en puntuación de característica, rangos de habilidad y. dotes asociados con el nivel (si los hay). Si se desconocen (o el jugador los ha olvidado) la puntuación de característica exacta o
+los rangos de habilidad que se han incrementado en dicho nivel, se pierde un punto en la característica más alta y los rangos de las habilidades
+con mayor puntuación. Si un familiar o criatura compañera (como la
+montura de un paladín) posee aptitudes que dependen de un personaje
+que haya perdido un nivel, las habilidades de la criatura han de modificarse para adaptarlas al nuevo nivel del personaje.
+Los puntos de experiencia totales de la víctima se fijan en la mitad de
+la progresión hasta el anterior nivel, Por ejemplo, un personaje que se viera reducido de 2; a 1: nivel se quedaría con 500 puntos de experiencia,
+PODERES PSIÓNICOS
+La telepatía, el combate mental y los poderes psíquicos están dentro de ;
+los poderes psiónicos. Ésta es una expresión general que incluye los po- |
+¡¿deres mentales que poseen varias criaturas. Todas ellas son aptitudes sor- |
+tílegas que una criatura genera solamente con su mente (no necesita nin- |
+¿guna fuerza mágica exterior ni ningún ritual), La criatura con poderes |
+¿psiónicos más conocida es el temido azotamentes, porque destroza la
+¡mente de su presa y luego devora su cerebro mientras ésta yace aturdida
+¿en el suelo, En la descripción de cada una de las criaturas psiónicas del
+Manual de monstruos aparecen los pormenores de sus poderes psiónicos.

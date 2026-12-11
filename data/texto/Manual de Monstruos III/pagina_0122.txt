@@ -1,0 +1,81 @@
+—  JiRON DE TORMENTA
+Constructo Minúsculo (enjambre)
+Dado de golpe: 14d10 (77 pg)
+Iniciativa: +6
+Velocidad: Vl 90' (perfecta) (18 casillas)
+CA: 24 (Destreza +6, tamaño +8), toque 24, desprevenido 18
+Ataque base/Presa: +10/—
+Ataque: enjambre (3dé6 más 2d6 electricidad)
+Ataque completo: enjambre (3d6 más 2d6 electricidad)
+Frente/Alcance: 10/0'
+Ataques especiales: distracción, penetración, rayo
+relampagueante
+Cualidades especiales: inmunidad a la electricidad, rasgos
+de constructo, rasgos de enjambre, visión en la oscuridad 60,
+visión en la penumbra
+Tiros de salvación: Fort +4, Ref +10, Vol +4
+Características: Fue 6, Des 22, Con—, Int—, Sab 11, Car 10
+Habilidades: —
+Dotes: —
+Entorno: cualquiera
+Organización: solitario o división (2-5)
+Valor de desafío: 8
+Tesoro: no
+Alineamiento: siempre neutral
+Avance: —
+Ajuste de nivel: —
+Una oscura nube en espiral formada por esquirlas de metal gira
+en el aire a toda velocidad mientras se aproxima en tu dirección,
+acompañada por un sonido chirriante agudo. En el interior del
+enjambre metálico parpadean relámpagos.
+Un jirón de tormenta es un enjambre de miles de discos afilados
+que crepitan con electricidad. Cada disco es una hoja aserrada
+adamantina animada mágicamente, del tamaño aproximado de
+un shuriken, que gira a una velocidad tremenda. El ingrediente
+mágico de su creación que les permite volar, une a todos estos
+discos en una criatura cohesionada que puede recibir órdenes
+de su creador.
+Los jirones de tormenta son constructos diseñados para ser
+utilizados en el campo de batalla rompiendo las fortificaciones enemigas y destripando a los defensores. Los comandantes los colocan para que rasguen las murallas y abran camino
+a las tropas aliadas o simplemente para que se cuelen en un
+castillo y comiencen a exterminar a los defensores tras las
+líneas.
+Cada disco individual que forma un jirón de tormenta tiene un
+diámetro de 4” y pesa 2 onzas.
+Los jirones de tormenta no hablan.
+COMBATE
+Un jirón de tormenta sigue las órdenes de su creador si este se
+encuentra a menos de 120' si carece de órdenes, sigue la última
+orden que recibió lo mejor que pueda. Su creador puede darle instrucciones simples para que las lleve a cabo durante su ausencia,
+como por ejemplo “entra en la fortaleza y ataca a cualquiera que
+se encuentre dentro”.
+Debido a su naturaleza mortal y a su aura eléctrica, un jirón
+de tormenta inflige 3d6 puntos de daño más 2dé puntos de daño
+eléctrico a cualquier criatura cuyo espacio ocupe al final de su
+movimiento.
+Jirón de tormenta
+Distracción (Ex): cualquier criatura viva vulnerable al
+daño ocasionado por un jirón de tormenta que se encuentre
+al comienzo de su turno con un enjambre en su casilla, queda
+mareada durante 1 asalto; un TS de Fortaleza CD 17 niega este
+efecto. Incluso tras una salvación con éxito, lanzar o concentrarse en conjuros requiere una prueba de Concentración (CD 20
++ nivel del conjuro). Utilizar habilidades que requieran paciencia
+o concentración requiere una prueba de Concentración CD 20.
+La CD de la salvación se basa en la Constitución.
+Rayo relampagueante (Sb): un jirón de tormenta puede
+descargar parte de su aura eléctrica en una explosión eléctrica
+que funciona igual que un rayo relampagueante lanzado por un
+lanzador de 14? nivel (Reflejos CD 17 mitad). Un jirón de tormenta necesita 2d6 horas para que sus niveles eléctricos regresen
+a su nivel máximo; durante este tiempo, sólo inflige 1dé puntos
+de daño eléctrico a los enemigos que ocupen su mismo espacio.
+La CD de la salvación se basa en el Carisma.
+Penetración (Ex): el ataque de plaga de un jirón de tormenta
+se considera un arma mágica adamantina a efectos de superar la
+RD, e impacta a criaturas incorpóreas tal y como lo haría un arma
+mágica. Cuando golpea un objeto, el jirón de tormenta ignora
+cualquier dureza inferior a 20.
+CONSTRUCCIÓN
+Crear el “cuerpo” de un jirón de tormenta cuesta 15.000 po por las
+hojas adamantinas. Se requiere una prueba de Artesanía (armero)
+CD 25 para forjar las hojas del metal en bruto.
+NL 13;; Fabricar constructo, arma mágica mayor, deseo limitado, geas/empeño, rayo relampagueante, volar, el nivel de lanzador debe ser al menos 13:; Precio 85.000 po; Coste 50.000 po

@@ -1,0 +1,96 @@
+se tropiece con más de lo que pueda manejar durante una
+investigación y acuda a los PJs en busca de ayuda. De este
+modo, los miembros de esta clase podrían convertirse en una
+fuente de pistas para aventuras constante y en firmes aliados
+¿ al ir avanzando la campaña.
+Dado de golpe: de.
+IPRERREQUISITOS
+Para poder convertirse en acechador azote de sombras, un
+personaje ha de reunir las siguientes características:
+Alineamiento: legal bueno.
+Habilidades: Averiguar intenciones 4 rangos, Buscar 4
+rangos, Reunir información 8 rangos.
+Especial: rasgo de clase detectar el mal o capacidad para
+lanzar detectar el mal como conjuro divino.
+Especial: ataque furtivo +1d6.
+HABILIDADES DE CLASE
+Las habilidades de clase del acechador azote de sombras (y la
+característica clave de cada una) son Abrir cerraduras (Des),
+Artesanía (Int), Averiguar intenciones (Sab), Avistar (Sab),
+Buscar (Int) Concentración (Con), Conocimiento de conjuros
+(Int) Descifrar escritura (Ino), Equilibrio (Des), Escapismo
+(Des), Esconderse (Des), Escuchar (Sab), Inutilizar mecanismo (Int), Juego de manos (Des), Moverse sigilosamente
+(Des), Oficio (Sab), Piruetas (Des), Reunir información
+(Car), Saber (historia) (Ing), Saber (los Planos) (Int), Saber
+(Naturaleza) (Int) Saber (religión) (Int), Saltar (Fue), Sanar
+(Sab), Tasación (Int), Trepar (Fue), Usar objeto mágico (Car)
+y Uso de cuerdas (Des).
+Puntos de habilidad en cada nivel: 6 + modificador de
+Int.
+RASGOS DE CLASE
+Los siguientes son los rasgos de la clase de prestigio acechador
+azote de sombras:
+Competencia con armas y armaduras: los acechadores
+azote de sombras no adquieren ninguna competencia con
+armas ni armaduras.
+Conjuros diarios/conocidos: un acechador azote de
+sombras continúa tanto entrenándose en el lanzamiento de
+conjuros divinos como aprendiendo nuevos. A cada nuevo
+nivel de la clase excepto el 4? y el 9:, obtiene nuevos conjuros
+diarios (y conjuros conocidos, de ser aplicable) como si también hubiese adquirido un nivel en una clase lanzadora de
+conjuros divinos a la que perteneciera antes de añadir la de
+prestigio. Sin embargo, no obtiene ningún otro de los beneficios que hubiese conseguido un personaje de aquella clase. Si
+tiene más de una de éstas antes de convertirse en acechador
+azote de sombras, debe decidir a cuál añade el nuevo nivel
+para determinar los conjuros diarios y los conocidos.
+Detectar el mal (St): un acechador azote de sombras puede
+utilizar detectar el mal a voluntad. Consulta el conjuro, pág.
+230 del Manual del jugador.
+Sigilo sacro (Sb): un acechador azote de sombras puede
+canalizar parte de su poder de conjuración divina para vol:
+verse más sigiloso. Para ello, debe perder un conjuro divino
+que tuviera preparado en memoria (o sacrificar un espacio
+de conjuro potencial para el día si los lanza como un hechi:
+cero). Obtiene un bonificador sagrado de +42 las pruebas de
+Esconderse y Moverse sigilosamente durante un número de
+minutos igual a su bonificador de Carisma (de tener) más el
+nivel del conjuro así sacrificado.
+A72 nivel, el bonificador aumenta a +8.
+Utilizar esta aptitud es una acción rápida que no provoca
+ataques de oportunidad (consulta Acciones rápidas y acciones
+inmediatas, pág. 137).
+Descubrir subterfugio (Ex): un acechador azote de som:
+bras se entrena con diligencia para detectar el subterfugioy
+los intentos de desorientación por parte de otros. A 29 nivel
+y superior, obtiene un bonificador de capacidad de +2 a las
+pruebas de Averiguar intenciones y Buscar. Este bonificador
+aumenta a +4 a 5? nivel y a +6 en el 8%.
+Ataque furtivo (Ex): a partir del 35 nivel, un acechador
+azote de sombras inflige 1d6 puntos de daño adicional
+cuando flanquea a un oponente o siempre que su objetivo
+no puede beneficiarse de su bonificador de Destreza. Este
+daño adicional se aplica a los ataques a distancia si el objetivo,
+se encuentra a 30' o menos y se incrementa a 2d6 puntos en
+el 6? nivel y a 3d6 en el 10. Consulta el rasgo de la clase de
+pícaro, pág, 57 del Manual del jugador. Sivun acechador azote
+de sombras consigue un bonificador de ataque furtivo de otra
+fuente (como teniendo niveles de pícaro), los bonificadores
+al daño se apilan.
+Defensa sacra: (Sh): a 4 nivel y superior, un acechador
+azote de sombras puede canalizar parte de su poder de
+conjuración divina para evitar los ataques de enemigos. Para
+llo, debe perder un conjuro divino que tuviera preparado en
+memoria (o sacrificar un espacio de conjuro potencial parael
+día silos lanza como un hechicero). Obtiene un bonificador
+sagrado de +4 a la CA durante tantos minutos como nivel
+tenga el conjuro así sacrificado.
+Utilizar esta aptitud es una acción rápida que no provoca
+ataques de oportunidad.
+Golpe sagrado (Sb): a 10? nivel, un acechador azote de
+sombras puede canalizar parte de su poder de conjuración
+divina para infligir daño adicional. Para ello, debe perder
+un conjuro divino que tuviera preparado en memoria (0
+sacrificar un espacio de conjuro potencial para el día si los
+lanza como un hechicero). Puede sumar 1d6 puntos de daño.
+adicional por nivel del conjuro perdido, hasta un máximo
+igual a los dados de daño de su ataque furtivo. Esta aptitud

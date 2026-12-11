@@ -1,0 +1,120 @@
+CA: la armadura natural de la criatura base aumenta en +2 en todas las
+formas. En forma híbrida, el bonificador de armadura natural del licántropo es igual al de la criatura base o al del animal base, el que sea mejor.
+Ataque base/Presa: suma el ataque base de la criatura base y el del animal
+base. El bonificador de presa del licántropo utiliza su bonificador de ataque y
+modificadores por Fuerza y tamaño dependiendo de la forma del licántropo,
+Ataques: igual que la criatura base o el animal base, dependiendo de la forma
+que esté utilizando el licántropo. Un licántropo en forma híbrida obtiene 2
+ataques de garra y 1 ataque de mordisco como armas naturales. Estas armas naturales infligen daño basado en el tamaño de la forma híbrida. Un híbrido puede
+atacar con un arma manufacturada y un mordisco, o puede atacar con sus armas
+naturales, El ataque de mordisco de un híbrido es un ataque secundario.
+Tamaño híbrido Garra Mordisco
+Pequeño 1d3 1d4
+Mediano 1d4 1d6
+Grande 1d6 1d8
+Enorme 2d4 2d6
+Daño: igual que la criatura base o el animal base, dependiendo de la
+forma que esté usando el licántropo.
+Ataques especiales: los licántropos conservan todos los ataques
+especiales de la criatura base o del animal base (dependiendo de la forma
+que estén utilizando) y, además, adquieren los ataques especiales que te
+describimos a continuación.
+Un licántropo en forma híbrida no adquiere ningún ataque especial del
+animal base. Un lanzador de conjuros licántropo no puede lanzar conjuros
+con componentes verbales, somáticos o materiales mientras esté en forma
+animal, o conjuros con componentes verbales en forma híbrida.
+Maldición de la licantropía (Sb): todo humanoide o gigante alcanzado por
+el ataque de mordisco de un licántropo en forma animal o híbrida deberá
+tener éxito en una salvación de Fortaleza (CD 15) o contraerá la licantropía. Si el tamaño de la víctima no está dentro de 1 categoría de tamaño del
+tamaño del licántropo (por ejemplo, un gigante de la tormenta mordido
+por un hombre-rata) la víctima no puede contraer la licantropía. Los licántropos infectados no pueden transmitir la maldición de la licantropía.
+Cualidades especiales: los licántropos conservan todas las cualidades
+de la criatura base y del animal base, y además, adquieren las cualidades
+que te describimos a continuación.
+Empatía de licántropo (Ex): estas criaturas pueden comunicarse o utilizar la
+empatía con los animales, tanto normales como terribles, de su forma animal.
+Esto les concede un bonificador racial de +4 a las pruebas cuando intenten
+influir en la actitud del animal y les permite comunicar conceptos y (si el animal
+es amistoso) órdenes sencillas, como “amigo”, “enemigo”, “huye” y “ataca”,
+Forma alternativa (Sb): todo licántropo puede cambiar a forma animal como
+si estuviera usando el conjuro polimorfar sobre sí mismo, aunque su equipo no
+se ve afectado, ni recuperará puntos de golpe por cambiar de forma, y solamente puede asumir la forma específica indicada para esa clase de licántropo.
+No adquiere las puntuaciones de característica del animal, pero en su lugar
+añade los modificadores de las puntuaciones de característica a sus propias
+puntuaciones. Un licántropo también puede asumir una forma híbrida bípeda
+con manos prensiles y rasgos parecidos al animal base.
+Cambiar a, o desde, forma híbrida o animal es una acción estándar. Los
+licántropos que mueren recuperan su forma humanoide, pero siguen estando
+muertos. Sin embargo, los fragmentos corporales separados siguen teniendo
+la forma animal. Los licántropos infectados encuentran esta aptitud difícil de
+controlar (consulta La licantropía como enfermedad más adelante), pero los
+licántropos nacidos tienen control absoluto de este poder.
+Olfato (Ex): un licántropo posee la aptitud de Olfato en todas sus formas.
+Reducción del daño (Ex); un licántropo infectado en forma animal o
+híbrida posee una RD de 5/plateada. Un licántropo nacido en forma
+animal o híbrida posee una RD de 10/plateada.
+Visión en la penumbra (Ex): un licántropo posee visión en la penumbra
+en todas sus formas,
+Salvaciones: añade las salvaciones base del animal base a las de la criatura base.
+Características: todos los licántropos obtienen un +2 a Sabiduría. Adicionalmente, cuando están en forma animal, las puntuaciones de característica
+físicas de un licántropo mejoran de acuerdo con su especie, como te ent,
+meramos en la tabla que figura a continuación. Esos ajustes son iguales alas!
+puntuaciones de característica normales del animal -10 o 11. Por ejemplo,un..
+hombre-cocodrilo (Fue 19, Des 12, Con 17) añadiría +8 a Fue, +2 a Desy +64,
+Con cuando asumiera forma animal. Un licántropo en forma híbrida modifica
+sus puntuaciones de característica física en la misma cantidad.
+Además, un licántropo puede obtener un incremento de puntuación
+de característica adicional en virtud de sus DG adicionales.
+LICÁNTROPOS HABITUALES e
+Forma Mod. a características Alineamiento |
+Nombre animal en forma animal o híbrida predilecto
+Hombre-jabalí jabalí +4 Fue, +6 Con neutral
+Hombre-lobo lobo +2 Fue, +4 Des, +6 Con caótico maligno.
+Hombre-oso  osopardo +16 Fue, +2 Des, +8 Con legal bueno |
+Hombre-rata rata terrible +6 Des, +2 Con caótico maligno .
+Hombre-tigre tigre +12 Fue, +4 Des, +6 Con neutral
+Licántropo jabalí jabalí terrible +16 Fue, +6 Con neutral
+terrible de
+Habilidades: un licántropo obtiene puntos de habilidad igual a (2 +,
+modificador de Int, mínimo 1) por DG de su forma animal, como si se hubiera.
+hecho multiclase en el tipo animal. (Aunque animal' nunca es su primer DG,
+y no obtiene x 4 puntos de habilidad por ningún DG animal). Cualquier habi.
+lidad que figure en la descripción del animal es una habilidad de clase paralos.
+niveles de animal del licántropo. En cualquier forma, un licántropo también
+posee cualquier bonificador racial de la criatura base y el animal base, aunque
+los bonificadores condicionales a las habilidades, tales como el bonificador de.
+camuflaje del hombre-tigre, solamente se aplica a la forma asociada, 1
+Dotes: añade las del animal base a las de la criatura base, Si de estoresulta,
+que un licántropo posee dos veces la misma dote, éste no obtiene ningún:
+beneficio adicional salyo que la dote en cuestión pueda ser adquirida nor:
+malmente más de 1 vez, en cuyo caso la dote duplicada funcionará como,
+figura en su descripción. Este proceso puede proporcionaral licántropomás.
+dotes que las que se permitirían normalmente a un personaje de su total de
+DG; si esto ocurre, cualquier dote “extra” se anotará como dote adicional.
+Es posible que un licántropo no pueda reunir los prerrequisitos para
+todas sus dotes cuando esté en forma humanoide, Si esto ocurre, el licántropo todavía tendrá las dotes en cuestión, pero no podrá utilizarlas mientras esté en esa forma. Un licántropo obtiene la dote Voluntad de hierro
+como dote adicional.
+Entorno: el mismo de la criatura base o el animal base.
+Organización: solitario o pareja; algunas veces familia (3-4), manada
+(6-10) o comitiva (familia más animales relacionados).
+Valor de desafío: según nivel de clase o criatura base, modificado de
+acuerdo a los DG del animal base: 1 DG o 2 DG, +2; de 3 DG a 5 DG, +3; de
+Tesoro: estándar.
+Alineamiento: cualquiera. Las criaturas nobles tales como osos, águilasy
+leones tienden a producir licántropos de alineamiento bueno. Las criaturas
+siniestras, tales como ratas, serpientes y lobos tienden a producir licántropos:
+de alineamiento maligno. Esto es un reflejo de cómo se percibe a los animales.
+no cualquier cualidad innata del animal en sí mismo, por lo que el Dungeon
+Master puede designar a su albedrío el alineamiento de la forma animal.
+Ayance: según clase de personaje,
+Ajuste de nivel: el mismo de la criatura base +2 (para infectados) 0$:
+(para nacidos). Adicionalmente, el nivel de personaje de un licántropose.
+incrementa en la cantidad de DG raciales que tenga el animal base.
+LA LICANTROPÍA COMO ENFERMEDAD 11
+Cuando un personaje contrae la licantropía por medio del ataque d
+licántropo (ver más arriba), no muestra ningún síntoma hasta la pri
+noche en que haya luna llena. Llegada esa noche, el personaje infectado!
+adoptará involuntariamente su forma animal y se convertirá en una bestia
+voraz, olvidando su identidad, convirtiéndose en un PNJ bajo control del
+DM. El personaje seguirá en forma animal hasta el amanecer siguiente,
+adoptando el alineamiento adecuado.

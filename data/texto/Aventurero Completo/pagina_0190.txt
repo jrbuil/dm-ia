@@ -1,0 +1,96 @@
+Mitr—y
+prueba de habilidad son logros clásicos para aventureros de
+todos los niveles.
+PERSONAJES DE CLASES DE PRESTIGIO
+ÉPICAS
+La Guía del Dungeon Master tiene información sobre cómo
+hacer avanzar las clases estándar más allá de 20* nivel. También puedes elevar el nivel de clase de una de prestigio de 10
+niveles más allá del 103, pero sólo si tu nivel de personaje es
+ya de 20” o superior. En cambio, no puedes avanzar el nivel
+de clase de una con menos de 10 niveles más allá del máximo
+descrito para ésa, a pesar del de tu personaje.
+Cuando tu personaje de nivel épico hace avanzar una
+clase de prestigio más allá del 10%, sigue todas las reglas
+presentadas en la Guía del Dungeon Master. Además, debes
+crear una progresión de nivel épico para ésta, tal como la
+Guía del Dungeon Master presenta las progresiones de nivel
+épico para las clases en el Manual del jugador. Muchos de los
+rasgos de clase, aunque no todos, continúan acumulándose
+después de 10> nivel. Las siguientes directrices describen
+cómo crear una progresión de clase épica, seguidas de un
+ejemplo para la clase de prestigio fisgón de dungeons (ver
++ Tusalvación base y tu ataque base no aumentan tras haber
+alcanzado el 20*nivel de personaje. Como no puedes adquirir
+el 11? nivel o superior sin ser al menos un personaje de 21:,
+Las salvaciones base y ataques base de estas clases más allá
+del 102 no están listadas. En vez de ello, utiliza la tabla 6-18:
+bonificadores de salvación y ataque épicos, pág. 206 de la Guía
+del Dungeon Master, para determinar el bonificador épico a
+los TS y los ataques.
++ Continúas ganando DG y puntos de habilidad de la forma
+habitual una vez superado el 102 nivel.
++ Entérminos generales, cualquier rasgo de clase que utilice
+el nivel de ésta como parte de una fórmula matemática, como
+el daño por castigo de un inquisidor azote de sombras, conti-
+TRAS EL TELÓN: NIVELES ÉPICOS Y CLASES
+DE PRESTIGIO
+Las reglas épicas te permiten ir más allá del límite de nivel normal de
+una clase de prestigio, pero únicamente si ésta es de 10 niveles. ¿Por
+qué no puedes añadir niveles a una que tenga menos?
+Es demasiado fácil: alcanzar el límite superior de una clase de
+prestigio de 10 niveles lleva mucho tiempo y esfuerzo, lo que te desvía
+de manera significativa de la dedicación a las clases principales. Sin
+embargo, incluso tras llegar al límite de un clase de prestigio de sólo
+cinco niveles, por ejemplo, no te apartas demasiado de tu clase o
+clases principales
+Noes lo suficientemente importante: los personajes con 10 niveles
+en la clase de prestigio asesino sin duda se consideran a sí mismos
+asesinos, a pesar de que también tengan los mismos en una o más
+núa aumentando normalmente. No obstante, cualquiera de
+éstos que calcule una CD de salvación utilizando el nivel de
+clase (como el ataque pavoroso del asesino fantasma) debería
+sumar tan sólo la mitad de los niveles de clase del personaje
+por encima del 10”. De este modo, el ataque pavoroso de un
+asesino fantasma de 14? nivel tendría una CD de 22 (10 + el
+nivel de clase hasta 10: nivel + 1/2 de los niveles de clase por
+encima del 10:) + el modificador de Carisma. Sin este ajuste,
+las CD de salvación de las aptitudes de las clases de prestigio
+de los personajes de nivel épico aumentarían a un ritmo
+superior al de las de las clases normales.
++ Para los lanzadores de conjuros, el nivel de lanzador
+continua aumentando después de 10. nivel al mismo ritmo
+que durante los primeros 10 niveles de la clase de prestigio.
+De este modo, un vigilante de 13:* nivel suma 13 a su nivel
+de lanzador procedente de otra clase para calcular el nivel de
+lanzador total. Sin embargo, los conjuros diarios no aumentan
+tras alcanzar el 202 nivel de personaje.
++ Los poderes de los familiares, monturas especiales y compañeros animales continúan aumentando al ganar niveles
+sus amos, si éstos están basados en una fórmula que incluye
+el nivel del personaje.
+* “Cualquier rasgo de clase que aumente o seacumule como
+parte de una pauta repetida (como el ataque furtivo de un
+terror de los mares sin honor) continúa haciéndolo después
+del 10? nivel al mismo ritmo. Una excepción a esta regla es
+cualquier progresión de dotes adicionales conferidas porun
+rasgo de clase. Si obtienes dotes adicionales como parte de
+uno de éstos, éstas no aumentan con los niveles épicos. En
+vez de ello, estas clases obtienen una nueva progresión de
+dotes adicionales (las cuales varían según la clase; ver más
+adelante).
++ Además de los rasgos de clase conservados de los niveles
+no épicos, cada clase gana una dote adicional cada dos, tres,
+cuatro o cinco niveles después del 10.. Esta dote adicional
+incrementa la progresión de rasgos de clase de cada clase, ya
+clases. No obstante, si has adquirido menos de 10 en una clase de
+prestigio, éstos representan una fracción menor de la identidad de
+tu personaje.
+Crear una progresión épica es difícil: con sólo unos pocos niveles
+como guía, es difícil determinar cuál sería la progresión de rasgos de
+clase adecuada. El ritmo de mejora de una aptitud especial podría ser
+demasiado rápido para extrapolarlo a un número infinito de niveles
+o los rasgos podrían ser demasiado pocos como para crear una progresión épica única.
+Dicho esto, si tu DM desea permitir que un personaje adquiera
+niveles épicos en una clase de prestigio con menos de 10 niveles
+en su progresión, está bien. Trabaja junto con tu DM para crear la
+progresión épica para ésta (consulta Tras el telón: cómo crear una
+progresión épica, pág. 210 de la Guía del Dungeon Master)

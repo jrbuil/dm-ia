@@ -1,0 +1,95 @@
+Ejemplo Conjuros
+Sabiduria muerto viviente conocidos Veces/día
+10 esqueleto, zombie 21." nivel 4
+13-14 ghast, ghoul, tumulario más 23" nivel 4/4/2
+19; noctumbra más 16” nivel 4/4/22
+Conjuros conocidos son el número de diferentes conjuros a los
+que la criatura tiene acceso, como aptitudes sortilegas. Una cria
+fura con una puntuación de Sabiduría mayor de 10, gana los contros de la fila de la tabla correspondiente a su puntuación de satiduría y los conjuros de todas las filas por encima de la misma.
+Vores/ Dia son el número de veces al día en que la criatura puede haso de las aptitudes sortilegas de un determinado nivel El creador
+dela criatura debe decidir cómo situar los conjuros conocidos. Una
+vez que se ha decidido esto para una aptitud en particular, no se puedecambiar. Por ejemplo, la criatura remendada sortílega de ejemplo,
+osee proyectil magico y niebla de obscurecirmento como aptitudes sortí
+E lgas de 1: nivel. Puede hacer uso de proyectil mágico tres veces al día y
+mebla de obscuyecimiento una vez al día. Eler
+adorno puede cambiar
+después, ni los conjuros, ni las veces al día en que se pueden utilizar
+Culidades especiales: una criatura remendada sortilega conserva todas las cualidades especiales de la criatura base y gana las si
+guientes cualidades especiales,
+Reducción de daño: una criatura remendada sortilega con 1-3 DG
+hotiene reducción de daño. Con 4-7 DG tiene RD5/+1. Con 8
+Resistencia a conjuros: una criatura remendada sortilega posee
+| ina resistencia a conjuros igual a 15 + el bonificador de Carisma
+de la criatura base,
+Resistencia a la expulsión (Ex): una criatura remendada sortilega
+tiene +2 en resistencia a la expulsión. Este valor se añade a la resistencia a la expulsión de la criatura base (si la hubiere).
+Sila criatura base ya posee una o más de estas cualidades espetiales, se hace uso del valor mejor.
+Salvaciones: idénticas a las de la criatura base +2,
+Características: idénticas a las de la criatura base,
+Habilidades: idénticas a las de la criatura base
+Dotes: idénticas a las de la criatura base.
+Terreno/Clima: idéntico al de la criatura base,
+Organización: idéntico al de la criatura base.
+Valor de desafío: idéntico al de la criatura base +1.
+Tesoro: idéntico al de la criatura base,
+Alineamiento: idéntico al de la criatura base.
+Avance: idéntico al de la criarura base.
+emplo de criatura remendada sortílega
+Necrario remendado sortilego
+Muerto viviente Mediano
+Dados de golpe: 4d12 (26 pg)
+Iniciativa: +2
+Velocidad: 30'
+CA: 16 (+2 Des, +4 natural ), toque 12, desprevenido 14
+Ataques: mordisco +4 €/c y 2 garras +1 c/c
+Daño: mordisco 1d8+1, más parálisis, garra 1d4 más parálisis
+Frente/Alcance: 5 5'/5
+Ataques especiales: parálisis, hedor, aptitudes sorulegas
+Cualidades especiales: cre
+engendro, RD 5/+1, RC 18, Resis
+tencia a la expulsión +4, rasgos de muerto viviente
+Salvaciones: Fort+ 3, Ref +5, Vol+8
+Caracteristicas: Fuet3, Des 15, Con-, Int 13, Sab 14, Car 16
+Habilidades: Avistar +8, Buscar +b,
+ipismo +8, Esconderse
++8, Escuchar +8, Intuir la dirección +3, Moverse sigilosamente
++7, Saltar +6, Trepar +6
+Dotes: Ataque multi ple, Soltura con unarma (mordisco)
+Terreno/Clima: terrestre o subterráneo/cualquiera
+Organización: solitario, pareja, banda (3-4), o manada (3-4 más
+7-12 necróf;
+Valor de desafio: 4
+Tesoro: estandar
+Alineamiento: caótico maligno (siempre
+Avance: 5-6 DG (Mediano)
+Parálisis (Ex : cualquiera alcanzado por el mordisco de un ne
+erario remendado sortilego, O por su ataque (
+garra, debe lograr
+una salvación de Fortaleza (CD15) o resultará paralizado durante
+1dé6+4 minutos, Incluso los elfos son vulnerables a dicha parálisis,
+Medor (Ex): el hedor de muerte y corrupción que rodea a dichas
+criaturas hace enfermar Toda criatura en un radio de 10, debe conse
+guir una salvación de Fortaleza (CD15) 0 resi
+El asaltada por las nal
+5845, llevándose unper: rador de circunstancia —24 en todas las tiradas
+de ataque, salvaciones y pruebas de habilidad durante 1d644 minutos.
+Aptitudes sortilegas: 3/dia—oscuridad, proyectil mágico: 1/día
+ha ácida de Melf, fecha flamigera, niebla de obscurecimiento, toque
+vampírico, Nivel de lanzador 4”, salvación CD 174 nivel del conjuro.
+Crear engendro (Sb): las victimas humanoides de un necrario remendado sor tilego que 10 5011 devoradas por la criatura, se alzan como
+necrarios (no como necrarios remendados sortilegos) en 1d4 días,
+Resistencia a la expulsión (Ex): a efectos de expulsión, reprensión, comando eintentos de reforzar, un necrario remendado
+sortilego recibe el tratamiento de un muerto viviente con 8 DC.
+Rasgos de muerto viviente: un necrario remendado sortilego es
+inmune a los efectos enajenadores, el veneno, el sueño, la parálisis, el
+aturdimiento, la enfermedad, los efectos mortales, los efectos nigro
+mántcos ya todo efecto que requiera de tuna salvación de Fortaleza,
+salvo si también actúa en objetos. No está sujeto a golpes críticos, daño atenuado, daño de característica, consunción de caracteristica,
+consunción de energía o muerte por daño masivo. No se puede hacer
+revivira un Necrario remendado sortilego y la resurrección depende
+de su voluntad, Tiene visión en la oscuridad (60' de distancia)
+MU LEM
+Los semigólem son el resultado de unas acciones bienintencionadas
+llevadas hasta el extremo. Mientras que la aplicación de una cata
+plasma imbuida de hierbas curativas, o el lanzamiento de un conjuro pueden salvar la vida de una persona herida o enferma, tan sólo
+una magia muy poderosa puede reemplazar un miembro mutilado,

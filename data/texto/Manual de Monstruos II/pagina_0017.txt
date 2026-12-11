@@ -1,0 +1,80 @@
+Visión en la penumbra (Ex): las criaturas que poseen esta aptitud son extraordinariamente sensibles a la luz, de modo que pueden ver hasta al doble de distancia con luz tenue, Véase la Tabla
+2-7; Fuentes de luz, y la sección Visión y luz, en el capítulo 9 del
+Manual del jugador, véase también "Visión en la penumbra, en el capitulo 3 de la Guía del Duwaron MAsTER.
+Vista ciega (Ex): usando sentidos no visuales, como sensibilidad a las vibraciones, olfato, oido agudo o ubicación por eco, la
+criatura puede maniobrar y luchar de forma normal, a pesar de
+carecer de visión. La invisibilidad y la oscuridad son irrelevantes
+para ella, si bien sigue sin poder percibir seres etéreos. El alcance
+de esta aptitud se especifica en la descripción de la criatura. Normalmente, la criatura no necesita realizar pruebas de Avistar o
+Escuchar para detectar criaturas dentro del alcance de su vista
+ciega.
+SALVACIONES
+Esta linea indica los modificadores a los tiros de salvación de Fortaleza, Reflejos y Voluntad de la criatura. Se tiene en cuenta el tipo de coatura, $us puntuaciones de característica, Y todas 5us ap
+titudes especiales.
+CARACTERÍSTICAS
+Esta linea indica las seis puntuaciones de caracteristica de la criatura, por este orden: Fue, Des, Con, Ent, Sab, Car. Estos valores indican la media para la criatura en cuestión. La mayoría de las características funcionan igual que las descritas en el capítulo 1 del
+Manual del jugador, con las excepciones siguientes:
+Fuerza: los cuadrúpedos pueden transportar cargas más pesadas que los personajes. Para determinar la capacidad de carga de
+un cuadrúpedo, usa la tabla 9-1: Carga transportable, del Manual
+del jugador, multiplicando por el modificador que corresponda al
+tamaño de la criatura: Minúscula 1/4, Diminuta 1/2, Menuda
+3/4, Pequeña 1, Mediana 1 1/2, Grande 3, Enorme 6, Gargantuesca 12, Colosal 24.
+Inteligencia: las criaturas pueden hablar todas las lenguas
+mencionadas en su entrada, más una adicional por cada punto de
+bonificador de Inteligencia, Toda críarura con una puntuación
+de Inteligencia de 3 6 más comprende al menos una lengua (común, si no se indica otra).
+Características ausentes: algunas criaturas carecen de puntuación en algunas caracteristicas. Esto no quiere decir que su
+puntuación en esa característica sea 0, sino que carecen por completo de ella. El modificador de una caracteristica ausente es +0. A
+continuación se detallan los efectos de las caracteristicas ausentes:
+Fuerza: Toda criatura capaz de manipular objeros isicamente
+tiene, como minimo, 1 punto en Fuerza.
+Una criatura sin puntuación de Fuerza no puede ejercer fuer
+1, normalmente porque carece de cuerpo físico (p.ej., una banshee) o porque no puede moverse (p.ej., un chillon). La criatura
+falla automáticamente toda prueba de Fuerza. Si es capaz de atacar, utilizará su modificador de Destreza, en vez del de Fuerza,
+para calcular su ataque base.
+Destreza: Toda criatura capaz de moverse Mene, como minimo,
+l punto en Destreza.
+Una criatura sin puntuación de Destreza (p.e]., un chillón; ver
+el Manual de monstruos) no puede moverse. 51 puede actuar (lan
+zando conjuros, por ejemplo) utilizará su modificador de Inteligencia para las pruebas de iniciativa, en lugar del modificador de
+Destreza. La criatura fallará todas las salvaciones de Reflejos y
+pruebas de Destreza.
+Constitución: toda criatura viva tiene, como minimo, 1 punto
+en Constitución.
+Una criatura sin puntuación en esta característica no tiene
+cuerpo (p.ej. una banshee) o metabolismo (p.ej. un gólem). Es inmune a cualquier efecto que requiera una salvación de Fortaleza,
+4 menos que éste funcione también en los objetos. Por ejemplo,
+un guardián rúnico no puede ser afectado por ningún tipo de veneno, pero sí por un conjuro de desintegrar. La criatura también
+es inmune al daño de característica y las consunciones de caracteristica o energía; además, siempre fallará las pruebas de Constitución.
+Las criaturas sin puntuación de Constitución no pueden curarse por sí mismas, aunque sí pueden ser sanadas (con un conjuro 0
+con la habilidad Sanar). La energía negativa como la de un conju
+ro de mfligir) puede sanar a los muertos vivientes. Los constructos
+pueden ser reparados igual que si fueran objetos (los detalles aparecen en la descripción de la criatura). Las cualidades especiales de
+regeneración y curación rápida siempre funcionan, independientemente de la puntuación (o ausencia) de Constitución.
+Inteligencia: toda criarura capaz de pensar, aprender o recordar
+tiene, como minimo, 1 punto en Inteligencia.
+Una criatura sin puntuación en Inteligencia actuará según sus
+instintos básicos o sus instrucciones programadas. Sera inmune
+atodos los efectos enajenadores (compulsiones, fantasmagorias,
+hechizos, pautas y efectos de moral); además, fallará automática
+mente todas las pruebas de Inteligencia.
+Sabiduria: toda criatura que pueda percibir su entorno por
+cualquier medio tiene, como minimo, 1 punto en Sabiduría
+Todo aquello que carezca de puntuación de Sabiduria es un
+objeto, no una criatura. Todo aquello que no tenga puntuación de
+Sabiduria tampoco la tendrá de Carisma, y viceversa.
+Carisma: toda criatura capaz de diferenciar entre si misma y las
+cosas que no son ella tiene, como minimo, 1 punto en Carisma.
+Todo aquello que carezca de puntuación de Carisma es un ob
+jeto, ño una criatura. Todo aquello que no tenga puntuación de
+Carisma tampoco la tendrá de Sabiduria, y viceversa.
+HABILIDADES
+Esta línea indica las habilidades de la criatura y sus modificado
+r0s correspondientes, que incluyen los ayustes de bidos El punTtiaciones de caracteristica, tamaño, bonificadores de sinergia, penalizadores de armadura, objetos mágicos, dotes y rasgos raciales, ;
+no ser que el texto descriptivo indique lo contrario. Se considera
+que todas las habilidades de tuna criatura se han adquirido como
+cláseas. Toda habilidad que no se mencione en el epigrafe de l:
+eriarura debe considerarse transclasea, a menos que la criatura
+tenga una clase de personaje, en cuyo caso adquirirá las habilida
+des del mismo modo que los restantes miembros de su clase E
+tipo de criatura y su puntuación de Inteligencia determinan e

@@ -1,0 +1,117 @@
+día y los de 9 o superior pueden utilizar telecinesia (CD 14) 3 veces al día
+y desplazamiento de plano (CD 16) 1 vez al día. El nivel efectivo de lanzador
+equivale a los niveles de clase del githyanki. La CD de la salvación utiliza
+el bonificador de Carisma.
+Resistencia a conjuros (Ex): un githyanki posee una RC igual a sus
+niveles de clase +5.
+El combatiente githyanki que te presentamos aquí posee las puntuaciones
+de característica siguientes, antes de los ajustes raciales: Fue 13, Des 11,
+Valor de desafío: los githyanki con niveles en clases de PNJ tienen un
+VD igual a sus niveles de personaje. Los githyanki con niveles en clases de
+PJ tienen un VD igual a sus niveles de personaje +1.
+Las espadas plateadas githyanki
+Estas armas impresionantes son llevadas habitualmente por combatientes
+githyanki de 92 nivel y superior. De manufactura githyanki, una espada
+plateada es un espadón +1 que se parece mucho a un arma estándar cuando
+todavía está en su vaina. Sin embargo cuando se desenvaina en combate, la
+espada plateada se transforma en una columna de líquido plateado, alterando el
+equilibrio del arma asalto tras asalto a medida que la forma de la cuchilla fluye
+y resplandece. Una espada plateada posee la aptitud adicional de alcanzar las
+mentes de los enemigos a los que golpea, desestabilizando sus poderes psiónicos. Un objetivo alcanzado por el arma deberá tener éxito en una salvación de
+Fortaleza (CD 17) o perderá toda aptitud psiónica durante 1d4 asaltos.
+Con frecuencia, los githyanki de alto nivel utilizan la dote de Romper arma
+mejorada, utilizando sus espadas plateadas para atacar los cordones plateados de
+los viajeros astrales (consulta al respecto el conjuro proyección astral, en el Manual
+del jugador). El cordón, normalmente insustancial, se considera un objeto tangible con la CA del dueño, dureza 10, y 20 puntos de golpe.
+Se rumorea que cada combatiente githyanki solamente tiene una única
+espada plateada, y que si pierde o le roban el arma, debe buscarla a toda costa
+o será ejecutado por sus superiores. Eso puede ser solamente una leyenda,
+pero se sabe que los githyanki se cobran terribles venganzas en aquellos
+que roban sus espadas plateadas o las ganan en batalla.
+Algunas espadas plateadas, pertenecientes a githyanki de nivel especialmente alto, poseen mejoras adicionales. Mejorar una espada plateada es
+exactamente igual que trabajar con cualquier otra arma que posea aptitudes anteriores. Se considera que una espada plateada normal githyanki
+tiene una mejora +2 a este respecto: +1 por su bonificador a las tiradas de
+ataque y daño y otro +1 por la aptitud antipsiónica de la espada.
+LA SOCIEDAD DE LOS GITHYANKI
+En épocas pasadas, los azotamentes esclavizaron razas enteras, incluyendo a
+los precursores de los githyanki. Siglos de cautiverio hicieron crecer su odio,
+alimentaron suresolución, y finalmente infundieron poderes psiónicos en esos
+esclavos. Con su propio armamento mental y un líder poderoso al que seguir (el
+legendario Gith), los esclavos provocaron una lucha a través de los planos que, al
+final, hizo caer el imperio ilícido, trayendo la libertad a los esclavos supervivientes. Sin embargo, estos supervivientes pronto se dividieron en los racialmente
+distintos githyanki y sus enemigos mortales, los githzerai (ver la ficha del githzerai, a continuación). Los unos intentan constantemente llevar a la extinción
+alos otros. Esta animosidad hace siglos que dura, convirtiendo a los githyanki
+en las criaturas malignas y militaristas que son actualmente. Sin embargo, el
+odio de ambos pueblos por los azotamentes no conoce límites, y cesarán en sus
+hostilidades para matar ilícidos si se presenta la oportunidad.
+Los githyanki viven en fortalezas enormes a la deriva en el plano Astral. Allí
+llevan a cabo su comercio, fabrican bienes, cultivan comida y viven su vida. Las
+viviendas familiares no existen, ya que la mayoría de los githyanki prefieren tener
+cada uno su propio domicilio; sin embargo, suelen ser encontrados en grupos,
+poniendo a prueba sus habilidades de lucha. Una fortaleza contiene no combatientes (la mayoría niños) por un total del 20% de la población combatiente. Se
+pueden encontrar tanto varones como mujeres en casi cualquier papel o clase.
+Los githyanki no tienen deidad alguno, en su lugar rinden pleitesía
+a una reina liche, celosa y paranoica, que devora la esencia de cualquier
+githyanki que suba por encima de 16? nivel. Además de eliminar rivales
+potenciales, la reina liche mejora su poder con la esencia vital arrebatada.
+Pacto con los dragones rojos: los githyanki tienen un pacto racial,
+con los dragones rojos, que a veces les sirven como montura. Individual |
+mente, cada githyanki obtiene un bonificador racial de +4 a las pruebas de
+Diplomacia cuando trate con dragones rojos. En grandes grupos, pueden.
+hacer alianzas temporales con dragones rojos a elección del DM.
+LOS GITHYANKLCOMO PERSONAJES
+La mayoría de los githyanki son guerreros. Algunos de los señores de la !
+guerra más poderosos de los githyanki son guardias negros. Los githyanki.
+nunca son clérigos, salvo que hayan renegado de la temida reina liche, una,
+decisión peligrosa y en último término letal. ]
+Los personajes githyanki posen los rasgos raciales siguientes. a
+— +2 Destreza, +2 Constitución, —2 Sabiduría.
+— Tamaño Mediano A
+—La velocidad táctica terrestre de un githyanki es de 30, |
+— Visión en la oscuridad hasta 60". '
+— Dotes raciales: un githyanki obtiene dotes de acuerdo con su clase
+de personaje. 4
+— Ataques especiales (consulta anteriormente): poderes psiónicos.
+— Cualidades especiales (consulta anteriormente): poderes psiónicos,
+RC igual a sus niveles de clase +5. |
+— Idiomas automáticos: githyanki. Idiomas adicionales: común, dra-,
+cónico, infernal, infracomún.
+— Clase predilecta: guerrero.
+— Ajuste de nivel: +2. '
+Githzerai, combatiente de 1" nivel ]
+Humanoide Mediano (extraplanario) 3
+Dados de golpe: 1d8+1 (5 pg) É
+Iniciativa: +3 4]
+Velocidad: 30' (6 casillas) 5
+CA: 17 (+3 Des, +4 armadura inercial), toque 13, desprevenido 14
+Ataque base/Presa: +1/+2
+Ataque: espada corta de gran calidad +5 c/c (1d6+1/19-20) o arco largo
+compuesto (bonificador a Fue +1) +4 a distancia (1d8+1/x3)
+Ataque completo: espada corta de gran calidad +5 c/c (1d6+1/19-20) o arco
+largo compuesto (bonificador a Fue +1) +4 a distancia (1d8+1/x3)
+Espacio/Alcance: 5/5
+Ataques especiales: -
+Cualidades especiales: armadura inercial, poderes psiónicos, RC 6,
+visión en la oscuridad hasta 60' ¡
+Salvaciones: Fort +3, Ref +3, Vol +0
+Características: Fue 13, Des 17, Con 12, Int 8, Sab 11, Car 8
+Habilidades: Avistar +2, Concentración +1 pÓ
+Dotes: Sutileza con las armas
+Entorno: el caos cambiante del Limbo
+Organización: compañía (3-12 alumnos de 3:* nivel), secta (12-24
+alumnos de 3" nivel más 2 profesores de 7? nivel y 1 mentor de 92
+nivel), u orden (30-100 alumnos de 3.* nivel, más 1 profesor de 72
+nivel por cada 10 adultos, 5 mentores de 92 nivel, 2 maestro de 132
+nivel y 1 sensei de 162 nivel)
+Valor de desafío: 1
+Tesoro: estándar
+Alineamiento: cualquiera neutral
+Avance: según clase de personaje
+Ajuste de nivel: +2 |
+Esta criatura es un humanoide alto y delgado, con rasgos angulosos, rostro
+sombrío y ojos amarillos. a:
+Los githzerai son humanoides de corazón duro que habitan en el plano,
+del Limbo, seguros bajo la protección de sus ocultos monasterios.
+Los githzerai miden más de 6' de alto y pesan unas 160 lb. Algunos
+tienen los ojos grises en vez de amarillos. Todos visten ropajes pardos y sin
+adornos.

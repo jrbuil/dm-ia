@@ -1,0 +1,118 @@
+Jombate
+Los bralani prefieren la cimitarra y el arco, las armas de los nómadas del
+desierto a quienes más se parecen.
+Las armas naturales de un bralani, así como cualquier arma que
+esgrima, se consideran como de alineamiento caótico y bueno para los
+efectos de sobreponerse a la RD.
+- Aptitudes sortílegas: a voluntad: contorno borroso, hechizar persona
+13), imagen múltiple, muro de viento, ráfaga de viento (CD 14) 2 al día:
+mr heridas graves (CD 15), rayo relampagueante (CD 15). Estas aptitudes
+son.como los conjuros lanzados por un lanzador de 6” nivel. La CD de la
+vación utiliza el bonificador de Carisma.
+alternativa (Sb): un bralani puede cambiar de forma humanoide
+aforma de torbellino como una acción estándar. En forma humanoide no
+'puede volar o utilizar su aptitud de torbellino explosivo, pero puede utilizar
+sus aptitudes sortílegas y sus armas. En forma de torbellino puede volar,
+«efectuar ataques de golpetazo y utilizar sus aptitudes sortílegas.
++ Esta criatura puede permanecer en una de sus formas hasta que escoja
+doptar la otra. Una forma alternativa no se puede disipar, ni el bralani
+ve a una forma concreta cuando muere. Sin embargo, un conjuro de
+isión verdadera revelará ambas formas de manera simultánea.
+Torbellino explosivo (Sb): cuando está en forma de torbellino, un
+bralani puede atacar con una explosión arrasadora de viento, infligiendo
+3d6 puntos de daño en una línea de 20' (Reflejos CD 16 para mitad de
+daño). La CD de la salvación utiliza el bonificador de Constitución.
+GHAELE
+jjeno Mediano (bueno, caótico, eladrín, extraplanario)
+iciativa: +5
+Velocidad: 50' (10 casillas), VI 150' (perfecta)
+¿25 (+1 Des, +14 natural), toque 11, desprevenido 24
+que base/Presa: +10/+17
+toque a distancia (2d12)
+rayos de luz +11 toque a distancia (2d12)
+Espacio/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, conjuros, mirada
+Cualidades especiales: aura protectora, don de lenguas, forma
+alternativa, inmunidad a la electricidad y la petrificación, RD
+10/hierro frío y maligna, RC 28, resistencia al frío 10 y al fuego 10,
+visión en la oscuridad hasta 60, visión en la penumbra
+Salvaciones: Fort +9, Ref +8, Vol +10
+Características: Fue 25, Des 12, Con 15, Int 16, Sab 17, Car 16
+Habilidades: Averiguar intenciones +16, Avistar +16, Concentración
++15, Diplomacia +5, Escapismo +14, Esconderse +14, Escuchar +16
+Montar +16, Moverse sigilosamente +14, Saber (dos cualesquiera)
++16, Trato con animales +16, Uso de cuerdas +1 (+3 con ataduras)
+otes: Derribo mejorado, Desarmar mejorado, Iniciativa mejorada,
+Pericia en combate
+ntorno: los claros boscosos de Arbórea
+Organización: solitario, pareja o escuadra (3-5)
+Valor de desafío: 13
+Tesoro: monedas no; bienes doble; objetos estándar
+Alineamiento: caótico bueno (siempre)
+Avance: 11-15 DG (Mediano); 16-30 DG (Grande)
+Ajuste de nivel: —
+¿La criatura tiene la apariencia de un elfo de noble porte. Posee ojos nacarados y
+-opalescentes y parece despedir un aura radiante.
+gbaele son los caballeros andantes de los celestiales, y acudirán allá dondejera que el malo la tiranía asomen su feo rostro. Actúan más “entre bastidores”
+los demás eladrines, organizan silenciosamente la resistencia e infunden a
+“todo corazón bondadoso el valor necesario para plantar cara a sus opresores.
+Un ghaele puede adoptar la forma de un globo incorporal, de $ de
+diámetro, dotado de colores inquietantes.
+Estas criaturas miden unos 6' de alto y pesan sobre las 170 lb.
+Los ghaele hablan celestial, dracónico e infernal, pero pueden comunicarse.con casi cualquier criatura, gracias a su aptitud de don de lenguas.
+Combate
+Los ghaele que entran en combate prefieren la confrontación directa y los
+ataques dañinos en lugar de emplear métodos más sutiles e insidiosos. Por
+regla general, combaten en forma humanoide, blandiendo espadones +4
+sagrados incandescentes. Cuando desean conseguir una mayor movilidad,
+adoptan su forma de globo y disparan rayos de luz contra sus enemigos.
+Las armas naturales de un ghaele, así como cualquier arma que esgrima,
+se consideran como de alineamiento caótico y bueno para los efectos de
+sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: auxilio divino, comprensión idiomática,
+curar heridas leves (CD 14), detectar el mal, detectar pensamientos (CD 15),
+disipar magia, disfrazarse, hechizar monstruo (CD 17), imagen mayor (CD 16),
+inmovilizar monstruo (CD 18), invisibilidad mayor (solamente a sí mismo),
+luces danzantes, llama continua, rociada de color (CD 14), teleportar mayor (solamente a sí mismo y hasta 50 lb. de objetos) y ver lo invisible; 1 al día: muro
+de fuerza, relámpago zigzagueante (CD 19) y rociada prismática (CD 20). Estas
+aptitudes son iguales a los conjuros lanzados por un lanzador de 122nivel.
+La CD de la salvación utiliza el bonificador de Carisma.
+Aura protectora (Sb): esta aptitud proporciona un bonificador de
+desvío a la CA de +4 y un bonificador de resistencia a los TS de +4 a cualquiera que se encuentre hasta 20' del ghaele, contra ataques realizados o
+efectos creados por criaturas malignas. Por los demás, esto actúa como un
+efecto de círculo mágico contra el mal y un globo menor de invulnerabilidad,
+ambos de 20' de radio lanzados por un lanzador de conjuros de nivel equivalente a los DG del ghaele (los beneficios defensivos del círculo no están
+incluidos en el bloque de estadísticas del ghaele).
+Conjuros: los ghaele en forma humanoide pueden lanzar conjuros
+divinos de la lista de clérigo como si fueran clérigos de 14' nivel. También
+tienen acceso a dos de los siguientes dominios (así como a cualquiera de
+su deidad): aire, Animal, Bien, Caos y Vegetal. La CD de la salvación utiliza
+el bonificador de Sabiduría.
+Conjuro de clérigo preparados habitualmente (6, 7, 7, 6, 5, 4, 4, 3; CD de la salvación 13 + nivel de conjuro): 0: curar heridas menores, detectar magia, luz, orientación
+divina, resistencia, virtud; 12: bendición, calmar animales*, escudo de la fe, favor divino,
+niebla de obscurecimiento, orden imperiosa, santuario; 22: alinear arma, auxilio divino,
+inmovilizar animal", resistencia de oso, restablecimiento menor; quitar parálisis, zona de
+vendad; 3.: forma gaseosa”, luz abrasadora, luz del día, plegaria, quitar maldición, vespiración acuática; 42: convocar aliado natural IV*, custodia contra la muerte, exorcismo,
+poder divino, restablecimiento; 52: controlar los vientos”, descarga flamígera, revivir a
+los muertos, visión vendadera; 62: barrera de cuchillas, destierro, rayo relampagueante”,
+sanar; 7: convocar monstruo VII, formas de animal, palabra sagrada.
+“Conjuro de dominio. Dominios: Aire y Animal.
+Forma alternativa (Sb): los ghaele pueden cambiar entre su forma
+humanoide y la de globo como si fuera una acción estándar. En forma
+humanoide, no pueden volar ni usar sus rayos de luz, pero pueden
+emplear su ataque de mirada y aptitudes sortílegas, llevar a cabo ataques
+físicos y lanzar conjuros. En forma de globo, pueden volar, utilizar sus
+rayos de luz y emplear aptitudes sortilegas, pero no pueden lanzar conjuros ni emplear el ataque de mirada. La forma de globo es incorporal, y el
+ghaele no posee puntuación de Fuerza en esa forma.
+Esta criatura puede permanecer en una de sus formas hasta que escoja
+adoptar la otra. Una forma alternativa no se puede disipar, ni el ghaele
+vuelve a una forma concreta cuando muere. Sin embargo, un conjuro de
+visión verdadera revelará ambas formas de manera simultánea.
+Mirada (Sb): en forma humanoide; mata a criaturas malignas con 5 DG o
+menos, alcance 60, Voluntad CD 18 niega. Aunque tenga éxito en sus salvaciones, las criaturas sufrirán los efectos de un conjuro de miedo durante 2d10
+asaltos, Las criaturas no malignas (y las malignas con más de 5 DG) deberán
+tener éxito en una salvación de Voluntad (CD 18) o sufrirán el efecto de
+miedo, La CD de la salvación utiliza el bonificador de Carisma.
+Rayo de luz (Ex): los ghaele en forma de globo pueden proyectar rayos
+de luz hasta una distancia de 300", Este ataque se sobrepone a cualquier
+tipo de RD.

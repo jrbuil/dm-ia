@@ -1,0 +1,97 @@
+Componentes de cápsulas
+A continuación describimos seis de los tipos de cápsulas
+alquímicas más populares. Éstas (incluyendo las de armas
+descritas en el siguiente apartado) no pueden utilizarse
+de manera eficaz como ataques cuerpo a cuerpo o a distancia.
+Cápsula de contraveneno: esta cápsula contiene una
+dosis de un contraveneno débil. Al beberse, proporciona un
+bonificador alquímico de +1 a los TS de Fortaleza realizados
+contra veneno. Este bonificador tiene una duración de 1
+minuto.
+Cápsula de estabilidad: el espeso líquido azul en esta
+cápsula intensifica el sentido del equilibrio de aquel que lo
+consume durante un breve tiempo. Mientras duren los efectos
+de la cápsula, éste obtiene un bonificador alquímico de +4 a
+las pruebas de Equilibrio. El beneficio de una cápsula de estabilidad dura tan sólo 1 asalto, terminando inmediatamente
+cuando el personaje finaliza sus acciones del asalto.
+Cápsula de salto: el espeso líquido gris en esta cápsula
+permite al que lo consume dar saltos más potentes durante
+un breve tiempo. Éste obtiene un bonificador alquímico de
++44 las pruebas de Saltar. El beneficio de una cápsula de salto
+dura tan sólo 1 asalto, terminando inmediatamente cuando
+el personaje finaliza sus acciones del asalto.
+Cápsula de zancada veloz: esta pequeña cápsula contiene
+una dosis de un claro líquido azul. Al tragarse, éste apresura
+el paso del que lo consume, proporcionándole un aumento
+temporal de la velocidad a cambio de dejarle fatigado. Una
+cápsula de zancada veloz aumenta la velocidad táctica terrestre
+en 5. Este beneficio tiene una duración de 2 asaltos, al final
+delos cuales el bebedor queda fatigado. Si un personaje que
+utiliza una de estas cápsulas ya estaba fatigado al finalizar sus
+beneficios, queda exhausto.
+Cápsula del brazo fuerte: esta pequeña cápsula contiene
+una dosis de un claro líquido rojo. Al tragarse, éste propor
+ciona un aumento temporal de la fuerza física a cambio de
+dejar fatigado al que lo consume. Cuando se utiliza, una
+cápsula del brazo fuerte proporciona a éste un bonificador
+alquímico de +1 a las pruebas de Fuerza y al daño de armas
+de cuerpo a cuerpo. Este beneficio tiene una duración de 2
+asaltos, al final de los cuales el consumidor queda fatigado.
+Si un personaje que utiliza una de estas cápsulas ya estaba
+fatigado al finalizar sus beneficios, queda exhausto.
+Cápsula del hombre de hierro: esta cápsula contiene
+un espeso líquido pálido que permite al que lo consume
+librarse del dolor y las distracciones. Cualquiera que utilice
+una cápsula del hombre de hierro mientras esté grogui puede
+ignorar las restricciones respecto al número de acciones que
+puede realizar en un asalto a causa de este estado (en vez de
+estar limitado a una acción estándar). Este beneficio sólo se
+aplica durante el asalto en el que la cápsula se utiliza, y los
+efectos terminan de inmediato después de que el consumidor
+haya llevado a cabo sus acciones de ese asalto.
+Por ejemplo, un personaje grogui con un soporte para cápsulas puede utilizar la cápsula al inicio de su turno (como una
+acción rápida) y entonces realizar una acción de movimiento
+y una estándar.
+Una cápsula del hombre de hierro no impide que el personaje pierda puntos de golpe si éstos están a O o menos, así
+como tampoco evita su muerte si alcanza los -10.
+TABLA 4—3: CÁPSULAS ALQUÍMICAS
+CD de
+Artesanía
+Objeto Precio Duración (Alquimia)
+Soporte para cápsulas 100 po n/a n/a
+Diente alquímico 300 po n/a n/a
+Cápsula de contraveneno 15po Tmínuto 20
+Cápsula de estabilidad 15po asalto 20
+Cápsula de salto 15 po 1 asalto 28.
+Cápsula de zancada veloz 15po  Zasaltos 35
+Cápsula del brazo fuerte 125po  2asaltos 35
+Cápsula del hombre de hierro 15 po 1 asalto 20
+CAPSULAS ALQUÍMICAS DE ARMAS
+Al igual que el soporte para cápsulas proporciona al aventurero una manera eficaz de ingerir ciertas sustancias alquímicas
+sin perjudicar al resto de sus esfuerzos en combate, una
+cápsula alquímica de armas permite aplicar una sustancia
+especialmente preparada que afecta a las propiedades de un
+arma tratada.
+Utilizar una estas cápsulas tan sólo requiere una acción
+rápida (y no provoca ataques de oportunidad) si está sujeta con
+un soporte para cápsulas de armas adecuadamente colocado
+(vera continuación). De lo contrario, la aplicación de una de
+éstas equivale a la de un aceite mágico (una acción estándar
+que provoca ataques de oportunidad).
+Soporte para cápsulas de armas: el método más común
+de aplicar el efecto de una cápsula alquímica de armas es el
+soporte para cápsulas de armas. Esta larga correa de cuero,
+que se coloca alrededor de un arma cuerpo a cuerpo o de
+una arrojadiza (pero no de proyectiles) justo en la base de
+la hoja o de la superficie con la que se golpea, sujeta una
+delgada anilla adaptada con las medidas adecuadas para
+una sola cápsula alquímica. Una opción más cara es la del
+soporte para cápsulas de armas triple, en el cual pueden
+depositarse tres cápsulas en vez de una. Un personaje que
+esgrima un arma con uno de estos dispositivos puede
+utilizar como parte de la misma acción una, dos o las tres
+cápsulas que éste sujeta.
+Solamente puede ceñir cualquier arma un único soporte
+para cápsulas de armas (o retenedor triple). Sujetar uno
+de estos dispositivos a un arma o poner una cápsula en
+uno vacío es una acción de asalto completo que provoca

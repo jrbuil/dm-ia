@@ -1,0 +1,102 @@
+—— DEMONIO JURAPENADO
+Ajeno Grande (caótico, maligno, extraplanario,
+tanar'ri)
+Iniciativa: +7
+Velocidad: 40' (8 casillas), Vl 80' (mala)
+CA: 28 (natural +16, Destreza +3, tamaño -1), toque 12,
+desprevenido 25
+Ataque base/Presa: +18/+31
+Frente/Alcance: 10/10' (guja sólo 15-20”)
+Ataques especiales: aura de pérdida, aptitudes sortílegas,
+susurros de pérdida
+Cualidades especiales: inmunidad a la electricidad y veneno,
+leer mentes, rasgos de ajeno, RC 25, RD 10/hierro frío y
+buena, RE 10 (ácido, frío y fuego), telepatía 100' visión en la
+oscuridad 60' voluntad resistente
+Tiros de salvación: Fort +22, Ref +14, Vol +17 (+21 contra
+conjuros y aptitudes enajenadoras)
+Características: Fue 29, Des 17, Con 32, Int 20, Sab 22,
+Car 21
+Habilidades: Averiguar intenciones +27, Avistar +29,
+Concentración +32, Conocimiento de conjuros +28,
+Diplomacia +9, Engañar +26, Esconderse +28, Escuchar
++29, Intimidar +28, Moverse sigilosamente +32, Saber
+(arcano) +26, Saber (geografía) +26, Saber (los Planos) +26,
+Supervivencia +35 (+37 en otros planos, +37 evitar perderse y
+peligros)
+Dotes: Alerta, Ataque poderoso, Dureza mejorada”, Gran
+hendedura, Hendedura, Iniciativa mejorada, Reflejos de
+combate, Romper arma mejorado, Soltura con una aptitud
+(aura de pérdida)
+Entorno: las Capas infinitas del Abismo
+Organización: solitario
+Valor de desafío: 17
+Tesoro: monedas estándar; bienes doble; objetos estándar más
+guja +2
+Alineamiento: siempre caótico maligno
+Avance: 19-36 DG (Grande); 37-72 DG (Enorme)
+Ajuste de nivel: —
+*incluye ajustes por la dote Ataque poderoso.
+Esta demacrada figura mide casi 15' de alto. Unas alas parecidas
+a las de un murciélago brotan de su espalda. Su rostro es una
+mueca esquelética totalmente fúnebre y de su frente surgen dos
+pequeños cuernos retorcidos. Su gran boca y sus garras retorcidas sosteniendo una enorme arma de asta aumentan el aura de
+letalidad que produce su visión.
+Criaturas de la pérdida, los demonios jurapenados aparecen sólo
+después de que haya finalizado una guerra o una batalla. Se alimentan de los sentimientos de pena y aflicción que impregnan
+la región después de la pérdida de sus jóvenes.
+Los lugares predilectos de los demonios jurapenados incluyen
+los cementerios enormes, orfanatos, hospitales y los hogares de
+aquellos que han perdido a sus seres queridos en batalla. Donde
+quiera que se pueda encontrar la mayor concentración de almas
+sufriendo una pérdida, uno puede encontrar también a un demonio jurapenado acechando, fortaleciendo esos sentimientos en su
+provecho.
+Un demonio jurapenado mide entre 12 y 15' de alto y pesa unas
+500 lb. Su piel siempre es de un color negro oscuro, y su róstro
+siempre aparece como una gran mueca de tristeza.
+Los demonios jurapenados hablan abisal, celestial, común, .
+enano, élfico, gigante, trasgo e infernal.
+COMBATE ;
+Los demonios jurapenados se alimentan siempre de las debilidades de otros, y sus tácticas reflejan esta preferencia, Casi siempre
+atacan por sorpresa, ocultos, intentando que su aura de pérdida
+afecte al mayor número posible de adversarios. Entonces es
+cuando utilizan su aptitud de leer mentes para determinar cuál
+de sus enemigos teme más ser derrotado y utilizan sus susurros
+de pérdida para debilitar aún más a sus oponentes antes de
+rajarlos.
+Las armas naturales de un demonio jurapenado, asi como cualquier arma que esgrima, se considera que son de alineamiento
+caótico y maligno a efectos de superar la RD.
+Un demonio jurapenado suele atacar utilizando su dote de
+Ataque poderoso, recibiendo una penalización de -5 a su ataque
+y ganado un bonificador +5 al daño (+10 al daño si utiliza una
+guja).
+Aura de pérdida (Sb): un demonio jurapenado irradia sentimientos de intensa pérdida personal. Cualquier criatura a menos
+de 30' de un demonio jurapenado debe realizar un TS de Voluntad CD 26 o quedará abrumado por sentimientos de desesperación mientras está visualizando continuamente las pérdidas más
+terribles que pueda soportar o pueda imaginar siquiera. Estos
+sentimientos se manifiestan como un —2 al ataque, TS, pruebas
+de habilidad y de característica. Un oponente que falle su TS y
+cuya mente haya sido leída por el demonio jurapenado es más
+probable que caiga víctima de los susurros de pérdida (ver más
+abajo).
+Además, debido a la capacidad de distraer del aura, cualquier
+criatura afectada que intente lanzar conjuros, debe superar con
+éxito una prueba de Concentración (CD 20 +nivel del conjuro)
+para evitar perder el conjuro.
+El efecto de esta aptitud sigue activo mientras las criaturas
+afectadas sigan dentro del área y durante 2d6 asaltos después de
+que abandonen el área de efecto de esta aptitud. Las criaturas que
+abandonan el área y vuelven a entrar deben realizar con éxito
+otro TS o volverán a ser afectadas, sin importar el resultado de su
+anterior TS.
+El demonio jurapenado puede desactivar o activar esta
+aptitud a voluntad, como una acción gratuita. Esta es una
+aptitud enajenadora. La CD de la salvación está basada en el
+Carisma.
+Aptitudes sortílegas: a voluntad: detectar magia, indetectabilidad, invisibilidad, teleportar mayor (el mismo más 50 lbs. de
+objetos); 3/día: azote sacrílego (CD 19), disipar magia mayor, toque
+de idiotez (+26 toque c/c); 1/día: debilidad mental (CD 20), desplazamiento de plano, némesis inexorable, niebla mental (CD 20). Nivel de
+lanzador 20%.
+Susurros de pérdida (Sb): un demonio jurapenado se alimenta de los sentimientos de pérdida de su enemigo, tanto reales
+como proyectados. Mientras se encuentra en combate, susurra y
+sisea constantemente, tanto en voz alta como en las mentes de las
+criaturas que pueden entenderlo.

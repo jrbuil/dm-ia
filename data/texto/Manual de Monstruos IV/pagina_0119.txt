@@ -1,0 +1,110 @@
+Su gran tamaño y fuerza hace a los ogros temibles enemigos en el
+cuerpo a cuerpo, como se describe ampliamente en el Manual de
+monstruos. Pero limitados por su cultura brutal y una mala maña
+para la estrategia, no pueden ganar guerras ni dominar amplios
+territorios. Estos gigantes salvajes e ignorantes rara vez logran
+gran cosa si no cuentan con la influencia de un líder más inteligente. Muchas otras criaturas obligan o engañan a los ogros para
+que las ayuden y acepten su entrenamiento.
+En esta sección se describen algunos ejemplos de ogros inusuales, que pueden presentar un desafío interesante para los PJs: un
+batidor experto en el uso de las lanzas, una tempestad furiosa y
+un extraño sirviente de los azotamentes.
+BATIDOR OGRO
+Una ogresa con una armadura de cuero con púas se lanza contra
+vosotros con rapidez y agilidad inusitadas. A medida que se acerca, os
+apunta con una lanza del tamaño del mástil de una embarcación.
+BATIDOR OGRO VD 5
+Ogro mujer Btd* 4
+*Clase descrita en El aventurero completo
+Gigante Grande NM
+Inic +3; Sentidos visión en la oscuridad 60', visión en la
+penumbra; Avistar +8, Escuchar +4
+Idiomas común, gigante
+CA 20, toque 11, desprevenida 20; Esquiva, Movilidad, esquiva
+asombrosa (-1 tamaño, +2 Des, +4 armadura, +5 natural)
+Vel 50' (10 casillas); Ataque elástico
+C/C púas de armadura de gran calidad +13/+8 (1d8+7)
+A distancia lanza +7 (2d6+7/x3)
+Espacio 10”; Alcance 10' (20' con lanza larga +1)
+Atq base +6; Prs +17
+Opciones de ataque Reflejos de combate, hostigar (+1d6 de daño,
+Equipo de combate poción de fuerza de toro, poción de gracia felina
+Características Fue 24, Des 14, Con 18, Int 6, Sab 12, Car 4
+CE encontrar trampas, fortaleza de combate +1, movimiento
+rápido, pisada sin rastro
+Dotes Ataque elástico”, Esquiva, Movilidad, Reflejos de combate
+Habilidades Avistar +8, Esconderse +9, Escuchar +4, Moverse
+sigilosamente +11, Saltar +16
+Posesiones equipo de combate más armadura de cuero tachonado
++1 con púas de gran calidad, lanza larga +1, 3 lanzas
+Hostigar (Ex): bonificador +1d6 a las tiradas de daño y +1 a la
+CA, en cualquier asalto en el que el batidor ogro se mueva al
+menos 10'. El aventurero completo.
+Fortaleza de combate (Ex): bonificador a las pruebas de iniciativa
+y TS de Fortaleza, mientras no lleve armadura o armadura
+ligera y transporte una carga, como mucho, ligera. El
+aventurero completo.
+La mayoría de ogros no puede comprender las tácticas de un batidor, pero a veces algún miembro de otra raza se toma las molestias
+necesarias para entrenar a un ogro en este papel. Los batidores
+Ogros se centran en los ataques en cuerpo a cuerpo, pero aprovechándose al máximo de su gran alcance y enorme fuerza. Con
+la velocidad adicional concedida por esta clase, un batidor ogro
+puede cargar más lejos de lo que mucha gente podría arrojar una
+lanza. Aún así, los batidores ogros también suelen llevar algún
+tipo de arma a distancia o arrojadiza, para atacar a los enemigos
+voladores o aquellos que queden fuera de su alcance.
+La ogresa batidora descrita aquí posee las siguientes puntuaciones
+de característica, antes de los ajustes raciales y aumentos de caracte-
+Estrategias y tácticas
+Un batidor ogro prefiere atacar mediante emboscadas, para poder
+lanzar el primer golpe. Si es posible, beberá sus pociones antes de
+que empiece el combate. Durante la refriega no dejará de moverse,
+acercándose y alejándose de sus enemigos gracias a su Ataque
+elástico y aprovechando al máximo su aptitud de hostigar. Con
+su lanza larga en las manos, un batidor orco amenaza las casillas
+a 15' y 20', además de amenazar aquellas que estén a 5 o 10' con
+las púas de su armadura. Cuando un enemigo logre colocarse
+adyacente a él se alejará, confiando en que su buena movilidad lo
+protegerá ante cualquier ataque de oportunidad.
+ESCLAVO GUARDIÁN OGRO
+Un ogro que empuña una gran hacha trastabilla en vuestra dirección,
+con la mirada perdida y el rostro totalmente inexpresivo. A medida
+que se acerca, podéis ver cuatro marcas circulares en su frente, como
+agujeros quemados.
+ESCLAVO GUARDIÁN OGRO VD 6
+Gigante Grande siempre N
+Inic -1; Sentidos visión en la oscuridad 60', visión en la penumbra;
+Avistar -2, Escuchar -2
+Idiomas —
+CA 20, toque 8, desprevenido 20 (-1 tamaño, -1 Des, +7 armadura,
++5 natural)
+pg 37 (4 DG); curación rápida 5
+Inmune aturdimiento, conjuros y aptitudes enajenadores
+Vel 30' (6 casillas) con coraza; base 40'
+C/C gran hacha de gran calidad +10 (3d6+10/x3)
+Acciones especiales propagar explosión mental
+Espacio 10”; Alcance 10'
+Atq base +3; Prs +14
+Características Fue 25, Des 8, Con 19, Int -, Sab 6, Car 1
+CE protector de azotamentes
+Dotes Dureza*
+Habilidades Avistar -2, Escuchar -2
+Posesiones coraza, gran hacha de gran calidad
+Propagar explosión mental (Sb): al carecer de mente, los esclavos
+guardianes ogros son inmunes a las explosiones mentales.
+Cuando un azotamentes atrape a un esclavo ogro en el área de
+efecto de su explosión mental, podrá elegir, como acción gratuita,
+emitir una segunda explosión más débil a través del esclavo.
+Esta explosión mental secundaria consiste en un cono de 60'
+que aturde durante 1d4 asaltos a todos los que se encuentren
+en su área; un TS de Voluntad contra CD 16 con éxito niega el
+aturdimiento. Un esclavo guardián ogro sólo puede propagar
+una explosión mental por asalto. Si un azotamentes puede elegir
+entre varios esclavos a partir de los cuales propagar su ataque,
+deberá elegir a uno. La CD del TS se basa en Constitución.
+Protector de azotamentes (Ex): siempre que un esclavo guardián
+ogro no esté desprevenido ni inmovilizado, protegerá
+automáticamente a cualquier azotamentes que esté dentro
+de su alcance, concediéndole un bonificador +2 a la CA. Si
+un ilícido le da una orden directa (acción gratuita), el esclavo
+hará uso de una acción de prestar ayuda para conceder a
+dicho azotamentes un bonificador +2 adicional a su CA en el
+siguiente ataque en cuerpo a cuerpo contra él.

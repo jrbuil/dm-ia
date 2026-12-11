@@ -1,0 +1,104 @@
+Una amalgama de pesadilla de púas óseas y garras salta contra vosotros desde una meseta del Abismo. Su grácil figura está cubierta de
+placas de brillante quitina, y os contempla con maldad con el grupo
+de ojos que tiene en el centro de su cuerpo.
+NASHROU VD 2
+Ajeno Grande (caótico, extraplanario, maligno) siempre CM
+Inic +6; Sentidos olfato, visión en la oscuridad 60”; Avistar +7,
+Escuchar +7
+Idiomas —
+CA 15, toque 11, desprevenido 13 (-1 tamaño, +2 Des, +4 natural)
+pg 42 (4 DG); RD 5/hierro frío o bueno
+Debilidades vulnerabilidad a los críticos
+Vel 50' (10 casillas)
+C/C 2 cornadas +5 cada una (1d8+2) y 2 garras +3 cada una
+Espacio 10'; Alcance 10*
+Atq base +4; Prs +10
+Opciones de ataque golpe alineado (caótico, maligno)
+Características Fue 15, Des 14, Con 22, Int 2, Sab 11, Car 8
+Dotes Ataque múltiple, Iniciativa mejorada
+Habilidades Avistar +7, Escuchar +7, Saltar +17, Supervivencia +7
+Avance 5-9 DG (Grande); 10-15 (Enorme)
+Vulnerabilidad a los críticos (Ex): un nashrou tiene una debilidad
+única, que puede hacer que un rival con suerte o maña lo
+destruya de un solo golpe. Un golpe crítico con éxito reducirá
+de inmediato a la criatura a -10 pg; no se podrá aplicar ningún
+TS ni reducción de daño, aunque el ataque debe causar daño
+suficiente para superar la RD inicial del nashrou.
+Los nashrou son depredadores salvajes y sádicos que vagan por
+las desoladas planicies volcánicas del Abismo. Sus crueles garras
+se extienden en las cuatro direcciones desde su cuerpo central, y
+varias patas les impulsan con gran rapidez por cualquier terreno.
+Los nashrou son cazadores veloces e infatigables, que pueden
+llegar a perseguir a sus presas durante días o semanas. En algunos
+casos su tenacidad es tal, que seguirán a su objetivo a través de un
+portal a otro plano.
+CONOCIMIENTO SOBRE LOS NASHROU
+Los personajes con rangos en Saber (los Planos) pueden aprender
+más cosas sobre los nashrou. Cuando un personaje realice una
+prueba con éxito descubrirá estos datos, incluyendo los de las CD
+inferiores.
+Saber (los Planos)
+CD Resultado
+12  Losnashrou son malignos demonios depredadores
+originarios del Abismo. Este resultado revela todos sus
+rasgos de ajeno.
+17 Los nashrou son difíciles de herir, a menos que sean
+atacados con armas de hierro frío o una bendecida por
+los poderes del bien.
+22 Los nashrou forman manadas de caza. Los miembros
+más débiles detectan a las presas, mientras que los
+más fuertes las acorralan y masacran.
+27 Los nashrou tienen un punto débil, y si logras
+alcanzarlos en él o con la suficiente fuerza, es posible
+que mueran de un golpe.
+Estrategias y tácticas
+Un nashrou es un guerrero feroz que representa un desafío considerable incluso a los viajeros planarios más veteranos. Cuando
+luchan en grupo, estos demonios cargan contra la mayor concentración de enemigos, con la esperanza de romper su formación y
+causar tanto daño como puedan con sus afiladas zarpas y garras
+secundarias como guadañas.
+Un nashrou solitario lucha con más precaución y preferirá
+acechar desde las sombras hasta que pueda coger a su víctima en
+un momento vulnerable. Un nashrou solitario no será propenso
+a atacara un grupo de más de dos criaturas, y no tendrá problemas en huir si se ve ampliamente superado en una lucha.
+“Estábamos saliendo de la primera capa del Abismo
+cuando nos olfatearon. Primero eran tres o cuatro, después
+diez y en un abrir y cerrar de ojos había un centenar. Mali
+y Skrit cayeron a los pocos segundos; los demás salimos
+corriendo. No sé dónde estarán los otros. Demonios, ni
+siquiera sé dónde estoy yo. Todo lo que sé es que lanzarme
+de cabeza a aquel portal me salvó el pellejo”.
+Berrin Orlan,
+a ntiguo aventurero
+y viajero planario involuntario
+Encuentro de ejemplo
+Los nashrou suelen hallarse en el Abismo, pero pueden perseguir a sus presas a través de portales planarios y terminar muy
+lejos de casa.
+Individuo (NE 2): lo normal es que un nashrou solitario sea
+el único superviviente de algún grupo de caza.
+NE 2: en la villa desierta de Ahlmad, la gente susurra acerca
+del “ponzoñoso ladrón del desierto”. Un nashrou persiguió a un
+viajero planario a través de un umbral y terminó solo en el plano
+Material.
+Manada (NE 5-8): las manadas errantes de entre tres y diez
+nashrou son un “peligro natural” en las llanuras del Abismo.
+NE 5: este grupo de cinco nashrou acecha en las Capas infinitas
+del Abismo, en busca de viajeros incautos.
+Ecología
+Al igual que muchas criaturas del Abismo, los nashrou no muestran una ecología tal y como la conciben los eruditos del plano
+Material. Existen sólo por el placer de desgarrar y devorar a cualquier otra criatura que se cruce en su camino. Algunos estudiosos
+teorizan que son las perversiones abismales de los depredadores
+naturales, como leones o lobos.
+Entorno: los nashrou habitan en las Capas infinitas del
+Abismo. Son mucho más comunes en la llanura de los Portales
+infinitos, la primera capa del Abismo, que parece ser su hábitat
+nativo. Pero debido a su empleo como “sabuesos de caza” por
+parte de muchos señores abismales u otros demonios poderosos,
+se puede dar con ellos en cualquier capa. A veces aparecen en el
+plano Material, tras haber cruzado sin querer algún portal o haber
+sido convocados por algún lanzador de conjuros. Las manadas de
+nashrou se desplazan por todo el Abismo, mientras que los ejemplares solitarios son más comunes en puntos más alejados, como
+el plano Material.
+Características físicas típicas: un nashrou se alza hasta los
+10' de altura, sobre sus cuatro delgadas patas perfectamente adaptadas para las carreras o saltos. Sus seis miembros de combate
+están diseñados para enfrentarse a diversas amenazas, aunque el
+demonio sólo puede hacer uso de cuatro cada vez. Sus enormes

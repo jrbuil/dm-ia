@@ -1,0 +1,129 @@
+Valor de desafío: 6
+Tesoro: monedas 1/10; bienes 50%; objetos SO0%
+Alineamiento: neutral (siempre)
+Avance: 10-16 DG
+(Enorme); 17-27 DG (Gargantuesco)
+Ajuste de nivel: —
+Zarciculos
+ta criatura parece un montón de vegelación aguantada por enredaderas y
+amas. La masa posee una abertura
+¡enorme llena de “dientes” formados por
+¡mmaos afiladas y largas espinas.
+El zarcículos es una planta que //
+puede haber mutado a consecuencia de malas artes mágicas, L
+haber sido creada en otro plano Ha
+de existencia, o posiblemente FAS
+¡puede ser que ambas teorías
+¡sean ciertas a la yez.
+3 v. zarcículos puede llegar A
+aalcanzar una altura de 15'y  f
+pesar unas 3.500 lb,
+Esta criatura es más
+¡conocida por su capacidad de
+mentar una y otra vez su
+[cuerpo vegeta | con extremada
+Jrapidez. Gracias al consumo de
+¡vastas cantidades de comida, puede
+¡conseguir que aparezcan nuevas hojas
+Iyenredaderas en sólo unos minutos.
+¿Los animales, bestias e incluso otras plantas animadas se acobardan
+¡ante la presencia de este monstruo, evitándolo a él y a todo lugar en el
+¡que haya estado en contacto con él en las últimas 24 horas. Los zombis son cad
+o siniestra. Estos au
+pliendo las órdenes «
+Estas criaturas no res
+COMBATE
+Merodeando por los bosques profundos o espetando en áreas cubiertas por la vegetación (pare- de sus tu
+ciendo un simple montículo), el zarcículos ataca por l:
+salvajemente, sin mostrar ningún miedo. Intenta mor
+engullir tanta carne y tan rápido como puede. dedo
+Agarrón mejorado (Ex): para utilizar esta Debido :
+aptitud, el zarcículos debe acertar con su ataque
+de mordisco. Entonces puede intentar efectuar
+una presa como acción gratuita sin provocar
+un ataque de oportunidad. Si tiene éxito en la
+prueba de presa resultante el zarcícu-
+¿los conseguirá inmovilizar a su opo-
+¡nente con la boca y podrá intentar
+¡engullir a su oponente en el asalto
+siguiente.
+El zarcículos también puede
+intentar utilizar esta aptitud con un
+ataque de zarcillo, Si tiene éxito en
+la prueba de presa resultante el zardadas a 1
+como:
+| tema óseo
+Í A a partir de
+| A Tipo y
+: A viviente
+( A tipos d
+indiqt
+cículos arrastrará a su víctima y j | FIS No o
+se la lleva a la boca como acción NM AS estad
+gratuita, infligiendo automática- exce
+¡mente daño por mordisco,
+¡—Engullir/parálisis (Ex): con
+juna prueba con éxito de presa,
+Lzarcículos puede intentar engullir
+Já un oponente agarrado. Una vez
+¡dentro de la planta, el oponente
+debe tener éxito en una salvación
+de Fortaleza (CD 20) o quedará
+paralizada durante 3d6 asaltos por los jugos
+digestivos de la criatura, sufriendo cada
+asalto 2d6 puntos de daño por ácido, Hará
+falta una nueva salvación cada asalto que
+permanezca en el interior de la planta. La
+CD de la salvación utiliza el bonificador de
+Constitución.
+Toda criatura engullida que evite la
+parálisis puede salir de la masa con una
+prueba con éxito de presa. Esto la devuelve a
+la boca de la planta, donde necesitará tener
+éxito en otra prueba de presa para conseguir
+liberarse. La criatura engullida también puede
+abrirse camino al exterior utilizando un arma
+era cortante o perforante e infligiendo 25 puntos
+laño al estómago (CA 14). Una vez la criatura se
+entre en el exterior, la acción muscular cerrará el
+ero, por lo que cualquier otro oponente engullido
+eberá volver a cortar si quiere salir.
+El estómago del zarcículos puede dar cabida a 2
+oponentes Grandes, 8 Medianos, 32 Pequeños, 128
+A Menudos o 512 Diminutos o más pequeños.
+ar ”".. Regeneración (Ex): las armas contundentes y el ácido infligen daño normal
+a esta criatura,
+Cuando un zarcículos pierde un
+fragmento corporal, puede hacerlo
+crecer de nuevo en 1dé minutos.
+Pegar la parte seccionada contra su
+masa le permite reenganchársela de
+nuevo instantáneamente,
+iveres reanimados por medio de magia oscura
+'ómatas descerebrados se dedican a vagar, cumle su creador sin dudar ni temerle a nada.
+jultan agradables a la vista. Al haber sido sacados
+mbas, medio podridos y parcialmente devorados
+)s gusanos, visten los restos harapientos de las
+tajas con que fueron enterrados. El aire a su alreestá inundado por un fétido olor a muerte.
+¡su total falta de inteligencia, las instrucciones
+1 zombi recién creado han de ser muy sencillas,
+“mata a todo el que entre en esta habitación”.
+'ÓMO CREAR UN ZOMBI
+“Zombi” es una plantilla adquirida que puede
+ser añadida a cualquier criatura corporal que
+no sea un muerto viviente y que posea un siso esqueleto (a la que llamaremos “criatura base”
+ahora).
+tamaño: el tipo de la criatura cambia a muerto
+. Conserva cualquier subtipo excepto los sube alineamiento (tales como 'bueno') y los que
+ren especie (tales como “reptiliano o 'trasgoide”).
+btiene el subtipo agrandado". Utiliza todas las
+lísticas y aptitudes especiales de la criatura base
+pto las que señalamos aquí.
+dados de golpe: pierde cualquier DG obtenido
+" niveles de clase (hasta un mínimo de 1) y
+umenta los DG restantes a d12. Si la criatura
+posee más de 10 DG, no puede ser convertido
+) en zombi mediante un conjuro de reanimar
+a los muertos.
+Velocidad: si la criatura base podía volar,
+su maniobrabilidad baja a torpe.

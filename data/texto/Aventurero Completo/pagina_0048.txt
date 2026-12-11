@@ -1,0 +1,94 @@
+traspasar las sombras; AL LB; TS Fort +12, Ref+7; Vol +5; Fue
+Habilidades y dotes: Averiguar intenciones +9, Avistar +9,
+Buscar +3, Diplomacia +4, Esconderse +5, Escuchar +8,
+Inutilizar mecanismo +3, Moverse sigilosamente +5, Reunir
+información +6, Saber (religión) +4; Ataque poderoso, Hendedura, Inquisidor devotof, Sigiloso, Soltura con un arma
+(espadón).
+“Nueva dote descrita en página 108.
+Idiomas: común.
+Ataque furtivo (Ex): Kalva inflige 1d6 puntos de daño
+adicional cuando flanquea a un oponente o siempre que su
+objetivo no puede beneficiarse de su bonificador de Destreza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30' o menos. Las criaturas con
+ocultación, las que no tengan una anatomía reconocible y
+aquellas inmunes al daño adicional de los impactos críticos
+no son vulnerables a éste. Kalva puede elegir causar daño no
+letal con su ataque furtivo, pero sólo con un arma diseñada
+para este propósito, como una cachiporra.
+Aura de valor (Sh): Kalva esinmune a miedo y cada aliado
+a10' o menos de él gana un bonificador de moral de +4 a los
+TS contra este tipo de efectos.
+Castigar al mal (Sh): una vezal día, Kalva puede castigar
+al mal con un ataque cuerpo a cuerpo normal. Suma 2 a su
+tirada de ataque e inflige 4 puntos de daño adicional.
+Castigo (Sb): una vez al día, Kalva puede intentar infligir
+castigo a una criatura que juzgue corrupta con un ataque
+cuerpo a cuerpo normal. Suma 2a su tirada de ataque e inflige
+2 puntos de daño adicional.
+Convicción absoluta (Ex): Kalva no pierde ninguna
+aptitud de clase de inquisidor azote de sombras si cambia de
+alineamiento.
+Detectar el mal (St): Kalva puede utilizar detectar el mal
+a voluntad. Consulta el conjuro, pág. 230 del Manual del
+jugador.
+Encontrar trampas (Ex): Kalva puede encontrar, desarmar o desactivar trampas con una CD de 20 o superior. Puede
+utilizarla habilidad de Buscar para localizar trampas mágicas
+y la de Inutilizar mecanismo para desactivarlas (CD de25+
+el nivel del conjuro utilizado para crearlas). Si su resultado
+en Inutilizar mecanismo supera en 10 o más la CD de la
+trampa, descubre cómo desactivarla sin tener que dispararla
+o desarmarla.
+Evasión (Ex): de verse sometido a un ataque que normalmente permite un TS de Reflejos para medio daño, Kalva no
+sufre ninguno si realiza la salvación con éxito.
+Salud divina (Ex): Kalva es inmune a las enfermedades.
+Sigilo sacro (Sb): Kalva puede perder un conjuro divino
+que tuviera preparado en memoria para obtener un bonificador sagrado de +4 a las pruebas de Esconderse y Moverse
+sigilosamente durante tantos minutos como nivel tenga el
+conjuro así sacrificado más 2.
+Traspasar las sombras (Sb): Kalva puede gastar uno de
+los usos diarios que tiene de su aptitud de expulsar muertos
+vivientes para iluminar con intensidad en un área de radio |
+de 30' centrado en él. Este resplandor tiene una duración de
+20 minutos.
+Conjuros de paladín preparados (22 nivel de lanzador): 1%
+bendecir arma.
+Posesiones: armadura completa +2, espadón +1, capa de resistencia
++1,rollo de pergamino de bendecir arma, 2xollos de pergamino
+de silencio férreot, rollo de pergamino de restablecimiento
+menor.
+“Nuevo conjuro descrito en pág. 157.
+JINETE ESCOLTA DE LAS
+— LLANURAS SALVAJES (li)
+Las llanuras salvajes exigen vigilancia constante por parte de
+aquellos que deambulan por su extensión. Mientras viajan
+por estas zonas, grupos de nómadas, aventureros e incluso
+ejércitos demandan los servicios de jinetes escolta especial:
+mente entrenados. Estos exploradores y vagabundos trabajan
+incansablemente para mantener las llanuras tan seguras como
+pueden serlo estos lugares remotos.
+Los muchos peligros de las llanuras exigen que exista
+confianza entre montura y jinete, y ambos deben moverse
+como si fueran uno, ya sea en un viaje de una semana que
+cubra cientos de millas, o en un breve y cruento combate
+contra un grupo de trasgos. Los jinetes escolta de las llanuras
+salvajes, un grupo de poderosos exploradores y druidas que
+han aunado fuerzas para proteger las llanuras y a aquellos que
+las atraviesan, trabajan para perfeccionar este vínculo entre
+montura y jinete.
+Para unirse a los jinetes escolta de las llanuras salvajes
+es necesario poseer un vínculo especial con algún tipo de
+montura, por lo que todos ellos deben tener al menos algu:
+nos niveles de druida, explorador o paladín. Además de este
+prerrequisito, la vida de un jinete escolta exige capacidades
+de combate, rastreo y supervivencia, que atraen más a los
+exploradores que a miembros de otras clases. Aunque los
+bárbaros y los batidores deben convertirse en multiclase antes
+de obtener niveles en esta clase de prestigio, con frecuencia la
+encuentran interesante; los bárbaros, a causa de la aptitud del
+jinete escolta para viajar grandes distancias con una montura
+de confianza y sus sólidas capacidades de supervivencia; los
+batidores, porque descubren que las habilidades y aptitudes
+de la clase se combinan bien con su propia pericia.
+Adaptación: la clase de prestigio jinete escolta de las
+llanuras salvajes puede adaptarse con facilidad para que se
+ajuste a una campaña, raza, cultura u organización concretas.

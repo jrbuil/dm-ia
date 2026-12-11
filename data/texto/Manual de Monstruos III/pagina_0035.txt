@@ -1,0 +1,90 @@
+Cieno conflagrador
+Cieno Grande (fuego)
+Iniciativa: +4
+Velocidad: 30' (6 casillas), Tr 10'
+CA: 21 (natural +14, tamaño —2, Des 1), toqu
+desprevenido 21
+Ataque base/Presa: +5/+15
+Ataque: golpetazo +11 c/c (2d6+6 más 1d6 fuego)
+Ataque completo: 2 golpetazos +11 c/c (2d6+6 más 1d6 fueg
+Frente/Alcance: 10/10'
+Ataques especiales:  agarrón mejorado, aptitudes sortílegas,
+fuego en la sangre
+Cualidades especiales: inmunidad al fuego, rasgos de cieno,
+RD 5/contundente, visión ciega 60,
+vulnerabilidad al frío
+Tiros de salvación: Fort +6, Ref +4, Vol +3
+Características: Fue 23, Des 10, Con 18,
+Habilidades: Escuchar +6, Esconderse +12, Moverse
+sigilosamente +12, Trepar +18
+Dotes: Iniciativa mejorada, Reflejos rápidos,
+Soltura con un arma (golpetazo), Soltura
+con una habilidad (fuego en la sangre)?
+Entorno: subterráneo
+Organización: solitario
+Valor de desafío: Ze
+Tesoro: estándar
+Alineamiento: normalmente caótico maligno
+Avance: 8-11 DG (Grande);
+Ajuste de nivel: flujos de llamas gotean desde esos agujeros, asi como de las orejas,
+la nariz y la boca de la criatura, acabando con el cuerpo de la
+víctima y otorgándole un aspecto terrible y sobrenatural.
+Las criaturas que carezcan de puntuación de Constitución,
+como los constructos y los muertos vivientes, o cualquier tipo
+de fluido vital, como los elementales, son inmunes al daño a C
+Constitución de esta aptitud pero siguen sufriendo el daño por
+fuego.
+Agarrón mejorado (Ex): para utilizar esta aptitud el cieno
+conflagrador debe impactar con su ataque de golpetazo. A continuación puede comenzar una presa como una acción gratuita
+sin provocar ataques de oportunidad. Si gana la prueba de presa,
+establece un agarre y puede intentar hacer daño por golpetazo con
+una prueba con éxito de presa. El cieno puede también intentar
+utilizar su aptitud de fuego en la sangre contra la criatura apresada.
+Aptitudes sortílegas: 1/día: confusión (CD 15), sueño profundo
+(CD 14), inmovilizar monstruo (CD 16). Nivel de lanzador 102.
+Habilidades: los cienos conflagradores tienen un bonifcador racial +8 a las pruebas de Esconderse, Trepar y Moverse
+sigilosamente.
+CIENO CONFLAGRADOR INFERNAL
+Imbuido con un poder maligno, el cieno conflagrador infernal
+es más siniestro que su hermano no infernal.
+Los cienos conflagradores infernales hablan ígnaro e infernal.
+Cieno conflagrador infernal
+Cieno Enorme (maligno, extraplanario, fuego)
+desprevenido 21
+golpetazo +20 c/c (3d6+10 más 1d6 fuego)
+agarrón mejorado, aptitudes sortílegas, castigar el bien,
+fuego en la sangre A ;
+inmunidad al fuego, rasgos de cieno, RC 25, RD 5/'
+contundente y 10/magia, RE 10 (fuego), visión ciega 60,
+vulnerabilidad al frío
+Escuchar +6, Esconderse +12, Moverse sigilosamente +8,
+Trepar +10
+Ataque poderoso, Iniciativa mejorada, Reflejos rápidos,
+Sigiloso, Soltura con un arma (golpetazo), Soltura
+con una habilidad (fuego en la sangre)*,
+Voluntad de hierro
+los Nueve infiernos de Baator
+solitario
+estándar
+normalmente legal maligno
+El cieno conflagrador infernal presentado aquí ajusta las
+estadísticas de la criatura base progresando sus DG, sumando
+puntuaciones de característica basadas en sus DG y añadiendo la
+plantilla infernal.
+ombate
+A pesar de su tamaño, el cieno conflagrador infernal es bastante sigiloso. Prefiere atacar emboscándose, sorprendiendo a sus enemigos
+con sus aptitudes sortílegas confusión, sueño profundo e inmovilizar
+monstruo, y atacando a continuación cuerpo a cuerpo (comenzando
+con su ataque de castigar el bien). Los cienos conflagradores infernales utilizan la dote Ataque poderoso con frecuencia, a menos que
+sus enemigos sean especialmente difíciles de impactar.
+Las armas naturales de un cieno conflagrador infernal se consideran armas mágicas a efectos de superar la RD.
+Fuego en la sangre (Sb): la toxina ardiente segregada por un
+cieno conflagrador infernal inflige 1d6 puntos de daño a la Constitución y 3dé puntos de daño por fuego a un enemigo apresado.
+La CD de la salvación para resistir la toxina es 25.
+Castigar el bien (Sb): una vez al día, el cieno conflagrador
+infernal puede hacer un ataque normal cuerpo a cuerpo que
+cause +15 puntos de daño contra un enemigo bueno.
+Aptitudes sortílegas: la CD de la salvación para las aptitudes
+sortílegas de un cieno conflagrador infernal se incrementa como
+se indica a continuación: confusión (CD 16), sueño profundo (CD
+15), inmovilizar monstruo (CD 17). Nivel de lanzador 102.

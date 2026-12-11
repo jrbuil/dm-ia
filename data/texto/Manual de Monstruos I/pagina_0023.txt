@@ -1,0 +1,114 @@
+O ARCONTE
+Los arcontes son celestiales originarios del plano de Celestía. Se encargan
+ellos mismos de la protección del plano, y también se consideran guardianes de todos aquellos que son inocentes o están libres de todo mal. Son los
+enemigos naturales de los infernales (las criaturas de los planos Inferiores), especialmente de los demonios.
+Estas criaturas hablan celestial, infernal y dracónico, pero pueden comunicarse con casi cualquier criatura gracias a su aptitud de don de lenguas.
+COMBATE
+Los celestiales jamás atacan sin ser provocados (aunque su abrumadora
+bondad y sentido de la legalidad hacen que a menudo sea fácil ofenderles).
+Siempre que les sea posible, evitan hacer daño a otras criaturas buenas,
+empleando conjuros no letales o ataques que causen daño no letal. Sin
+embargo, un celestial enfurecido puede ser la venganza personificada, sin
+importar qué alineamiento posea su enemigo.
+Por regla general, los celestiales prefieren enfrentarse a sus oponentes
+cara a cara (siempre que resulte prudente), pero, cuando se ven superados, no dudan en emplear todos los recursos disponibles para igualar la
+situación. Habitualmente y debido a que muchos celestiales poseen una
+gran capacidad de movimiento, prefieren emplear tácticas de desgaste o
+guerrilla, o permanecer a distancia y lanzar conjuros contra sus oponentes
+antes de enzarzarse en la lucha cuerpo a cuerpo.
+Rasgos de arconte: un arconte posee los rasgos siguientes (salvo que
+se indique lo contrario en la ficha de una criatura).
+—Aura amenazadora (Sb): un aura de justicia rodea a los arcontes que combaten o se enfurecen. Toda criatura hostil en un radio de 20' del arconte debe
+tener éxito en una salvación de Voluntad para resistirse a este efecto. La CD de
+la salvación varía con cada tipo de arconte, utiliza el bonificador de Carisma e
+incluye un bonificador racial de +2. Quienes fallen sufrirán un penalizador —2
+en los ataques, la CA y los TS durante 24 horas o hasta que logren golpear con
+éxito al arconte que genere el aura. Toda criatura que resista el efecto o lo rompa
+no volverá a resultar afectada durante 24 horas por el aura de ese arconte.
+—Bonificador racial de +4 a las salvaciones contra venenos.
+—<Círculo mágico contra el mal (Sb): los arcontes siempre están rodeados
+por un efecto de círculo mágico contra el mal, idéntico al conjuro del
+mismo nombre lanzado por un lanzador de conjuros de nivel equivalente
+alos DG del arconte (los beneficios defensivos del círculo no están incluidos en el bloque de estadísticas del arconte).
+—Don de lenguas (Sb): todos los arcontes pueden hablar con cualquier criatura que tenga un idioma como si usaran el conjuro don de lenguas lanzado por
+un lanzador de conjuros de 14. nivel. Esta aptitud siempre está activa.
+—Inmunidad a la electricidad y la petrificación.
+—Teleportar (Sb): los arcontes pueden teleportarse sin error a voluntad
+(como el conjuro lanzado por un lanzador de conjuros de 14. nivel),
+exceptuando que la criatura sólo puede transportarse a sí misma junto a 50
+Ib. de objetos como máximo.
+—Visión en la oscuridad hasta 60' y visión en la penumbra.
+CANARCONTE
+Un humanoide de complexión musculosa con cabeza canina parece tanto tranquilo como listo para el combate, con un espadón sujeto con correas en su ancha
+espalda y con una expresión que indica inteligencia y voluntad de protección.
+Los canarcontes parecen humanos musculosos, con cabeza canina, que
+intentan proteger contra el mal a los inocentes e indefensos.
+Sus anchos hombros y carnosos puños muestran que se trata de combatientes muy capaces. Asimismo, sus fuertes piernas indican que los
+enemigos que huyan de ellos no llegarán muy lejos.
+Combate
+Los canarcontes siempre combaten con entusiasmo. Prefieren atacar con
+sus armas naturales, pero de vez en cuando utilizan espadones.
+Tanto las armas naturales de un canarconte como cualquier arma que
+esgrima, se consideran de alineamiento legal bueno a efectos de sobreponerse a la RD.
+Aptitudes sortílegas: a voluntad: auxilio divino, cuchichear mensaje,
+detectar el mal y llama continua. Estas aptitudes son iguales a los conjuros
+lanzados por un lanzador de conjuros de 62 nivel.
+Aura amenazadora (Sb): CD de Voluntad 16 niega. 1
+Cambiar forma (Sb): los canarcontes pueden adoptar cualquier forma ]
+canina de un tamaño entre Pequeño y Grande. Mientras permanece en Y
+¿forma canina, el canarconte pierde sus ataques de mordisco, golpetazo y (
+espadón, pero obtiene el ataque de mordisco de la forma que escoja. Para A
+todo lo relativo a esta aptitud, la denominación canina' incluye cualquier 1
+criatura de aspecto perruno o lobuno del tipo animal.
+Habilidades: “mientras permanece en forma canina, un canarconte A
+obtiene un bonificador de circunstancia de +4 a las pruebas de Esconderse
+y Supervivencia.
+CANARONTE HEROICO A
+El canarconte heroico es un campeón poderoso de la justicia, dedicado a la
+persecución y destrucción del mal en todas sus formas. (
+Combate
+Con el paso del tiempo, los canarcontes heroicos han desarrollado un gran
+apego por sus armas. Prefieren utilizar sus espadones sagrados más que sus Sa
+ataques de mordisco y golpetazo. C:
+Aptitudes sortílegas: a voluntad: auxilio divino, cuchichear mensaje,
+detectar el mal y llama continua. Estas aptitudes son iguales a los conjuros H
+lanzados por un lanzador de conjuros de 6" nivel,
+Aura amenazadora (Sb): la CD de la salvación del aura amenazadora
+del canarconte heroico (CD 18) está ajustada debido a su mayor puntuación de Carisma. D
+Cambiar forma (Sb): los canarcontes pueden adoptar cualquier forma
+canina de un tamaño entre Pequeño y Grande. Mientras permanece en E
+forma canina, el canarconte pierde sus ataques de mordisco, golpetazo y O
+espadón, pero obtiene el ataque de mordisco de la forma que escoja, Para Ve
+todo lo relativo a esta aptitud, la denominación “canina incluye cualquier Te
+criatura de aspecto perruno o lobuno del tipo animal. Al
+Castigar al mal (Sb): tres veces al día, un canarconte heroico AR
+puede efectuar un ataque normal cuerpo a cuerpo con un bonificador Aj
+de +3 que inflige 11 puntos de daño adicionales contra un enemigo :
+maligno.
+Rasgos de paladín: aura de bien, aura de valor, detectar el mal, gracia
+divina, imposición de manos (33 puntos/día), montura especial (dragón A
+de bronce juvenil), quitar enfermedad 2/semana, salud divina. e
+Conjuros de paladín preparados habituales (2, 2; CD de salvación 12 + nivel
+de conjuro): 1:: favor divino, protección contra el mal; 2: esplendor de águila, ci
+fuerza de toro. de
+Posesiones: armadura completa +3, espadón +3 de hierro frío. Es
+Habilidades: “mientras permanece en forma canina, un canarconte
+heroico obtiene un bonificador de circunstancia de +4 a las pruebas de 3
+Esconderse y Supervivencia.
+Monturas de los canarcontes heroicos 15
+En el transcurso de sus aventuras, muchos canarcontes heroicos hacen sE
+amistad con dragones de bronce, que pueden llegar a servirles como sus al
+monturas. La relación entre estas monturas y sus jinetes celestiales va Sl
+incluso más allá del vínculo especial entre paladín y montura. El dragón
+y el arconte son aliados naturales y amigos, tal y como se puede esperar
+de dos servidores poderosos de la justicia cósmica. El dragón de bronce ig
+juvenil que se convierte en montura obtiene 2 DG adicionales, 4 puntos
+de Fuerza, + puntos adicionales a la CA, la dote de Evasión mejorada y mi
++10' de velocidad en todas sus modalidades de movimiento. Sin embargo,
+el dragón no puede dar órdenes a otras criaturas de su tipo, tal y como
+pueden hacer otras clases de monturas de paladines.
+Los canarcontes como personajes A
+Los personajes canarcontes poseen los rasgos raciales siguientes. D:
+—+4 Fuerza, +2 Constitución, +2 Sabiduría, +2 Carisma. e
+Tamaño Mediano Ve
+—La velocidad táctica terrestre de un canarconte es de 40". e)

@@ -1,0 +1,110 @@
+en alimento del dragón que controla este nivel. De repente, enmedio de
+la lucha, una fuerza de choque de enanos entra en la sala donde se desarrolla la batalla. Si durante el transcurso de una lucha entre dos grupos,
+un tercero entra en combate, éste debe entrar en acción entre asaltos. Las
+reglas siguientes deben aplicarse a esta situación independientemente de |.
+que el nuevo grupo sea aliado de ninguno, uno o más de los bandos ¡ invo-,
+¿lucrados en el encuentro, el
+_Los recién llegados son conscientes: si cualquiera de (o todo!
+llos recién llegados son conscientes de uno o de los dos bandos en la ba- 1
+talla, realizan sus acciones antes que nadie..A.todos los efectos se-ade-.
+¡lantan a todos en la secuencia de iniciativas. Los resultados de sus |
+¡pruebas de iniciativa son considerados un grado más alto que el resul-
+¡tado más alto del resto de los participantes en el encuentro. Si se precisa mayor diferenciación para las acciones de los recién llegados, actuarán según el orden de sus valores de Destreza, de mayor al menor.
+Hay dos razones para esta regla:
+¡_ Ellos van primero para simular su ventaja puesto que son conscien-,
+¡tes de la presencia enemiga, pero.no tienen modo de realizar una ac-]
+[ción antes que nadie (porque el encuentro ya está en marcha). Esto ocu: +
+rre tanto si los otros bandos son conscientes de su presencia como si no +
+lo son. 1
+Situarlos al principio del asalto significa que aquellos que tenían la iniciativa antes de su llegada son los primeros que tienen la oportunidad de
+reaccionar ante ellos. Ésta es una ventaja importante para los personajes
+con puntuaciones altas de iniciativa.
+Los recién llegados no son conscientes; si alguno de (o todos) los
+¡recién llegados no es consciente de los otros bandos cuando se suman al
+Lencuentro (por ejemplo, los PJs se encuentran sin querer en medio de
+Luna lucha entre dos monstruos), aún entran en juego al principio del
+lasalto sólo que ahora tiran su iniciatiya de la forma normal. Si uno de los
+Lotros personajes involucrados en la lucha tiene una iniciativa mayor que
+luno o más de los recién llegados podrá reaccionar ante ellos antes de que
+¡tengan oportunidad de actuar (los recién llegados quedan desprevenidos
+Lal ser descubiertos).
+Si más de un grupo entra en un encuentro a alas vez, debes decidir primero si son conscientes o no. Los que no lo sean y “se dejen caer por allí”
+tiran iniciativa. Aquellos que lo son, actúan primero. en el asalto, por or-,
+den de Destreza, incluso si no pertenecen al mismo grupo. ¿
+Ejemplo: un grupo de aventureros combate contra una naga en una!
+sala. La naga no tuvo suerte con su prueba de iniciativa y todos los |
+aventureros actúan primero. Entre los asaltos tres y. cuatro del com-¿
+bate, tres orcos que patrullaban por allí se topan con la lucha. Al mis!
+mo tiempo, dos nagas más llegan, alertadas por el ruido. Al principio
+del tercer asalto las dos nuevas nagas actúan según sus Destrezas.
+Luego los orcos tiran iniciativa entrando en el orden normal. En este
+caso, sus. malas tiradas los sitúan en la cola, detrás incluso de la primera naga,
+. Entonces los aventureros actúan, hallándose en situación de reaccio-
+[nar tanto ante los desprevenidos orcos. como ante los nuevos refuerzos de
+¿nagas. Después le toca a la primera naga seguida por los orcos (quienes
+¡probablemente huyan de esta lucha que claramente no tiene nada que
+ver con ellos). Esta misma secuencia es la que se usará en los asaltos del
+combate subsiguientes,
+VARIANTE: GOLPEAR LA COBERTURA EN VEZ
+DE A UN OBJETIVO NO ACERTADO
+En el combate a distancia contra un objetivo que tenga cobertura, puede ser
+importante saber si donde dió un ataque que falle su objetivo pretendido fue
+en la cobertura. Primero, determina si la tirada de ataque hubiera golpeado
+al objetivo protegido sin la cobertura.
+Si la tirada de ataque se halla en un intervalo tan bajo como para fallar
+al objetivo sin cobertura pero lo bastante alto como para golpear al objetivo
+si no la hubiera tenido, el objeto usado como cobertura ha sido golpeado.
+Si una criatura está proporcionando cobertura a otro personaje y la tirada
+CÓMO HACER QUE LAS COSAS SE SUCEDAN
+La iniciativa marca la línea a seguir de quién va después de quién,.Es la
+herramienta que usa el juego para hacer que las cosas tengan un desarro
+¿o, pero en última instancia eres tú quien debe asegurarse de que est
+¿ocurra Insta a los jugadores a que tengan preparadas sus acciones para.
+¿cuando les llegue su turno. Los jugadores se divierten mucho menos si
+¡tienen que esperar sentados a que alguien decida lo que va a hacer.
+Algunos jugadores ingeniosos aprenderán trucos que te ayudarán a.
+acelerar las cosas. Cuando atacan, lanzan el dado para atacar y el de da-
+_¡ñoa la vez, así, si tienen éxito, te pueden decir inmediatamente el dañ
+[Si saben que su siguiente acción requerirá una tirada, .tirarán por adelantado y cuando les preguntes te dirán inmediatamente lo sucedido,
+(“Ataco con mi hacha de combate y doy a una CA de 14, Si es suficiente.
+hago 9 puntos de daño”). A algunos DMs les gusta controlar todas las ti:
+radas de los jugadores, por eso serás tú quien determine si permites ti-|
+rar por adelantado. HS E
+| Una cosa muy útil que el DM puede hacer es anotar la secuencia de
+iniciativas una vez que queda determinada para un encuentro específi-,
+o. Si colocas la lista donde todos puedan verla, todos los jugadores ye:
+Irán cuándo es el turno de su personaje y (esperemos) así estarán listos.
+¡para actuar en su turno, No coloques alos PNJs en la lista de iniciati-,
+vas, por lo menos hasta que hayan realizado una acción como mínimo,
+Los jugadores no deberían saber quién va a actuar antes que el enemigo, puesto que es demasiado fácil ponerse a hacer planes mientras el,
+enemigo actúa.. " A
+Actividades simultaneas a A
+_¡Cuando desarrollas una escena de combate o alguna otra actividad en la
+¿que se mida el tiempo en asaltos, puede ser importante recordar que todas las acciones de los PJs y. PNJs ocurren simultáneamente. Por ejemplo,
+en un asalto de 6 segundos, Mialee podría estar intentando lanzar un con:,
+juro mientras Lidda se mueve para efectuar un ataque furtivo.
+Sin embargo, cuando los asistentes a la partida se encuentran e
+asalto de combate, cada individuo actúa por turno de acuerdo con el valor.
+de iniciativa de su personaje. Obviamente, esto es necesario, ya que si ca,
+da individuo usara su turno al mismo tiempo, daría como resultado una
+confusión generalizada. No obstante, este orden secuencial de juego puede a veces conducir a situaciones en las que le suceda algo interesante al
+¡personaje al final de su turno justo antes de que otros personajes hayan
+actuado en el mismo asalto, __.— z
+Por ejemplo, supón que Tordek se adelanta al grupo unos 15' por un
+corredor. Luego dobla una esquina y se adelanta otros 10' en una bifurcación y acciona una trampa al final de su asalto. Para mantener las apariencias de las actividades simultáneas, estás.en tu derecho de hacer que
+Tordek no dispare la trampa hasta el final del asalto. Después de todo, le
+ha llevado su tiempo llegar al final del pasadizo, y en una situación de
+tiempo real los otros personajes que aún tuvieran que actuar en el asalto
+llevarían a cabo sus acciones simultáneamente.
+ACCIONES DE COMBATE
+Un troll montado sobre un gusano púrpura y armado con una lanza,
+larga puede alcanzar oponentes a 4 casillas de distancia. Rodeado de
+enemigos, puede dirigir los ataques de su montura hacia un solo enede ataque excede la CA de dicha criatura, sufre el daño que ¡ba dirigido al
+objetivo.
+Si la criatura tiene un bonificador de Destreza a la CA o un bonificador de
+esquiva, y este bonificador consigue que no golpeen a la criatura, entonces
+quien sufre el impacto es el objetivo original. La criatura que le cubría se ha
+apartado y en definitiva no ha proporcionado cobertura. Esta criatura puede
+decidir no aplicar su bonificador de Destreza a la CA ni su bonificador de
+esquiva, si su intención es tratar de sufrir el daño para impedir que golpeen
+al personaje cubierto.

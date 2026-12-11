@@ -1,0 +1,93 @@
+Níctero
+Humanoide monstruoso Pequeño
+Dado de golpe: 3d8 (13 pg)
+Iniciativa: +2
+Velocidad: 20' (4 casillas), Vl 40” (buena)
+CA: 16 (Destreza +2, armadura natural +3,
+tamaño +1), toque 13, desprevenido 14
+Ataque base/Presa: +3/2
+Ataque: mordisco +6 c/c (1d4-1)
+Ataque completo: mordisco +6 c/c (1d4-1)
+Frente/Alcance: 5/5
+Ataques especiales: grito de caza
+Cualidades especiales: sentido ciego 60' visión en la oscuridad
+vulnerabilidad al sonido
+Tiros de salvación: Fort +1, Ref +5, Vol +4
+Características: Fue 9, Des 15, Con 11,
+Habilidades: Avistar +13, Escuchar +13
+Dotes: Alerta, Sutileza con un arma
+Entorno: bosques templados
+Organización: solitario, pareja, grupo (3-5, caverna
+(10-30 más 25% de no combatientes
+Valor de desafío: 2
+Tesoro: estándar
+Alineamiento: normalmente neutral
+Avance: 4-6 DG (Pequeño); 7-12 DG (Mediano)
+Ajuste de nivel: +2
+10/5' Atq. completo +5 c/c (1d8+4, mordisco); CE sentido ciego
+40, vínculo, compartir conjuros; Al N; TS Fort +7, Ref +10, Vol +6;
+Habilidades y dotes: Avistar +8*, Escuchar +12*, Esconderse +4,
+Moverse sigilosamente +11; Alerta, Sigiloso.
+Sentido ciego(Ex): un murciélago terrible utiliza la ecolocalización para
+descubrir a las criaturas a menos de 60. Los oponentes siguen teniendo
+ocultación total contra el níctero a menos que este pueda verles.
+Vínculo (Ex): este druida níctero puede controlar a su compañero animal como acción gratuita. El níctero tiene un bonificador +4 de circunstancia en todas las pruebas de empatía salvaje
+y Trato con animales realizadas en relación con este compañero
+animal murciélago terrible.
+Compartir conjuros (Ex): cualquier conjuro que este druida níctero lance sobre sí mismo también afecta a su compañero animal,
+si éste se encuentra a 5” o menos del níctero en el momento de
+lanzar el conjuro. El druida níctero puede lanzar un conjuro con
+un objetivo de “tú” sobre su compañero animal (como si fuese un
+conjuro con alcance de toque) en lugar de sobre sí mismo.
+Habilidades: los murciélagos terribles tienen un bonificador
+racial +4 a las pruebas de Avistar y Escuchar. Estos bonificadores
+se pierden si se anula su sentido ciego.
+LOS NÍCTEROS COMO PERSONAJES
+Los nícteros poseen los siguientes rasgos raciales.
+Níctero Defensor de la caverna, Drd 5* nivel
+Humanoide monstruoso Pequeño
+15' con armadura de cuero (3 casillas), V1 30' (buena)
+20 (Destreza +1, tamaño +1, armadura natural +3,
+armadura de cuero +3, escudo grande de madera de gran
+calidad +2), toque 12, desprevenido 19
+honda +1 +9 a distancia (1d3+1)
+conjuros, grito de caza
+60, Compañero animal, empatia salvaje +5 (+1 con bestias
+mágicas), forma salvaje 1/día, pisada sin rastro, resistir
+la atracción de la naturaleza, sentido ciego 60', sentido de
+la naturaleza, visión en la oscuridad 60', vulnerabilidad al
+sonido, zancada forestal
+Avistar +16, Concentración +7, Escuchar +16, Saber
+(naturaleza) +9, Supervivencia +16 (+18 en entornos
+naturales de la superficie)
+Alerta, Iniciativa mejorada (cimitarra), Sutileza con un arma
+bosques templados
+solitario o con un murciélago terrible
+estándar
+normalmente neutral
+según clase de personaje
+— Destreza +4, Fuerza -2, Sabiduría +2, Carisma 2.
+— Tamaño Pequeño. Bonificador +1 a la CA, bonificador +1 al
+ataque, bonificador +4 a las pruebas de Esconderse, penalización
+—4 a las pruebas de presa, sus límites de transportar y levantar son
+3/4 respecto a los personajes Medianos.
+— La velocidad táctica terrestre de un níctero son 20'. Tiene
+una velocidad de vuelo de 40' con una maniobrabilidad buena.
+— Sentido ciego: un níctero utiliza la ecolocalización para
+descubrir a las criaturas a menos de 60'. Los oponentes siguen
+teniendo ocultación total contra el níctero a menos que este pueda
+verles.
+— Visión en la oscuridad 60".
+—- Dados de golpe raciales: un níctero comienza con tres niveles
+de humanoide monstruoso, los cuales le proporcionan 3d8 DG, un
+ataque base +3 y una salvación base de Fort +1, Ref +3 y Vol +3.
+— Habilidades raciales: los niveles de humanoide monstruoso
+de un níctero le conceden unos puntos de habilidades igual a 6
+x(2 + modificador de Int, mínimo 1). Sus habilidades cláseas son
+Avistar, Artesanía, Escuchar y Supervivencia.
+— Dotes raciales. Los niveles de humanoide monstruoso de
+un níctero le conceden 2 dotes.
+— Idiomas automáticos: níctero. Idiomas adicionales: común,
+dracónico, enano, gigante, trasgo, orco.
+— Clase predilecta: druida.
+— Ajuste de nivel +2.

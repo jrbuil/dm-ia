@@ -1,0 +1,97 @@
+Habilidades de clase
+Las habilidades de clase del duelista (y la característica clave de cada una)
+son: Averiguar intenciones (Sab), Avistar (Sab), Engañar (Car), Equilibrio
+(Des), Escapismo (Des), Escuchar (Sab), Interpretar (Car), Piruetas (Des)
+y Saltar (Fue). Consulta el capítulo 4 del Manual del jugador para las descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 4 + modificador de Int.
+Rasgos de clase
+¿Estos son los ras-
+¡gos de la clase de presti-
+¡gio duelista,
+Competencias con armas y armaduras: el duelista es competente con todas
+las armas sencillas y marciales, pero con ningún tipo de armadura o escudo. /
+Defensa astuta (Ex): cuando no lleva armadura ni
+escudo, el duelista añade 1 punto de su bonificador de
+¡Inteligencia (si lo tiene) por cada nivel en esta clase de
+¡prestigio, para modificar su CA mientras esgrima un Duelista
+arma cuerpo a cuerpo. Por ejemplo, un duelista de 2?
+nivel con una puntuación de Inteligencia de 16 (bonificador de +3) puede añadir +2 a su CA. Si está desprevenido o pierde el bonificador de Destreza por algún
+otro motivo, también perderá este modificador.
+Reacción mejorada (Ex): en nivel 2;, un duelista
+¡adquiere un bonificador de +2 en sus pruebas de
+¡iniciativa y, en 8” nivel, se eleva hasta +4. Este bonificador se apila
+con los beneficios que proporciona la dote Iniciativa mejorada.
+Movilidad mejorada (Ex): cuando no lleve armadura ni es-
+¡té usando escudo, un duelista obtiene un bonificador adicional
+¡de +4 en su CA contra ataques de oportunidad que provoque al
+¡salir de una casilla amenazada.
+Gracia (Ex): en 4* nivel, un duelista añade un bonificador
+¡de capacidad adicional de +2 a todos sus TS de Reflejos. El
+personaje solamente podrá beneficiarse de esta aptitud cuando
+no lleye armadura ni esté usando un escudo.
+Impacto preciso (Ex): en 5.* nivel, un duelista adquiere la aptitud
+deimpactar con precisión con un arma ligera o perforante auna mano, aplicando una cantidad adicional de 1d6 a su tirada normal de ¿$
+daño. Cuando ejecute un impacto preciso, el duelista no puede
+atacar con un arma que empuñe con su otra mano ni emplear
+escudo, El impacto preciso del duelista sólo funciona contra seres vivos con anatomías discernibles. Cualquier criatura inmune
+alos golpes críticos (incluyendo muertos vivientes, constructos, cienos, plantas y criaturas incorporales) es inmune a los impactos precisos, y cualquier objeto o aptitud que proteja a una criatura contra los golpes críticos (como una H
+armadura fortificante) también protege a una criatura frente a éstos, En 10. ni-
+¡vel, el daño adicional de un impacto preciso se eleya hasta +2d6.
+| Carga acrobática (Ex): en 6: nivel, el duelista se vuelve capaz de car-
+¡garen circunstancias que resultarían imposibles para cualquier otro. Puede cargar a través de terreno difícil que suele frenar el moyimiento, siendo capaz de bajar a la carrera unas escaleras muy inclinadas, saltar desde
+TABLA 6-70; EL DUELISTA
+Ataque Salv. Salv. Salv.
+Nivel base Fort Ref Vol Especial
+ye +1 +0 +2 +0 Defensa astuta
+Ms +3 +1 +3 +1 Movilidad mejorada
+un balcón o ejecutar una pirueta por encima de unas mesas para llegar
+hasta el objetivo de su carga. Dependiendo de la situación, puede que aún |
+se vea obligado a realizar las pruebas necesarias (especialmente de Piruetas o Saltar) para atravesar el terreno con éxito.
+Parada elaborada (Ex): a partir de 7* nivel, si el personaje opta por luchar a la defensiva o utiliza la acción de defensa total en combate cuerpo
+a ceras conseguirá un bonificador de esquiva adicional de +1 en su CA
+por cada nivel de duelista que posea.
+Desviar flechas: en 9. nivel, un duelista adquiere la,
+dote Desviar flechas (consulta el Manual del jugador)
+cuando esté utilizando un arma ligera o perforante a
+una mano.
+ENANO DEFENSOR
+El enano defensor es el campeón declarado de una
+causa enana, un enano aristócrata, una deidad enana o de las costumbres de esta raza, Tal y como
+puede sugerir su nombre, este personaje es un luchador de gran habilidad, versado en las artes defensivas. Una línea de enanos defensores ofrece, con
+mucho, una protección más eficaz que un muro de
+piedra de 10' de grosor (y. mucho más peligrosa).
+Casi todos los miembros de esta clase son guerreros,
+E” paladines, exploradores o. clérigos, aunque ex bárbaros,
+hechiceros, magos y druidas pueden, sin duda, beneficiarse de todas las aptitudes defensivas que otorga. Los
+pícaros, bardos y monjes tienden a depender demasiado |
+de su movilidad como para aprovechar al máximo las ap-;
+titudes de un enano defensor.
+Los PNJs enanos defensores suelen ser soldados de ,
+ciudades enanas, donde integran sus propias unidades,
+separados de los combatientes normales y los guerreros. |
+En ocasiones, es posible encontrarse con un enano defensor que viaja en solitario para cumplir una misión pero, es tan fuerte su mutismo, que resulta difícil descubrir algún detalle sobre ella.
+Dado de golpe: d12.
+Prerrequisitos
+Para convertirse en. enano defensor, un personaje
+ha de reunir las siguientes características:
+ES Raza: enano.
+Alineamiento: cualquiera legal.
+Ataque base: +7.
+Dotes: Aguante, Dureza, Esquiva.
+abilidades de clase
+Las habilidades de clase del enano defensor (y la característica clave de
+cada una) son: Artesanía (Int), Averiguar intenciones (Sab), Avistar (Sab)
+y Escuchar (Sab). Consulta el capítulo 4 del Manual del jugador para las
+descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 2 + modificador de Int.
+asgos de clase
+Estos son los rasgos de la clase de prestigio enano defensor.
+Bonificador en la CA (Ex): el defensor enano obtiene un bonificador
+de esquiva en la CA que comienza siendo de +1 y va mejorando a medida
+que el personaje atesora niveles, hasta llegar a +4, en 10' nivel,
+Competencia con armas y armaduras: un enano defensor es competente con todas las armas sencillas y marciales, todos los tipos de armaduras y todos los escudos.
+Posición defensiva: cuando lo necesita, un enano defensor puede
+convertirse en un firme bastión de protección. En esta posición defensiya, el enano defensor adquiere una fuerza y resistencia extraordinarias,
+pero.no puede moverse de la posición que está defendiendo. Gana +2 en
+Fuerza, +4 en Constitución, un bonificador de resistencia de +2 en todas
+las salvaciones y un bonificador de esquiva de +4 en la CA.

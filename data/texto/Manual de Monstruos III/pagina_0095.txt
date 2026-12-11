@@ -1,0 +1,96 @@
+Glaistig
+Fata Mediana
+Iniciativa: +1
+Velocidad: 30' (6 casillas), Nd 50'
+CA: 15 (Destreza +1, natural +4), toque 11,
+desprevenido 14
+Ataque base/Presa: +3/+4
+Ataque: mordisco +4 c/c (1d6+1); o daga +4 c/c
+Ataque completo: mordisco +4 c/c (1d6+1) y daga 41 c/c
+Frente/Alcance: 5/5
+Ataques especiales: aptitudes sortílegas, absorción de sangr
+canción seductora
+Cualidades especiales: RD 5/hierro frío, RE 10 (£río y fuego),
+respiración acuática, simbiosis acuática,
+visión en la penumbra
+Tiros de salvación: Fort +4, Ref +6, Vol +9
+Características: Fue 12, Des 13, Con 14,
+Habilidades: Averiguar intenciones +11, Avistar +8,
+Diplomacia +12, Disfrazarse +12 (+14 act
+Engañar +14, Escapismo +7, Esconderse
+Escuchar +9, Intimidar +12, Moverse
+sigilosamente +7, Nadar +18, Saber
+(naturaleza) +5, Uso de cuerdas +1
+(+3 con ataduras)
+Dotes: Alerta, Soltura con una habilidad
+(canción seductora), Voluntad de hierro
+Entorno: bosques templados
+Organización: solitario
+Valor de desafío: 6 8
+Tesoro: estándar
+Alineamiento: siempre caótico neutral
+Avance: según clase de personaje
+Ajuste de nivel: +4
+lejos, debe aguantar su respiración o empezar inmediatamente a
+ahogarse (consulta Ahogarse, en la Guía del Dungeon Master). Una
+vez que una glaistig se ha movido más allá de las fronteras de su
+conexión, no puede volver a respirar normalmente hasta que se (
+haya sumergido en el agua.
+Habilidades: las glaistig poseen un bonificador racial +4 a
+las pruebas de Engañar y Averiguar intenciones. Una elaistig
+tiene un bonificador racial +8 a cualquier prueba de Nadar para
+realizar cualquier acción especial o evitar un peligro. Siempre
+puede elegir 10 en una prueba de Nadar incluso si está distraída
+o amenazaba. Puede usar la acción de correr mientras nada,
+siempre que lo haga en línea recta.
+GLAISTIG DOBLEGAMENTES
+Muchas glaistig, debido su inclinación natural hacia la magia
+y los encantamientos de todo tipo, se convierten en hechiceras |
+especializadas en la magia de doblegar mentes. Utilizan estas
+habilidades para aumentar sus posibilidades de seducir a las
+presas y conducirlas a sus moradas acuáticas.
+La hechicera glaistig descrita aquí tiene las siguientes puntuaciones de característica antes de los ajustes raciales y antes
+Glaistig doblegamentes, Her 5" nivel
+Fata Mediana
+21 (Destreza +3, natural +4, +2 brazaletes de armadura,
++2 anillo de protección), toque 15, desprevenido 18
+daga de ponzoña +6 c/c (1d4+1/19-20 y veneno)
+daga de ponzoña +6 c/c (1d4+1/19-20 y veneno)
+y mordisco +0 c/c 1 (d6)
+> aptitudes sortílegas, absorción de sangre, canción
+seductora, conjuros
+RD 5/hierro frío, RE 10 (frío y fuego), respiración
+acuática, simbiosis acuática, visión en la penumbra
+Averiguar intenciones +13, Avistar +9, Concentración
+uar), +13, Diplomacia +15, Disfrazarse +14 (+16 actuar),
++3, Engañar +17, Escapismo +10, Esconderse +6,
+Escuchar +10, Intimidar +16, Moverse
+sigilosamente +9, Nadar +17, Saber (naturaleza) +5,
+Uso de cuerdas +3 (+5con ataduras)
+Alerta, Soltura con una habilidad (canción seductora),
+Soltura con una escuela de magia (encantamiento),
+Voluntad de hierro
+bosques templados
+solitario
+estándar más daga de ponzoña, brazales de armadura +2 y
+anillo de protección +2
+siempre caótico neutral
+según clase de personaje
+de los incrementos a la puntuación de característica por DG:
+ombate
+La CD de la salvación para la canción seductora de una elaistig
+doblegamentes (CD 22) y sus actitudes sortílegas (hipnotismo
+CD 18, sugestión CD 20) están ajustadas por su puntuación alta
+en Carisma.
+Conjuros de hechicero conocidos habitualmente: (6/8/6): O: atontar*
+(CD 18), detectar magia, prestidigitación, resistencia, sonido fantasma
+(CD 17), toque de fatiga (+5 toque cuerpo a cuerpo; CD 17); 1:
+armadura de mago, disfrazarse, hechizar persona* (CD 19), proyectil
+mágico; 2”: atontar monstruo* (CD 20), toque de idiotez (+5 toque
+cuerpo a cuerpo; CD 19).
+AS GLAISTIG EN EBERRON
+Las glaistig se encuentran por todo Khorvaire. Merodean por losríos,
+lagos y las corrientes entre los bosques de la Marca sombría, Droaam,
+Breland y los baluartes de Mror (especialmente cerca del lago Espejo),
+y Valenar. Los elfos guerreros de Valenara menudo cazan alas elaistig
+por deporte, llevándose sus pezuñas como trofeos.

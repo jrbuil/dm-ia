@@ -1,0 +1,90 @@
+Salto sombrío (Sb): en 4 nivel, un danzarín sombrío gana la aptitud de
+desplazarse entre las sombras como si se tratara de un conjuro de puerta dimensional. La limitación reside en que el desplazamiento mágico debe empezar y finalizar en una zona sombría. Un danzarín puede saltar de esta manera
+20' al día, aunque podría realizar un único salto de 20', o dos de 10'. Cada 2 niveles por encima del 4;, la distancia que un danzarín puede saltar se duplica
+(40' en 62, 80' en 8? y 160' en 10;). Esta cantidad puede repartirse entre varios |
+¡saltos, pero cada uno, independientemente de lo pequeño que sea, contará co-
+[mo un tramo de 10”. Un danzarín sombrío de 6; nivel que salte 32, no podrá .
+¡saltar más hasta el día siguiente. ,
+Rodar a la defensiva (ex): a partir de 5: nivel, un danzarín sombrío puede
+|rodar para seguir la trayectoria de un golpe mortal y que éste le inflija, así, menos
+.daño. Una vezal día, cuando los puntos de golpe del danzarín sombrío puedan
+quedar reducidos a O o menos en combate (a causa un arma u otro tipo de golpe,
+no por un conjuro ni por una aptitud especial), el personaje podrá intentar rodar
+para sufrir menos daño. Realizará un TS de Reflejos(CD =daño sufrido) y, en ca-
+«so detener éxito, sólo sufrirá la mitad del daño del golpe. Para poder rodara la de-
+¡fensiva, el danzarín sombrío tiene que ser consciente del ataque y debe ser capaz |
+[bonificador de Destreza en la CA, no podrá rodar a la defensiva. a
+Esquiva asombrosa mejorada (ex): en 5.* nivel, un danzarín som-.
+brío ya no puede ser atacado por los flancos, puesto que es capaz de enfrentarse a enemigos que le rodeen con tanta facilidad
+como a un único atacante. Esta defensa imposibilita ”
+la aptitud de los pícaros para utilizar ataques por el
+¡flanco para atacar furtivamente
+al danzarín. La excepción a esta
+defensa es que un pícaro de, como mínimo,
+cuatro niveles más que el danzarín, podrá flanquearle (y, por lo tanto,
+atacarle furtivamente).
+Si un personaje gana esquiva
+asombrosa (consulta con anterioridad) por pertenecer a una segunda clase (como en el caso de un
+bárbaro/pícaro), ganará automáticamente esquiva asombrosa mejorada, y los niveles de ambas clases
+se apilarán a la hora de determinar el nivel
+¿mínimo que necesitará un pícaro para flan-
+|quear al personaje.
+¡ Mente  escurridiza
+¡(ex): esta aptitud, que
+se obtiene en 7. nivel, representa la
+capacidad de un
+danzarín sombrío para librarse de los efectos mágicos
+que puedan controlarlo u obligarle a obrar de una forma concreta. Cuando un danzarín sombrío se vea afectado por un encantamiento y falle su
+TS, podrá intentar repetirlo de nuevo un asalto después. Sólo se dispone
+¿de esta única oportunidad adicional. Si también la falla, los efectos de
+¡conjuro tendrán lugar de la forma habitual.
+| Evasión mejorada (ex): esta aptitud, que se obtiene en 10'nivel, funciona
+pa que la evasión ies con anterioridad). Un danzarín sombrío no su-
+Tale insalvaciones de peros para reducir el daño a la mitad (arma de aliento, bo.
+la de fuego, etc.). Es más, sólo recibirá la mitad del daño incluso fallando el TS,
+ya que sus reflejos le permiten apartarse del peligro con una rapidez inusitada.
+DISCÍPULO DEL DRAGÓN
+Se sabe que ciertos dragones pueden adoptar forma humanoide e incluso te- |
+ner amantes humanoides. A veces nace un hijo de esta unión, y cada hijo de |
+ese hijo durante miles de generaciones posee un poco de sangre de dragón, |
+aunque sea muy poco. A menudo, poco surge de ello, aunque los hechiceros
+| poderosos a veces atribuyen sus poderes a una herencia dracónica. Para algu-
+¿nos, sin embargo, la sangre de dragón ejerce una atracción irresistible. Estos
+personajes se convierten en discípulos del dragón, que utilizan sus poderes
+mágicos como catalizador para encender su sangre de dragón, dándose cuen- |
+¿ta de todo su potencial. !
+Los discípulos del dragón prefieren una vida de exploración a una existencia |
+enclaustrada. La mayoría son bárbaros, guerreros o exploradores que han mostrado un interés superficial por las clases de hechicero o bardo. En ocasiones,
+un lanzador de conjuros auténtico emprende esta senda para alcanzar el objeti- ,
+vo de averiguar más sobre su herencia dracónica, aunque sea a expensas de
+gran parte de sus estudios arcanos. No es corriente que los clérigos y druidas es-
+¡cojan convertirse en discípulos del dragón. Muchos de ellos, ya adeptos de la
+[magia, van en busca de aventuras, sobre todo si eso promueve su objetivo de
+¡descubrir más acerca de su herencia. Todos los discípulos del dragón se sienten
+Latraídos por zonas donde se sabe que habitan dragones.
+Dado de golpe: d12.
+Discípulo del dragón
+Prerrequisitos
+Para convertirse en discípulo
+del dragón, un personaje ha de reunir las siguientes características:
+Raza: cualquiera no dracónica (no puede ser ya semidragón).
+Habilidades: Saber (arcano) 8 rangos.
+Idiomas: dracónico.
+Conjuros: aptitud para lanzar conjuros arcanos sin
+preparación.
+Especial: el jugador elige una variedad de dragón cuando adopta el primer nivel de esta clase de prestigio, con la
+aprobación del DM.
+Habilidades de clase
+Las habilidades de clase del
+discípulo del dragón (y la característica clave de cada una) son: Artesanía (Int), Buscar (Int), Concentración (Con), Conocimiento de conjuros (Int),
+Diplomacia (Car), Escapismo (Des), Escuchar (Sab), Hablar un
+idioma (ninguna), Oficio (Sab), Reunir información (Car) y Saber (todos,
+escogidos individualmente) (Int). Consulta el capítulo 4 del Manual del |
+jugador para las descripciones de las habilidades.
+Puntos de habilidad en cada nivel: 2 + modificador de Int.
+Rasgos de clase
+Estos son los rasgos de la clase de prestigio discípulo del dragón.
+Competencia con armas y armaduras: los discípulos del dragón no
+adquieren ninguna competencia con armas ni armaduras.
+Conjuros adicionales: los discípulos del dragón consiguen conjuros
+adicionales a medida que obtienen niveles en esta clase de prestigio, igual

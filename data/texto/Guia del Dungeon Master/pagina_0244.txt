@@ -1,0 +1,103 @@
+33-36  Estasis temporal 3.500 po 88-90 Protección contra
+37-39  Evocación sombría mayor 3.000 po los conjuros
+40-42  Exigencia 3.600 po 91-93 Puño cerrado de Bigby
+43-45 Explosión solar 3.000 po 94-96 Rayo polar
+46-49  Hechizar monstruo en grupo 3.000 po 97 Símbolo de locura
+50-52 Horrible marchitamiento 3.000 po 98 Símbolo de muerte
+53-55 Instante de presciencia 3.000 po 99-100  Simpatía
+56-58. Laberinto 3.000 po 1 Se supone una criatura de 10 DG o m
+62-64  Ligadura de los planos 3.000 po; ¡Conjuros arcanos de nivel 9
+| mayor L :_d% Conjuro Precio de
+65-67 Mente en blanco 3,000 po! | 01-06 Cambiar de forma
+71-73 Nube incendiaria 3.000 po 11-13. Círculo de teletransporte
+74-76 Ojos fisgones mayor 3.000 po 14-17 Consumir energía
+77-79 Palabra de poder aturdidor 3.000 po 18-21 Convocar monstruo 1X
+82-84 Pauta centelleante 3.000 po 23-26  Disyunción de Mordenkainen
+85-87  Polimorfar cualquier cosa 3.000 po 27-31 Dominar monstruo
+pergamino + 1) para lanzar el conjuro con éxito. Si falla, debe hacer una; un rollo de
+prueba de Sabiduría (CD 5) para evitar un percance (consulta 'Percances vez de ha
+con rollos de pergamino, un poco más adelante). Una tirada natural de 1 para conse
+con el dado siempre es un fallo, cualesquiera que sean los modificadores. te pergam
+Determinar el efecto: un conjuro activado con éxito desde un rollo de per- La part
+gamino funciona exactamente igual que un conjuro preparado y lanzado de pergan
+¡de la manera normal. Supón que el nivel de lanzador del conjuro del rollo Percance
+[de pergamino es siempre el nivel mínimo requerido para lanzar el conjuro ¿de pergam
+[por el personaje que inscribió el rollo de pergamino (normalmente el do- ¡tipo de pe
+¡ble del nivel del conjuro menos 1), a menos que el lanzador deseara especí- con las cir
+Ificamente otra cosa. Por ejemplo, un clérigo de nivel 10 podría querer crear siguientes
+TABLA 7-25: ROLLOS DE PERGAMINO 32-34 Detectar el bien/el caos/
+(CONJUROS DIVINOS) 0 | el mal/la ley
+Conjuros divinos de nivel O E 11-35-36 Detectar muertos vivientes
+d% Conjuro Precio de mercado |. 1 37-38  Detectartrampas y fosos
+01-07 Conocer la dirección 12 po5 pp! ¿39-40 Enmarañar
+08-14 Crear agua 12 po.5.pp: | 41-42. Esconderse de los animales
+15-21  Curar heridas menores 12 po5 pp 43-44 Esconderse.de los. muertos viviel
+22-29 Detectar.magia 12 po.5.pp 45-46 Escudo de entropía
+30-36 Detectar veneno 12 po 5 pp 47-48 Escudo de.la fe.
+1 37:43. Infligir heridas.menores ——12 po.5.pp 49-50  Fatalidad
+, 44:50 Leer magia 12 po5 pp 51-52 Favor divino.
+66-72 Orientación divina 12 po 5. pp 57-58 Garrote
+73-79  Purificar comida y agua 12 po5pp 59-60 Hablar con los animales
+80-836  Remendar 12 po5 pp 61-62 Hechizar animal
+87-93 Resistencia 12 po 5 pp 63-64  Infligir heridas leves
+- 67-70 Niebla de obscurecimiento
+Conjuros divinos de nivel 1 pus 71-73 Orden imperiosa
+d%. Conjuro Precio. de mercado 74-77 Pasar sin dejar rastro
+po 01 Alarma 100 po 78-79 Perdición
+1 02-03 Arma mágica 25 po 80-81 Piedra mágica
+04-06  Bendecir 25 po 82-85 Protección contra el caos/
+07-09  Bendecir agua 50 po el mal/el bien/la ley
+10 Bendecir arma 100 po 86-87 Quitar miedo
+11-12. Buenas bayas 25. po! 88-89 Reloj de la muerte
+13-14 — Calmar animales 25 po 90-91 Salto
+15-16 ..Causarmiedo 25 po 92-93 Santuario
+17-18 Colmillo mágico 25 po 94-98  Soportarlos elementos
+19-20... Comprensión idiomática 25 po 99-100 Zancada prodigiosa
+21-22 Convocar aliado natural | 25 po
+23-24 Convocar monstruo | 25 po Conjuros divinos de nivel 2
+25-29  Curar heridas leves 25 po . d%. Conjuro Precio d
+30-31... Detectar animales o plantas 25 po. 15501 Ablandar tierra y piedra
+3.000 po 41-44 Inmovilizar monstruo en grupo 3.825 po
+4.500 po 58-61 Mano aplastante de Bigby 3.825 po
+lenos 62-65... Némesis inexorable 3.825 po |
+66-70 Palabra de poder mortal 3.825 po |
+mercado 76-79  Presciencia 3.825 po
+3.825 po! Il Se supone que el coste del componente
+3.825 po material no supera las 10.000 po y que el coste
+3.825 po en PX no supera los 5.000 PX.
+> pergamino con un curar heridas críticas a nivel de lanzador 10 en
+erlo al mínimo necesario para. el conjuro (nivel de lanzador 7),..
+guirun mayor beneficio del conjuro del rollo de pergamino (esino sería, sin embargo, más costoso a la hora de inscribir).
+- escrita que pertenece al conjuro activado desaparece del rollo
+'s con rollos de pergamino: en un percance, el conjuro.sobre el rollo |
+ino produce un efecto contrario o dañino. El DM determina qué |
+rcance tiene lugar, sea eligiendo un efecto concreto que encaje,
+cunstancias del encuentro o aventura, o eligiéndolo de entre las.,
+posibilidades:
+25 po. |-02-03 Alineamiento indetectable 150 po
+04  Apacible descanso 150 po
+25.po 05-06. Arma espiritual 150 po
+25.po 09 Calentar metal 150 po
+25 po 10-11  Calmar emociones 150 po
+ttes.25. po 12 Campanas fúnebres 150 po
+25 po 17-18 Convocar aliado natural 11 150 po
+25.po.; 1_19-20 Convocar plaga (o enjambre) 150 po
+25 po 21-22 Convocar monstruo !l 150 po
+25 po 23-26  Curar heridas moderadas 150 po
+25 po 27-28 Deformar madera 150 po
+25. po 29-30 Encontrar trampas 150 po
+25 po 33-34 Esfera flamígera 150 po...
+50 po 35-37 Esplendor de águila 150 po
+25 po 40-41 Explosión de sonido 150 po
+25 po 42-43 Filo flamígero 150 po
+25 po 44 Forma arbórea 150 po
+25 po 48-50 Gracia felina 150 po
+51 Hablar con las plantas 150 po
+25 po 52  Helarmetal 150 po
+25 po 53-54  Infligir heridas moderadas 150 po
+25 po 55-56 — Inmovilizar animal 150 po
+25 po 57-59 ..Inmovilizar persona 150 po
+25 po 62-64  Lentificar veneno 150 po
+65 Mensajero animal 150 po
+66-67 Nube brumosa 150 po
+e mercado 68-69 Oscuridad 150 po

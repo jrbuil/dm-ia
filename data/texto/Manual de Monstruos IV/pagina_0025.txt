@@ -1,0 +1,93 @@
+! . para
+Asesino veliaguado fair
+rival
+gran
+CONOCIMIENTO SOBRE LOS ASESINOS ie
+VELIAGUADOS e.
+Los personajes con rangos en Saber (los Planos) pueden aprender al m:
+más cosas sobre los asesinos veliaguados. Cuando un personaje ARE
+realice una prueba con éxito descubrirá estos datos, incluyendo los a
+de las CD inferiores. ques
+tivos
+Saberr (los Planos) basta
+CD Resultado u otr
+15 Esta criatura compuesta por agua viva es, obviamente, líqui
+un elemental. Este resultado revelará todos sus rasgos físicc
+de elemental y el subtipo de agua. asesi
+25 Esta criatura es un asesino veliaguado, avatar de a los
+Olhydra, príncipe de los elementales de agua daño
+malignos. Su cuerpo acuoso puede ignorar los Us
+conjuros y ataques que causen daño físico. para
+30 Elataque más temible de un asesino veliaguado es su vez:a
+capacidad para envolver a sus rivales en su cuerpo temp
+líquido, para después castigarlos con intensas SUR
+corrientes internas.
+35  Unasesino veliaguado puede fluir a través de grietas aun
+minúsculas en materiales aparentemente sólidos. hos
+También puede rezumar a través de la tierra, moverse dS 08
+por huecos en los muros y esconderse dentro de pes
+objetos porosos.
+aliad
+realizar su ataque de golpetazo durante el asalto en el que
+esté envolviendo a un rival. Podrá envolver a tantas
+criaturas como quepan físicamente dentro de su
+espacio.
+Los rivales podrán realizar ataques de
+oportunidad contra el asesino, pero si lo hacen no
+tendrán derecho a un TS. Quienes no aprovechen
+el ataque de oportunidad podrán intentar un TS
+de Reflejos contra CD 30, quedando envueltos
+si fallan; si tienen éxito, se moverán a un lado o
+hacia atrás (a elección del asesino) para apartarse
+del camino del elemental. La CD del TS se basa
+en Fuerza.
+Las criaturas envueltas se consideran apresadas
+dentro del cuerpo del asesino y son vulnerables
+a su ataque de Agitar (consulta más atrás). Las
+criaturas envueltas que respiren aire corren el
+riesgo de asfixiarse (GDM, página 304).
+Uno con el agua (Ex): dado que el cuerpo de un
+asesino veliaguado es líquido, puede desaparecer
+por completo en el agua. Un asesino que esté
+inmerso en una masa de agua de al menos 15'
+de ancho, 15' de largo y 15' de profundidad será
+invisible. Y seguirá siéndolo mientras permanezca
+dentro del agua, incluso aunque ataque.
+Habilidades: un asesino veliaguado posee un +8
+racial a cualquier prueba de Nadar realizada para
+llevar a cabo una acción especial o escapar de algún
++ peligro. Siempre podrá elegir 10 en sus pruebas de
+Nadar, incluso aunque esté distraído o en peligro.
+Podrá emplear una acción de correr mientras nada,
+y siempre que sea en línea recta.
+Unasesino veliaguado es una criatura de agua viva, enviada
+or Olhydra, príncipe de los elementales de agua malignos,
+matar a los enemigos de su culto, Este asesino letal puede
+por las grietas más pequeñas para emboscar y engullir a sus
+>s, y su forma líquida le permite atacar a sus enemigos desde
+distancia.
+tegías y tácticas
+sesinos veliaguados son cazadores astutos que aprovechan
+ximo el terreno y sus aptitudes especiales para sorprender
+enemigos. Un asesino prefiere acechar desde el interior de
+juro, una estatua antigua u otro objeto voluminoso similar
+ueda contener toda su masa. Desde allí observará a sus obje-
+,atacándolos cuando menos se lo esperen. La criatura es lo
+nte lista como para centrarse en los lanzadores de conjuros
+os rivales que posean aptitudes peligrosas para ella. Su forma
+da la hace difícil de dañar, por lo que ignorará los ataques
+ss. Esta confianza a veces se convierte en temeridad: un
+no puede lanzarse contra el mago del grupo, despreciando
+guerreros de cuerpo a cuerpo hasta que le hayan causado
+s serios.
+asesino veliaguado puede viajar a través de un río o torrente
+infiltrarse en una ciudad o campamento enemigo. Una
+Ilí, confiará en la información de los espías o batidores del
+lo, o la magia de adivinación de los clérigos, para encontrar
+íctima. El asesino tratará de envolver a su objetivo y llevarlo
+lugar solitario donde rematar la faena. Lo normal es que
+lemente se limite a dejar que las criaturas más débiles se
+uen dentro de su cuerpo. Los objetivos más duros requiere
+as más coordinadas; por ejemplo, el asesino podría llevar a
+ctima hasta un río cercano, donde lo aguarda un grupo de
+os sajuaguines.

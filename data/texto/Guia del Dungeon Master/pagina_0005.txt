@@ -1,0 +1,104 @@
+ntroducción
+Esto es el juego de rol Duscrons $ Dracows, el juego que define el género y que ha servido como referente para los juegos de rol de fantasía
+durante más de 30 años. 4
+En concreto, esta es la Guía del Dungeon Master. Este libro contiene la ;
+¡información que necesita todo Dungeon Master (DM) para crear aventu-¿
+'ras, narrar la acción, llevar alos monstruos, y dirigir el juego DuncEoNs éX.;
+| Dracons. Este libro, el Manual del jugador y. el Manual de monstruos for- |
+¿man las reglas básicas del juego D$D.... ¿
+En el material que hay a continuación hemos resumido nuestros conocimientos sobre el juego DD. Tanto si necesitas saber cómo diseñar una
+aventura, una campaña, o todo un mundo de juego, el material de este li-
+¿bro puede serte de ayuda, y lo será.
+Eres miembro de un club muy selecto. En serio, no todo el mundo dis- y
+[pone de la creatividad y la dedicación para ser un DM. Hacer de Dunge-+
+¡on Master puede ser todo un desafío, pero desde luego no es un trabajo;
+rutinario. Eres el más afortunado del círculo de amigos con los que jue-.
+gas. La verdadera diversión está en tus manos. Mientras hojees las páginas del Manual de monstruos o mires las aventuras en las estanterías de las
+tiendas, tú decidirás a qué se enfrentarán los personajes de los jugadores
+a continuación. Tienes que construir un mundo entero, diseñar todos sus
+personajes e interpretar todos aquellos que no son jugados directamente
+¿por los jugadores.
+Es bueno ser el DM. _
+El DM define el juego y un buen DM hace una buena partida. Como
+¡controlas el ritmo de juego, el tipo de aventuras y los encuentros, el am-
+¡biente general del juego está en tus manos, Es divertido, pero también es
+luna gran responsabilidad. Si eres el tipo de persona a la que le gusta con-
+¿seguir que sus amigos se diviertan, crear cosas nuevas.o aparecer con idelas nuevas, en ese caso eres el candidato ideal para ser un DM,
+Sin embargo, una vez que tu grupo tenga un DM, eso no significa que
+el cargo no pueda ir cambiando. A muchos DMs les encanta jugar de vez
+en cuando, y muchos jugadores quieren probar de arbitrar de yez.en
+cuando, a ¿
+AA A
+¿POR QUE UNA REVISION?
+El nuevo juego Dunceons 8, Dracons debutó en el año 2000. En los tres años
+en los que el sistema de juego d20 fortaleció la industria de los juegos de rol,
+hemos recopilado toneladas de datos de cómo se estaba jugando.
+Consideramos que el D8¿D es un juego vivo que evoluciona constantemente
+mientras se juega. Usando la información recolectada, hemos reconstruido el
+juego desde los cimientos e incorporado todas las sugerencias que mejoraban el juego y este producto.
+Si ésta es tu primera experiencia con el DÉ¿D, te damos la bienvenida a un
+maravilloso mundo de aventuras e imaginación. Si has jugado con la versión
+anterior de este libro, ten por seguro que esta revisión es un testamento a
+nuestra dedicación a que el producto sea cada vez mejor y más innovador.
+Hemos actualizado las erratas, aclarado reglas, mejorado la presentación, y
+hemos hecho el juego mejor de lo que era. Esto es una actualización del
+sistema d20, no una edición nueva del juego. Esta revisión es compatible con
+los productos existentes, y con muy pocos ajustes pueden usarse con ella.
+¿Qué trae de nuevo la Guía del Dungeon Master revisada? Todo el libro ha sido
+pulido y refinado en respuesta a vuestras indicaciones y para reflejar cómo se está
+jugando en realidad el juego. Hemos revisado las tablas de encuentro y las reglas
+de creación de objetos mágicos. Hemos expandido las reglas de movimiento,
+aumentado el número de clases de prestigio, añadido decenas de objetos mágicos y aptitudes especiales de objetos mágicos, y te hemos proporcionado un
+montón de herramientas que te ayudarán a mejorar la experiencia tridimensional.
+Echa un vistazo, juega con él. Creemos que te va a gustar cómo ha
+quedado todo.
+Nadie espera que te leas este libro de principio a fin; no es una novela.|.
+En vez de eso, hemos. organizado este libro en temas que puedas con-!
+¿sultar cuando los necesites, Además, al final hay un extenso glosario
+Lque sirve de referencia rápida para los temas que tienen que ver con el
+Basándonos en esas. ; partes del juego que tú controlas, encontrarás capítulos que se ocupan de cómo dirigir la partida, desarrollar el juego, es-+
+_¿cribir aventuras, construir una campaña, recompensar con experiencia, y;
+l encontrar o crear los objetos mágicos apropiados para rellenar tus dun- |
+geons. Consulta la tabla de contenidos y el índice para localizar el tema,
+específico que necesites en un momento determinado...
+JUGAR EN EL TABLERO DE COMBATE |
+El juego D8zD da por supuesto que usas miniaturas, y las reglas están es-
+¿Critas desde ese punto de vista. Este libro contiene un tablero de comba-
+|te y otras herramientas que te permitirán visualizar la acción. Ñ
+) —El póster que hay al final de este libro tiene un tablero de combate con ,.
+¡casillas de 1” pulgada por un lado, y una colección de habitaciones que
+pueden usarse para representar áreas de un dungeon por el otro,
+Las últimas 12 páginas de este libro (justo antes del índice) presentan ;
+numerosas ayudas visuales que puedes usar para crear y jugar encuentros /
+y aventuras sobre el tablero. —. A
+—Seis páginas de diagramas que muestran las casillas que están dén:|
+tro de áreas de distintos tamaños y formas, y representaciones gráficas de ,
+espacios y alcances para criaturas de distintos tamaños. _——— 4
+—Seis páginas de ilustraciones que representan distintas. catacterístiy.
+.cas de dungeons, a escala con respecto a casillas de 1”, que puedes fotoco- |
+piar, cortar y colocar en el tablero, para que los jugadores puedan ver lo ,
+que hay ante sus personajes y puedan abrirse paso por el dungeon.——4 ls
+El poder de crear mundos, controlar deidades y dragones, y liderar na-, |
+ciones enteras está en tus manos. Eres el director del juego, las reglas, el '
+escenario, la acción y, finalmente, la diversión. Esto es mucho poder. Úsa- .
+lo sabiamente, este libro te enseñará cómo hacerlo, ra
+EL PROPOSITO DE |
+LAS BARRAS LATERALES P
+Verás bloques de texto que se parecerán a éste muy a menudo a lo largo del p
+libro. La información de estas barras laterales no forma parte de las reglas en
+sí, pero te resultará útil e interesante por sí misma. Sirve tanto para presentar
+variantes de reglas como para darte una idea “tras el telón” acerca de cómo
+se creó algún aspecto del juego DÉLD.
+Variante: para darte una idea de la manera en las que puedes alterar las
+reglas del DED para tu propia campaña, algunas barras laterales sugieren
+variantes que puedes adoptar o modificar para que encajen en tu partida.
+Las reglas básicas presentadas en este libro (es decir, todo lo que no se
+identifique como variante) se aplican a la campaña base del DÉLD. Si estás
+jugando algún evento de la RPGA Network, éste usará las reglas básicas de
+este libro. Establecer un conjunto de reglas estándar hace que sea posible una
+red de partidas a escala mundial.
+Tras el telón: algunas barras laterales proporcionan más explicaciones de
+por qué las reglas son como son; un vistazo “tras el telón” sobre cómo tomaron las decisiones los diseñadores acerca de las reglas. Si eres de ese tipo de
+DM al que le gusta juguetear con las reglas del DÉ.D, estas barras laterales te
+darán algunos consejos y te servirán de inspiración para personalizar la
+partida para ti y tus jugadores

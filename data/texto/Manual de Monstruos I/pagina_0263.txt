@@ -1,0 +1,120 @@
+alos ataques de mirada, los efectos visuales de ciertos conjuros (como los
+de ilusión) y demás formas de ataque que dependan de la vista.
+El yrzak que pierda el oído estará ciego, considerándose que todas sus
+víctimas disponen de ocultación total.
+Habilidades: los yrzak poseen un bonificador racial de +4 a las pruebas de Escuchar.
+OOOO YUAN- TI
+Los yuan-ti descienden de humanos cuya sangre estaba mezclada con la
+de las serpientes. Su maldad, astucia y crueldad son legendarias.
+Los yuan-ti maquinan constantemente para alcanzar sus objetivos. Son
+lo bastante calculadores y zalameros como para forjar alianzas con otras
+criaturas malignas en caso de resultar necesario, pero siempre anteponen
+sus propios intereses.
+Todos los yuan-ti poseen algún rasgo serpentino, y muchos tienen
+fragmentos corporales enteros que recuerdan a estos reptiles.
+Estas criaturas hablan su propio idioma, además de común, dracónico y
+abisal.
+COMBATE
+Los yuan-ti son genios y combaten como tales. Planean trampas complejas y utilizan soberbiamente el entorno durante la batalla, prefiriendo las
+emboscadas a la confrontación directa. También prefieren los ataques a
+distancia y los conjuros antes que el cuerpo a cuerpo.
+En un grupo heterogéneo, los menos importantes y poderosos atacan en
+primer lugar. Esto significa que los puracasta van antes que los híbridos, y éstos
+antes que las abominaciones. El líder del grupo puede ordenar que ciertos
+individuos avancen antes que otros si ello supusiera una mejor estrategia.
+Detectar veneno: todo yuan-ti posee la aptitud psiónica de detectar veneno
+como el conjuro lanzado por un lanzador de 6 nivel.
+Forma alternativa: todo yuan-ti puede adoptar la forma de una víbora de
+tamaño Menudo a Grande (consulta la ficha de las serpientes, en la página
+281) como aptitud psiónica. Esta aptitud es similar al conjuro polimorfar
+lanzado por un lanzador de 192 nivel, pero sólo permite formas de víbora
+y el yuan-ti no recupera puntos de golpe por cambiar de forma. La criatura
+pierde sus armas naturales (si las tiene) y obtiene las de la víbora cuyo
+tamaño asuma. Si el yuan-ti dispone de su propio mordisco venenoso,
+utilizará su veneno o el de víbora, el más potente de los dos.
+LA SOCIEDAD DE LOS YUAN-TI
+Los yuan-ti son devotos adoradores del mal y, además, tienen en alta
+estima a todos los reptiles. El centro de la vida yuan-ti es el templo,
+cuyos rituales siempre suelen implicar sacrificios de sangre. Tienden
+a vivir en ruinas viejas y aisladas, pero se sabe que han llegado a construir incluso bajo ciudades humanas. Siempre mantienen en secreto
+la ubicación de su ciudad o templo. Su arquitectura utiliza mucho el
+círculo, y las rampas y postes sustituyen a las escaleras.
+Las abominaciones gobiernan sobre los demás yuan-ti y son los
+líderes del templo, estando en lo más alto de la jerarquía el sumo
+sacerdote. Los puracasta se ocupan de todas las negociaciones con el
+exterior, fingiendo ser humanos en todo momento.
+La deidad principal de los yuan-ti es Merrshaulk, que instó y dirigió
+la formación de esta estirpe.
+YUAN-TT PURACASTA
+Humanoide monstruoso Mediano
+Dados de golpe: 4d8 (18 pg)
+Iniciativa: +5
+Velocidad: 30' (6 casillas)
+CA: 17 (+1 Des, +1natural, +3 cuero tachonado de gran calidad, +2
+escudo pesado de gran calidad), toque 11, desprevenido 16
+Ataque base/Presa: +4/+4
+Ataque: cimitarra de gran calidad +5 c/c (1d6/18-20) o arco largo de
+gran calidad +6 a distancia (1d8/x3)
+Ataque completo: cimitarra de gran calidad +5 c/c (1d6/18-20) o arco
+largo de gran calidad +6 a distancia (1d8/x3)
+Espacio/Alcance: 5/5 y
+Ataques especiales: aptitudes sortílegas j
+Cualidades especiales: detectar veneno, forma alternativa, RC 14, visión
+en la oscuridad hasta 60' |
+Salvaciones: Fort +1, Ref +5, Vol +4
+Características: Fue 11, Des 13, Con 11, Int 12, Sab 10, Car 12
+Habilidades: Avistar +4, Concentración +7, Disfrazarse +4*, Esconderse
++3, Escuchar +4, Saber (uno cualquiera) +5
+Dotes: Alerta*, Esquiva, Iniciativa mejorada, Lucha a ciegas*
+Entorno: bosques cálidos a
+Organización: solitario, pareja, banda (3-4), comitiva (2-13 puracasta, |
+2-5 híbridos y 2-4 abominaciones), o tribu (20-160 puracasta, 10-80
+híbridos y 10-40 abominaciones)
+Valor de desafío: 3 Y
+Tesoro: doble estándar )
+Alineamiento: caótico maligno (normalmente)
+Ayance: según clase de personaje
+Ajuste de nivel: +2
+Este ser se parece a un humano ágil y flexible, de caderas estrechas, con
+facciones afiladas y ojos que no parpadean. Sin embargo, un vistazo más de,
+cerca revelará una lengua bifurcada, colmillos puntiagudos y piel escamosa.
+en cuello y extremidades.
+Estos yuan-ti parecen humanos a simple vista, con solamente algunos
+rasgos serpentinos muy sutiles, /
+Un puracasta mide y pesa aproximadamente lo mismo que ny
+humano. +
+Combate 3
+Los puracasta son los menos inteligentes de los yuan-ti, aunque aún]
+y así se sienten orgullosos de ser más inteligentes que los boo
+Estas criaturas con frecuencia se disfrazan como humanos, A
+entre ellos como espías para sus amos, las abominaciones.
+Aptitudes sortílegas: 1 al día: causar miedo (CD 12), enmarañar (CD 2
+hechizar persona (CD 12), oscuridad, trance animal (CD 13). Estas aptitudes son
+como los conjuros lanzados por un lanzador de conjuros de 4" nivel. La CD
+de la salvación utiliza el bonificador de Carisma.
+Habilidades: *un puracasta posee un bonificador racial de +5 a las
+pruebas de Disfrazarse cuando suplanta a un humano.
+Los yuan-ti puracasta como personajes
+Los personajes yuan-ti puracasta poseen los rasgos raciales siguientes,
+— +2 Destreza, +2 Inteligencia, +2 Carisma.
+— Tamaño Mediano
+— La velocidad táctica terrestre de un yuan-ti puracasta es de 30.
+— Visión en la oscuridad hasta 60".
+— Dados de golpe raciales: un yuan-ti puracasta comienza con4
+niveles de humanoide monstruoso, lo que le proporciona 4d8 DG, un
+ataque base de +4, y unos bonificadores a los tiros de salvación base de
+— Habilidades raciales: los niveles de humanoide monstruoso
+de un yuan-ti puracasta le proporcionan una cantidad de puntos de
+habilidad igual a 7 x (2 + modificador de Int). Sus habilidades de clase
+(o cláseas) son: Avistar, Concentración, Disfrazarse, Esconderse, Escwchar y Saber (cualquiera). )
+— Dotes raciales: los niveles de humanoide monstruoso de un yuanti.
+puracasta le proporcionan 2 dotes. Estas criaturas obtienen Alertay.
+Lucha a ciegas como dotes adicionales. E
+— Bonificador de armadura natural de +1. A
+— Ataques especiales(ver más arriba): aptitudes sortílegas. 3
+— Cualidades especiales (ver más arriba): detectar veneno, forma alien, |
+tiva, resistencia a conjuros igual a 14 + niveles de clase. L
+— Idiomas automáticos: yuan-ti, común. Idiomas adicionales: abisal,. a
+dracónico.
+— Clase predilecta: explorador.
+— Ajuste de nivel: +2.

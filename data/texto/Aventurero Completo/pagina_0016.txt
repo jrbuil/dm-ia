@@ -1,0 +1,100 @@
+somático (la mayoría lo tienen). Un robaconjuros con más
+de una clase sigue incurriendo en el fallo de conjuro arcano
+habitual para los conjuros que reciba de sus otras clases,
+incluyendo aquellos robados a lanzadores arcanos (consulta
+la aptitud robar conjuro, a continuación).
+Ataque furtivo (Ex): un robaconjuros inflige 1d6 puntos
+de daño adicional cuando flanquea a un oponente o siempre
+que su objetivo no puede beneficiarse de su bonificador de
+Destreza. Este daño adicional se aplica a los ataques a distancia
+si el objetivo se encuentra a 30' o menos y aumenta a 2d6
+puntos en el 5"nivel, a 3d6 en el 95, a 4d6 en el 132ya Sdó en
+el 17. Consulta el rasgo de clase de pícaro, pág. 57 del Manual
+del jugador. Si un robaconjuros consigue un bonificador de
+ataque furtivo de otra fuente (como teniendo niveles de
+pícaro), los bonificadores al daño se apilan.
+Encontrar trampas (Ex): un robaconjuros puede utilizar
+la habilidad de Buscar para localizar trampas con una CD
+mayor de 20, y la de Inutilizar mecanismo para desactivar
+trampas o desarmar las que sean mágicas. Consulta el rasgo
+de clase de pícaro, pág. 57 del Manual del jugador.
+Robar conjuro (Sb): un robaconjuros puede extraer la
+energía de los conjuros de su enemigo y utilizarla él mismo.
+Cuando impacte a un oponente con un ataque furtivo puede
+renunciar a infligir 1d6 puntos de daño de éste y, en vez de
+ello, robar un conjuro o el potencial para lanzar uno conocido
+a su objetivo. Si éste es voluntario, un robaconjuros puede
+hacer esto con un toque como una acción estándar.
+El objetivo de un ataque de robar conjuro pierde un conjuro de nivel O ó 1? de su memoria si prepara los conjuros
+con antelación, o un espacio para conjuros de esos mismos
+niveles si es un lanzador espontáneo. Este último también
+pierde la capacidad de lanzar el conjuro robado durante 1
+minuto. Si el objetivo no tiene conjuros preparados (o no le
+quedan espacios para conjuros, si es un lanzador espontáneo),
+esta aptitud no tiene efecto. Un robaconjuros puede elegir
+qué conjuro robar; en caso contrario, el DM lo determina al
+azar. De intentar hurtar un conjuro que no está disponible,
+el robado (o el espacio de conjuro) se determina de manera
+aleatoria entre aquellos que lo estén.
+Por ejemplo, un robaconjuros de 1." nivel que utilice esta
+aptitud contra un hechicero de 1." nivel podría decidir robar
+proyectil mágico. Suponiendo que el hechicero lo conociese,
+un ataque de robar conjuros con éxito eliminaría un espacio
+para conjuros de nivel 1?y le impediría temporalmente lanzar
+proyectil mágico. Si el mismo robaconjuros sustrajese proyectil
+mágico de un mago que lo tuviese preparado, este último
+perdería un conjuro preparado de proyectil mágico (pero no
+otros que pudiera tener preparados).
+Después de tomar para sí un conjuro, un robaconjuros puede
+lanzarlo en un turno subsiguiente. Trata éste como si hubiese
+sido lanzado por el propietario original para determinar el
+nivel de lanzador, la CD de salvación, etc. Puede lanzar
+incluso si no tiene la puntuación mínima de característi
+normalmente requerida para lanzar uno de ese nivel. A
+obstante, debe aportar los mismos componentes (incluyend
+verbales, somáticos, materiales, PX y cualquier foco) que se
+necesarios para el conjuro robado. Alternativamente, u
+robaconjuros de 4* nivel o superior puede utilizar el pod
+del conjuro robado para lanzar cualquiera de su clase qu
+conozca y sea del mismo nivel o inferior (a todos los efect
+esto le proporciona un lanzamiento gratuito de un conju
+conocido). Debe lanzar uno robado (o utilizar su energía pa
+lanzar uno de sus propios conjuros) antes de que transcur
+1 hora después de hacerse con él; de lo contrario, la energ
+adicional del conjuro se desvanece.
+Conforme un robaconjuros gana niveles, puede roba
+conjuros de mayor nivel. En el 4*, puede hurtar conjuros:
+hasta nivel 2: y por cada dos niveles obtenidos después del
+el nivel máximo del conjuro robado aumenta en 1 (hasta
+máximo de conjuros de nivel 9% cuando sea de 18*nivel).
+En cualquier momento, un robaconjuros puede tener
+máximo de niveles de conjuros robados igual a su nivel
+clase (considera los conjuros de nivel O como 1/2 nivel aes
+efecto). Por ejemplo, uno de 4*nivel puede tener dos conju
+robados de nivel 2, o uno de 22 y dos de 13, o cualquierot
+combinación de niveles O, 1?y 2?que sumen cuatro en tot
+Si se hace con uno que sobrepase este límite, debe esco,
+perder conjuros suficientes para que el total de niveles del
+robados no lo exceda.
+Un robaconjuros no puede aplicar dotes metamágicas
+otros efectos a los conjuros robados a menos que el sustraíd
+en concreto estuviera preparado con dicho efecto, Porejempl
+un robaconjuros de 6*nivel o superior podría robar un proye
+mágico potenciado de un mago, pero sólo si ha elegido es;
+ficamente robar un proyectil mágico potenciado. Si ha escogí
+robar uno sin modificar, no puede robar uno potencia
+silenciado o cualquier otra forma metamágica del conju
+Porel contrario, no podría robarle uno a un hechicero, ya q
+éstos aplican los efectos metamágicos durante el lanzamia
+y Por tanto no tienen conjuros de proyectil mágico potencia
+preparados.
+Esta aptitud funciona sólo contra conjuros. No tiene efecto
+alguno sobre poderes psiónicos o aptitudes sortílegas (pero
+consulta robar aptitud sortílega, más adelante).
+Bendición contra conjuros (Sh): un robaconjuros dez!
+nivel o mayor obtiene un bonificador de capacidad de +14
+sus salvaciones contra conjuros. Este bonificador aumentad
+Detectar magia (Sb): un robaconjuros de 2*nivel o supes
+rior puede usar detectar magia un número de veces al día igual
+asu bonificador de Carisma, si lo tiene (mínimo 1). Su nivel
+de lanzador es igual a su nivel de clase de robaconjuros.
